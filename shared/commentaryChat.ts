@@ -126,6 +126,35 @@ export function chatReducer(state: ChatState, event: ChatEvent): ChatState {
 	}
 }
 
+export type ChatStore = {
+	dispatch: (event: ChatEvent) => void;
+	latest: () => ChatState;
+};
+
+export function chatStore(publish: (state: ChatState) => void): ChatStore {
+	let latest = idleChat;
+	let timer: ReturnType<typeof setTimeout> | undefined;
+	const dispatch = (event: ChatEvent) => {
+		const previous = latest.reply;
+		latest = chatReducer(latest, event);
+		publish(latest);
+		if (latest.reply === previous) return;
+		clearTimeout(timer);
+		if (latest.reply.kind === "revealing")
+			timer = setTimeout(() => dispatch({ type: "revealed" }), 30);
+	};
+	return { dispatch, latest: () => latest };
+}
+
+export function scheduleCopiedReset(
+	copied: boolean,
+	setCopied: (copied: boolean) => void,
+): (() => void) | undefined {
+	if (!copied) return;
+	const timer = setTimeout(() => setCopied(false), 2000);
+	return () => clearTimeout(timer);
+}
+
 export function pendingQuestion(reply: Reply): string | null {
 	return reply.kind === "waiting" || reply.kind === "failed"
 		? reply.question
