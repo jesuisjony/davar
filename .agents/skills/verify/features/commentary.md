@@ -35,11 +35,12 @@ The commentary screen answers a question from the Shaul articles and the video l
 ## Driving it with scripts/control
 
 - **Open.** `bun scripts/control/web.ts drive open /commentary`. Signed out, the text shows `What do you want to understand today?`, `Free AI through OpenRouter`, and `Start free consultation`.
-- **Guest session.** `drive click Start free consultation`. The text shows `History`, `New conversation`, `Ask Davar`, `Send`.
-- **Ask.** `drive click New conversation`, then `drive type "Ask Davar" "What is the Son of Man?"`, then `drive click Send`.
-- **Wait for the answer.** `drive wait "[1]"` prints `ms` until the first citation appears. `DAVAR_WEB_WAIT_MS` changes the 120 s limit.
-- **Proof.** `bun scripts/control/web.ts evidence`. `state.txt` holds the full page text and `screenshot.png` the full page. The card reads `user`, the question, `assistant`, the answer with `[k]` marks, then one link per citation, `[k] <title> — <sections>` for an article and `[k] <title> — <channel> · m:ss` for a video moment.
-- **Language.** `drive open /settings`, then `drive select Language Español` (or `drive select Idioma Hebreo`, `drive select Idioma Inglés`). Only the reader chrome changes: the chat labels are English in every language.
+- **Guest session.** `drive click Start free consultation`. The chat panel shows the same title and starter questions above a composer. Its icon buttons are named `History`, `New conversation`, and `Send` by their `aria-label`, so the page text does not list them.
+- **Ask.** `drive type "Ask Davar" "What is the Son of Man?"`, then `drive click Send`. The text shows `You: <question>` and `Davar is writing…` while the answer is pending, and the send button is named `Stop`.
+- **Wait for the answer.** `drive wait "[1]"` prints `ms` until the source list appears under the revealed answer. `DAVAR_WEB_WAIT_MS` changes the 120 s limit.
+- **Proof.** `bun scripts/control/web.ts evidence`. `state.txt` holds the full page text and `screenshot.png` the full page. The thread reads `You: <question>`, then the answer card with its Markdown, numbered citation chips in the text, and one source chip per citation, `[k] <title> — <sections>` for an article and `[k] <title> — <channel> · m:ss` for a video moment. The thread scrolls inside its own panel, so a long answer shows its end.
+- **History.** At the phone width, `drive click History` swaps the thread for the list of conversations, and clicking a title reopens it.
+- **Language.** `drive open /settings`, then `drive select Language Español` (or `drive select Language עברית`, `drive select Idioma Inglés`). The chat labels follow the language, for example `Pregunta a Davar` and `Enviar`, or `שאלו את דבר` and `שליחה`. Reopening `/commentary` drops the guest session, so start a new one.
 
 ## Mobile
 
