@@ -15,6 +15,8 @@ from pathlib import Path
 import re
 import unicodedata
 
+from scripts.hutter import dispositions as disp
+
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = Path("data/hutter/staging/output")
 LEDGER = Path("data/hutter/transcription_corrections.json")
@@ -50,15 +52,14 @@ def verses(payload):
 
 def apply_ledger(root=ROOT, ledger_path=LEDGER):
     """Validate every precondition before any write; repeated application is inert."""
-    ledger = read(root / ledger_path)
+    rows = read(root / ledger_path)["corrections"]
+    index = disp.load_index(root)
     pending = {}
     changed = 0
-    for row in ledger["corrections"]:
-        if row.get("review_status") != "image_confirmed" or not row.get("evidence"):
-            raise ValueError("Only explicit image-confirmed decisions can be applied")
-        image = root / row["source_image"]
-        if digest(image) != row["source_image_sha256"]:
-            raise ValueError(f"Source image changed: {image}")
+    for position, row in enumerate(rows):
+        if row.get("review_status") not in disp.LEDGER_REVIEWS or not row.get("evidence"):
+            raise ValueError("Only explicit image-reviewed decisions can be applied")
+        disp.require_indexed(index, row["source_image"], row["source_image_sha256"])
         book = row["book"]
         payload = pending.setdefault(book, read(root / SOURCE / f"{book}.json"))
         matches = [v for key, v in verses(payload) if key == (row["chapter"], row["verse"])]
@@ -67,7 +68,9 @@ def apply_ledger(root=ROOT, ledger_path=LEDGER):
         verse = matches[0]
         if Path(row["source_image"]).name not in verse.get("source_files", []):
             raise ValueError("Correction image is not assigned to this verse")
-        if verse["text_nikud"] == row["after"]:
+        superseding = {r["after"] for r in rows[position + 1:]
+                       if (r["book"], r["chapter"], r["verse"]) == (book, row["chapter"], row["verse"])}
+        if verse["text_nikud"] == row["after"] or verse["text_nikud"] in superseding:
             continue
         if verse["text_nikud"] != row["before"]:
             raise ValueError(f"Stale transcription precondition: {book} {row['chapter']}:{row['verse']}")
@@ -85,6 +88,10 @@ def audit(root=ROOT):
     findings = []
     totals = Counter()
     hashes = {}
+    texts = {}
+    index = disp.load_index(root)
+    corrections = read(root / LEDGER)["corrections"]
+    governing = {(r["book"], r["chapter"], r["verse"]): r for r in corrections}
     for book in books:
         source = root / SOURCE / f"{book}.json"
         hashes[str(SOURCE / source.name)] = digest(source)
@@ -107,6 +114,7 @@ def audit(root=ROOT):
         previous = {}
         for key, verse in verses(payload):
             text = verse.get("text_nikud", "")
+            texts[(book, *key)] = text
             totals["verses"] += 1
             totals["tokens"] += sum(bool(letters(p)) for word in text.split() for p in word.split("־"))
             totals["hebrew_letters"] += len(letters(text))
@@ -125,7 +133,7 @@ def audit(root=ROOT):
             seen.add(key)
             if not letters(text):
                 add("incomplete_extraction", "No Hebrew letters", confidence="high")
-            if not refs or any(not (root / p).is_file() for p in base["page_images"]):
+            if not refs or any(disp.image_key(p) not in index for p in base["page_images"]):
                 add("missing_page_evidence", "Source-page reference absent or unavailable")
             if not contexts[key]:
                 add("missing_crop", "No verse crop manifest entry")
@@ -145,6 +153,9 @@ def audit(root=ROOT):
                 marks = re.findall(r"[\u05b0-\u05bc\u05c1\u05c2]+", unicodedata.normalize("NFD", token))
                 if any(len(m) != len(set(m)) for m in marks):
                     add("duplicated_niqqud", f"Repeated identical combining mark in {token}")
+            review = governing.get((book, *key))
+            if review and review["after"] == text and not disp.LEDGER_REVIEWS[review["review_status"]].pointing_verified:
+                add("pointing_unverified", "Letters, word order and punctuation match the page image; pointing is unverified")
             tokens = text.split()
             if any(letters(a) == letters(b) and letters(a) for a, b in zip(tokens, tokens[1:])):
                 add("possible_duplicated_word", "Adjacent repeated form; may be genuine rhetoric")
@@ -159,9 +170,18 @@ def audit(root=ROOT):
                     add("ocr_disagreement", {"alternate_ocr_id": rows[0]["id"], "similarity": round(similarity, 6),
                          "note": "May be wrong/dropped/duplicated letters or words, order, or a bad crop. Neither OCR nor Delitzsch is authoritative."}, other)
                 elif letters(other) and unicodedata.normalize("NFC", other) != unicodedata.normalize("NFC", text):
-                    add("pointing_punctuation_or_segmentation_disagreement", "Same consonants; compare marks, punctuation and boundaries with image", other)
+                    add("pointing_punctuation_or_segmentation_disagreement", {"alternate_ocr_id": rows[0]["id"],
+                         "note": "Same consonants; compare marks, punctuation and boundaries with image"}, other)
             elif rows:
                 add("multi_page_extraction_review", "Do not compare a partial-page OCR result to a whole verse")
+    disp.assign_ids(findings)
+    rows, errors = disp.load_dispositions(root)
+    errors += disp.validate(rows, findings, texts, corrections, index)
+    if errors:
+        raise ValueError("Invalid #157 dispositions:\n" + "\n".join(errors))
+    status = {row["finding_id"]: row["disposition"] for row in rows}
+    for finding in findings:
+        finding["status"] = status.get(finding["finding_id"], disp.REQUIRES_REVIEW)
     return {"schema_version": 1, "books": books, "totals": dict(sorted(totals.items())),
             "finding_counts": dict(sorted(Counter(r["error_class"] for r in findings).items())),
             "source_sha256": hashes, "findings": findings,
@@ -172,11 +192,29 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apply-reviewed", action="store_true")
     parser.add_argument("--output", type=Path, default=ROOT / "data/hutter/review_reports/transcription_audit.json")
+    parser.add_argument("--build-index", action="store_true", help="Rewrite the image index from Hugging Face metadata")
+    parser.add_argument("--fetch", metavar="BOOK", help="Download verse crops for this book's findings awaiting review")
+    parser.add_argument("--finding", action="append", default=[], help="Limit --fetch to these finding ids")
     args = parser.parse_args()
+    if args.build_index:
+        index = disp.build_index()
+        write(ROOT / disp.IMAGE_INDEX, index)
+        print(f"Indexed {len(index['files'])} images at {index['revision']}")
+        return
     if args.apply_reviewed:
-        print(f"Applied {apply_ledger()} image-confirmed verse corrections")
+        print(f"Applied {apply_ledger()} image-reviewed verse corrections")
     report = audit()
+    if args.fetch:
+        wanted = set(args.finding)
+        findings = [f for f in report["findings"] if f["book"] == args.fetch and f["status"] == disp.REQUIRES_REVIEW
+                    and (not wanted or f["finding_id"] in wanted)]
+        if missing := wanted - {f["finding_id"] for f in findings}:
+            raise SystemExit(f"Not awaiting review in {args.fetch}: {sorted(missing)}")
+        count = disp.fetch(ROOT, findings, disp.load_index(ROOT), disp.download_from_hub)
+        print(f"Fetched {count} verse crops for {len(findings)} findings")
+        return
     write(args.output, report)
+    write(ROOT / disp.SUMMARY, disp.summarize(report["findings"], disp.load_dispositions(ROOT)[0]))
     print(json.dumps({k: report[k] for k in ("totals", "finding_counts")}, indent=2))
 
 
