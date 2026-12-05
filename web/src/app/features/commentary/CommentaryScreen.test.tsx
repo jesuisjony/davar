@@ -601,3 +601,26 @@ test("starter questions follow the passage in Hebrew and fill the composer", asy
 	);
 	expect(ui.getByRole("button", { name: "שליחה" })).toBeTruthy();
 });
+
+test("the thread follows new content until the reader scrolls up, then offers a jump to the latest", async () => {
+	serveChat(async () => ({ id: "a1" }), threadWith("Abba means father."));
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	ask(ui, "What is Abba?");
+	const thread = (await waitFor(() =>
+		ui.getByRole("article", { name: "Davar" }).closest("[aria-busy]"),
+	)) as HTMLElement;
+	Object.defineProperty(thread, "scrollHeight", { configurable: true, value: 1000 });
+	Object.defineProperty(thread, "clientHeight", { configurable: true, value: 400 });
+	fireEvent.change(ui.getByLabelText("Ask Davar"), { target: { value: "F" } });
+	expect(thread.scrollTop).toBe(1000);
+	expect(ui.queryByRole("button", { name: "Jump to latest" })).toBeNull();
+
+	thread.scrollTop = 100;
+	fireEvent.scroll(thread);
+	fireEvent.change(ui.getByLabelText("Ask Davar"), { target: { value: "Fo" } });
+	expect(thread.scrollTop).toBe(100);
+	fireEvent.click(ui.getByRole("button", { name: "Jump to latest" }));
+	expect(thread.scrollTop).toBe(1000);
+	expect(ui.queryByRole("button", { name: "Jump to latest" })).toBeNull();
+});
