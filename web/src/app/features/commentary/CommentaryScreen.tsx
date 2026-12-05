@@ -411,7 +411,7 @@ function CommentaryWorkspace({
 							<p dir="auto" className="whitespace-pre-wrap">{citationMarksLeftToRight(message.content)}</p>
 							{message.citations?.map((c, index) => (
 								<a
-									key={index}
+									key={`${c.source_url} ${commentaryCitationLabel(c)}`}
 									dir="auto"
 									className="block text-sm leading-relaxed text-[var(--accent-deep)] underline underline-offset-2"
 									href={c.source_url}
