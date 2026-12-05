@@ -18,6 +18,9 @@ import type {
 	CommentaryContext,
 	Conversation,
 } from "@davar/shared/productContracts";
+import en from "../../../../locales/en.json";
+import es from "../../../../locales/es.json";
+import he from "../../../../locales/he.json";
 
 const message = (
 	id: string,
@@ -363,4 +366,29 @@ test("the history list accepts only well-formed conversations", () => {
 	).toEqual([{ id: "a", title: "Abba", updated_at: "2026-01-01" } as never]);
 	expect(conversationSummaries({ articles: [] })).toEqual([]);
 	expect(conversationSummaries(null)).toEqual([]);
+});
+
+type Strings = { [key: string]: string | Strings };
+
+const entries = (strings: Strings, prefix = "commentaryChat"): string[][] =>
+	Object.entries(strings).flatMap(([key, value]) =>
+		typeof value === "string"
+			? [[`${prefix}.${key}`, ...(value.match(/\{\w+\}/g) ?? []).sort()]]
+			: entries(value, `${prefix}.${key}`),
+	);
+
+test("English, Spanish and Hebrew name the same chat strings with the same placeholders", () => {
+	const english = entries(en.commentaryChat).sort();
+	expect(english.length).toBeGreaterThan(30);
+	expect(entries(es.commentaryChat).sort()).toEqual(english);
+	expect(entries(he.commentaryChat).sort()).toEqual(english);
+	const keys = new Set(english.map(([key]) => key));
+	for (const starter of [
+		...starterQuestions(null, "en"),
+		...starterQuestions(
+			{ ...verse, kind: "word", selected_text: "light" },
+			"en",
+		),
+	])
+		expect(keys.has(starter.key)).toBe(true);
 });
