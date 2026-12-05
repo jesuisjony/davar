@@ -14,6 +14,8 @@ import {
 import { useTranslation } from "../../hooks/useTranslation";
 import type { ProductCapabilities } from "@davar/shared/productCapabilities";
 import {
+	articlesPage,
+	askQuestion,
 	awaiting,
 	chatFailure,
 	starterQuestions,
@@ -22,7 +24,6 @@ import type {
 	Account,
 	Article,
 	CommentaryContext,
-	Conversation,
 	ProviderConnection,
 } from "@davar/shared/productContracts";
 import {
@@ -67,13 +68,7 @@ function useCommentaryLibrary(
 	const loadArticles = useCallback(async (offset = 0) => {
 		setArticlesLoading(true);
 		try {
-			const result = await productApi.request<{
-				articles: Article[];
-				next_offset?: number | null;
-			}>(`/articles${offset ? `?offset=${offset}` : ""}`, {
-				public: true,
-				cache: true,
-			});
+			const result = await articlesPage(productApi, offset);
 			setArticles((previous) =>
 				offset ? [...previous, ...result.articles] : result.articles,
 			);
@@ -197,29 +192,16 @@ function CommentaryWorkspace({
 		setPrompt("");
 		setError("");
 		try {
-			const id =
-				conversationId ||
-				(
-					await productApi.request<{ id: string }>("/conversations", {
-						method: "POST",
-						body: { title: content.slice(0, 80) },
-					})
-				).id;
-			await productApi.request(`/conversations/${id}/messages`, {
-				method: "POST",
-				body: {
-					content,
-					context,
-					request_id: requestId,
-					locale: language,
-				},
-			});
 			chat.dispatch({
 				type: "answered",
 				requestId,
-				conversation: await productApi.request<Conversation>(
-					`/conversations/${id}`,
-				),
+				conversation: await askQuestion(productApi, {
+					conversationId,
+					content,
+					context,
+					requestId,
+					locale: language,
+				}),
 			});
 		} catch (failure) {
 			if (!awaiting(chat.latest(), requestId)) return;

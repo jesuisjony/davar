@@ -1,7 +1,8 @@
 import { BOOKS } from "./books";
 import { citationMarksLeftToRight } from "./commentaryCitations";
-import { ProductApiError } from "./productClient";
+import { ProductApiError, type ProductClient } from "./productClient";
 import type {
+	Article,
 	ChatMessage,
 	CommentaryContext,
 	Conversation,
@@ -228,4 +229,98 @@ export function starterQuestions(
 		{ key: "commentaryChat.starters.passageShaul", params: { reference } },
 		{ key: "commentaryChat.starters.passageContext", params: { reference } },
 	];
+}
+
+export type ChatStore = {
+	get: () => ChatState;
+	dispatch: (event: ChatEvent) => void;
+	subscribe: (listener: () => void) => () => void;
+};
+
+export function createChatStore(revealDelay = 30): ChatStore {
+	let state = idleChat;
+	let timer: ReturnType<typeof setTimeout> | undefined;
+	const listeners = new Set<() => void>();
+	const dispatch = (event: ChatEvent) => {
+		const next = chatReducer(state, event);
+		if (next === state) return;
+		const replyChanged = next.reply !== state.reply;
+		state = next;
+		if (replyChanged) {
+			clearTimeout(timer);
+			if (state.reply.kind === "revealing")
+				timer = setTimeout(() => dispatch({ type: "revealed" }), revealDelay);
+		}
+		for (const listener of listeners) listener();
+	};
+	return {
+		get: () => state,
+		dispatch,
+		subscribe: (listener) => {
+			listeners.add(listener);
+			return () => {
+				listeners.delete(listener);
+			};
+		},
+	};
+}
+
+export async function askQuestion(
+	client: ProductClient,
+	question: {
+		conversationId: string | null | undefined;
+		content: string;
+		context: CommentaryContext | null | undefined;
+		requestId: string;
+		locale: "en" | "es" | "he";
+	},
+): Promise<Conversation> {
+	const id =
+		question.conversationId ||
+		(
+			await client.request<{ id: string }>("/conversations", {
+				method: "POST",
+				body: { title: question.content.slice(0, 80) },
+			})
+		).id;
+	await client.request(`/conversations/${id}/messages`, {
+		method: "POST",
+		body: {
+			content: question.content,
+			context: question.context,
+			request_id: question.requestId,
+			locale: question.locale,
+		},
+	});
+	return client.request<Conversation>(`/conversations/${id}`);
+}
+
+export function articlesPage(
+	client: ProductClient,
+	offset: number,
+): Promise<{ articles: Article[]; next_offset?: number | null }> {
+	return client.request(`/articles${offset ? `?offset=${offset}` : ""}`, {
+		public: true,
+		cache: true,
+	});
+}
+
+export async function openConversation(
+	client: ProductClient,
+	dispatch: (event: ChatEvent) => void,
+	id: string,
+	cache = false,
+): Promise<void> {
+	dispatch({ type: "opening", conversationId: id });
+	try {
+		dispatch({
+			type: "opened",
+			conversation: await client.request<Conversation>(`/conversations/${id}`, {
+				cache,
+			}),
+		});
+	} catch (error) {
+		dispatch({ type: "stopped" });
+		throw error;
+	}
 }

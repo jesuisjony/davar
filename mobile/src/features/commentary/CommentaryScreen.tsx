@@ -33,13 +33,15 @@ import {
 } from "lucide-react-native";
 import type {
 	Article,
-	Conversation,
 	ProviderConnection,
 } from "@davar/shared/productContracts";
 import {
+	articlesPage,
+	askQuestion,
 	awaiting,
 	chatFailure,
 	type ConversationSummary,
+	openConversation,
 	conversationSummaries,
 	pendingQuestion,
 	replyInProgress,
@@ -160,13 +162,7 @@ function CommentaryScreen() {
 	const loadArticles = useCallback(async (offset = 0) => {
 		setArticlesLoading(true);
 		try {
-			const result = await productApi.request<{
-				articles: Article[];
-				next_offset?: number | null;
-			}>(`/articles${offset ? `?offset=${offset}` : ""}`, {
-				public: true,
-				cache: true,
-			});
+			const result = await articlesPage(productApi, offset);
 			setArticles((previous) =>
 				offset ? [...previous, ...result.articles] : result.articles,
 			);
@@ -195,21 +191,7 @@ function CommentaryScreen() {
 	function open(id: string) {
 		setShowHistory(false);
 		setAtBottom(true);
-		dispatch({ type: "opening", conversationId: id });
-		void run(async () => {
-			try {
-				dispatch({
-					type: "opened",
-					conversation: await productApi.request<Conversation>(
-						`/conversations/${id}`,
-						{ cache: true },
-					),
-				});
-			} catch (e) {
-				dispatch({ type: "stopped" });
-				throw e;
-			}
-		});
+		void run(() => openConversation(productApi, dispatch, id, true));
 	}
 	async function send(question: string) {
 		const content = question.trim();
@@ -228,21 +210,13 @@ function CommentaryScreen() {
 				);
 				await useSession.getState().accept(result.token);
 			}
-			const id =
-				conversationId ||
-				(
-					await productApi.request<{ id: string }>("/conversations", {
-						method: "POST",
-						body: { title: content.slice(0, 80) },
-					})
-				).id;
-			await productApi.request(`/conversations/${id}/messages`, {
-				method: "POST",
-				body: { content, context, request_id: requestId, locale: language },
+			const answered = await askQuestion(productApi, {
+				conversationId,
+				content,
+				context,
+				requestId,
+				locale: language,
 			});
-			const answered = await productApi.request<Conversation>(
-				`/conversations/${id}`,
-			);
 			if (!awaiting(chat.latest(), requestId)) return;
 			dispatch({ type: "answered", requestId, conversation: answered });
 			AccessibilityInfo.announceForAccessibility(t("commentaryChat.replied"));

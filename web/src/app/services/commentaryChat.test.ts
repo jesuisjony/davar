@@ -6,6 +6,7 @@ import {
 	chatReducer,
 	citedMarkdown,
 	conversationSummaries,
+	createChatStore,
 	idleChat,
 	pendingQuestion,
 	retryQuestion,
@@ -391,4 +392,27 @@ test("English, Spanish and Hebrew name the same chat strings with the same place
 		),
 	])
 		expect(keys.has(starter.key)).toBe(true);
+});
+
+test("the chat store reveals an answer on its own timer and ignores stale replies", async () => {
+	const store = createChatStore(1);
+	let notified = 0;
+	const unsubscribe = store.subscribe(() => {
+		notified++;
+	});
+	store.dispatch({ type: "sent", requestId: "r1", question: "What is Abba?" });
+	store.dispatch({
+		type: "answered",
+		requestId: "stale",
+		conversation: thread,
+	});
+	expect(store.get().reply.kind).toBe("waiting");
+	expect(notified).toBe(1);
+	store.dispatch({ type: "answered", requestId: "r1", conversation: thread });
+	expect(store.get().reply.kind).toBe("revealing");
+	while (store.get().reply.kind === "revealing")
+		await new Promise((resolve) => setTimeout(resolve, 2));
+	expect(store.get().reply.kind).toBe("idle");
+	expect(answerOf(store.get())).toBe(answerText);
+	unsubscribe();
 });

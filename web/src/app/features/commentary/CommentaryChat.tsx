@@ -2,10 +2,10 @@ import {
 	type ChatEvent,
 	type ChatState,
 	type ConversationSummary,
-	chatReducer,
+	createChatStore,
+	openConversation,
 	citedMarkdown,
 	conversationSummaries,
-	idleChat,
 	pendingQuestion,
 	type Reply,
 	replyInProgress,
@@ -14,7 +14,7 @@ import {
 	visibleContent,
 } from "@davar/shared/commentaryChat";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
-import type { ChatMessage, Conversation } from "@davar/shared/productContracts";
+import type { ChatMessage } from "@davar/shared/productContracts";
 import {
 	ArrowDown,
 	ArrowUp,
@@ -38,6 +38,7 @@ import {
 	useLayoutEffect,
 	useRef,
 	useState,
+	useSyncExternalStore,
 } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -60,21 +61,11 @@ const card =
 	"rounded-xl border border-[var(--neomorph-border)] bg-[var(--surface-elevated)]";
 const sourceChip = `inline-flex max-w-full rounded-full border border-[var(--neomorph-border)] bg-[var(--background)] px-2.5 py-1.5 text-[11px] font-semibold leading-snug text-[var(--copper-base)] break-words ${focusRing}`;
 const inlineChip = `mx-0.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full border border-[var(--neomorph-border)] bg-[var(--background)] px-1 align-super text-[10px] font-semibold leading-none text-[var(--copper-base)] no-underline ${focusRing}`;
-const revealDelay = 30;
 
 export function useChat(): Chat {
-	const latest = useRef(idleChat);
-	const [state, setState] = useState(idleChat);
-	const dispatch = useCallback((event: ChatEvent) => {
-		latest.current = chatReducer(latest.current, event);
-		setState(latest.current);
-	}, []);
-	useEffect(() => {
-		if (state.reply.kind !== "revealing") return;
-		const timer = setTimeout(() => dispatch({ type: "revealed" }), revealDelay);
-		return () => clearTimeout(timer);
-	}, [state.reply, dispatch]);
-	return { state, dispatch, latest: useCallback(() => latest.current, []) };
+	const [store] = useState(createChatStore);
+	const state = useSyncExternalStore(store.subscribe, store.get, store.get);
+	return { state, dispatch: store.dispatch, latest: store.get };
 }
 
 function IconButton({
@@ -523,20 +514,7 @@ export function ChatPanel({
 	const open = (id: string) => {
 		setHistoryOpen(false);
 		setAtBottom(true);
-		dispatch({ type: "opening", conversationId: id });
-		void run(async () => {
-			try {
-				dispatch({
-					type: "opened",
-					conversation: await productApi.request<Conversation>(
-						`/conversations/${id}`,
-					),
-				});
-			} catch (error) {
-				dispatch({ type: "stopped" });
-				throw error;
-			}
-		});
+		void run(() => openConversation(productApi, dispatch, id));
 	};
 	const stop = () => {
 		if (reply.kind === "waiting" && !prompt.trim()) setPrompt(reply.question);

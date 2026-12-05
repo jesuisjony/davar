@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { Animated, Linking, Pressable, Text, View } from "react-native";
 import Markdown from "react-native-markdown-display";
 import {
@@ -12,11 +12,8 @@ import {
 	Sparkles,
 } from "lucide-react-native";
 import {
-	type ChatEvent,
-	type ChatState,
-	chatReducer,
+	createChatStore,
 	citedMarkdown,
-	idleChat,
 	type Reply,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
@@ -25,22 +22,10 @@ import type { ChatMessage } from "@davar/shared/productContracts";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { Action, useProductStyle } from "../product/ui";
 
-const revealDelay = 30;
-
 export function useChat() {
-	const latest = useRef(idleChat);
-	const [state, setState] = useState(idleChat);
-	const dispatch = useCallback((event: ChatEvent) => {
-		latest.current = chatReducer(latest.current, event);
-		setState(latest.current);
-	}, []);
-	useEffect(() => {
-		if (state.reply.kind !== "revealing") return;
-		const timer = setTimeout(() => dispatch({ type: "revealed" }), revealDelay);
-		return () => clearTimeout(timer);
-	}, [state.reply, dispatch]);
-	const current = useCallback((): ChatState => latest.current, []);
-	return { state, dispatch, latest: current };
+	const [store] = useState(createChatStore);
+	const state = useSyncExternalStore(store.subscribe, store.get, store.get);
+	return { state, dispatch: store.dispatch, latest: store.get };
 }
 
 function openSource(url: string) {
