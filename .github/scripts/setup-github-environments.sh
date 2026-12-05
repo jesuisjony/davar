@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-OWNER="heyjonyyy"
+OWNER="jesuisjony"
 REPO="davar"
 FULL_REPO="${OWNER}/${REPO}"
 

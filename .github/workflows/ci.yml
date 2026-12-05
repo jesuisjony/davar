@@ -49,13 +49,6 @@ jobs:
         env:
           HEAD_REF: ${{ github.head_ref }}
         run: python3 scripts/ci/branch_name.py "$HEAD_REF"
-      - name: Check commits
-        if: github.event_name == 'pull_request'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api --paginate --slurp "repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}/commits" > /tmp/pr-commits.json
-          python3 scripts/ci/commit_audit.py /tmp/pr-commits.json
       - name: Gate and routing tests
         run: |
           python3 tests/test_ci_baseline.py
@@ -282,7 +275,7 @@ jobs:
       - uses: actions/checkout@v4
         if: matrix.suite == 'shaul-compatibility'
         with:
-          repository: heyjonyyy/shaul
+          repository: jesuisjony/shaul
           ref: 8c94b0fe9eca817e22340430309801d0ef76125b
           path: shaul
       - uses: actions/setup-python@v5
@@ -337,6 +330,11 @@ jobs:
             bun-dup-${{ runner.os }}-
       - name: Duplicate-code baseline
         run: bash scripts/ci/dup-code.sh
+
+  verify:
+    uses: jesuisjony/binah/.github/workflows/gate.yml@main
+    with:
+      setup: bun python
 
   gate:
     name: gate
