@@ -4,6 +4,7 @@ import {
 	type ChatState,
 	chatFailure,
 	chatReducer,
+	chatStore,
 	citedMarkdown,
 	conversationSummaries,
 	idleChat,
@@ -12,8 +13,15 @@ import {
 	starterQuestions,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
-import { ProductApiError } from "@davar/shared/productClient";
+import {
+	type ArticleShelf,
+	askQuestion,
+	emptyShelf,
+	loadArticlePage,
+} from "@davar/shared/commentaryRequests";
+import { ProductApiError, type ProductClient } from "@davar/shared/productClient";
 import type {
+	Article,
 	ChatMessage,
 	CommentaryContext,
 	Conversation,
@@ -391,4 +399,96 @@ test("English, Spanish and Hebrew name the same chat strings with the same place
 		),
 	])
 		expect(keys.has(starter.key)).toBe(true);
+});
+
+test("a chat store reveals an answer on its own and stop halts the reveal", async () => {
+	const published: ChatState[] = [];
+	const store = chatStore((state) => published.push(state));
+	store.dispatch({ type: "sent", requestId: "r1", question: "What is Abba?" });
+	store.dispatch({ type: "answered", requestId: "r1", conversation: thread });
+	while (store.latest().reply.kind === "revealing")
+		await new Promise((resolve) => setTimeout(resolve, 10));
+	const shown = published.slice(2).map(answerOf);
+	expect(shown.length).toBeGreaterThan(3);
+	for (const [index, text] of shown.entries())
+		if (index > 0) expect(text.length).toBeGreaterThan(shown[index - 1].length);
+	expect(shown.at(-1)).toBe(answerText);
+	expect(store.latest().reply).toEqual({ kind: "idle" });
+
+	store.dispatch({ type: "sent", requestId: "r2", question: "Again?" });
+	store.dispatch({ type: "answered", requestId: "r2", conversation: thread });
+	store.dispatch({ type: "stopped" });
+	const settled = published.length;
+	await new Promise((resolve) => setTimeout(resolve, 100));
+	expect(published).toHaveLength(settled);
+	expect(store.latest().reply).toEqual({ kind: "idle" });
+});
+
+const fakeClient = (responses: Record<string, unknown>) => {
+	const calls: [string, unknown][] = [];
+	const client = {
+		request: async (path: string, options?: unknown) => {
+			calls.push([path, options]);
+			return responses[path];
+		},
+	} as unknown as ProductClient;
+	return { client, calls };
+};
+
+test("asking a question starts a conversation only when none is open", async () => {
+	const fresh = fakeClient({
+		"/conversations": { id: "thread" },
+		"/conversations/thread": thread,
+	});
+	const question = {
+		content: "What is Abba?",
+		context: null,
+		requestId: "r1",
+		locale: "es",
+	};
+	expect(await askQuestion(fresh.client, question)).toBe(thread);
+	expect(fresh.calls.map(([path]) => path)).toEqual([
+		"/conversations",
+		"/conversations/thread/messages",
+		"/conversations/thread",
+	]);
+	expect(fresh.calls[1][1]).toEqual({
+		method: "POST",
+		body: {
+			content: "What is Abba?",
+			context: null,
+			request_id: "r1",
+			locale: "es",
+		},
+	});
+
+	const open = fakeClient({ "/conversations/thread": thread });
+	await askQuestion(open.client, { ...question, conversationId: "thread" });
+	expect(open.calls.map(([path]) => path)).toEqual([
+		"/conversations/thread/messages",
+		"/conversations/thread",
+	]);
+});
+
+test("a later article page extends the shelf and the first page replaces it", async () => {
+	const article = (id: string) => ({ id, title: id }) as Article;
+	const { client } = fakeClient({
+		"/articles": { articles: [article("a")], next_offset: 1 },
+		"/articles?offset=1": { articles: [article("b")] },
+	});
+	let shelf = emptyShelf;
+	const update = (change: (shelf: ArticleShelf) => ArticleShelf) => {
+		shelf = change(shelf);
+	};
+	await loadArticlePage(client, 0, update);
+	expect(shelf).toEqual({
+		articles: [article("a")],
+		nextOffset: 1,
+		loading: false,
+	});
+	await loadArticlePage(client, 1, update);
+	expect(shelf.articles.map(({ id }) => id)).toEqual(["a", "b"]);
+	expect(shelf.nextOffset).toBeNull();
+	await loadArticlePage(client, 0, update);
+	expect(shelf.articles.map(({ id }) => id)).toEqual(["a"]);
 });

@@ -33,6 +33,21 @@ const enabled = {
 	ai: { available: true, shared_openrouter: true, providers: [] },
 };
 const account = { id: "reader", providers: ["email"] } as Account;
+const publicArticle = {
+	id: "public",
+	title: "Public study",
+	attribution: "Required credit",
+};
+async function serveRoutes(
+	routes: Record<string, unknown>,
+	failure = (path: string) => new Error(`Unexpected request ${path}`),
+) {
+	request = spyOn(productApi, "request").mockImplementation(async (path) => {
+		if (path in routes) return routes[path] as never;
+		throw failure(path);
+	});
+	await capabilitiesStore.refresh();
+}
 const props = {
 	account,
 	busy: false,
@@ -124,21 +139,10 @@ test("logout retains public article navigation without fetching the library or r
 });
 
 test("closed flags show attributed articles and no AI or provider controls", async () => {
-	request = spyOn(productApi, "request").mockImplementation(async (path) => {
-		if (path === "/capabilities") return CLOSED_CAPABILITIES as never;
-		if (path === "/articles")
-			return {
-				articles: [
-					{
-						id: "public",
-						title: "Public study",
-						attribution: "Required credit",
-					},
-				],
-			} as never;
-		throw new Error(`Unexpected request ${path}`);
+	await serveRoutes({
+		"/capabilities": CLOSED_CAPABILITIES,
+		"/articles": { articles: [publicArticle] },
 	});
-	await capabilitiesStore.refresh();
 	const ui = render(<CommentaryScreen {...props} />);
 	await waitFor(() => expect(ui.getByText("Public study")).toBeTruthy());
 	expect(ui.getByText("Required credit")).toBeTruthy();
@@ -151,21 +155,10 @@ test("closed flags show attributed articles and no AI or provider controls", asy
 });
 
 test("AI errors switch to public articles with useful feedback", async () => {
-	request = spyOn(productApi, "request").mockImplementation(async (path) => {
-		if (path === "/capabilities") return enabled as never;
-		if (path === "/articles")
-			return {
-				articles: [
-					{
-						id: "public",
-						title: "Public study",
-						attribution: "Required credit",
-					},
-				],
-			} as never;
-		throw new Error("unavailable");
-	});
-	await capabilitiesStore.refresh();
+	await serveRoutes(
+		{ "/capabilities": enabled, "/articles": { articles: [publicArticle] } },
+		() => new Error("unavailable"),
+	);
 	const ui = render(<CommentaryScreen {...props} prompt="Study" />);
 	fireEvent.click(ui.getByRole("button", { name: "Send" }));
 	await waitFor(() => expect(ui.getByText("Public study")).toBeTruthy());
@@ -184,13 +177,11 @@ test("approved API connections remain reachable when shared AI is disabled", asy
 		},
 		ai: { available: false, shared_openrouter: false, providers: ["claude"] },
 	};
-	request = spyOn(productApi, "request").mockImplementation(async (path) => {
-		if (path === "/capabilities") return available as never;
-		if (path === "/articles") return { articles: [] } as never;
-		if (path === "/provider_connections") return { connections: [] } as never;
-		throw new Error(`Unexpected request ${path}`);
+	await serveRoutes({
+		"/capabilities": available,
+		"/articles": { articles: [] },
+		"/provider_connections": { connections: [] },
 	});
-	await capabilitiesStore.refresh();
 	const ui = render(<CommentaryScreen {...props} />);
 	await waitFor(() => expect(ui.getByLabelText("AI provider")).toBeTruthy());
 	expect(ui.getAllByRole("option").map((option) => option.textContent)).toEqual(
@@ -211,13 +202,11 @@ test("AI-off articles render Markdown with tables, credits, RTL and safe links",
 		source_url: "https://example.test/original",
 		body: "# Study heading\n\n**Important**\n\n- First point\n\n| Word | Meaning |\n| --- | --- |\n| One | First |\n\n[Study link](https://example.test/source)\n\n<script>alert('unsafe')</script>\n\n[Unsafe](javascript:alert(1))",
 	};
-	request = spyOn(productApi, "request").mockImplementation(async (path) => {
-		if (path === "/capabilities") return CLOSED_CAPABILITIES as never;
-		if (path === "/articles") return { articles: [article] } as never;
-		if (path === "/articles/markdown") return article as never;
-		throw new Error(`Unexpected request ${path}`);
+	await serveRoutes({
+		"/capabilities": CLOSED_CAPABILITIES,
+		"/articles": { articles: [article] },
+		"/articles/markdown": article,
 	});
-	await capabilitiesStore.refresh();
 	const ui = render(<CommentaryScreen {...props} />);
 	await waitFor(() => expect(ui.getByText("Public study")).toBeTruthy());
 	fireEvent.click(ui.getByRole("button", { name: "Read" }));

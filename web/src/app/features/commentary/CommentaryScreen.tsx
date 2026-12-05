@@ -18,11 +18,15 @@ import {
 	chatFailure,
 	starterQuestions,
 } from "@davar/shared/commentaryChat";
+import {
+	askQuestion,
+	emptyShelf,
+	loadArticlePage,
+} from "@davar/shared/commentaryRequests";
 import type {
 	Account,
 	Article,
 	CommentaryContext,
-	Conversation,
 	ProviderConnection,
 } from "@davar/shared/productContracts";
 import {
@@ -55,33 +59,18 @@ function useCommentaryLibrary(
 	aiAvailable: boolean,
 	ready: boolean,
 ) {
-	const [articles, setArticles] = useState<Article[]>([]);
-	const [articlesLoading, setArticlesLoading] = useState(true);
-	const [nextOffset, setNextOffset] = useState<number | null>(null);
+	const [shelf, setShelf] = useState(emptyShelf);
+	const { articles, nextOffset, loading: articlesLoading } = shelf;
 	const [article, setArticle] = useState<Article | null>(null);
 	useEffect(() => {
 		if (article) window.scrollTo({ top: 0 });
 	}, [article]);
 	const [selectedMode, setMode] = useState<"chat" | "articles">("chat");
 	const mode = aiAvailable ? selectedMode : "articles";
-	const loadArticles = useCallback(async (offset = 0) => {
-		setArticlesLoading(true);
-		try {
-			const result = await productApi.request<{
-				articles: Article[];
-				next_offset?: number | null;
-			}>(`/articles${offset ? `?offset=${offset}` : ""}`, {
-				public: true,
-				cache: true,
-			});
-			setArticles((previous) =>
-				offset ? [...previous, ...result.articles] : result.articles,
-			);
-			setNextOffset(result.next_offset ?? null);
-		} finally {
-			setArticlesLoading(false);
-		}
-	}, []);
+	const loadArticles = useCallback(
+		(offset = 0) => loadArticlePage(productApi, offset, setShelf),
+		[],
+	);
 	useEffect(() => {
 		if (ready && mode === "articles") void run(() => loadArticles());
 	}, [mode, ready, run, loadArticles]);
@@ -197,29 +186,16 @@ function CommentaryWorkspace({
 		setPrompt("");
 		setError("");
 		try {
-			const id =
-				conversationId ||
-				(
-					await productApi.request<{ id: string }>("/conversations", {
-						method: "POST",
-						body: { title: content.slice(0, 80) },
-					})
-				).id;
-			await productApi.request(`/conversations/${id}/messages`, {
-				method: "POST",
-				body: {
-					content,
-					context,
-					request_id: requestId,
-					locale: language,
-				},
-			});
 			chat.dispatch({
 				type: "answered",
 				requestId,
-				conversation: await productApi.request<Conversation>(
-					`/conversations/${id}`,
-				),
+				conversation: await askQuestion(productApi, {
+					conversationId,
+					content,
+					context,
+					requestId,
+					locale: language,
+				}),
 			});
 		} catch (failure) {
 			if (!awaiting(chat.latest(), requestId)) return;

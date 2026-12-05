@@ -1,8 +1,8 @@
 import {
-	type ChatEvent,
 	type ChatState,
 	type ConversationSummary,
-	chatReducer,
+	type ChatStore,
+	chatStore,
 	citedMarkdown,
 	conversationSummaries,
 	idleChat,
@@ -11,10 +11,12 @@ import {
 	replyInProgress,
 	retryQuestion,
 	type Starter,
+	scheduleCopiedReset,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
+import { openConversation } from "@davar/shared/commentaryRequests";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
-import type { ChatMessage, Conversation } from "@davar/shared/productContracts";
+import type { ChatMessage } from "@davar/shared/productContracts";
 import {
 	ArrowDown,
 	ArrowUp,
@@ -46,11 +48,7 @@ import { productApi } from "../../services/productApi";
 
 type Translate = ReturnType<typeof useTranslation>["t"];
 
-export type Chat = {
-	state: ChatState;
-	dispatch: (event: ChatEvent) => void;
-	latest: () => ChatState;
-};
+export type Chat = ChatStore & { state: ChatState };
 
 const focusRing =
 	"focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-deep)]";
@@ -60,21 +58,11 @@ const card =
 	"rounded-xl border border-[var(--neomorph-border)] bg-[var(--surface-elevated)]";
 const sourceChip = `inline-flex max-w-full rounded-full border border-[var(--neomorph-border)] bg-[var(--background)] px-2.5 py-1.5 text-[11px] font-semibold leading-snug text-[var(--copper-base)] break-words ${focusRing}`;
 const inlineChip = `mx-0.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full border border-[var(--neomorph-border)] bg-[var(--background)] px-1 align-super text-[10px] font-semibold leading-none text-[var(--copper-base)] no-underline ${focusRing}`;
-const revealDelay = 30;
 
 export function useChat(): Chat {
-	const latest = useRef(idleChat);
 	const [state, setState] = useState(idleChat);
-	const dispatch = useCallback((event: ChatEvent) => {
-		latest.current = chatReducer(latest.current, event);
-		setState(latest.current);
-	}, []);
-	useEffect(() => {
-		if (state.reply.kind !== "revealing") return;
-		const timer = setTimeout(() => dispatch({ type: "revealed" }), revealDelay);
-		return () => clearTimeout(timer);
-	}, [state.reply, dispatch]);
-	return { state, dispatch, latest: useCallback(() => latest.current, []) };
+	const [store] = useState(() => chatStore(setState));
+	return { ...store, state };
 }
 
 function IconButton({
@@ -256,11 +244,7 @@ function Typing({ label }: { label: string }) {
 
 function CopyButton({ text, t }: { text: string; t: Translate }) {
 	const [copied, setCopied] = useState(false);
-	useEffect(() => {
-		if (!copied) return;
-		const timer = setTimeout(() => setCopied(false), 2000);
-		return () => clearTimeout(timer);
-	}, [copied]);
+	useEffect(() => scheduleCopiedReset(copied, setCopied), [copied]);
 	return (
 		<IconButton
 			label={t(copied ? "commentaryChat.copied" : "commentaryChat.copy")}
@@ -524,19 +508,7 @@ export function ChatPanel({
 		setHistoryOpen(false);
 		setAtBottom(true);
 		dispatch({ type: "opening", conversationId: id });
-		void run(async () => {
-			try {
-				dispatch({
-					type: "opened",
-					conversation: await productApi.request<Conversation>(
-						`/conversations/${id}`,
-					),
-				});
-			} catch (error) {
-				dispatch({ type: "stopped" });
-				throw error;
-			}
-		});
+		void run(() => openConversation(productApi, dispatch, id));
 	};
 	const stop = () => {
 		if (reply.kind === "waiting" && !prompt.trim()) setPrompt(reply.question);

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Animated, Linking, Pressable, Text, View } from "react-native";
 import Markdown from "react-native-markdown-display";
 import {
@@ -12,12 +12,11 @@ import {
 	Sparkles,
 } from "lucide-react-native";
 import {
-	type ChatEvent,
-	type ChatState,
-	chatReducer,
+	chatStore,
 	citedMarkdown,
 	idleChat,
 	type Reply,
+	scheduleCopiedReset,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
@@ -25,22 +24,10 @@ import type { ChatMessage } from "@davar/shared/productContracts";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { Action, useProductStyle } from "../product/ui";
 
-const revealDelay = 30;
-
 export function useChat() {
-	const latest = useRef(idleChat);
 	const [state, setState] = useState(idleChat);
-	const dispatch = useCallback((event: ChatEvent) => {
-		latest.current = chatReducer(latest.current, event);
-		setState(latest.current);
-	}, []);
-	useEffect(() => {
-		if (state.reply.kind !== "revealing") return;
-		const timer = setTimeout(() => dispatch({ type: "revealed" }), revealDelay);
-		return () => clearTimeout(timer);
-	}, [state.reply, dispatch]);
-	const current = useCallback((): ChatState => latest.current, []);
-	return { state, dispatch, latest: current };
+	const [store] = useState(() => chatStore(setState));
+	return { ...store, state };
 }
 
 function openSource(url: string) {
@@ -146,11 +133,7 @@ function CopyAnswer({ text }: { text: string }) {
 	const { t } = useTranslation();
 	const { colors } = useChatColors();
 	const [copied, setCopied] = useState(false);
-	useEffect(() => {
-		if (!copied) return;
-		const timer = setTimeout(() => setCopied(false), 2000);
-		return () => clearTimeout(timer);
-	}, [copied]);
+	useEffect(() => scheduleCopiedReset(copied, setCopied), [copied]);
 	const Icon = copied ? Check : CopyIcon;
 	return (
 		<Pressable
