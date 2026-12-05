@@ -1,5 +1,10 @@
-import { useCallback, useEffect, useState, type ReactNode } from "react";
-import { User } from "lucide-react";
+import {
+	useCallback,
+	useEffect,
+	useRef,
+	useState,
+	type ReactNode,
+} from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import {
@@ -8,7 +13,11 @@ import {
 } from "../../hooks/useProductCapabilities";
 import { useTranslation } from "../../hooks/useTranslation";
 import type { ProductCapabilities } from "@davar/shared/productCapabilities";
-import { citationMarksLeftToRight, commentaryCitationLabel } from "@davar/shared/commentaryCitations";
+import {
+	awaiting,
+	chatFailure,
+	starterQuestions,
+} from "@davar/shared/commentaryChat";
 import type {
 	Account,
 	Article,
@@ -23,6 +32,13 @@ import {
 } from "../../services/productApi";
 import { NeumorphCard } from "../../components/NeumorphCard";
 import { productControls } from "../product/controls";
+import {
+	ChatEmptyState,
+	ChatPanel,
+	Composer,
+	QuotaNotice,
+	useChat,
+} from "./CommentaryChat";
 type CommentaryProps = {
 	language?: "en" | "es" | "he";
 	account: Account | null;
@@ -134,7 +150,6 @@ function CommentaryWorkspace({
 	const setAccount = webSession.setAccount;
 	const [error, setError] = useState("");
 	const { field, button } = productControls(busy);
-	const [history, setHistory] = useState<{ id: string; title: string }[]>([]);
 	const [connections, setConnections] = useState<ProviderConnection[]>([]);
 	const connectedProvider = connections.find((c) =>
 		capabilities.ai.providers.includes(c.provider),
@@ -144,7 +159,10 @@ function CommentaryWorkspace({
 				provider: connectedProvider.provider,
 			})
 		: t("featureAvailability.sharedAi");
-	const [conversation, setConversation] = useState<Conversation | null>(null);
+	const chat = useChat();
+	const guestInput = useRef<HTMLTextAreaElement>(null);
+	const providerSection = useRef<HTMLDivElement>(null);
+	const starters = starterQuestions(context, language);
 	const [provider, setProvider] = useState("chatgpt");
 	const [credential, setCredential] = useState("");
 	const [model, setModel] = useState("");
@@ -170,6 +188,53 @@ function CommentaryWorkspace({
 			setProvider(capabilities.ai.providers[0] || "");
 	}, [capabilities.ai.providers, provider]);
 
+	const send = async (question: string) => {
+		const content = question.trim();
+		if (!content) return;
+		const requestId = crypto.randomUUID();
+		const conversationId = chat.latest().conversation?.id;
+		chat.dispatch({ type: "sent", requestId, question: content });
+		setPrompt("");
+		setError("");
+		try {
+			const id =
+				conversationId ||
+				(
+					await productApi.request<{ id: string }>("/conversations", {
+						method: "POST",
+						body: { title: content.slice(0, 80) },
+					})
+				).id;
+			await productApi.request(`/conversations/${id}/messages`, {
+				method: "POST",
+				body: {
+					content,
+					context,
+					request_id: requestId,
+					locale: language,
+				},
+			});
+			chat.dispatch({
+				type: "answered",
+				requestId,
+				conversation: await productApi.request<Conversation>(
+					`/conversations/${id}`,
+				),
+			});
+		} catch (failure) {
+			if (!awaiting(chat.latest(), requestId)) return;
+			const reason = chatFailure(failure);
+			chat.dispatch({ type: "failed", requestId, failure: reason });
+			if (reason !== "unavailable") return;
+			setMode("articles");
+			setError(t("featureAvailability.aiUnavailable"));
+			void capabilitiesStore.refresh();
+		}
+	};
+	const readArticles = () => {
+		setMode("articles");
+		setArticle(null);
+	};
 	const providerPanel =
 		registered && canConnect ? (
 			<NeumorphCard className="p-6 space-y-3">
@@ -327,28 +392,25 @@ function CommentaryWorkspace({
 					) : null}
 				</>
 			) : !account ? (
-				<>
-					<h2 className="text-[28px] font-semibold">
-						What do you want to understand today?
-					</h2>
-					<p className="text-xs text-[var(--accent-deep)]">{accessLabel}</p>
-					{[
-						"What is the Son of Man?",
-						"What is the Son of God?",
-						"What is the Father?",
-						"What is the meaning of faith?",
-					].map((label) => (
-						<div key={label}>
-							{button(
-								label,
-								() => setPrompt(label),
-								label === "What is the Father?" ? User : undefined,
-							)}
-						</div>
-					))}
-					{field("Ask Davar", prompt, setPrompt)}
+				<div className="space-y-4">
+					<ChatEmptyState
+						language={language}
+						accessLabel={accessLabel}
+						starters={starters}
+						onStarter={(question) => {
+							setPrompt(question);
+							guestInput.current?.focus();
+						}}
+					/>
+					<Composer
+						language={language}
+						value={prompt}
+						onChange={setPrompt}
+						placeholder={t("commentaryChat.placeholder")}
+						inputRef={guestInput}
+					/>
 					{button(
-						"Start free consultation",
+						t("commentaryChat.startFree"),
 						() =>
 							void run(async () => {
 								const result = await productApi.request<{ token: string }>(
@@ -359,127 +421,43 @@ function CommentaryWorkspace({
 							}),
 					)}
 					{signIn}
-				</>
+				</div>
 			) : (
-				<>
-					<p className="text-xs text-[var(--accent-deep)]">{accessLabel}</p>
-					{button(
-						"History",
-						() =>
-							void run(async () =>
-								setHistory(
-									(
-										await productApi.request<{
-											conversations: typeof history;
-										}>("/conversations")
-									).conversations,
-								),
-							),
-					)}
-					{button("New conversation", () => setConversation(null))}
-					{history.map((item) => (
-						<div key={item.id}>
-							{button(
-								item.title || "Conversation",
-								() =>
-									void run(async () =>
-										setConversation(
-											await productApi.request<Conversation>(
-												`/conversations/${item.id}`,
-											),
-										),
-									),
-							)}
-						</div>
-					))}
-					{conversation
-						? button(
-								"Reset memory",
-								() =>
-									void run(async () => {
-										await productApi.request(
-											`/conversations/${conversation.id}/memory`,
-											{ method: "DELETE" },
-										);
-									}),
-							)
-						: null}
-
-					{conversation?.messages.map((message) => (
-						<NeumorphCard key={message.id} className="p-6 space-y-2">
-							<p>{message.role}</p>
-							<p dir="auto" className="whitespace-pre-wrap">{citationMarksLeftToRight(message.content)}</p>
-							{message.citations?.map((c, index) => (
-								<a
-									key={`${c.source_url} ${commentaryCitationLabel(c)}`}
-									dir="auto"
-									className="block text-sm leading-relaxed text-[var(--accent-deep)] underline underline-offset-2"
-									href={c.source_url}
-									target="_blank"
-									rel="noreferrer"
-								>
-									{`[${index + 1}] ${commentaryCitationLabel(c)}`}
-								</a>
-							))}
-						</NeumorphCard>
-					))}
-					{field("Ask Davar", prompt, setPrompt)}
-					{button(
-						"Send",
-						() =>
-							void run(async () => {
-								setError("");
-								try {
-									const id =
-										conversation?.id ||
-										(
-											await productApi.request<{ id: string }>(
-												"/conversations",
-												{
-													method: "POST",
-													body: { title: prompt.slice(0, 80) },
-												},
-											)
-										).id;
-									await productApi.request(`/conversations/${id}/messages`, {
-										method: "POST",
-										body: {
-											content: prompt,
-											context,
-											request_id: crypto.randomUUID(),
-											locale: language,
-										},
-									});
-									setConversation(
-										await productApi.request<Conversation>(
-											`/conversations/${id}`,
-										),
-									);
-									setPrompt("");
-								} catch {
-									setMode("articles");
-									setError(t("featureAvailability.aiUnavailable"));
-									void capabilitiesStore.refresh();
-								}
-							}),
-					)}
-					{conversation
-						? button(
-								"Delete conversation",
-								() =>
-									void run(async () => {
-										await productApi.request(
-											`/conversations/${conversation.id}`,
-											{ method: "DELETE" },
-										);
-										setConversation(null);
-										setPrompt("");
-									}),
-							)
-						: null}
-				</>
+				<ChatPanel
+					language={language}
+					chat={chat}
+					busy={busy}
+					run={run}
+					prompt={prompt}
+					setPrompt={setPrompt}
+					accessLabel={accessLabel}
+					starters={starters}
+					onSend={(question) => void send(question)}
+					quota={
+						<QuotaNotice
+							language={language}
+							onReadArticles={readArticles}
+							connect={
+								!canConnect
+									? null
+									: registered
+										? button(t("commentaryChat.connectAi"), () => {
+												providerSection.current?.scrollIntoView({
+													block: "start",
+												});
+												providerSection.current?.focus();
+											})
+										: signIn
+							}
+						/>
+					}
+				/>
 			)}
-			{providerPanel}
+			{providerPanel ? (
+				<div ref={providerSection} tabIndex={-1} className="outline-none">
+					{providerPanel}
+				</div>
+			) : null}
 			{mode === "articles" && canConnect && !registered ? signIn : null}
 		</>
 	);

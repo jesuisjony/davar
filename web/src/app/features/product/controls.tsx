@@ -10,7 +10,6 @@ export function productControls(busy: boolean) {
 			{label}
 			<input
 				aria-label={label}
-				placeholder={label === "Ask Davar" ? "Ask Davar…" : undefined}
 				type={secret ? "password" : "text"}
 				value={value}
 				onChange={(e) => set(e.target.value)}
