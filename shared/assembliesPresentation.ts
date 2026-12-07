@@ -17,6 +17,16 @@ export function canCreateAssembly(account: Account) {
     account.profile.gender === "male" && !account.active_assembly_id;
 }
 
+export type PinnedAssemblies =
+  | { status: "loading" }
+  | { status: "error"; message: string }
+  | { status: "ready"; assemblies: Assembly[] };
+
+export function pinnedAssemblyIds(account: Account) {
+  return [...new Set([account.active_assembly_id, ...(account.pending_assembly_ids ?? [])])]
+    .filter((id): id is string => !!id);
+}
+
 export function assemblyMembershipLabel(state: Assembly["member_state"]) {
   return {not_member: "Not a member", requested: "Request pending", member: "Member"}[state];
 }
