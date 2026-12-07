@@ -178,6 +178,53 @@ describe("assembly discovery parity", () => {
 		expect(other.active_assembly_id).toBe(null);
 	});
 
+	test("account lists pending requests newest first until cancelled or accepted", async () => {
+		const { app } = makeTestContext();
+		const create = async (
+			lead: { headers: Record<string, string> },
+			name: string,
+		): Promise<string> =>
+			((await (
+				await app.request("/api/v1/assemblies", {
+					method: "POST",
+					headers: lead.headers,
+					body: JSON.stringify({ name, kind: "online" }),
+				})
+			).json()) as { id: string }).id;
+		const firstLeader = await leader();
+		const first = await create(firstLeader, "First");
+		const second = await create(await leader(), "Second");
+		const user = await reader();
+		const account = async () =>
+			(await (await app.request("/api/v1/account", { headers: user.headers })).json()) as {
+				active_assembly_id: string | null;
+				pending_assembly_ids: string[];
+			};
+		expect(await account()).toMatchObject({ active_assembly_id: null, pending_assembly_ids: [] });
+
+		for (const id of [first, second]) {
+			await app.request(`/api/v1/assemblies/${id}/join`, { method: "POST", headers: user.headers });
+		}
+		expect((await account()).pending_assembly_ids).toEqual([second, first]);
+
+		await app.request(`/api/v1/assemblies/${second}/leave`, {
+			method: "DELETE",
+			headers: user.headers,
+		});
+		expect(await account()).toMatchObject({ active_assembly_id: null, pending_assembly_ids: [first] });
+
+		const { memberships } = (await (
+			await app.request(`/api/v1/assemblies/${first}/members`, { headers: firstLeader.headers })
+		).json()) as { memberships: Array<{ id: string; state: string }> };
+		const pending = memberships.find((item) => item.state === "requested");
+		await app.request(`/api/v1/assemblies/${first}/memberships/${pending?.id}/decision`, {
+			method: "POST",
+			headers: firstLeader.headers,
+			body: JSON.stringify({ decision: "accepted" }),
+		});
+		expect(await account()).toMatchObject({ active_assembly_id: first, pending_assembly_ids: [] });
+	});
+
 	test("assembly update validates meeting_url like Rails", async () => {
 		const { app } = makeTestContext();
 		const lead = await leader();

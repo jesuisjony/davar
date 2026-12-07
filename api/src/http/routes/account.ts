@@ -68,8 +68,14 @@ export async function accountShape(
 		.from(memberships)
 		.where(and(eq(memberships.userId, userId), eq(memberships.state, "member")))
 		.limit(1);
+	const pending = await db
+		.select({ assemblyId: memberships.assemblyId })
+		.from(memberships)
+		.where(and(eq(memberships.userId, userId), eq(memberships.state, "requested")))
+		.orderBy(desc(memberships.updatedAt));
 	return {
 		active_assembly_id: active[0]?.assemblyId ?? null,
+		pending_assembly_ids: pending.map((item) => item.assemblyId),
 		id: row.id,
 		display_name: await dec(row.displayName, decryptionKeys(config)),
 		profile,
