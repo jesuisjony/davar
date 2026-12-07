@@ -54,6 +54,7 @@ Reusable masters live as a column to the right of the sections (`x ≈ 6400`). D
 | **06b — Commentary / Shaul v2** | Chat-first grounded answers, provider connection, and source context |
 | **07 — Widgets / Biblical Calendar** | Widgets → today → date / moed / pending |
 | **08 — Assemblies / Qahal** | Full Qahal-derived experience in Davar chrome |
+| **08b — Assemblies / Qahal · Redesign v2** | Calmer proposal for every 08 screen, pending owner review |
 | **09 — Cross-feature + Open Questions** | Scripture ↔ commentary / calendar; unresolved decisions |
 
 Reusable components live as top-level symbols (buttons, nav, verse, commentary card, calendar card, congregation row, states). Screens instance them.
@@ -119,6 +120,10 @@ The `06b — Commentary / Shaul v2 (Chat-first)` section is the reference for th
 - Follow-up access is gated by a provider connection. The providers are Claude, Muse, Grok, ChatGPT, and Gemini; provider marks sit in leading logo tiles inside the connection rows.
 - The desktop state uses the same five-area app navigation, with history, chat, and grounded sources kept in separate columns.
 - Provider connections power response generation only. The answer corpus remains Shaul material plus translation, Targum, and Midrash; Talmud is reference-only.
+
+## Assemblies redesign v2 (proposal)
+
+The `08b — Assemblies / Qahal · Redesign v2` section is a proposal pending owner review. It sits below the other sections, and the original 08 frames are unchanged. Every 08 screen has a counterpart named `<id> v2` (for example `DAVAR-ASSEMBLIES-17 v2`) with the same flows and information. It uses fewer boxes, one primary action per screen, left-aligned Manrope titles on task screens, and shared row, fact, tab and back-link components (`Row/List v2`, `Fact/Line v2`, `Tab/Quiet On v2` / `Off v2`, `Header/Back v2`, with RTL variants). Key screens also have `· dark` and `· he` (Hebrew RTL) variants. Keep implementing from 08 until the owner accepts 08b. `design/tools/qahal-v2-gen.mjs` generates the section, and `design/tools/README.md` covers the render and check tools.
 
 ## Screen IDs
 
