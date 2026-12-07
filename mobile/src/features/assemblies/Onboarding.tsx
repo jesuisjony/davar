@@ -8,6 +8,7 @@ import {
 	qahalQuestionIds,
 	qahalQuestionKey,
 } from "@davar/shared/qahalQuestions";
+import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
 export function Onboarding() {
 	const account = useSession((s) => s.account)!;
@@ -29,20 +30,22 @@ export function Onboarding() {
 			await productApi.request("/account", { method: "PATCH", body });
 			await refresh();
 		} catch (e) {
-			setError(e instanceof Error ? e.message : "Unavailable");
+			setError(assembliesErrorMessage(e));
 		} finally {
 			setBusy(false);
 		}
 	}
-	const title = !profile.experience
-		? "Your path"
-		: next
-			? t(qahalQuestionKey(next))
-			: !profile.gender
-				? "Your name"
-				: !profile.city
-					? "Your city"
-					: "Hidden by default";
+	const title = t(
+		!profile.experience
+			? "assemblies.onboarding.pathTitle"
+			: next
+				? qahalQuestionKey(next)
+				: !profile.gender
+					? "assemblies.onboarding.nameTitle"
+					: !profile.city
+						? "assemblies.onboarding.cityTitle"
+						: "assemblies.onboarding.visibilityTitle",
+	);
 	function choice(
 		label: string,
 		description: string,
@@ -107,23 +110,23 @@ export function Onboarding() {
 			>
 				{title}
 			</Text>
-			{error ? <Copy>{error}</Copy> : null}
+			{error ? <Copy>{t(error)}</Copy> : null}
 			{!profile.experience ? (
 				<>
-					<Copy>Choose the path that reflects where you are today.</Copy>
+					<Copy>{t("assemblies.onboarding.pathIntro")}</Copy>
 					{choice(
-						"Starting",
-						"I am beginning to learn",
+						t("assemblies.onboarding.experience.starting"),
+						t("assemblies.onboarding.hints.starting"),
 						() => void save({ profile: { experience: "starting" } }),
 					)}
 					{choice(
-						"Experienced",
-						"I confess this faith",
+						t("assemblies.onboarding.experience.experienced"),
+						t("assemblies.onboarding.hints.confess"),
 						() => void save({ profile: { experience: "experienced" } }),
 					)}
 					{choice(
-						"Leader",
-						"I lead an assembly",
+						t("assemblies.onboarding.experience.leader"),
+						t("assemblies.onboarding.hints.leader"),
 						() => void save({ profile: { experience: "leader" } }),
 					)}
 				</>
@@ -137,20 +140,22 @@ export function Onboarding() {
 							textAlign: "center",
 						}}
 					>
-						Question {questions.indexOf(next) + 1} of {questions.length} ·
-						Progress saved
+						{t("assemblies.onboarding.progress", {
+							current: questions.indexOf(next) + 1,
+							total: questions.length,
+						})}
 					</Text>
 					{choice(
-						"Yes",
-						"I confess this faith",
+						t("assemblies.onboarding.yes"),
+						t("assemblies.onboarding.hints.confess"),
 						() =>
 							void save({
 								profile: { answers: { ...profile.answers, [next]: true } },
 							}),
 					)}
 					{choice(
-						"No",
-						"I’m not ready to affirm this",
+						t("assemblies.onboarding.no"),
+						t("assemblies.onboarding.hints.notReady"),
 						() =>
 							void save({
 								profile: { answers: { ...profile.answers, [next]: false } },
@@ -159,20 +164,21 @@ export function Onboarding() {
 				</>
 			) : !profile.gender ? (
 				<>
-					<Field label="Your name" value={name} onChange={setName} />
-					<Copy>
-						Gender is used only when an assembly applies a gender-specific
-						leadership role.
-					</Copy>
+					<Field
+						label={t("assemblies.onboarding.nameTitle")}
+						value={name}
+						onChange={setName}
+					/>
+					<Copy>{t("assemblies.onboarding.genderNote")}</Copy>
 					{choice(
-						"Male",
+						t("assemblies.gender.male"),
 						"",
 						() =>
 							void save({ display_name: name, profile: { gender: "male" } }),
 						!name.trim(),
 					)}
 					{choice(
-						"Female",
+						t("assemblies.gender.female"),
 						"",
 						() =>
 							void save({ display_name: name, profile: { gender: "female" } }),
@@ -181,14 +187,12 @@ export function Onboarding() {
 				</>
 			) : !profile.city ? (
 				<>
-					<Copy>
-						Choose your city. Only an approximate area is used for discovery.
-					</Copy>
+					<Copy>{t("assemblies.onboarding.cityPrivacy")}</Copy>
 					<CityPicker />
 				</>
 			) : (
 				<>
-					<Copy>Choose when nearby people can find you.</Copy>
+					<Copy>{t("assemblies.onboarding.visibilityIntro")}</Copy>
 					<View
 						style={{
 							flexDirection: rtl ? "row-reverse" : "row",
@@ -197,23 +201,21 @@ export function Onboarding() {
 						}}
 					>
 						<View style={{ flex: 1 }}>
-							<Copy>Visible nearby</Copy>
+							<Copy>{t("assemblies.onboarding.visibleNearby")}</Copy>
 							<Text style={{ fontSize: 12, color: colors.textSecondary }}>
-								Share your name and city with nearby believers.
+								{t("assemblies.onboarding.shareYourNameCity")}
 							</Text>
 						</View>
 						<Switch
-							accessibilityLabel="Visible nearby"
+							accessibilityLabel={t("assemblies.onboarding.visibleNearby")}
 							disabled={busy}
 							value={account.discoverable}
 							onValueChange={(value) => void save({ discoverable: value })}
 						/>
 					</View>
-					<Copy>
-						Contact details remain hidden unless you separately opt in.
-					</Copy>
+					<Copy>{t("assemblies.onboarding.contactHidden")}</Copy>
 					<Action
-						label="Continue to Assemblies"
+						label={t("assemblies.onboarding.continueToAssemblies")}
 						disabled={busy}
 						onPress={() =>
 							void save({ profile: { visibility_reviewed: true } })

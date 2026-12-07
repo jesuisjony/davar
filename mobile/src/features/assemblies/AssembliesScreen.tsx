@@ -10,6 +10,7 @@ import {
 	canCreateAssembly,
 	canSeeEndorsements,
 	createAssemblyLabel,
+	endorsementStateLabel,
 	hasAssemblyLocation,
 	notificationText,
 	type PinnedAssemblies,
@@ -178,7 +179,9 @@ function AssembliesContent() {
 	return (
 		<Page
 			title={
-				account?.admitted && !account.onboarding_complete ? "" : "Assemblies"
+				account?.admitted && !account.onboarding_complete
+					? ""
+					: t("tabs.assemblies")
 			}
 		>
 			{error ? (
@@ -202,7 +205,7 @@ function AssembliesContent() {
 					{selected ? (
 						<>
 							<Action
-								label="Back to discovery"
+								label={t("assemblies.discovery.back")}
 								onPress={() => setSelected(null)}
 							/>
 							<AssemblyCard
@@ -335,7 +338,11 @@ function AssembliesContent() {
 													kind === value ? "#FFFFFF" : colors.textSecondary,
 											}}
 										>
-											{value === "in_person" ? "Local" : "Online"}
+											{t(
+												value === "in_person"
+													? "assemblies.kind.in_person"
+													: "assemblies.kind.online",
+											)}
 										</Text>
 									</Pressable>
 								))}
@@ -344,7 +351,7 @@ function AssembliesContent() {
 								<>
 									<Pressable
 										accessibilityRole="button"
-										accessibilityLabel="Change city and radius"
+										accessibilityLabel={t("assemblies.discovery.changeCityRadius")}
 										onPress={() => setChangeCity(!changeCity)}
 									>
 										<Text
@@ -354,7 +361,8 @@ function AssembliesContent() {
 												color: colors.textSecondary,
 											}}
 										>
-											{account.profile.city || "Select city"} · {radius} km
+											{account.profile.city || t("assemblies.discovery.selectCity")} ·{" "}
+											{t("assemblies.discovery.distance", { distance: radius })}
 										</Text>
 									</Pressable>
 									{changeCity ? (
@@ -386,13 +394,13 @@ function AssembliesContent() {
 																		: colors.textSecondary,
 															}}
 														>
-															{r} km
+															{t("assemblies.discovery.distance", { distance: r })}
 														</Text>
 													</Pressable>
 												))}
 											</View>
 											<Action
-												label="Search local assemblies"
+												label={t("assemblies.discovery.searchLocal")}
 												disabled={busy}
 												onPress={() => void run(load)}
 											/>
@@ -402,19 +410,16 @@ function AssembliesContent() {
 							) : null}
 							{kind === "online" ? (
 								<Action
-									label="Refresh assemblies"
+									label={t("assemblies.discovery.refresh")}
 									disabled={busy || searching}
 									onPress={() => void load()}
 								/>
 							) : null}
 							{account.profile.experience === "starting" ? (
-								<Copy>
-									You can explore assemblies. Joining requires the Experienced
-									path.
-								</Copy>
+								<Copy>{t("assemblies.discovery.startingNotice")}</Copy>
 							) : null}
 							{kind === "in_person" && !hasAssemblyLocation(account.profile) ? (
-								<Copy>Select your city to search nearby assemblies.</Copy>
+								<Copy>{t("assemblies.discovery.cityRequired")}</Copy>
 							) : null}
 							<DiscoveryResults
 								assemblies={unpinnedAssemblies(account, assemblies)}
@@ -426,14 +431,15 @@ function AssembliesContent() {
 							/>
 							{canCreateAssembly(account) ? (
 								<Card>
-									<Copy>Create your Qahal</Copy>
+									<Copy>{t("assemblies.creation.qahalTitle")}</Copy>
 									<Field
-										label="Name"
+										label={t("assemblies.creation.name")}
 										value={creationName}
 										onChange={setCreationName}
 									/>
 									<Copy>
-										{account.profile.city || "Select your city in onboarding."}
+										{account.profile.city ||
+											t("assemblies.creation.cityInOnboarding")}
 									</Copy>
 									<Action
 										label={t(createAssemblyLabel(kind))}
@@ -458,16 +464,14 @@ function AssembliesContent() {
 							) : account.profile.experience === "leader" &&
 								!account.leader_verified ? (
 								<Card>
-									<Copy>
-										Creation requires endorsement or operator verification.
-									</Copy>
+									<Copy>{t("assemblies.endorsements.creationRequirement")}</Copy>
 									<Field
-										label="Find a verified leader"
+										label={t("assemblies.endorsements.findLabel")}
 										value={endorser}
 										onChange={setEndorser}
 									/>
 									<Action
-										label="Find leader"
+										label={t("assemblies.endorsements.find")}
 										disabled={busy}
 										onPress={() =>
 											void run(async () => {
@@ -479,7 +483,7 @@ function AssembliesContent() {
 										<Action
 											key={leader.id}
 											disabled={busy}
-											label={"Ask " + leader.name + " to endorse"}
+											label={t("assemblies.endorsements.ask", { name: leader.name })}
 											onPress={() =>
 												void run(async () => {
 													await productApi.request("/endorsements", {
@@ -496,11 +500,9 @@ function AssembliesContent() {
 						</>
 					)}
 					<Card>
-						<Copy>
-							Hidden by default. Allow nearby people to find your name and city.
-						</Copy>
+						<Copy>{t("assemblies.workspace.hiddenByDefault")}</Copy>
 						<Switch
-							accessibilityLabel="Discoverable"
+							accessibilityLabel={t("assemblies.workspace.discoverable")}
 							disabled={busy}
 							value={account.discoverable}
 							onValueChange={(value) =>
@@ -515,12 +517,9 @@ function AssembliesContent() {
 						/>
 					</Card>
 					<Card>
-						<Copy>
-							Share your Telegram contact with nearby people and your assembly
-							leader.
-						</Copy>
+						<Copy>{t("assemblies.workspace.shareContactCopy")}</Copy>
 						<Switch
-							accessibilityLabel="Share my Telegram contact"
+							accessibilityLabel={t("assemblies.workspace.shareContact")}
 							disabled={busy || !account.providers.includes("telegram")}
 							value={account.contact_visible}
 							onValueChange={(contact_visible) =>
@@ -534,14 +533,12 @@ function AssembliesContent() {
 							}
 						/>
 						{!account.providers.includes("telegram") ? (
-							<Copy>
-								Link Telegram in your account before sharing your contact.
-							</Copy>
+							<Copy>{t("assemblies.workspace.linkTelegram")}</Copy>
 						) : null}
 					</Card>
 					{canSeeEndorsements(account) ? (
 						<Action
-							label="Endorsements"
+							label={t("assemblies.endorsements.list")}
 							disabled={busy}
 							onPress={() =>
 								void run(async () => {
@@ -559,21 +556,22 @@ function AssembliesContent() {
 					{endorsements.map((item) => (
 						<Card key={item.id}>
 							<Copy>
-								{item.applicant_name} · {item.leader_name} · {item.state}
+								{item.applicant_name} · {item.leader_name} ·{" "}
+								{t(endorsementStateLabel(item.state))}
 							</Copy>
 							{item.state === "declined" ? (
-								<Copy>Contact support before continuing verification.</Copy>
+								<Copy>{t("assemblies.endorsements.contactSupport")}</Copy>
 							) : null}
 							{item.can_decide
 								? (["accepted", "declined"] as const).map((state) => (
 										<Action
 											key={state}
 											disabled={busy}
-											label={
+											label={t(
 												state === "accepted"
-													? "Accept endorsement"
-													: "Decline endorsement"
-											}
+													? "assemblies.endorsements.accept"
+													: "assemblies.endorsements.decline",
+											)}
 											onPress={() =>
 												void run(async () => {
 													await productApi.request(`/endorsements/${item.id}`, {
@@ -597,7 +595,7 @@ function AssembliesContent() {
 					))}
 					{account.settings.telegram_notifications === true ? (
 						<Action
-							label="Disable Telegram notifications"
+							label={t("assemblies.workspace.disableTelegramNotifications")}
 							disabled={busy}
 							onPress={() =>
 								void run(async () => {
@@ -613,7 +611,7 @@ function AssembliesContent() {
 						<SignIn link telegramNotifications />
 					)}
 					<Action
-						label="Notifications"
+						label={t("assemblies.workspace.notifications")}
 						disabled={busy}
 						onPress={() =>
 							void run(async () => {

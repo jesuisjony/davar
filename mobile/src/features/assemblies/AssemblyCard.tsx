@@ -28,19 +28,19 @@ export function AssemblyCard({
     <Card>
       <Copy>{assembly.name}</Copy>
       <Copy>
-        {assembly.city || "Online"} ·{" "}
+        {assembly.city || t("assemblies.kind.online")} ·{" "}
         {t(assemblyMembershipLabel(assembly.member_state))}
       </Copy>
       {meetingUrl ? (
         <Action
-          label="Open meeting link"
+          label={t("assemblies.card.openMeeting")}
           disabled={busy}
           onPress={() => onMeeting(meetingUrl)}
         />
       ) : null}
       {canRequestAssembly(account, assembly) ? (
         <Action
-          label="Request to join"
+          label={t("assemblies.card.join")}
           disabled={busy}
           onPress={() => onMembership("join")}
         />
@@ -48,11 +48,11 @@ export function AssemblyCard({
       {!assembly.can_manage && assembly.member_state !== "not_member" ? (
         <Action
           disabled={busy}
-          label={
+          label={t(
             assembly.member_state === "requested"
-              ? "Cancel request"
-              : "Leave assembly"
-          }
+              ? "assemblies.card.cancelRequest"
+              : "assemblies.card.leave",
+          )}
           onPress={() => onMembership("leave")}
         />
       ) : null}
