@@ -48,11 +48,14 @@ export type Question = {
 	context?: CommentaryContext | null;
 	requestId: string;
 	locale: string;
+	replaceLast?: boolean;
 };
 
 export async function askQuestion(
 	client: ProductClient,
-	{ conversationId, content, context, requestId, locale }: Question,
+	{ conversationId, content, context, requestId, locale, replaceLast }: Question,
+	onText: (text: string) => void,
+	signal?: AbortSignal,
 ): Promise<Conversation> {
 	const id =
 		conversationId ||
@@ -62,10 +65,20 @@ export async function askQuestion(
 				body: { title: content.slice(0, 80) },
 			})
 		).id;
-	await client.request(`/conversations/${id}/messages`, {
-		method: "POST",
-		body: { content, context, request_id: requestId, locale },
-	});
+	await client.stream(
+		`/conversations/${id}/messages`,
+		{
+			content,
+			context,
+			request_id: requestId,
+			locale,
+			...(replaceLast ? { replace_last: true } : {}),
+		},
+		({ event, data }) => {
+			if (event === "delta") onText((data as { text: string }).text);
+		},
+		signal,
+	);
 	return client.request<Conversation>(`/conversations/${id}`);
 }
 

@@ -6,10 +6,16 @@ import {
 	chatReducer,
 	chatStore,
 	citedMarkdown,
+	contextLabel,
 	conversationSummaries,
+	draftMarkdown,
+	draftText,
+	followUpQuestions,
+	historyWith,
 	idleChat,
+	lastQuestion,
 	pendingQuestion,
-	retryQuestion,
+	replyInProgress,
 	starterQuestions,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
@@ -19,7 +25,10 @@ import {
 	emptyShelf,
 	loadArticlePage,
 } from "@davar/shared/commentaryRequests";
-import { ProductApiError, type ProductClient } from "@davar/shared/productClient";
+import {
+	ProductApiError,
+	type ProductClient,
+} from "@davar/shared/productClient";
 import type {
 	Article,
 	ChatMessage,
@@ -285,6 +294,12 @@ test("citation markers with a source become links and the rest stay plain text",
 	);
 });
 
+test("streamed citation marks show as chips before their sources arrive", () => {
+	const draft = draftMarkdown("Abba means father [1] and [2");
+	expect(draft).toBe('Abba means father \u200e[1](#source "draft") and [2');
+	expect(draftMarkdown(draft)).toBe(draft);
+});
+
 test("Hebrew answers keep a left-to-right mark before each citation link", () => {
 	const marked = citedMarkdown({
 		content: "כבוד יהוה [1]. עוד \u200e[1]",
@@ -347,7 +362,7 @@ test("starter questions follow the passage the reader came from", () => {
 	);
 });
 
-test("retry asks again the question that led to an answer", () => {
+test("regenerating asks again the question that led to the last answer", () => {
 	const conversation: Conversation = {
 		...thread,
 		messages: [
@@ -357,9 +372,32 @@ test("retry asks again the question that led to an answer", () => {
 			message("a2", "assistant", "Two."),
 		],
 	};
-	expect(retryQuestion(conversation, "a2")).toBe("Second?");
-	expect(retryQuestion(conversation, "a1")).toBe("First?");
-	expect(retryQuestion(conversation, "missing")).toBeNull();
+	expect(lastQuestion(conversation)).toBe("Second?");
+	expect(
+		lastQuestion({
+			...conversation,
+			messages: conversation.messages.slice(0, 2),
+		}),
+	).toBe("First?");
+	expect(
+		lastQuestion({
+			...conversation,
+			messages: conversation.messages.slice(0, 3),
+		}),
+	).toBeNull();
+});
+
+test("the open conversation joins the top of the history until the saved list includes it", () => {
+	const saved = [{ id: "older", title: "Older" }];
+	expect(historyWith(saved, thread)).toEqual([
+		{ id: "thread", title: "Abba" },
+		{ id: "older", title: "Older" },
+	]);
+	expect(
+		historyWith([...saved, { id: "thread", title: "Abba" }], thread),
+	).toHaveLength(2);
+	expect(historyWith(saved, null)).toBe(saved);
+	expect(historyWith(null, thread)).toBeNull();
 });
 
 test("the history list accepts only well-formed conversations", () => {
@@ -424,29 +462,48 @@ test("a chat store reveals an answer on its own and stop halts the reveal", asyn
 	expect(store.latest().reply).toEqual({ kind: "idle" });
 });
 
-const fakeClient = (responses: Record<string, unknown>) => {
+const fakeClient = (
+	responses: Record<string, unknown>,
+	deltas: string[] = [],
+) => {
 	const calls: [string, unknown][] = [];
 	const client = {
 		request: async (path: string, options?: unknown) => {
 			calls.push([path, options]);
 			return responses[path];
 		},
+		stream: async (
+			path: string,
+			body: unknown,
+			onEvent: (event: { event: string; data: unknown }) => void,
+		) => {
+			calls.push([path, { method: "POST", body }]);
+			onEvent({ event: "thinking", data: {} });
+			for (const text of deltas) onEvent({ event: "delta", data: { text } });
+		},
 	} as unknown as ProductClient;
 	return { client, calls };
 };
 
-test("asking a question starts a conversation only when none is open", async () => {
-	const fresh = fakeClient({
-		"/conversations": { id: "thread" },
-		"/conversations/thread": thread,
-	});
+test("asking a question starts a conversation only when none is open and passes streamed text on", async () => {
+	const fresh = fakeClient(
+		{
+			"/conversations": { id: "thread" },
+			"/conversations/thread": thread,
+		},
+		["Abba is ", "the word."],
+	);
+	const streamed: string[] = [];
 	const question = {
 		content: "What is Abba?",
 		context: null,
 		requestId: "r1",
 		locale: "es",
 	};
-	expect(await askQuestion(fresh.client, question)).toBe(thread);
+	expect(
+		await askQuestion(fresh.client, question, (text) => streamed.push(text)),
+	).toBe(thread);
+	expect(streamed).toEqual(["Abba is ", "the word."]);
 	expect(fresh.calls.map(([path]) => path)).toEqual([
 		"/conversations",
 		"/conversations/thread/messages",
@@ -463,11 +520,16 @@ test("asking a question starts a conversation only when none is open", async () 
 	});
 
 	const open = fakeClient({ "/conversations/thread": thread });
-	await askQuestion(open.client, { ...question, conversationId: "thread" });
+	await askQuestion(
+		open.client,
+		{ ...question, conversationId: "thread", replaceLast: true },
+		() => {},
+	);
 	expect(open.calls.map(([path]) => path)).toEqual([
 		"/conversations/thread/messages",
 		"/conversations/thread",
 	]);
+	expect(open.calls[0][1]).toMatchObject({ body: { replace_last: true } });
 });
 
 test("a later article page extends the shelf and the first page replaces it", async () => {
@@ -491,4 +553,145 @@ test("a later article page extends the shelf and the first page replaces it", as
 	expect(shelf.nextOffset).toBeNull();
 	await loadArticlePage(client, 0, update);
 	expect(shelf.articles.map(({ id }) => id)).toEqual(["a"]);
+});
+
+test("streamed text shows behind the question and the stored answer takes over where it stopped", () => {
+	const streaming = play([
+		{ type: "sent", requestId: "r1", question: "What is Abba?" },
+		{ type: "delta", requestId: "r1", text: "Abba is the intimate " },
+		{ type: "revealed" },
+		{ type: "delta", requestId: "r1", text: "Aramaic word for father." },
+		{ type: "delta", requestId: "late", text: "ignored" },
+	]);
+	expect(pendingQuestion(streaming.reply)).toBe("What is Abba?");
+	const draft = draftText(streaming.reply) ?? "";
+	expect(draft.length).toBeGreaterThan(0);
+	expect(answerText.startsWith(draft)).toBe(true);
+	expect(replyInProgress(streaming.reply)).toBe(true);
+	const answered = chatReducer(streaming, {
+		type: "answered",
+		requestId: "r1",
+		conversation: thread,
+	});
+	expect(answered.reply).toMatchObject({
+		kind: "revealing",
+		messageId: "answer",
+	});
+	expect(answerOf(answered).length).toBeGreaterThanOrEqual(draft.length);
+	expect(pendingQuestion(answered.reply)).toBeNull();
+});
+
+test("stopping a stream shows everything received and the stored answer settles at once", () => {
+	const stopped = play([
+		{ type: "sent", requestId: "r1", question: "What is Abba?" },
+		{ type: "delta", requestId: "r1", text: "Abba is the intimate " },
+		{ type: "stopped" },
+		{ type: "delta", requestId: "r1", text: "Aramaic word." },
+	]);
+	expect(draftText(stopped.reply)).toBe("Abba is the intimate Aramaic word.");
+	expect(replyInProgress(stopped.reply)).toBe(false);
+	const answered = chatReducer(stopped, {
+		type: "answered",
+		requestId: "r1",
+		conversation: thread,
+	});
+	expect(answered.reply).toEqual({ kind: "idle" });
+	expect(answerOf(answered)).toBe(answerText);
+});
+
+test("a failure during a stream keeps the question and whether it replaced the last exchange", () => {
+	const failed = play(
+		[
+			{ type: "sent", requestId: "r2", question: "Edited?", replace: true },
+			{ type: "delta", requestId: "r2", text: "Partial" },
+			{ type: "failed", requestId: "r2", failure: "unavailable" },
+		],
+		{ conversation: thread, reply: { kind: "idle" } },
+	);
+	expect(failed.reply).toEqual({
+		kind: "failed",
+		question: "Edited?",
+		failure: "unavailable",
+		replace: true,
+	});
+});
+
+test("regenerating or editing hides the last exchange while the replacement is on its way", () => {
+	const longer: Conversation = {
+		...thread,
+		messages: [
+			message("q0", "user", "First?"),
+			message("a0", "assistant", "First answer."),
+			...thread.messages,
+		],
+	};
+	expect(lastQuestion(longer)).toBe("What is Abba?");
+	const replaced = chatReducer(
+		{ conversation: longer, reply: { kind: "idle" } },
+		{ type: "sent", requestId: "r3", question: "What is Imma?", replace: true },
+	);
+	expect(replaced.conversation?.messages.map(({ id }) => id)).toEqual([
+		"q0",
+		"a0",
+	]);
+	expect(replaced.reply).toMatchObject({ kind: "waiting", replace: true });
+	const kept = chatReducer(
+		{ conversation: longer, reply: { kind: "idle" } },
+		{ type: "sent", requestId: "r4", question: "More?" },
+	);
+	expect(kept.conversation).toBe(longer);
+	expect(lastQuestion(null)).toBeNull();
+});
+
+test("follow-up questions name the first cited source and the passage the reader came from", () => {
+	const context = {
+		kind: "verse",
+		edition_id: "davar",
+		reference: { book_id: "GEN", chapter: 1, verse: 1 },
+	} as CommentaryContext;
+	const cited = {
+		citations: [
+			{
+				source_id: "s",
+				source_url: "https://example.test/s",
+				revision: "r",
+				attribution: "Shaul",
+				title: "Romanos 6",
+			},
+		],
+	};
+	const keys = followUpQuestions(cited, context, "en");
+	expect(keys.map(({ key }) => key)).toEqual([
+		"commentaryChat.followUps.source",
+		"commentaryChat.followUps.simpler",
+		"commentaryChat.followUps.passage",
+	]);
+	expect(keys[0].params).toEqual({ title: "Romanos 6" });
+	expect(keys[2].params?.reference).toBe(contextLabel(context, "en") ?? "");
+	expect(
+		followUpQuestions({ citations: null }, null, "en").map(({ key }) => key),
+	).toEqual([
+		"commentaryChat.followUps.simpler",
+		"commentaryChat.followUps.scripture",
+	]);
+	expect(
+		contextLabel({ ...context, kind: "word", selected_text: " Elohim " }, "he"),
+	).toBe(`${contextLabel(context, "he")} · Elohim`);
+	expect(contextLabel(null, "en")).toBeNull();
+});
+
+test("the store paces streamed text even when it arrives all at once", async () => {
+	const published: ChatState[] = [];
+	const store = chatStore((state) => published.push(state));
+	store.dispatch({ type: "sent", requestId: "r1", question: "What is Abba?" });
+	store.dispatch({ type: "delta", requestId: "r1", text: answerText });
+	while (draftText(store.latest().reply) !== answerText)
+		await new Promise((resolve) => setTimeout(resolve, 10));
+	const drafts = published
+		.map((state) => draftText(state.reply))
+		.filter((text) => text !== null);
+	expect(drafts.length).toBeGreaterThan(3);
+	for (const [index, text] of drafts.entries())
+		if (index > 0)
+			expect(text.length).toBeGreaterThanOrEqual(drafts[index - 1].length);
 });

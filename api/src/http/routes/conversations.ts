@@ -1,4 +1,5 @@
 import { Hono, type MiddlewareHandler } from "hono";
+import { streamSSE } from "hono/streaming";
 import { and, desc, eq, sql } from "drizzle-orm";
 import { z } from "zod";
 import { conversations, messages } from "../../db/schema.js";
@@ -25,7 +26,14 @@ const messageSchema = z.object({
 	request_id: z.unknown(),
 	provider: z.string().optional().nullable(),
 	locale: z.enum(ANSWER_LOCALES).optional().nullable(),
+	replace_last: z.boolean().optional(),
 });
+
+const HEARTBEAT_MS = 10_000;
+
+function answerChunks(text: string): string[] {
+	return text.match(/\S+\s*/g) ?? [];
+}
 
 function messageShape(answer: AnswerShape) {
 	return {
@@ -148,23 +156,47 @@ conversationRoutes.post("/conversations/:id/messages", async (c) => {
 	await checkRateLimit(db, `chat/${user.id}`, 10);
 	const conversation = await ownedConversation(db, uuidParam(c, "id"), user.id);
 	const body = parseBody(messageSchema, await c.req.json().catch(() => ({})));
-	const answer = await askCommentary(
-		db,
-		{
-			conversationId: conversation.id,
-			userId: user.id,
-			content: body.content,
-			context: body.context ?? null,
-			requestId: body.request_id,
-			provider: body.provider,
-			locale: body.locale,
-			knowledgeIndexDir: config.knowledgeIndexDir,
-			primaryKey: config.encryptionPrimaryKey,
-			previousKeys: config.encryptionPreviousKeys,
-		},
-		{ env, generator, flags: c.get("deps").flags, http: c.get("deps").http },
-	);
-	return c.json(messageShape(answer));
+	const ask = () =>
+		askCommentary(
+			db,
+			{
+				conversationId: conversation.id,
+				userId: user.id,
+				content: body.content,
+				context: body.context ?? null,
+				requestId: body.request_id,
+				provider: body.provider,
+				locale: body.locale,
+				replaceLast: body.replace_last,
+				knowledgeIndexDir: config.knowledgeIndexDir,
+				primaryKey: config.encryptionPrimaryKey,
+				previousKeys: config.encryptionPreviousKeys,
+			},
+			{ env, generator, flags: c.get("deps").flags, http: c.get("deps").http, signal: c.req.raw.signal },
+		);
+	if (!c.req.header("accept")?.includes("text/event-stream")) return c.json(messageShape(await ask()));
+	return streamSSE(c, async (stream) => {
+		await stream.writeSSE({ event: "thinking", data: "{}" });
+		const heartbeat = setInterval(
+			() => stream.writeSSE({ event: "thinking", data: "{}" }).catch(() => clearInterval(heartbeat)),
+			HEARTBEAT_MS,
+		);
+		try {
+			const answer = await ask();
+			clearInterval(heartbeat);
+			for (const text of answerChunks(answer.content)) {
+				await stream.writeSSE({ event: "delta", data: JSON.stringify({ text }) });
+			}
+			await stream.writeSSE({ event: "done", data: JSON.stringify(messageShape(answer)) });
+		} catch (error) {
+			clearInterval(heartbeat);
+			const failure = error instanceof DomainError ? error : new DomainError("provider_response_unavailable", 503);
+			await stream.writeSSE({
+				event: "error",
+				data: JSON.stringify({ code: failure.code, status: failure.status }),
+			});
+		}
+	});
 });
 
 conversationRoutes.delete("/conversations/:id/memory", async (c) => {

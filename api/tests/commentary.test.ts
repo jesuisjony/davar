@@ -181,6 +181,7 @@ describe("conversations", () => {
 				title: "Romanos 6: bajo la gracia y la Torá",
 				revision: "fixture-rev",
 				attribution: "Shaul — original public study note",
+				excerpt: "Tesis Estar bajo la gracia no anula la Torá; describe a quien ya no vive dominado por el pecado.",
 			},
 			{
 				kind: "article",
@@ -190,6 +191,8 @@ describe("conversations", () => {
 				revision: "fixture-rev",
 				attribution: "Shaul — original public study note",
 				section_labels: ["Tesis", "Conclusión"],
+				excerpt:
+					"Tesis: Estar bajo la gracia no anula la Torá; describe a quien ya no vive dominado por el pecado. Conclusión: La gracia libra del dominio del pecado y conduce a obedecer la Torá desde el corazón. Pendiente de verificar: Cotejar la traducción de la palabra dominio en el texto hebreo.",
 			},
 		]);
 		expect(answer.generation).toMatchObject({
@@ -272,6 +275,7 @@ describe("conversations", () => {
 				attribution: "Eric de Jesús Rodríguez Mendoza — video lesson (automatic transcript)",
 				channel: "Eric de Jesús Rodríguez Mendoza",
 				start_seconds: 125,
+				excerpt: `${"seguimos leyendo el capítulo con calma y atención queridos hermanos ".repeat(4)}seguimos leyendo el capítulo con calma y…`,
 			},
 		]);
 	});
@@ -564,5 +568,150 @@ describe("conversations", () => {
 		});
 		expect(removed.status).toBe(204);
 		void id;
+	});
+});
+
+type StreamEvent = { event: string; data: Record<string, unknown> };
+
+function streamEvents(body: string): StreamEvent[] {
+	return body
+		.split("\n\n")
+		.filter((frame) => frame.trim())
+		.map((frame) => {
+			const field = (name: string) =>
+				frame
+					.split("\n")
+					.find((line) => line.startsWith(`${name}:`))
+					?.slice(name.length + 1)
+					.trim() ?? "";
+			return { event: field("event"), data: JSON.parse(field("data")) as Record<string, unknown> };
+		});
+}
+
+async function conversationFor(
+	app: ReturnType<typeof makeTestContext>["app"],
+	headers: Record<string, string>,
+): Promise<string> {
+	const created = await app.request("/api/v1/conversations", { method: "POST", headers, body: JSON.stringify({ title: "Study" }) });
+	return ((await created.json()) as { id: string }).id;
+}
+
+function streamed(
+	app: ReturnType<typeof makeTestContext>["app"],
+	headers: Record<string, string>,
+	conversation: string,
+	body: Record<string, unknown>,
+	signal?: AbortSignal,
+) {
+	return app.request(
+		new Request(`http://localhost/api/v1/conversations/${conversation}/messages`, {
+			method: "POST",
+			headers: { ...headers, Accept: "text/event-stream" },
+			body: JSON.stringify(body),
+			signal,
+		}),
+	);
+}
+
+describe("streamed answers", () => {
+	test("a client that accepts event streams receives thinking, the answer in pieces, then the stored message", async () => {
+		await knowledgeCorpus();
+		const { app } = makeTestContext(generatorFor(GRACE_ANSWER));
+		const { headers } = await identified();
+		const conversation = await conversationFor(app, headers);
+		const res = await streamed(app, headers, conversation, { content: "Are believers under grace?", request_id: "stream_001", locale: "en" });
+		expect(res.status).toBe(200);
+		expect(res.headers.get("Content-Type")).toContain("text/event-stream");
+		const events = streamEvents(await res.text());
+		expect(events[0]?.event).toBe("thinking");
+		const deltas = events.filter((event) => event.event === "delta");
+		expect(deltas.length).toBeGreaterThan(1);
+		const done = events.at(-1)!;
+		expect(done.event).toBe("done");
+		expect(deltas.map((event) => event.data.text).join("")).toBe(done.data.content as string);
+		const stored = (await (await app.request(`/api/v1/conversations/${conversation}`, { headers })).json()) as {
+			messages: Array<{ id: string; content: string; citations: unknown[] }>;
+		};
+		expect(stored.messages.at(-1)).toMatchObject({ id: done.data.id, content: done.data.content, citations: done.data.citations });
+	});
+
+	test("a client that does not ask for a stream still gets the whole message as JSON", async () => {
+		await knowledgeCorpus();
+		const { app } = makeTestContext(generatorFor(GRACE_ANSWER));
+		const { headers } = await identified();
+		const res = await ask(app, headers, { content: "Are believers under grace?", request_id: "plain_001", locale: "en" });
+		expect(res.status).toBe(200);
+		expect(res.json).toMatchObject({ role: "assistant", state: "complete" });
+	});
+
+	test("failures after the stream opens arrive as an error event with the API code", async () => {
+		await knowledgeCorpus();
+		const base = generatorFor(GRACE_ANSWER);
+		const { app } = makeTestContext({
+			...base,
+			generator: async () => {
+				throw new Error("private upstream body");
+			},
+		});
+		const { headers } = await identified();
+		const conversation = await conversationFor(app, headers);
+		const res = await streamed(app, headers, conversation, { content: "Study this passage", request_id: "stream_fail" });
+		const body = await res.text();
+		expect(streamEvents(body).at(-1)).toEqual({ event: "error", data: { code: "provider_response_unavailable", status: 503 } });
+		expect(body).not.toContain("private upstream body");
+	});
+
+	test("replacing the last exchange removes the previous question and answer before the new one", async () => {
+		await knowledgeCorpus();
+		const { app } = makeTestContext(generatorFor(GRACE_ANSWER));
+		const { headers } = await identified();
+		const first = await ask(app, headers, { content: "Are believers under grace?", request_id: "replace_1", locale: "en" });
+		await app.request(`/api/v1/conversations/${first.conversation}/messages`, {
+			method: "POST",
+			headers,
+			body: JSON.stringify({ content: "And under the law?", request_id: "replace_2", locale: "en" }),
+		});
+		const edited = await app.request(`/api/v1/conversations/${first.conversation}/messages`, {
+			method: "POST",
+			headers,
+			body: JSON.stringify({ content: "And under the Torah?", request_id: "replace_3", locale: "en", replace_last: true }),
+		});
+		expect(edited.status).toBe(200);
+		const listed = (await (await app.request(`/api/v1/conversations/${first.conversation}`, { headers })).json()) as {
+			messages: Array<{ role: string; content: string }>;
+		};
+		expect(listed.messages.map((message) => [message.role, message.role === "user" ? message.content : ""])).toEqual([
+			["user", "Are believers under grace?"],
+			["assistant", ""],
+			["user", "And under the Torah?"],
+			["assistant", ""],
+		]);
+	});
+
+	test("a reader who stops before the answer is stored leaves a failed answer and keeps the free consultation", async () => {
+		await knowledgeCorpus();
+		const stop = new AbortController();
+		const base = generatorFor(GRACE_ANSWER);
+		const { app } = makeTestContext({
+			...base,
+			generator: async (input: GeneratorCall) => {
+				const reply = await base.generator(input);
+				if (!input.responseSchema) stop.abort();
+				return reply;
+			},
+		});
+		const { headers } = await identified();
+		const conversation = await conversationFor(app, headers);
+		await Promise.resolve(
+			streamed(app, headers, conversation, { content: "Are believers under grace?", request_id: "stopped_1", locale: "en" }, stop.signal),
+		)
+			.then((res) => res.text())
+			.catch(() => "");
+		const stored = (await (await app.request(`/api/v1/conversations/${conversation}`, { headers })).json()) as {
+			messages: Array<{ role: string; state: string }>;
+		};
+		expect(stored.messages.map((message) => message.state)).toEqual(["complete", "failed"]);
+		const me = await app.request("/api/v1/account", { headers });
+		expect(((await me.json()) as { consultations_remaining: number }).consultations_remaining).toBe(1);
 	});
 });
