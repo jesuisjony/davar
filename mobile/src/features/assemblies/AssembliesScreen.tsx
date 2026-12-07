@@ -4,12 +4,12 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Linking, Pressable, Switch, Text, View } from "react-native";
 import { DiscoveryResults } from "./DiscoveryResults";
 import { AssemblyManagement } from "./AssemblyManagement";
+import { AssemblyCard } from "./AssemblyCard";
 import {
-	assemblyMembershipLabel,
 	assembliesErrorMessage,
 	canCreateAssembly,
-	canRequestAssembly,
 	hasAssemblyLocation,
+	type PinnedAssemblies,
 } from "@davar/shared/assembliesPresentation";
 import { CityPicker } from "./CityPicker";
 import type {
@@ -57,6 +57,7 @@ export default function AssembliesScreen() {
 
 function AssembliesContent() {
 	const { colors, rtl } = useProductStyle();
+	const { t } = useTranslation();
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searching, setSearching] = useState(false);
@@ -80,6 +81,7 @@ function AssembliesContent() {
 	const [notifications, setNotifications] = useState<AccountNotification[]>([]);
 	const [error, setError] = useState("");
 	const [busy, setBusy] = useState(false);
+	const [pinned, setPinned] = useState<PinnedAssemblies>({ status: "loading" });
 	async function run(action: () => Promise<void>) {
 		if (actionPending.current) return;
 		actionPending.current = true;
@@ -145,10 +147,21 @@ function AssembliesContent() {
 		kind,
 		load,
 	]);
+	useEffect(() => {
+		if (account) void assembliesApi.pinned(account, setPinned);
+	}, [account]);
+	async function changeMembership(
+		assembly: Assembly,
+		action: "join" | "leave",
+	) {
+		await productApi.request(`/assemblies/${assembly.id}/${action}`, {
+			method: action === "join" ? "POST" : "DELETE",
+		});
+		await load();
+		await refresh();
+	}
 	async function open(assembly: Assembly) {
-		const detail = await productApi.request<Assembly>(
-			`/assemblies/${assembly.id}`,
-		);
+		const detail = await assembliesApi.show(assembly.id);
 		if (detail.can_manage) {
 			setMembers(await assembliesApi.members(detail.id));
 		} else {
@@ -188,61 +201,18 @@ function AssembliesContent() {
 								label="Back to discovery"
 								onPress={() => setSelected(null)}
 							/>
-							<Card>
-								<Copy>{selected.name}</Copy>
-								<Copy>
-									{selected.city || "Online"} ·{" "}
-									{assemblyMembershipLabel(selected.member_state)}
-								</Copy>
-								{selected.meeting_url ? (
-									<Action
-										label="Open meeting link"
-										disabled={busy}
-										onPress={() =>
-											void run(() => Linking.openURL(selected.meeting_url!))
-										}
-									/>
-								) : null}
-								{canRequestAssembly(account, selected) ? (
-									<Action
-										label="Request to join"
-										disabled={busy}
-										onPress={() =>
-											void run(async () => {
-												await productApi.request(
-													`/assemblies/${selected.id}/join`,
-													{ method: "POST" },
-												);
-												await open(selected);
-												await load();
-												await refresh();
-											})
-										}
-									/>
-								) : null}
-								{!selected.can_manage &&
-								selected.member_state !== "not_member" ? (
-									<Action
-										disabled={busy}
-										label={
-											selected.member_state === "requested"
-												? "Cancel request"
-												: "Leave assembly"
-										}
-										onPress={() =>
-											void run(async () => {
-												await productApi.request(
-													`/assemblies/${selected.id}/leave`,
-													{ method: "DELETE" },
-												);
-												await open(selected);
-												await load();
-												await refresh();
-											})
-										}
-									/>
-								) : null}
-							</Card>
+							<AssemblyCard
+								account={account}
+								assembly={selected}
+								busy={busy}
+								onMeeting={(url) => void run(() => Linking.openURL(url))}
+								onMembership={(action) =>
+									void run(async () => {
+										await changeMembership(selected, action);
+										await open(selected);
+									})
+								}
+							/>
 							{selected.can_manage ? (
 								<AssemblyManagement
 									selected={selected}
@@ -261,6 +231,7 @@ function AssembliesContent() {
 												body: { name, meeting_url: meeting },
 											});
 											await open(selected);
+											await assembliesApi.pinned(account, setPinned);
 										})
 									}
 									onDecide={(id, decision) =>
@@ -270,6 +241,7 @@ function AssembliesContent() {
 												{ method: "POST", body: { decision } },
 											);
 											await open(selected);
+											await assembliesApi.pinned(account, setPinned);
 										})
 									}
 								/>
@@ -277,6 +249,58 @@ function AssembliesContent() {
 						</>
 					) : (
 						<>
+							<Text
+								accessibilityRole="header"
+								style={{
+									fontFamily: "Inter_600SemiBold",
+									fontSize: 13,
+									color: colors.textSecondary,
+									textAlign: rtl ? "right" : "left",
+									writingDirection: rtl ? "rtl" : "ltr",
+								}}
+							>
+								{t("assemblies.mine.title")}
+							</Text>
+							{pinned.status === "loading" ? (
+								<Copy>{t("assemblies.mine.loading")}</Copy>
+							) : null}
+							{pinned.status === "error" ? (
+								<>
+									<Copy>{pinned.message}</Copy>
+									<Action
+										label={t("common.retry")}
+										disabled={busy}
+										onPress={() =>
+											void run(() => assembliesApi.pinned(account, setPinned))
+										}
+									/>
+								</>
+							) : null}
+							{pinned.status === "ready" && !pinned.assemblies.length ? (
+								<Copy>{t("assemblies.mine.empty")}</Copy>
+							) : null}
+							{pinned.status === "ready"
+								? pinned.assemblies.map((assembly) => (
+										<AssemblyCard
+											key={assembly.id}
+											account={account}
+											assembly={assembly}
+											busy={busy}
+											onMeeting={(url) => void run(() => Linking.openURL(url))}
+											onMembership={(action) =>
+												void run(() => changeMembership(assembly, action))
+											}
+										>
+											{assembly.can_manage ? (
+												<Action
+													label={t("assemblies.mine.manage")}
+													disabled={busy}
+													onPress={() => void run(() => open(assembly))}
+												/>
+											) : null}
+										</AssemblyCard>
+									))
+								: null}
 							<View
 								style={{
 									flexDirection: rtl ? "row-reverse" : "row",
