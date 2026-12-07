@@ -686,8 +686,10 @@ export function NavigationBar({
 											? t("calendar.nav")
 											: destination.id === "settings"
 												? t("settings.title")
-												: destination.id[0].toUpperCase() +
-													destination.id.slice(1)}
+												: destination.id === "assemblies"
+													? t("tabs.assemblies")
+													: destination.id[0].toUpperCase() +
+														destination.id.slice(1)}
 								</button>
 						))}
 					</div>
