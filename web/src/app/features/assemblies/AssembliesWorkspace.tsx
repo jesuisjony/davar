@@ -16,6 +16,7 @@ import {
 	canCreateAssembly,
 	canSeeEndorsements,
 	createAssemblyLabel,
+	endorsementStateLabel,
 	hasAssemblyLocation,
 	notificationText,
 	type PinnedAssemblies,
@@ -44,7 +45,7 @@ export function AssembliesWorkspace({
 	onAccount: (a: Account) => void;
 	language: AppLanguage;
 }) {
-	const { t } = useTranslation(language);
+	const { t, isRTL } = useTranslation(language);
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searched, setSearched] = useState(false);
@@ -185,6 +186,7 @@ export function AssembliesWorkspace({
 				save={save}
 				city={city}
 				button={button}
+				language={language}
 			/>
 		);
 	else
@@ -199,7 +201,7 @@ export function AssembliesWorkspace({
 					) : null}
 					{pinned.status === "error" ? (
 						<>
-							<p role="alert">{pinned.message}</p>
+							<p role="alert">{t(pinned.message)}</p>
 							{button(t("common.retry"), () =>
 								assembliesApi.pinned(account, setPinned),
 							)}
@@ -216,6 +218,7 @@ export function AssembliesWorkspace({
 							assemblies={pinned.assemblies}
 							people={[]}
 							button={button}
+							language={language}
 							onManage={manage}
 							onJoin={join}
 							onLeave={leave}
@@ -233,7 +236,7 @@ export function AssembliesWorkspace({
 						}}
 						className={`rounded-full px-5 py-2 ${kind === "in_person" ? "bg-[var(--accent-glow)]" : ""}`}
 					>
-						Local
+						{t("assemblies.kind.in_person")}
 					</button>
 					<button
 						type="button"
@@ -245,25 +248,29 @@ export function AssembliesWorkspace({
 						}}
 						className={`rounded-full px-5 py-2 ${kind === "online" ? "bg-[var(--accent-glow)]" : ""}`}
 					>
-						Online
+						{t("assemblies.kind.online")}
 					</button>
 				</div>
 				{kind === "in_person" ? (
 					<>
-						<p>{profile.city} · approximate area</p>
+						<p>
+							{t("assemblies.discovery.approximateArea", {
+								city: profile.city ?? "",
+							})}
+						</p>
 						<details>
-							<summary>Change city</summary>
+							<summary>{t("assemblies.discovery.changeCity")}</summary>
 							{city}
 						</details>
 						<label>
-							Radius
+							{t("assemblies.discovery.radius")}
 							<select
 								value={radius}
 								onChange={(e) => setRadius(e.target.value)}
 							>
 								{[10, 25, 50, 100].map((r) => (
 									<option key={r} value={r}>
-										{r} km
+										{t("assemblies.discovery.distance", { distance: r })}
 									</option>
 								))}
 							</select>
@@ -271,27 +278,28 @@ export function AssembliesWorkspace({
 					</>
 				) : null}
 				{button(
-					"Find assemblies",
+					t("assemblies.discovery.find"),
 					search,
 					searching || (kind === "in_person" && !hasAssemblyLocation(profile)),
 				)}
-				{searching ? <p role="status">Loading assemblies…</p> : null}
+				{searching ? (
+					<p role="status">{t("assemblies.discovery.loading")}</p>
+				) : null}
 				{searched && !discovered.length ? (
-					<p role="status">No assemblies found for this search.</p>
+					<p role="status">{t("assemblies.discovery.empty")}</p>
 				) : null}
 				{kind === "in_person" && !hasAssemblyLocation(profile) ? (
-					<p>Select your city to search nearby assemblies.</p>
+					<p>{t("assemblies.discovery.cityRequired")}</p>
 				) : null}
 				{profile.experience === "starting" ? (
-					<p>
-						You can explore assemblies. Joining requires the Experienced path.
-					</p>
+					<p>{t("assemblies.discovery.startingNotice")}</p>
 				) : null}
 				<DiscoveryResults
 					account={account}
 					assemblies={discovered}
 					people={people}
 					button={button}
+					language={language}
 					onManage={manage}
 					onJoin={join}
 					onLeave={leave}
@@ -305,6 +313,7 @@ export function AssembliesWorkspace({
 						meeting={meeting}
 						setMeeting={setMeeting}
 						button={button}
+						language={language}
 						onSave={async (name, meeting_url) => {
 							const updated = await productApi.request<Assembly>(
 								`/assemblies/${managed.id}`,
@@ -327,9 +336,9 @@ export function AssembliesWorkspace({
 				) : null}
 				{canCreateAssembly(account) ? (
 					<details>
-						<summary>Create an assembly</summary>
+						<summary>{t("assemblies.creation.title")}</summary>
 						<label>
-							Name
+							{t("assemblies.creation.name")}
 							<input
 								value={creationName}
 								onChange={(e) => setCreationName(e.target.value)}
@@ -337,7 +346,7 @@ export function AssembliesWorkspace({
 							/>
 						</label>
 						<label>
-							Meeting link
+							{t("assemblies.card.meetingLink")}
 							<input
 								value={creationMeeting}
 								onChange={(e) => setCreationMeeting(e.target.value)}
@@ -345,7 +354,7 @@ export function AssembliesWorkspace({
 							/>
 						</label>
 						{button(
-							createAssemblyLabel(kind),
+							t(createAssemblyLabel(kind)),
 							async () => {
 								await productApi.request("/assemblies", {
 									method: "POST",
@@ -366,20 +375,17 @@ export function AssembliesWorkspace({
 				) : null}
 				{profile.experience === "leader" && !account.leader_verified ? (
 					<details>
-						<summary>Leader verification</summary>
-						<p>
-							Two verified leaders must independently endorse you. A decline
-							requires support.
-						</p>
+						<summary>{t("assemblies.endorsements.title")}</summary>
+						<p>{t("assemblies.endorsements.intro")}</p>
 						<label>
-							Find a verified leader
+							{t("assemblies.endorsements.findLabel")}
 							<input
 								value={endorser}
 								onChange={(e) => setEndorser(e.target.value)}
 								className="block p-3 rounded-xl bg-[var(--neomorph-bg)]"
 							/>
 						</label>
-						{button("Find leader", async () =>
+						{button(t("assemblies.endorsements.find"), async () =>
 							setLeaders(await assembliesApi.leaders(endorser)),
 						)}
 						{leaders.map((leader) => (
@@ -398,7 +404,7 @@ export function AssembliesWorkspace({
 					</details>
 				) : null}
 				{canSeeEndorsements(account)
-					? button("Endorsement requests", async () =>
+					? button(t("assemblies.endorsements.requests"), async () =>
 							setEndorsements(
 								(
 									await productApi.request<{ endorsements: Endorsement[] }>(
@@ -411,15 +417,18 @@ export function AssembliesWorkspace({
 				{endorsements.map((item) => (
 					<div key={item.id}>
 						<p>
-							{item.applicant_name} · {item.leader_name} · {item.state}
+							{item.applicant_name} · {item.leader_name} ·{" "}
+							{t(endorsementStateLabel(item.state))}
 						</p>
 						{item.can_decide
 							? ["accepted", "declined"].map((state) => (
 									<span key={state}>
 										{button(
-											state === "accepted"
-												? "Accept endorsement"
-												: "Decline endorsement",
+											t(
+												state === "accepted"
+													? "assemblies.endorsements.accept"
+													: "assemblies.endorsements.decline",
+											),
 											async () => {
 												await productApi.request(`/endorsements/${item.id}`, {
 													method: "PATCH",
@@ -451,7 +460,7 @@ export function AssembliesWorkspace({
 							void run(() => save({ discoverable: e.target.checked }))
 						}
 					/>{" "}
-					Visible nearby: name and city
+					{t("assemblies.workspace.visibleNearby")}
 				</label>
 				<label className="block">
 					<input
@@ -462,7 +471,7 @@ export function AssembliesWorkspace({
 							void run(() => save({ contact_visible: e.target.checked }))
 						}
 					/>{" "}
-					Share my Telegram contact
+					{t("assemblies.workspace.shareContact")}
 				</label>
 				<label className="block">
 					<input
@@ -495,9 +504,9 @@ export function AssembliesWorkspace({
 							});
 						}}
 					/>{" "}
-					Telegram notifications
+					{t("assemblies.workspace.telegramNotifications")}
 				</label>
-				{button("Notifications", async () =>
+				{button(t("assemblies.workspace.notifications"), async () =>
 					setNotifications(
 						(
 							await productApi.request<{ notifications: typeof notifications }>(
@@ -507,13 +516,17 @@ export function AssembliesWorkspace({
 					),
 				)}
 				{notifications.map((n) => (
-					<p key={n.id}>{notificationText(n.kind)}</p>
+					<p key={n.id}>{t(notificationText(n.kind))}</p>
 				))}
 			</>
 		);
 	return (
-		<div className="space-y-5" aria-busy={busy || searching}>
-			{error ? <p role="alert">{error}</p> : null}
+		<div
+			className="space-y-5"
+			dir={isRTL ? "rtl" : "ltr"}
+			aria-busy={busy || searching}
+		>
+			{error ? <p role="alert">{t(error)}</p> : null}
 			{body}
 		</div>
 	);

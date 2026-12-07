@@ -8,12 +8,14 @@ import type {
 	Assembly,
 	AssemblyPerson,
 } from "@davar/shared/productContracts";
+import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import type { AssemblyButton } from "./types";
 export function DiscoveryResults({
 	account,
 	assemblies,
 	people,
 	button,
+	language,
 	onJoin,
 	onLeave,
 	onManage,
@@ -22,10 +24,12 @@ export function DiscoveryResults({
 	assemblies: Assembly[];
 	people: AssemblyPerson[];
 	button: AssemblyButton;
+	language: AppLanguage;
 	onJoin: (assembly: Assembly) => Promise<void>;
 	onLeave: (assembly: Assembly) => Promise<void>;
 	onManage: (assembly: Assembly) => Promise<void>;
 }) {
+	const { t } = useTranslation(language);
 	return (
 		<>
 			{assemblies.map((assembly) => (
@@ -38,10 +42,10 @@ export function DiscoveryResults({
 						<div className="flex-1">
 							<h2 className="text-[22px]">{assembly.name}</h2>
 							<p className="text-sm">
-								{assembly.city || "Online"} ·{" "}
-								{assemblyMembershipLabel(assembly.member_state)}
+								{assembly.city || t("assemblies.kind.online")} ·{" "}
+								{t(assemblyMembershipLabel(assembly.member_state))}
 								{assembly.distance_km !== null
-									? ` · ${assembly.distance_km} km`
+									? ` · ${t("assemblies.discovery.distance", { distance: assembly.distance_km })}`
 									: ""}
 							</p>
 						</div>
@@ -49,21 +53,23 @@ export function DiscoveryResults({
 					</div>
 					{assembly.meeting_url ? (
 						<a href={assembly.meeting_url} target="_blank" rel="noreferrer">
-							Meeting link
+							{t("assemblies.card.meetingLink")}
 						</a>
 					) : null}
 					{canRequestAssembly(account, assembly)
-						? button("Request to join", () => onJoin(assembly))
+						? button(t("assemblies.card.join"), () => onJoin(assembly))
 						: !assembly.can_manage && assembly.member_state !== "not_member"
 							? button(
-									assembly.member_state === "requested"
-										? "Cancel request"
-										: "Leave assembly",
+									t(
+										assembly.member_state === "requested"
+											? "assemblies.card.cancelRequest"
+											: "assemblies.card.leave",
+									),
 									() => onLeave(assembly),
 								)
 							: null}
 					{assembly.can_manage
-						? button("Manage", () => onManage(assembly))
+						? button(t("assemblies.mine.manage"), () => onManage(assembly))
 						: null}
 				</section>
 			))}
@@ -72,7 +78,9 @@ export function DiscoveryResults({
 					<p>
 						{person.name} · {person.area}
 					</p>
-					{person.contact_url ? <a href={person.contact_url}>Contact</a> : null}
+					{person.contact_url ? (
+						<a href={person.contact_url}>{t("assemblies.discovery.contact")}</a>
+					) : null}
 				</div>
 			))}
 		</>

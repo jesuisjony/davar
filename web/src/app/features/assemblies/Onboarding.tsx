@@ -2,9 +2,10 @@ import { useState, type ReactNode } from "react";
 import type { Account } from "@davar/shared/productContracts";
 import {
 	qahalQuestionIds,
+	qahalQuestionKey,
 	type qahalOnboardingStep,
-	QAHAL_QUESTIONS,
 } from "@davar/shared/qahalQuestions";
+import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import type { AssemblyButton } from "./types";
 export function AssemblyOnboarding({
 	step,
@@ -14,15 +15,18 @@ export function AssemblyOnboarding({
 	save,
 	city,
 	button,
+	language,
 }: {
 	step: NonNullable<ReturnType<typeof qahalOnboardingStep>>;
 	account: Account;
 	busy: boolean;
 	city: ReactNode;
 	button: AssemblyButton;
+	language: AppLanguage;
 	run: (action: () => Promise<void>) => Promise<void>;
 	save: (body: unknown) => Promise<void>;
 }) {
+	const { t } = useTranslation(language);
 	const profile = account.profile;
 	const [name, setName] = useState(
 		account.display_name === "Reader" ? "" : account.display_name,
@@ -33,16 +37,13 @@ export function AssemblyOnboarding({
 	if (step === "experience")
 		body = (
 			<>
-				<h2 className="text-[34px] text-center font-semibold">Your path</h2>
+				<h2 className="text-[34px] text-center font-semibold">
+					{t("assemblies.onboarding.pathTitle")}
+				</h2>
 				{(["starting", "experienced", "leader"] as const).map((experience) => (
 					<div key={experience}>
-						{button(
-							experience === "starting"
-								? "Starting"
-								: experience === "leader"
-									? "Leader"
-									: "Experienced",
-							() => save({ profile: { experience } }),
+						{button(t(`assemblies.onboarding.experience.${experience}`), () =>
+							save({ profile: { experience } }),
 						)}
 					</div>
 				))}
@@ -52,15 +53,18 @@ export function AssemblyOnboarding({
 		body = (
 			<>
 				<h2 className="text-[28px] font-semibold text-center">
-					{QAHAL_QUESTIONS[Number(next) - 1]}
+					{t(qahalQuestionKey(next))}
 				</h2>
 				<p>
-					Question {keys.indexOf(next) + 1} of {keys.length} · Progress saved
+					{t("assemblies.onboarding.progress", {
+						current: keys.indexOf(next) + 1,
+						total: keys.length,
+					})}
 				</p>
-				{button("Yes", () =>
+				{button(t("assemblies.onboarding.yes"), () =>
 					save({ profile: { answers: { ...profile.answers, [next]: true } } }),
 				)}
-				{button("No", () =>
+				{button(t("assemblies.onboarding.no"), () =>
 					save({ profile: { answers: { ...profile.answers, [next]: false } } }),
 				)}
 			</>
@@ -68,9 +72,11 @@ export function AssemblyOnboarding({
 	else if (step === "name")
 		body = (
 			<>
-				<h2 className="text-[34px] text-center font-semibold">Your name</h2>
+				<h2 className="text-[34px] text-center font-semibold">
+					{t("assemblies.onboarding.nameTitle")}
+				</h2>
 				<label>
-					Your name
+					{t("assemblies.onboarding.nameTitle")}
 					<input
 						value={name}
 						onChange={(e) => setName(e.target.value)}
@@ -78,12 +84,12 @@ export function AssemblyOnboarding({
 					/>
 				</label>
 				{button(
-					"Male",
+					t("assemblies.gender.male"),
 					() => save({ display_name: name, profile: { gender: "male" } }),
 					!name.trim(),
 				)}
 				{button(
-					"Female",
+					t("assemblies.gender.female"),
 					() => save({ display_name: name, profile: { gender: "female" } }),
 					!name.trim() || profile.experience === "leader",
 				)}
@@ -92,7 +98,7 @@ export function AssemblyOnboarding({
 	else if (step === "city")
 		body = (
 			<>
-				<p>Choose your city. Discovery uses an approximate area.</p>
+				<p>{t("assemblies.onboarding.cityIntro")}</p>
 				{city}
 			</>
 		);
@@ -100,7 +106,7 @@ export function AssemblyOnboarding({
 		body = (
 			<>
 				<h2 className="text-[34px] text-center font-semibold">
-					Hidden by default
+					{t("assemblies.onboarding.visibilityTitle")}
 				</h2>
 				<label>
 					<input
@@ -111,9 +117,9 @@ export function AssemblyOnboarding({
 							void run(() => save({ discoverable: e.target.checked }))
 						}
 					/>{" "}
-					Share my name and city with nearby believers
+					{t("assemblies.onboarding.shareMyNameCity")}
 				</label>
-				{button("Continue", () =>
+				{button(t("assemblies.continue"), () =>
 					save({ profile: { visibility_reviewed: true } }),
 				)}
 			</>

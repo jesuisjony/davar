@@ -72,7 +72,7 @@ export function ProductScreen({
 			className="max-w-4xl mx-auto px-6 pb-24 space-y-5 text-[var(--text-primary)]"
 		>
 			<h1 className="text-3xl font-semibold">
-				{screen === "commentary" ? "Commentary" : "Assemblies"}
+				{t(screen === "commentary" ? "tabs.commentary" : "tabs.assemblies")}
 			</h1>
 			{screen === "commentary" && context ? (
 				<p className="text-sm text-[var(--accent-deep)]">

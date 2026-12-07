@@ -6,12 +6,14 @@ import { productApi, useSession } from "../account/session";
 import { Action, Copy, Field, useProductStyle } from "../product/ui";
 import {
 	qahalQuestionIds,
-	QAHAL_QUESTIONS,
+	qahalQuestionKey,
 } from "@davar/shared/qahalQuestions";
+import { useTranslation } from "@/src/i18n/useTranslation";
 export function Onboarding() {
 	const account = useSession((s) => s.account)!;
 	const refresh = useSession((s) => s.refresh);
 	const { colors, rtl } = useProductStyle();
+	const { t } = useTranslation();
 	const [name, setName] = useState(
 		account.display_name === "Reader" ? "" : account.display_name,
 	);
@@ -35,7 +37,7 @@ export function Onboarding() {
 	const title = !profile.experience
 		? "Your path"
 		: next
-			? QAHAL_QUESTIONS[Number(next) - 1]
+			? t(qahalQuestionKey(next))
 			: !profile.gender
 				? "Your name"
 				: !profile.city

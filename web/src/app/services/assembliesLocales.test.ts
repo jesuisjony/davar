@@ -1,4 +1,19 @@
 import { expect, test } from "bun:test";
+import {
+	assembliesErrorMessage,
+	assemblyMembershipLabel,
+	createAssemblyLabel,
+	ERROR_KEYS,
+	endorsementStateLabel,
+	genderLabel,
+	NOTIFICATION_KEYS,
+	notificationText,
+} from "@davar/shared/assembliesPresentation";
+import { ProductApiError } from "@davar/shared/productClient";
+import {
+	qahalQuestionIds,
+	qahalQuestionKey,
+} from "@davar/shared/qahalQuestions";
 import en from "../../../../locales/en.json" with { type: "json" };
 import es from "../../../../locales/es.json" with { type: "json" };
 import he from "../../../../locales/he.json" with { type: "json" };
@@ -37,4 +52,24 @@ test("every assemblies string has text and keeps the English placeholders", () =
 			),
 		).toEqual([]);
 	}
+});
+
+test("every key the shared assemblies helpers return has English text", () => {
+	const returned = [
+		...[...Object.keys(ERROR_KEYS), "future_code"].map((code) =>
+			assembliesErrorMessage(new ProductApiError(code, 400)),
+		),
+		assembliesErrorMessage(new TypeError("offline")),
+		...[...Object.keys(NOTIFICATION_KEYS), "future_kind"].map(notificationText),
+		...(["not_member", "requested", "member"] as const).map(
+			assemblyMembershipLabel,
+		),
+		...(["in_person", "online"] as const).map(createAssemblyLabel),
+		...["requested", "accepted", "declined", "future"].map(
+			endorsementStateLabel,
+		),
+		...["male", "female"].map(genderLabel),
+		...qahalQuestionIds("experienced").map(qahalQuestionKey),
+	];
+	expect(returned.filter((key) => !key || !assemblies.en.has(key))).toEqual([]);
 });

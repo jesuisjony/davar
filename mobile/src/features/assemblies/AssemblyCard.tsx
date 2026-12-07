@@ -5,6 +5,7 @@ import {
 } from "@davar/shared/assembliesPresentation";
 import type { Account, Assembly } from "@davar/shared/productContracts";
 import { Action, Card, Copy } from "../product/ui";
+import { useTranslation } from "@/src/i18n/useTranslation";
 
 export function AssemblyCard({
   account,
@@ -21,13 +22,14 @@ export function AssemblyCard({
   onMembership: (action: "join" | "leave") => void;
   children?: ReactNode;
 }) {
+  const { t } = useTranslation();
   const meetingUrl = assembly.meeting_url;
   return (
     <Card>
       <Copy>{assembly.name}</Copy>
       <Copy>
         {assembly.city || "Online"} ·{" "}
-        {assemblyMembershipLabel(assembly.member_state)}
+        {t(assemblyMembershipLabel(assembly.member_state))}
       </Copy>
       {meetingUrl ? (
         <Action

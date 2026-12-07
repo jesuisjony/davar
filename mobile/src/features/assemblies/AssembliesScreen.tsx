@@ -189,7 +189,7 @@ function AssembliesContent() {
 						writingDirection: rtl ? "rtl" : "ltr",
 					}}
 				>
-					{error}
+					{t(error)}
 				</Text>
 			) : null}
 			{busy || searching ? <Busy /> : null}
@@ -270,7 +270,7 @@ function AssembliesContent() {
 							) : null}
 							{pinned.status === "error" ? (
 								<>
-									<Copy>{pinned.message}</Copy>
+									<Copy>{t(pinned.message)}</Copy>
 									<Action
 										label={t("common.retry")}
 										disabled={busy}
@@ -436,7 +436,7 @@ function AssembliesContent() {
 										{account.profile.city || "Select your city in onboarding."}
 									</Copy>
 									<Action
-										label={createAssemblyLabel(kind)}
+										label={t(createAssemblyLabel(kind))}
 										disabled={busy || !creationName.trim()}
 										onPress={() =>
 											void run(async () => {
@@ -625,7 +625,7 @@ function AssembliesContent() {
 						}
 					/>
 					{notifications.map((n) => (
-						<Copy key={n.id}>{notificationText(n.kind)}</Copy>
+						<Copy key={n.id}>{t(notificationText(n.kind))}</Copy>
 					))}
 				</>
 			)}
