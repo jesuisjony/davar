@@ -14,7 +14,10 @@ import type {
 import {
 	assembliesErrorMessage,
 	canCreateAssembly,
+	canSeeEndorsements,
+	createAssemblyLabel,
 	hasAssemblyLocation,
+	notificationText,
 	type PinnedAssemblies,
 	unpinnedAssemblies,
 } from "@davar/shared/assembliesPresentation";
@@ -60,6 +63,7 @@ export function AssembliesWorkspace({
 	const [members, setMembers] = useState<MembershipRequest[]>([]);
 	const [assemblyName, setAssemblyName] = useState("");
 	const [meeting, setMeeting] = useState("");
+	const [endorser, setEndorser] = useState("");
 	const [leaders, setLeaders] = useState<AssemblyLeader[]>([]);
 	const [endorsements, setEndorsements] = useState<Endorsement[]>([]);
 	const [notifications, setNotifications] = useState<AccountNotification[]>([]);
@@ -341,7 +345,7 @@ export function AssembliesWorkspace({
 							/>
 						</label>
 						{button(
-							"Create",
+							createAssemblyLabel(kind),
 							async () => {
 								await productApi.request("/assemblies", {
 									method: "POST",
@@ -367,14 +371,16 @@ export function AssembliesWorkspace({
 							Two verified leaders must independently endorse you. A decline
 							requires support.
 						</p>
-						{button("Find verified leaders", async () =>
-							setLeaders(
-								(
-									await productApi.request<{ leaders: typeof leaders }>(
-										"/assemblies/leaders",
-									)
-								).leaders,
-							),
+						<label>
+							Find a verified leader
+							<input
+								value={endorser}
+								onChange={(e) => setEndorser(e.target.value)}
+								className="block p-3 rounded-xl bg-[var(--neomorph-bg)]"
+							/>
+						</label>
+						{button("Find leader", async () =>
+							setLeaders(await assembliesApi.leaders(endorser)),
 						)}
 						{leaders.map((leader) => (
 							<div key={leader.id}>
@@ -391,15 +397,17 @@ export function AssembliesWorkspace({
 						))}
 					</details>
 				) : null}
-				{button("Endorsement requests", async () =>
-					setEndorsements(
-						(
-							await productApi.request<{ endorsements: Endorsement[] }>(
-								"/endorsements",
-							)
-						).endorsements,
-					),
-				)}
+				{canSeeEndorsements(account)
+					? button("Endorsement requests", async () =>
+							setEndorsements(
+								(
+									await productApi.request<{ endorsements: Endorsement[] }>(
+										"/endorsements",
+									)
+								).endorsements,
+							),
+						)
+					: null}
 				{endorsements.map((item) => (
 					<div key={item.id}>
 						<p>
@@ -456,6 +464,39 @@ export function AssembliesWorkspace({
 					/>{" "}
 					Share my Telegram contact
 				</label>
+				<label className="block">
+					<input
+						type="checkbox"
+						disabled={busy}
+						checked={account.settings.telegram_notifications === true}
+						onChange={(e) => {
+							const enabled = e.target.checked;
+							void run(async () => {
+								if (!enabled) {
+									onAccount(
+										await productApi.request<Account>(
+											"/account/notification_preferences",
+											{ method: "PATCH", body: { enabled: false } },
+										),
+									);
+									return;
+								}
+								const result = await productApi.request<{
+									authorization_url: string;
+								}>("/auth/telegram/start", {
+									method: "POST",
+									body: {
+										return_uri: window.location.origin + window.location.pathname,
+										link: true,
+										notification_consent: true,
+									},
+								});
+								window.location.assign(result.authorization_url);
+							});
+						}}
+					/>{" "}
+					Telegram notifications
+				</label>
 				{button("Notifications", async () =>
 					setNotifications(
 						(
@@ -466,7 +507,7 @@ export function AssembliesWorkspace({
 					),
 				)}
 				{notifications.map((n) => (
-					<p key={n.id}>{n.kind.replaceAll("_", " ")}</p>
+					<p key={n.id}>{notificationText(n.kind)}</p>
 				))}
 			</>
 		);

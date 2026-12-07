@@ -8,6 +8,7 @@ import type {
 	Account,
 	Assembly,
 	AssemblyDiscovery,
+	AssemblyLeader,
 	MembershipRequest,
 } from "./productContracts";
 
@@ -49,6 +50,12 @@ export function createAssembliesClient(api: Pick<ProductClient, "request">) {
 			}
 			if (request === latestPinned) publish(state);
 		},
+		leaders: async (name: string) =>
+			(
+				await api.request<{ leaders: AssemblyLeader[] }>(
+					`/assemblies/leaders?q=${encodeURIComponent(name.trim())}`,
+				)
+			).leaders,
 		members: async (id: string) =>
 			(
 				await api.request<{ memberships: MembershipRequest[] }>(

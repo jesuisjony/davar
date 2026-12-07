@@ -17,6 +17,27 @@ export function canCreateAssembly(account: Account) {
     account.profile.gender === "male" && !account.active_assembly_id;
 }
 
+export function canSeeEndorsements(account: Account) {
+  return account.leader_verified || account.profile.experience === "leader";
+}
+
+export function createAssemblyLabel(kind: Assembly["kind"]) {
+  return kind === "online" ? "Create online assembly" : "Create local assembly";
+}
+
+const notificationTexts: Record<string, string> = {
+  join_requested: "A membership request was sent.",
+  join_accepted: "A membership request was accepted.",
+  join_declined: "A membership request was declined.",
+  endorsement_requested: "A leader endorsement was requested.",
+  endorsement_accepted: "A leader endorsement was accepted.",
+  endorsement_declined: "A leader endorsement was declined.",
+};
+
+export function notificationText(kind: string) {
+  return notificationTexts[kind] ?? "Your assemblies have an update.";
+}
+
 export type PinnedAssemblies =
   | { status: "loading" }
   | { status: "error"; message: string }

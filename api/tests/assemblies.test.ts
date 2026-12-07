@@ -546,6 +546,24 @@ describe("assembly lifecycle", () => {
 		});
 		expect(tooLong.status).toBe(422);
 	});
+
+	test("leader search finds a name beyond the first 100 verified leaders", async () => {
+		const { app } = makeTestContext();
+		for (let index = 1; index <= 150; index++) {
+			await createUser({
+				displayName: `Leader ${String(index).padStart(3, "0")}`,
+				profile: LEADER_PROFILE,
+				leaderVerified: true,
+			});
+		}
+		const { headers } = await reader();
+		const found = await app.request("/api/v1/assemblies/leaders?q=leader%20150", { headers });
+		expect(found.status).toBe(200);
+		const { leaders } = (await found.json()) as { leaders: Array<{ name: string }> };
+		expect(leaders.map((item) => item.name)).toEqual(["Leader 150"]);
+		const all = await app.request("/api/v1/assemblies/leaders", { headers });
+		expect(((await all.json()) as { leaders: unknown[] }).leaders).toHaveLength(100);
+	});
 });
 
 describe("endorsements", () => {
