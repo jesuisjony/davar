@@ -3,6 +3,7 @@ import { testDb } from "./helper.js";
 import {
 	authHeaders,
 	createUser,
+	json,
 	makeTestContext,
 	READER_PROFILE,
 	truncateAll,
@@ -36,11 +37,76 @@ async function leader(): Promise<{ id: string; headers: Record<string, string> }
 	return { id, headers: await authHeaders(id) };
 }
 
+type Actor = { id: string; headers: Record<string, string> };
+type App = ReturnType<typeof makeTestContext>["app"];
+type Body = Record<string, any>;
+
+async function call(
+	app: App,
+	path: string,
+	actor: Actor | null,
+	method = "GET",
+	payload?: unknown,
+): Promise<{ status: number; body: Body; cache: string | null }> {
+	const response = await app.request(`/api/v1${path}`, {
+		method,
+		headers: actor?.headers,
+		body: payload === undefined ? undefined : JSON.stringify(payload),
+	});
+	const cache = response.headers.get("Cache-Control");
+	return { ...(await json<Body>(response)), cache };
+}
+
+async function createAssembly(app: App, lead: Actor, payload: Body): Promise<string> {
+	const created = await call(app, "/assemblies", lead, "POST", payload);
+	expect(created.status).toBe(201);
+	return created.body.id;
+}
+
+async function decide(app: App, lead: Actor, assemblyId: string, membershipId: string, decision: string) {
+	return call(app, `/assemblies/${assemblyId}/memberships/${membershipId}/decision`, lead, "POST", {
+		decision,
+	});
+}
+
+async function join(app: App, actor: Actor, assemblyId: string) {
+	return call(app, `/assemblies/${assemblyId}/join`, actor, "POST");
+}
+
+async function notificationKinds(app: App, actor: Actor): Promise<string[]> {
+	const { body } = await call(app, "/account/notifications", actor);
+	return body.notifications.map((item: { kind: string }) => item.kind);
+}
+
+async function memberStates(app: App, lead: Actor, assemblyId: string): Promise<Record<string, string>> {
+	const { body } = await call(app, `/assemblies/${assemblyId}/members`, lead);
+	return Object.fromEntries(
+		body.memberships.map((item: { state: string; user: { id: string } }) => [item.user.id, item.state]),
+	);
+}
+
+async function rivalAssemblies(app: App) {
+	const lead = await leader();
+	const rival = await leader();
+	return {
+		lead,
+		rival,
+		assembly: await createAssembly(app, lead, { name: "Qahal", kind: "online" }),
+		other: await createAssembly(app, rival, { name: "Rival", kind: "online" }),
+		visitor: await reader(),
+	};
+}
+
+const MEETING = "https://example.test/meeting";
+
 beforeEach(truncateAll);
 
 describe("assemblies access", () => {
 	test("guests and incomplete onboarding are gated", async () => {
 		const { app } = makeTestContext();
+		const anonymous = await app.request("/api/v1/assemblies?kind=online");
+		expect(anonymous.status).toBe(401);
+		expect(await anonymous.json()).toEqual({ error: { code: "authentication_required" } });
 		const guest = await createUser({ profile: {}, admittedAt: null });
 		const gated = await app.request("/api/v1/assemblies?kind=online", {
 			headers: await authHeaders(guest),
@@ -228,7 +294,13 @@ describe("assembly lifecycle", () => {
 		const created = await app.request("/api/v1/assemblies", {
 			method: "POST",
 			headers: lead.headers,
-			body: JSON.stringify({ name: "Buenos Aires", kind: "in_person" }),
+			body: JSON.stringify({
+				name: "Buenos Aires",
+				kind: "in_person",
+				city: "Forged",
+				latitude: 0,
+				longitude: 0,
+			}),
 		});
 		expect(created.status).toBe(201);
 		const body = (await created.json()) as {
@@ -241,6 +313,8 @@ describe("assembly lifecycle", () => {
 		expect(body.member_state).toBe("member");
 		expect(body.can_manage).toBe(true);
 		expect(body.meeting_url).toBe(null);
+		const located = await call(app, "/assemblies?kind=in_person&latitude=-34.6&longitude=-58.4&radius_km=10", lead);
+		expect(located.body.assemblies[0]?.distance_km).toBe(0);
 
 		const second = await app.request("/api/v1/assemblies", {
 			method: "POST",
@@ -508,5 +582,378 @@ describe("endorsements", () => {
 			body: JSON.stringify({ state: "accepted" }),
 		});
 		expect(stranger.status).toBe(404);
+	});
+});
+
+describe("assembly discovery scenarios", () => {
+	test("local discovery respects radius, online separation and private meeting details", async () => {
+		const { app } = makeTestContext();
+		const local = await createAssembly(app, await leader(), {
+			name: "Local",
+			kind: "in_person",
+			meeting_url: MEETING,
+		});
+		const online = await createAssembly(app, await leader(), { name: "Online", kind: "online" });
+		const visitor = await reader();
+
+		const nearby = await call(
+			app,
+			"/assemblies?kind=in_person&latitude=-34.6&longitude=-58.4&radius_km=10",
+			visitor,
+		);
+		expect(nearby.status).toBe(200);
+		expect(nearby.cache).toBe("no-store");
+		expect(nearby.body.assemblies.map((item: { id: string }) => item.id)).toEqual([local]);
+		expect(nearby.body.assemblies[0].meeting_url).toBe(null);
+		expect(nearby.body.assemblies[0].distance_km).toBe(0);
+
+		const far = await call(app, "/assemblies?kind=in_person&latitude=31.8&longitude=35.25&radius_km=100", visitor);
+		expect(far.body.assemblies).toEqual([]);
+
+		const remote = await call(app, "/assemblies?kind=online", visitor);
+		expect(remote.body.assemblies.map((item: { id: string }) => item.id)).toEqual([online]);
+	});
+
+	test("local discovery accepts zero coordinates and rejects malformed areas", async () => {
+		const { app } = makeTestContext();
+		const visitor = await reader();
+		const zero = await call(app, "/assemblies?kind=in_person&latitude=0&longitude=0&radius_km=25", visitor);
+		expect(zero.status).toBe(200);
+		for (const area of [
+			"latitude=91&longitude=0",
+			"latitude=0&longitude=181",
+			"latitude=NaN&longitude=0",
+			"latitude=0&longitude=0&radius_km=1",
+			"latitude=&longitude=",
+		]) {
+			const rejected = await call(app, `/assemblies?kind=in_person&${area}`, visitor);
+			expect(rejected.status).toBe(422);
+			expect(rejected.body).toEqual({ error: { code: "invalid_area" } });
+		}
+		const unknown = await call(app, "/assemblies?kind=unknown", visitor);
+		expect(unknown.status).toBe(422);
+		expect(unknown.body).toEqual({ error: { code: "invalid_kind" } });
+	});
+
+	test("nearby people honor discovery, agreement and contact consent", async () => {
+		const { app } = makeTestContext();
+		const near = { ...READER_PROFILE, latitude: 31.8, longitude: 35.25 };
+		const person = async (name: string, options: Parameters<typeof createUser>[0]) => {
+			const id = await createUser({ displayName: name, discoverable: true, ...options });
+			await identify(id, `${name}-${id}`);
+			return id;
+		};
+		const visible = await person("Visible", { profile: near });
+		const contact = await person("Contact", { profile: near, contactVisible: true });
+		await resolveAccount(testDb().db, {
+			provider: "telegram",
+			subject: "990000000001",
+			linkingUserId: contact,
+			primaryKey: "test-primary-key-for-davar-server-only-0001",
+			deterministicKey: "test-deterministic-key-davar-only-0001",
+		});
+		await person("Disagreed", { profile: { ...near, answers: { ...near.answers, "2": false } } });
+		await person("Hidden", { profile: near, discoverable: false });
+		await person("Far", { profile: READER_PROFILE });
+
+		const { body } = await call(
+			app,
+			"/assemblies?kind=in_person&latitude=31.8&longitude=35.25&radius_km=10",
+			await reader(),
+		);
+		const people = body.people as Array<Record<string, unknown>>;
+		expect(people.map((item) => item.name).sort()).toEqual(["Contact", "Visible"]);
+		expect(people.find((item) => item.id === visible)?.contact_url).toBe(null);
+		expect(people.find((item) => item.id === contact)?.contact_url).toBe("tg://user?id=990000000001");
+		for (const item of people) {
+			expect(Object.keys(item).sort()).toEqual(["area", "contact_url", "id", "name"]);
+		}
+	});
+});
+
+describe("membership scenarios", () => {
+	test("join retries are idempotent and cancellation can request again", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Qahal", kind: "online" });
+		const visitor = await reader();
+		const first = await join(app, visitor, assembly);
+		const second = await join(app, visitor, assembly);
+		expect(first.body).toEqual({ id: expect.any(String), state: "requested" });
+		expect(second.body).toEqual(first.body);
+		expect(await notificationKinds(app, lead)).toEqual(["join_requested"]);
+
+		const leave = await call(app, `/assemblies/${assembly}/leave`, visitor, "DELETE");
+		expect(leave.status).toBe(204);
+		expect(await memberStates(app, lead, assembly)).toEqual({ [lead.id]: "member" });
+
+		const again = await join(app, visitor, assembly);
+		expect(again.body).toEqual({ id: first.body.id, state: "requested" });
+		expect(await memberStates(app, lead, assembly)).toEqual({
+			[lead.id]: "member",
+			[visitor.id]: "requested",
+		});
+	});
+
+	test("declined and left members can submit a new request", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Qahal", kind: "online" });
+		const declined = await reader();
+		const left = await reader();
+		const declinedRequest = await join(app, declined, assembly);
+		expect((await decide(app, lead, assembly, declinedRequest.body.id, "declined")).status).toBe(200);
+		const leftRequest = await join(app, left, assembly);
+		expect((await decide(app, lead, assembly, leftRequest.body.id, "accepted")).status).toBe(200);
+		expect((await call(app, `/assemblies/${assembly}/leave`, left, "DELETE")).status).toBe(204);
+
+		for (const actor of [declined, left]) {
+			const again = await join(app, actor, assembly);
+			expect(again.status).toBe(200);
+			expect(again.body.state).toBe("requested");
+		}
+	});
+
+	test("only the leader can decide a pending request and retries do not notify again", async () => {
+		const { app } = makeTestContext();
+		const { lead, rival, assembly, visitor } = await rivalAssemblies(app);
+		const request = await join(app, visitor, assembly);
+
+		const foreign = await decide(app, rival, assembly, request.body.id, "accepted");
+		expect(foreign.status).toBe(404);
+		expect(foreign.body).toEqual({ error: { code: "not_found" } });
+
+		const accepted = await decide(app, lead, assembly, request.body.id, "accepted");
+		expect(accepted.body).toEqual({ id: request.body.id, state: "member" });
+		const retry = await decide(app, lead, assembly, request.body.id, "declined");
+		expect(retry.status).toBe(409);
+		expect(retry.body).toEqual({ error: { code: "request_not_pending" } });
+		expect(await memberStates(app, lead, assembly)).toMatchObject({ [visitor.id]: "member" });
+		const accepts = (await notificationKinds(app, visitor)).filter((kind) => kind === "join_accepted");
+		expect(accepts).toHaveLength(1);
+	});
+
+	test("membership decision cannot target a request from another assembly", async () => {
+		const { app } = makeTestContext();
+		const { lead, rival, assembly, other, visitor } = await rivalAssemblies(app);
+		const request = await join(app, visitor, other);
+
+		const crossed = await decide(app, lead, assembly, request.body.id, "accepted");
+		expect(crossed.status).toBe(404);
+		expect(crossed.body).toEqual({ error: { code: "not_found" } });
+		expect((await memberStates(app, rival, other))[visitor.id]).toBe("requested");
+	});
+
+	test("a declined request keeps the meeting private and leaves the member list", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Qahal", kind: "online", meeting_url: MEETING });
+		const visitor = await reader();
+		const request = await join(app, visitor, assembly);
+		expect((await decide(app, lead, assembly, request.body.id, "declined")).body.state).toBe("declined");
+
+		const shown = await call(app, `/assemblies/${assembly}`, visitor);
+		expect(shown.status).toBe(200);
+		expect(shown.body.member_state).toBe("not_member");
+		expect(shown.body.meeting_url).toBe(null);
+		expect(await memberStates(app, lead, assembly)).toEqual({ [lead.id]: "member" });
+	});
+
+	test("leaving revokes meeting access and the active assembly, and a leader cannot leave", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Qahal", kind: "online", meeting_url: MEETING });
+		const member = await reader();
+		const request = await join(app, member, assembly);
+		await decide(app, lead, assembly, request.body.id, "accepted");
+
+		expect((await call(app, `/assemblies/${assembly}`, member)).body.meeting_url).toBe(MEETING);
+		expect((await call(app, "/account", member)).body.active_assembly_id).toBe(assembly);
+
+		expect((await call(app, `/assemblies/${assembly}/leave`, member, "DELETE")).status).toBe(204);
+		const after = await call(app, `/assemblies/${assembly}`, member);
+		expect(after.body.member_state).toBe("not_member");
+		expect(after.body.meeting_url).toBe(null);
+		expect((await call(app, "/account", member)).body.active_assembly_id).toBe(null);
+
+		const leaderLeave = await call(app, `/assemblies/${assembly}/leave`, lead, "DELETE");
+		expect(leaderLeave.status).toBe(409);
+		expect(leaderLeave.body).toEqual({ error: { code: "leader_cannot_leave" } });
+	});
+
+	test("a member cannot join or be accepted elsewhere", async () => {
+		const { app } = makeTestContext();
+		const { lead, rival, assembly, other, visitor } = await rivalAssemblies(app);
+		const pending = await join(app, visitor, other);
+		const request = await join(app, visitor, assembly);
+		await decide(app, lead, assembly, request.body.id, "accepted");
+
+		const blocked = await join(app, visitor, other);
+		expect(blocked.status).toBe(409);
+		expect(blocked.body).toEqual({ error: { code: "already_member_elsewhere" } });
+		const accepted = await decide(app, rival, other, pending.body.id, "accepted");
+		expect(accepted.status).toBe(409);
+		expect(accepted.body).toEqual({ error: { code: "already_member_elsewhere" } });
+		expect((await memberStates(app, rival, other))[visitor.id]).toBe("requested");
+	});
+
+	test("competing leaders cannot accept the same person into two assemblies", async () => {
+		const { app } = makeTestContext();
+		const leads = [await leader(), await leader()];
+		const visitor = await reader();
+		const targets: Array<{ lead: Actor; assembly: string; membership: string }> = [];
+		for (const lead of leads) {
+			const assembly = await createAssembly(app, lead, { name: "Race", kind: "online" });
+			const request = await join(app, visitor, assembly);
+			targets.push({ lead, assembly, membership: request.body.id as string });
+		}
+
+		const { sql: client } = testDb();
+		const ids = targets.map((target) => target.membership);
+		let decisions: Promise<Awaited<ReturnType<typeof decide>>[]> = Promise.resolve([]);
+		await client.begin(async (gate) => {
+			await gate`SELECT id FROM memberships WHERE id IN ${gate(ids)} FOR UPDATE`;
+			decisions = Promise.all(
+				targets.map(({ lead, assembly, membership }) => decide(app, lead, assembly, membership, "accepted")),
+			);
+			for (let waiting = 0; waiting < 2; ) {
+				await Bun.sleep(5);
+				const rows = await client`
+					SELECT count(*)::int AS waiting FROM pg_stat_activity
+					WHERE datname = current_database() AND wait_event_type = 'Lock'
+				`;
+				waiting = rows[0]?.waiting ?? 0;
+			}
+		});
+		const outcomes = await decisions;
+		expect(outcomes.map((item) => item.status).sort()).toEqual([200, 409]);
+		expect(outcomes.find((item) => item.status === 409)?.body).toEqual({
+			error: { code: "already_member_elsewhere" },
+		});
+		const states = await Promise.all(
+			targets.map(async ({ lead, assembly }) => (await memberStates(app, lead, assembly))[visitor.id]),
+		);
+		expect(states.sort()).toEqual(["member", "requested"]);
+	});
+
+	test("notifications belong to their recipient", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const bystander = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Qahal", kind: "online" });
+		const visitor = await reader();
+		await join(app, visitor, assembly);
+
+		expect(await notificationKinds(app, bystander)).toEqual([]);
+		expect(await notificationKinds(app, lead)).toEqual(["join_requested"]);
+		expect(await notificationKinds(app, visitor)).toEqual(["join_requested"]);
+	});
+});
+
+describe("assembly management scenarios", () => {
+	test("management validates a complete HTTPS meeting URL and cannot change location or kind", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Local", kind: "in_person", meeting_url: MEETING });
+		for (const meeting_url of ["javascript:alert(1)", "http://example.test", "https://", "https:// bad"]) {
+			const rejected = await call(app, `/assemblies/${assembly}`, lead, "PATCH", { meeting_url });
+			expect(rejected.status).toBe(422);
+			expect(rejected.body.error.code).toBe("validation_failed");
+		}
+
+		const edited = await call(app, `/assemblies/${assembly}`, lead, "PATCH", {
+			name: "Edited",
+			kind: "online",
+			city: "Forged",
+			latitude: 0,
+			longitude: 0,
+			meeting_url: "",
+		});
+		expect(edited.status).toBe(200);
+		expect(edited.body).toMatchObject({ name: "Edited", kind: "in_person", city: "Buenos Aires", meeting_url: null });
+		const origin = await call(app, "/assemblies?kind=in_person&latitude=0&longitude=0&radius_km=10", lead);
+		expect(origin.body.assemblies).toEqual([]);
+
+		const rival = await call(app, `/assemblies/${assembly}`, await leader(), "PATCH", { name: "Other leader" });
+		expect(rival.status).toBe(404);
+		expect(rival.body).toEqual({ error: { code: "not_found" } });
+	});
+});
+
+describe("endorsement scenarios", () => {
+	async function applicant(): Promise<Actor> {
+		const id = await createUser({ profile: LEADER_PROFILE });
+		await identify(id, `applicant-${id}`);
+		return { id, headers: await authHeaders(id) };
+	}
+
+	async function requestEndorsement(app: App, actor: Actor, endorser: Actor) {
+		return call(app, "/endorsements", actor, "POST", { leader_id: endorser.id });
+	}
+
+	test("two independent endorsements verify a leader and notify the applicant once each", async () => {
+		const { app } = makeTestContext();
+		const candidate = await applicant();
+		const first = await leader();
+		const second = await leader();
+		const ids = [];
+		for (const endorser of [first, second]) {
+			ids.push((await requestEndorsement(app, candidate, endorser)).body.id as string);
+		}
+		const accept = (endorser: Actor, id: string | undefined) =>
+			call(app, `/endorsements/${id}`, endorser, "PATCH", { state: "accepted" });
+		expect((await accept(first, ids[0])).status).toBe(200);
+		expect((await call(app, "/account", candidate)).body.leader_verified).toBe(false);
+		expect((await accept(second, ids[1])).status).toBe(200);
+		expect((await call(app, "/account", candidate)).body.leader_verified).toBe(true);
+		expect(await notificationKinds(app, candidate)).toEqual(["endorsement_accepted", "endorsement_accepted"]);
+
+		const retry = await accept(second, ids[1]);
+		expect(retry.status).toBe(409);
+		expect(retry.body).toEqual({ error: { code: "request_not_pending" } });
+		expect(await notificationKinds(app, candidate)).toHaveLength(2);
+	});
+
+	test("endorsement declines require support and non-leaders cannot request verification", async () => {
+		const { app } = makeTestContext();
+		const candidate = await applicant();
+		const endorser = await leader();
+		const request = await requestEndorsement(app, candidate, endorser);
+		await call(app, `/endorsements/${request.body.id}`, endorser, "PATCH", { state: "declined" });
+		const support = await requestEndorsement(app, candidate, await leader());
+		expect(support.status).toBe(409);
+		expect(support.body).toEqual({ error: { code: "contact_support" } });
+
+		const plain = await requestEndorsement(app, await reader(), endorser);
+		expect(plain.status).toBe(403);
+		expect(plain.body).toEqual({ error: { code: "onboarding_required" } });
+
+		const unverified = await requestEndorsement(app, await applicant(), await reader());
+		expect(unverified.status).toBe(422);
+		expect(unverified.body).toEqual({ error: { code: "invalid_endorser" } });
+	});
+
+	test("duplicate endorsements, foreign decisions and invalid states do not change verification", async () => {
+		const { app } = makeTestContext();
+		const candidate = await applicant();
+		const endorser = await leader();
+		const created = await requestEndorsement(app, candidate, endorser);
+		expect(created.status).toBe(201);
+		const duplicate = await requestEndorsement(app, candidate, endorser);
+		expect(duplicate.status).toBe(409);
+		expect(duplicate.body).toEqual({ error: { code: "conflict" } });
+
+		const foreign = await call(app, `/endorsements/${created.body.id}`, await leader(), "PATCH", {
+			state: "accepted",
+		});
+		expect(foreign.status).toBe(404);
+		expect(foreign.body).toEqual({ error: { code: "not_found" } });
+		const invalid = await call(app, `/endorsements/${created.body.id}`, endorser, "PATCH", { state: "unknown" });
+		expect(invalid.status).toBe(422);
+		expect(invalid.body).toEqual({ error: { code: "invalid_decision" } });
+
+		const listed = await call(app, "/endorsements", endorser);
+		expect(listed.body.endorsements.map((item: { state: string }) => item.state)).toEqual(["requested"]);
+		expect((await call(app, "/account", candidate)).body.leader_verified).toBe(false);
 	});
 });
