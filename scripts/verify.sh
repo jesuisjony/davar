@@ -28,9 +28,9 @@ trap '"$pg_bin/pg_ctl" -D "$pg_data" -m fast -w stop >/dev/null; rm -rf "$pg_dat
   PYTHONPATH=lib/bore python -m pytest tests/bore -q
 )
 
-(cd web && bun install --frozen-lockfile && bun run build && bun test)
+(cd web && bun install --frozen-lockfile && bun run lint && bun run build && bun test)
 
-(cd mobile && bun install --frozen-lockfile && bun run test)
+(cd mobile && bun install --frozen-lockfile && bun run lint && bun run test)
 
 cd "$root"
 PYTHONPATH=. python -m pytest -q tests/test_hutter_morphology.py tests/test_hutter_attested_morphology.py
@@ -42,3 +42,4 @@ python -m pytest -q tests/test_hutter_transcription.py
 python -m pytest -q tests/test_relationship_candidates.py
 python -m pytest -q tests/test_knowledge_*.py tests/test_commentary_corpus.py
 bun test tests/fixtures/knowledge/legacy-mapping.test.ts
+bash scripts/ci/dup-code.sh
