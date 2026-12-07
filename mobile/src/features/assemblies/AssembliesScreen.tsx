@@ -8,7 +8,10 @@ import { AssemblyCard } from "./AssemblyCard";
 import {
 	assembliesErrorMessage,
 	canCreateAssembly,
+	canSeeEndorsements,
+	createAssemblyLabel,
 	hasAssemblyLocation,
+	notificationText,
 	type PinnedAssemblies,
 	unpinnedAssemblies,
 } from "@davar/shared/assembliesPresentation";
@@ -433,11 +436,7 @@ function AssembliesContent() {
 										{account.profile.city || "Select your city in onboarding."}
 									</Copy>
 									<Action
-										label={
-											kind === "online"
-												? "Create online assembly"
-												: "Create local assembly"
-										}
+										label={createAssemblyLabel(kind)}
 										disabled={busy || !creationName.trim()}
 										onPress={() =>
 											void run(async () => {
@@ -472,15 +471,7 @@ function AssembliesContent() {
 										disabled={busy}
 										onPress={() =>
 											void run(async () => {
-												setLeaders(
-													(
-														await productApi.request<{
-															leaders: typeof leaders;
-														}>(
-															`/assemblies/leaders?q=${encodeURIComponent(endorser)}`,
-														)
-													).leaders,
-												);
+												setLeaders(await assembliesApi.leaders(endorser));
 											})
 										}
 									/>
@@ -548,21 +539,23 @@ function AssembliesContent() {
 							</Copy>
 						) : null}
 					</Card>
-					<Action
-						label="Endorsements"
-						disabled={busy}
-						onPress={() =>
-							void run(async () => {
-								setEndorsements(
-									(
-										await productApi.request<{
-											endorsements: typeof endorsements;
-										}>("/endorsements")
-									).endorsements,
-								);
-							})
-						}
-					/>
+					{canSeeEndorsements(account) ? (
+						<Action
+							label="Endorsements"
+							disabled={busy}
+							onPress={() =>
+								void run(async () => {
+									setEndorsements(
+										(
+											await productApi.request<{
+												endorsements: typeof endorsements;
+											}>("/endorsements")
+										).endorsements,
+									);
+								})
+							}
+						/>
+					) : null}
 					{endorsements.map((item) => (
 						<Card key={item.id}>
 							<Copy>
@@ -632,7 +625,7 @@ function AssembliesContent() {
 						}
 					/>
 					{notifications.map((n) => (
-						<Copy key={n.id}>{n.kind.replaceAll("_", " ")}</Copy>
+						<Copy key={n.id}>{notificationText(n.kind)}</Copy>
 					))}
 				</>
 			)}

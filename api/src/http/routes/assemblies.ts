@@ -157,9 +157,10 @@ assemblyRoutes.get("/assemblies/leaders", async (c) => {
 		.select()
 		.from(users)
 		.where(and(eq(users.leaderVerified, true), ne(users.id, user.id)))
-		.limit(100);
+		.orderBy(users.id);
 	const leaders: Array<{ id: string; name: string | null; city: unknown }> = [];
 	for (const row of rows) {
+		if (leaders.length === 100) break;
 		const name = await dec(row.displayName, decryptionKeys(config));
 		if (query && !(name ?? "").toLowerCase().includes(query)) continue;
 		const profile = await decJson<Profile>(row.profile, decryptionKeys(config), {});

@@ -476,6 +476,144 @@ describe("My assembly pinned above discovery", () => {
 	});
 });
 
+describe("Assemblies leader path and notifications", () => {
+	const applicant: Account = {
+		...reader,
+		profile: { ...reader.profile, experience: "leader", gender: "male" },
+	};
+	const verified: Account = { ...applicant, leader_verified: true };
+	test("the create action names the local or online kind", async () => {
+		const ui = render(workspace(verified));
+		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		expect(
+			ui.getByRole("button", { name: "Create local assembly" }),
+		).toBeTruthy();
+		fireEvent.click(ui.getByRole("button", { name: "Online" }));
+		await waitFor(() =>
+			expect(
+				ui.getByRole("button", { name: "Create online assembly" }),
+			).toBeTruthy(),
+		);
+		expect(ui.queryByRole("button", { name: "Create local assembly" })).toBeNull();
+	});
+	test("endorsement requests appear only on the leader path", async () => {
+		const member = render(workspace(reader));
+		await waitFor(() => expect(member.getByText("Local QA")).toBeTruthy());
+		expect(
+			member.queryByRole("button", { name: "Endorsement requests" }),
+		).toBeNull();
+		cleanup();
+		for (const account of [applicant, verified]) {
+			const ui = render(workspace(account));
+			await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+			expect(
+				ui.getByRole("button", { name: "Endorsement requests" }),
+			).toBeTruthy();
+			cleanup();
+		}
+	});
+	test("an applicant finds a verified leader by name and asks for endorsement", async () => {
+		request.mockImplementation(async (path) => {
+			if (path.startsWith("/assemblies/leaders"))
+				return {
+					leaders: [{ id: "ana", name: "Ana Levi", city: "Haifa" }],
+				} as never;
+			if (path === "/endorsements") return { id: "e1" } as never;
+			return { assemblies: [local], people: [] } as never;
+		});
+		const ui = render(workspace(applicant));
+		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		fireEvent.change(ui.getByLabelText("Find a verified leader"), {
+			target: { value: " Ana Levi " },
+		});
+		fireEvent.click(ui.getByRole("button", { name: "Find leader" }));
+		await waitFor(() =>
+			expect(
+				ui.getByRole("button", { name: "Ana Levi · Haifa" }),
+			).toBeTruthy(),
+		);
+		expect(
+			request.mock.calls.some(
+				([path]) => path === "/assemblies/leaders?q=Ana%20Levi",
+			),
+		).toBe(true);
+		fireEvent.click(ui.getByRole("button", { name: "Ana Levi · Haifa" }));
+		await waitFor(() =>
+			expect(ui.queryByRole("button", { name: "Ana Levi · Haifa" })).toBeNull(),
+		);
+		const endorsement = request.mock.calls.find(
+			([path]) => path === "/endorsements",
+		);
+		expect(endorsement?.[1]?.body).toEqual({ leader_id: "ana" });
+	});
+	test("Telegram notifications turn off in place and turn on through Telegram consent", async () => {
+		const enabled: Account = {
+			...reader,
+			providers: ["telegram"],
+			settings: { telegram_notifications: true },
+		};
+		const disabled: Account = { ...enabled, settings: {} };
+		const assign = spyOn(dom.location, "assign").mockImplementation(() => {});
+		request.mockImplementation(async (path) => {
+			if (path === "/account/notification_preferences") return disabled as never;
+			if (path === "/auth/telegram/start")
+				return { authorization_url: "https://telegram.example/auth" } as never;
+			return { assemblies: [local], people: [] } as never;
+		});
+		const onAccount = spyOn({ update: accountChanged }, "update");
+		const ui = render(workspace(enabled, onAccount));
+		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		const toggle = ui.getByLabelText("Telegram notifications") as HTMLInputElement;
+		expect(toggle.checked).toBe(true);
+		fireEvent.click(toggle);
+		await waitFor(() => expect(onAccount).toHaveBeenCalledWith(disabled));
+		expect(
+			request.mock.calls.find(
+				([path]) => path === "/account/notification_preferences",
+			)?.[1],
+		).toEqual({ method: "PATCH", body: { enabled: false } });
+		ui.rerender(workspace(disabled, onAccount));
+		expect(
+			(ui.getByLabelText("Telegram notifications") as HTMLInputElement).checked,
+		).toBe(false);
+		fireEvent.click(ui.getByLabelText("Telegram notifications"));
+		await waitFor(() =>
+			expect(assign).toHaveBeenCalledWith("https://telegram.example/auth"),
+		);
+		expect(
+			request.mock.calls.find(([path]) => path === "/auth/telegram/start")?.[1]
+				?.body,
+		).toEqual({
+			return_uri: "http://localhost:5300/assemblies",
+			link: true,
+			notification_consent: true,
+		});
+		assign.mockRestore();
+	});
+	test("notifications read as sentences instead of raw kinds", async () => {
+		request.mockImplementation(async (path) => {
+			if (path === "/account/notifications")
+				return {
+					notifications: [
+						{ id: "n1", kind: "join_accepted" },
+						{ id: "n2", kind: "endorsement_requested" },
+						{ id: "n3", kind: "future_kind" },
+					],
+				} as never;
+			return { assemblies: [local], people: [] } as never;
+		});
+		const ui = render(workspace(reader));
+		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		fireEvent.click(ui.getByRole("button", { name: "Notifications" }));
+		await waitFor(() =>
+			expect(ui.getByText("A membership request was accepted.")).toBeTruthy(),
+		);
+		expect(ui.getByText("A leader endorsement was requested.")).toBeTruthy();
+		expect(ui.getByText("Your assemblies have an update.")).toBeTruthy();
+		expect(ui.queryByText(/join accepted|_/)).toBeNull();
+	});
+});
+
 describe("Assemblies invitation UI", () => {
 	const entry = (account: Account | null, onAccount = accountChanged) => (
 		<AssembliesEntry

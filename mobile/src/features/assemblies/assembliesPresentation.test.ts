@@ -1,5 +1,5 @@
 import {describe, expect, test} from "bun:test";
-import {assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, hasAssemblyLocation, type PinnedAssemblies, pinnedAssemblyIds, unpinnedAssemblies} from "@davar/shared/assembliesPresentation";
+import {assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, canSeeEndorsements, createAssemblyLabel, hasAssemblyLocation, notificationText, type PinnedAssemblies, pinnedAssemblyIds, unpinnedAssemblies} from "@davar/shared/assembliesPresentation";
 import {createAssembliesClient} from "@davar/shared/assembliesClient";
 import {isCompleteAccessCode, normalizeAccessCode} from "@davar/shared/assemblyAccessCode";
 import type {Account, Assembly} from "@davar/shared/productContracts";
@@ -7,6 +7,24 @@ import {ProductApiError} from "@davar/shared/productClient";
 const account: Account = {id: "qa", display_name: "QA", admitted: true, onboarding_complete: true, leader_verified: false, providers: ["email"], profile: {experience: "experienced", gender: "female"}, settings: {}, settings_version: 0, consultations_remaining: 1, discoverable: false, contact_visible: false};
 const assembly: Assembly = {id: "local", name: "QA", kind: "in_person", city: "City", can_manage: false, member_state: "not_member", distance_km: null, meeting_url: null};
 describe("shared Assemblies behavior on mobile", () => {
+  test("endorsements belong to the leader path and creation names its kind", () => {
+    expect(canSeeEndorsements(account)).toBe(false);
+    expect(canSeeEndorsements({...account, profile: {experience: "leader"}})).toBe(true);
+    expect(canSeeEndorsements({...account, leader_verified: true})).toBe(true);
+    expect(createAssemblyLabel("in_person")).toBe("Create local assembly");
+    expect(createAssemblyLabel("online")).toBe("Create online assembly");
+  });
+  test("notification kinds read as sentences with a fallback for unknown kinds", () => {
+    expect(notificationText("join_requested")).toBe("A membership request was sent.");
+    expect(notificationText("endorsement_declined")).toBe("A leader endorsement was declined.");
+    expect(notificationText("something_new")).toBe("Your assemblies have an update.");
+  });
+  test("leader search sends the trimmed name as an encoded query", async () => {
+    const paths: string[] = [];
+    const client = createAssembliesClient({request: async <T,>(path: string) => { paths.push(path); return {leaders: [{id: "ana", name: "Ana", city: null}]} as T; }});
+    expect(await client.leaders("  Ana & Co ")).toEqual([{id: "ana", name: "Ana", city: null}]);
+    expect(paths).toEqual(["/assemblies/leaders?q=Ana%20%26%20Co"]);
+  });
   test("invitation normalization preserves leading zeroes and rejects incomplete codes", () => {
     expect(normalizeAccessCode(" 012-3456 ")).toBe("0123456");
     expect(isCompleteAccessCode("0123456")).toBe(true);
