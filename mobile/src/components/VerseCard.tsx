@@ -668,6 +668,7 @@ export const VerseCard = ({
                     <Text style={styles.verseNumber}>[{verse.verse}]</Text>
                   </Pressable>
                   <Pressable
+                    testID="verse-word"
                     onPressIn={onHebrewPressIn}
                     onPress={() => onWordPress?.(word)}
                     onLongPress={
@@ -691,6 +692,7 @@ export const VerseCard = ({
             return (
               <Pressable
                 key={wordKey}
+                testID="verse-word"
                 onPressIn={onHebrewPressIn}
                 onPress={() => onWordPress?.(word)}
                 onLongPress={

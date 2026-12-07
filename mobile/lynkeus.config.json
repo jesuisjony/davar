@@ -1,0 +1,5 @@
+{
+  "entry": "cases/headless.tsx",
+  "apiEnv": "EXPO_PUBLIC_API_URL",
+  "cases": { "dir": "cases", "start": "verse" }
+}

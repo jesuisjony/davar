@@ -334,7 +334,8 @@ jobs:
   verify:
     uses: jesuisjony/binah/.github/workflows/gate.yml@main
     with:
-      setup: bun python
+      setup: bun python node
+      fetch-depth: 0
 
   gate:
     name: gate
