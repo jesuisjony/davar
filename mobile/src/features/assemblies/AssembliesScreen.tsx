@@ -65,7 +65,6 @@ function AssembliesContent() {
 	const [changeCity, setChangeCity] = useState(false);
 	const account = useSession((s) => s.account);
 	const refresh = useSession((s) => s.refresh);
-	const [code, setCode] = useState("");
 	const [kind, setKind] = useState<"online" | "in_person">("in_person");
 	const [radius, setRadius] = useState("25");
 	const [assemblies, setAssemblies] = useState<Assembly[]>([]);
@@ -179,24 +178,6 @@ function AssembliesContent() {
 			{busy || searching ? <Busy /> : null}
 			{!account || !account.providers.length ? (
 				<SignIn link={!!account} />
-			) : !account.admitted ? (
-				<Card>
-					<Copy>Enter your invitation code to access Assemblies.</Copy>
-					<Field label="Invitation code" value={code} onChange={setCode} />
-					<Action
-						label="Continue"
-						disabled={busy}
-						onPress={() =>
-							void run(async () => {
-								await productApi.request("/account/admission", {
-									method: "POST",
-									body: { code },
-								});
-								await refresh();
-							})
-						}
-					/>
-				</Card>
 			) : !account.onboarding_complete ? (
 				<Onboarding />
 			) : (
