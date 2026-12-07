@@ -3,7 +3,8 @@ import type { ProviderConnection } from "@davar/shared/productContracts";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { productApi, useSession } from "../account/session";
 import { SignIn } from "../account/SignIn";
-import { Action, Card, Copy, Field } from "../product/ui";
+import { View } from "react-native";
+import { Action, Copy, Field } from "../product/ui";
 import { capabilitiesStore } from "../product/useProductCapabilities";
 
 export function ProviderConnections({
@@ -46,7 +47,7 @@ export function ProviderConnections({
   }
   if (!account?.providers.length) return <SignIn link={!!account} />;
   return (
-    <Card>
+    <View style={{ gap: 12 }}>
       <Copy>{t("featureAvailability.providerApiNotice")}</Copy>
       {providers.map((id) => (
         <Action
@@ -93,6 +94,6 @@ export function ProviderConnections({
         />
       ))}
       {error && <Copy>{error}</Copy>}
-    </Card>
+    </View>
   );
 }

@@ -109,6 +109,7 @@ export type Citation = {
 	section_labels?: string[];
 	channel?: string;
 	start_seconds?: number;
+	excerpt?: string;
 	source_id: string;
 	source_url: string;
 	revision: string;

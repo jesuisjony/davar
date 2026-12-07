@@ -7,20 +7,22 @@ import type {
 	Citation,
 	Conversation,
 } from "@davar/shared/productContracts";
-import { type ComponentProps, useState } from "react";
+import type { ComponentProps } from "react";
 import { capabilitiesStore } from "../../hooks/useProductCapabilities";
 import { productApi } from "../../services/productApi";
 import { installTestDom } from "../../testDom";
-import { CommentaryScreen } from "./CommentaryScreen";
+import { Commentary } from "./CommentaryScreen";
 
 installTestDom("http://localhost:5300/commentary");
 const { cleanup, fireEvent, render, waitFor, within } = await import(
 	"@testing-library/react"
 );
 let request = spyOn(productApi, "request");
+let stream = spyOn(productApi, "stream");
 afterEach(() => {
 	cleanup();
 	request.mockRestore();
+	stream.mockRestore();
 });
 const enabled = {
 	flags: {
@@ -48,16 +50,8 @@ async function serveRoutes(
 	});
 	await capabilitiesStore.refresh();
 }
-const props = {
-	account,
-	busy: false,
-	run: async (action: () => Promise<void>) => {
-		await action();
-	},
-	signIn: <p>Sign in</p>,
-	prompt: "",
-	setPrompt: () => {},
-};
+const props = { account };
+const CommentaryScreen = Commentary;
 
 test("account changes clear private conversations while retaining citation links on the active account", async () => {
 	request = spyOn(productApi, "request").mockImplementation(async (path) => {
@@ -91,18 +85,33 @@ test("account changes clear private conversations while retaining citation links
 	await capabilitiesStore.refresh();
 	const ui = render(<CommentaryScreen {...props} />);
 	fireEvent.click(ui.getByRole("button", { name: "History" }));
-	await waitFor(() =>
-		expect(ui.getByRole("button", { name: "Saved consultation" })).toBeTruthy(),
+	const drawer = await waitFor(() =>
+		ui.getByRole("dialog", { name: "History" }),
 	);
-	fireEvent.click(ui.getByRole("button", { name: "Saved consultation" }));
+	fireEvent.click(
+		await waitFor(() =>
+			within(drawer).getByRole("button", { name: "Saved consultation" }),
+		),
+	);
 	await waitFor(() => expect(ui.getByText("Private answer")).toBeTruthy());
-	expect(ui.getByRole("link").getAttribute("href")).toBe(
-		"https://example.test/section",
+	expect(ui.queryByRole("dialog", { name: "History" })).toBeNull();
+	fireEvent.click(ui.getByRole("button", { name: "Sources (1)" }));
+	fireEvent.click(
+		within(ui.getByRole("list", { name: "Sources" })).getByRole("button"),
 	);
-	expect(ui.getByRole("link").textContent).toBe("[1] Reviewed source — Meaning");
+	const sheet = ui.getByRole("dialog", { name: "Reviewed source" });
+	expect(
+		within(sheet).getByText("Reviewed source — Meaning · Davar test fixture"),
+	).toBeTruthy();
+	expect(
+		within(sheet)
+			.getByRole("link", { name: "Open source" })
+			.getAttribute("href"),
+	).toBe("https://example.test/section");
 	ui.rerender(<CommentaryScreen {...props} account={null} />);
 	expect(ui.queryByText("Private answer")).toBeNull();
 	expect(ui.queryByRole("button", { name: "Saved consultation" })).toBeNull();
+	expect(ui.queryByRole("dialog")).toBeNull();
 	expect(
 		ui.getByRole("heading", { name: "What do you want to understand today?" }),
 	).toBeTruthy();
@@ -124,12 +133,13 @@ test("logout retains public article navigation without fetching the library or r
 	});
 	await capabilitiesStore.refresh();
 	const ui = render(<CommentaryScreen {...props} />);
-	fireEvent.click(ui.getByRole("button", { name: "Shaul’s articles" }));
+	fireEvent.click(ui.getByRole("button", { name: "More options" }));
+	fireEvent.click(ui.getByRole("menuitem", { name: "Shaul’s articles" }));
 	await waitFor(() => expect(ui.getByText("Public article")).toBeTruthy());
 	ui.rerender(<CommentaryScreen {...props} account={null} />);
 	expect(ui.getByText("Public article")).toBeTruthy();
 	expect(ui.getByText("Required credit")).toBeTruthy();
-	expect(ui.getByRole("button", { name: "Return to AI chat" })).toBeTruthy();
+	expect(ui.getByRole("button", { name: "Back to chat" })).toBeTruthy();
 	expect(
 		request.mock.calls.filter(([path]) => path === "/articles"),
 	).toHaveLength(1);
@@ -147,22 +157,31 @@ test("closed flags show attributed articles and no AI or provider controls", asy
 	await waitFor(() => expect(ui.getByText("Public study")).toBeTruthy());
 	expect(ui.getByText("Required credit")).toBeTruthy();
 	expect(ui.queryByRole("button", { name: "Send" })).toBeNull();
-	expect(ui.queryByRole("button", { name: "Return to AI chat" })).toBeNull();
+	expect(ui.queryByRole("button", { name: "Back to chat" })).toBeNull();
+	expect(ui.queryByRole("button", { name: "Connect your AI" })).toBeNull();
 	expect(ui.queryByLabelText("API key")).toBeNull();
 	expect(
 		request.mock.calls.some(([path]) => path === "/provider_connections"),
 	).toBe(false);
 });
 
-test("AI errors switch to public articles with useful feedback", async () => {
+test("AI errors explain themselves, offer a retry, and lead to public articles", async () => {
 	await serveRoutes(
 		{ "/capabilities": enabled, "/articles": { articles: [publicArticle] } },
 		() => new Error("unavailable"),
 	);
-	const ui = render(<CommentaryScreen {...props} prompt="Study" />);
-	fireEvent.click(ui.getByRole("button", { name: "Send" }));
+	stream = spyOn(productApi, "stream").mockImplementation(async () => {
+		throw new Error("unavailable");
+	});
+	const ui = render(<CommentaryScreen {...props} />);
+	ask(ui, "Study");
+	const alert = await waitFor(() => ui.getByRole("alert"));
+	expect(alert.textContent).toContain("AI is unavailable");
+	expect(within(alert).getByRole("button", { name: "Retry" })).toBeTruthy();
+	fireEvent.click(
+		within(alert).getByRole("button", { name: "Read Shaul’s articles" }),
+	);
 	await waitFor(() => expect(ui.getByText("Public study")).toBeTruthy());
-	expect(ui.getByRole("status").textContent).toContain("AI is unavailable");
 	expect(ui.queryByLabelText("Ask Davar")).toBeNull();
 });
 
@@ -183,7 +202,11 @@ test("approved API connections remain reachable when shared AI is disabled", asy
 		"/provider_connections": { connections: [] },
 	});
 	const ui = render(<CommentaryScreen {...props} />);
-	await waitFor(() => expect(ui.getByLabelText("AI provider")).toBeTruthy());
+	fireEvent.click(
+		await waitFor(() => ui.getByRole("button", { name: "Connect your AI" })),
+	);
+	const sheet = ui.getByRole("dialog", { name: "Connect your AI" });
+	expect(within(sheet).getByLabelText("AI provider")).toBeTruthy();
 	expect(ui.getAllByRole("option").map((option) => option.textContent)).toEqual(
 		["claude"],
 	);
@@ -209,7 +232,7 @@ test("AI-off articles render Markdown with tables, credits, RTL and safe links",
 	});
 	const ui = render(<CommentaryScreen {...props} />);
 	await waitFor(() => expect(ui.getByText("Public study")).toBeTruthy());
-	fireEvent.click(ui.getByRole("button", { name: "Read" }));
+	fireEvent.click(ui.getByRole("button", { name: "Read: Public study" }));
 	await waitFor(() =>
 		expect(ui.getByRole("heading", { name: "Study heading" })).toBeTruthy(),
 	);
@@ -239,26 +262,21 @@ test("a question is sent with the reader's interface language", async () => {
 		if (path === "/conversations") return { id: "new" } as never;
 		return { id: "new", title: "", messages: [] } as never;
 	});
+	stream = spyOn(productApi, "stream").mockImplementation(async () => {});
 	await capabilitiesStore.refresh();
-	const ui = render(<CommentaryScreen {...props} language="es" prompt="¿Qué es Abá?" />);
+	const ui = render(<CommentaryScreen {...props} language="es" />);
+	fireEvent.change(ui.getByLabelText("Pregunta a Davar"), {
+		target: { value: "¿Qué es Abá?" },
+	});
 	fireEvent.click(ui.getByRole("button", { name: "Enviar" }));
-	await waitFor(() =>
-		expect(request.mock.calls.some(([path]) => path === "/conversations/new/messages")).toBe(true),
-	);
-	const [, options] = request.mock.calls.find(([path]) => path === "/conversations/new/messages")!;
-	expect((options as { body: { locale: string } }).body.locale).toBe("es");
+	await waitFor(() => expect(stream.mock.calls).toHaveLength(1));
+	const [path, body] = stream.mock.calls[0];
+	expect(path).toBe("/conversations/new/messages");
+	expect((body as { locale: string }).locale).toBe("es");
 });
 
 function ChatHost(overrides: Partial<ComponentProps<typeof CommentaryScreen>>) {
-	const [prompt, setPrompt] = useState("");
-	return (
-		<CommentaryScreen
-			{...props}
-			{...overrides}
-			prompt={prompt}
-			setPrompt={setPrompt}
-		/>
-	);
+	return <CommentaryScreen {...props} {...overrides} />;
 }
 
 const source = {
@@ -314,6 +332,7 @@ function serveChat(
 	answer: (attempt: number) => Promise<unknown>,
 	conversation: Conversation = threadWith(longAnswer),
 	capabilities: unknown = enabled,
+	deltas: string[] = [],
 ) {
 	let attempts = 0;
 	request = spyOn(productApi, "request").mockImplementation(
@@ -325,20 +344,41 @@ function serveChat(
 				return (
 					options?.method === "POST" ? { id: "c1" } : { conversations: [] }
 				) as never;
-			if (path === "/conversations/c1/messages")
-				return (await answer(++attempts)) as never;
 			if (path === "/conversations/c1") return conversation as never;
 			throw new Error(`Unexpected request ${path}`);
 		},
 	);
+	stream = spyOn(productApi, "stream").mockImplementation(
+		async (path, _body, onEvent) => {
+			if (path !== "/conversations/c1/messages")
+				throw new Error(`Unexpected stream ${path}`);
+			onEvent({ event: "thinking", data: {} });
+			const attempt = ++attempts;
+			for (const text of deltas) onEvent({ event: "delta", data: { text } });
+			await answer(attempt);
+		},
+	);
 }
 
-const questionsSent = () =>
-	request.mock.calls
-		.filter(([path]) => path === "/conversations/c1/messages")
-		.map(
-			([, options]) => (options as { body: { content: string } }).body.content,
-		);
+const sentBodies = () =>
+	stream.mock.calls.map(
+		([, body]) => body as { content: string; replace_last?: boolean },
+	);
+
+const questionsSent = () => sentBodies().map(({ content }) => content);
+
+async function answeredChat() {
+	serveChat(async () => ({}), threadWith("Abba means father."));
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	ask(ui, "What is Abba?");
+	return ui;
+}
+
+const editLastQuestion = async (ui: ReturnType<typeof render>) =>
+	fireEvent.click(
+		await waitFor(() => ui.getByRole("button", { name: "Edit question" })),
+	);
 
 const ask = (ui: ReturnType<typeof render>, question: string) => {
 	fireEvent.change(ui.getByLabelText("Ask Davar"), {
@@ -355,6 +395,7 @@ test("a question shows at once, waits behind a typing indicator, then the answer
 	ask(ui, "What is Abba?");
 	await waitFor(() => expect(ui.getByText("Davar is writing…")).toBeTruthy());
 	expect(ui.getByText("What is Abba?", { selector: "p" })).toBeTruthy();
+	expect(ui.queryByRole("article", { name: "Davar" })).toBeNull();
 	expect((ui.getByLabelText("Ask Davar") as HTMLTextAreaElement).value).toBe(
 		"",
 	);
@@ -385,29 +426,37 @@ test("a question shows at once, waits behind a typing indicator, then the answer
 test("citation markers become numbered chips that open their source", async () => {
 	serveChat(
 		async () => ({ id: "a1" }),
-		threadWith("Abba means father [1] and Shaul repeats it [2].", [source]),
+		threadWith("Abba means father [1] and Shaul repeats it [2].", [
+			{ ...source, excerpt: "Abba is the cry of the adopted child." },
+		]),
 	);
 	await capabilitiesStore.refresh();
 	const ui = render(<ChatHost />);
 	ask(ui, "What is Abba?");
 	const chip = await waitFor(() =>
-		ui.getByRole("link", { name: "Source 1: Reviewed source — Meaning" }),
+		ui.getByRole("button", { name: "Source 1: Reviewed source — Meaning" }),
 	);
 	expect(chip.textContent).toBe("1");
-	expect(chip.getAttribute("href")).toBe("https://example.test/section");
-	expect(chip.getAttribute("target")).toBe("_blank");
-	expect(chip.getAttribute("rel")).toBe("noreferrer");
 	await waitFor(() =>
-		expect(
-			ui
-				.getByRole("link", { name: "[1] Reviewed source — Meaning" })
-				.getAttribute("href"),
-		).toBe("https://example.test/section"),
+		expect(ui.getByRole("button", { name: "Sources (1)" })).toBeTruthy(),
 	);
 	expect(ui.getByRole("article", { name: "Davar" }).textContent).toContain(
 		"repeats it \u200e[2].",
 	);
-	expect(ui.getAllByRole("link")).toHaveLength(2);
+	expect(ui.queryAllByRole("link")).toHaveLength(0);
+	fireEvent.click(
+		ui.getByRole("button", { name: "Source 1: Reviewed source — Meaning" }),
+	);
+	const sheet = ui.getByRole("dialog", { name: "Reviewed source" });
+	expect(
+		within(sheet).getByText("Abba is the cry of the adopted child."),
+	).toBeTruthy();
+	const link = within(sheet).getByRole("link", { name: "Open source" });
+	expect(link.getAttribute("href")).toBe("https://example.test/section");
+	expect(link.getAttribute("target")).toBe("_blank");
+	expect(link.getAttribute("rel")).toBe("noreferrer");
+	fireEvent.keyDown(sheet, { key: "Escape" });
+	expect(ui.queryByRole("dialog", { name: "Reviewed source" })).toBeNull();
 });
 
 test("Enter sends the question and Shift+Enter keeps writing", async () => {
@@ -486,9 +535,11 @@ test("a used free consultation explains the limit and leads to Shaul’s article
 	expect(ui.queryByRole("button", { name: "Connect your AI" })).toBeNull();
 	fireEvent.click(ui.getByRole("button", { name: "Read Shaul’s articles" }));
 	await waitFor(() =>
-		expect(ui.getByRole("button", { name: "Return to AI chat" })).toBeTruthy(),
+		expect(ui.getByRole("button", { name: "Back to chat" })).toBeTruthy(),
 	);
 	expect(ui.queryByLabelText("Ask Davar")).toBeNull();
+	fireEvent.click(ui.getByRole("button", { name: "Back to chat" }));
+	expect(ui.getByLabelText("Ask Davar")).toBeTruthy();
 });
 
 test("with provider connections on, the quota notice leads to connecting an AI", async () => {
@@ -506,12 +557,15 @@ test("with provider connections on, the quota notice leads to connecting an AI",
 	await capabilitiesStore.refresh();
 	const ui = render(<ChatHost />);
 	ask(ui, "What is Abba?");
+	const quota = await waitFor(() =>
+		ui.getByRole("region", { name: "Your free consultation is used" }),
+	);
 	fireEvent.click(
-		await waitFor(() => ui.getByRole("button", { name: "Connect your AI" })),
+		within(quota).getByRole("button", { name: "Connect your AI" }),
 	);
-	expect(ui.getByLabelText("AI provider").closest("[tabindex]")).toBe(
-		document.activeElement,
-	);
+	const sheet = ui.getByRole("dialog", { name: "Connect your AI" });
+	expect(within(sheet).getByLabelText("AI provider")).toBeTruthy();
+	expect(within(sheet).getByLabelText("API key")).toBeTruthy();
 });
 
 test("a rate limit keeps the question and retries it on request", async () => {
@@ -539,17 +593,14 @@ test("a rate limit keeps the question and retries it on request", async () => {
 	expect(questionsSent()).toEqual(["What is Abba?", "What is Abba?"]);
 });
 
-test("an answer can be copied and asked again", async () => {
+test("an answer can be copied and regenerated in place", async () => {
 	const copied: string[] = [];
 	const clipboard = spyOn(navigator.clipboard, "writeText").mockImplementation(
 		async (text: string) => {
 			copied.push(text);
 		},
 	);
-	serveChat(async () => ({ id: "a1" }), threadWith("Abba means father."));
-	await capabilitiesStore.refresh();
-	const ui = render(<ChatHost />);
-	ask(ui, "What is Abba?");
+	const ui = await answeredChat();
 	fireEvent.click(
 		await waitFor(() => ui.getByRole("button", { name: "Copy answer" })),
 	);
@@ -558,10 +609,14 @@ test("an answer can be copied and asked again", async () => {
 	);
 	expect(copied).toEqual(["Abba means father."]);
 	clipboard.mockRestore();
-	fireEvent.click(ui.getByRole("button", { name: "Retry" }));
+	fireEvent.click(ui.getByRole("button", { name: "Regenerate answer" }));
 	await waitFor(() =>
 		expect(questionsSent()).toEqual(["What is Abba?", "What is Abba?"]),
 	);
+	expect(sentBodies().map(({ replace_last }) => !!replace_last)).toEqual([
+		false,
+		true,
+	]);
 });
 
 test("starter questions follow the passage in Hebrew and fill the composer", async () => {
@@ -592,15 +647,18 @@ test("starter questions follow the passage in Hebrew and fill the composer", asy
 });
 
 test("the thread follows new content until the reader scrolls up, then offers a jump to the latest", async () => {
-	serveChat(async () => ({ id: "a1" }), threadWith("Abba means father."));
-	await capabilitiesStore.refresh();
-	const ui = render(<ChatHost />);
-	ask(ui, "What is Abba?");
+	const ui = await answeredChat();
 	const thread = (await waitFor(() =>
 		ui.getByRole("article", { name: "Davar" }).closest("[aria-busy]"),
 	)) as HTMLElement;
-	Object.defineProperty(thread, "scrollHeight", { configurable: true, value: 1000 });
-	Object.defineProperty(thread, "clientHeight", { configurable: true, value: 400 });
+	Object.defineProperty(thread, "scrollHeight", {
+		configurable: true,
+		value: 1000,
+	});
+	Object.defineProperty(thread, "clientHeight", {
+		configurable: true,
+		value: 400,
+	});
 	fireEvent.change(ui.getByLabelText("Ask Davar"), { target: { value: "F" } });
 	expect(thread.scrollTop).toBe(1000);
 	expect(ui.queryByRole("button", { name: "Jump to latest" })).toBeNull();
@@ -612,4 +670,180 @@ test("the thread follows new content until the reader scrolls up, then offers a 
 	fireEvent.click(ui.getByRole("button", { name: "Jump to latest" }));
 	expect(thread.scrollTop).toBe(1000);
 	expect(ui.queryByRole("button", { name: "Jump to latest" })).toBeNull();
+});
+
+test("streamed text appears before the stored answer arrives and is announced politely", async () => {
+	const reply = gate();
+	serveChat(() => reply.promise, threadWith("Abba means father."), enabled, [
+		"Abba ",
+		"means ",
+		"father.",
+	]);
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	ask(ui, "What is Abba?");
+	const draft = await waitFor(() => {
+		const article = ui.getByRole("article", { name: "Davar" });
+		expect(article.textContent).toBe("Abba means father.");
+		return article;
+	});
+	expect(draft.getAttribute("aria-busy")).toBe("true");
+	expect(ui.queryByText("Davar is writing…")).toBeNull();
+	expect(ui.getByRole("button", { name: "Stop" })).toBeTruthy();
+	reply.open(undefined);
+	await waitFor(() =>
+		expect(ui.getByRole("button", { name: "Copy answer" })).toBeTruthy(),
+	);
+	expect(ui.getAllByRole("article", { name: "Davar" })).toHaveLength(1);
+	expect(ui.container.querySelector('[aria-live="polite"]')).toBeTruthy();
+});
+
+test("the last question can be edited and resent in place of the last exchange", async () => {
+	const ui = await answeredChat();
+	await editLastQuestion(ui);
+	const field = ui.getByLabelText("Ask Davar") as HTMLTextAreaElement;
+	expect(field.value).toBe("What is Abba?");
+	expect(ui.getByText("Editing your last question")).toBeTruthy();
+	fireEvent.change(field, { target: { value: "What is Imma?" } });
+	fireEvent.keyDown(field, { key: "Enter" });
+	await waitFor(() =>
+		expect(
+			sentBodies().map(({ content, replace_last }) => [
+				content,
+				!!replace_last,
+			]),
+		).toEqual([
+			["What is Abba?", false],
+			["What is Imma?", true],
+		]),
+	);
+	expect(ui.queryByText("Editing your last question")).toBeNull();
+});
+
+test("editing can be cancelled without sending", async () => {
+	const ui = await answeredChat();
+	await editLastQuestion(ui);
+	fireEvent.click(ui.getByRole("button", { name: "Cancel" }));
+	expect((ui.getByLabelText("Ask Davar") as HTMLTextAreaElement).value).toBe(
+		"",
+	);
+	expect(questionsSent()).toEqual(["What is Abba?"]);
+});
+
+test("suggested follow-ups after an answer ask the next question", async () => {
+	serveChat(async () => ({}), threadWith("Abba means father [1].", [source]));
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	ask(ui, "What is Abba?");
+	const followUps = await waitFor(() =>
+		ui.getByRole("list", { name: "Suggested follow-ups" }),
+	);
+	fireEvent.click(
+		within(followUps).getByRole("button", {
+			name: "What else does “Reviewed source” teach?",
+		}),
+	);
+	await waitFor(() =>
+		expect(questionsSent()).toEqual([
+			"What is Abba?",
+			"What else does “Reviewed source” teach?",
+		]),
+	);
+});
+
+test("a new chat clears the thread and starts from the passage again", async () => {
+	const ui = await answeredChat();
+	await waitFor(() =>
+		expect(ui.getByRole("button", { name: "Copy answer" })).toBeTruthy(),
+	);
+	fireEvent.click(ui.getAllByRole("button", { name: "New conversation" })[0]);
+	expect(ui.queryByRole("article", { name: "Davar" })).toBeNull();
+	expect(
+		ui.getByRole("heading", { name: "What do you want to understand today?" }),
+	).toBeTruthy();
+	expect(document.activeElement).toBe(ui.getByLabelText("Ask Davar"));
+});
+
+test("a reader without an account starts a guest session by sending the first question", async () => {
+	const calls: string[] = [];
+	const signedInCapabilities = gate();
+	request = spyOn(productApi, "request").mockImplementation(
+		async (path, options) => {
+			calls.push(`${options?.method ?? "GET"} ${path}`);
+			if (path === "/capabilities")
+				return (
+					productApi.authenticated()
+						? await signedInCapabilities.promise
+						: enabled
+				) as never;
+			if (path === "/auth/guest") return { token: "guest-token" } as never;
+			if (path === "/account") return { id: "guest", providers: [] } as never;
+			if (path === "/conversations") return { id: "c1" } as never;
+			if (path === "/conversations/c1")
+				return threadWith("Abba means father.") as never;
+			throw new Error(`Unexpected request ${path}`);
+		},
+	);
+	stream = spyOn(productApi, "stream").mockImplementation(async () => {});
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost account={null} />);
+	expect(
+		ui.queryByRole("button", { name: "Start free consultation" }),
+	).toBeNull();
+	expect(ui.queryByText("Sign in")).toBeNull();
+	ask(ui, "What is Abba?");
+	await waitFor(() =>
+		expect(ui.getByRole("button", { name: "Copy answer" })).toBeTruthy(),
+	);
+	signedInCapabilities.open(enabled);
+	expect(calls.filter((call) => call !== "GET /capabilities")).toEqual([
+		"POST /auth/guest",
+		"GET /account",
+		"POST /conversations",
+		"GET /conversations/c1",
+	]);
+	await productApi.setSession(null, null);
+});
+
+test("the chat carries none of the old page chrome and names the passage in the reader's language", async () => {
+	serveChat(async () => ({}));
+	await capabilitiesStore.refresh();
+	const ui = render(
+		<ChatHost
+			language="es"
+			context={{
+				schema_version: 1,
+				kind: "verse",
+				edition_id: "ts2009",
+				reference: {
+					system_id: "davar-v1",
+					kind: "verse",
+					book_id: "genesis",
+					chapter: 1,
+					verse: 1,
+				},
+			}}
+		/>,
+	);
+	expect(ui.getByText("Génesis 1:1", { selector: "header p" })).toBeTruthy();
+	for (const leftover of [
+		"Commentary",
+		"Start free consultation",
+		"Linked identities",
+		"Sign out",
+		"genesis 1:1 · ts2009",
+		"Return to AI chat",
+	])
+		expect(ui.queryByText(leftover)).toBeNull();
+	expect(ui.queryByRole("heading", { level: 1 })).toBeNull();
+	expect(ui.getByText("IA gratuita mediante OpenRouter")).toBeTruthy();
+	fireEvent.click(ui.getByRole("button", { name: "Más opciones" }));
+	const menu = ui.getByRole("menu");
+	expect(
+		within(menu)
+			.getAllByRole("menuitem")
+			.map((item) => item.textContent),
+	).toEqual(["Artículos de Shaul"]);
+	fireEvent.keyDown(menu, { key: "Escape" });
+	expect(ui.queryByRole("menu")).toBeNull();
 });

@@ -1,10 +1,8 @@
 import { destinationOpen } from "@davar/shared/destinations";
-import type { CommentaryContext } from "@davar/shared/productContracts";
 import { useCallback, useState } from "react";
 import { ProductSignIn } from "../features/account/ProductSignIn";
 import { useWebSession } from "../features/account/useWebSession";
 import { AssembliesWorkspace } from "../features/assemblies/AssembliesWorkspace";
-import { CommentaryScreen } from "../features/commentary/CommentaryScreen";
 import { productControls } from "../features/product/controls";
 import { useProductCapabilities } from "../hooks/useProductCapabilities";
 import { useTranslation } from "../hooks/useTranslation";
@@ -13,10 +11,8 @@ import { AssembliesEntry } from "./AssembliesEntry";
 export function ProductScreen({
 	screen,
 	language,
-	context,
 }: {
-	context?: CommentaryContext | null;
-	screen: "commentary" | "assemblies";
+	screen: "assemblies";
 	language: "en" | "es" | "he";
 }) {
 	const { capabilities } = useProductCapabilities();
@@ -25,7 +21,6 @@ export function ProductScreen({
 	const setAccount = webSession.setAccount;
 	const [error, setError] = useState("");
 	const [busy, setBusy] = useState(false);
-	const [prompt, setPrompt] = useState("");
 	const { button } = productControls(busy);
 	const run = useCallback(async (action: () => Promise<void>) => {
 		setBusy(true);
@@ -53,16 +48,8 @@ export function ProductScreen({
 				dir={language === "he" ? "rtl" : "ltr"}
 				className="max-w-4xl mx-auto px-6 py-12 text-[var(--text-primary)]"
 			>
-				<h1 className="text-3xl font-semibold">
-					{t(screen === "commentary" ? "tabs.commentary" : "tabs.assemblies")}
-				</h1>
-				<p className="mt-4">
-					{t(
-						screen === "commentary"
-							? "featureAvailability.commentaryUnavailable"
-							: "featureAvailability.assembliesUnavailable",
-					)}
-				</p>
+				<h1 className="text-3xl font-semibold">{t("tabs.assemblies")}</h1>
+				<p className="mt-4">{t("featureAvailability.assembliesUnavailable")}</p>
 			</main>
 		);
 	}
@@ -71,43 +58,20 @@ export function ProductScreen({
 			dir={language === "he" ? "rtl" : "ltr"}
 			className="max-w-4xl mx-auto px-6 pb-24 space-y-5 text-[var(--text-primary)]"
 		>
-			<h1 className="text-3xl font-semibold">
-				{t(screen === "commentary" ? "tabs.commentary" : "tabs.assemblies")}
-			</h1>
-			{screen === "commentary" && context ? (
-				<p className="text-sm text-[var(--accent-deep)]">
-					{context.reference.book_id} {context.reference.chapter}:
-					{context.reference.verse} · {context.edition_id}
-					{context.selected_text ? ` · ${context.selected_text}` : ""}
-				</p>
-			) : null}
+			<h1 className="text-3xl font-semibold">{t("tabs.assemblies")}</h1>
 			{error || sessionError ? (
 				<p role="status">{error || sessionError}</p>
 			) : null}
-			{screen === "commentary" ? (
-				<CommentaryScreen
-					language={language}
+			{account ? (
+				<AssembliesWorkspace
+					key={account.id}
 					account={account}
-					context={context}
-					busy={busy}
-					run={run}
-					signIn={signIn}
-					prompt={prompt}
-					setPrompt={setPrompt}
+					onAccount={setAccount}
+					language={language}
 				/>
-			) : null}
-			{screen === "assemblies" ? (
-				account ? (
-					<AssembliesWorkspace
-						key={account.id}
-						account={account}
-						onAccount={setAccount}
-						language={language}
-					/>
-				) : (
-					signIn
-				)
-			) : null}
+			) : (
+				signIn
+			)}
 
 			{account ? (
 				<details>
@@ -121,17 +85,13 @@ export function ProductScreen({
 						"Sign out",
 						() =>
 							void run(async () => {
-								try {
-									await webSession.logout();
-								} finally {
-									setPrompt("");
-								}
+								await webSession.logout();
 							}),
 					)
 				: null}
 		</main>
 	);
-	return screen === "assemblies" ? (
+	return (
 		<AssembliesEntry
 			language={language}
 			account={account}
@@ -142,7 +102,5 @@ export function ProductScreen({
 		>
 			{content}
 		</AssembliesEntry>
-	) : (
-		content
 	);
 }

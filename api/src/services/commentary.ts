@@ -1,4 +1,4 @@
-import { and, desc, eq, sql } from "drizzle-orm";
+import { and, desc, eq, inArray, sql } from "drizzle-orm";
 import type { DatabaseOrTx } from "../db/client.js";
 import {
 	conversations,
@@ -55,6 +55,7 @@ export interface AskDeps {
 		messages: Array<{ role: string; content: string }>;
 		responseSchema?: Record<string, unknown>;
 	}) => Promise<string>;
+	signal?: AbortSignal;
 }
 
 async function toAnswer(row: {
@@ -89,6 +90,7 @@ export async function askCommentary(
 		requestId: unknown;
 		provider?: string | null;
 		locale?: AnswerLocale | null;
+		replaceLast?: boolean;
 		knowledgeIndexDir: string;
 		primaryKey: string;
 	} & PreviousKeys,
@@ -158,6 +160,17 @@ export async function askCommentary(
 			)
 			.limit(1);
 		if (pending[0]) throw new DomainError("conversation_busy", 409);
+		if (input.replaceLast) {
+			const [answerRow, questionRow] = await tx
+				.select({ id: messages.id, role: messages.role })
+				.from(messages)
+				.where(eq(messages.conversationId, input.conversationId))
+				.orderBy(desc(messages.createdAt), desc(messages.id))
+				.limit(2);
+			if (answerRow?.role === "assistant" && questionRow?.role === "user") {
+				await tx.delete(messages).where(inArray(messages.id, [answerRow.id, questionRow.id]));
+			}
+		}
 		const approved =
 			flags.ai_provider_connections && !development ? availableProviders(env) : [];
 		const owned = await tx
@@ -298,6 +311,7 @@ export async function askCommentary(
 		const text = missing ? coverageResponse(locale) : outcome.text;
 		const citations = missing ? [] : outcome.citations;
 		const called = calls > 0 || simulation;
+		if (deps.signal?.aborted) throw new DomainError("request_cancelled", 409);
 		const updated = await db.transaction(async (tx) => {
 			if (missing && sponsored) {
 				await tx.execute(sql`SELECT id FROM users WHERE id = ${input.userId} FOR UPDATE`);

@@ -48,6 +48,7 @@ export interface Citation {
 	section_labels?: string[];
 	channel?: string;
 	start_seconds?: number;
+	excerpt: string;
 }
 
 const HARD_DEFECTS: ReadonlySet<AnswerDefect> = new Set(["no_citations", "bad_marker"]);
@@ -133,8 +134,18 @@ function anchor(item: EvidenceItem): string {
 	return item.role === "card" ? "card" : `section:${item.source.section ?? ""}`;
 }
 
+const EXCERPT_LIMIT = 320;
+
+function excerptOf(text: string): string {
+	const flat = text.replace(/^#+\s*/gm, "").replace(/\s+/g, " ").trim();
+	if (flat.length <= EXCERPT_LIMIT) return flat;
+	const cut = flat.slice(0, EXCERPT_LIMIT);
+	return `${cut.slice(0, Math.max(cut.lastIndexOf(" "), EXCERPT_LIMIT / 2))}…`;
+}
+
 function citationFor(item: EvidenceItem, revision: string): Citation {
 	const { source } = item;
+	const excerpt = excerptOf(item.text);
 	if (source.kind === "transcript") {
 		return {
 			kind: "transcript",
@@ -145,6 +156,7 @@ function citationFor(item: EvidenceItem, revision: string): Citation {
 			attribution: source.attribution,
 			channel: CHANNELS[source.channel].name,
 			start_seconds: source.startSeconds,
+			excerpt,
 		};
 	}
 	const labels = item.role === "card" ? ["Tesis", "Conclusión"] : source.section ? [source.section] : undefined;
@@ -156,6 +168,7 @@ function citationFor(item: EvidenceItem, revision: string): Citation {
 		revision,
 		attribution: source.attribution,
 		...(labels ? { section_labels: labels } : {}),
+		excerpt,
 	};
 }
 

@@ -1,440 +1,449 @@
 import {
+	awaiting,
+	chatFailure,
+	contextLabel,
+	starterQuestions,
+} from "@davar/shared/commentaryChat";
+import { askQuestion } from "@davar/shared/commentaryRequests";
+import { destinationOpen } from "@davar/shared/destinations";
+import type { ProductCapabilities } from "@davar/shared/productCapabilities";
+import type {
+	Account,
+	CommentaryContext,
+	ProviderConnection,
+} from "@davar/shared/productContracts";
+import { BookOpen, KeyRound, Sparkles } from "lucide-react";
+import {
+	type ReactNode,
 	useCallback,
 	useEffect,
 	useRef,
 	useState,
-	type ReactNode,
 } from "react";
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
 import {
-	useProductCapabilities,
 	capabilitiesStore,
+	useProductCapabilities,
 } from "../../hooks/useProductCapabilities";
-import { useTranslation } from "../../hooks/useTranslation";
-import type { ProductCapabilities } from "@davar/shared/productCapabilities";
-import {
-	awaiting,
-	chatFailure,
-	starterQuestions,
-} from "@davar/shared/commentaryChat";
-import {
-	askQuestion,
-	emptyShelf,
-	loadArticlePage,
-} from "@davar/shared/commentaryRequests";
-import type {
-	Account,
-	Article,
-	CommentaryContext,
-	ProviderConnection,
-} from "@davar/shared/productContracts";
-import {
-	acceptSessionToken,
-	productApi,
-	webSession,
-} from "../../services/productApi";
-import { NeumorphCard } from "../../components/NeumorphCard";
+import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
+import { acceptSessionToken, productApi } from "../../services/productApi";
+import { ProductSignIn } from "../account/ProductSignIn";
+import { useWebSession } from "../account/useWebSession";
 import { productControls } from "../product/controls";
-import {
-	ChatEmptyState,
-	ChatPanel,
-	Composer,
-	QuotaNotice,
-	useChat,
-} from "./CommentaryChat";
+import { CommentaryArticles, useArticleShelf } from "./CommentaryArticles";
+import { ChatPanel, QuotaNotice, useChat } from "./CommentaryChat";
+import { type MenuItem, Sheet } from "./CommentaryOverlays";
+
+type Run = (action: () => Promise<void>) => Promise<void>;
+
 type CommentaryProps = {
-	language?: "en" | "es" | "he";
+	language?: AppLanguage;
 	account: Account | null;
 	context?: CommentaryContext | null;
-	busy: boolean;
-	run: (action: () => Promise<void>) => Promise<void>;
-	signIn: ReactNode;
-	prompt: string;
-	setPrompt: (prompt: string) => void;
 };
 
-function useCommentaryLibrary(
-	run: CommentaryProps["run"],
-	aiAvailable: boolean,
-	ready: boolean,
-) {
-	const [shelf, setShelf] = useState(emptyShelf);
-	const { articles, nextOffset, loading: articlesLoading } = shelf;
-	const [article, setArticle] = useState<Article | null>(null);
-	useEffect(() => {
-		if (article) window.scrollTo({ top: 0 });
-	}, [article]);
-	const [selectedMode, setMode] = useState<"chat" | "articles">("chat");
-	const mode = aiAvailable ? selectedMode : "articles";
-	const loadArticles = useCallback(
-		(offset = 0) => loadArticlePage(productApi, offset, setShelf),
-		[],
-	);
-	useEffect(() => {
-		if (ready && mode === "articles") void run(() => loadArticles());
-	}, [mode, ready, run, loadArticles]);
-	return {
-		articles,
-		article,
-		setArticle,
-		mode,
-		setMode,
-		nextOffset,
-		loadArticles,
-		articlesLoading,
-	};
-}
-
-export function CommentaryScreen(props: CommentaryProps) {
+function useSettledCapabilities() {
 	const { capabilities, ready } = useProductCapabilities();
-	const library = useCommentaryLibrary(
-		props.run,
-		capabilities.ai.available,
-		ready,
-	);
-	useEffect(() => {
-		if (!props.account) library.setArticle(null);
-	}, [props.account, library.setArticle]);
-	return (
-		<CommentaryWorkspace
-			key={props.account?.id || "guest"}
-			{...props}
-			capabilities={capabilities}
-			library={library}
-		/>
-	);
+	const [settled, setSettled] = useState({ capabilities, ready });
+	if (ready && settled.capabilities !== capabilities)
+		setSettled({ capabilities, ready });
+	return ready ? { capabilities, ready } : settled;
 }
 
-function CommentaryWorkspace({
+export function CommentaryScreen(props: Omit<CommentaryProps, "account">) {
+	const { account } = useWebSession();
+	const { capabilities } = useSettledCapabilities();
+	const { t } = useTranslation(props.language ?? "en");
+	if (!destinationOpen(capabilities, "commentary"))
+		return (
+			<main
+				dir={props.language === "he" ? "rtl" : "ltr"}
+				className="mx-auto max-w-[44rem] py-12 text-[var(--text-primary)]"
+			>
+				<h1 className="text-[26px] font-semibold">{t("tabs.commentary")}</h1>
+				<p className="mt-3 text-[var(--text-secondary)]">
+					{t("featureAvailability.commentaryUnavailable")}
+				</p>
+			</main>
+		);
+	return <Commentary {...props} account={account} />;
+}
+
+export function Commentary({
+	language = "en",
 	account,
 	context,
+}: CommentaryProps) {
+	const { capabilities, ready } = useSettledCapabilities();
+	const [activity, setActivity] = useState({ busy: false, error: "" });
+	const run = useCallback<Run>(async (action) => {
+		setActivity({ busy: true, error: "" });
+		let error = "";
+		try {
+			await action();
+		} catch (failure) {
+			error = failure instanceof Error ? failure.message : "Unavailable";
+		}
+		setActivity({ busy: false, error });
+	}, []);
+	const report = useCallback(
+		(error: string) => setActivity((now) => ({ ...now, error })),
+		[],
+	);
+	const owner = account?.id ?? null;
+	const [session, setSession] = useState({ owner, epoch: 0 });
+	if (owner !== session.owner)
+		setSession({
+			owner,
+			epoch: session.owner === null ? session.epoch : session.epoch + 1,
+		});
+	const [chosenMode, setMode] = useState<"chat" | "articles">("chat");
+	const mode = capabilities.ai.available ? chosenMode : "articles";
+	const library = useArticleShelf(run, ready && mode === "articles");
+	const { setArticle } = library;
+	useEffect(() => {
+		if (!owner) setArticle(null);
+	}, [owner, setArticle]);
+	return (
+		<main
+			dir={language === "he" ? "rtl" : "ltr"}
+			className="text-[var(--text-primary)]"
+		>
+			{activity.error ? (
+				<p
+					role="status"
+					className="pb-2 text-center text-[13px] text-[var(--text-secondary)]"
+				>
+					{activity.error}
+				</p>
+			) : null}
+			<Workspace
+				key={session.epoch}
+				language={language}
+				account={account}
+				context={context}
+				capabilities={capabilities}
+				busy={activity.busy}
+				run={run}
+				onError={report}
+				mode={mode}
+				onMode={(next) => {
+					setMode(next);
+					setArticle(null);
+				}}
+				articles={
+					<CommentaryArticles
+						language={language}
+						busy={activity.busy}
+						run={run}
+						library={library}
+						onBack={
+							capabilities.ai.available ? () => setMode("chat") : undefined
+						}
+					/>
+				}
+			/>
+		</main>
+	);
+}
+
+async function providerConnections() {
+	return (
+		await productApi.request<{ connections: ProviderConnection[] }>(
+			"/provider_connections",
+		)
+	).connections;
+}
+
+function ProviderSheet({
+	language,
+	open,
+	onClose,
 	busy,
 	run,
-	signIn,
-	prompt,
-	setPrompt,
-	library,
-	capabilities,
-	language = "en",
-}: CommentaryProps & {
-	library: ReturnType<typeof useCommentaryLibrary>;
-	capabilities: ProductCapabilities;
+	providers,
+	connections,
+	setConnections,
+}: {
+	language: AppLanguage;
+	open: boolean;
+	onClose: () => void;
+	busy: boolean;
+	run: Run;
+	providers: string[];
+	connections: ProviderConnection[];
+	setConnections: (connections: ProviderConnection[]) => void;
 }) {
-	const {
-		articles,
-		article,
-		setArticle,
-		mode,
-		setMode,
-		nextOffset,
-		loadArticles,
-		articlesLoading,
-	} = library;
 	const { t } = useTranslation(language);
+	const { field, button } = productControls(busy);
+	const [provider, setProvider] = useState(providers[0] ?? "");
+	const [credential, setCredential] = useState("");
+	const [model, setModel] = useState("");
+	const chosen = providers.includes(provider) ? provider : (providers[0] ?? "");
+	return (
+		<Sheet
+			open={open}
+			title={t("commentaryChat.connectAi")}
+			closeLabel={t("commentaryChat.close")}
+			onClose={onClose}
+		>
+			{connections.length ? (
+				<ul className="space-y-1">
+					{connections.map((connection) => (
+						<li key={connection.id} className="flex items-center gap-3 text-sm">
+							<span className="flex-1">
+								{connection.provider} · {connection.model}
+							</span>
+							{button(
+								t("featureAvailability.disconnect"),
+								() =>
+									void run(async () => {
+										await productApi.request(
+											`/provider_connections/${connection.id}`,
+											{ method: "DELETE" },
+										);
+										setConnections(
+											connections.filter((c) => c.id !== connection.id),
+										);
+										void capabilitiesStore.refresh();
+									}),
+							)}
+						</li>
+					))}
+				</ul>
+			) : null}
+			<p className="text-[13px] text-[var(--text-secondary)]">
+				{t("featureAvailability.providerApiNotice")}
+			</p>
+			<label className="flex flex-col gap-2">
+				{t("featureAvailability.aiProvider")}
+				<select
+					aria-label={t("featureAvailability.aiProvider")}
+					value={chosen}
+					onChange={(event) => setProvider(event.target.value)}
+					className="rounded-xl border border-[var(--neomorph-border)] bg-[var(--neomorph-bg)] p-3"
+				>
+					{providers.map((p) => (
+						<option key={p}>{p}</option>
+					))}
+				</select>
+			</label>
+			{field(t("featureAvailability.apiKey"), credential, setCredential, true)}
+			{field(t("featureAvailability.modelId"), model, setModel)}
+			{button(
+				t("featureAvailability.connectProvider"),
+				() =>
+					void run(async () => {
+						await productApi.request("/provider_connections", {
+							method: "POST",
+							body: { provider: chosen, credential, model },
+						});
+						setCredential("");
+						void capabilitiesStore.refresh();
+						setConnections(await providerConnections());
+					}),
+			)}
+		</Sheet>
+	);
+}
+
+function Workspace({
+	language,
+	account,
+	context,
+	capabilities,
+	busy,
+	run,
+	onError,
+	mode,
+	onMode,
+	articles,
+}: {
+	language: AppLanguage;
+	account: Account | null;
+	context?: CommentaryContext | null;
+	capabilities: ProductCapabilities;
+	busy: boolean;
+	run: Run;
+	onError: (error: string) => void;
+	mode: "chat" | "articles";
+	onMode: (mode: "chat" | "articles") => void;
+	articles: ReactNode;
+}) {
+	const { t } = useTranslation(language);
+	const chat = useChat();
+	const [prompt, setPrompt] = useState("");
+	const [sheet, setSheet] = useState<"signIn" | "providers" | null>(null);
+	const [connections, setConnections] = useState<ProviderConnection[]>([]);
+	const request = useRef<AbortController | null>(null);
 	const canConnect =
 		capabilities.flags.ai_provider_connections &&
 		capabilities.ai.providers.length > 0;
 	const registered = !!account?.providers?.length;
-	const setAccount = webSession.setAccount;
-	const [error, setError] = useState("");
-	const { field, button } = productControls(busy);
-	const [connections, setConnections] = useState<ProviderConnection[]>([]);
-	const connectedProvider = connections.find((c) =>
-		capabilities.ai.providers.includes(c.provider),
-	);
-	const accessLabel = connectedProvider
-		? t("featureAvailability.providerAi", {
-				provider: connectedProvider.provider,
-			})
-		: t("featureAvailability.sharedAi");
-	const chat = useChat();
-	const guestInput = useRef<HTMLTextAreaElement>(null);
-	const providerSection = useRef<HTMLDivElement>(null);
-	const starters = starterQuestions(context, language);
-	const [provider, setProvider] = useState("chatgpt");
-	const [credential, setCredential] = useState("");
-	const [model, setModel] = useState("");
 	const accountId = account?.id;
 	useEffect(() => {
-		setConnections([]);
 		if (!accountId || !canConnect) return;
 		let active = true;
-		productApi
-			.request<{ connections: ProviderConnection[] }>("/provider_connections")
-			.then((result) => {
-				if (active) setConnections(result.connections);
+		providerConnections()
+			.then((found) => {
+				if (active) setConnections(found);
 			})
-			.catch((e) => {
-				if (active) setError(e.message);
+			.catch((error) => {
+				if (active) onError(error.message);
 			});
 		return () => {
 			active = false;
 		};
-	}, [accountId, canConnect]);
-	useEffect(() => {
-		if (!capabilities.ai.providers.includes(provider))
-			setProvider(capabilities.ai.providers[0] || "");
-	}, [capabilities.ai.providers, provider]);
-
-	const send = async (question: string) => {
+	}, [accountId, canConnect, onError]);
+	useEffect(() => () => request.current?.abort(), []);
+	const connected = connections.find((c) =>
+		capabilities.ai.providers.includes(c.provider),
+	);
+	const connect = canConnect
+		? {
+				label: t("commentaryChat.connectAi"),
+				onSelect: () => setSheet(registered ? "providers" : "signIn"),
+			}
+		: null;
+	const send = async (question: string, replace: boolean) => {
 		const content = question.trim();
 		if (!content) return;
 		const requestId = crypto.randomUUID();
 		const conversationId = chat.latest().conversation?.id;
-		chat.dispatch({ type: "sent", requestId, question: content });
+		const controller = new AbortController();
+		request.current = controller;
+		chat.dispatch({ type: "sent", requestId, question: content, replace });
 		setPrompt("");
-		setError("");
 		try {
-			chat.dispatch({
-				type: "answered",
-				requestId,
-				conversation: await askQuestion(productApi, {
+			if (!account && !productApi.authenticated()) {
+				const guest = await productApi.request<{ token: string }>(
+					"/auth/guest",
+					{
+						method: "POST",
+						public: true,
+					},
+				);
+				await acceptSessionToken(guest.token);
+			}
+			const conversation = await askQuestion(
+				productApi,
+				{
 					conversationId,
 					content,
 					context,
 					requestId,
 					locale: language,
-				}),
-			});
+					replaceLast: replace,
+				},
+				(text) => chat.dispatch({ type: "delta", requestId, text }),
+				controller.signal,
+			);
+			chat.dispatch({ type: "answered", requestId, conversation });
 		} catch (failure) {
 			if (!awaiting(chat.latest(), requestId)) return;
 			const reason = chatFailure(failure);
 			chat.dispatch({ type: "failed", requestId, failure: reason });
-			if (reason !== "unavailable") return;
-			setMode("articles");
-			setError(t("featureAvailability.aiUnavailable"));
-			void capabilitiesStore.refresh();
+			if (reason === "unavailable") void capabilitiesStore.refresh();
 		}
 	};
-	const readArticles = () => {
-		setMode("articles");
-		setArticle(null);
+	const stop = () => {
+		const reply = chat.latest().reply;
+		if (reply.kind === "waiting") {
+			request.current?.abort();
+			if (!prompt.trim()) setPrompt(reply.question);
+		}
+		chat.dispatch({ type: "stopped" });
 	};
-	const providerPanel =
-		registered && canConnect ? (
-			<NeumorphCard className="p-6 space-y-3">
-				{button(
-					t("featureAvailability.manageProviders"),
-					() =>
-						void run(async () =>
-							setConnections(
-								(
-									await productApi.request<{
-										connections: ProviderConnection[];
-									}>("/provider_connections")
-								).connections,
-							),
-						),
-				)}
-				{connections.map((connection) => (
-					<div key={connection.id}>
-						<p>
-							{connection.provider} · {connection.model}
-						</p>
-						{button(
-							t("featureAvailability.disconnect"),
-							() =>
-								void run(async () => {
-									await productApi.request(
-										`/provider_connections/${connection.id}`,
-										{ method: "DELETE" },
-									);
-									setConnections(
-										connections.filter((c) => c.id !== connection.id),
-									);
-									void capabilitiesStore.refresh();
-								}),
-						)}
-					</div>
-				))}
-				<p>{t("featureAvailability.providerApiNotice")}</p>
-				<select
-					aria-label={t("featureAvailability.aiProvider")}
-					value={provider}
-					onChange={(e) => setProvider(e.target.value)}
-				>
-					{capabilities.ai.providers.map((p) => (
-						<option key={p}>{p}</option>
-					))}
-				</select>
-				{field(
-					t("featureAvailability.apiKey"),
-					credential,
-					setCredential,
-					true,
-				)}
-				{field(t("featureAvailability.modelId"), model, setModel)}
-				{button(
-					t("featureAvailability.connectProvider"),
-					() =>
-						void run(async () => {
-							await productApi.request("/provider_connections", {
-								method: "POST",
-								body: { provider, credential, model },
-							});
-							setCredential("");
-							void capabilitiesStore.refresh();
-							setConnections(
-								(
-									await productApi.request<{
-										connections: ProviderConnection[];
-									}>("/provider_connections")
-								).connections,
-							);
-						}),
-				)}
-			</NeumorphCard>
-		) : null;
-	return (
+	const menu: MenuItem[] = [
+		{
+			label: t("featureAvailability.articles"),
+			icon: BookOpen,
+			onSelect: () => onMode("articles"),
+		},
+		...(connect ? [{ ...connect, icon: KeyRound }] : []),
+	];
+	const sheets = (
 		<>
-			{error ? <p role="status">{error}</p> : null}
-
-			{capabilities.ai.available &&
-				button(
-					mode === "chat"
-						? t("featureAvailability.articles")
-						: t("featureAvailability.returnAi"),
-					() => {
-						setMode(mode === "chat" ? "articles" : "chat");
-						setArticle(null);
-					},
-				)}
-			{mode === "articles" ? (
-				<>
-					{!capabilities.ai.available && (
-						<p className="text-sm text-[var(--text-secondary)]">
-							{t("featureAvailability.articleIntro")}
-						</p>
-					)}
-					{article ? (
-						<NeumorphCard className="p-6 space-y-4">
-							<h2>{article.title}</h2>
-							<div
-								dir={article.locale === "he" ? "rtl" : "ltr"}
-								lang={article.locale}
-								className="space-y-3 overflow-x-auto text-sm leading-relaxed [&_h1]:text-xl [&_h2]:text-lg [&_h2]:font-semibold [&_h2]:mt-6 [&_ul]:list-disc [&_ul]:ps-5 [&_ol]:list-decimal [&_ol]:ps-5 [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:p-2 [&_a]:underline"
-							>
-								<ReactMarkdown
-									remarkPlugins={[remarkGfm]}
-									components={{
-										a: ({ children, href }) => (
-											<a href={href} target="_blank" rel="noreferrer">
-												{children}
-											</a>
-										),
-									}}
-								>
-									{article.body || ""}
-								</ReactMarkdown>
-							</div>
-							<p>{article.attribution}</p>
-							<a href={article.source_url} target="_blank" rel="noreferrer">
-								{t("featureAvailability.readSource")}
-							</a>
-							{button(t("featureAvailability.back"), () => setArticle(null))}
-						</NeumorphCard>
-					) : (
-						articles.map((item) => (
-							<NeumorphCard key={item.id} className="p-6 space-y-3">
-								<h2>{item.title}</h2>
-								<p>{item.attribution}</p>
-								{button(
-									t("featureAvailability.read"),
-									() =>
-										void run(async () =>
-											setArticle(
-												await productApi.request<Article>(
-													`/articles/${item.id}`,
-													{ public: true, cache: true },
-												),
-											),
-										),
-								)}
-							</NeumorphCard>
-						))
-					)}
-					{!article &&
-						nextOffset !== null &&
-						button(
-							t("featureAvailability.moreArticles"),
-							() => void run(() => loadArticles(nextOffset)),
-						)}
-					{articlesLoading && !articles.length && (
-						<p role="status">{t("common.loading")}</p>
-					)}
-					{!articlesLoading && !article && !articles.length ? (
-						<p>{t("featureAvailability.noArticles")}</p>
-					) : null}
-				</>
-			) : !account ? (
-				<div className="space-y-4">
-					<ChatEmptyState
-						language={language}
-						accessLabel={accessLabel}
-						starters={starters}
-						onStarter={(question) => {
-							setPrompt(question);
-							guestInput.current?.focus();
-						}}
-					/>
-					<Composer
-						language={language}
-						value={prompt}
-						onChange={setPrompt}
-						placeholder={t("commentaryChat.placeholder")}
-						inputRef={guestInput}
-					/>
-					{button(
-						t("commentaryChat.startFree"),
-						() =>
-							void run(async () => {
-								const result = await productApi.request<{ token: string }>(
-									"/auth/guest",
-									{ method: "POST", public: true },
-								);
-								setAccount(await acceptSessionToken(result.token));
-							}),
-					)}
-					{signIn}
-				</div>
-			) : (
-				<ChatPanel
+			<Sheet
+				open={sheet === "signIn"}
+				title={t("commentaryChat.signInTitle")}
+				closeLabel={t("commentaryChat.close")}
+				onClose={() => setSheet(null)}
+			>
+				<ProductSignIn
 					language={language}
-					chat={chat}
+					account={account}
 					busy={busy}
 					run={run}
-					prompt={prompt}
-					setPrompt={setPrompt}
-					accessLabel={accessLabel}
-					starters={starters}
-					onSend={(question) => void send(question)}
-					quota={
-						<QuotaNotice
-							language={language}
-							onReadArticles={readArticles}
-							connect={
-								!canConnect
-									? null
-									: registered
-										? button(t("commentaryChat.connectAi"), () => {
-												providerSection.current?.scrollIntoView({
-													block: "start",
-												});
-												providerSection.current?.focus();
-											})
-										: signIn
-							}
-						/>
-					}
+					onStatus={onError}
 				/>
-			)}
-			{providerPanel ? (
-				<div ref={providerSection} tabIndex={-1} className="outline-none">
-					{providerPanel}
-				</div>
+			</Sheet>
+			{canConnect && registered ? (
+				<ProviderSheet
+					language={language}
+					open={sheet === "providers"}
+					onClose={() => setSheet(null)}
+					busy={busy}
+					run={run}
+					providers={capabilities.ai.providers}
+					connections={connections}
+					setConnections={setConnections}
+				/>
 			) : null}
-			{mode === "articles" && canConnect && !registered ? signIn : null}
+		</>
+	);
+	if (mode === "articles")
+		return (
+			<>
+				{articles}
+				{connect && !capabilities.ai.available ? (
+					<div className="mx-auto flex max-w-[44rem] justify-center pb-10">
+						<button
+							type="button"
+							aria-haspopup="dialog"
+							onClick={connect.onSelect}
+							className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[13px] font-semibold text-[var(--accent-deep)] dark:text-[var(--accent)] hover:bg-[var(--accent-glow)]"
+						>
+							<Sparkles size={14} aria-hidden="true" />
+							{connect.label}
+						</button>
+					</div>
+				) : null}
+				{sheets}
+			</>
+		);
+	return (
+		<>
+			<ChatPanel
+				language={language}
+				chat={chat}
+				busy={busy}
+				run={run}
+				accountId={accountId}
+				context={context}
+				contextLabel={contextLabel(context, language)}
+				prompt={prompt}
+				setPrompt={setPrompt}
+				note={
+					connected
+						? t("featureAvailability.providerAi", {
+								provider: connected.provider,
+							})
+						: t("featureAvailability.sharedAi")
+				}
+				starters={starterQuestions(context, language)}
+				onSend={(question, replace) => void send(question, replace)}
+				onStop={stop}
+				onReadArticles={() => onMode("articles")}
+				menu={menu}
+				quota={
+					<QuotaNotice
+						language={language}
+						onReadArticles={() => onMode("articles")}
+						action={connect}
+					/>
+				}
+			/>
+			{sheets}
 		</>
 	);
 }

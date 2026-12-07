@@ -5,6 +5,7 @@ import { SupportScreen } from "./components/SupportScreen";
 import { DonationPage } from "./components/DonationPage";
 import type { CommentaryContext } from "@davar/shared/productContracts";
 import { CalendarPanel } from "./features/calendar/CalendarPanel";
+import { CommentaryScreen } from "./features/commentary/CommentaryScreen";
 import { ProductScreen } from "./components/ProductScreen";
 import type { ReactNode } from "react";
 import type { BesorahLanguage } from "@davar/shared/greekBesorah";
@@ -103,13 +104,10 @@ export function renderNonVerseScreen({
 		case "widgets":
 			return <CalendarPanel language={language} />;
 		case "assemblies":
+			return <ProductScreen screen={screen} language={language} />;
 		case "commentary":
 			return (
-				<ProductScreen
-					screen={screen}
-					language={language}
-					context={commentaryContext}
-				/>
+				<CommentaryScreen language={language} context={commentaryContext} />
 			);
 		case "home":
 			return (

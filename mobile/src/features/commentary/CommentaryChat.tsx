@@ -1,28 +1,43 @@
-import { useEffect, useState } from "react";
-import { Animated, Linking, Pressable, Text, View } from "react-native";
+import { type ReactNode, useEffect, useState } from "react";
+import {
+	Animated,
+	Modal,
+	Pressable,
+	ScrollView,
+	Text,
+	TextInput,
+	View,
+} from "react-native";
 import Markdown from "react-native-markdown-display";
 import {
-	ArrowLeft,
-	ArrowRight,
+	ArrowUp,
 	BookOpen,
 	Check,
+	ChevronDown,
 	Copy as CopyIcon,
+	ExternalLink,
 	Lock,
+	Pencil,
 	RefreshCw,
-	Sparkles,
+	Square,
+	X,
 } from "lucide-react-native";
 import {
 	chatStore,
 	citedMarkdown,
 	idleChat,
 	type Reply,
+	replyInProgress,
+	type Starter,
 	scheduleCopiedReset,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
-import type { ChatMessage } from "@davar/shared/productContracts";
+import type { ChatMessage, Citation } from "@davar/shared/productContracts";
 import { useTranslation } from "@/src/i18n/useTranslation";
-import { Action, useProductStyle } from "../product/ui";
+import { useProductStyle } from "../product/ui";
+
+type Icon = typeof BookOpen;
 
 export function useChat() {
 	const [state, setState] = useState(idleChat);
@@ -30,64 +45,196 @@ export function useChat() {
 	return { ...store, state };
 }
 
-function openSource(url: string) {
-	if (/^https?:\/\//i.test(url)) void Linking.openURL(url);
-}
-
-function useChatColors() {
+export function useChatColors() {
 	const { colors, rtl } = useProductStyle();
 	const dark = colors.background === "#3C3836";
 	return {
 		colors,
 		rtl,
+		row: rtl ? ("row-reverse" as const) : ("row" as const),
+		start: rtl ? ("right" as const) : ("left" as const),
 		accent: dark ? colors.primaryLight : colors.primaryDeep,
 		glow: dark ? "#92B5E81A" : "#7AA0D61F",
+		raised: {
+			shadowColor: colors.shadowDark,
+			shadowOffset: { width: 4, height: 4 },
+			shadowOpacity: 0.35,
+			shadowRadius: 10,
+			elevation: 3,
+		},
 	};
 }
 
-export function UserBubble({ text }: { text: string }) {
+export function IconButton({
+	label,
+	icon: Glyph,
+	onPress,
+	disabled,
+	size = 40,
+}: {
+	label: string;
+	icon: Icon;
+	onPress: () => void;
+	disabled?: boolean;
+	size?: number;
+}) {
+	const { colors } = useChatColors();
+	return (
+		<Pressable
+			accessibilityRole="button"
+			accessibilityLabel={label}
+			accessibilityState={{ disabled: !!disabled }}
+			hitSlop={4}
+			disabled={disabled}
+			onPress={onPress}
+			style={{
+				width: size,
+				height: size,
+				alignItems: "center",
+				justifyContent: "center",
+				opacity: disabled ? 0.4 : 1,
+			}}
+		>
+			<Glyph size={18} color={colors.textSecondary} strokeWidth={1.75} />
+		</Pressable>
+	);
+}
+
+export function Pill({
+	label,
+	icon: Glyph,
+	onPress,
+	disabled,
+}: {
+	label: string;
+	icon?: Icon;
+	onPress: () => void;
+	disabled?: boolean;
+}) {
+	const { row, accent } = useChatColors();
+	return (
+		<Pressable
+			accessibilityRole="button"
+			accessibilityLabel={label}
+			disabled={disabled}
+			onPress={onPress}
+			style={({ pressed }) => ({
+				flexDirection: row,
+				alignItems: "center",
+				gap: 6,
+				paddingVertical: 8,
+				paddingHorizontal: 12,
+				borderRadius: 999,
+				opacity: disabled ? 0.4 : pressed ? 0.6 : 1,
+			})}
+		>
+			{Glyph ? <Glyph size={14} color={accent} /> : null}
+			<Text style={{ fontFamily: "Inter_600SemiBold", fontSize: 13, color: accent }}>
+				{label}
+			</Text>
+		</Pressable>
+	);
+}
+
+export function Sheet({
+	open,
+	title,
+	onClose,
+	children,
+}: {
+	open: boolean;
+	title: string;
+	onClose: () => void;
+	children: ReactNode;
+}) {
+	const { t } = useTranslation();
+	const { colors, row, start } = useChatColors();
+	return (
+		<Modal visible={open} transparent animationType="slide" onRequestClose={onClose}>
+			<Pressable
+				accessibilityLabel={t("commentaryChat.close")}
+				onPress={onClose}
+				style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.3)" }}
+			/>
+			<View
+				accessibilityViewIsModal
+				style={{
+					maxHeight: "85%",
+					backgroundColor: colors.background,
+					borderTopLeftRadius: 28,
+					borderTopRightRadius: 28,
+					paddingHorizontal: 24,
+					paddingTop: 16,
+					paddingBottom: 36,
+					gap: 12,
+				}}
+			>
+				<View style={{ flexDirection: row, alignItems: "center", gap: 12 }}>
+					<Text
+						accessibilityRole="header"
+						style={{
+							flex: 1,
+							fontFamily: "Inter_600SemiBold",
+							fontSize: 17,
+							color: colors.textPrimary,
+							textAlign: start,
+						}}
+					>
+						{title}
+					</Text>
+					<IconButton label={t("commentaryChat.close")} icon={X} onPress={onClose} />
+				</View>
+				<ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ gap: 12 }}>
+					{children}
+				</ScrollView>
+			</View>
+		</Modal>
+	);
+}
+
+export function Question({ text, onEdit }: { text: string; onEdit?: () => void }) {
 	const { t } = useTranslation();
 	const { colors, rtl } = useChatColors();
 	return (
-		<View
-			accessible
-			accessibilityLabel={`${t("commentaryChat.you")}: ${text}`}
-			style={{
-				alignSelf: rtl ? "flex-start" : "flex-end",
-				maxWidth: "85%",
-				paddingVertical: 10,
-				paddingHorizontal: 14,
-				borderRadius: 18,
-				backgroundColor: colors.primary,
-			}}
-		>
-			<Text
-				selectable
+		<View style={{ alignItems: rtl ? "flex-start" : "flex-end", gap: 2 }}>
+			<View
+				accessible
+				accessibilityLabel={`${t("commentaryChat.you")}: ${text}`}
 				style={{
-					fontFamily: "Inter_500Medium",
-					fontSize: 14,
-					lineHeight: 21,
-					color: "#FFFFFF",
-					writingDirection: rtl ? "rtl" : "ltr",
+					maxWidth: "85%",
+					paddingVertical: 10,
+					paddingHorizontal: 16,
+					borderRadius: 20,
+					backgroundColor: colors.surfaceElevated,
 				}}
 			>
-				{text}
-			</Text>
+				<Text
+					selectable
+					style={{
+						fontFamily: "Inter_400Regular",
+						fontSize: 15,
+						lineHeight: 22,
+						color: colors.textPrimary,
+						writingDirection: rtl ? "rtl" : "ltr",
+					}}
+				>
+					{text}
+				</Text>
+			</View>
+			{onEdit ? (
+				<IconButton label={t("commentaryChat.edit")} icon={Pencil} size={32} onPress={onEdit} />
+			) : null}
 		</View>
 	);
 }
 
-export function Typing() {
+export function Thinking() {
 	const { t } = useTranslation();
-	const { colors, rtl, accent } = useChatColors();
+	const { colors, row, accent } = useChatColors();
 	const [pulse] = useState(() => new Animated.Value(0));
 	useEffect(() => {
 		const loop = Animated.loop(
-			Animated.timing(pulse, {
-				toValue: 1,
-				duration: 900,
-				useNativeDriver: true,
-			}),
+			Animated.timing(pulse, { toValue: 1, duration: 900, useNativeDriver: true }),
 		);
 		loop.start();
 		return () => loop.stop();
@@ -95,381 +242,479 @@ export function Typing() {
 	return (
 		<View
 			accessible
-			accessibilityLabel={t("commentaryChat.writing")}
-			style={{
-				alignSelf: rtl ? "flex-end" : "flex-start",
-				flexDirection: "row",
-				gap: 6,
-				paddingVertical: 14,
-				paddingHorizontal: 16,
-				borderRadius: 12,
-				borderWidth: 1,
-				borderColor: colors.border,
-				backgroundColor: colors.surfaceElevated,
-			}}
+			accessibilityLiveRegion="polite"
+			style={{ flexDirection: row, alignItems: "center", gap: 8 }}
 		>
-			{[0, 1, 2].map((dot) => (
-				<Animated.View
-					key={dot}
-					style={{
-						width: 6,
-						height: 6,
-						borderRadius: 3,
-						backgroundColor: accent,
-						opacity: pulse.interpolate({
-							inputRange: [0, 0.33, 0.66, 1],
-							outputRange: [0, 1, 2, 3].map((step) =>
-								step === dot + 1 ? 1 : 0.3,
-							),
-						}),
-					}}
-				/>
-			))}
+			<View style={{ flexDirection: "row", gap: 4 }}>
+				{[0, 1, 2].map((dot) => (
+					<Animated.View
+						key={dot}
+						style={{
+							width: 6,
+							height: 6,
+							borderRadius: 3,
+							backgroundColor: accent,
+							opacity: pulse.interpolate({
+								inputRange: [0, 0.33, 0.66, 1],
+								outputRange: [0, 1, 2, 3].map((step) => (step === dot + 1 ? 1 : 0.3)),
+							}),
+						}}
+					/>
+				))}
+			</View>
+			<Text style={{ fontFamily: "Inter_400Regular", fontSize: 14, color: colors.textSecondary }}>
+				{t("commentaryChat.writing")}
+			</Text>
 		</View>
 	);
 }
 
 function CopyAnswer({ text }: { text: string }) {
 	const { t } = useTranslation();
-	const { colors } = useChatColors();
 	const [copied, setCopied] = useState(false);
 	useEffect(() => scheduleCopiedReset(copied, setCopied), [copied]);
-	const Icon = copied ? Check : CopyIcon;
 	return (
-		<Pressable
-			accessibilityRole="button"
-			accessibilityLabel={t(copied ? "commentaryChat.copied" : "commentaryChat.copy")}
+		<IconButton
+			label={t(copied ? "commentaryChat.copied" : "commentaryChat.copy")}
+			icon={copied ? Check : CopyIcon}
 			onPress={async () => {
 				const Clipboard = await import("expo-clipboard");
 				await Clipboard.setStringAsync(text);
 				setCopied(true);
 			}}
-			style={{ width: 44, height: 44, alignItems: "center", justifyContent: "center" }}
+		/>
+	);
+}
+
+export function AnswerText({
+	content,
+	citations,
+	onCite,
+}: {
+	content: string;
+	citations: Citation[];
+	onCite: (citation: Citation) => void;
+}) {
+	const { t } = useTranslation();
+	const { colors, rtl, start, accent, glow } = useChatColors();
+	return (
+		<Markdown
+			rules={{
+				link: (node, children, _parents, styles) => {
+					const number = String(node.children[0]?.content ?? "");
+					const citation =
+						node.attributes.title === "citation" ? citations[Number(number) - 1] : undefined;
+					const chip = {
+						fontFamily: "Inter_600SemiBold",
+						fontSize: 11,
+						color: accent,
+						backgroundColor: glow,
+					};
+					if (node.attributes.title === "draft")
+						return (
+							<Text key={node.key} style={chip}>
+								{` ${number} `}
+							</Text>
+						);
+					if (!citation) return <Text key={node.key} style={styles.link}>{children}</Text>;
+					return (
+						<Text
+							key={node.key}
+							accessibilityRole="button"
+							accessibilityLabel={t("commentaryChat.citation", {
+								number,
+								label: commentaryCitationLabel(citation),
+							})}
+							onPress={() => onCite(citation)}
+							style={chip}
+						>
+							{` ${number} `}
+						</Text>
+					);
+				},
+			}}
+			style={{
+				body: {
+					color: colors.textPrimary,
+					fontFamily: "Inter_400Regular",
+					fontSize: 15,
+					lineHeight: 24,
+					writingDirection: rtl ? "rtl" : "ltr",
+					textAlign: start,
+				},
+				link: { color: accent },
+				code_inline: { color: colors.textPrimary, backgroundColor: colors.surfaceElevated },
+				blockquote: { color: colors.textPrimary, backgroundColor: colors.surfaceElevated },
+			}}
 		>
-			<Icon size={18} color={colors.textSecondary} strokeWidth={1.7} />
-		</Pressable>
+			{citedMarkdown({ content, citations })}
+		</Markdown>
+	);
+}
+
+function Sources({
+	citations,
+	onCite,
+}: {
+	citations: Citation[];
+	onCite: (citation: Citation) => void;
+}) {
+	const { t } = useTranslation();
+	const { colors, row, start, accent } = useChatColors();
+	const [open, setOpen] = useState(false);
+	return (
+		<View style={{ gap: 2 }}>
+			<Pressable
+				accessibilityRole="button"
+				accessibilityState={{ expanded: open }}
+				onPress={() => setOpen(!open)}
+				style={{ flexDirection: row, alignItems: "center", gap: 4, paddingVertical: 6 }}
+			>
+				<Text style={{ fontFamily: "Inter_600SemiBold", fontSize: 13, color: colors.textSecondary }}>
+					{t("commentaryChat.sourcesCount", { count: citations.length })}
+				</Text>
+				<ChevronDown
+					size={14}
+					color={colors.textSecondary}
+					style={{ transform: [{ rotate: open ? "180deg" : "0deg" }] }}
+				/>
+			</Pressable>
+			{open
+				? citations.map((citation, index) => (
+						<Pressable
+							key={`${citation.source_url} ${commentaryCitationLabel(citation)}`}
+							accessibilityRole="button"
+							onPress={() => onCite(citation)}
+							style={{ flexDirection: row, gap: 10, paddingVertical: 6 }}
+						>
+							<Text style={{ fontFamily: "Inter_600SemiBold", fontSize: 13, color: accent }}>
+								{index + 1}
+							</Text>
+							<Text
+								style={{
+									flex: 1,
+									fontFamily: "Inter_400Regular",
+									fontSize: 13,
+									color: colors.textSecondary,
+									textAlign: start,
+								}}
+							>
+								{commentaryCitationLabel(citation)}
+							</Text>
+						</Pressable>
+					))
+				: null}
+		</View>
 	);
 }
 
 export function Answer({
 	message,
 	reply,
-	onRetry,
+	onCite,
+	onRegenerate,
 }: {
 	message: ChatMessage;
 	reply: Reply;
-	onRetry?: () => void;
+	onCite: (citation: Citation) => void;
+	onRegenerate?: () => void;
 }) {
 	const { t } = useTranslation();
-	const { colors, rtl, accent } = useChatColors();
-	if (message.state === "pending") return <Typing />;
+	const { colors, row, start } = useChatColors();
+	if (message.state === "pending") return <Thinking />;
 	const citations = message.citations ?? [];
-	const settled = !(reply.kind === "revealing" && reply.messageId === message.id);
-	const chip = {
-		fontFamily: "Inter_600SemiBold",
-		fontSize: 11,
-		color: colors.secondary,
-		backgroundColor: colors.background,
-	};
+	const revealing = reply.kind === "revealing" && reply.messageId === message.id;
 	return (
-		<View
-			style={{
-				alignSelf: "stretch",
-				gap: 10,
-				padding: 14,
-				borderRadius: 12,
-				borderWidth: 1,
-				borderColor: colors.border,
-				backgroundColor: colors.surfaceElevated,
-			}}
-		>
+		<View accessibilityLabel={t("commentaryChat.davar")} style={{ gap: 6 }}>
 			{message.state === "failed" ? (
 				<Text
 					style={{
 						fontFamily: "Inter_400Regular",
 						fontSize: 14,
 						color: colors.textSecondary,
-						textAlign: rtl ? "right" : "left",
+						textAlign: start,
 					}}
 				>
 					{t("commentaryChat.answerFailed")}
 				</Text>
 			) : (
-				<Markdown
-					rules={{
-						link: (node, children, _parents, styles) => {
-							const href = String(node.attributes.href ?? "");
-							if (node.attributes.title !== "citation")
-								return (
-									<Text
-										key={node.key}
-										accessibilityRole="link"
-										style={styles.link}
-										onPress={() => openSource(href)}
-									>
-										{children}
-									</Text>
-								);
-							const number = String(node.children[0]?.content ?? "");
-							const citation = citations[Number(number) - 1];
-							return (
-								<Text
-									key={node.key}
-									accessibilityRole="link"
-									accessibilityLabel={t("commentaryChat.citation", {
-										number,
-										label: citation ? commentaryCitationLabel(citation) : href,
-									})}
-									style={chip}
-									onPress={() => openSource(href)}
-								>
-									{` ${number} `}
-								</Text>
-							);
-						},
-					}}
-					style={{
-						body: {
-							color: colors.textPrimary,
-							fontFamily: "Inter_400Regular",
-							fontSize: 14,
-							lineHeight: 22,
-							writingDirection: rtl ? "rtl" : "ltr",
-							textAlign: rtl ? "right" : "left",
-						},
-						link: { color: accent },
-						code_inline: {
-							color: colors.textPrimary,
-							backgroundColor: colors.background,
-						},
-						blockquote: {
-							color: colors.textPrimary,
-							backgroundColor: colors.background,
-						},
-					}}
-				>
-					{citedMarkdown({
-						content: visibleContent(reply, message),
-						citations: message.citations,
-					})}
-				</Markdown>
+				<AnswerText
+					content={visibleContent(reply, message)}
+					citations={citations}
+					onCite={onCite}
+				/>
 			)}
-			{settled && citations.length ? (
-				<View
-					accessibilityLabel={t("commentaryChat.sources")}
-					style={{
-						flexDirection: rtl ? "row-reverse" : "row",
-						flexWrap: "wrap",
-						gap: 6,
-					}}
-				>
-					{citations.map((source, index) => (
-						<Pressable
-							key={`${source.source_url} ${commentaryCitationLabel(source)}`}
-							accessibilityRole="link"
-							onPress={() => openSource(source.source_url)}
+			{revealing ? null : (
+				<>
+					{citations.length ? <Sources citations={citations} onCite={onCite} /> : null}
+					<View style={{ flexDirection: row, marginHorizontal: -10 }}>
+						{message.state === "complete" ? <CopyAnswer text={message.content} /> : null}
+						{onRegenerate ? (
+							<IconButton
+								label={t("commentaryChat.regenerate")}
+								icon={RefreshCw}
+								onPress={onRegenerate}
+							/>
+						) : null}
+					</View>
+				</>
+			)}
+		</View>
+	);
+}
+
+export function Suggestions({
+	label,
+	items,
+	onPick,
+}: {
+	label: string;
+	items: Starter[];
+	onPick: (question: string) => void;
+}) {
+	const { t } = useTranslation();
+	const { colors, row, start } = useChatColors();
+	return (
+		<View accessibilityLabel={label} style={{ flexDirection: row, flexWrap: "wrap", gap: 8 }}>
+			{items.map(({ key, params }) => {
+				const question = t(key, params);
+				return (
+					<Pressable
+						key={key}
+						accessibilityRole="button"
+						accessibilityLabel={question}
+						onPress={() => onPick(question)}
+						style={({ pressed }) => ({
+							paddingVertical: 10,
+							paddingHorizontal: 14,
+							borderRadius: 16,
+							backgroundColor: colors.surfaceElevated,
+							opacity: pressed ? 0.7 : 1,
+						})}
+					>
+						<Text
 							style={{
-								maxWidth: "100%",
-								paddingVertical: 6,
-								paddingHorizontal: 10,
-								borderRadius: 999,
-								borderWidth: 1,
-								borderColor: colors.border,
-								backgroundColor: colors.background,
+								fontFamily: "Inter_400Regular",
+								fontSize: 13,
+								lineHeight: 18,
+								color: colors.textPrimary,
+								textAlign: start,
 							}}
 						>
-							<Text style={{ ...chip, backgroundColor: undefined }}>
-								{`[${index + 1}] ${commentaryCitationLabel(source)}`}
-							</Text>
-						</Pressable>
-					))}
-				</View>
-			) : null}
-			{settled ? (
-				<View style={{ flexDirection: rtl ? "row-reverse" : "row", margin: -8 }}>
-					{message.state === "complete" ? <CopyAnswer text={message.content} /> : null}
-					{onRetry ? (
-						<Pressable
-							accessibilityRole="button"
-							accessibilityLabel={t("common.retry")}
-							onPress={onRetry}
-							style={{ width: 44, height: 44, alignItems: "center", justifyContent: "center" }}
-						>
-							<RefreshCw size={18} color={colors.textSecondary} strokeWidth={1.7} />
-						</Pressable>
-					) : null}
-				</View>
-			) : null}
+							{question}
+						</Text>
+					</Pressable>
+				);
+			})}
 		</View>
 	);
 }
 
-export function AccessBadge({ label }: { label: string }) {
-	const { rtl, accent, glow } = useChatColors();
-	return (
-		<View
-			style={{
-				alignSelf: rtl ? "flex-end" : "flex-start",
-				flexDirection: rtl ? "row-reverse" : "row",
-				gap: 6,
-				paddingVertical: 6,
-				paddingHorizontal: 10,
-				borderRadius: 999,
-				backgroundColor: glow,
-			}}
-		>
-			<Sparkles size={14} color={accent} />
-			<Text style={{ fontFamily: "Inter_600SemiBold", fontSize: 12, color: accent }}>
-				{label}
-			</Text>
-		</View>
-	);
-}
-
-export function FailureNotice({
+export function Notice({
+	title,
 	message,
-	onRetry,
-	disabled,
+	alert,
+	actions,
 }: {
+	title?: string;
 	message: string;
-	onRetry: () => void;
-	disabled: boolean;
+	alert?: boolean;
+	actions: ReactNode;
 }) {
-	const { t } = useTranslation();
-	const { colors, rtl } = useChatColors();
+	const { colors, row, start, accent, glow } = useChatColors();
 	return (
-		<View
-			accessibilityRole="alert"
-			style={{
-				gap: 10,
-				padding: 14,
-				borderRadius: 12,
-				borderWidth: 1,
-				borderColor: colors.border,
-				backgroundColor: colors.surfaceElevated,
-			}}
-		>
-			<Text
-				style={{
-					fontFamily: "Inter_400Regular",
-					fontSize: 14,
-					color: colors.textPrimary,
-					textAlign: rtl ? "right" : "left",
-				}}
-			>
-				{message}
-			</Text>
-			<Action label={t("common.retry")} onPress={onRetry} disabled={disabled} />
-		</View>
-	);
-}
-
-export function QuotaNotice({
-	onReadArticles,
-	onConnect,
-}: {
-	onReadArticles: () => void;
-	onConnect?: () => void;
-}) {
-	const { t } = useTranslation();
-	const { colors, accent, glow } = useChatColors();
-	return (
-		<View
-			style={{
-				alignItems: "center",
-				gap: 12,
-				padding: 20,
-				borderRadius: 12,
-				borderWidth: 1,
-				borderColor: colors.border,
-				backgroundColor: colors.surfaceElevated,
-			}}
-		>
-			<View
-				style={{
-					width: 56,
-					height: 56,
-					borderRadius: 28,
-					alignItems: "center",
-					justifyContent: "center",
-					backgroundColor: glow,
-				}}
-			>
-				<Lock size={24} color={accent} />
-			</View>
-			<Text
-				accessibilityRole="header"
-				style={{
-					fontFamily: "Manrope_600SemiBold",
-					fontSize: 22,
-					textAlign: "center",
-					color: colors.textPrimary,
-				}}
-			>
-				{t("commentaryChat.quotaTitle")}
-			</Text>
+		<View accessibilityRole={alert ? "alert" : undefined} style={{ gap: 8 }}>
+			{title ? (
+				<>
+					<View
+						style={{
+							width: 40,
+							height: 40,
+							borderRadius: 20,
+							alignItems: "center",
+							justifyContent: "center",
+							backgroundColor: glow,
+						}}
+					>
+						<Lock size={18} color={accent} />
+					</View>
+					<Text
+						accessibilityRole="header"
+						style={{
+							fontFamily: "Inter_600SemiBold",
+							fontSize: 19,
+							color: colors.textPrimary,
+							textAlign: start,
+						}}
+					>
+						{title}
+					</Text>
+				</>
+			) : null}
 			<Text
 				style={{
 					fontFamily: "Inter_400Regular",
 					fontSize: 14,
 					lineHeight: 21,
-					textAlign: "center",
 					color: colors.textSecondary,
+					textAlign: start,
 				}}
 			>
-				{t("commentaryChat.quotaArticles")}
-				{onConnect ? ` ${t("commentaryChat.quotaConnect")}` : ""}
+				{message}
 			</Text>
-			<View style={{ alignSelf: "stretch", gap: 8 }}>
-				<Action label={t("commentaryChat.readArticles")} onPress={onReadArticles} />
-				{onConnect ? (
-					<Action label={t("commentaryChat.connectAi")} onPress={onConnect} />
-				) : null}
-			</View>
+			<View style={{ flexDirection: row, flexWrap: "wrap", marginHorizontal: -12 }}>{actions}</View>
 		</View>
 	);
 }
 
-export function StarterRow({
-	label,
-	icon: Icon = BookOpen,
-	onPress,
+export function SourceSheet({
+	citation,
+	onClose,
+	onOpen,
 }: {
-	label: string;
-	icon?: typeof BookOpen;
-	onPress: () => void;
+	citation: Citation | null;
+	onClose: () => void;
+	onOpen: (url: string) => void;
 }) {
-	const { colors, rtl, accent } = useChatColors();
-	const Arrow = rtl ? ArrowLeft : ArrowRight;
+	const { t } = useTranslation();
+	const { colors, start, accent, rtl } = useChatColors();
 	return (
-		<Pressable
-			accessibilityRole="button"
-			accessibilityLabel={label}
-			onPress={onPress}
-			style={{
-				flexDirection: rtl ? "row-reverse" : "row",
-				alignItems: "center",
-				gap: 10,
-				padding: 14,
-				borderRadius: 12,
-				borderWidth: 1,
-				borderColor: colors.border,
-				backgroundColor: colors.surfaceElevated,
-			}}
+		<Sheet
+			open={!!citation}
+			title={citation?.title || citation?.attribution || t("commentaryChat.sources")}
+			onClose={onClose}
 		>
-			<Icon size={18} color={accent} strokeWidth={1.7} />
-			<Text
+			{citation?.excerpt ? (
+				<Text
+					selectable
+					style={{
+						fontFamily: "Inter_400Regular",
+						fontSize: 15,
+						lineHeight: 24,
+						color: colors.textPrimary,
+						textAlign: start,
+						writingDirection: rtl ? "rtl" : "ltr",
+						borderLeftWidth: rtl ? 0 : 2,
+						borderRightWidth: rtl ? 2 : 0,
+						borderColor: accent,
+						paddingHorizontal: 14,
+					}}
+				>
+					{citation.excerpt}
+				</Text>
+			) : null}
+			{citation ? (
+				<>
+					<Text style={{ fontFamily: "Inter_400Regular", fontSize: 13, color: colors.textSecondary, textAlign: start }}>
+						{[commentaryCitationLabel(citation), citation.attribution].filter(Boolean).join(" · ")}
+					</Text>
+					<View style={{ alignItems: rtl ? "flex-end" : "flex-start", marginHorizontal: -12 }}>
+						<Pill
+							label={t("commentaryChat.openSource")}
+							icon={ExternalLink}
+							onPress={() => onOpen(citation.source_url)}
+						/>
+					</View>
+				</>
+			) : null}
+		</Sheet>
+	);
+}
+
+export function Composer({
+	value,
+	onChange,
+	reply,
+	placeholder,
+	note,
+	editing,
+	onCancelEdit,
+	onSend,
+	onStop,
+	disabled,
+}: {
+	value: string;
+	onChange: (value: string) => void;
+	reply: Reply;
+	placeholder: string;
+	note: string;
+	editing: boolean;
+	onCancelEdit: () => void;
+	onSend: () => void;
+	onStop: () => void;
+	disabled: boolean;
+}) {
+	const { t } = useTranslation();
+	const { colors, row, start, raised } = useChatColors();
+	const inProgress = replyInProgress(reply);
+	const canSend = !disabled && !!value.trim() && !inProgress;
+	return (
+		<View style={{ paddingHorizontal: 16, paddingTop: 6, paddingBottom: 8, gap: 6 }}>
+			{editing ? (
+				<View style={{ flexDirection: row, alignItems: "center", gap: 6, paddingHorizontal: 8 }}>
+					<Pencil size={14} color={colors.textSecondary} />
+					<Text style={{ flex: 1, fontFamily: "Inter_400Regular", fontSize: 13, color: colors.textSecondary, textAlign: start }}>
+						{t("commentaryChat.editing")}
+					</Text>
+					<Pill label={t("commentaryChat.cancelEdit")} onPress={onCancelEdit} />
+				</View>
+			) : null}
+			<View
 				style={{
-					flex: 1,
-					fontFamily: "Inter_500Medium",
-					fontSize: 14,
-					color: colors.textPrimary,
-					textAlign: rtl ? "right" : "left",
+					flexDirection: row,
+					alignItems: "flex-end",
+					gap: 8,
+					padding: 6,
+					paddingStart: 18,
+					borderRadius: 26,
+					backgroundColor: colors.background,
+					...raised,
 				}}
 			>
-				{label}
+				<TextInput
+					testID="commentary-input"
+					accessibilityLabel={t("commentaryChat.composerLabel")}
+					placeholder={placeholder}
+					placeholderTextColor={colors.textSecondary}
+					value={value}
+					onChangeText={onChange}
+					multiline
+					style={{
+						flex: 1,
+						maxHeight: 160,
+						minHeight: 40,
+						paddingVertical: 10,
+						color: colors.textPrimary,
+						fontFamily: "Inter_400Regular",
+						fontSize: 15,
+						textAlign: start,
+					}}
+				/>
+				<Pressable
+					testID="commentary-send"
+					accessibilityRole="button"
+					accessibilityLabel={t(inProgress ? "commentaryChat.stop" : "commentaryChat.send")}
+					disabled={!inProgress && !canSend}
+					onPress={inProgress ? onStop : onSend}
+					style={{
+						width: 40,
+						height: 40,
+						borderRadius: 20,
+						alignItems: "center",
+						justifyContent: "center",
+						backgroundColor: inProgress || canSend ? colors.primary : colors.surfaceElevated,
+					}}
+				>
+					{inProgress ? (
+						<Square size={14} color="#FFFFFF" fill="#FFFFFF" />
+					) : (
+						<ArrowUp size={18} color={canSend ? "#FFFFFF" : colors.textSecondary} />
+					)}
+				</Pressable>
+			</View>
+			<Text style={{ fontFamily: "Inter_400Regular", fontSize: 11, color: colors.textSecondary, textAlign: "center" }}>
+				{note}
 			</Text>
-			<Arrow size={16} color={colors.textSecondary} />
-		</Pressable>
+		</View>
 	);
 }

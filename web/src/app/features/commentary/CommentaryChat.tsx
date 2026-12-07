@@ -1,34 +1,45 @@
 import {
 	type ChatState,
-	type ConversationSummary,
 	type ChatStore,
+	type ConversationSummary,
 	chatStore,
 	citedMarkdown,
 	conversationSummaries,
+	draftMarkdown,
+	draftText,
+	followUpQuestions,
+	historyWith,
 	idleChat,
+	lastQuestion,
 	pendingQuestion,
 	type Reply,
 	replyInProgress,
-	retryQuestion,
 	type Starter,
 	scheduleCopiedReset,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
-import { openConversation } from "@davar/shared/commentaryRequests";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
-import type { ChatMessage } from "@davar/shared/productContracts";
+import { openConversation } from "@davar/shared/commentaryRequests";
+import type {
+	ChatMessage,
+	Citation,
+	CommentaryContext,
+} from "@davar/shared/productContracts";
 import {
 	ArrowDown,
 	ArrowUp,
+	BookOpen,
 	Check,
+	ChevronDown,
 	Copy,
 	Eraser,
+	ExternalLink,
 	History,
 	Lock,
-	type LucideIcon,
+	MoreHorizontal,
+	Pencil,
 	Plus,
 	RefreshCw,
-	Sparkles,
 	Square,
 	Trash2,
 } from "lucide-react";
@@ -38,26 +49,35 @@ import {
 	useCallback,
 	useEffect,
 	useLayoutEffect,
+	useMemo,
 	useRef,
 	useState,
 } from "react";
-import ReactMarkdown from "react-markdown";
+import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import { productApi } from "../../services/productApi";
+import {
+	focusRing,
+	IconButton,
+	Menu,
+	type MenuItem,
+	raised,
+	Sheet,
+} from "./CommentaryOverlays";
 
 type Translate = ReturnType<typeof useTranslation>["t"];
 
 export type Chat = ChatStore & { state: ChatState };
 
-const focusRing =
-	"focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-deep)]";
-const iconButton = `inline-flex size-11 shrink-0 items-center justify-center rounded-full text-[var(--text-secondary)] hover:bg-[var(--muted)] disabled:opacity-50 ${focusRing}`;
-const textButton = `inline-flex items-center gap-2 rounded-full border border-[var(--neomorph-border)] bg-[var(--background)] px-4 py-2 text-[13px] font-semibold text-[var(--accent-deep)] disabled:opacity-50 ${focusRing}`;
-const card =
-	"rounded-xl border border-[var(--neomorph-border)] bg-[var(--surface-elevated)]";
-const sourceChip = `inline-flex max-w-full rounded-full border border-[var(--neomorph-border)] bg-[var(--background)] px-2.5 py-1.5 text-[11px] font-semibold leading-snug text-[var(--copper-base)] break-words ${focusRing}`;
-const inlineChip = `mx-0.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full border border-[var(--neomorph-border)] bg-[var(--background)] px-1 align-super text-[10px] font-semibold leading-none text-[var(--copper-base)] no-underline ${focusRing}`;
+const column = "mx-auto w-full max-w-[44rem] px-4 sm:px-6";
+const pill = `inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-[13px] font-semibold text-[var(--accent-deep)] dark:text-[var(--accent)] hover:bg-[var(--accent-glow)] disabled:opacity-40 ${focusRing}`;
+const suggestion = `rounded-2xl bg-[var(--surface-elevated)] px-4 py-2.5 text-start text-[13px] leading-snug text-[var(--text-primary)] hover:bg-[var(--accent-glow)] ${focusRing}`;
+const noCitations: Citation[] = [];
+const citationChip =
+	"mx-0.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[var(--accent-glow)] px-1 align-[0.2em] text-[10px] font-semibold leading-none text-[var(--accent-deep)] dark:text-[var(--accent)]";
+const prose =
+	"break-words text-[15px] leading-7 [&_li]:my-1 [&_ol]:list-decimal [&_ol]:ps-5 [&_p+p]:mt-4 [&_p]:my-0 [&_ul]:list-disc [&_ul]:ps-5 [&_strong]:font-semibold";
 
 export function useChat(): Chat {
 	const [state, setState] = useState(idleChat);
@@ -65,130 +85,133 @@ export function useChat(): Chat {
 	return { ...store, state };
 }
 
-function IconButton({
+function Suggestions({
 	label,
-	icon: Icon,
-	onClick,
-	disabled,
-	className = "",
-	expanded,
+	items,
+	t,
+	onPick,
 }: {
 	label: string;
-	icon: LucideIcon;
-	onClick: () => void;
-	disabled?: boolean;
-	className?: string;
-	expanded?: boolean;
+	items: Starter[];
+	t: Translate;
+	onPick: (question: string) => void;
 }) {
 	return (
-		<button
-			type="button"
-			aria-label={label}
-			title={label}
-			aria-expanded={expanded}
-			disabled={disabled}
-			onClick={onClick}
-			className={`${iconButton} ${className}`}
-		>
-			<Icon size={20} strokeWidth={1.7} aria-hidden="true" />
-		</button>
+		<ul aria-label={label} className="flex flex-wrap gap-2">
+			{items.map(({ key, params }) => {
+				const question = t(key, params);
+				return (
+					<li key={key}>
+						<button
+							type="button"
+							onClick={() => onPick(question)}
+							className={suggestion}
+						>
+							{question}
+						</button>
+					</li>
+				);
+			})}
+		</ul>
 	);
 }
 
-export function ChatEmptyState({
-	language,
-	accessLabel,
+function EmptyState({
+	t,
 	starters,
 	onStarter,
 }: {
-	language: AppLanguage;
-	accessLabel: string;
+	t: Translate;
 	starters: Starter[];
 	onStarter: (question: string) => void;
 }) {
-	const { t } = useTranslation(language);
 	return (
-		<div className="space-y-4">
-			<h2 className="text-[28px] font-semibold leading-tight">
+		<div className="flex min-h-full flex-col justify-end gap-6 pb-2 pt-10">
+			<h2 className="font-['Manrope',_'Inter',_sans-serif] text-[28px] leading-tight sm:text-[32px]">
 				{t("commentaryChat.title")}
 			</h2>
-			<p className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-glow)] px-2.5 py-1.5 text-xs font-semibold text-[var(--accent-deep)]">
-				<Sparkles size={14} aria-hidden="true" />
-				{accessLabel}
-			</p>
-			<ul className="flex flex-wrap gap-2.5">
-				{starters.map(({ key, params }) => {
-					const question = t(key, params);
-					return (
-						<li key={key}>
-							<button
-								type="button"
-								onClick={() => onStarter(question)}
-								className={`rounded-full border border-[var(--neomorph-border)] bg-[var(--surface-elevated)] px-3.5 py-2.5 text-start text-[13px] font-semibold text-[var(--accent-deep)] ${focusRing}`}
-							>
-								{question}
-							</button>
-						</li>
-					);
-				})}
-			</ul>
+			<Suggestions
+				label={t("commentaryChat.startersLabel")}
+				items={starters}
+				t={t}
+				onPick={onStarter}
+			/>
 		</div>
 	);
 }
 
-export function Composer({
-	language,
+function Composer({
+	t,
 	value,
 	onChange,
-	placeholder,
 	inputRef,
 	reply,
+	placeholder,
+	note,
+	editing,
+	onCancelEdit,
 	onSend,
 	onStop,
-	disabled = false,
+	disabled,
 }: {
-	language: AppLanguage;
+	t: Translate;
 	value: string;
 	onChange: (value: string) => void;
-	placeholder: string;
 	inputRef: RefObject<HTMLTextAreaElement | null>;
-	reply?: Reply;
-	onSend?: () => void;
-	onStop?: () => void;
-	disabled?: boolean;
+	reply: Reply;
+	placeholder: string;
+	note: string;
+	editing: boolean;
+	onCancelEdit: () => void;
+	onSend: () => void;
+	onStop: () => void;
+	disabled: boolean;
 }) {
-	const { t } = useTranslation(language);
-	const inProgress = !!reply && replyInProgress(reply);
+	const inProgress = replyInProgress(reply);
 	const canSend = !disabled && !!value.trim() && !inProgress;
 	useLayoutEffect(() => {
 		const field = inputRef.current;
 		if (!field) return;
 		field.style.height = "auto";
-		if (value) field.style.height = `${Math.min(field.scrollHeight, 160)}px`;
+		if (value) field.style.height = `${Math.min(field.scrollHeight, 200)}px`;
 	}, [value, inputRef]);
 	return (
-		<div className="flex items-end gap-2 border-t border-[var(--neomorph-border)] pt-3">
-			<textarea
-				ref={inputRef}
-				aria-label={t("commentaryChat.composerLabel")}
-				placeholder={placeholder}
-				rows={1}
-				value={value}
-				onChange={(event) => onChange(event.target.value)}
-				onKeyDown={(event) => {
-					if (
-						!onSend ||
-						event.key !== "Enter" ||
-						event.shiftKey ||
-						event.nativeEvent.isComposing
-					)
-						return;
-					event.preventDefault();
-					if (canSend) onSend();
-				}}
-				className={`max-h-40 min-h-11 flex-1 resize-none rounded-[22px] border border-transparent bg-[var(--surface-elevated)] px-4 py-2.5 text-sm leading-6 text-[var(--text-primary)] placeholder:text-[var(--text-secondary)] focus-visible:border-[var(--accent)] focus-visible:outline-none`}
-			/>
-			{onSend ? (
+		<div className={`${column} pb-3 pt-2`}>
+			{editing ? (
+				<p className="flex items-center gap-2 px-2 pb-2 text-[13px] text-[var(--text-secondary)]">
+					<Pencil size={14} aria-hidden="true" />
+					<span className="flex-1">{t("commentaryChat.editing")}</span>
+					<button
+						type="button"
+						onClick={onCancelEdit}
+						className={`rounded-full px-2 py-1 font-semibold text-[var(--accent-deep)] dark:text-[var(--accent)] ${focusRing}`}
+					>
+						{t("commentaryChat.cancelEdit")}
+					</button>
+				</p>
+			) : null}
+			<div
+				className={`flex items-end gap-2 rounded-[26px] bg-[var(--background)] p-1.5 ps-5 ${raised}`}
+			>
+				<textarea
+					ref={inputRef}
+					aria-label={t("commentaryChat.composerLabel")}
+					placeholder={placeholder}
+					rows={1}
+					value={value}
+					onChange={(event) => onChange(event.target.value)}
+					onKeyDown={(event) => {
+						if (
+							event.key !== "Enter" ||
+							event.shiftKey ||
+							event.nativeEvent.isComposing
+						)
+							return;
+						event.preventDefault();
+						if (canSend) onSend();
+					}}
+					className="max-h-[200px] min-h-10 flex-1 resize-none bg-transparent py-2 text-[15px] leading-6 text-[var(--text-primary)] outline-none placeholder:text-[var(--text-secondary)]"
+				/>
 				<button
 					type="button"
 					aria-label={t(
@@ -197,48 +220,66 @@ export function Composer({
 					title={t(inProgress ? "commentaryChat.stop" : "commentaryChat.send")}
 					disabled={!inProgress && !canSend}
 					onClick={inProgress ? onStop : onSend}
-					className={`inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-[var(--accent)] text-[var(--accent-foreground)] disabled:bg-[var(--muted)] disabled:text-[var(--text-secondary)] ${focusRing}`}
+					className={`inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-[var(--accent)] text-[var(--accent-foreground)] transition-colors disabled:bg-[var(--muted)] disabled:text-[var(--text-secondary)] ${focusRing}`}
 				>
 					{inProgress ? (
-						<Square size={16} fill="currentColor" aria-hidden="true" />
+						<Square size={14} fill="currentColor" aria-hidden="true" />
 					) : (
-						<ArrowUp size={20} aria-hidden="true" />
+						<ArrowUp size={18} aria-hidden="true" />
 					)}
 				</button>
-			) : null}
-		</div>
-	);
-}
-
-function UserBubble({ text, you }: { text: string; you: string }) {
-	return (
-		<div className="flex justify-end">
-			<p
-				dir="auto"
-				className="max-w-[85%] whitespace-pre-wrap break-words rounded-[18px] bg-[var(--accent)] px-3.5 py-2.5 text-sm font-medium text-[var(--accent-foreground)]"
-			>
-				<span className="sr-only">{you}: </span>
-				{text}
+			</div>
+			<p className="px-2 pt-2 text-center text-[11px] text-[var(--text-secondary)]">
+				{note}
 			</p>
 		</div>
 	);
 }
 
-function Typing({ label }: { label: string }) {
+function Question({
+	text,
+	t,
+	onEdit,
+}: {
+	text: string;
+	t: Translate;
+	onEdit?: () => void;
+}) {
 	return (
-		<div className="flex">
-			<div className={`${card} flex items-center gap-1.5 px-4 py-3.5`}>
-				<span className="sr-only">{label}</span>
-				{[0, 150, 300].map((delay) => (
+		<div className="group flex flex-col items-end gap-1">
+			<p
+				dir="auto"
+				className="max-w-[85%] whitespace-pre-wrap break-words rounded-[20px] bg-[var(--surface-elevated)] px-4 py-2.5 text-[15px] leading-6"
+			>
+				<span className="sr-only">{t("commentaryChat.you")}: </span>
+				{text}
+			</p>
+			{onEdit ? (
+				<IconButton
+					label={t("commentaryChat.edit")}
+					icon={Pencil}
+					onClick={onEdit}
+					className="size-8 opacity-70 group-hover:opacity-100"
+				/>
+			) : null}
+		</div>
+	);
+}
+
+function Thinking({ label }: { label: string }) {
+	return (
+		<p className="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
+			<span aria-hidden="true" className="flex gap-1">
+				{[0, 160, 320].map((delay) => (
 					<span
 						key={delay}
-						aria-hidden="true"
-						className="size-1.5 rounded-full bg-[var(--accent-deep)] motion-safe:animate-bounce"
+						className="size-1.5 rounded-full bg-[var(--accent)] motion-safe:animate-pulse"
 						style={{ animationDelay: `${delay}ms` }}
 					/>
 				))}
-			</div>
-		</div>
+			</span>
+			{label}
+		</p>
 	);
 }
 
@@ -256,119 +297,182 @@ function CopyButton({ text, t }: { text: string; t: Translate }) {
 	);
 }
 
+function citationName(
+	t: Translate,
+	citation: Citation | undefined,
+	number: string,
+) {
+	return t("commentaryChat.citation", {
+		number,
+		label: citation ? commentaryCitationLabel(citation) : "",
+	});
+}
+
+function Markdown({
+	content,
+	citations,
+	t,
+	onCite,
+}: {
+	content: string;
+	citations: Citation[];
+	t: Translate;
+	onCite: (citation: Citation) => void;
+}) {
+	const components = useMemo<Components>(
+		() => ({
+			a: ({ href, title, children }) => {
+				const number = String(children);
+				const citation = citations[Number(number) - 1];
+				if (title === "draft")
+					return (
+						<span aria-hidden="true" className={citationChip}>
+							{number}
+						</span>
+					);
+				if (title !== "citation" || !citation)
+					return (
+						<a
+							href={href}
+							target="_blank"
+							rel="noreferrer"
+							className={`underline underline-offset-2 ${focusRing}`}
+						>
+							{children}
+						</a>
+					);
+				return (
+					<button
+						type="button"
+						aria-label={citationName(t, citation, number)}
+						title={commentaryCitationLabel(citation)}
+						aria-haspopup="dialog"
+						onClick={() => onCite(citation)}
+						className={`${citationChip} hover:bg-[var(--accent-light)] ${focusRing}`}
+					>
+						{number}
+					</button>
+				);
+			},
+		}),
+		[citations, t, onCite],
+	);
+	return (
+		<div dir="auto" className={prose}>
+			<ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
+				{citedMarkdown({ content, citations })}
+			</ReactMarkdown>
+		</div>
+	);
+}
+
+function Sources({
+	citations,
+	t,
+	onCite,
+}: {
+	citations: Citation[];
+	t: Translate;
+	onCite: (citation: Citation) => void;
+}) {
+	const [open, setOpen] = useState(false);
+	return (
+		<div>
+			<button
+				type="button"
+				aria-expanded={open}
+				onClick={() => setOpen(!open)}
+				className={`-ms-3 ${pill} text-[var(--text-secondary)]`}
+			>
+				{t("commentaryChat.sourcesCount", { count: citations.length })}
+				<ChevronDown
+					size={14}
+					aria-hidden="true"
+					className={open ? "rotate-180" : ""}
+				/>
+			</button>
+			{open ? (
+				<ol
+					aria-label={t("commentaryChat.sources")}
+					className="mt-1 space-y-0.5"
+				>
+					{citations.map((citation, index) => (
+						<li
+							key={`${citation.source_url} ${commentaryCitationLabel(citation)}`}
+						>
+							<button
+								type="button"
+								dir="auto"
+								aria-haspopup="dialog"
+								onClick={() => onCite(citation)}
+								className={`flex w-full gap-3 rounded-xl px-2 py-1.5 text-start text-[13px] text-[var(--text-secondary)] hover:bg-[var(--muted)] ${focusRing}`}
+							>
+								<span className="font-semibold text-[var(--accent-deep)] dark:text-[var(--accent)]">
+									{index + 1}
+								</span>
+								<span className="min-w-0 flex-1">
+									{commentaryCitationLabel(citation)}
+								</span>
+							</button>
+						</li>
+					))}
+				</ol>
+			) : null}
+		</div>
+	);
+}
+
 function Answer({
 	message,
 	reply,
 	t,
-	onRetry,
+	onCite,
+	onRegenerate,
 }: {
 	message: ChatMessage;
 	reply: Reply;
 	t: Translate;
-	onRetry?: () => void;
+	onCite: (citation: Citation) => void;
+	onRegenerate?: () => void;
 }) {
-	const settled = !(
-		reply.kind === "revealing" && reply.messageId === message.id
-	);
-	const citations = message.citations ?? [];
+	const revealing =
+		reply.kind === "revealing" && reply.messageId === message.id;
+	const citations = message.citations ?? noCitations;
 	if (message.state === "pending")
-		return <Typing label={t("commentaryChat.writing")} />;
+		return <Thinking label={t("commentaryChat.writing")} />;
 	return (
-		<article
-			aria-label={t("commentaryChat.davar")}
-			className={`${card} space-y-3 p-3.5 sm:p-[18px]`}
-		>
+		<article aria-label={t("commentaryChat.davar")} className="space-y-3">
 			{message.state === "failed" ? (
 				<p className="text-sm text-[var(--text-secondary)]">
 					{t("commentaryChat.answerFailed")}
 				</p>
 			) : (
-				<div
-					dir="auto"
-					className="space-y-3 break-words text-sm leading-relaxed [&_ol]:list-decimal [&_ol]:ps-5 [&_ul]:list-disc [&_ul]:ps-5"
-				>
-					<ReactMarkdown
-						remarkPlugins={[remarkGfm]}
-						components={{
-							a: ({ href, title, children }) => {
-								if (title !== "citation")
-									return (
-										<a
-											href={href}
-											target="_blank"
-											rel="noreferrer"
-											className={`underline underline-offset-2 ${focusRing}`}
-										>
-											{children}
-										</a>
-									);
-								const number = String(children);
-								const citation = citations[Number(number) - 1];
-								const label = t("commentaryChat.citation", {
-									number,
-									label: citation
-										? commentaryCitationLabel(citation)
-										: (href ?? ""),
-								});
-								return (
-									<a
-										href={href}
-										target="_blank"
-										rel="noreferrer"
-										aria-label={label}
-										title={label}
-										className={inlineChip}
-									>
-										{children}
-									</a>
-								);
-							},
-						}}
-					>
-						{citedMarkdown({
-							content: visibleContent(reply, message),
-							citations: message.citations,
-						})}
-					</ReactMarkdown>
-				</div>
+				<Markdown
+					content={visibleContent(reply, message)}
+					citations={citations}
+					t={t}
+					onCite={onCite}
+				/>
 			)}
-			{settled && citations.length ? (
-				<ol
-					aria-label={t("commentaryChat.sources")}
-					className="flex flex-wrap gap-1.5"
-				>
-					{citations.map((citation, index) => (
-						<li
-							key={`${citation.source_url} ${commentaryCitationLabel(citation)}`}
-							className="max-w-full"
-						>
-							<a
-								dir="auto"
-								className={sourceChip}
-								href={citation.source_url}
-								target="_blank"
-								rel="noreferrer"
-							>
-								{`[${index + 1}] ${commentaryCitationLabel(citation)}`}
-							</a>
-						</li>
-					))}
-				</ol>
-			) : null}
-			{settled ? (
-				<div className="-mb-2 -ms-2 flex">
-					{message.state === "complete" ? (
-						<CopyButton text={message.content} t={t} />
+			{revealing ? null : (
+				<>
+					{citations.length ? (
+						<Sources citations={citations} t={t} onCite={onCite} />
 					) : null}
-					{onRetry ? (
-						<IconButton
-							label={t("common.retry")}
-							icon={RefreshCw}
-							onClick={onRetry}
-						/>
-					) : null}
-				</div>
-			) : null}
+					<div className="-ms-2.5 flex">
+						{message.state === "complete" ? (
+							<CopyButton text={message.content} t={t} />
+						) : null}
+						{onRegenerate ? (
+							<IconButton
+								label={t("commentaryChat.regenerate")}
+								icon={RefreshCw}
+								onClick={onRegenerate}
+							/>
+						) : null}
+					</div>
+				</>
+			)}
 		</article>
 	);
 }
@@ -378,36 +482,43 @@ function Failure({
 	t,
 	canRetry,
 	onRetry,
+	onReadArticles,
 	quota,
 }: {
 	reply: Extract<Reply, { kind: "failed" }>;
 	t: Translate;
 	canRetry: boolean;
 	onRetry: () => void;
+	onReadArticles: () => void;
 	quota: ReactNode;
 }) {
 	if (reply.failure === "quota") return quota;
 	return (
-		<div
-			role="alert"
-			className={`${card} flex flex-wrap items-center gap-3 p-3.5`}
-		>
-			<p className="flex-1 text-sm">
+		<div role="alert" className="space-y-2">
+			<p className="text-sm text-[var(--text-secondary)]">
 				{t(
 					reply.failure === "rate_limited"
 						? "commentaryChat.rateLimited"
 						: "featureAvailability.aiUnavailable",
 				)}
 			</p>
-			<button
-				type="button"
-				disabled={!canRetry}
-				onClick={onRetry}
-				className={textButton}
-			>
-				<RefreshCw size={16} aria-hidden="true" />
-				{t("common.retry")}
-			</button>
+			<div className="-ms-3 flex flex-wrap gap-1">
+				<button
+					type="button"
+					disabled={!canRetry}
+					onClick={onRetry}
+					className={pill}
+				>
+					<RefreshCw size={14} aria-hidden="true" />
+					{t("common.retry")}
+				</button>
+				{reply.failure === "unavailable" ? (
+					<button type="button" onClick={onReadArticles} className={pill}>
+						<BookOpen size={14} aria-hidden="true" />
+						{t("commentaryChat.readArticles")}
+					</button>
+				) : null}
+			</div>
 		</div>
 	);
 }
@@ -415,31 +526,143 @@ function Failure({
 export function QuotaNotice({
 	language,
 	onReadArticles,
-	connect,
+	action,
 }: {
 	language: AppLanguage;
 	onReadArticles: () => void;
-	connect: ReactNode;
+	action: { label: string; onSelect: () => void } | null;
 }) {
 	const { t } = useTranslation(language);
 	return (
-		<div className={`${card} flex flex-col items-center gap-3 p-5 text-center`}>
-			<span className="flex size-14 items-center justify-center rounded-full bg-[var(--accent-glow)] text-[var(--accent-deep)]">
-				<Lock size={24} aria-hidden="true" />
+		<section aria-labelledby="commentary-quota" className="space-y-3 py-2">
+			<span className="flex size-10 items-center justify-center rounded-full bg-[var(--accent-glow)] text-[var(--accent-deep)] dark:text-[var(--accent)]">
+				<Lock size={18} aria-hidden="true" />
 			</span>
-			<h3 className="text-[22px] font-semibold leading-tight">
+			<h3
+				id="commentary-quota"
+				className="text-[19px] font-semibold leading-snug"
+			>
 				{t("commentaryChat.quotaTitle")}
 			</h3>
 			<p className="text-sm text-[var(--text-secondary)]">
 				{t("commentaryChat.quotaArticles")}
-				{connect ? ` ${t("commentaryChat.quotaConnect")}` : ""}
+				{action ? ` ${t("commentaryChat.quotaConnect")}` : ""}
 			</p>
-			<div className="flex flex-wrap justify-center gap-2">
-				<button type="button" onClick={onReadArticles} className={textButton}>
+			<div className="-ms-3 flex flex-wrap gap-1">
+				<button type="button" onClick={onReadArticles} className={pill}>
+					<BookOpen size={14} aria-hidden="true" />
 					{t("commentaryChat.readArticles")}
 				</button>
+				{action ? (
+					<button
+						type="button"
+						aria-haspopup="dialog"
+						onClick={action.onSelect}
+						className={pill}
+					>
+						{action.label}
+					</button>
+				) : null}
 			</div>
-			{connect}
+		</section>
+	);
+}
+
+function SourceSheet({
+	citation,
+	t,
+	onClose,
+}: {
+	citation: Citation | null;
+	t: Translate;
+	onClose: () => void;
+}) {
+	return (
+		<Sheet
+			open={!!citation}
+			title={
+				citation?.title || citation?.attribution || t("commentaryChat.sources")
+			}
+			closeLabel={t("commentaryChat.close")}
+			onClose={onClose}
+		>
+			{citation ? (
+				<>
+					{citation.excerpt ? (
+						<blockquote
+							dir="auto"
+							className="border-s-2 border-[var(--accent)] ps-4 text-[15px] leading-7"
+						>
+							{citation.excerpt}
+						</blockquote>
+					) : null}
+					<p dir="auto" className="text-[13px] text-[var(--text-secondary)]">
+						{[commentaryCitationLabel(citation), citation.attribution]
+							.filter(Boolean)
+							.join(" · ")}
+					</p>
+					<a
+						href={citation.source_url}
+						target="_blank"
+						rel="noreferrer"
+						className={`-ms-3 ${pill}`}
+					>
+						<ExternalLink size={14} aria-hidden="true" />
+						{t("commentaryChat.openSource")}
+					</a>
+				</>
+			) : null}
+		</Sheet>
+	);
+}
+
+function HistoryList({
+	items,
+	current,
+	busy,
+	t,
+	onOpen,
+	onNew,
+}: {
+	items: ConversationSummary[] | null;
+	current?: string;
+	busy: boolean;
+	t: Translate;
+	onOpen: (id: string) => void;
+	onNew: () => void;
+}) {
+	return (
+		<div className="space-y-3">
+			<button
+				type="button"
+				disabled={busy}
+				onClick={onNew}
+				className={`-ms-1 ${pill}`}
+			>
+				<Plus size={15} aria-hidden="true" />
+				{t("commentaryChat.newConversation")}
+			</button>
+			{items?.length ? (
+				<ul className="space-y-0.5">
+					{items.map((item) => (
+						<li key={item.id}>
+							<button
+								type="button"
+								disabled={busy}
+								aria-current={item.id === current ? "true" : undefined}
+								onClick={() => onOpen(item.id)}
+								className={`w-full truncate rounded-xl px-3 py-2 text-start text-[13px] hover:bg-[var(--muted)] disabled:opacity-50 aria-[current]:bg-[var(--accent-glow)] aria-[current]:font-semibold ${focusRing}`}
+							>
+								{item.title || t("commentaryChat.untitled")}
+							</button>
+						</li>
+					))}
+				</ul>
+			) : items ? (
+				<p className="px-3 text-[13px] text-[var(--text-secondary)]">
+					{t("commentaryChat.noConversations")}
+				</p>
+			) : null}
 		</div>
 	);
 }
@@ -449,34 +672,49 @@ export function ChatPanel({
 	chat,
 	busy,
 	run,
+	accountId,
+	context,
+	contextLabel,
 	prompt,
 	setPrompt,
-	accessLabel,
+	note,
 	starters,
 	onSend,
+	onStop,
+	onReadArticles,
+	menu,
 	quota,
 }: {
 	language: AppLanguage;
 	chat: Chat;
 	busy: boolean;
 	run: (action: () => Promise<void>) => Promise<void>;
+	accountId?: string;
+	context?: CommentaryContext | null;
+	contextLabel: string | null;
 	prompt: string;
 	setPrompt: (prompt: string) => void;
-	accessLabel: string;
+	note: string;
 	starters: Starter[];
-	onSend: (question: string) => void;
+	onSend: (question: string, replace: boolean) => void;
+	onStop: () => void;
+	onReadArticles: () => void;
+	menu: MenuItem[];
 	quota: ReactNode;
 }) {
 	const { t } = useTranslation(language);
 	const { state, dispatch } = chat;
 	const { conversation, reply } = state;
 	const [history, setHistory] = useState<ConversationSummary[] | null>(null);
-	const [historyOpen, setHistoryOpen] = useState(false);
+	const [drawer, setDrawer] = useState(false);
 	const [atBottom, setAtBottom] = useState(true);
+	const [editing, setEditing] = useState(false);
+	const [citation, setCitation] = useState<Citation | null>(null);
 	const scroller = useRef<HTMLDivElement>(null);
 	const input = useRef<HTMLTextAreaElement>(null);
 	const pending = pendingQuestion(reply);
-	const inProgress = replyInProgress(reply);
+	const draft = draftText(reply);
+	const settled = reply.kind === "idle";
 	const loadHistory = useCallback(async () => {
 		setHistory(
 			conversationSummaries(
@@ -485,174 +723,169 @@ export function ChatPanel({
 		);
 	}, []);
 	useEffect(() => {
-		loadHistory().catch(() => undefined);
-	}, [loadHistory]);
+		if (accountId) loadHistory().catch(() => undefined);
+	}, [accountId, loadHistory]);
 	useLayoutEffect(() => {
 		const element = scroller.current;
 		if (element && atBottom) element.scrollTop = element.scrollHeight;
 	});
-	const items =
-		conversation && history && !history.some(({ id }) => id === conversation.id)
-			? [{ id: conversation.id, title: conversation.title }, ...history]
-			: history;
+	const items = historyWith(history, conversation);
 	const lastAnswer = conversation?.messages.at(-1);
-	const send = (question: string) => {
+	const previous = lastQuestion(conversation);
+	const send = (question: string, replace = false) => {
 		setAtBottom(true);
-		onSend(question);
+		setEditing(false);
+		onSend(question, replace);
 	};
-	const retry = (answerId: string) => {
-		const question = conversation && retryQuestion(conversation, answerId);
-		if (question) send(question);
+	const fill = (question: string) => {
+		setPrompt(question);
+		input.current?.focus();
 	};
 	const open = (id: string) => {
-		setHistoryOpen(false);
+		setDrawer(false);
 		setAtBottom(true);
+		setEditing(false);
 		dispatch({ type: "opening", conversationId: id });
 		void run(() => openConversation(productApi, dispatch, id));
 	};
-	const stop = () => {
-		if (reply.kind === "waiting" && !prompt.trim()) setPrompt(reply.question);
-		dispatch({ type: "stopped" });
+	const startNew = () => {
+		setDrawer(false);
+		setEditing(false);
+		dispatch({ type: "cleared" });
+		input.current?.focus();
 	};
+	const conversationItems: MenuItem[] = conversation
+		? [
+				{
+					label: t("commentaryChat.resetMemory"),
+					icon: Eraser,
+					disabled: busy,
+					onSelect: () =>
+						void run(async () => {
+							await productApi.request(
+								`/conversations/${conversation.id}/memory`,
+								{
+									method: "DELETE",
+								},
+							);
+						}),
+				},
+				{
+					label: t("commentaryChat.deleteConversation"),
+					icon: Trash2,
+					disabled: busy || replyInProgress(reply),
+					onSelect: () =>
+						void run(async () => {
+							await productApi.request(`/conversations/${conversation.id}`, {
+								method: "DELETE",
+							});
+							startNew();
+							setPrompt("");
+							setHistory(
+								(saved) =>
+									saved?.filter(({ id }) => id !== conversation.id) ?? null,
+							);
+						}),
+				},
+			]
+		: [];
+	const list = (
+		<HistoryList
+			items={items}
+			current={conversation?.id}
+			busy={busy}
+			t={t}
+			onOpen={open}
+			onNew={startNew}
+		/>
+	);
 	return (
-		<div className="flex h-[calc(100dvh-14rem)] min-h-[28rem] flex-col">
-			<div className="flex items-center gap-1 border-b border-[var(--neomorph-border)] pb-2">
-				<p className="min-w-0 flex-1 truncate text-[15px] font-semibold">
-					{conversation?.title}
-				</p>
-				<IconButton
-					label={t("commentaryChat.history")}
-					icon={History}
-					className="lg:hidden"
-					expanded={historyOpen}
-					disabled={busy}
-					onClick={() => {
-						setHistoryOpen(!historyOpen);
-						if (!historyOpen) void run(loadHistory);
-					}}
-				/>
-				<IconButton
-					label={t("commentaryChat.newConversation")}
-					icon={Plus}
-					disabled={busy}
-					onClick={() => {
-						setHistoryOpen(false);
-						dispatch({ type: "cleared" });
-						input.current?.focus();
-					}}
-				/>
-				{conversation ? (
-					<>
-						<IconButton
-							label={t("commentaryChat.resetMemory")}
-							icon={Eraser}
-							disabled={busy}
-							onClick={() =>
-								void run(async () => {
-									await productApi.request(
-										`/conversations/${conversation.id}/memory`,
-										{ method: "DELETE" },
-									);
-								})
-							}
-						/>
-						<IconButton
-							label={t("commentaryChat.deleteConversation")}
-							icon={Trash2}
-							disabled={busy || inProgress}
-							onClick={() =>
-								void run(async () => {
-									await productApi.request(
-										`/conversations/${conversation.id}`,
-										{
-											method: "DELETE",
-										},
-									);
-									dispatch({ type: "cleared" });
-									setPrompt("");
-									setHistory(
-										(previous) =>
-											previous?.filter(({ id }) => id !== conversation.id) ??
-											null,
-									);
-								})
-							}
-						/>
-					</>
-				) : null}
-			</div>
-			<div className="flex min-h-0 flex-1 gap-6">
-				<nav
-					aria-label={t("commentaryChat.historyLabel")}
-					className={`${historyOpen ? "flex" : "hidden"} min-h-0 w-full flex-col gap-2 overflow-y-auto py-4 lg:flex lg:w-[260px] lg:shrink-0 lg:border-e lg:border-[var(--neomorph-border)] lg:pe-4`}
-				>
-					<h2 className="text-[11px] font-bold uppercase tracking-[1px] text-[var(--text-secondary)]">
-						{t("commentaryChat.history")}
-					</h2>
-					{items?.length ? (
-						<ul className="space-y-2">
-							{items.map((item) => (
-								<li key={item.id}>
-									<button
-										type="button"
-										disabled={busy}
-										aria-current={
-											item.id === conversation?.id ? "true" : undefined
-										}
-										onClick={() => open(item.id)}
-										className={`w-full truncate rounded-[10px] border p-2.5 text-start text-[13px] disabled:opacity-50 ${item.id === conversation?.id ? "border-[var(--accent)]" : "border-transparent"} bg-[var(--surface-elevated)] ${focusRing}`}
-									>
-										{item.title || t("commentaryChat.untitled")}
-									</button>
-								</li>
-							))}
-						</ul>
-					) : items ? (
-						<p className="text-sm text-[var(--text-secondary)]">
-							{t("commentaryChat.noConversations")}
+		<div className="-mb-10 flex h-[calc(100dvh-9rem)] min-h-[30rem] gap-6 md:-mb-32">
+			<nav
+				aria-label={t("commentaryChat.historyLabel")}
+				className="hidden w-60 shrink-0 overflow-y-auto pt-1 lg:block"
+			>
+				{list}
+			</nav>
+			<section
+				aria-label={t("tabs.commentary")}
+				className="relative flex min-w-0 flex-1 flex-col"
+			>
+				<header className="flex items-center gap-1">
+					<IconButton
+						label={t("commentaryChat.history")}
+						icon={History}
+						popup="dialog"
+						className="lg:hidden"
+						disabled={busy}
+						onClick={() => {
+							setDrawer(true);
+							void run(loadHistory);
+						}}
+					/>
+					{contextLabel ? (
+						<p
+							dir="auto"
+							title={contextLabel}
+							className="min-w-0 truncate rounded-full bg-[var(--accent-glow)] px-3 py-1 text-[12px] font-semibold text-[var(--accent-deep)] dark:text-[var(--accent)]"
+						>
+							{contextLabel}
 						</p>
 					) : null}
-				</nav>
+					<p className="min-w-0 flex-1 truncate px-2 text-[13px] text-[var(--text-secondary)]">
+						{conversation?.title}
+					</p>
+					<IconButton
+						label={t("commentaryChat.newConversation")}
+						icon={Plus}
+						disabled={busy}
+						onClick={startNew}
+						className="lg:hidden"
+					/>
+					<Menu
+						label={t("commentaryChat.more")}
+						icon={MoreHorizontal}
+						items={[...menu, ...conversationItems]}
+					/>
+				</header>
 				<div
-					className={`${historyOpen ? "hidden" : "flex"} relative min-w-0 flex-1 flex-col lg:flex`}
+					ref={scroller}
+					aria-busy={reply.kind === "opening" || reply.kind === "waiting"}
+					onScroll={(event) => {
+						const element = event.currentTarget;
+						setAtBottom(
+							element.scrollHeight - element.scrollTop - element.clientHeight <
+								48,
+						);
+					}}
+					className="min-h-0 flex-1 overflow-y-auto [scrollbar-width:thin]"
 				>
-					<div
-						ref={scroller}
-						aria-busy={reply.kind === "opening" || reply.kind === "waiting"}
-						onScroll={(event) => {
-							const element = event.currentTarget;
-							setAtBottom(
-								element.scrollHeight -
-									element.scrollTop -
-									element.clientHeight <
-									48,
-							);
-						}}
-						className="min-h-0 flex-1 space-y-4 overflow-y-auto py-4"
-					>
+					<div className={`${column} flex min-h-full flex-col gap-8 py-6`}>
 						{reply.kind === "opening" ? (
 							<p className="text-sm text-[var(--text-secondary)]">
 								{t("commentaryChat.opening")}
 							</p>
 						) : (
 							<>
-								{!conversation && !pending ? (
-									<ChatEmptyState
-										language={language}
-										accessLabel={accessLabel}
-										starters={starters}
-										onStarter={(question) => {
-											setPrompt(question);
-											input.current?.focus();
-										}}
-									/>
+								{!conversation?.messages.length && !pending ? (
+									<EmptyState t={t} starters={starters} onStarter={fill} />
 								) : null}
-								{conversation?.messages.map((message) =>
+								{conversation?.messages.map((message, index) =>
 									message.role === "user" ? (
-										<UserBubble
+										<Question
 											key={message.id}
 											text={message.content}
-											you={t("commentaryChat.you")}
+											t={t}
+											onEdit={
+												settled &&
+												previous !== null &&
+												index === conversation.messages.length - 2
+													? () => {
+															setEditing(true);
+															fill(message.content);
+														}
+													: undefined
+											}
 										/>
 									) : (
 										<Answer
@@ -660,62 +893,105 @@ export function ChatPanel({
 											message={message}
 											reply={reply}
 											t={t}
-											onRetry={
-												message === lastAnswer && !pending
-													? () => retry(message.id)
+											onCite={setCitation}
+											onRegenerate={
+												message === lastAnswer && settled && previous !== null
+													? () => send(previous, true)
 													: undefined
 											}
 										/>
 									),
 								)}
-								{pending ? (
-									<UserBubble text={pending} you={t("commentaryChat.you")} />
+								{settled &&
+								lastAnswer?.role === "assistant" &&
+								lastAnswer.state === "complete" ? (
+									<Suggestions
+										label={t("commentaryChat.followUpsLabel")}
+										items={followUpQuestions(lastAnswer, context, language)}
+										t={t}
+										onPick={(question) => send(question)}
+									/>
 								) : null}
+								{pending ? <Question text={pending} t={t} /> : null}
 								{reply.kind === "waiting" ? (
-									<Typing label={t("commentaryChat.writing")} />
+									<Thinking label={t("commentaryChat.writing")} />
+								) : null}
+								{draft !== null ? (
+									<article
+										aria-label={t("commentaryChat.davar")}
+										aria-busy="true"
+									>
+										<Markdown
+											content={draftMarkdown(draft)}
+											citations={noCitations}
+											t={t}
+											onCite={setCitation}
+										/>
+									</article>
 								) : null}
 								{reply.kind === "failed" ? (
 									<Failure
 										reply={reply}
 										t={t}
 										canRetry={!busy}
-										onRetry={() => send(reply.question)}
+										onRetry={() => send(reply.question, !!reply.replace)}
+										onReadArticles={onReadArticles}
 										quota={quota}
 									/>
 								) : null}
 							</>
 						)}
 					</div>
-					{atBottom ? null : (
-						<button
-							type="button"
-							onClick={() => setAtBottom(true)}
-							className={`${textButton} absolute inset-x-0 bottom-20 mx-auto w-fit shadow-[4px_4px_12px_var(--neomorph-shadow-dark),-4px_-4px_12px_var(--neomorph-shadow-light)]`}
-						>
-							<ArrowDown size={16} aria-hidden="true" />
-							{t("commentaryChat.jumpToLatest")}
-						</button>
-					)}
-					<p aria-live="polite" className="sr-only">
-						{reply.kind === "revealing" ? t("commentaryChat.replied") : ""}
-					</p>
-					<Composer
-						language={language}
-						value={prompt}
-						onChange={setPrompt}
-						placeholder={t(
-							conversation
-								? "commentaryChat.followUp"
-								: "commentaryChat.placeholder",
-						)}
-						inputRef={input}
-						reply={reply}
-						disabled={busy || reply.kind === "opening"}
-						onSend={() => send(prompt)}
-						onStop={stop}
-					/>
 				</div>
-			</div>
+				{atBottom ? null : (
+					<button
+						type="button"
+						aria-label={t("commentaryChat.jumpToLatest")}
+						title={t("commentaryChat.jumpToLatest")}
+						onClick={() => setAtBottom(true)}
+						className={`absolute inset-x-0 bottom-32 mx-auto inline-flex size-10 items-center justify-center rounded-full bg-[var(--background)] text-[var(--text-secondary)] ${raised} ${focusRing}`}
+					>
+						<ArrowDown size={18} aria-hidden="true" />
+					</button>
+				)}
+				<p aria-live="polite" className="sr-only">
+					{reply.kind === "revealing" ? t("commentaryChat.replied") : ""}
+				</p>
+				<Composer
+					t={t}
+					value={prompt}
+					onChange={setPrompt}
+					inputRef={input}
+					reply={reply}
+					placeholder={t(
+						conversation
+							? "commentaryChat.followUp"
+							: "commentaryChat.placeholder",
+					)}
+					note={note}
+					editing={editing}
+					onCancelEdit={() => {
+						setEditing(false);
+						setPrompt("");
+					}}
+					disabled={busy || reply.kind === "opening"}
+					onSend={() => send(prompt, editing)}
+					onStop={onStop}
+				/>
+			</section>
+			<Sheet
+				open={drawer}
+				title={t("commentaryChat.history")}
+				closeLabel={t("commentaryChat.close")}
+				onClose={() => setDrawer(false)}
+			>
+				{list}
+			</Sheet>
+			<SourceSheet
+				citation={citation}
+				t={t}
+				onClose={() => setCitation(null)}
+			/>
 		</div>
 	);
 }
