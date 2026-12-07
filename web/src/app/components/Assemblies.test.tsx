@@ -86,6 +86,7 @@ beforeEach(() => {
 	request = spyOn(productApi, "request").mockImplementation(async (path) => {
 		if (path === "/account") return reader as never;
 		if (path.includes("/members")) return { memberships: [] } as never;
+		if (path === "/assemblies/other") return { ...mine, id: "other" } as never;
 		return { assemblies: [local], people: [] } as never;
 	});
 });
@@ -261,13 +262,14 @@ describe("Assemblies discovery and membership UI", () => {
 				assembly = { ...assembly, ...body };
 				return assembly as never;
 			}
+			if (path === "/assemblies/local") return assembly as never;
 			return { assemblies: [assembly], people: [] } as never;
 		});
 		const ui = render(workspace(leader));
 		await waitFor(() =>
-			expect(ui.getByRole("button", { name: "Manage" })).toBeTruthy(),
+			expect(ui.getAllByRole("button", { name: "Manage" })).toHaveLength(2),
 		);
-		fireEvent.click(ui.getByRole("button", { name: "Manage" }));
+		fireEvent.click(ui.getAllByRole("button", { name: "Manage" })[1]);
 		await waitFor(() =>
 			expect(ui.getByLabelText("Assembly name")).toBeTruthy(),
 		);
@@ -290,9 +292,16 @@ describe("Assemblies discovery and membership UI", () => {
 				ui.getByRole("heading", { name: "Manage Renamed QA" }),
 			).toBeTruthy(),
 		);
-		expect(
-			ui.getByRole("link", { name: "Meeting link" }).getAttribute("href"),
-		).toBe("https://example.test/meeting");
+		await waitFor(() =>
+			expect(
+				ui
+					.getAllByRole("link", { name: "Meeting link" })
+					.map((link) => link.getAttribute("href")),
+			).toEqual([
+				"https://example.test/meeting",
+				"https://example.test/meeting",
+			]),
+		);
 		expect(ui.queryByRole("alert")).toBeNull();
 	});
 	test("nearby discovery exposes a contact action only for an opted-in response", async () => {
