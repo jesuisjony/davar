@@ -1,5 +1,8 @@
-import { expect, test } from "bun:test";
+import { expect, spyOn, test } from "bun:test";
+import { CLOSED_CAPABILITIES } from "@davar/shared/productCapabilities";
 import { renderToStaticMarkup } from "react-dom/server";
+import { capabilitiesStore } from "../hooks/useProductCapabilities";
+import { productApi } from "../services/productApi";
 import { NavigationBar } from "./NavigationBar";
 
 const props = {
@@ -57,4 +60,26 @@ test("scripture tab uses the translated label", () => {
 	);
 	expect(english).toContain("Scripture");
 	expect(spanish).toContain("Escrituras");
+});
+
+test("assemblies tab uses the translated label", async () => {
+	const request = spyOn(productApi, "request").mockImplementation(
+		async () =>
+			({
+				...CLOSED_CAPABILITIES,
+				flags: { ...CLOSED_CAPABILITIES.flags, assemblies: true },
+			}) as never,
+	);
+	await capabilitiesStore.refresh();
+	const hebrew = renderToStaticMarkup(
+		<NavigationBar {...props} language="he" />,
+	);
+	const spanish = renderToStaticMarkup(
+		<NavigationBar {...props} language="es" />,
+	);
+	request.mockRestore();
+	await capabilitiesStore.refresh();
+	expect(hebrew).toContain(">קהילות</button>");
+	expect(hebrew).not.toContain("Assemblies");
+	expect(spanish).toContain(">Asambleas</button>");
 });

@@ -58,7 +58,7 @@ export function ProductScreen({
 			dir={language === "he" ? "rtl" : "ltr"}
 			className="max-w-4xl mx-auto px-6 pb-24 space-y-5 text-[var(--text-primary)]"
 		>
-			<h1 className="text-3xl font-semibold">Assemblies</h1>
+			<h1 className="text-3xl font-semibold">{t("tabs.assemblies")}</h1>
 			{error || sessionError ? (
 				<p role="status">{error || sessionError}</p>
 			) : null}

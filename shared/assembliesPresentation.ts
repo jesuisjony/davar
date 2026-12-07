@@ -21,21 +21,30 @@ export function canSeeEndorsements(account: Account) {
   return account.leader_verified || account.profile.experience === "leader";
 }
 
-export function createAssemblyLabel(kind: Assembly["kind"]) {
-  return kind === "online" ? "Create online assembly" : "Create local assembly";
+function keyFor<T extends Record<string, string>, F>(table: T, code: string, fallback: F) {
+  return Object.hasOwn(table, code) ? table[code as keyof T] : fallback;
 }
 
-const notificationTexts: Record<string, string> = {
-  join_requested: "A membership request was sent.",
-  join_accepted: "A membership request was accepted.",
-  join_declined: "A membership request was declined.",
-  endorsement_requested: "A leader endorsement was requested.",
-  endorsement_accepted: "A leader endorsement was accepted.",
-  endorsement_declined: "A leader endorsement was declined.",
-};
+const creationKeys = {
+  in_person: "assemblies.creation.local",
+  online: "assemblies.creation.online",
+} as const satisfies Record<Assembly["kind"], string>;
+
+export function createAssemblyLabel(kind: Assembly["kind"]) {
+  return creationKeys[kind];
+}
+
+export const NOTIFICATION_KEYS = {
+  join_requested: "assemblies.notifications.join_requested",
+  join_accepted: "assemblies.notifications.join_accepted",
+  join_declined: "assemblies.notifications.join_declined",
+  endorsement_requested: "assemblies.notifications.endorsement_requested",
+  endorsement_accepted: "assemblies.notifications.endorsement_accepted",
+  endorsement_declined: "assemblies.notifications.endorsement_declined",
+} as const;
 
 export function notificationText(kind: string) {
-  return notificationTexts[kind] ?? "Your assemblies have an update.";
+  return keyFor(NOTIFICATION_KEYS, kind, "assemblies.notifications.update");
 }
 
 export type PinnedAssemblies =
@@ -53,32 +62,58 @@ export function unpinnedAssemblies(account: Account, assemblies: Assembly[]) {
   return assemblies.filter((assembly) => !pinned.has(assembly.id));
 }
 
+const membershipKeys = {
+  not_member: "assemblies.membership.not_member",
+  requested: "assemblies.membership.requested",
+  member: "assemblies.membership.member",
+} as const satisfies Record<Assembly["member_state"], string>;
+
 export function assemblyMembershipLabel(state: Assembly["member_state"]) {
-  return {not_member: "Not a member", requested: "Request pending", member: "Member"}[state];
+  return membershipKeys[state];
 }
 
+const endorsementStateKeys = {
+  requested: "assemblies.endorsements.states.requested",
+  accepted: "assemblies.endorsements.states.accepted",
+  declined: "assemblies.endorsements.states.declined",
+} as const;
+
+export function endorsementStateLabel(state: string) {
+  return keyFor(endorsementStateKeys, state, endorsementStateKeys.requested);
+}
+
+const genderKeys = {
+  male: "assemblies.gender.male",
+  female: "assemblies.gender.female",
+} as const;
+
+export function genderLabel(gender: string | null) {
+  return gender ? keyFor(genderKeys, gender, null) : null;
+}
+
+export const ERROR_KEYS = {
+  authentication_required: "assemblies.errors.authentication_required",
+  admission_required: "assemblies.errors.admission_required",
+  onboarding_required: "assemblies.errors.onboarding_required",
+  invalid_area: "assemblies.errors.invalid_area",
+  city_selection_required: "assemblies.errors.city_selection_required",
+  starting_cannot_join: "assemblies.errors.starting_cannot_join",
+  already_member_elsewhere: "assemblies.errors.already_member_elsewhere",
+  leader_verification_required: "assemblies.errors.leader_verification_required",
+  leader_cannot_leave: "assemblies.errors.leader_cannot_leave",
+  request_not_pending: "assemblies.errors.request_not_pending",
+  conflict: "assemblies.errors.conflict",
+  contact_support: "assemblies.errors.contact_support",
+  two_endorsers_maximum: "assemblies.errors.two_endorsers_maximum",
+  telegram_contact_required: "assemblies.errors.telegram_contact_required",
+  invalid_city_selection: "assemblies.errors.invalid_city_selection",
+  validation_failed: "assemblies.errors.validation_failed",
+  rate_limited: "assemblies.errors.rate_limited",
+  not_found: "assemblies.errors.not_found",
+  forbidden: "assemblies.errors.forbidden",
+} as const;
+
 export function assembliesErrorMessage(error: unknown) {
-  if (!(error instanceof ProductApiError)) return "Unable to connect. Please try again.";
-  const messages: Record<string, string> = {
-    authentication_required: "Please sign in again.",
-    admission_required: "Enter a valid invitation code to continue.",
-    onboarding_required: "Complete your profile before continuing.",
-    invalid_area: "Select a city and a supported search radius.",
-    city_selection_required: "Select your city before creating a local assembly.",
-    starting_cannot_join: "The Starting path allows browsing. Joining requires the Experienced path.",
-    already_member_elsewhere: "You already belong to an assembly. Leave it before joining or creating another.",
-    leader_verification_required: "Leader verification is required before you can create an assembly.",
-    leader_cannot_leave: "An assembly leader cannot leave their own assembly.",
-    request_not_pending: "This request has already been decided. Refresh to see its current state.",
-    conflict: "This request already exists. Refresh to see its current state.",
-    contact_support: "An endorsement was declined. Contact support before continuing verification.",
-    two_endorsers_maximum: "You can request endorsements from two different leaders.",
-    telegram_contact_required: "Link Telegram before sharing your contact.",
-    invalid_city_selection: "Your city selection has expired. Search for your city again.",
-    validation_failed: "Check the name and enter a complete HTTPS meeting link.",
-    rate_limited: "Too many requests. Wait a minute and try again.",
-    not_found: "This assembly or request is no longer available. Refresh and try again.",
-    forbidden: "Only the assembly leader can perform this action.",
-  };
-  return messages[error.code] || "This action is unavailable. Please try again.";
+  if (!(error instanceof ProductApiError)) return "assemblies.errors.connection";
+  return keyFor(ERROR_KEYS, error.code, "assemblies.errors.unavailable");
 }

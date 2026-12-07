@@ -4,6 +4,14 @@ import {createAssembliesClient} from "@davar/shared/assembliesClient";
 import {isCompleteAccessCode, normalizeAccessCode} from "@davar/shared/assemblyAccessCode";
 import type {Account, Assembly} from "@davar/shared/productContracts";
 import {ProductApiError} from "@davar/shared/productClient";
+import en from "../../../../locales/en.json";
+import es from "../../../../locales/es.json";
+import he from "../../../../locales/he.json";
+const resolve = (locale: unknown, key: string) => key.split(".").reduce<unknown>((node, part) => node && typeof node === "object" ? (node as Record<string, unknown>)[part] : undefined, locale);
+function english(key: string) {
+  for (const locale of [en, es, he]) expect(String(resolve(locale, key) ?? "").trim()).not.toBe("");
+  return resolve(en, key);
+}
 const account: Account = {id: "qa", display_name: "QA", admitted: true, onboarding_complete: true, leader_verified: false, providers: ["email"], profile: {experience: "experienced", gender: "female"}, settings: {}, settings_version: 0, consultations_remaining: 1, discoverable: false, contact_visible: false};
 const assembly: Assembly = {id: "local", name: "QA", kind: "in_person", city: "City", can_manage: false, member_state: "not_member", distance_km: null, meeting_url: null};
 describe("shared Assemblies behavior on mobile", () => {
@@ -11,13 +19,19 @@ describe("shared Assemblies behavior on mobile", () => {
     expect(canSeeEndorsements(account)).toBe(false);
     expect(canSeeEndorsements({...account, profile: {experience: "leader"}})).toBe(true);
     expect(canSeeEndorsements({...account, leader_verified: true})).toBe(true);
-    expect(createAssemblyLabel("in_person")).toBe("Create local assembly");
-    expect(createAssemblyLabel("online")).toBe("Create online assembly");
+    expect(createAssemblyLabel("in_person")).toBe("assemblies.creation.local");
+    expect(english(createAssemblyLabel("in_person"))).toBe("Create local assembly");
+    expect(createAssemblyLabel("online")).toBe("assemblies.creation.online");
+    expect(english(createAssemblyLabel("online"))).toBe("Create online assembly");
   });
   test("notification kinds read as sentences with a fallback for unknown kinds", () => {
-    expect(notificationText("join_requested")).toBe("A membership request was sent.");
-    expect(notificationText("endorsement_declined")).toBe("A leader endorsement was declined.");
-    expect(notificationText("something_new")).toBe("Your assemblies have an update.");
+    expect(notificationText("join_requested")).toBe("assemblies.notifications.join_requested");
+    expect(english(notificationText("join_requested"))).toBe("A membership request was sent.");
+    expect(notificationText("endorsement_declined")).toBe("assemblies.notifications.endorsement_declined");
+    expect(english(notificationText("endorsement_declined"))).toBe("A leader endorsement was declined.");
+    expect(notificationText("something_new")).toBe("assemblies.notifications.update");
+    expect(notificationText("constructor")).toBe("assemblies.notifications.update");
+    expect(english(notificationText("something_new"))).toBe("Your assemblies have an update.");
   });
   test("leader search sends the trimmed name as an encoded query", async () => {
     const paths: string[] = [];
@@ -76,8 +90,9 @@ describe("shared Assemblies behavior on mobile", () => {
     expect(states).toEqual([
       {status: "ready", assemblies: []},
       {status: "ready", assemblies: [{...assembly, id: "mine"}, {...assembly, id: "newer"}]},
-      {status: "error", message: "Too many requests. Wait a minute and try again."},
+      {status: "error", message: "assemblies.errors.rate_limited"},
     ]);
+    expect(english("assemblies.errors.rate_limited")).toBe("Too many requests. Wait a minute and try again.");
   });
   test("a slow pinned load never replaces the newer one", async () => {
     let finishOld: (value: Assembly) => void = () => {};
@@ -92,8 +107,13 @@ describe("shared Assemblies behavior on mobile", () => {
     expect(states).toEqual([{status: "ready", assemblies: [{...assembly, id: "new"}]}]);
   });
   test("states and errors are human readable without leaking raw server failures", () => {
-    expect(assemblyMembershipLabel("requested")).toBe("Request pending");
-    expect(assembliesErrorMessage(new ProductApiError("already_member_elsewhere", 409))).toContain("already belong");
-    expect(assembliesErrorMessage(new TypeError("private server details"))).not.toContain("private server details");
+    expect(assemblyMembershipLabel("requested")).toBe("assemblies.membership.requested");
+    expect(english(assemblyMembershipLabel("requested"))).toBe("Request pending");
+    expect(assembliesErrorMessage(new ProductApiError("already_member_elsewhere", 409))).toBe("assemblies.errors.already_member_elsewhere");
+    expect(english(assembliesErrorMessage(new ProductApiError("already_member_elsewhere", 409)))).toContain("already belong");
+    expect(english(assembliesErrorMessage(new ProductApiError("unexpected_code", 500)))).toBe("This action is unavailable. Please try again.");
+    const offline = assembliesErrorMessage(new TypeError("private server details"));
+    expect(offline).toBe("assemblies.errors.connection");
+    expect(english(offline)).not.toContain("private server details");
   });
 });

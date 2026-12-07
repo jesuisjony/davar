@@ -25,6 +25,175 @@
       "loading": "Cargando tu asamblea…",
       "empty": "Todavía no perteneces a ninguna asamblea.",
       "manage": "Administrar"
+    },
+    "kind": {
+      "in_person": "Local",
+      "online": "En línea"
+    },
+    "gender": {
+      "male": "Hombre",
+      "female": "Mujer"
+    },
+    "membership": {
+      "not_member": "No eres miembro",
+      "requested": "Solicitud pendiente",
+      "member": "Miembro"
+    },
+    "onboarding": {
+      "pathTitle": "Tu camino",
+      "pathIntro": "Elige el camino que refleja dónde estás hoy.",
+      "experience": {
+        "starting": "Principiante",
+        "experienced": "Con experiencia",
+        "leader": "Líder"
+      },
+      "hints": {
+        "starting": "Estoy empezando a aprender",
+        "confess": "Confieso esta fe",
+        "leader": "Dirijo una asamblea",
+        "notReady": "Todavía no puedo afirmarlo"
+      },
+      "progress": "Pregunta {current} de {total} · Progreso guardado",
+      "yes": "Sí",
+      "no": "No",
+      "nameTitle": "Tu nombre",
+      "genderNote": "El género solo se usa cuando una asamblea asigna un rol de liderazgo según el género.",
+      "cityTitle": "Tu ciudad",
+      "cityIntro": "Elige tu ciudad. La búsqueda usa un área aproximada.",
+      "cityPrivacy": "Elige tu ciudad. Para la búsqueda solo se usa un área aproximada.",
+      "visibilityTitle": "Oculto por defecto",
+      "visibilityIntro": "Elige cuándo pueden encontrarte las personas cercanas.",
+      "visibleNearby": "Visible para personas cercanas",
+      "shareMyNameCity": "Compartir mi nombre y ciudad con creyentes cercanos",
+      "shareYourNameCity": "Comparte tu nombre y ciudad con creyentes cercanos.",
+      "contactHidden": "Tus datos de contacto siguen ocultos salvo que los compartas por separado.",
+      "continueToAssemblies": "Continuar a Asambleas"
+    },
+    "qahal": {
+      "questions": {
+        "1": "¿Crees que Yeshua es el Mesías de Israel?",
+        "2": "¿Crees que estamos llamados a guardar la Torá y el testimonio de Yeshua?",
+        "3": "¿Crees que Yeshua es el Profeta?",
+        "4": "¿Crees que Elohim es uno?",
+        "5": "¿Crees que Yeshua es YHWH?",
+        "6": "¿Crees que Adonai ha hecho de judíos y gentiles un solo pueblo?",
+        "7": "A partir de ahora, ¿te abstendrás de lo sacrificado a los ídolos, de la sangre, de lo estrangulado y de la inmoralidad sexual?"
+      }
+    },
+    "city": {
+      "search": "Busca tu ciudad",
+      "find": "Buscar ciudad"
+    },
+    "discovery": {
+      "back": "Volver a la búsqueda",
+      "approximateArea": "{city} · área aproximada",
+      "changeCity": "Cambiar ciudad",
+      "changeCityRadius": "Cambiar ciudad y radio",
+      "selectCity": "Elige una ciudad",
+      "radius": "Radio",
+      "distance": "{distance} km",
+      "find": "Buscar asambleas",
+      "searchLocal": "Buscar asambleas locales",
+      "refresh": "Actualizar asambleas",
+      "loading": "Cargando asambleas…",
+      "empty": "No se encontraron asambleas en esta búsqueda.",
+      "cityRequired": "Elige tu ciudad para buscar asambleas cercanas.",
+      "startingNotice": "Puedes explorar asambleas. Para unirte se requiere el camino «Con experiencia».",
+      "yourQahal": "Tu Qahal",
+      "contact": "Contactar",
+      "contactTelegram": "Contactar por Telegram"
+    },
+    "card": {
+      "meetingLink": "Enlace de la reunión",
+      "openMeeting": "Abrir enlace de la reunión",
+      "join": "Solicitar unirme",
+      "cancelRequest": "Cancelar solicitud",
+      "leave": "Salir de la asamblea"
+    },
+    "creation": {
+      "title": "Crear una asamblea",
+      "qahalTitle": "Crea tu Qahal",
+      "name": "Nombre",
+      "cityInOnboarding": "Elige tu ciudad en la configuración inicial.",
+      "local": "Crear asamblea local",
+      "online": "Crear asamblea en línea"
+    },
+    "management": {
+      "title": "Administrar {name}",
+      "name": "Nombre de la asamblea",
+      "meetingHttps": "Enlace de la reunión (HTTPS)",
+      "save": "Guardar",
+      "saveAssembly": "Guardar asamblea",
+      "age": "{age} años",
+      "contactForAdmission": "Contactar para la admisión",
+      "accept": "Aceptar",
+      "decline": "Rechazar",
+      "tabs": {
+        "qahal": "Qahal",
+        "people": "Personas",
+        "requests": "Solicitudes ({count})"
+      }
+    },
+    "endorsements": {
+      "title": "Verificación de líder",
+      "intro": "Dos líderes verificados deben avalarte de forma independiente. Si uno lo rechaza, tendrás que contactar con soporte.",
+      "creationRequirement": "Para crear una asamblea necesitas avales o la verificación de un operador.",
+      "findLabel": "Buscar un líder verificado",
+      "find": "Buscar líder",
+      "ask": "Pedir a {name} que te avale",
+      "requests": "Solicitudes de aval",
+      "list": "Avales",
+      "accept": "Aceptar aval",
+      "decline": "Rechazar aval",
+      "contactSupport": "Contacta con soporte antes de continuar la verificación.",
+      "states": {
+        "requested": "Solicitado",
+        "accepted": "Aceptado",
+        "declined": "Rechazado"
+      }
+    },
+    "workspace": {
+      "visibleNearby": "Visible para personas cercanas: nombre y ciudad",
+      "hiddenByDefault": "Oculto por defecto. Permite que las personas cercanas encuentren tu nombre y ciudad.",
+      "discoverable": "Visible para personas cercanas",
+      "shareContact": "Compartir mi contacto de Telegram",
+      "shareContactCopy": "Comparte tu contacto de Telegram con personas cercanas y con el líder de tu asamblea.",
+      "linkTelegram": "Vincula Telegram en tu cuenta antes de compartir tu contacto.",
+      "telegramNotifications": "Notificaciones de Telegram",
+      "disableTelegramNotifications": "Desactivar notificaciones de Telegram",
+      "notifications": "Notificaciones"
+    },
+    "notifications": {
+      "join_requested": "Se envió una solicitud de membresía.",
+      "join_accepted": "Se aceptó una solicitud de membresía.",
+      "join_declined": "Se rechazó una solicitud de membresía.",
+      "endorsement_requested": "Se solicitó el aval de un líder.",
+      "endorsement_accepted": "Se aceptó el aval de un líder.",
+      "endorsement_declined": "Se rechazó el aval de un líder.",
+      "update": "Hay novedades en tus asambleas."
+    },
+    "errors": {
+      "authentication_required": "Vuelve a iniciar sesión.",
+      "admission_required": "Introduce un código de invitación válido para continuar.",
+      "onboarding_required": "Completa tu perfil antes de continuar.",
+      "invalid_area": "Elige una ciudad y un radio de búsqueda admitido.",
+      "city_selection_required": "Elige tu ciudad antes de crear una asamblea local.",
+      "starting_cannot_join": "El camino «Principiante» permite explorar. Para unirte se requiere el camino «Con experiencia».",
+      "already_member_elsewhere": "Ya perteneces a una asamblea. Sal de ella antes de unirte a otra o crear una nueva.",
+      "leader_verification_required": "Necesitas la verificación de líder antes de poder crear una asamblea.",
+      "leader_cannot_leave": "El líder de una asamblea no puede salir de su propia asamblea.",
+      "request_not_pending": "Esta solicitud ya fue resuelta. Actualiza para ver su estado actual.",
+      "conflict": "Esta solicitud ya existe. Actualiza para ver su estado actual.",
+      "contact_support": "Se rechazó un aval. Contacta con soporte antes de continuar la verificación.",
+      "two_endorsers_maximum": "Puedes solicitar avales a dos líderes distintos.",
+      "telegram_contact_required": "Vincula Telegram antes de compartir tu contacto.",
+      "invalid_city_selection": "Tu selección de ciudad caducó. Vuelve a buscar tu ciudad.",
+      "validation_failed": "Revisa el nombre e introduce un enlace de reunión HTTPS completo.",
+      "rate_limited": "Demasiadas solicitudes. Espera un minuto e inténtalo de nuevo.",
+      "not_found": "Esta asamblea o solicitud ya no está disponible. Actualiza e inténtalo de nuevo.",
+      "forbidden": "Solo el líder de la asamblea puede realizar esta acción.",
+      "connection": "No se pudo conectar. Inténtalo de nuevo.",
+      "unavailable": "Esta acción no está disponible. Inténtalo de nuevo."
     }
   },
   "navigation": {

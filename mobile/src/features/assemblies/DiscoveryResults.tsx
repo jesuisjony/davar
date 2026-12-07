@@ -2,6 +2,7 @@ import { Pressable, Text, View } from "react-native";
 import { ChevronRight, Users } from "lucide-react-native";
 import type { Assembly, AssemblyPerson } from "@davar/shared/productContracts";
 import { Action, Card, Copy, useProductStyle } from "../product/ui";
+import { useTranslation } from "@/src/i18n/useTranslation";
 
 export function DiscoveryResults({
   assemblies,
@@ -19,6 +20,7 @@ export function DiscoveryResults({
   onContact: (url: string) => void;
 }) {
   const { colors, rtl } = useProductStyle();
+  const { t } = useTranslation();
   return (
     <>
       <View>
@@ -55,11 +57,16 @@ export function DiscoveryResults({
                   color: colors.textSecondary,
                 }}
               >
-                {assembly.city || "Online"}
+                {assembly.city || t("assemblies.kind.online")}
                 {assembly.distance_km !== null
-                  ? " · " + assembly.distance_km + " km"
+                  ? " · " +
+                    t("assemblies.discovery.distance", {
+                      distance: assembly.distance_km,
+                    })
                   : ""}
-                {assembly.can_manage ? " · Your Qahal" : ""}
+                {assembly.can_manage
+                  ? " · " + t("assemblies.discovery.yourQahal")
+                  : ""}
               </Text>
             </View>
             <ChevronRight size={18} color={colors.textSecondary} />
@@ -67,7 +74,7 @@ export function DiscoveryResults({
         ))}
       </View>
       {searched && !assemblies.length ? (
-        <Copy>No assemblies found for this search.</Copy>
+        <Copy>{t("assemblies.discovery.empty")}</Copy>
       ) : null}
       {people.map((person) => (
         <Card key={person.id}>
@@ -76,7 +83,7 @@ export function DiscoveryResults({
           </Copy>
           {person.contact_url ? (
             <Action
-              label="Contact on Telegram"
+              label={t("assemblies.discovery.contactTelegram")}
               disabled={busy}
               onPress={() => onContact(person.contact_url!)}
             />

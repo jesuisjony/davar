@@ -33,6 +33,7 @@ const { AssembliesEntry } = await import("./AssembliesEntry");
 const { productApi } = await import("../services/productApi");
 const { ProductApiError } = await import("@davar/shared/productClient");
 import type { Account, Assembly } from "@davar/shared/productContracts";
+import he from "../../../../locales/he.json" with { type: "json" };
 
 const reader: Account = {
 	id: "reader",
@@ -681,6 +682,9 @@ describe("Assemblies invitation UI", () => {
 			</AssembliesEntry>,
 		);
 		expect(ui.getByRole("main").getAttribute("dir")).toBe("rtl");
+		expect(
+			ui.getByRole("heading", { name: he.assemblies.welcome }),
+		).toBeTruthy();
 		expect(ui.getByRole("textbox").getAttribute("dir")).toBe("ltr");
 	});
 	test("signing out clears invitation state and returns to code entry", async () => {
@@ -798,4 +802,90 @@ test("leading-zero invitations remain seven-digit strings through persistence an
 			dom.sessionStorage.getItem("davar.assemblies.pendingCode"),
 		).toBeNull(),
 	);
+});
+
+describe("Hebrew assemblies workspace", () => {
+	const hebrew = /[\u0590-\u05FF]/;
+	const direction = (element: HTMLElement) =>
+		element.closest("[dir]")?.getAttribute("dir");
+	test("onboarding asks the path and the Qahal questions in Hebrew, right to left", async () => {
+		let current: Account = {
+			...reader,
+			display_name: "Reader",
+			profile: {},
+			onboarding_complete: false,
+		};
+		const ui = render(
+			<AssembliesWorkspace
+				account={current}
+				onAccount={updated}
+				language="he"
+			/>,
+		);
+		function updated(account: Account) {
+			current = account;
+			ui.rerender(
+				<AssembliesWorkspace
+					account={current}
+					onAccount={updated}
+					language="he"
+				/>,
+			);
+		}
+		request.mockImplementation(async (_path, options) => {
+			const body = options?.body as Partial<Account>;
+			return {
+				...current,
+				...body,
+				profile: { ...current.profile, ...body.profile },
+			} as never;
+		});
+		const path = ui.getByRole("heading", {
+			name: he.assemblies.onboarding.pathTitle,
+		});
+		expect(path.textContent).toMatch(hebrew);
+		expect(direction(path)).toBe("rtl");
+		fireEvent.click(
+			ui.getByRole("button", {
+				name: he.assemblies.onboarding.experience.starting,
+			}),
+		);
+		const question = await waitFor(() =>
+			ui.getByRole("heading", { name: he.assemblies.qahal.questions["1"] }),
+		);
+		expect(question.textContent).toMatch(hebrew);
+		expect(direction(question)).toBe("rtl");
+		expect(ui.getByText("שאלה 1 מתוך 2 · ההתקדמות נשמרה")).toBeTruthy();
+		expect(
+			ui.getByRole("button", { name: he.assemblies.onboarding.yes }),
+		).toBeTruthy();
+		expect(ui.queryByText(/Question|Your path|Do you believe/)).toBeNull();
+	});
+	test("discovery labels assemblies and actions in Hebrew, right to left", async () => {
+		const ui = render(
+			<AssembliesWorkspace
+				account={reader}
+				onAccount={accountChanged}
+				language="he"
+			/>,
+		);
+		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		const status = ui.getByText(
+			`Buenos Aires · ${he.assemblies.membership.not_member} · 0 ק״מ`,
+		);
+		expect(direction(status)).toBe("rtl");
+		const join = ui.getByRole("button", { name: he.assemblies.card.join });
+		expect(join.textContent).toMatch(hebrew);
+		expect(direction(join)).toBe("rtl");
+		expect(
+			ui.getByRole("button", { name: he.assemblies.kind.in_person }),
+		).toBeTruthy();
+		expect(
+			ui.getByRole("button", { name: he.assemblies.discovery.find }),
+		).toBeTruthy();
+		expect(ui.getByText(he.assemblies.mine.empty)).toBeTruthy();
+		expect(
+			ui.queryByText(/Request to join|Find assemblies|Not a member| km$/),
+		).toBeNull();
+	});
 });

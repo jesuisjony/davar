@@ -5,6 +5,7 @@ import {
 } from "@davar/shared/assembliesPresentation";
 import type { Account, Assembly } from "@davar/shared/productContracts";
 import { Action, Card, Copy } from "../product/ui";
+import { useTranslation } from "@/src/i18n/useTranslation";
 
 export function AssemblyCard({
   account,
@@ -21,24 +22,25 @@ export function AssemblyCard({
   onMembership: (action: "join" | "leave") => void;
   children?: ReactNode;
 }) {
+  const { t } = useTranslation();
   const meetingUrl = assembly.meeting_url;
   return (
     <Card>
       <Copy>{assembly.name}</Copy>
       <Copy>
-        {assembly.city || "Online"} ·{" "}
-        {assemblyMembershipLabel(assembly.member_state)}
+        {assembly.city || t("assemblies.kind.online")} ·{" "}
+        {t(assemblyMembershipLabel(assembly.member_state))}
       </Copy>
       {meetingUrl ? (
         <Action
-          label="Open meeting link"
+          label={t("assemblies.card.openMeeting")}
           disabled={busy}
           onPress={() => onMeeting(meetingUrl)}
         />
       ) : null}
       {canRequestAssembly(account, assembly) ? (
         <Action
-          label="Request to join"
+          label={t("assemblies.card.join")}
           disabled={busy}
           onPress={() => onMembership("join")}
         />
@@ -46,11 +48,11 @@ export function AssemblyCard({
       {!assembly.can_manage && assembly.member_state !== "not_member" ? (
         <Action
           disabled={busy}
-          label={
+          label={t(
             assembly.member_state === "requested"
-              ? "Cancel request"
-              : "Leave assembly"
-          }
+              ? "assemblies.card.cancelRequest"
+              : "assemblies.card.leave",
+          )}
           onPress={() => onMembership("leave")}
         />
       ) : null}

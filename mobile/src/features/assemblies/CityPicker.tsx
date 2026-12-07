@@ -1,7 +1,10 @@
 import { useState } from "react";
 import { productApi, useSession } from "../account/session";
 import { Action, Copy, Field } from "../product/ui";
+import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
+import { useTranslation } from "@/src/i18n/useTranslation";
 export function CityPicker() {
+	const { t } = useTranslation();
 	const [query, setQuery] = useState("");
 	const [error, setError] = useState("");
 	const [cities, setCities] = useState<
@@ -21,7 +24,7 @@ export function CityPicker() {
 				).cities,
 			);
 		} catch (e) {
-			setError(e instanceof Error ? e.message : "Unavailable");
+			setError(assembliesErrorMessage(e));
 		} finally {
 			setBusy(false);
 		}
@@ -37,20 +40,24 @@ export function CityPicker() {
 			await refresh();
 			setCities([]);
 		} catch (e) {
-			setError(e instanceof Error ? e.message : "Unavailable");
+			setError(assembliesErrorMessage(e));
 		} finally {
 			setBusy(false);
 		}
 	}
 	return (
 		<>
-			<Field label="Search your city" value={query} onChange={setQuery} />
+			<Field
+				label={t("assemblies.city.search")}
+				value={query}
+				onChange={setQuery}
+			/>
 			<Action
-				label="Find city"
+				label={t("assemblies.city.find")}
 				disabled={busy || query.length < 2}
 				onPress={() => void search()}
 			/>
-			{error ? <Copy>{error}</Copy> : null}
+			{error ? <Copy>{t(error)}</Copy> : null}
 			{cities.map((c) => (
 				<Action
 					key={c.selection}

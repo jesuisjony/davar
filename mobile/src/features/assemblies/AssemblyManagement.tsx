@@ -3,7 +3,9 @@ import type {
   Assembly,
   MembershipRequest,
 } from "@davar/shared/productContracts";
+import { genderLabel } from "@davar/shared/assembliesPresentation";
 import { Action, Card, Copy, Field } from "../product/ui";
+import { useTranslation } from "@/src/i18n/useTranslation";
 export type ManagementTab = "qahal" | "people" | "requests";
 export function AssemblyManagement({
   selected,
@@ -30,32 +32,33 @@ export function AssemblyManagement({
   onSave: (name: string, meeting: string) => void;
   onDecide: (id: string, decision: "accepted" | "declined") => void;
 }) {
+  const { t } = useTranslation();
   return (
     <>
       {(["qahal", "people", "requests"] as const).map((item) => (
         <Action
           key={item}
-          label={
-            item === "requests"
-              ? "Requests (" +
-                members.filter((m) => m.state === "requested").length +
-                ")"
-              : item
-          }
+          label={t(`assemblies.management.tabs.${item}`, {
+            count: members.filter((m) => m.state === "requested").length,
+          })}
           onPress={() => setTab(item)}
         />
       ))}
       {tab === "qahal" ? (
         <Card>
-          <Field label="Assembly name" value={name} onChange={setName} />
+          <Field
+            label={t("assemblies.management.name")}
+            value={name}
+            onChange={setName}
+          />
           <Copy>{selected.city}</Copy>
           <Field
-            label="Meeting link (HTTPS)"
+            label={t("assemblies.management.meetingHttps")}
             value={meeting}
             onChange={setMeeting}
           />
           <Action
-            label="Save assembly"
+            label={t("assemblies.management.saveAssembly")}
             disabled={busy || !name.trim()}
             onPress={() => onSave(name.trim(), meeting.trim())}
           />
@@ -65,31 +68,42 @@ export function AssemblyManagement({
           .filter(
             (m) => m.state === (tab === "people" ? "member" : "requested"),
           )
-          .map((member) => (
-            <Card key={member.id}>
-              <Copy>{member.user.name}</Copy>
-              {member.user.gender ? <Copy>{member.user.gender}</Copy> : null}
-              {member.user.age !== null && member.user.age !== undefined ? (
-                <Copy>{member.user.age} years</Copy>
-              ) : null}
-              {member.user.contact_url ? (
-                <Action
-                  label="Contact on Telegram"
-                  onPress={() => void Linking.openURL(member.user.contact_url!)}
-                />
-              ) : null}
-              {member.state === "requested"
-                ? (["accepted", "declined"] as const).map((decision) => (
-                    <Action
-                      key={decision}
-                      label={decision === "accepted" ? "Accept" : "Decline"}
-                      disabled={busy}
-                      onPress={() => onDecide(member.id, decision)}
-                    />
-                  ))
-                : null}
-            </Card>
-          ))
+          .map((member) => {
+            const gender = genderLabel(member.user.gender);
+            return (
+              <Card key={member.id}>
+                <Copy>{member.user.name}</Copy>
+                {gender ? <Copy>{t(gender)}</Copy> : null}
+                {member.user.age !== null && member.user.age !== undefined ? (
+                  <Copy>
+                    {t("assemblies.management.age", { age: member.user.age })}
+                  </Copy>
+                ) : null}
+                {member.user.contact_url ? (
+                  <Action
+                    label={t("assemblies.discovery.contactTelegram")}
+                    onPress={() =>
+                      void Linking.openURL(member.user.contact_url!)
+                    }
+                  />
+                ) : null}
+                {member.state === "requested"
+                  ? (["accepted", "declined"] as const).map((decision) => (
+                      <Action
+                        key={decision}
+                        label={t(
+                          decision === "accepted"
+                            ? "assemblies.management.accept"
+                            : "assemblies.management.decline",
+                        )}
+                        disabled={busy}
+                        onPress={() => onDecide(member.id, decision)}
+                      />
+                    ))
+                  : null}
+              </Card>
+            );
+          })
       )}
     </>
   );
