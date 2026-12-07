@@ -1,11 +1,19 @@
+import {
+	assembliesErrorMessage,
+	type PinnedAssemblies,
+	pinnedAssemblyIds,
+} from "./assembliesPresentation";
 import type { ProductClient } from "./productClient";
 import type {
+	Account,
 	Assembly,
 	AssemblyDiscovery,
 	MembershipRequest,
 } from "./productContracts";
 
 export function createAssembliesClient(api: Pick<ProductClient, "request">) {
+	const show = (id: string) => api.request<Assembly>(`/assemblies/${id}`);
+	let latestPinned = 0;
 	return {
 		search: (
 			filters: {
@@ -25,6 +33,21 @@ export function createAssembliesClient(api: Pick<ProductClient, "request">) {
 				...(filters.city !== undefined ? { city: filters.city } : {}),
 			});
 			return api.request<AssemblyDiscovery>(`/assemblies?${query}`, { cache });
+		},
+		show,
+		pinned: async (
+			account: Account,
+			publish: (state: PinnedAssemblies) => void,
+		) => {
+			const request = ++latestPinned;
+			let state: PinnedAssemblies;
+			try {
+				const ids = pinnedAssemblyIds(account);
+				state = { status: "ready", assemblies: await Promise.all(ids.map(show)) };
+			} catch (cause) {
+				state = { status: "error", message: assembliesErrorMessage(cause) };
+			}
+			if (request === latestPinned) publish(state);
 		},
 		members: async (id: string) =>
 			(

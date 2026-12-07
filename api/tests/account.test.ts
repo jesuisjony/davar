@@ -14,6 +14,40 @@ import { accessCodes } from "../src/db/schema.js";
 
 beforeEach(truncateAll);
 
+type Body = Record<string, any>;
+const DAY = 24 * 60 * 60 * 1000;
+
+async function seedCode(
+	code: string,
+	values: { expiresAt?: Date; revokedAt?: Date; uses?: number; maxUses?: number } = {},
+): Promise<void> {
+	await testDb()
+		.db.insert(accessCodes)
+		.values({
+			codeDigest: await accessCodeDigest(code),
+			expiresAt: values.expiresAt ?? new Date(Date.now() + DAY),
+			revokedAt: values.revokedAt ?? null,
+			uses: values.uses ?? 0,
+			maxUses: values.maxUses ?? 1,
+		});
+}
+
+async function send(
+	userId: string,
+	path: string,
+	method = "GET",
+	payload?: unknown,
+): Promise<{ status: number; body: Body }> {
+	const { app } = makeTestContext();
+	return json<Body>(
+		await app.request(`/api/v1${path}`, {
+			method,
+			headers: await authHeaders(userId),
+			body: payload === undefined ? undefined : JSON.stringify(payload),
+		}),
+	);
+}
+
 async function identifiedUser(
 	profile: Record<string, unknown> = READER_PROFILE,
 	admitted = true,
@@ -53,6 +87,7 @@ describe("account", () => {
 				"id",
 				"leader_verified",
 				"onboarding_complete",
+				"pending_assembly_ids",
 				"profile",
 				"providers",
 				"settings",
@@ -301,5 +336,104 @@ describe("account", () => {
 			await app.request("/api/v1/cities?q=x", { headers }),
 		);
 		expect(status).toBe(422);
+	});
+
+	test("admission normalizes the code and consumes it once per account", async () => {
+		await seedCode("1234567", { maxUses: 2 });
+		const first = await identifiedUser({}, false);
+		for (let attempt = 0; attempt < 2; attempt++) {
+			const redeemed = await send(first, "/account/admission", "POST", { code: " 123-4567 " });
+			expect(redeemed.status).toBe(200);
+			expect(redeemed.body.admitted).toBe(true);
+			expect(redeemed.body.onboarding_complete).toBe(false);
+		}
+		const second = await identifiedUser({}, false);
+		expect((await send(second, "/account/admission", "POST", { code: "1234567" })).status).toBe(200);
+		const third = await identifiedUser({}, false);
+		expect((await send(third, "/account/admission", "POST", { code: "1234567" })).status).toBe(403);
+	});
+
+	test("invalid, expired, revoked and exhausted invitations do not admit an account", async () => {
+		await seedCode("EXPIRED", { expiresAt: new Date(Date.now() - 1000) });
+		await seedCode("REVOKED", { revokedAt: new Date() });
+		await seedCode("EXHAUSTED", { uses: 1, maxUses: 1 });
+		const userId = await identifiedUser({}, false);
+		for (const code of ["WRONG01", "EXPIRED", "REVOKED", "EXHAUSTED", "", null]) {
+			const rejected = await send(userId, "/account/admission", "POST", { code });
+			expect(rejected.status).toBe(403);
+			expect(rejected.body).toEqual({ error: { code: "invalid_code" } });
+			expect((await send(userId, "/account")).body.admitted).toBe(false);
+		}
+	});
+
+	test("seven-digit invitations retain leading zeroes across repeated redemption", async () => {
+		await seedCode("0000427", { maxUses: 2 });
+		const first = await identifiedUser({}, false);
+		for (let attempt = 0; attempt < 2; attempt++) {
+			const redeemed = await send(first, "/account/admission", "POST", { code: "0000427" });
+			expect(redeemed.status).toBe(200);
+			expect(redeemed.body.admitted).toBe(true);
+		}
+		const stripped = await identifiedUser({}, false);
+		expect((await send(stripped, "/account/admission", "POST", { code: "427" })).status).toBe(403);
+		expect((await send(stripped, "/account/admission", "POST", { code: "0000427" })).status).toBe(200);
+	});
+
+	test("a false profile payload preserves the profile while updating account attributes", async () => {
+		const userId = await identifiedUser();
+		const before = (await send(userId, "/account")).body.profile;
+		const updated = await send(userId, "/account", "PATCH", {
+			profile: false,
+			display_name: "Updated Reader",
+		});
+		expect(updated.status).toBe(200);
+		expect(updated.body.display_name).toBe("Updated Reader");
+		expect(updated.body.profile).toEqual(before);
+	});
+
+	test("onboarding saves a negative answer and resumes before city and visibility", async () => {
+		const { app, deps } = makeTestContext();
+		deps.env = { ...deps.env, DAVAR_DEV_SANDBOX: "1", NODE_ENV: "development" } as NodeJS.ProcessEnv;
+		const userId = await identifiedUser({});
+		const headers = await authHeaders(userId);
+		const patch = async (payload: unknown) =>
+			json<Body>(await app.request("/api/v1/account", { method: "PATCH", headers, body: JSON.stringify(payload) }));
+
+		expect((await patch({ profile: { experience: "experienced" } })).status).toBe(200);
+		const answers = Object.fromEntries(["1", "2", "3", "4", "5", "6", "7"].map((key) => [key, key !== "2"]));
+		const answered = await patch({ display_name: "QA reader", profile: { answers, gender: "female" } });
+		expect(answered.status).toBe(200);
+		expect(answered.body.onboarding_complete).toBe(false);
+		expect(answered.body.profile.answers["2"]).toBe(false);
+
+		const search = await json<Body>(await app.request("/api/v1/cities?q=Buenos", { headers }));
+		const located = await app.request("/api/v1/account/city", {
+			method: "PATCH",
+			headers,
+			body: JSON.stringify({ selection: search.body.cities[0].selection }),
+		});
+		expect(located.status).toBe(200);
+		const reviewed = await patch({ profile: { visibility_reviewed: true } });
+		expect(reviewed.body.onboarding_complete).toBe(true);
+		expect(reviewed.body.profile).toMatchObject({ experience: "experienced", gender: "female", city: "Buenos Aires" });
+		expect(reviewed.body.discoverable).toBe(false);
+		expect(reviewed.body.contact_visible).toBe(false);
+	});
+
+	test("profile cannot forge admission, leader verification or city coordinates", async () => {
+		const { city, latitude, longitude, ...unlocated } = READER_PROFILE;
+		const userId = await identifiedUser(unlocated, false);
+		const forged = await send(userId, "/account", "PATCH", {
+			admitted: true,
+			leader_verified: true,
+			profile: { city: "Forged", latitude: 0, longitude: 0 },
+		});
+		expect(forged.status).toBe(200);
+		expect(forged.body.admitted).toBe(false);
+		expect(forged.body.leader_verified).toBe(false);
+		expect(forged.body.profile.city).toBeUndefined();
+		expect(forged.body.profile.latitude).toBeUndefined();
+		expect(forged.body.profile.longitude).toBeUndefined();
+		expect(forged.body.onboarding_complete).toBe(false);
 	});
 });

@@ -29,7 +29,7 @@ const updateSchema = z.object({
 	display_name: z.string().max(100).optional().nullable(),
 	discoverable: z.boolean().optional(),
 	contact_visible: z.boolean().optional(),
-	profile: z.record(z.unknown()).optional(),
+	profile: z.union([z.record(z.unknown()), z.literal(false)]).optional(),
 });
 
 const settingsSchema = z.object({
@@ -68,8 +68,14 @@ export async function accountShape(
 		.from(memberships)
 		.where(and(eq(memberships.userId, userId), eq(memberships.state, "member")))
 		.limit(1);
+	const pending = await db
+		.select({ assemblyId: memberships.assemblyId })
+		.from(memberships)
+		.where(and(eq(memberships.userId, userId), eq(memberships.state, "requested")))
+		.orderBy(desc(memberships.updatedAt));
 	return {
 		active_assembly_id: active[0]?.assemblyId ?? null,
+		pending_assembly_ids: pending.map((item) => item.assemblyId),
 		id: row.id,
 		display_name: await dec(row.displayName, decryptionKeys(config)),
 		profile,
@@ -110,8 +116,8 @@ accountRoutes.patch("/account", async (c) => {
 	}
 	if (body.discoverable !== undefined) data.discoverable = body.discoverable;
 	if (body.contact_visible !== undefined) data.contactVisible = body.contact_visible;
-	if (body.profile !== undefined) {
-		const update = body.profile as Record<string, unknown>;
+	if (body.profile) {
+		const update = body.profile;
 		const next = assertValidProfileUpdate(user.profile, update, user.leaderVerified);
 		data.profile = await encJson(next, config.encryptionPrimaryKey);
 	}

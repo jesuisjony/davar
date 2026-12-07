@@ -24,9 +24,8 @@ Object.defineProperty(globalThis, "IS_REACT_ACT_ENVIRONMENT", {
 	writable: true,
 	value: true,
 });
-const { act, render, cleanup, fireEvent, waitFor } = await import(
-	"@testing-library/react"
-);
+const { act, render, cleanup, fireEvent, waitFor, waitForElementToBeRemoved } =
+	await import("@testing-library/react");
 const { AssembliesWorkspace } = await import(
 	"../features/assemblies/AssembliesWorkspace"
 );
@@ -70,6 +69,16 @@ const local: Assembly = {
 	distance_km: 0,
 	meeting_url: null,
 };
+const mine: Assembly = {
+	id: "mine",
+	name: "Online Mine",
+	kind: "online",
+	city: null,
+	can_manage: false,
+	member_state: "member",
+	distance_km: null,
+	meeting_url: "https://example.test/mine",
+};
 let request = spyOn(productApi, "request");
 beforeEach(() => {
 	dom.localStorage.setItem("davar.assemblies.splashSeen", "true");
@@ -77,6 +86,7 @@ beforeEach(() => {
 	request = spyOn(productApi, "request").mockImplementation(async (path) => {
 		if (path === "/account") return reader as never;
 		if (path.includes("/members")) return { memberships: [] } as never;
+		if (path === "/assemblies/other") return { ...mine, id: "other" } as never;
 		return { assemblies: [local], people: [] } as never;
 	});
 });
@@ -85,12 +95,16 @@ afterEach(() => {
 	request.mockRestore();
 });
 const accountChanged = () => {};
+const workspace = (
+	account: Account,
+	onAccount: (account: Account) => void = accountChanged,
+) => (
+	<AssembliesWorkspace account={account} onAccount={onAccount} language="en" />
+);
 
 describe("Assemblies discovery and membership UI", () => {
 	test("loads local assemblies automatically and translates membership states", async () => {
-		const ui = render(
-			<AssembliesWorkspace account={reader} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(reader));
 		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
 		expect(ui.getByText(/Not a member/)).toBeTruthy();
 		expect(ui.getByRole("button", { name: "Request to join" })).toBeTruthy();
@@ -108,23 +122,18 @@ describe("Assemblies discovery and membership UI", () => {
 				answers: { "1": true, "3": true },
 			},
 		};
-		const ui = render(
-			<AssembliesWorkspace account={account} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(account));
 		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
 		expect(ui.queryByRole("button", { name: "Request to join" })).toBeNull();
 		expect(ui.queryByRole("button", { name: "Leave assembly" })).toBeNull();
 	});
 	test("members cannot request another assembly or create a second one", async () => {
 		const ui = render(
-			<AssembliesWorkspace
-				account={{
-					...reader,
-					active_assembly_id: "other",
-					leader_verified: true,
-				}}
-				onAccount={accountChanged}
-			/>,
+			workspace({
+				...reader,
+				active_assembly_id: "other",
+				leader_verified: true,
+			}),
 		);
 		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
 		expect(ui.queryByRole("button", { name: "Request to join" })).toBeNull();
@@ -132,9 +141,7 @@ describe("Assemblies discovery and membership UI", () => {
 	});
 	test("empty results and failed search give different feedback and retry recovers", async () => {
 		request.mockRejectedValueOnce(new TypeError("offline"));
-		const ui = render(
-			<AssembliesWorkspace account={reader} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(reader));
 		await waitFor(() =>
 			expect(ui.getByRole("alert").textContent).toContain("Unable to connect"),
 		);
@@ -154,9 +161,7 @@ describe("Assemblies discovery and membership UI", () => {
 					resolveLocal = resolve;
 				}) as never,
 		);
-		const ui = render(
-			<AssembliesWorkspace account={reader} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(reader));
 		request.mockResolvedValueOnce({
 			assemblies: [
 				{ ...local, id: "online", name: "Online QA", kind: "online" },
@@ -171,28 +176,22 @@ describe("Assemblies discovery and membership UI", () => {
 	});
 	test("zero coordinates are valid and missing coordinates prompt city selection", async () => {
 		const ui = render(
-			<AssembliesWorkspace
-				account={{
-					...reader,
-					profile: { ...reader.profile, latitude: 0, longitude: 0 },
-				}}
-				onAccount={accountChanged}
-			/>,
+			workspace({
+				...reader,
+				profile: { ...reader.profile, latitude: 0, longitude: 0 },
+			}),
 		);
 		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
 		expect(request.mock.calls[0][0]).toContain("latitude=0&longitude=0");
 		ui.rerender(
-			<AssembliesWorkspace
-				account={{
-					...reader,
-					profile: {
-						...reader.profile,
-						latitude: undefined,
-						longitude: undefined,
-					},
-				}}
-				onAccount={accountChanged}
-			/>,
+			workspace({
+				...reader,
+				profile: {
+					...reader.profile,
+					latitude: undefined,
+					longitude: undefined,
+				},
+			}),
 		);
 		expect(
 			ui.getByText("Select your city to search nearby assemblies."),
@@ -204,9 +203,7 @@ describe("Assemblies discovery and membership UI", () => {
 		).toBe(true);
 	});
 	test("request to join refreshes the membership state and cancellation remains available", async () => {
-		const ui = render(
-			<AssembliesWorkspace account={reader} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(reader));
 		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
 		request.mockImplementation(async (path) => {
 			if (path.endsWith("/join")) return { state: "requested" } as never;
@@ -232,9 +229,7 @@ describe("Assemblies discovery and membership UI", () => {
 			if (path === "/account") return reader as never;
 			return { assemblies: [local], people: [] } as never;
 		});
-		const ui = render(
-			<AssembliesWorkspace account={reader} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(reader));
 		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
 		const join = ui.getByRole("button", { name: "Request to join" });
 		fireEvent.click(join);
@@ -267,11 +262,10 @@ describe("Assemblies discovery and membership UI", () => {
 				assembly = { ...assembly, ...body };
 				return assembly as never;
 			}
+			if (path === "/assemblies/local") return assembly as never;
 			return { assemblies: [assembly], people: [] } as never;
 		});
-		const ui = render(
-			<AssembliesWorkspace account={leader} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(leader));
 		await waitFor(() =>
 			expect(ui.getByRole("button", { name: "Manage" })).toBeTruthy(),
 		);
@@ -298,9 +292,11 @@ describe("Assemblies discovery and membership UI", () => {
 				ui.getByRole("heading", { name: "Manage Renamed QA" }),
 			).toBeTruthy(),
 		);
-		expect(
-			ui.getByRole("link", { name: "Meeting link" }).getAttribute("href"),
-		).toBe("https://example.test/meeting");
+		await waitFor(() =>
+			expect(
+				ui.getByRole("link", { name: "Meeting link" }).getAttribute("href"),
+			).toBe("https://example.test/meeting"),
+		);
 		expect(ui.queryByRole("alert")).toBeNull();
 	});
 	test("nearby discovery exposes a contact action only for an opted-in response", async () => {
@@ -321,9 +317,7 @@ describe("Assemblies discovery and membership UI", () => {
 				},
 			],
 		} as never);
-		const ui = render(
-			<AssembliesWorkspace account={reader} onAccount={accountChanged} />,
-		);
+		const ui = render(workspace(reader));
 		await waitFor(() => expect(ui.getByText(/Shared contact/)).toBeTruthy());
 		expect(ui.getAllByRole("link", { name: "Contact" })).toHaveLength(1);
 		expect(ui.getByRole("link", { name: "Contact" }).getAttribute("href")).toBe(
@@ -332,22 +326,153 @@ describe("Assemblies discovery and membership UI", () => {
 	});
 	test("legacy city without coordinates can still search online", async () => {
 		const ui = render(
-			<AssembliesWorkspace
-				account={{
-					...reader,
-					profile: {
-						...reader.profile,
-						latitude: undefined,
-						longitude: undefined,
-					},
-				}}
-				onAccount={accountChanged}
-			/>,
+			workspace({
+				...reader,
+				profile: {
+					...reader.profile,
+					latitude: undefined,
+					longitude: undefined,
+				},
+			}),
 		);
 		expect(request).not.toHaveBeenCalled();
 		fireEvent.click(ui.getByRole("button", { name: "Online" }));
 		await waitFor(() => expect(request).toHaveBeenCalled());
 		expect(request.mock.calls[0][0]).toContain("kind=online");
+	});
+});
+
+describe("My assembly pinned above discovery", () => {
+	test("an online member with a city sees their assembly and meeting link without searching", async () => {
+		request.mockImplementation(async (path) => {
+			if (path === "/assemblies/mine") return mine as never;
+			return { assemblies: [local], people: [] } as never;
+		});
+		const ui = render(workspace({ ...reader, active_assembly_id: "mine" }));
+		expect(ui.getByText("Loading your assembly…")).toBeTruthy();
+		await waitFor(() =>
+			expect(
+				ui.getByRole("link", { name: "Meeting link" }).getAttribute("href"),
+			).toBe("https://example.test/mine"),
+		);
+		expect(ui.getByRole("heading", { name: "Online Mine" })).toBeTruthy();
+		expect(ui.getByText(/Online · Member/)).toBeTruthy();
+		expect(ui.getByRole("button", { name: "Leave assembly" })).toBeTruthy();
+		expect(
+			ui.getByRole("button", { name: "Local" }).getAttribute("aria-pressed"),
+		).toBe("true");
+		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+	});
+	test("a search that only finds the pinned assembly reports no other results", async () => {
+		request.mockImplementation(async (path) => {
+			if (path === "/assemblies/mine") return mine as never;
+			return { assemblies: [mine], people: [] } as never;
+		});
+		const ui = render(workspace({ ...reader, active_assembly_id: "mine" }));
+		await waitFor(() =>
+			expect(ui.getByText("No assemblies found for this search.")).toBeTruthy(),
+		);
+		expect(ui.getAllByRole("heading", { name: "Online Mine" })).toHaveLength(1);
+	});
+	test("a leader reaches Manage from the pinned card and sees the saved name there", async () => {
+		let ours: Assembly = {
+			...mine,
+			id: "ours",
+			name: "Our Qahal",
+			can_manage: true,
+		};
+		request.mockImplementation(async (path, options) => {
+			if (path.endsWith("/members")) return { memberships: [] } as never;
+			if (options?.method === "PATCH") {
+				ours = { ...ours, ...(options.body as { name: string }) };
+				return ours as never;
+			}
+			if (path === "/assemblies/ours") return ours as never;
+			return { assemblies: [local], people: [] } as never;
+		});
+		const ui = render(
+			workspace({
+				...reader,
+				leader_verified: true,
+				active_assembly_id: "ours",
+				profile: { ...reader.profile, gender: "male" },
+			}),
+		);
+		await waitFor(() =>
+			expect(ui.getByRole("button", { name: "Manage" })).toBeTruthy(),
+		);
+		expect(ui.queryByRole("button", { name: "Leave assembly" })).toBeNull();
+		fireEvent.click(ui.getByRole("button", { name: "Manage" }));
+		await waitFor(() =>
+			expect(
+				ui.getByRole("heading", { name: "Manage Our Qahal" }),
+			).toBeTruthy(),
+		);
+		fireEvent.change(ui.getByLabelText("Assembly name"), {
+			target: { value: "Renamed Qahal" },
+		});
+		fireEvent.click(ui.getByRole("button", { name: "Save" }));
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Renamed Qahal" })).toBeTruthy(),
+		);
+	});
+	test("a pending request is pinned with Cancel and disappears once cancelled while discovery stays", async () => {
+		const asked: Assembly = {
+			...mine,
+			id: "asked",
+			name: "Asked QA",
+			member_state: "requested",
+			meeting_url: null,
+		};
+		let pending = ["asked"];
+		request.mockImplementation(async (path) => {
+			if (path === "/assemblies/asked/leave") {
+				pending = [];
+				return null as never;
+			}
+			if (path === "/account")
+				return { ...current, pending_assembly_ids: pending } as never;
+			if (path === "/assemblies/asked") return asked as never;
+			return { assemblies: [local], people: [] } as never;
+		});
+		let current: Account = { ...reader, pending_assembly_ids: pending };
+		const ui = render(workspace(current, updated));
+		function updated(account: Account) {
+			current = account;
+			ui.rerender(workspace(current, updated));
+		}
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Asked QA" })).toBeTruthy(),
+		);
+		expect(ui.getByText(/Request pending/)).toBeTruthy();
+		expect(ui.queryByRole("link", { name: "Meeting link" })).toBeNull();
+		fireEvent.click(ui.getByRole("button", { name: "Cancel request" }));
+		await waitForElementToBeRemoved(() => ui.queryByText("Asked QA"));
+		expect(ui.getByText("You have not joined an assembly yet.")).toBeTruthy();
+		expect(ui.getByText("Local QA")).toBeTruthy();
+		expect(ui.getByRole("button", { name: "Request to join" })).toBeTruthy();
+	});
+	test("a failed pinned load explains the error and Retry recovers", async () => {
+		let offline = true;
+		request.mockImplementation(async (path) => {
+			if (path === "/assemblies/mine") {
+				if (offline) throw new TypeError("offline");
+				return mine as never;
+			}
+			return { assemblies: [local], people: [] } as never;
+		});
+		const ui = render(workspace({ ...reader, active_assembly_id: "mine" }));
+		await waitFor(() =>
+			expect(ui.getByRole("alert").textContent).toContain("Unable to connect"),
+		);
+		expect(ui.queryByText("Online Mine")).toBeNull();
+		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		offline = false;
+		fireEvent.click(ui.getByRole("button", { name: "Retry" }));
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Online Mine" })).toBeTruthy(),
+		);
+		expect(ui.queryByRole("alert")).toBeNull();
 	});
 });
 
@@ -454,12 +579,10 @@ test("Starting onboarding preserves negative answers and progresses through name
 		profile: {},
 		onboarding_complete: false,
 	};
-	const ui = render(
-		<AssembliesWorkspace account={current} onAccount={updated} />,
-	);
+	const ui = render(workspace(current, updated));
 	function updated(account: Account) {
 		current = account;
-		ui.rerender(<AssembliesWorkspace account={current} onAccount={updated} />);
+		ui.rerender(workspace(current, updated));
 	}
 	request.mockImplementation(async (path, options) => {
 		if (path !== "/account") throw new Error("Unexpected request");

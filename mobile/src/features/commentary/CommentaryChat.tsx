@@ -672,6 +672,7 @@ export function Composer({
 				}}
 			>
 				<TextInput
+					testID="commentary-input"
 					accessibilityLabel={t("commentaryChat.composerLabel")}
 					placeholder={placeholder}
 					placeholderTextColor={colors.textSecondary}
@@ -690,6 +691,7 @@ export function Composer({
 					}}
 				/>
 				<Pressable
+					testID="commentary-send"
 					accessibilityRole="button"
 					accessibilityLabel={t(inProgress ? "commentaryChat.stop" : "commentaryChat.send")}
 					disabled={!inProgress && !canSend}

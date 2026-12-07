@@ -46,6 +46,7 @@ export type Account = {
 	admitted: boolean;
 	leader_verified: boolean;
 	onboarding_complete: boolean;
+	pending_assembly_ids?: string[];
 	providers: SignInProvider[];
 };
 export type Assembly = {

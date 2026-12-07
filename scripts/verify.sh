@@ -28,9 +28,26 @@ trap '"$pg_bin/pg_ctl" -D "$pg_data" -m fast -w stop >/dev/null; rm -rf "$pg_dat
   PYTHONPATH=lib/bore python -m pytest tests/bore -q
 )
 
-(cd web && bun install --frozen-lockfile && bun run build && bun test)
+(cd web && bun install --frozen-lockfile && bun run lint && bun run build && bun test)
 
-(cd mobile && bun install --frozen-lockfile && bun run test)
+(cd mobile && bun install --frozen-lockfile && bun run lint && bun run test)
+
+(
+  cd mobile
+  base=${LYNKEUS_BASE:-origin/main}
+  bunx lynkeus map build >/dev/null
+  bunx lynkeus map check --base "$base"
+  if git diff --quiet "$base"...HEAD -- cases lynkeus.config.json scripts/cases.sh patches package.json bun.lock; then
+    cases=$(bunx lynkeus case impact --files --base "$base")
+  else
+    cases=$(ls cases/*.md)
+  fi
+  if [[ -n $cases ]]; then
+    bash scripts/cases.sh $cases
+  else
+    echo "lynkeus: no mobile case reached by this diff"
+  fi
+)
 
 cd "$root"
 PYTHONPATH=. python -m pytest -q tests/test_hutter_morphology.py tests/test_hutter_attested_morphology.py
@@ -42,3 +59,4 @@ python -m pytest -q tests/test_hutter_transcription.py
 python -m pytest -q tests/test_relationship_candidates.py
 python -m pytest -q tests/test_knowledge_*.py tests/test_commentary_corpus.py
 bun test tests/fixtures/knowledge/legacy-mapping.test.ts
+bash scripts/ci/dup-code.sh
