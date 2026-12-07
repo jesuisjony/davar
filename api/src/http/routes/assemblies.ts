@@ -60,6 +60,10 @@ function assertMeetingUrl(value: unknown): void {
 	}
 }
 
+function coordinate(value: string | undefined): number {
+	return value?.trim() ? Number(value) : Number.NaN;
+}
+
 function distanceKm(lat: number, lon: number, otherLat: number, otherLon: number): number {
 	const rad = Math.PI / 180;
 	const hav =
@@ -187,8 +191,8 @@ assemblyRoutes.get("/assemblies", async (c) => {
 			people: [],
 		});
 	}
-	const lat = Number(params.latitude);
-	const lon = Number(params.longitude);
+	const lat = coordinate(params.latitude);
+	const lon = coordinate(params.longitude);
 	const radius = params.radius_km === undefined ? 25 : Number(params.radius_km);
 	if (
 		!Number.isFinite(lat) ||
