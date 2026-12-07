@@ -102,6 +102,7 @@ export function ProductScreen({
 						key={account.id}
 						account={account}
 						onAccount={setAccount}
+						language={language}
 					/>
 				) : (
 					signIn

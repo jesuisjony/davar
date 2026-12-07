@@ -87,6 +87,7 @@ describe("account", () => {
 				"id",
 				"leader_verified",
 				"onboarding_complete",
+				"pending_assembly_ids",
 				"profile",
 				"providers",
 				"settings",

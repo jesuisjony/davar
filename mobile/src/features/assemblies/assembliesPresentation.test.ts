@@ -1,5 +1,6 @@
 import {describe, expect, test} from "bun:test";
-import {assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, hasAssemblyLocation} from "@davar/shared/assembliesPresentation";
+import {assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, hasAssemblyLocation, type PinnedAssemblies, pinnedAssemblyIds, unpinnedAssemblies} from "@davar/shared/assembliesPresentation";
+import {createAssembliesClient} from "@davar/shared/assembliesClient";
 import {isCompleteAccessCode, normalizeAccessCode} from "@davar/shared/assemblyAccessCode";
 import type {Account, Assembly} from "@davar/shared/productContracts";
 import {ProductApiError} from "@davar/shared/productClient";
@@ -29,6 +30,48 @@ describe("shared Assemblies behavior on mobile", () => {
     expect(canCreateAssembly({...leader, active_assembly_id: "local"})).toBe(false);
     expect(canCreateAssembly({...leader, onboarding_complete: false})).toBe(false);
     expect(canCreateAssembly(account)).toBe(false);
+  });
+  test("the pinned card shows the active assembly first, then pending requests, once each", () => {
+    expect(pinnedAssemblyIds({...account, active_assembly_id: "mine", pending_assembly_ids: ["newer", "mine", "older"]})).toEqual(["mine", "newer", "older"]);
+    expect(pinnedAssemblyIds({...account, active_assembly_id: null, pending_assembly_ids: ["newer"]})).toEqual(["newer"]);
+    expect(pinnedAssemblyIds(account)).toEqual([]);
+  });
+  test("discovery leaves out assemblies already pinned above it", () => {
+    const pending = {...assembly, id: "pending"};
+    const other = {...assembly, id: "other"};
+    expect(unpinnedAssemblies({...account, active_assembly_id: "local", pending_assembly_ids: ["pending"]}, [assembly, pending, other])).toEqual([other]);
+    expect(unpinnedAssemblies(account, [assembly, other])).toEqual([assembly, other]);
+  });
+  test("the pinned card loads each assembly by id and reports failures in plain language", async () => {
+    const paths: string[] = [];
+    const states: PinnedAssemblies[] = [];
+    const client = createAssembliesClient({request: async <T,>(path: string) => {
+      paths.push(path);
+      return {...assembly, id: path.replace("/assemblies/", "")} as T;
+    }});
+    await client.pinned(account, (state) => states.push(state));
+    expect(paths).toEqual([]);
+    await client.pinned({...account, active_assembly_id: "mine", pending_assembly_ids: ["newer"]}, (state) => states.push(state));
+    expect(paths).toEqual(["/assemblies/mine", "/assemblies/newer"]);
+    const offline = createAssembliesClient({request: async () => { throw new ProductApiError("rate_limited", 429); }});
+    await offline.pinned({...account, active_assembly_id: "mine"}, (state) => states.push(state));
+    expect(states).toEqual([
+      {status: "ready", assemblies: []},
+      {status: "ready", assemblies: [{...assembly, id: "mine"}, {...assembly, id: "newer"}]},
+      {status: "error", message: "Too many requests. Wait a minute and try again."},
+    ]);
+  });
+  test("a slow pinned load never replaces the newer one", async () => {
+    let finishOld: (value: Assembly) => void = () => {};
+    const client = createAssembliesClient({request: <T,>(path: string) => path === "/assemblies/old"
+      ? new Promise<T>((resolve) => { finishOld = resolve as (value: Assembly) => void; })
+      : Promise.resolve({...assembly, id: "new"} as T)});
+    const states: PinnedAssemblies[] = [];
+    const older = client.pinned({...account, pending_assembly_ids: ["old"]}, (state) => states.push(state));
+    await client.pinned({...account, pending_assembly_ids: ["new"]}, (state) => states.push(state));
+    finishOld({...assembly, id: "old"});
+    await older;
+    expect(states).toEqual([{status: "ready", assemblies: [{...assembly, id: "new"}]}]);
   });
   test("states and errors are human readable without leaking raw server failures", () => {
     expect(assemblyMembershipLabel("requested")).toBe("Request pending");
