@@ -23,6 +23,30 @@ export class ProductApiError extends Error {
 		super(code);
 	}
 }
+export type StreamEvent = { event: string; data: unknown };
+
+const STREAM_IDLE_MS = 35000;
+
+function streamFrame(frame: string): StreamEvent | null {
+	const field = (name: string) =>
+		frame
+			.split("\n")
+			.filter((line) => line.startsWith(`${name}:`))
+			.map((line) => line.slice(name.length + 1).replace(/^ /, ""))
+			.join("\n");
+	const data = field("data");
+	return data ? { event: field("event") || "message", data: JSON.parse(data) } : null;
+}
+
+async function refuseFailure(response: Response): Promise<void> {
+	if (response.ok) return;
+	const payload = await response.json().catch(() => null);
+	throw new ProductApiError(
+		payload?.error?.code || "request_failed",
+		response.status,
+	);
+}
+
 export type ProductTransport = (
 	url: string,
 	init?: RequestInit,
@@ -53,6 +77,79 @@ export class ProductClient {
 		const keys = [...this.keys];
 		this.keys.clear();
 		await Promise.all(keys.map((key) => this.storage.remove(key)));
+	}
+	async stream(
+		path: string,
+		body: unknown,
+		onEvent: (event: StreamEvent) => void,
+		signal?: AbortSignal,
+	): Promise<void> {
+		if (!path.startsWith("/") || path.startsWith("//"))
+			throw new Error("Invalid API path");
+		const generation = this.generation;
+		const token = this.token;
+		if (!token || !this.owner)
+			throw new ProductApiError("authentication_required", 401);
+		const controller = new AbortController();
+		const abort = () => controller.abort();
+		signal?.addEventListener("abort", abort);
+		let idle = setTimeout(abort, STREAM_IDLE_MS);
+		let buffer = "";
+		const receive = (chunk: string) => {
+			clearTimeout(idle);
+			idle = setTimeout(abort, STREAM_IDLE_MS);
+			if (generation !== this.generation)
+				throw new ProductApiError("session_changed", 409);
+			const frames = (buffer + chunk).replace(/\r\n/g, "\n").split("\n\n");
+			buffer = frames.pop() ?? "";
+			for (const frame of frames) {
+				const event = streamFrame(frame);
+				if (!event) continue;
+				if (event.event === "error") {
+					const failure = event.data as { code?: string; status?: number };
+					throw new ProductApiError(
+						failure.code || "request_failed",
+						failure.status || 500,
+					);
+				}
+				onEvent(event);
+			}
+		};
+		try {
+			const response = await this.transport(
+				`${this.baseUrl.replace(/\/$/, "")}/api/v1${path}`,
+				{
+					method: "POST",
+					headers: {
+						"Content-Type": "application/json",
+						Accept: "text/event-stream",
+						Authorization: `Bearer ${token}`,
+					},
+					body: JSON.stringify(body),
+					signal: controller.signal,
+				},
+			);
+			if (generation !== this.generation)
+				throw new ProductApiError("session_changed", 409);
+			await refuseFailure(response);
+			await this.clearCache();
+			const reader = response.body?.getReader();
+			if (!reader) {
+				receive(`${await response.text()}\n\n`);
+				return;
+			}
+			const decoder = new TextDecoder();
+			for (;;) {
+				const { done, value } = await reader.read();
+				if (done) break;
+				receive(decoder.decode(value, { stream: true }));
+			}
+			receive(`${decoder.decode()}\n\n`);
+		} finally {
+			clearTimeout(idle);
+			signal?.removeEventListener("abort", abort);
+			controller.abort();
+		}
 	}
 	async request<T>(
 		path: string,
@@ -94,13 +191,7 @@ export class ProductClient {
 			);
 			if (!options.public && generation !== this.generation)
 				throw new ProductApiError("session_changed", 409);
-			if (!response.ok) {
-				const payload = await response.json().catch(() => null);
-				throw new ProductApiError(
-					payload?.error?.code || "request_failed",
-					response.status,
-				);
-			}
+			await refuseFailure(response);
 			if (method !== "GET") await this.clearCache();
 			const result =
 				response.status === 204 ? undefined : await response.json();

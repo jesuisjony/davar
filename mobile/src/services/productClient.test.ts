@@ -130,3 +130,99 @@ describe("product account cache", () => {
 		).toThrow();
 	});
 });
+describe("streamed answers", () => {
+	const frames =
+		'event: thinking\ndata: {}\n\nevent: delta\ndata: {"text":"Abba "}\n\nevent: delta\ndata: {"text":"is father."}\n\nevent: done\ndata: {"id":"answer"}\n\n';
+	const streamedClient = async (respond: () => Response) => {
+		const sent: RequestInit[] = [];
+		const api = new ProductClient("https://api.example", storage(), (async (
+			_url: string,
+			init?: RequestInit,
+		) => {
+			sent.push(init ?? {});
+			return respond();
+		}) as ProductTransport);
+		await api.setSession("token", "user-1");
+		const events: { event: string; data: unknown }[] = [];
+		const run = () =>
+			api.stream("/conversations/c/messages", { content: "Abba?" }, (event) =>
+				events.push(event),
+			);
+		return { run, events, sent };
+	};
+	test("events split across network chunks arrive whole and in order", async () => {
+		const bytes = new TextEncoder().encode(frames);
+		const { run, events, sent } = await streamedClient(
+			() =>
+				new Response(
+					new ReadableStream({
+						start(controller) {
+							for (let index = 0; index < bytes.length; index += 7)
+								controller.enqueue(bytes.slice(index, index + 7));
+							controller.close();
+						},
+					}),
+				),
+		);
+		await run();
+		expect(events).toEqual([
+			{ event: "thinking", data: {} },
+			{ event: "delta", data: { text: "Abba " } },
+			{ event: "delta", data: { text: "is father." } },
+			{ event: "done", data: { id: "answer" } },
+		]);
+		expect(new Headers(sent[0]?.headers).get("Accept")).toBe(
+			"text/event-stream",
+		);
+	});
+	test("a runtime without readable bodies still receives every event at the end", async () => {
+		const { run, events } = await streamedClient(
+			() =>
+				({
+					ok: true,
+					status: 200,
+					body: null,
+					text: async () => frames,
+				}) as unknown as Response,
+		);
+		await run();
+		expect(events.map(({ event }) => event)).toEqual([
+			"thinking",
+			"delta",
+			"delta",
+			"done",
+		]);
+	});
+	test("error events and refused requests surface the API code", async () => {
+		const failing = await streamedClient(
+			() =>
+				new Response(
+					'event: thinking\ndata: {}\n\nevent: error\ndata: {"code":"provider_connection_required","status":402}\n\n',
+				),
+		);
+		const streamed = await failing.run().catch((error) => error);
+		expect(streamed).toBeInstanceOf(ProductApiError);
+		expect(streamed).toMatchObject({
+			code: "provider_connection_required",
+			status: 402,
+		});
+		const refused = await streamedClient(
+			() =>
+				new Response(JSON.stringify({ error: { code: "rate_limited" } }), {
+					status: 429,
+				}),
+		);
+		expect(await refused.run().catch((error) => error)).toMatchObject({
+			code: "rate_limited",
+			status: 429,
+		});
+	});
+	test("streaming needs a signed-in session", async () => {
+		const api = new ProductClient("https://api.example", storage());
+		expect(
+			await api.stream("/conversations/c/messages", {}, () => {}).catch(
+				(error) => error,
+			),
+		).toMatchObject({ code: "authentication_required" });
+	});
+});

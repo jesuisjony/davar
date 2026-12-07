@@ -8,7 +8,6 @@ import {
 	Pressable,
 	ScrollView,
 	Text,
-	TextInput,
 	View,
 } from "react-native";
 import {
@@ -20,29 +19,34 @@ import {
 	ArrowDown,
 	ArrowLeft,
 	ArrowRight,
-	ArrowUp,
 	BookOpen,
-	Crown,
+	Eraser,
+	ExternalLink,
 	History,
-	Lock,
+	KeyRound,
+	MoreHorizontal,
 	Plus,
-	ScrollText,
-	Sparkles,
-	Square,
-	User,
+	RefreshCw,
+	Trash2,
 } from "lucide-react-native";
 import type {
 	Article,
+	Citation,
 	ProviderConnection,
 } from "@davar/shared/productContracts";
 import {
 	awaiting,
 	chatFailure,
+	contextLabel,
 	type ConversationSummary,
 	conversationSummaries,
+	draftMarkdown,
+	draftText,
+	followUpQuestions,
+	historyWith,
+	lastQuestion,
 	pendingQuestion,
 	replyInProgress,
-	retryQuestion,
 	starterQuestions,
 } from "@davar/shared/commentaryChat";
 import {
@@ -61,28 +65,40 @@ import { ProviderConnections } from "./ProviderConnections";
 import { destinationOpen } from "@davar/shared/destinations";
 import { productApi, useSession } from "../account/session";
 import { useCommentaryContext } from "./context";
-import { Action, Card, Copy, Page, useProductStyle } from "../product/ui";
+import { Copy, Page } from "../product/ui";
 import {
-	AccessBadge,
 	Answer,
-	FailureNotice,
-	QuotaNotice,
-	StarterRow,
-	Typing,
-	UserBubble,
+	AnswerText,
+	Composer,
+	IconButton,
+	Notice,
+	Pill,
+	Question,
+	Sheet,
+	SourceSheet,
+	Suggestions,
+	Thinking,
 	useChat,
+	useChatColors,
 } from "./CommentaryChat";
-const starterIcons: Record<string, typeof BookOpen> = {
-	"commentaryChat.starters.sonOfMan": ScrollText,
-	"commentaryChat.starters.sonOfGod": Crown,
-	"commentaryChat.starters.father": User,
-	"commentaryChat.starters.faith": Sparkles,
-};
+
 function newRequestId() {
 	return `request_${Date.now()}_${Math.random().toString(36).slice(2)}`;
 }
+
+function openSource(url: string) {
+	if (/^https?:\/\//i.test(url)) void Linking.openURL(url);
+}
+
+function useCommentaryCapabilities() {
+	const current = useProductCapabilities();
+	const [kept, keep] = useState(current);
+	if (current.ready && kept !== current) keep(current);
+	return current.ready ? current : kept;
+}
+
 export default function CommentaryRoute() {
-	const { capabilities } = useProductCapabilities();
+	const { capabilities } = useCommentaryCapabilities();
 	const { t } = useTranslation();
 	if (!destinationOpen(capabilities, "commentary")) {
 		return (
@@ -94,8 +110,10 @@ export default function CommentaryRoute() {
 	return <CommentaryScreen />;
 }
 
+type Sheets = "history" | "menu" | "providers" | null;
+
 function CommentaryScreen() {
-	const { capabilities, ready } = useProductCapabilities();
+	const { capabilities, ready } = useCommentaryCapabilities();
 	const { t } = useTranslation();
 	const language = useAppStore((state: AppState) => state.language);
 	const canConnect =
@@ -104,10 +122,8 @@ function CommentaryScreen() {
 	const account = useSession((s) => s.account);
 	const accountId = account?.id;
 	const context = useCommentaryContext((s) => s.context);
-	const { colors, rtl } = useProductStyle();
+	const { colors, rtl, row, start, accent, glow } = useChatColors();
 	const insets = useSafeAreaInsets();
-	const dark = colors.background === "#3C3836";
-	const accent = dark ? colors.primaryLight : colors.primaryDeep;
 	const [selectedMode, setMode] = useState<"chat" | "articles">("chat");
 	const mode = capabilities.ai.available ? selectedMode : "articles";
 	const [shelf, setShelf] = useState(emptyShelf);
@@ -116,20 +132,24 @@ function CommentaryScreen() {
 	const chat = useChat();
 	const { conversation, reply } = chat.state;
 	const [history, setHistory] = useState<ConversationSummary[]>([]);
-	const [showHistory, setShowHistory] = useState(false);
+	const [sheet, setSheet] = useState<Sheets>(null);
+	const [citation, setCitation] = useState<Citation | null>(null);
 	const [prompt, setPrompt] = useState("");
+	const [editing, setEditing] = useState(false);
 	const [error, setError] = useState("");
 	const [busy, setBusy] = useState(false);
 	const [atBottom, setAtBottom] = useState(true);
 	const [connections, setConnections] = useState<ProviderConnection[]>([]);
-	const [connect, setConnect] = useState(false);
 	const connectedProvider = connections.find((c) =>
 		capabilities.ai.providers.includes(c.provider),
 	);
 	const owner = useRef(accountId);
 	const scroll = useRef<ScrollView>(null);
+	const request = useRef<AbortController | null>(null);
 	const pending = pendingQuestion(reply);
+	const draft = draftText(reply);
 	const inProgress = replyInProgress(reply);
+	const settled = reply.kind === "idle";
 	const { dispatch } = chat;
 	useEffect(() => {
 		if (article) scroll.current?.scrollTo({ y: 0, animated: false });
@@ -161,6 +181,7 @@ function CommentaryScreen() {
 			active = false;
 		};
 	}, [accountId, canConnect, dispatch]);
+	useEffect(() => () => request.current?.abort(), []);
 	const loadArticles = useCallback(
 		(offset = 0) => loadArticlePage(productApi, offset, setShelf),
 		[],
@@ -182,21 +203,33 @@ function CommentaryScreen() {
 			setBusy(false);
 		}
 	}
-	function open(id: string) {
-		setShowHistory(false);
-		setAtBottom(true);
-		dispatch({ type: "opening", conversationId: id });
-		void run(() =>
-			openConversation(productApi, dispatch, id, { cache: true }),
-		);
+	function showArticles() {
+		setSheet(null);
+		setMode("articles");
+		setArticle(null);
 	}
-	async function send(question: string) {
+	function startNew() {
+		setSheet(null);
+		setEditing(false);
+		dispatch({ type: "cleared" });
+	}
+	function open(id: string) {
+		setSheet(null);
+		setAtBottom(true);
+		setEditing(false);
+		dispatch({ type: "opening", conversationId: id });
+		void run(() => openConversation(productApi, dispatch, id, { cache: true }));
+	}
+	async function send(question: string, replace = false) {
 		const content = question.trim();
 		if (!content || replyInProgress(chat.latest().reply)) return;
 		const requestId = newRequestId();
 		const conversationId = chat.latest().conversation?.id;
-		dispatch({ type: "sent", requestId, question: content });
+		const controller = new AbortController();
+		request.current = controller;
+		dispatch({ type: "sent", requestId, question: content, replace });
 		setPrompt("");
+		setEditing(false);
 		setError("");
 		setAtBottom(true);
 		try {
@@ -207,13 +240,19 @@ function CommentaryScreen() {
 				);
 				await useSession.getState().accept(result.token);
 			}
-			const answered = await askQuestion(productApi, {
-				conversationId,
-				content,
-				context,
-				requestId,
-				locale: language,
-			});
+			const answered = await askQuestion(
+				productApi,
+				{
+					conversationId,
+					content,
+					context,
+					requestId,
+					locale: language,
+					replaceLast: replace,
+				},
+				(text) => dispatch({ type: "delta", requestId, text }),
+				controller.signal,
+			);
 			if (!awaiting(chat.latest(), requestId)) return;
 			dispatch({ type: "answered", requestId, conversation: answered });
 			AccessibilityInfo.announceForAccessibility(t("commentaryChat.replied"));
@@ -223,49 +262,73 @@ function CommentaryScreen() {
 			if (!awaiting(chat.latest(), requestId)) return;
 			const failure = chatFailure(e);
 			dispatch({ type: "failed", requestId, failure });
-			if (failure !== "unavailable") return;
-			setMode("articles");
-			setError(t("featureAvailability.aiUnavailable"));
-			void capabilitiesStore.refresh();
+			if (failure === "unavailable") void capabilitiesStore.refresh();
 		}
 	}
 	function stop() {
-		if (reply.kind === "waiting" && !prompt.trim()) setPrompt(reply.question);
+		if (reply.kind === "waiting") {
+			request.current?.abort();
+			if (!prompt.trim()) setPrompt(reply.question);
+		}
 		dispatch({ type: "stopped" });
 	}
-	const needsConnection = !capabilities.ai.available;
-	const items =
-		conversation && !history.some(({ id }) => id === conversation.id)
-			? [{ id: conversation.id, title: conversation.title }, ...history]
-			: history;
+	const connect = canConnect ? () => setSheet("providers") : undefined;
+	const items = historyWith(history, conversation);
 	const lastAnswer = conversation?.messages.at(-1);
-	const thread = !!conversation || !!pending;
+	const previous = lastQuestion(conversation);
+	const thread = !!conversation?.messages.length || !!pending;
 	const BackIcon = rtl ? ArrowRight : ArrowLeft;
-
-	function icon(label: string, Icon: typeof BookOpen, action: () => void) {
-		return (
-			<Pressable
-				accessibilityRole="button"
-				accessibilityLabel={label}
-				onPress={action}
-				style={{
-					width: 44,
-					height: 44,
-					alignItems: "center",
-					justifyContent: "center",
-				}}
-			>
-				<Icon size={20} color={colors.textSecondary} strokeWidth={1.7} />
-			</Pressable>
-		);
-	}
+	const chip = contextLabel(context, language);
+	const menu = [
+		{ label: t("featureAvailability.articles"), icon: BookOpen, onPress: showArticles },
+		...(connect
+			? [{ label: t("commentaryChat.connectAi"), icon: KeyRound, onPress: connect }]
+			: []),
+		...(conversation
+			? [
+					{
+						label: t("commentaryChat.resetMemory"),
+						icon: Eraser,
+						onPress: () => {
+							setSheet(null);
+							void run(async () => {
+								await productApi.request(`/conversations/${conversation.id}/memory`, {
+									method: "DELETE",
+								});
+							});
+						},
+					},
+					{
+						label: t("commentaryChat.deleteConversation"),
+						icon: Trash2,
+						disabled: busy || inProgress,
+						onPress: () => {
+							setSheet(null);
+							void run(async () => {
+								await productApi.request(`/conversations/${conversation.id}`, {
+									method: "DELETE",
+								});
+								startNew();
+								setHistory(history.filter((h) => h.id !== conversation.id));
+							});
+						},
+					},
+				]
+			: []),
+	];
+	const rowText = {
+		flex: 1,
+		fontFamily: "Inter_400Regular",
+		fontSize: 15,
+		color: colors.textPrimary,
+		textAlign: start,
+	} as const;
 	return (
 		<SafeAreaView
 			edges={["top"]}
 			style={{
 				flex: 1,
 				backgroundColor: colors.background,
-				// KeyboardAvoidingView controls its own bottom padding on iOS.
 				paddingBottom: getNavigationDockContentPadding(insets.bottom),
 			}}
 		>
@@ -275,51 +338,70 @@ function CommentaryScreen() {
 			>
 				<View
 					style={{
-						paddingHorizontal: 16,
-						flexDirection: rtl ? "row-reverse" : "row",
+						paddingHorizontal: 8,
+						flexDirection: row,
 						alignItems: "center",
-						justifyContent:
-							thread || mode === "articles" ? "space-between" : "flex-end",
+						gap: 4,
 					}}
 				>
-					{capabilities.ai.available && (thread || mode === "articles")
-						? icon(t("commentaryChat.backToChat"), BackIcon, () => {
-								dispatch({ type: "cleared" });
-								setMode("chat");
-								setArticle(null);
-							})
-						: null}
-					{conversation && mode === "chat" ? (
-						<Text
-							numberOfLines={1}
-							style={{
-								flex: 1,
-								fontFamily: "Inter_600SemiBold",
-								fontSize: 15,
-								color: colors.textPrimary,
-								textAlign: "center",
-							}}
-						>
-							{conversation.title}
-						</Text>
-					) : null}
-					<View style={{ flexDirection: rtl ? "row-reverse" : "row", gap: 4 }}>
-						{icon(t("featureAvailability.articles"), BookOpen, () => {
-							setMode("articles");
-							setArticle(null);
-						})}
-						{capabilities.ai.available &&
-							icon(t("commentaryChat.historyLabel"), History, () =>
-								setShowHistory(!showHistory),
-							)}
-						{account && capabilities.ai.available
-							? icon(t("commentaryChat.newConversation"), Plus, () => {
-									dispatch({ type: "cleared" });
-									setShowHistory(false);
-									setConnect(false);
-								})
-							: null}
+					{mode === "articles" ? (
+						capabilities.ai.available || article ? (
+							<IconButton
+								label={t(article ? "featureAvailability.back" : "commentaryChat.backToChat")}
+								icon={BackIcon}
+								onPress={() => (article ? setArticle(null) : setMode("chat"))}
+							/>
+						) : null
+					) : (
+						<IconButton
+							label={t("commentaryChat.history")}
+							icon={History}
+							disabled={!accountId}
+							onPress={() => setSheet("history")}
+						/>
+					)}
+					<View style={{ flex: 1, flexDirection: row, alignItems: "center" }}>
+						{mode === "chat" && chip ? (
+							<Text
+								numberOfLines={1}
+								style={{
+									flexShrink: 1,
+									paddingVertical: 4,
+									paddingHorizontal: 12,
+									borderRadius: 999,
+									overflow: "hidden",
+									backgroundColor: glow,
+									color: accent,
+									fontFamily: "Inter_600SemiBold",
+									fontSize: 12,
+								}}
+							>
+								{chip}
+							</Text>
+						) : mode === "chat" && conversation ? (
+							<Text
+								numberOfLines={1}
+								style={{ ...rowText, fontSize: 13, color: colors.textSecondary }}
+							>
+								{conversation.title}
+							</Text>
+						) : null}
 					</View>
+					{mode === "chat" ? (
+						<>
+							<IconButton
+								label={t("commentaryChat.newConversation")}
+								icon={Plus}
+								disabled={busy}
+								onPress={startNew}
+							/>
+							<IconButton
+								label={t("commentaryChat.more")}
+								icon={MoreHorizontal}
+								onPress={() => setSheet("menu")}
+							/>
+						</>
+					) : null}
 				</View>
 				<ScrollView
 					ref={scroll}
@@ -334,289 +416,223 @@ function CommentaryScreen() {
 					onContentSizeChange={() => {
 						if (thread && atBottom) scroll.current?.scrollToEnd({ animated: true });
 					}}
-					contentContainerStyle={{ padding: 16, gap: 12, flexGrow: 1 }}
+					contentContainerStyle={{
+						paddingHorizontal: 20,
+						paddingVertical: 16,
+						gap: 24,
+						flexGrow: 1,
+					}}
 				>
 					{error ? (
 						<Text
 							accessibilityRole="alert"
-							style={{
-								color: colors.textSecondary,
-								fontFamily: "Inter_400Regular",
-							}}
+							style={{ ...rowText, flex: 0, fontSize: 13, color: colors.textSecondary }}
 						>
 							{error}
 						</Text>
 					) : null}
-					{capabilities.ai.available && showHistory ? (
-						<>
-							{items.length ? (
-								items.map((item) => (
-									<Action
-										key={item.id}
-										label={item.title || t("commentaryChat.untitled")}
-										disabled={busy}
-										onPress={() => open(item.id)}
-									/>
-								))
-							) : (
-								<Copy>{t("commentaryChat.noConversations")}</Copy>
-							)}
-						</>
-					) : null}
 					{mode === "articles" ? (
-						<>
-							<Text
-								style={{
-									fontFamily: "Manrope_600SemiBold",
-									fontSize: 28,
-									color: colors.textPrimary,
-								}}
-							>
-								{t("featureAvailability.articles")}
-							</Text>
-							{!capabilities.ai.available && (
-								<Copy>{t("featureAvailability.articleIntro")}</Copy>
-							)}
+						<View style={{ gap: 12 }}>
 							{article ? (
 								<>
-									<Copy>{article.title}</Copy>
+									<Text
+										accessibilityRole="header"
+										style={{ ...rowText, flex: 0, fontFamily: "Inter_600SemiBold", fontSize: 24 }}
+									>
+										{article.title}
+									</Text>
 									<Markdown
 										onLinkPress={(url) => /^https?:\/\//i.test(url)}
 										style={{
 											body: {
 												color: colors.textPrimary,
 												fontFamily: "Inter_400Regular",
-												fontSize: 14,
-												lineHeight: 22,
-												writingDirection:
-													article.locale === "he" ? "rtl" : "ltr",
+												fontSize: 15,
+												lineHeight: 24,
+												writingDirection: article.locale === "he" ? "rtl" : "ltr",
 												textAlign: article.locale === "he" ? "right" : "left",
 											},
 											link: { color: accent },
-											code_inline: {
-												color: colors.textPrimary,
-												backgroundColor: colors.surfaceElevated,
-											},
-											fence: {
-												color: colors.textPrimary,
-												backgroundColor: colors.surfaceElevated,
-											},
-											blockquote: {
-												color: colors.textPrimary,
-												backgroundColor: colors.surfaceElevated,
-											},
+											code_inline: { color: colors.textPrimary, backgroundColor: colors.surfaceElevated },
+											fence: { color: colors.textPrimary, backgroundColor: colors.surfaceElevated },
+											blockquote: { color: colors.textPrimary, backgroundColor: colors.surfaceElevated },
 											table: { borderColor: colors.border },
 										}}
 									>
 										{article.body || ""}
 									</Markdown>
-									<Copy>{article.attribution}</Copy>
-									<Action
-										label={t("featureAvailability.back")}
-										onPress={() => setArticle(null)}
-									/>
-									<Action
-										label={t("featureAvailability.readSource")}
-										onPress={() => void Linking.openURL(article.source_url)}
-									/>
+									<Text style={{ ...rowText, flex: 0, fontSize: 13, color: colors.textSecondary }}>
+										{article.attribution}
+									</Text>
+									<View style={{ flexDirection: row, marginHorizontal: -12 }}>
+										<Pill
+											label={t("featureAvailability.readSource")}
+											icon={ExternalLink}
+											onPress={() => openSource(article.source_url)}
+										/>
+									</View>
 								</>
 							) : (
-								articles.map((item) => (
-									<Pressable
-										key={item.id}
-										onPress={() =>
-											void run(async () =>
-												setArticle(
-													await productApi.request<Article>(
-														`/articles/${item.id}`,
-														{ public: true, cache: true },
-													),
-												),
-											)
-										}
-										style={{
-											paddingVertical: 18,
-											borderBottomWidth: 1,
-											borderColor: colors.border,
-										}}
+								<>
+									<Text
+										accessibilityRole="header"
+										style={{ ...rowText, flex: 0, fontFamily: "Inter_600SemiBold", fontSize: 26 }}
 									>
-										<Copy>{item.title}</Copy>
-										<Text style={{ fontSize: 12, color: colors.textSecondary }}>
-											{item.attribution}
-										</Text>
-									</Pressable>
-								))
+										{t("featureAvailability.articles")}
+									</Text>
+									<Text style={{ ...rowText, flex: 0, fontSize: 14, color: colors.textSecondary }}>
+										{t("featureAvailability.articleIntro")}
+									</Text>
+									{articles.map((item) => (
+										<Pressable
+											key={item.id}
+											accessibilityRole="button"
+											onPress={() =>
+												void run(async () =>
+													setArticle(
+														await productApi.request<Article>(`/articles/${item.id}`, {
+															public: true,
+															cache: true,
+														}),
+													),
+												)
+											}
+											style={({ pressed }) => ({ gap: 2, paddingVertical: 10, opacity: pressed ? 0.6 : 1 })}
+										>
+											<Text style={{ ...rowText, flex: 0, fontFamily: "Inter_600SemiBold" }}>
+												{item.title}
+											</Text>
+											<Text style={{ ...rowText, flex: 0, fontSize: 12, color: colors.textSecondary }}>
+												{item.attribution}
+											</Text>
+										</Pressable>
+									))}
+									{nextOffset !== null ? (
+										<View style={{ flexDirection: row, marginHorizontal: -12 }}>
+											<Pill
+												label={t("featureAvailability.moreArticles")}
+												disabled={busy}
+												onPress={() => void run(() => loadArticles(nextOffset))}
+											/>
+										</View>
+									) : null}
+									{articlesLoading && !articles.length ? <Copy>{t("common.loading")}</Copy> : null}
+									{!articlesLoading && !articles.length ? (
+										<Copy>{t("featureAvailability.noArticles")}</Copy>
+									) : null}
+									{connect && !capabilities.ai.available ? (
+										<View style={{ flexDirection: row, marginHorizontal: -12 }}>
+											<Pill label={t("commentaryChat.connectAi")} icon={KeyRound} onPress={connect} />
+										</View>
+									) : null}
+								</>
 							)}
-							{!article && nextOffset !== null && (
-								<Action
-									label={t("featureAvailability.moreArticles")}
-									disabled={busy}
-									onPress={() => void run(() => loadArticles(nextOffset))}
-								/>
-							)}
-							{articlesLoading && !articles.length && (
-								<Copy>{t("common.loading")}</Copy>
-							)}
-							{!articlesLoading && !articles.length && !article ? (
-								<Copy>{t("featureAvailability.noArticles")}</Copy>
-							) : null}
-						</>
+						</View>
+					) : reply.kind === "opening" ? (
+						<Copy>{t("commentaryChat.opening")}</Copy>
 					) : (
 						<>
-							{context ? (
-								<Card>
-									<Copy>
-										{context.reference.book_id} {context.reference.chapter}:
-										{context.reference.verse} · {context.edition_id}
-									</Copy>
-									{context.selected_text ? (
-										<Copy>{context.selected_text}</Copy>
-									) : null}
-									<Action
-										label={t("commentaryChat.clearContext")}
-										onPress={() =>
-											useCommentaryContext.getState().setContext(null)
+							{!thread ? (
+								<View style={{ flex: 1, justifyContent: "flex-end", gap: 20 }}>
+									<Text
+										accessibilityRole="header"
+										style={{
+											fontFamily: "Manrope_400Regular",
+											fontSize: 28,
+											lineHeight: 34,
+											color: colors.textPrimary,
+											textAlign: start,
+										}}
+									>
+										{t("commentaryChat.title")}
+									</Text>
+									<Suggestions
+										label={t("commentaryChat.startersLabel")}
+										items={starterQuestions(context, language)}
+										onPick={setPrompt}
+									/>
+								</View>
+							) : null}
+							{conversation?.messages.map((message, index) =>
+								message.role === "user" ? (
+									<Question
+										key={message.id}
+										text={message.content}
+										onEdit={
+											settled && previous !== null && index === conversation.messages.length - 2
+												? () => {
+														setEditing(true);
+														setPrompt(message.content);
+													}
+												: undefined
 										}
 									/>
-								</Card>
+								) : (
+									<Answer
+										key={message.id}
+										message={message}
+										reply={reply}
+										onCite={setCitation}
+										onRegenerate={
+											message === lastAnswer && settled && previous !== null
+												? () => void send(previous, true)
+												: undefined
+										}
+									/>
+								),
+							)}
+							{settled && lastAnswer?.role === "assistant" && lastAnswer.state === "complete" ? (
+								<Suggestions
+									label={t("commentaryChat.followUpsLabel")}
+									items={followUpQuestions(lastAnswer, context, language)}
+									onPick={(question) => void send(question)}
+								/>
 							) : null}
-							{reply.kind === "opening" ? (
-								<Copy>{t("commentaryChat.opening")}</Copy>
+							{pending ? <Question text={pending} /> : null}
+							{reply.kind === "waiting" ? <Thinking /> : null}
+							{draft !== null ? (
+								<View accessibilityLiveRegion="polite">
+									<AnswerText content={draftMarkdown(draft)} citations={[]} onCite={setCitation} />
+								</View>
 							) : null}
-							{reply.kind !== "opening" &&
-								conversation?.messages.map((message) =>
-									message.role === "user" ? (
-										<UserBubble key={message.id} text={message.content} />
-									) : (
-										<Answer
-											key={message.id}
-											message={message}
-											reply={reply}
-											onRetry={
-												message === lastAnswer && !pending
-													? () => {
-															const question = retryQuestion(
-																conversation,
-																message.id,
-															);
-															if (question) void send(question);
-														}
-													: undefined
-											}
-										/>
-									),
-								)}
-							{pending ? <UserBubble text={pending} /> : null}
-							{reply.kind === "waiting" ? <Typing /> : null}
 							{reply.kind === "failed" && reply.failure === "quota" ? (
-								<QuotaNotice
-									onReadArticles={() => {
-										setMode("articles");
-										setArticle(null);
-									}}
-									onConnect={canConnect ? () => setConnect(true) : undefined}
+								<Notice
+									title={t("commentaryChat.quotaTitle")}
+									message={`${t("commentaryChat.quotaArticles")}${connect ? ` ${t("commentaryChat.quotaConnect")}` : ""}`}
+									actions={
+										<>
+											<Pill label={t("commentaryChat.readArticles")} icon={BookOpen} onPress={showArticles} />
+											{connect ? (
+												<Pill label={t("commentaryChat.connectAi")} icon={KeyRound} onPress={connect} />
+											) : null}
+										</>
+									}
 								/>
 							) : null}
 							{reply.kind === "failed" && reply.failure !== "quota" ? (
-								<FailureNotice
+								<Notice
+									alert
 									message={t(
 										reply.failure === "rate_limited"
 											? "commentaryChat.rateLimited"
 											: "featureAvailability.aiUnavailable",
 									)}
-									disabled={busy}
-									onRetry={() => void send(reply.question)}
-								/>
-							) : null}
-							{!thread &&
-							reply.kind !== "opening" &&
-							!needsConnection &&
-							!connect ? (
-								<>
-									<Text
-										accessibilityRole="header"
-										style={{
-											fontFamily: "Manrope_600SemiBold",
-											fontSize: 28,
-											lineHeight: 34,
-											color: colors.textPrimary,
-											textAlign: rtl ? "right" : "left",
-										}}
-									>
-										{t("commentaryChat.title")}
-									</Text>
-									<AccessBadge
-										label={
-											connectedProvider
-												? t("featureAvailability.providerAi", {
-														provider: connectedProvider.provider,
-													})
-												: t("featureAvailability.sharedAi")
-										}
-									/>
-									{starterQuestions(context, language).map(({ key, params }) => (
-										<StarterRow
-											key={key}
-											label={t(key, params)}
-											icon={starterIcons[key]}
-											onPress={() => setPrompt(t(key, params))}
-										/>
-									))}
-								</>
-							) : null}
-							{conversation ? (
-								<View style={{ gap: 8 }}>
-									<Action
-										label={t("commentaryChat.resetMemory")}
-										disabled={busy}
-										onPress={() =>
-											void run(async () => {
-												await productApi.request(
-													`/conversations/${conversation.id}/memory`,
-													{ method: "DELETE" },
-												);
-											})
-										}
-									/>
-									<Action
-										label={t("commentaryChat.deleteConversation")}
-										disabled={busy || inProgress}
-										onPress={() =>
-											void run(async () => {
-												await productApi.request(
-													`/conversations/${conversation.id}`,
-													{ method: "DELETE" },
-												);
-												dispatch({ type: "cleared" });
-												setHistory(
-													history.filter((h) => h.id !== conversation.id),
-												);
-											})
-										}
-									/>
-								</View>
-							) : null}
-							{canConnect && account?.providers.length ? (
-								<Action
-									label={t("featureAvailability.manageProviders")}
-									onPress={() => setConnect(!connect)}
+									actions={
+										<>
+											<Pill
+												label={t("common.retry")}
+												icon={RefreshCw}
+												disabled={busy}
+												onPress={() => void send(reply.question, !!reply.replace)}
+											/>
+											{reply.failure === "unavailable" ? (
+												<Pill label={t("commentaryChat.readArticles")} icon={BookOpen} onPress={showArticles} />
+											) : null}
+										</>
+									}
 								/>
 							) : null}
 						</>
-					)}
-					{canConnect && mode === "articles" && (
-						<Action
-							label={t("featureAvailability.connectProvider")}
-							onPress={() => setConnect(!connect)}
-						/>
-					)}
-					{canConnect && connect && (
-						<ProviderConnections
-							key={accountId || "guest"}
-							providers={capabilities.ai.providers}
-							connections={connections}
-							onConnections={setConnections}
-						/>
 					)}
 				</ScrollView>
 				{mode === "chat" && thread && !atBottom ? (
@@ -629,110 +645,105 @@ function CommentaryScreen() {
 						}}
 						style={{
 							alignSelf: "center",
-							flexDirection: rtl ? "row-reverse" : "row",
+							width: 40,
+							height: 40,
+							borderRadius: 20,
 							alignItems: "center",
-							gap: 6,
-							marginBottom: 8,
-							paddingVertical: 8,
-							paddingHorizontal: 14,
-							borderRadius: 999,
-							borderWidth: 1,
-							borderColor: colors.border,
-							backgroundColor: colors.surfaceElevated,
+							justifyContent: "center",
+							marginBottom: 4,
+							backgroundColor: colors.background,
+							shadowColor: colors.shadowDark,
+							shadowOffset: { width: 3, height: 3 },
+							shadowOpacity: 0.35,
+							shadowRadius: 8,
+							elevation: 3,
 						}}
 					>
-						<ArrowDown size={16} color={accent} />
-						<Text
-							style={{
-								fontFamily: "Inter_600SemiBold",
-								fontSize: 13,
-								color: accent,
-							}}
-						>
-							{t("commentaryChat.jumpToLatest")}
-						</Text>
+						<ArrowDown size={18} color={colors.textSecondary} />
 					</Pressable>
 				) : null}
 				{mode === "chat" ? (
-					<View
-						style={{
-							flexDirection: rtl ? "row-reverse" : "row",
-							gap: 8,
-							padding: 12,
-							borderTopWidth: 1,
-							borderColor: colors.border,
-							alignItems: "center",
+					<Composer
+						value={prompt}
+						onChange={setPrompt}
+						reply={reply}
+						placeholder={t(conversation ? "commentaryChat.followUp" : "commentaryChat.placeholder")}
+						note={
+							connectedProvider
+								? t("featureAvailability.providerAi", { provider: connectedProvider.provider })
+								: t("featureAvailability.sharedAi")
+						}
+						editing={editing}
+						onCancelEdit={() => {
+							setEditing(false);
+							setPrompt("");
 						}}
-					>
-						<TextInput
-							accessibilityLabel={t("commentaryChat.composerLabel")}
-							placeholder={t(
-								needsConnection
-									? "commentaryChat.locked"
-									: conversation
-										? "commentaryChat.followUp"
-										: "commentaryChat.placeholder",
-							)}
-							placeholderTextColor={colors.textSecondary}
-							value={prompt}
-							onChangeText={setPrompt}
-							multiline
-							style={{
-								flex: 1,
-								maxHeight: 120,
-								minHeight: 44,
-								paddingHorizontal: 14,
-								paddingVertical: 12,
-								borderRadius: 24,
-								backgroundColor: colors.surfaceElevated,
-								color: colors.textPrimary,
-								fontFamily: "Inter_400Regular",
-								fontSize: 14,
-								textAlign: rtl ? "right" : "left",
-							}}
-						/>
-						<Pressable
-							accessibilityRole="button"
-							accessibilityLabel={t(
-								inProgress ? "commentaryChat.stop" : "commentaryChat.send",
-							)}
-							disabled={
-								!inProgress &&
-								(busy ||
-									!prompt.trim() ||
-									needsConnection ||
-									reply.kind === "opening")
-							}
-							onPress={inProgress ? stop : () => void send(prompt)}
-							style={{
-								width: 44,
-								height: 44,
-								borderRadius: 22,
-								backgroundColor: needsConnection
-									? colors.surfaceElevated
-									: colors.primary,
-								alignItems: "center",
-								justifyContent: "center",
-								opacity: !inProgress && (busy || !prompt.trim()) ? 0.5 : 1,
-							}}
-						>
-							{needsConnection ? (
-								<Lock size={18} color={colors.textSecondary} />
-							) : inProgress ? (
-								<Square size={16} color="#FFFFFF" fill="#FFFFFF" />
-							) : (
-								<ArrowUp size={20} color="#FFFFFF" />
-							)}
-						</Pressable>
-					</View>
-				) : capabilities.ai.available ? (
-					<View style={{ position: "absolute", right: 20, bottom: 12 }}>
-						{icon(t("featureAvailability.returnAi"), BackIcon, () =>
-							setMode("chat"),
-						)}
-					</View>
+						disabled={busy || reply.kind === "opening"}
+						onSend={() => void send(prompt, editing)}
+						onStop={stop}
+					/>
 				) : null}
 			</KeyboardAvoidingView>
+			<Sheet open={sheet === "history"} title={t("commentaryChat.history")} onClose={() => setSheet(null)}>
+				<View style={{ flexDirection: row, marginHorizontal: -12 }}>
+					<Pill label={t("commentaryChat.newConversation")} icon={Plus} onPress={startNew} />
+				</View>
+				{items.length ? (
+					items.map((item) => (
+						<Pressable
+							key={item.id}
+							accessibilityRole="button"
+							accessibilityState={{ selected: item.id === conversation?.id, disabled: busy }}
+							disabled={busy}
+							onPress={() => open(item.id)}
+							style={{
+								paddingVertical: 10,
+								paddingHorizontal: 12,
+								borderRadius: 12,
+								backgroundColor: item.id === conversation?.id ? glow : undefined,
+							}}
+						>
+							<Text numberOfLines={1} style={rowText}>
+								{item.title || t("commentaryChat.untitled")}
+							</Text>
+						</Pressable>
+					))
+				) : (
+					<Copy>{t("commentaryChat.noConversations")}</Copy>
+				)}
+			</Sheet>
+			<Sheet open={sheet === "menu"} title={t("commentaryChat.more")} onClose={() => setSheet(null)}>
+				{menu.map(({ label, icon: Glyph, onPress, disabled }) => (
+					<Pressable
+						key={label}
+						accessibilityRole="menuitem"
+						accessibilityLabel={label}
+						disabled={disabled}
+						onPress={onPress}
+						style={{
+							flexDirection: row,
+							alignItems: "center",
+							gap: 12,
+							paddingVertical: 10,
+							opacity: disabled ? 0.4 : 1,
+						}}
+					>
+						<Glyph size={18} color={colors.textSecondary} strokeWidth={1.75} />
+						<Text style={rowText}>{label}</Text>
+					</Pressable>
+				))}
+			</Sheet>
+			{canConnect ? (
+				<Sheet open={sheet === "providers"} title={t("commentaryChat.connectAi")} onClose={() => setSheet(null)}>
+					<ProviderConnections
+						key={accountId || "guest"}
+						providers={capabilities.ai.providers}
+						connections={connections}
+						onConnections={setConnections}
+					/>
+				</Sheet>
+			) : null}
+			<SourceSheet citation={citation} onClose={() => setCitation(null)} onOpen={openSource} />
 		</SafeAreaView>
 	);
 }

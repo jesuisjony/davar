@@ -518,12 +518,10 @@
     "aiUnavailable": "La IA no está disponible ahora. Puedes seguir leyendo los artículos de Shaul.",
     "sharedAi": "IA gratuita mediante OpenRouter",
     "providerAi": "Con tu conexión API de {provider}",
-    "returnAi": "Volver al chat de IA",
     "readSource": "Leer la fuente",
     "read": "Leer",
     "back": "Volver",
     "noArticles": "Todavía no hay artículos publicados.",
-    "manageProviders": "Administrar conexiones de IA",
     "connectProvider": "Conectar un proveedor de IA",
     "disconnect": "Desconectar",
     "providerApiNotice": "Conecta con una clave API del proveedor. Una suscripción de consumo puede no incluir acceso a la API.",
@@ -536,7 +534,6 @@
     "composerLabel": "Pregunta a Davar",
     "placeholder": "Pregunta a Davar…",
     "followUp": "Haz otra pregunta…",
-    "locked": "Conéctate para seguir preguntando…",
     "send": "Enviar",
     "stop": "Detener",
     "history": "Historial",
@@ -546,8 +543,6 @@
     "noConversations": "Todavía no hay conversaciones.",
     "resetMemory": "Restablecer memoria",
     "deleteConversation": "Eliminar conversación",
-    "clearContext": "Quitar contexto",
-    "startFree": "Comenzar consulta gratuita",
     "backToChat": "Volver al chat",
     "you": "Tú",
     "davar": "Davar",
@@ -575,6 +570,23 @@
       "passageShaul": "¿Cómo explica Shaul {reference}?",
       "passageContext": "¿Cuál es el contexto de {reference}?",
       "word": "¿Qué significa «{word}» en {reference}?"
+    },
+    "startersLabel": "Preguntas sugeridas",
+    "edit": "Editar pregunta",
+    "editing": "Editando tu última pregunta",
+    "cancelEdit": "Cancelar",
+    "regenerate": "Regenerar respuesta",
+    "sourcesCount": "Fuentes ({count})",
+    "openSource": "Abrir fuente",
+    "close": "Cerrar",
+    "more": "Más opciones",
+    "signInTitle": "Inicia sesión para seguir preguntando",
+    "followUpsLabel": "Preguntas de seguimiento sugeridas",
+    "followUps": {
+      "source": "¿Qué más enseña «{title}»?",
+      "simpler": "¿Puedes explicarlo de forma más sencilla?",
+      "passage": "¿Cómo se relaciona esto con {reference}?",
+      "scripture": "¿Qué pasajes respaldan esto?"
     }
   }
 }

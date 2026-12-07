@@ -518,12 +518,10 @@
     "aiUnavailable": "הבינה המלאכותית אינה זמינה כרגע. אפשר להמשיך לקרוא את מאמרי שאול.",
     "sharedAi": "בינה מלאכותית בחינם דרך OpenRouter",
     "providerAi": "באמצעות חיבור ה־API שלכם ל־{provider}",
-    "returnAi": "חזרה לשיחת הבינה המלאכותית",
     "readSource": "קריאת המקור",
     "read": "קריאה",
     "back": "חזרה",
     "noArticles": "עדיין אין מאמרים שפורסמו.",
-    "manageProviders": "ניהול חיבורי בינה מלאכותית",
     "connectProvider": "חיבור ספק בינה מלאכותית",
     "disconnect": "ניתוק",
     "providerApiNotice": "התחברו עם מפתח API של הספק. מנוי צרכני עשוי שלא לכלול גישה ל־API.",
@@ -536,7 +534,6 @@
     "composerLabel": "שאלו את דבר",
     "placeholder": "שאלו את דבר…",
     "followUp": "שאלו שאלת המשך…",
-    "locked": "התחברו כדי להמשיך לשאול…",
     "send": "שליחה",
     "stop": "עצירה",
     "history": "היסטוריה",
@@ -546,8 +543,6 @@
     "noConversations": "עדיין אין שיחות.",
     "resetMemory": "איפוס הזיכרון",
     "deleteConversation": "מחיקת השיחה",
-    "clearContext": "ניקוי ההקשר",
-    "startFree": "התחלת ייעוץ חינם",
     "backToChat": "חזרה לשיחה",
     "you": "אתם",
     "davar": "דבר",
@@ -575,6 +570,23 @@
       "passageShaul": "כיצד שאול מסביר את {reference}?",
       "passageContext": "מה ההקשר של {reference}?",
       "word": "מה פירוש המילה {word} ב־{reference}?"
+    },
+    "startersLabel": "שאלות מוצעות",
+    "edit": "עריכת השאלה",
+    "editing": "עורכים את השאלה האחרונה",
+    "cancelEdit": "ביטול",
+    "regenerate": "יצירת תשובה מחדש",
+    "sourcesCount": "מקורות ({count})",
+    "openSource": "פתיחת המקור",
+    "close": "סגירה",
+    "more": "אפשרויות נוספות",
+    "signInTitle": "התחברו כדי להמשיך לשאול",
+    "followUpsLabel": "שאלות המשך מוצעות",
+    "followUps": {
+      "source": "מה עוד מלמד „{title}”?",
+      "simpler": "אפשר להסביר את זה בפשטות?",
+      "passage": "איך זה מתקשר ל{reference}?",
+      "scripture": "אילו פסוקים תומכים בזה?"
     }
   }
 }

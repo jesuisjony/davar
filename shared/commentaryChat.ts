@@ -9,12 +9,15 @@ import type {
 
 export type ChatFailure = "quota" | "rate_limited" | "unavailable";
 
+type Asked = { requestId: string; question: string; replace?: true };
+
 export type Reply =
 	| { kind: "idle" }
 	| { kind: "opening"; conversationId: string }
-	| { kind: "waiting"; requestId: string; question: string }
+	| ({ kind: "waiting" } & Asked)
+	| ({ kind: "streaming"; text: string; shown: number; skip?: true } & Asked)
 	| { kind: "revealing"; messageId: string; shown: number }
-	| { kind: "failed"; question: string; failure: ChatFailure };
+	| { kind: "failed"; question: string; failure: ChatFailure; replace?: true };
 
 export type ChatState = { conversation: Conversation | null; reply: Reply };
 
@@ -22,7 +25,8 @@ export type ChatEvent =
 	| { type: "opening"; conversationId: string }
 	| { type: "opened"; conversation: Conversation }
 	| { type: "cleared" }
-	| { type: "sent"; requestId: string; question: string }
+	| { type: "sent"; requestId: string; question: string; replace?: boolean }
+	| { type: "delta"; requestId: string; text: string }
 	| { type: "answered"; requestId: string; conversation: Conversation }
 	| { type: "revealed" }
 	| { type: "stopped" }
@@ -47,19 +51,44 @@ function nextShown(content: string, shown: number): number {
 	return wordEnd === -1 ? content.length : target + wordEnd;
 }
 
-function revealFrom(conversation: Conversation): Reply {
+function revealFrom(conversation: Conversation, reply: Reply): Reply {
 	const last = conversation.messages.at(-1);
 	if (last?.role !== "assistant" || last.state !== "complete" || !last.content)
 		return idle;
-	return {
-		kind: "revealing",
-		messageId: last.id,
-		shown: nextShown(last.content, 0),
-	};
+	if (reply.kind === "streaming" && reply.skip) return idle;
+	const shown = Math.max(
+		nextShown(last.content, 0),
+		reply.kind === "streaming" ? reply.shown : 0,
+	);
+	return shown >= last.content.length
+		? idle
+		: { kind: "revealing", messageId: last.id, shown };
+}
+
+function withoutLastExchange(conversation: Conversation | null) {
+	if (!conversation) return conversation;
+	const [question, answer] = conversation.messages.slice(-2);
+	return question?.role === "user" && answer?.role === "assistant"
+		? { ...conversation, messages: conversation.messages.slice(0, -2) }
+		: conversation;
+}
+
+function asked(reply: Reply, requestId: string) {
+	return (reply.kind === "waiting" || reply.kind === "streaming") &&
+		reply.requestId === requestId
+		? reply
+		: null;
 }
 
 export function awaiting(state: ChatState, requestId: string): boolean {
-	return state.reply.kind === "waiting" && state.reply.requestId === requestId;
+	return !!asked(state.reply, requestId);
+}
+
+function revealPending(reply: Reply): boolean {
+	return (
+		reply.kind === "revealing" ||
+		(reply.kind === "streaming" && !reply.skip && reply.shown < reply.text.length)
+	);
 }
 
 export function chatReducer(state: ChatState, event: ChatEvent): ChatState {
@@ -78,22 +107,50 @@ export function chatReducer(state: ChatState, event: ChatEvent): ChatState {
 			return idleChat;
 		case "sent":
 			return {
-				...state,
+				conversation: event.replace
+					? withoutLastExchange(state.conversation)
+					: state.conversation,
 				reply: {
 					kind: "waiting",
 					requestId: event.requestId,
 					question: event.question,
+					...(event.replace ? { replace: true as const } : {}),
 				},
 			};
+		case "delta": {
+			const reply = asked(state.reply, event.requestId);
+			if (!reply) return state;
+			const text = (reply.kind === "streaming" ? reply.text : "") + event.text;
+			const shown =
+				reply.kind !== "streaming"
+					? nextShown(text, 0)
+					: reply.skip
+						? text.length
+						: reply.shown;
+			return {
+				...state,
+				reply: { ...reply, kind: "streaming", text, shown },
+			};
+		}
 		case "answered":
 			return awaiting(state, event.requestId)
 				? {
 						conversation: event.conversation,
-						reply: revealFrom(event.conversation),
+						reply: revealFrom(event.conversation, state.reply),
 					}
 				: state;
 		case "revealed": {
 			const reply = state.reply;
+			if (reply.kind === "streaming")
+				return reply.skip
+					? state
+					: {
+							...state,
+							reply: {
+								...reply,
+								shown: Math.min(nextShown(reply.text, reply.shown), reply.text.length),
+							},
+						};
 			if (reply.kind !== "revealing") return state;
 			const content =
 				state.conversation?.messages.find(
@@ -106,23 +163,34 @@ export function chatReducer(state: ChatState, event: ChatEvent): ChatState {
 			};
 		}
 		case "stopped":
+			if (state.reply.kind === "streaming")
+				return {
+					...state,
+					reply: {
+						...state.reply,
+						shown: state.reply.text.length,
+						skip: true,
+					},
+				};
 			return state.reply.kind === "waiting" ||
 				state.reply.kind === "revealing" ||
 				state.reply.kind === "opening"
 				? { ...state, reply: idle }
 				: state;
-		case "failed":
-			return state.reply.kind === "waiting" &&
-				state.reply.requestId === event.requestId
+		case "failed": {
+			const reply = asked(state.reply, event.requestId);
+			return reply
 				? {
 						...state,
 						reply: {
 							kind: "failed",
-							question: state.reply.question,
+							question: reply.question,
 							failure: event.failure,
+							...(reply.replace ? { replace: true as const } : {}),
 						},
 					}
 				: state;
+		}
 	}
 }
 
@@ -135,13 +203,17 @@ export function chatStore(publish: (state: ChatState) => void): ChatStore {
 	let latest = idleChat;
 	let timer: ReturnType<typeof setTimeout> | undefined;
 	const dispatch = (event: ChatEvent) => {
-		const previous = latest.reply;
 		latest = chatReducer(latest, event);
 		publish(latest);
-		if (latest.reply === previous) return;
-		clearTimeout(timer);
-		if (latest.reply.kind === "revealing")
-			timer = setTimeout(() => dispatch({ type: "revealed" }), 30);
+		if (!revealPending(latest.reply)) {
+			clearTimeout(timer);
+			timer = undefined;
+			return;
+		}
+		timer ??= setTimeout(() => {
+			timer = undefined;
+			dispatch({ type: "revealed" });
+		}, 30);
 	};
 	return { dispatch, latest: () => latest };
 }
@@ -156,34 +228,36 @@ export function scheduleCopiedReset(
 }
 
 export function pendingQuestion(reply: Reply): string | null {
-	return reply.kind === "waiting" || reply.kind === "failed"
+	return reply.kind === "waiting" ||
+		reply.kind === "streaming" ||
+		reply.kind === "failed"
 		? reply.question
 		: null;
 }
 
 export function replyInProgress(reply: Reply): boolean {
-	return reply.kind === "waiting" || reply.kind === "revealing";
+	return (
+		reply.kind === "waiting" ||
+		reply.kind === "revealing" ||
+		(reply.kind === "streaming" && !reply.skip)
+	);
+}
+
+export function draftText(reply: Reply): string | null {
+	return reply.kind === "streaming" ? reply.text.slice(0, reply.shown) : null;
+}
+
+export function lastQuestion(conversation: Conversation | null): string | null {
+	const [question, answer] = conversation?.messages.slice(-2) ?? [];
+	return question?.role === "user" && answer?.role === "assistant"
+		? question.content
+		: null;
 }
 
 export function visibleContent(reply: Reply, message: ChatMessage): string {
 	return reply.kind === "revealing" && reply.messageId === message.id
 		? message.content.slice(0, reply.shown)
 		: message.content;
-}
-
-export function retryQuestion(
-	conversation: Conversation,
-	answerId: string,
-): string | null {
-	const index = conversation.messages.findIndex(
-		(message) => message.id === answerId,
-	);
-	return (
-		conversation.messages
-			.slice(0, Math.max(index, 0))
-			.reverse()
-			.find((message) => message.role === "user")?.content ?? null
-	);
 }
 
 const failures: Record<string, ChatFailure> = {
@@ -209,6 +283,24 @@ export function citedMarkdown(
 			const url = citation.source_url.replace(/[<>\s]/g, encodeURIComponent);
 			return `\u200e[${number}](<${url}> "citation")`;
 		},
+	);
+}
+
+export function historyWith<T extends ConversationSummary[] | null>(
+	history: T,
+	conversation: Conversation | null,
+): T {
+	return conversation &&
+		history &&
+		!history.some(({ id }) => id === conversation.id)
+		? ([{ id: conversation.id, title: conversation.title }, ...history] as T)
+		: history;
+}
+
+export function draftMarkdown(text: string): string {
+	return citationMarksLeftToRight(text).replace(
+		/\u200e\[(\d+)\](?!\()/g,
+		'\u200e[$1](#source "draft")',
 	);
 }
 
@@ -241,6 +333,36 @@ function passageReference(
 const generalStarters: Starter[] = ["sonOfMan", "sonOfGod", "father", "faith"].map(
 	(id) => ({ key: `commentaryChat.starters.${id}` }),
 );
+
+export function followUpQuestions(
+	message: Pick<ChatMessage, "citations">,
+	context: CommentaryContext | null | undefined,
+	language: "en" | "es" | "he",
+): Starter[] {
+	const title = message.citations?.find((citation) => citation.title)?.title;
+	return [
+		...(title
+			? [{ key: "commentaryChat.followUps.source", params: { title } }]
+			: []),
+		{ key: "commentaryChat.followUps.simpler" },
+		context
+			? {
+					key: "commentaryChat.followUps.passage",
+					params: { reference: passageReference(context, language) },
+				}
+			: { key: "commentaryChat.followUps.scripture" },
+	];
+}
+
+export function contextLabel(
+	context: CommentaryContext | null | undefined,
+	language: "en" | "es" | "he",
+): string | null {
+	if (!context) return null;
+	const word = context.kind === "word" ? context.selected_text?.trim() : "";
+	const reference = passageReference(context, language);
+	return word ? `${reference} · ${word}` : reference;
+}
 
 export function starterQuestions(
 	context: CommentaryContext | null | undefined,

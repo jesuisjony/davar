@@ -518,12 +518,10 @@
     "aiUnavailable": "AI is unavailable right now. You can keep reading Shaul’s articles.",
     "sharedAi": "Free AI through OpenRouter",
     "providerAi": "Powered by your {provider} API connection",
-    "returnAi": "Return to AI chat",
     "readSource": "Read source",
     "read": "Read",
     "back": "Back",
     "noArticles": "No published articles available yet.",
-    "manageProviders": "Manage AI connections",
     "connectProvider": "Connect an AI provider",
     "disconnect": "Disconnect",
     "providerApiNotice": "Connect with a provider API key. A consumer subscription may not include API access.",
@@ -536,7 +534,6 @@
     "composerLabel": "Ask Davar",
     "placeholder": "Ask Davar…",
     "followUp": "Ask a follow-up…",
-    "locked": "Connect to keep asking…",
     "send": "Send",
     "stop": "Stop",
     "history": "History",
@@ -546,8 +543,6 @@
     "noConversations": "No conversations yet.",
     "resetMemory": "Reset memory",
     "deleteConversation": "Delete conversation",
-    "clearContext": "Clear context",
-    "startFree": "Start free consultation",
     "backToChat": "Back to chat",
     "you": "You",
     "davar": "Davar",
@@ -575,6 +570,23 @@
       "passageShaul": "How does Shaul explain {reference}?",
       "passageContext": "What is the context of {reference}?",
       "word": "What does “{word}” mean in {reference}?"
+    },
+    "startersLabel": "Suggested questions",
+    "edit": "Edit question",
+    "editing": "Editing your last question",
+    "cancelEdit": "Cancel",
+    "regenerate": "Regenerate answer",
+    "sourcesCount": "Sources ({count})",
+    "openSource": "Open source",
+    "close": "Close",
+    "more": "More options",
+    "signInTitle": "Sign in to keep asking",
+    "followUpsLabel": "Suggested follow-ups",
+    "followUps": {
+      "source": "What else does “{title}” teach?",
+      "simpler": "Can you explain that more simply?",
+      "passage": "How does this connect to {reference}?",
+      "scripture": "Which passages support this?"
     }
   }
 }
