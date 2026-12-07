@@ -124,6 +124,7 @@ export function AssembliesWorkspace({
 		}
 	}, [kind, radius, account.profile.latitude, account.profile.longitude]);
 	const hasLocation = hasAssemblyLocation(account.profile);
+	const discovered = unpinnedAssemblies(account, assemblies);
 	useEffect(() => {
 		if (account.onboarding_complete && (kind === "online" || hasLocation))
 			void search();
@@ -271,7 +272,7 @@ export function AssembliesWorkspace({
 					searching || (kind === "in_person" && !hasAssemblyLocation(profile)),
 				)}
 				{searching ? <p role="status">Loading assemblies…</p> : null}
-				{searched && !assemblies.length ? (
+				{searched && !discovered.length ? (
 					<p role="status">No assemblies found for this search.</p>
 				) : null}
 				{kind === "in_person" && !hasAssemblyLocation(profile) ? (
@@ -284,7 +285,7 @@ export function AssembliesWorkspace({
 				) : null}
 				<DiscoveryResults
 					account={account}
-					assemblies={unpinnedAssemblies(account, assemblies)}
+					assemblies={discovered}
 					people={people}
 					button={button}
 					onManage={manage}

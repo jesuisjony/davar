@@ -363,6 +363,17 @@ describe("My assembly pinned above discovery", () => {
 		).toBe("true");
 		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
 	});
+	test("a search that only finds the pinned assembly reports no other results", async () => {
+		request.mockImplementation(async (path) => {
+			if (path === "/assemblies/mine") return mine as never;
+			return { assemblies: [mine], people: [] } as never;
+		});
+		const ui = render(workspace({ ...reader, active_assembly_id: "mine" }));
+		await waitFor(() =>
+			expect(ui.getByText("No assemblies found for this search.")).toBeTruthy(),
+		);
+		expect(ui.getAllByRole("heading", { name: "Online Mine" })).toHaveLength(1);
+	});
 	test("a leader reaches Manage from the pinned card and sees the saved name there", async () => {
 		let ours: Assembly = {
 			...mine,
