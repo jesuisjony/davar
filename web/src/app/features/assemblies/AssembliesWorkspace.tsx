@@ -16,6 +16,7 @@ import {
 	canCreateAssembly,
 	hasAssemblyLocation,
 	type PinnedAssemblies,
+	unpinnedAssemblies,
 } from "@davar/shared/assembliesPresentation";
 import { qahalOnboardingStep } from "@davar/shared/qahalQuestions";
 import {
@@ -283,7 +284,7 @@ export function AssembliesWorkspace({
 				) : null}
 				<DiscoveryResults
 					account={account}
-					assemblies={assemblies}
+					assemblies={unpinnedAssemblies(account, assemblies)}
 					people={people}
 					button={button}
 					onManage={manage}

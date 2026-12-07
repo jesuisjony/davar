@@ -10,6 +10,7 @@ import {
 	canCreateAssembly,
 	hasAssemblyLocation,
 	type PinnedAssemblies,
+	unpinnedAssemblies,
 } from "@davar/shared/assembliesPresentation";
 import { CityPicker } from "./CityPicker";
 import type {
@@ -413,7 +414,7 @@ function AssembliesContent() {
 								<Copy>Select your city to search nearby assemblies.</Copy>
 							) : null}
 							<DiscoveryResults
-								assemblies={assemblies}
+								assemblies={unpinnedAssemblies(account, assemblies)}
 								people={people}
 								searched={searched}
 								busy={busy}

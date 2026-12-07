@@ -1,5 +1,5 @@
 import {describe, expect, test} from "bun:test";
-import {assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, hasAssemblyLocation, type PinnedAssemblies, pinnedAssemblyIds} from "@davar/shared/assembliesPresentation";
+import {assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, hasAssemblyLocation, type PinnedAssemblies, pinnedAssemblyIds, unpinnedAssemblies} from "@davar/shared/assembliesPresentation";
 import {createAssembliesClient} from "@davar/shared/assembliesClient";
 import {isCompleteAccessCode, normalizeAccessCode} from "@davar/shared/assemblyAccessCode";
 import type {Account, Assembly} from "@davar/shared/productContracts";
@@ -35,6 +35,12 @@ describe("shared Assemblies behavior on mobile", () => {
     expect(pinnedAssemblyIds({...account, active_assembly_id: "mine", pending_assembly_ids: ["newer", "mine", "older"]})).toEqual(["mine", "newer", "older"]);
     expect(pinnedAssemblyIds({...account, active_assembly_id: null, pending_assembly_ids: ["newer"]})).toEqual(["newer"]);
     expect(pinnedAssemblyIds(account)).toEqual([]);
+  });
+  test("discovery leaves out assemblies already pinned above it", () => {
+    const pending = {...assembly, id: "pending"};
+    const other = {...assembly, id: "other"};
+    expect(unpinnedAssemblies({...account, active_assembly_id: "local", pending_assembly_ids: ["pending"]}, [assembly, pending, other])).toEqual([other]);
+    expect(unpinnedAssemblies(account, [assembly, other])).toEqual([assembly, other]);
   });
   test("the pinned card loads each assembly by id and reports failures in plain language", async () => {
     const paths: string[] = [];

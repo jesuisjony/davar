@@ -267,9 +267,9 @@ describe("Assemblies discovery and membership UI", () => {
 		});
 		const ui = render(workspace(leader));
 		await waitFor(() =>
-			expect(ui.getAllByRole("button", { name: "Manage" })).toHaveLength(2),
+			expect(ui.getByRole("button", { name: "Manage" })).toBeTruthy(),
 		);
-		fireEvent.click(ui.getAllByRole("button", { name: "Manage" })[1]);
+		fireEvent.click(ui.getByRole("button", { name: "Manage" }));
 		await waitFor(() =>
 			expect(ui.getByLabelText("Assembly name")).toBeTruthy(),
 		);
@@ -294,13 +294,8 @@ describe("Assemblies discovery and membership UI", () => {
 		);
 		await waitFor(() =>
 			expect(
-				ui
-					.getAllByRole("link", { name: "Meeting link" })
-					.map((link) => link.getAttribute("href")),
-			).toEqual([
-				"https://example.test/meeting",
-				"https://example.test/meeting",
-			]),
+				ui.getByRole("link", { name: "Meeting link" }).getAttribute("href"),
+			).toBe("https://example.test/meeting"),
 		);
 		expect(ui.queryByRole("alert")).toBeNull();
 	});

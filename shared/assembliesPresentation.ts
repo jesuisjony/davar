@@ -27,6 +27,11 @@ export function pinnedAssemblyIds(account: Account) {
     .filter((id): id is string => !!id);
 }
 
+export function unpinnedAssemblies(account: Account, assemblies: Assembly[]) {
+  const pinned = new Set(pinnedAssemblyIds(account));
+  return assemblies.filter((assembly) => !pinned.has(assembly.id));
+}
+
 export function assemblyMembershipLabel(state: Assembly["member_state"]) {
   return {not_member: "Not a member", requested: "Request pending", member: "Member"}[state];
 }
