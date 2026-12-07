@@ -19,7 +19,13 @@
     "back": "Volver",
     "invalidCode": "No se pudo verificar este código. Confírmalo con tu líder e inténtalo de nuevo.",
     "accessUnavailable": "El acceso no está disponible ahora. Inténtalo de nuevo.",
-    "clipboardUnavailable": "No se pudo leer el portapapeles. Introduce el código manualmente o inténtalo de nuevo."
+    "clipboardUnavailable": "No se pudo leer el portapapeles. Introduce el código manualmente o inténtalo de nuevo.",
+    "mine": {
+      "title": "Mi asamblea",
+      "loading": "Cargando tu asamblea…",
+      "empty": "Todavía no perteneces a ninguna asamblea.",
+      "manage": "Administrar"
+    }
   },
   "navigation": {
     "goHome": "Ir al inicio",

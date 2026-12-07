@@ -15,6 +15,7 @@ import {
 	assembliesErrorMessage,
 	canCreateAssembly,
 	hasAssemblyLocation,
+	type PinnedAssemblies,
 } from "@davar/shared/assembliesPresentation";
 import { qahalOnboardingStep } from "@davar/shared/qahalQuestions";
 import {
@@ -26,16 +27,20 @@ import {
 } from "react";
 import { productApi } from "../../services/productApi";
 import { CityChooser } from "../../components/CityChooser";
+import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 
 const assembliesApi = createAssembliesClient(productApi);
 
 export function AssembliesWorkspace({
 	account,
 	onAccount,
+	language,
 }: {
 	account: Account;
 	onAccount: (a: Account) => void;
+	language: AppLanguage;
 }) {
+	const { t } = useTranslation(language);
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searched, setSearched] = useState(false);
@@ -57,6 +62,7 @@ export function AssembliesWorkspace({
 	const [leaders, setLeaders] = useState<AssemblyLeader[]>([]);
 	const [endorsements, setEndorsements] = useState<Endorsement[]>([]);
 	const [notifications, setNotifications] = useState<AccountNotification[]>([]);
+	const [pinned, setPinned] = useState<PinnedAssemblies>({ status: "loading" });
 	async function run(action: () => Promise<void>) {
 		if (actionPending.current) return;
 		actionPending.current = true;
@@ -124,6 +130,23 @@ export function AssembliesWorkspace({
 			searchVersion.current++;
 		};
 	}, [account.onboarding_complete, kind, hasLocation, search]);
+	useEffect(() => {
+		void assembliesApi.pinned(account, setPinned);
+	}, [account]);
+	async function join(assembly: Assembly) {
+		await productApi.request(`/assemblies/${assembly.id}/join`, {
+			method: "POST",
+		});
+		await search();
+		onAccount(await productApi.request<Account>("/account"));
+	}
+	async function leave(assembly: Assembly) {
+		await productApi.request(`/assemblies/${assembly.id}/leave`, {
+			method: "DELETE",
+		});
+		await search();
+		onAccount(await productApi.request<Account>("/account"));
+	}
 	async function manage(assembly: Assembly) {
 		const result = await assembliesApi.members(assembly.id);
 		setManaged(assembly);
@@ -161,6 +184,38 @@ export function AssembliesWorkspace({
 	else
 		body = (
 			<>
+				<section className="space-y-3">
+					<h2 className="text-sm text-[var(--text-secondary)]">
+						{t("assemblies.mine.title")}
+					</h2>
+					{pinned.status === "loading" ? (
+						<p role="status">{t("assemblies.mine.loading")}</p>
+					) : null}
+					{pinned.status === "error" ? (
+						<>
+							<p role="alert">{pinned.message}</p>
+							{button(t("common.retry"), () =>
+								assembliesApi.pinned(account, setPinned),
+							)}
+						</>
+					) : null}
+					{pinned.status === "ready" && !pinned.assemblies.length ? (
+						<p className="text-sm text-[var(--text-secondary)]">
+							{t("assemblies.mine.empty")}
+						</p>
+					) : null}
+					{pinned.status === "ready" ? (
+						<DiscoveryResults
+							account={account}
+							assemblies={pinned.assemblies}
+							people={[]}
+							button={button}
+							onManage={manage}
+							onJoin={join}
+							onLeave={leave}
+						/>
+					) : null}
+				</section>
 				<div className="flex gap-3 justify-center">
 					<button
 						type="button"
@@ -232,20 +287,8 @@ export function AssembliesWorkspace({
 					people={people}
 					button={button}
 					onManage={manage}
-					onJoin={async (assembly) => {
-						await productApi.request(`/assemblies/${assembly.id}/join`, {
-							method: "POST",
-						});
-						await search();
-						onAccount(await productApi.request<Account>("/account"));
-					}}
-					onLeave={async (assembly) => {
-						await productApi.request(`/assemblies/${assembly.id}/leave`, {
-							method: "DELETE",
-						});
-						await search();
-						onAccount(await productApi.request<Account>("/account"));
-					}}
+					onJoin={join}
+					onLeave={leave}
 				/>
 				{managed ? (
 					<AssemblyManagement
@@ -263,6 +306,7 @@ export function AssembliesWorkspace({
 							);
 							setManaged(updated);
 							await search();
+							await assembliesApi.pinned(account, setPinned);
 						}}
 						onDecide={async (memberId, decision) => {
 							await productApi.request(
@@ -271,6 +315,7 @@ export function AssembliesWorkspace({
 							);
 							await manage(managed);
 							await search();
+							await assembliesApi.pinned(account, setPinned);
 						}}
 					/>
 				) : null}
