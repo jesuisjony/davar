@@ -665,6 +665,7 @@ function CommentaryScreen() {
 						}}
 					>
 						<TextInput
+							testID="commentary-input"
 							accessibilityLabel={t("commentaryChat.composerLabel")}
 							placeholder={t(
 								needsConnection
@@ -692,6 +693,7 @@ function CommentaryScreen() {
 							}}
 						/>
 						<Pressable
+							testID="commentary-send"
 							accessibilityRole="button"
 							accessibilityLabel={t(
 								inProgress ? "commentaryChat.stop" : "commentaryChat.send",

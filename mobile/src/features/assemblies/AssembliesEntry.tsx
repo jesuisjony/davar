@@ -266,7 +266,7 @@ export function AssembliesEntry({ children }: { children: ReactNode }) {
             },
           ]}
         >
-          <View style={styles.content}>
+          <View testID="assemblies-access" style={styles.content}>
             <View style={styles.icon}>
               <KeyRound size={32} color={colors.primary} strokeWidth={1.7} />
             </View>

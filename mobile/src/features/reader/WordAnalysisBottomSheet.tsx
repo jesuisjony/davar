@@ -1551,7 +1551,7 @@ const WordAnalysisBottomSheetComponent = (
         ) : (
           <>
             {/* Header: Hebrew word + transliteration */}
-            <View style={styles.headerSection}>
+            <View testID="word-card-header" style={styles.headerSection}>
               <Pressable
                 onPress={handleCopyWord}
                 style={styles.headerWordPressable}

@@ -1,0 +1,26 @@
+diff --git a/lib/cases/coverage.js b/lib/cases/coverage.js
+index 2df19d232d3a508823fac8a2f9d5357f00525ed9..18286108e7ce6cfbb42627f41e88d2de4cdfc1d3 100644
+--- a/lib/cases/coverage.js
++++ b/lib/cases/coverage.js
+@@ -4,7 +4,7 @@ const ROUTE = /^[A-Z][\w.]+$/;
+ // A step names a route when it goes there, waits for it or checks it is on screen.
+ const routeOf = (step) => {
+     const v = step.value;
+-    const named = (x) => (typeof x === 'string' && ROUTE.test(x) ? x : undefined);
++    const named = (x) => (typeof x !== 'string' ? undefined : x.startsWith('route:') ? x.slice(6) : ROUTE.test(x) ? x : undefined);
+     if (step.verb === 'app.nav' || step.verb === 'app.wait')
+         return (named(v) ??
+             (v && typeof v === 'object' && !Array.isArray(v) ? named(v.route ?? v.what) : undefined));
+diff --git a/lib/runtimes/react-native/index.js b/lib/runtimes/react-native/index.js
+index 18fb9f290e35d782bbf286698aa8c99feedd30d5..6292affbadaf8985e55bc51585d402e7e019219f 100644
+--- a/lib/runtimes/react-native/index.js
++++ b/lib/runtimes/react-native/index.js
+@@ -26,7 +26,7 @@ export const reactNative = {
+     },
+     graphMissing: (root) => fs.existsSync(path.join(root, 'tsconfig.json')) ? undefined : `No tsconfig.json under ${root}: run this inside a React Native app (or pass --root).`,
+     buildGraph: async (root) => (await reactNativeExtractor()).extractScreenGraph({ root }),
+-    sources: { pattern: /\.[cm]?[jt]sx?$/, relative: false },
++    sources: { pattern: /\.[cm]?[jt]sx?$/, relative: true },
+     routeParams: (appRoot, paramsFile) => readRouteParams(appRoot, paramsFile),
+     fastsimBuild: (platform) => {
+         if (platform !== 'ios' && platform !== 'android')

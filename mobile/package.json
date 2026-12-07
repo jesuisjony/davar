@@ -21,6 +21,8 @@
     "format": "biome format --write",
     "format:check": "biome format",
     "preflight": "bun run typecheck && bun run lint && bun run test",
+    "cases": "bash scripts/cases.sh",
+    "cases:routes": "bun scripts/lynkeusRoutes.ts",
     "eas": "bun x eas-cli@24.10.0",
     "build:ios": "bun run eas build --platform ios --profile production",
     "build:android": "bun run eas build --platform android --profile production",
@@ -84,12 +86,28 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.11",
+    "@jest/globals": "30.5.2",
     "@types/bun": "^1.4.0",
     "@types/react": "~19.2.4",
     "eslint": "^9.39.4",
     "eslint-config-expo": "~57.0.2",
     "eslint-import-resolver-typescript": "^4.4.4",
+    "jest": "^30.5.2",
+    "jest-expo": "~57.0.6",
+    "lynkeus": "0.7.6",
+    "lynkeus-agent": "0.7.6",
+    "lynkeus-headless": "0.7.6",
     "typescript": "~6.0.3"
   },
-  "private": true
+  "private": true,
+  "expo": {
+    "autolinking": {
+      "exclude": [
+        "lynkeus-agent"
+      ]
+    }
+  },
+  "patchedDependencies": {
+    "lynkeus@0.7.6": "patches/lynkeus@0.7.6.patch"
+  }
 }

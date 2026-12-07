@@ -3,6 +3,7 @@
 ## Commands
 
 - Check everything: `./scripts/verify.sh`. CI runs the same script.
+- Mobile cases: `cd mobile && bun run cases cases/*.md`. `verify.sh` runs only the cases that the diff reaches. See `mobile/docs/lynkeus.md`.
 
 ## Gotchas
 

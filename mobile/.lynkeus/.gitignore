@@ -1,0 +1,8 @@
+# Written by lynkeus. Everything here is per machine or made again (the token, runs, FastSim bundles,
+# caches, the route map); only what a team reviews is committed.
+/*
+!/.gitignore
+!/snapshots/
+!/funnels/
+!/lint/
+!/lint.json
