@@ -79,6 +79,8 @@ export async function serializeProfile(
 	return encJson(profile, secret);
 }
 
+const EDITABLE_PROFILE_KEYS = ["experience", "gender", "birth_date", "visibility_reviewed"];
+
 export function assertValidProfileUpdate(
 	oldProfile: Profile,
 	update: Record<string, unknown>,
@@ -86,7 +88,7 @@ export function assertValidProfileUpdate(
 ): Profile {
 	const next: Profile = { ...oldProfile };
 	for (const [key, value] of Object.entries(update)) {
-		if (key === "answers") continue;
+		if (!EDITABLE_PROFILE_KEYS.includes(key)) continue;
 		(next as Record<string, unknown>)[key] = value;
 	}
 	const gender = (update.gender ?? oldProfile.gender) as unknown;
