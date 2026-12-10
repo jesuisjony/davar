@@ -69,6 +69,9 @@ const local: Assembly = {
 	member_state: "not_member",
 	distance_km: 0,
 	meeting_url: null,
+	established_year: 2019,
+	leader_name: "David",
+	member_count: 38,
 };
 const mine: Assembly = {
 	id: "mine",
@@ -79,6 +82,9 @@ const mine: Assembly = {
 	member_state: "member",
 	distance_km: null,
 	meeting_url: "https://example.test/mine",
+	established_year: null,
+	leader_name: "Miriam",
+	member_count: 12,
 };
 let request = spyOn(productApi, "request");
 beforeEach(() => {

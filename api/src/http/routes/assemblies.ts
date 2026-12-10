@@ -26,11 +26,13 @@ const createSchema = z.object({
 	latitude: z.number().optional().nullable(),
 	longitude: z.number().optional().nullable(),
 	meeting_url: z.string().optional().nullable(),
+	established_year: z.number().int().optional().nullable(),
 });
 
 const updateSchema = z.object({
 	name: z.string().min(1).max(120).optional(),
 	meeting_url: z.string().nullable().optional(),
+	established_year: z.number().int().nullable().optional(),
 });
 
 const decideSchema = z.object({
@@ -60,6 +62,13 @@ function assertMeetingUrl(value: unknown): void {
 	}
 }
 
+function assertEstablishedYear(value: number | null | undefined): void {
+	if (value === undefined || value === null) return;
+	if (value < 1800 || value > new Date().getUTCFullYear()) {
+		throw new ValidationError({ established_year: ["must be a past or current year"] });
+	}
+}
+
 function coordinate(value: string | undefined): number {
 	return value?.trim() ? Number(value) : Number.NaN;
 }
@@ -83,6 +92,7 @@ export interface AssemblyRow {
 	latitude: string | null;
 	longitude: string | null;
 	meetingUrl: string | null;
+	establishedYear: number | null;
 }
 
 export async function assemblyShape(
@@ -97,6 +107,11 @@ export async function assemblyShape(
 		.from(memberships)
 		.where(eq(memberships.assemblyId, assembly.id));
 	const membership = memberRows.find((item) => item.userId === userId);
+	const leader = await db
+		.select({ displayName: users.displayName })
+		.from(users)
+		.where(eq(users.id, assembly.leaderId))
+		.limit(1);
 	const managed = assembly.leaderId === userId;
 	const memberState =
 		membership && (membership.state === "member" || membership.state === "requested")
@@ -114,6 +129,9 @@ export async function assemblyShape(
 			managed || membership?.state === "member"
 				? await dec(assembly.meetingUrl, decryptionKeys(config))
 				: null,
+		established_year: assembly.establishedYear,
+		leader_name: leader[0] ? await dec(leader[0].displayName, decryptionKeys(config)) : null,
+		member_count: memberRows.filter((item) => item.state === "member").length,
 	};
 }
 
@@ -202,7 +220,9 @@ assemblyRoutes.get("/assemblies", async (c) => {
 		lat > 90 ||
 		lon < -180 ||
 		lon > 180 ||
-		![10, 25, 50, 100].includes(radius)
+		!Number.isInteger(radius) ||
+		radius < 1 ||
+		radius > 100
 	) {
 		throw new DomainError("invalid_area");
 	}
@@ -294,6 +314,7 @@ assemblyRoutes.post("/assemblies", async (c) => {
 		throw new DomainError("leader_verification_required", 403);
 	}
 	assertMeetingUrl(body.meeting_url);
+	assertEstablishedYear(body.established_year);
 	const attributes: {
 		name: string;
 		kind: string;
@@ -301,6 +322,7 @@ assemblyRoutes.post("/assemblies", async (c) => {
 		latitude: string | null;
 		longitude: string | null;
 		meetingUrl: string | null;
+		establishedYear: number | null;
 	} = {
 		name: body.name,
 		kind: body.kind,
@@ -310,6 +332,7 @@ assemblyRoutes.post("/assemblies", async (c) => {
 		meetingUrl: body.meeting_url
 			? await enc(body.meeting_url, config.encryptionPrimaryKey)
 			: null,
+		establishedYear: body.established_year ?? null,
 	};
 	if (attributes.kind === "in_person") {
 		if (typeof user.profile.latitude !== "number" || typeof user.profile.longitude !== "number") {
@@ -368,8 +391,12 @@ const updateAssembly = async (c: Context<{ Variables: AppVariables }>) => {
 	}
 	const assembly = await managedAssembly(db, uuidParam(c, "id"), user.id);
 	const body = parseBody(updateSchema, await c.req.json().catch(() => ({})));
-	const update: { name?: string; meetingUrl?: string | null } = {};
+	const update: { name?: string; meetingUrl?: string | null; establishedYear?: number | null } = {};
 	if (body.name !== undefined) update.name = body.name;
+	if (body.established_year !== undefined) {
+		assertEstablishedYear(body.established_year);
+		update.establishedYear = body.established_year;
+	}
 	if (body.meeting_url !== undefined) {
 		assertMeetingUrl(body.meeting_url);
 		update.meetingUrl = body.meeting_url

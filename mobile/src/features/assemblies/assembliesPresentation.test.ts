@@ -13,7 +13,7 @@ function english(key: string) {
   return resolve(en, key);
 }
 const account: Account = {id: "qa", display_name: "QA", admitted: true, onboarding_complete: true, leader_verified: false, providers: ["email"], profile: {experience: "experienced", gender: "female"}, settings: {}, settings_version: 0, consultations_remaining: 1, discoverable: false, contact_visible: false};
-const assembly: Assembly = {id: "local", name: "QA", kind: "in_person", city: "City", can_manage: false, member_state: "not_member", distance_km: null, meeting_url: null};
+const assembly: Assembly = {id: "local", name: "QA", kind: "in_person", city: "City", can_manage: false, member_state: "not_member", distance_km: null, meeting_url: null, established_year: null, leader_name: null, member_count: 0};
 describe("shared Assemblies behavior on mobile", () => {
   test("endorsements belong to the leader path and creation names its kind", () => {
     expect(canSeeEndorsements(account)).toBe(false);

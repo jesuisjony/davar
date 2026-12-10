@@ -60,7 +60,7 @@
     --accent-from: #92b5e8;
     --accent-to: #7b9ed1;
     --accent-dark: #7b9ed1;
-    --accent-deep: #4c72a8;
+    --accent-deep: #92b5e8;
     --accent-light: #bcd8ff;
     --accent-darker: #3d5a8c; /* Darker blue for donate button */
     --accent-strong: #4c72a8;
@@ -196,7 +196,7 @@
   --accent-to: #7b9ed1;
   --accent: #92b5e8;
   --accent-dark: #7b9ed1;
-  --accent-deep: #4c72a8;
+  --accent-deep: #92b5e8;
   --accent-light: #bcd8ff;
 
   /* Subtle accent glow for depth */
