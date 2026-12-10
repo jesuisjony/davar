@@ -44,4 +44,6 @@ node design/tools/qahal-v2-gen.mjs design/davar.pen
 node design/tools/pen-check.mjs design/davar.pen
 ```
 
-Edit the generator rather than the generated nodes while the proposal is in review. If the section is later edited by hand in Pencil, stop using the generator, because a rerun would overwrite those edits.
+Edit the generator rather than the generated nodes. If the section is later edited by hand in Pencil, stop using the generator, because a rerun would overwrite those edits.
+
+To regenerate the reference PNGs in `design/renders/qahal-v2/`, delete the folder, run `node design/tools/pen-render.mjs design/davar.pen design/renders/qahal-v2 --match '^DAVAR-ASSEMBLIES-[0-9A-Z]+ v2' --scale 1`, delete the `*.layout.txt`, `tokens.txt` and `index.json` files it writes, and update `index.md` if a frame was added or renamed.

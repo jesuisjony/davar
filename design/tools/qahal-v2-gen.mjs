@@ -17,6 +17,7 @@ const COMP = {
 };
 const owned = new Set(Object.values(COMP));
 doc.children = doc.children.filter(n => n.name !== SECTION && !(n.reusable && owned.has(n.name)));
+doc.variables['accent-deep'] = { type: 'color', value: [{ value: '#4C72A8', theme: { mode: 'light' } }, { value: '#92B5E8', theme: { mode: 'dark' } }] };
 
 const byId = new Map();
 (function idx(list) { for (const n of list || []) { byId.set(n.id, n); idx(n.children); } })(doc.children);
@@ -150,7 +151,7 @@ function input(c, value, icn = 'search', filled = false, props = {}) {
   return ref(REF.input, 'Field', { width: 'fill_container', ...props }, { d7w1M: { icon: icn }, S1MfU: { content: value, ...(filled ? { fill: '$text-primary' } : {}) } });
 }
 const primary = (c, label, props = {}) => ref(REF.primary, 'Primary action', { width: 'fill_container', ...props }, { f8cF5q: { content: label, ...font(c) } });
-const quiet = (c, label) => ref(REF.quiet, 'Quiet action', {}, { tqY6C: { content: label, ...font(c) } });
+const quiet = (c, label, props = {}) => ref(REF.quiet, 'Quiet action', props, { tqY6C: { content: label, ...font(c) } });
 const label = (c, s) => text(c, s, { name: 'Section label', fill: '$text-secondary', size: '$type-label', weight: '600' });
 const caption = (c, s, icn) => row(c, 'Caption', { width: 'fill_container', gap: 8 }, [
   icn && icon('Glyph', icn, 14, '$text-secondary'),
@@ -198,6 +199,16 @@ function header(c, title, sub, { hero, glyph, size } = {}) {
     sub && text(c, sub, { name: 'Subtitle', w: 'fill_container', fill: '$text-secondary', size: 15, lh: 1.5, align }),
   ]);
 }
+const sheet = (c, name, title, y, kids) => col(c, name, { layoutPosition: 'absolute', x: 0, y, width: 390, height: 844 - y, fill: '$surface-primary', cornerRadius: [32, 32, 0, 0],
+  effect: { type: 'shadow', shadowType: 'outer', color: '$neomorph-dark', offset: { x: 0, y: -8 }, blur: 32 }, gap: 20, padding: [12, 24, 32, 24], alignItems: 'center' }, [
+  frame('Handle', { width: 44, height: 5, fill: '$border-glass', cornerRadius: 999 }),
+  row(c, 'Sheet heading', { width: 'fill_container', gap: 12, alignItems: 'center' }, [
+    text(c, title, { name: 'Title', w: 'fill_container', size: '$type-h2', weight: '600', font: display(c) }),
+    icon('Close', 'x', 20, '$text-secondary'),
+  ]),
+  ...kids,
+]);
+const withSheet = sheetNode => [{ type: 'rectangle', layoutPosition: 'absolute', x: 0, y: 0, id: nid(), name: 'Modal backdrop', fill: '#00000033', width: 390, height: 844 }, sheetNode];
 const actions = (c, kids) => frame('Actions', { width: 'fill_container', layout: 'vertical', gap: 8, alignItems: 'center' }, kids);
 
 const HE_NAV = { Assemblies: 'קהילות', Commentary: 'פירוש', Scripture: 'כתובים', Calendar: 'לוח שנה', Settings: 'הגדרות' };
@@ -335,7 +346,12 @@ S['13'] = c => mobile(c, { title: 'Set your area', sub: 'Local discovery uses a 
   col(c, 'City', { width: 'fill_container', gap: 8 }, [text(c, 'City', { name: 'Field label', fill: '$text-secondary', size: '$type-label' }), input(c, 'Search city'), ref(REF.quiet, 'Quiet action', { padding: [10, 0] }, { tqY6C: { content: 'Use my location' } })]),
   col(c, 'Radius', { width: 'fill_container', gap: 8 }, [
     row(c, 'Radius head', { width: 'fill_container', justifyContent: 'space_between', alignItems: 'center' }, [text(c, 'Search radius', { name: 'Field label', fill: '$text-secondary', size: '$type-label' }), text(c, '25 km', { name: 'Value', size: '$type-h3', weight: '600' })]),
-    frame('Track', { width: 'fill_container', height: 4, fill: '$muted', cornerRadius: 999 }, [frame('Fill', { width: 120, height: 4, fill: '$accent-primary', cornerRadius: 999 })]),
+    frame('Slider', { width: 'fill_container', height: 24, layout: 'none' }, [
+      frame('Track', { x: 0, y: 10, width: 342, height: 4, fill: '$muted', cornerRadius: 999 }),
+      frame('Fill', { x: 0, y: 10, width: 86, height: 4, fill: '$accent-primary', cornerRadius: 999 }),
+      { type: 'ellipse', id: nid(), x: 74, y: 0, name: 'Thumb', width: 24, height: 24, fill: '$surface-elevated', stroke: '$accent-primary', strokeWidth: 2,
+        effect: { type: 'shadow', shadowType: 'outer', color: '$neomorph-dark', offset: { x: 1, y: 2 }, blur: 6 } },
+    ]),
   ]),
 ], acts: [primary(c, 'Save area')] });
 S['14'] = c => mobile(c, { title: 'Assemblies', content: [col(c, 'Discover', { width: 'fill_container', gap: 16 }, [tabsLO(c, 0)]), list(c, [skeletonRow(c), skeletonRow(c), skeletonRow(c)])] });
@@ -356,10 +372,16 @@ S['17'] = c => mobile(c, { back: T(c, 'Assemblies', 'קהילות'), title: T(c,
   ]),
   caption(c, T(c, 'The meeting link is private. Accepted members see the weekly details.', 'קישור המפגש פרטי. חברים שהתקבלו רואים את פרטי המפגש השבועי.'), 'lock-keyhole'),
 ], acts: [primary(c, T(c, 'Request to join', 'בקשה להצטרף'))] });
-S['18'] = c => mobile(c, { back: 'Qahal Palermo', title: 'Request pending', sub: 'We’ll let you know when the leaders respond.', content: [
+const pending = (c, overlay) => mobile(c, { back: 'Qahal Palermo', title: 'Request pending', sub: 'We’ll let you know when the leaders respond.', content: [
   list(c, [fact(c, 'Assembly', 'Qahal Palermo'), fact(c, 'Status', 'Under review', '$status-warning'), fact(c, 'Submitted', 'Today')]),
   caption(c, 'You can belong to one assembly at a time.'),
-], acts: [quiet(c, 'Withdraw request')] });
+], acts: [quiet(c, 'Withdraw request')], overlay });
+S['18'] = c => pending(c);
+S['18B'] = c => pending(c, withSheet(sheet(c, 'Withdraw sheet', 'Withdraw request?', 520, [
+  text(c, 'The leaders of Qahal Palermo will no longer see your request. You can ask to join again later.', { name: 'Body', w: 'fill_container', fill: '$text-secondary', size: 15, lh: 1.5 }),
+  spacer(),
+  actions(c, [primary(c, 'Withdraw', { fill: '$destructive' }), quiet(c, 'Cancel')]),
+])));
 S['37'] = c => mobile(c, { back: T(c, 'Assemblies', 'קהילות'), title: T(c, 'Qahal Palermo', 'קהל פלרמו'), sub: T(c, 'Member · Buenos Aires', 'חבר · בואנוס איירס'), content: [
   list(c, [
     fact(c, T(c, 'Weekly gathering', 'מפגש שבועי'), T(c, 'Friday · 19:30', 'שישי · 19:30')),
@@ -379,13 +401,7 @@ S['30'] = c => mobile(c, { title: 'Your assembly', sub: 'Start a gathering or fi
 const search41 = c => [input(c, T(c, 'Search name or city', 'חיפוש לפי שם או עיר')), col(c, 'Discover', { width: 'fill_container', gap: 16 }, [tabsLO(c, 0), area(c)]), list(c, localRows(c, 'belgrano'))];
 S['41'] = c => mobile(c, { title: 'Assemblies', content: search41(c), acts: [quiet(c, 'Create assembly')] });
 S['19'] = c => {
-  const sheet = col(c, 'Create assembly sheet', { layoutPosition: 'absolute', x: 0, y: 330, width: 390, height: 514, fill: '$surface-primary', cornerRadius: [32, 32, 0, 0],
-    effect: { type: 'shadow', shadowType: 'outer', color: '$neomorph-dark', offset: { x: 0, y: -8 }, blur: 32 }, gap: 20, padding: [12, 24, 32, 24], alignItems: 'center' }, [
-    frame('Handle', { width: 44, height: 5, fill: '$border-glass', cornerRadius: 999 }),
-    row(c, 'Sheet heading', { width: 'fill_container', gap: 12, alignItems: 'center' }, [
-      text(c, T(c, 'Create assembly', 'יצירת קהילה'), { name: 'Title', w: 'fill_container', size: '$type-h2', weight: '600', font: display(c) }),
-      icon('Close', 'x', 20, '$text-secondary'),
-    ]),
+  const create = sheet(c, 'Create assembly sheet', T(c, 'Create assembly', 'יצירת קהילה'), 330, [
     tabsLO(c, 0),
     field(c, T(c, 'Assembly name', 'שם הקהילה'), T(c, 'Qahal Palermo', 'קהל פלרמו'), 'users'),
     field(c, T(c, 'City', 'עיר'), T(c, 'Buenos Aires', 'בואנוס איירס'), 'map-pin'),
@@ -393,27 +409,33 @@ S['19'] = c => {
     spacer(),
     primary(c, T(c, 'Create assembly', 'יצירת קהילה')),
   ]);
-  return mobile(c, { title: T(c, 'Assemblies', 'קהילות'), content: search41(c), overlay: [
-    { type: 'rectangle', layoutPosition: 'absolute', x: 0, y: 0, id: nid(), name: 'Modal backdrop', fill: '#00000033', width: 390, height: 844 }, sheet] });
+  return mobile(c, { title: T(c, 'Assemblies', 'קהילות'), content: search41(c), overlay: withSheet(create) });
 };
 const manageTabs = (c, on) => tabs(c, [T(c, 'Qahal', 'קהל'), T(c, 'People', 'אנשים'), T(c, 'Requests · 2', 'בקשות · 2')], on);
-const manage = (c, on, content, acts = []) => mobile(c, { title: T(c, 'Manage', 'ניהול'), sub: T(c, 'Qahal Palermo · Buenos Aires', 'קהל פלרמו · בואנוס איירס'), content: [manageTabs(c, on), ...content], acts });
+const manage = (c, on, content, acts = [], overlay) => mobile(c, { title: T(c, 'Manage', 'ניהול'), sub: T(c, 'Qahal Palermo · Buenos Aires', 'קהל פלרמו · בואנוס איירס'), content: [manageTabs(c, on), ...content], acts, overlay });
 S['20'] = c => manage(c, 0, [
   field(c, T(c, 'Name', 'שם'), T(c, 'Qahal Palermo', 'קהל פלרמו'), 'users'),
+  field(c, T(c, 'Established', 'נוסדה'), '2019', 'calendar'),
   list(c, [
-    fact(c, T(c, 'Established', 'נוסדה'), '2019'),
     fact(c, T(c, 'Meeting time', 'שעת מפגש'), T(c, 'Friday · 19:30', 'שישי · 19:30')),
     fact(c, T(c, 'Meeting link', 'קישור למפגש'), T(c, 'Members only', 'חברים בלבד')),
   ]),
 ], [primary(c, T(c, 'Save changes', 'שמירת שינויים'))]);
-S['21'] = c => manage(c, 1, [
+const people = (c, overlay) => manage(c, 1, [
   list(c, [
     listRow(c, { icn: 'user-round', title: T(c, 'David', 'דוד'), meta: T(c, 'Leader · verified', 'מנהיג · מאומת'), trail: 'badge-check', trailFill: '$accent-deep' }),
     listRow(c, { icn: 'user-round', title: T(c, 'Rut', 'רות'), meta: T(c, 'Member', 'חברה') }),
     listRow(c, { icn: 'user-round', title: T(c, 'Miriam', 'מרים'), meta: T(c, 'Member', 'חברה') }),
   ]),
-  input(c, T(c, 'Add by @username', 'הוספה לפי ‎@שם משתמש'), 'user-plus'),
-]);
+  quiet(c, T(c, 'Add person', 'הוספת אדם'), { padding: [10, 0] }),
+], [], overlay);
+S['21'] = c => people(c);
+S['21B'] = c => people(c, withSheet(sheet(c, 'Add person sheet', T(c, 'Add person', 'הוספת אדם'), 520, [
+  field(c, T(c, 'Username', 'שם משתמש'), '@', 'user-plus'),
+  caption(c, T(c, 'They join Qahal Palermo as a member.', 'הם מצטרפים לקהל פלרמו כחברים.')),
+  spacer(),
+  primary(c, T(c, 'Add person', 'הוספת אדם')),
+])));
 S['22'] = c => manage(c, 2, [
   list(c, [
     listRow(c, { icn: 'user-round', title: T(c, 'Lea', 'לאה'), meta: T(c, 'Age 29 · Contact available', 'גיל 29 · ניתן ליצור קשר') }),
@@ -501,6 +523,7 @@ S['40'] = c => {
         label(c, T(c, 'Identity', 'זהות')),
         input(c, T(c, 'Qahal Palermo', 'קהל פלרמו'), 'users', true),
         input(c, T(c, 'Buenos Aires', 'בואנוס איירס'), 'map-pin', true),
+        input(c, '2019', 'calendar', true),
       ]),
       col(c, 'Membership', { width: 'fill_container', gap: 16 }, [
         label(c, T(c, 'Membership', 'חברות')),
@@ -527,8 +550,8 @@ S['40'] = c => {
 const DESC = {
   '01': 'Splash', '02': 'Access invitation', '03': 'Access invalid', '04': 'Carousel 1', '05': 'Emunah state', '06': 'Leader endorsement', '07': 'Questions',
   '08': 'Name', '08B': 'Gender', '09': 'City', '10': 'Visibility', '11': 'Home Local populated', '12': 'Empty + people', '13': 'No area', '14': 'Loading',
-  '15': 'Error', '16': 'Home Online', '17': 'Congregation detail', '18': 'Request pending', '19': 'Create assembly · Bottom sheet', '20': 'Manage · Qahal',
-  '21': 'Manage · People', '22': 'Manage · Requests', '23': 'Request detail', '24': 'Endorsement on Home', '25': 'Endorse or decline', '26': 'Profile',
+  '15': 'Error', '16': 'Home Online', '17': 'Congregation detail', '18': 'Request pending', '18B': 'Withdraw request · confirm', '19': 'Create assembly · Bottom sheet', '20': 'Manage · Qahal',
+  '21': 'Manage · People', '21B': 'Manage · Add person', '22': 'Manage · Requests', '23': 'Request detail', '24': 'Endorsement on Home', '25': 'Endorse or decline', '26': 'Profile',
   '27': 'Profile · dark', '28': 'Home Local · dark', '29': 'Access · dark', '30': 'Leader · Create or search', '31': 'Manage error', '32': 'Access loading',
   '33': 'Access error', '34': 'Carousel 2', '35': 'Carousel 3', '36': 'Starting restriction', '37': 'Member meeting link', '38': 'Online empty',
   '39': 'Desktop · directory + detail', '40': 'Desktop · manage', '41': 'Leader · Search assemblies',
@@ -564,11 +587,11 @@ const section = {
   type: 'frame', id: nid(), x: 0, y: SECTION_Y, name: SECTION, width: 5600, fill: '$canvas', layout: 'vertical', gap: 32, padding: 48,
   children: [
     text({}, '08b — ASSEMBLIES / QAHAL · REDESIGN V2', { name: 'A eyebrow', fill: '$accent-deep', size: 12, weight: '600', ls: 1.4 }),
-    text({}, 'Qahal UX · calmer v2 (proposal, pending owner review)', { name: 'A title', font: '$font-display', size: 32 }),
+    text({}, 'Qahal UX · calmer v2 (approved Dec 10, 2026; implementation reference)', { name: 'A title', font: '$font-display', size: 32 }),
     text({}, 'Same flows and information as 08, with fewer boxes. One row pattern (Row/List v2) for assemblies, people and requests. One key-value line (Fact/Line v2) for details. Quiet underline tabs (Tab/Quiet v2). One back link (Header/Back v2). Titles are Manrope 600 on the existing title scale: left-aligned on task screens, centered on hero screens (splash, welcome, carousel). Exactly one primary button per screen, anchored above the navigation; secondary actions are quiet text buttons. Neumorph stays on the primary button and access code; glass stays on the navigation. Dark and Hebrew RTL variants of the key screens sit in the last three lanes.', { name: 'A intro', w: 'fill_container', fill: '$text-secondary', size: 15, lh: 1.5 }),
     lane('FLOW — First-time entry · Mobile · v2', 'Mobile · 390×844', L(['01', '02', '03', '04', '05', '06', '07', '08', '08B', '09', '10'])),
-    lane('FLOW — Discover · Mobile · v2', 'Mobile · 390×844', L(['11', '12', '13', '14', '15', '16', '17', '18'])),
-    lane('FLOW — Lead and manage · Mobile · v2', 'Mobile · 390×844', L(['30', '41', '19', '20', '21', '22', '23', '24', '25'])),
+    lane('FLOW — Discover · Mobile · v2', 'Mobile · 390×844', L(['11', '12', '13', '14', '15', '16', '17', '18', '18B'])),
+    lane('FLOW — Lead and manage · Mobile · v2', 'Mobile · 390×844', L(['30', '41', '19', '20', '21', '21B', '22', '23', '24', '25'])),
     lane('FLOW — Profile and themes · Mobile · v2', 'Mobile · 390×844', L(['26', '27', '28', '29', '31'])),
     lane('FLOW — Shell states · Mobile · v2', 'Mobile · 390×844', L(['32', '33', '34', '35', '36', '37', '38'])),
     lane('FLOW — Discover · Web · v2', 'Web · 1280×800', L(['39', '40'])),
