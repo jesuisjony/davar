@@ -1,15 +1,45 @@
-import { CityPicker } from "./CityPicker";
 import { useState } from "react";
-import { Pressable, Switch, Text, View } from "react-native";
-import { ChevronRight } from "lucide-react-native";
-import { productApi, useSession } from "../account/session";
-import { Action, Copy, Field, useProductStyle } from "../product/ui";
+import { Text, View } from "react-native";
+import { UserRound } from "lucide-react-native";
 import {
 	qahalQuestionIds,
 	qahalQuestionKey,
 } from "@davar/shared/qahalQuestions";
 import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
+import { productApi, useSession } from "../account/session";
+import { Copy, useProductStyle } from "../product/ui";
+import { CityPicker } from "./CityPicker";
+import {
+	OptionRow,
+	PrimaryButton,
+	ToggleRow,
+	V2Input,
+} from "./v2Ui";
+
+function StepCaption({
+	children,
+	compact = false,
+}: {
+	children: string;
+	compact?: boolean;
+}) {
+	const { colors, rtl } = useProductStyle();
+	return (
+		<Text
+			style={{
+				fontFamily: "Inter_400Regular",
+				fontSize: compact ? 13 : 15,
+				lineHeight: compact ? 19 : 22,
+				color: colors.textSecondary,
+				textAlign: rtl ? "right" : "left",
+			}}
+		>
+			{children}
+		</Text>
+	);
+}
+
 export function Onboarding() {
 	const account = useSession((s) => s.account)!;
 	const refresh = useSession((s) => s.refresh);
@@ -23,6 +53,7 @@ export function Onboarding() {
 	const profile = account.profile;
 	const questions = qahalQuestionIds(profile.experience);
 	const next = questions.find((key) => profile.answers?.[key] === undefined);
+
 	async function save(body: unknown) {
 		setBusy(true);
 		setError("");
@@ -35,6 +66,7 @@ export function Onboarding() {
 			setBusy(false);
 		}
 	}
+
 	const title = t(
 		!profile.experience
 			? "assemblies.onboarding.pathTitle"
@@ -46,66 +78,18 @@ export function Onboarding() {
 						? "assemblies.onboarding.cityTitle"
 						: "assemblies.onboarding.visibilityTitle",
 	);
-	function choice(
-		label: string,
-		description: string,
-		action: () => void,
-		disabled = false,
-	) {
-		return (
-			<Pressable
-				accessibilityRole="button"
-				accessibilityLabel={label}
-				disabled={busy || disabled}
-				onPress={action}
-				style={{
-					padding: 18,
-					borderRadius: 16,
-					borderWidth: 1,
-					borderColor: colors.border,
-					backgroundColor: colors.surface,
-					flexDirection: rtl ? "row-reverse" : "row",
-					gap: 12,
-					alignItems: "center",
-					opacity: disabled || busy ? 0.5 : 1,
-				}}
-			>
-				<View style={{ flex: 1, gap: 4 }}>
-					<Text
-						style={{
-							fontFamily: "Inter_600SemiBold",
-							fontSize: 14,
-							color: colors.textPrimary,
-							textAlign: rtl ? "right" : "left",
-							writingDirection: rtl ? "rtl" : "ltr",
-						}}
-					>
-						{label}
-					</Text>
-					<Text
-						style={{
-							fontFamily: "Inter_400Regular",
-							fontSize: 12,
-							color: colors.textSecondary,
-						}}
-					>
-						{description}
-					</Text>
-				</View>
-				<ChevronRight size={18} color={colors.textSecondary} />
-			</Pressable>
-		);
-	}
+
 	return (
-		<View style={{ gap: 18, paddingTop: 28 }}>
+		<View style={{ gap: 20, paddingTop: 12 }}>
 			<Text
 				accessibilityRole="header"
 				style={{
 					fontFamily: "Manrope_600SemiBold",
-					fontSize: 34,
-					lineHeight: 38,
+					fontSize: 28,
+					lineHeight: 33,
 					color: colors.textPrimary,
-					textAlign: "center",
+					textAlign: rtl ? "right" : "left",
+					writingDirection: rtl ? "rtl" : "ltr",
 				}}
 			>
 				{title}
@@ -113,108 +97,124 @@ export function Onboarding() {
 			{error ? <Copy>{t(error)}</Copy> : null}
 			{!profile.experience ? (
 				<>
-					<Copy>{t("assemblies.onboarding.pathIntro")}</Copy>
-					{choice(
-						t("assemblies.onboarding.experience.starting"),
-						t("assemblies.onboarding.hints.starting"),
-						() => void save({ profile: { experience: "starting" } }),
-					)}
-					{choice(
-						t("assemblies.onboarding.experience.experienced"),
-						t("assemblies.onboarding.hints.confess"),
-						() => void save({ profile: { experience: "experienced" } }),
-					)}
-					{choice(
-						t("assemblies.onboarding.experience.leader"),
-						t("assemblies.onboarding.hints.leader"),
-						() => void save({ profile: { experience: "leader" } }),
-					)}
+					<StepCaption>{t("assemblies.onboarding.pathIntro")}</StepCaption>
+					<View>
+						<OptionRow
+							title={t("assemblies.onboarding.experience.starting")}
+							description={t("assemblies.onboarding.hints.starting")}
+							selected={false}
+							disabled={busy}
+							onPress={() => void save({ profile: { experience: "starting" } })}
+						/>
+						<OptionRow
+							title={t("assemblies.onboarding.experience.experienced")}
+							description={t("assemblies.onboarding.hints.confess")}
+							selected={false}
+							disabled={busy}
+							onPress={() =>
+								void save({ profile: { experience: "experienced" } })
+							}
+						/>
+						<OptionRow
+							title={t("assemblies.onboarding.experience.leader")}
+							description={t("assemblies.onboarding.hints.leader")}
+							selected={false}
+							disabled={busy}
+							onPress={() => void save({ profile: { experience: "leader" } })}
+						/>
+					</View>
 				</>
 			) : next ? (
 				<>
-					<Text
-						style={{
-							fontFamily: "Inter_400Regular",
-							fontSize: 12,
-							color: colors.textSecondary,
-							textAlign: "center",
-						}}
-					>
+					<StepCaption compact>
 						{t("assemblies.onboarding.progress", {
 							current: questions.indexOf(next) + 1,
 							total: questions.length,
 						})}
-					</Text>
-					{choice(
-						t("assemblies.onboarding.yes"),
-						t("assemblies.onboarding.hints.confess"),
-						() =>
-							void save({
-								profile: { answers: { ...profile.answers, [next]: true } },
-							}),
-					)}
-					{choice(
-						t("assemblies.onboarding.no"),
-						t("assemblies.onboarding.hints.notReady"),
-						() =>
-							void save({
-								profile: { answers: { ...profile.answers, [next]: false } },
-							}),
-					)}
+					</StepCaption>
+					<View>
+						<OptionRow
+							title={t("assemblies.onboarding.yes")}
+							description={t("assemblies.onboarding.hints.confess")}
+							selected={false}
+							disabled={busy}
+							onPress={() =>
+								void save({
+									profile: { answers: { ...profile.answers, [next]: true } },
+								})
+							}
+						/>
+						<OptionRow
+							title={t("assemblies.onboarding.no")}
+							description={t("assemblies.onboarding.hints.notReady")}
+							selected={false}
+							disabled={busy}
+							onPress={() =>
+								void save({
+									profile: { answers: { ...profile.answers, [next]: false } },
+								})
+							}
+						/>
+					</View>
 				</>
 			) : !profile.gender ? (
 				<>
-					<Field
+					<V2Input
 						label={t("assemblies.onboarding.nameTitle")}
 						value={name}
 						onChange={setName}
+						leading={<UserRound size={16} color={colors.textSecondary} />}
 					/>
-					<Copy>{t("assemblies.onboarding.genderNote")}</Copy>
-					{choice(
-						t("assemblies.gender.male"),
-						"",
-						() =>
-							void save({ display_name: name, profile: { gender: "male" } }),
-						!name.trim(),
-					)}
-					{choice(
-						t("assemblies.gender.female"),
-						"",
-						() =>
-							void save({ display_name: name, profile: { gender: "female" } }),
-						!name.trim() || profile.experience === "leader",
-					)}
+					<StepCaption compact>{t("assemblies.onboarding.genderNote")}</StepCaption>
+					<View>
+						<OptionRow
+							title={t("assemblies.gender.male")}
+							selected={false}
+							disabled={busy || !name.trim()}
+							onPress={() =>
+								void save({ display_name: name, profile: { gender: "male" } })
+							}
+						/>
+						<OptionRow
+							title={t("assemblies.gender.female")}
+							selected={false}
+							disabled={busy || !name.trim() || profile.experience === "leader"}
+							onPress={() =>
+								void save({
+									display_name: name,
+									profile: { gender: "female" },
+								})
+							}
+						/>
+					</View>
 				</>
 			) : !profile.city ? (
 				<>
-					<Copy>{t("assemblies.onboarding.cityPrivacy")}</Copy>
+					<StepCaption>{t("assemblies.onboarding.cityPrivacy")}</StepCaption>
 					<CityPicker />
 				</>
 			) : (
 				<>
-					<Copy>{t("assemblies.onboarding.visibilityIntro")}</Copy>
-					<View
+					<StepCaption>{t("assemblies.onboarding.visibilityIntro")}</StepCaption>
+					<ToggleRow
+						title={t("assemblies.onboarding.visibleNearby")}
+						description={t("assemblies.onboarding.shareYourNameCity")}
+						value={account.discoverable}
+						disabled={busy}
+						onValueChange={(value) => void save({ discoverable: value })}
+					/>
+					<Text
 						style={{
-							flexDirection: rtl ? "row-reverse" : "row",
-							alignItems: "center",
-							gap: 12,
+							fontFamily: "Inter_400Regular",
+							fontSize: 13,
+							lineHeight: 19,
+							color: colors.textSecondary,
+							textAlign: rtl ? "right" : "left",
 						}}
 					>
-						<View style={{ flex: 1 }}>
-							<Copy>{t("assemblies.onboarding.visibleNearby")}</Copy>
-							<Text style={{ fontSize: 12, color: colors.textSecondary }}>
-								{t("assemblies.onboarding.shareYourNameCity")}
-							</Text>
-						</View>
-						<Switch
-							accessibilityLabel={t("assemblies.onboarding.visibleNearby")}
-							disabled={busy}
-							value={account.discoverable}
-							onValueChange={(value) => void save({ discoverable: value })}
-						/>
-					</View>
-					<Copy>{t("assemblies.onboarding.contactHidden")}</Copy>
-					<Action
+						{t("assemblies.onboarding.contactHidden")}
+					</Text>
+					<PrimaryButton
 						label={t("assemblies.onboarding.continueToAssemblies")}
 						disabled={busy}
 						onPress={() =>

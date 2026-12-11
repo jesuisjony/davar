@@ -11,7 +11,7 @@ export const getColors = (mode: ThemeMode) => {
     return {
       primary: "#92B5E8",
       primaryDark: "#7B9ED1",
-      primaryDeep: "#4C72A8",
+      primaryDeep: "#92B5E8",
       primaryLight: "#BCD8FF",
       primaryDarker: "#3D5A8C",
       secondary: "#A06C35",

@@ -23,9 +23,12 @@
 			"can_manage",
 			"city",
 			"distance_km",
+			"established_year",
 			"id",
 			"kind",
+			"leader_name",
 			"meeting_url",
+			"member_count",
 			"member_state",
 			"name"
 		],

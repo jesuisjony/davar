@@ -312,7 +312,7 @@ export function AssembliesEntry({ children }: { children: ReactNode }) {
             {error ? (
               <Text
                 accessibilityRole="alert"
-                style={[styles.error, { color: colors.textPrimary }]}
+                style={[styles.error, { color: "#D4183D" }]}
               >
                 {error}
               </Text>
@@ -374,7 +374,7 @@ const styles = StyleSheet.create({
   content: { width: "100%", maxWidth: 420, alignSelf: "center", gap: 18 },
   icon: { height: 44, alignItems: "center", justifyContent: "center" },
   heading: {
-    fontFamily: "Manrope_400Regular",
+    fontFamily: "Manrope_600SemiBold",
     fontSize: 34,
     lineHeight: 38,
     textAlign: "center",

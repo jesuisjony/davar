@@ -27,8 +27,8 @@
       "manage": "ניהול"
     },
     "kind": {
-      "in_person": "מקומית",
-      "online": "מקוונת"
+      "in_person": "מקומי",
+      "online": "מקוון"
     },
     "gender": {
       "male": "גבר",
@@ -106,7 +106,7 @@
     "card": {
       "meetingLink": "קישור למפגש",
       "openMeeting": "פתיחת הקישור למפגש",
-      "join": "בקשת הצטרפות",
+      "join": "בקשה להצטרף",
       "cancelRequest": "ביטול הבקשה",
       "leave": "עזיבת הקהילה"
     },
@@ -132,6 +132,90 @@
         "qahal": "קהילה",
         "people": "אנשים",
         "requests": "בקשות ({count})"
+      }
+    },
+    "v2": {
+      "close": "סגירה",
+      "subtitle": "מצאו קהילה מקומית או מקוונת.",
+      "searchPlaceholder": "חיפוש לפי שם או עיר",
+      "localAssembly": "קהילה מקומית",
+      "onlineAssembly": "קהילה מקוונת",
+      "setAreaTitle": "הגדרת האזור שלך",
+      "setAreaSubtitle": "הגילוי המקומי משתמש בעיר וברדיוס. המיקום המדויק שלך לא מוצג לעולם.",
+      "searchRadius": "רדיוס חיפוש",
+      "saveArea": "שמירת אזור",
+      "changeArea": "שינוי אזור",
+      "tryWiderArea": "נסו אזור רחב יותר",
+      "noneInRadius": "אין קהילות ברדיוס שבחרתם.",
+      "peopleNearby": "אנשים בסביבה",
+      "noOnlineTitle": "עדיין אין קהילות מקוונות",
+      "noOnlineSubtitle": "צרו קהילה או נסו שוב מאוחר יותר.",
+      "facts": {
+        "leader": "מנהיג",
+        "verified": "מאומת",
+        "established": "נוסדה",
+        "place": "מקום",
+        "members": "חברים",
+        "peopleCount": "{count} אנשים",
+        "acceptedMembers": "חברים שהתקבלו",
+        "assembly": "קהילה",
+        "status": "סטטוס",
+        "underReview": "בבדיקה",
+        "membersOnly": "חברים בלבד",
+        "sex": "מגדר",
+        "age": "גיל",
+        "location": "מיקום",
+        "contact": "יצירת קשר"
+      },
+      "detail": {
+        "privateMeetingNote": "קישור המפגש פרטי. חברים שהתקבלו רואים את פרטי המפגש השבועי.",
+        "meetingRevealedNote": "קישור המפגש נחשף לאחר שבקשת ההצטרפות מתקבלת.",
+        "memberLinkNote": "רק חברים שהתקבלו רואים קישור זה.",
+        "privateReviewNote": "המנהיגים בוחנים בקשות באופן פרטי. חברות בקהילה אחת בכל פעם.",
+        "oneAssemblyNote": "אפשר להשתייך לקהילה אחת בכל פעם.",
+        "pendingSubtitle": "נעדכן אתכם כשהמנהיגים יגיבו.",
+        "copyMeetingLink": "העתקת קישור המפגש",
+        "copiedMeetingLink": "קישור המפגש הועתק",
+        "viewPrivacyPolicy": "צפייה במדיניות הפרטיות"
+      },
+      "withdraw": {
+        "action": "ביטול הבקשה",
+        "title": "לבטל את הבקשה?",
+        "body": "המנהיגים של {name} לא יראו עוד את הבקשה שלך. תוכל לבקש להצטרף שוב מאוחר יותר.",
+        "confirm": "ביטול הבקשה",
+        "cancel": "ביטול"
+      },
+      "manage": {
+        "heading": "ניהול",
+        "identity": "זהות",
+        "membership": "חברות",
+        "gathering": "מפגש",
+        "visibility": "נראוּת",
+        "saveChanges": "שמירת שינויים",
+        "managePeople": "ניהול אנשים",
+        "assemblyTab": "קהילה",
+        "qahalTab": "קהל",
+        "peopleTab": "אנשים",
+        "requestsTab": "בקשות",
+        "requestsCountTab": "בקשות · {count}",
+        "establishedYear": "נוסדה",
+        "requestedToJoin": "ביקש להצטרף אל {name}.",
+        "noRequests": "אין בקשות ממתינות.",
+        "addPerson": "הוספת אדם",
+        "username": "שם משתמש",
+        "addPersonHint": "הם מצטרפים אל {name} כחברים.",
+        "personAdded": "האדם נוסף לקהילה."
+      },
+      "create": {
+        "action": "יצירת קהילה",
+        "privateLinksNote": "קישורי מפגש נשארים פרטיים."
+      },
+      "starting": {
+        "eyebrow": "מסלול · מתחילים",
+        "title": "המשיכו ללמוד לפני ההצטרפות"
+      },
+      "profile": {
+        "title": "פרופיל והעדפות"
       }
     },
     "endorsements": {

@@ -1,88 +1,113 @@
-import { ChevronRight, Users } from "lucide-react";
 import {
-	assemblyMembershipLabel,
-	canRequestAssembly,
-} from "@davar/shared/assembliesPresentation";
+	ChevronRight,
+	Globe,
+	MessageCircle,
+	UserRound,
+	Users,
+} from "lucide-react";
+import { assemblyMembershipLabel } from "@davar/shared/assembliesPresentation";
 import type {
-	Account,
 	Assembly,
 	AssemblyPerson,
 } from "@davar/shared/productContracts";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
-import type { AssemblyButton } from "./types";
+
 export function DiscoveryResults({
-	account,
 	assemblies,
 	people,
-	button,
+	selectedId,
 	language,
-	onJoin,
-	onLeave,
-	onManage,
+	onSelect,
 }: {
-	account: Account;
 	assemblies: Assembly[];
 	people: AssemblyPerson[];
-	button: AssemblyButton;
+	selectedId: string | null;
 	language: AppLanguage;
-	onJoin: (assembly: Assembly) => Promise<void>;
-	onLeave: (assembly: Assembly) => Promise<void>;
-	onManage: (assembly: Assembly) => Promise<void>;
+	onSelect: (assembly: Assembly) => void;
 }) {
 	const { t } = useTranslation(language);
 	return (
-		<>
-			{assemblies.map((assembly) => (
-				<section
-					key={assembly.id}
-					className="py-5 border-b border-[var(--neomorph-border)] space-y-3"
-				>
-					<div className="flex items-center gap-4">
-						<Users size={28} />
-						<div className="flex-1">
-							<h2 className="text-[22px]">{assembly.name}</h2>
-							<p className="text-sm">
-								{assembly.city || t("assemblies.kind.online")} ·{" "}
-								{t(assemblyMembershipLabel(assembly.member_state))}
-								{assembly.distance_km !== null
-									? ` · ${t("assemblies.discovery.distance", { distance: assembly.distance_km })}`
-									: ""}
-							</p>
-						</div>
-						<ChevronRight size={18} className="rtl:rotate-180" />
-					</div>
-					{assembly.meeting_url ? (
-						<a href={assembly.meeting_url} target="_blank" rel="noreferrer">
-							{t("assemblies.card.meetingLink")}
-						</a>
-					) : null}
-					{canRequestAssembly(account, assembly)
-						? button(t("assemblies.card.join"), () => onJoin(assembly))
-						: !assembly.can_manage && assembly.member_state !== "not_member"
-							? button(
-									t(
-										assembly.member_state === "requested"
-											? "assemblies.card.cancelRequest"
-											: "assemblies.card.leave",
-									),
-									() => onLeave(assembly),
-								)
-							: null}
-					{assembly.can_manage
-						? button(t("assemblies.mine.manage"), () => onManage(assembly))
-						: null}
-				</section>
-			))}
-			{people.map((person) => (
-				<div key={person.id}>
-					<p>
-						{person.name} · {person.area}
-					</p>
-					{person.contact_url ? (
-						<a href={person.contact_url}>{t("assemblies.discovery.contact")}</a>
-					) : null}
+		<div className="space-y-4">
+			{assemblies.length > 0 ? (
+				<div>
+					{assemblies.map((assembly) => {
+						const isSelected = assembly.id === selectedId;
+						const metaParts = [
+							assembly.city || t("assemblies.kind.online"),
+							t(assemblyMembershipLabel(assembly.member_state)),
+						];
+						if (assembly.distance_km !== null) {
+							metaParts.push(
+								t("assemblies.discovery.distance", {
+									distance: assembly.distance_km,
+								}),
+							);
+						}
+						return (
+							<button
+								key={assembly.id}
+								type="button"
+								onClick={() => onSelect(assembly)}
+								aria-current={isSelected ? "true" : undefined}
+								className={`qahal-row ${isSelected ? "qahal-row--selected" : ""}`}
+							>
+								<span
+									className="text-[var(--accent-deep)] flex-none"
+									aria-hidden="true"
+								>
+									{assembly.kind === "online" ? (
+										<Globe size={22} strokeWidth={1.75} />
+									) : (
+										<Users size={22} strokeWidth={1.75} />
+									)}
+								</span>
+								<span className="min-w-0 flex-1">
+									<span className="block qahal-row-title">{assembly.name}</span>
+									<span className="block qahal-row-meta">
+										{metaParts.join(" · ")}
+									</span>
+								</span>
+								<ChevronRight
+									size={16}
+									className="text-[var(--text-secondary)] flex-none rtl:rotate-180"
+									aria-hidden="true"
+								/>
+							</button>
+						);
+					})}
 				</div>
-			))}
-		</>
+			) : null}
+
+			{people.length > 0 ? (
+				<div className="space-y-1 pt-2">
+					<p className="qahal-section-label">
+						{t("assemblies.v2.peopleNearby")}
+					</p>
+					{people.map((person) => (
+						<div key={person.id} className="qahal-row !cursor-default">
+							<span
+								className="text-[var(--accent-deep)] flex-none"
+								aria-hidden="true"
+							>
+								<UserRound size={22} strokeWidth={1.75} />
+							</span>
+							<span className="min-w-0 flex-1">
+								<span className="block qahal-row-title">{person.name}</span>
+								<span className="block qahal-row-meta">{person.area}</span>
+							</span>
+							{person.contact_url ? (
+								<a
+									href={person.contact_url}
+									className="qahal-quiet !text-[13px]"
+								>
+									<MessageCircle size={16} aria-hidden="true" />
+									{t("assemblies.discovery.contact")}
+								</a>
+							) : null}
+						</div>
+					))}
+				</div>
+			) : null}
+		</div>
 	);
 }
