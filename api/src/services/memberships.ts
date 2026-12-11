@@ -147,3 +147,74 @@ export async function decideMembership(
 		return { id: membership.id, state };
 	});
 }
+
+export async function addMemberByUsername(
+	db: DatabaseOrTx,
+	input: { actorId: string; assemblyId: string; targetUserId: string },
+): Promise<{ id: string; state: string }> {
+	return db.transaction(async (tx) => {
+		const assembly = await tx
+			.select()
+			.from(assemblies)
+			.where(eq(assemblies.id, input.assemblyId))
+			.limit(1);
+		const target = assembly[0];
+		if (!target || !canManageAssembly(input.actorId, target.leaderId)) {
+			throw new DomainError("forbidden", 403);
+		}
+		await tx.execute(sql`SELECT id FROM users WHERE id = ${input.targetUserId} FOR UPDATE`);
+		const elsewhere = await tx
+			.select({ id: memberships.id })
+			.from(memberships)
+			.where(
+				and(
+					eq(memberships.userId, input.targetUserId),
+					eq(memberships.state, "member"),
+					ne(memberships.assemblyId, input.assemblyId),
+				),
+			)
+			.limit(1);
+		if (elsewhere[0]) throw new DomainError("already_member_elsewhere", 409);
+		const existing = await tx
+			.select()
+			.from(memberships)
+			.where(
+				and(
+					eq(memberships.userId, input.targetUserId),
+					eq(memberships.assemblyId, input.assemblyId),
+				),
+			)
+			.limit(1);
+		const current = existing[0];
+		if (current?.state === "member") {
+			return { id: current.id, state: "member" };
+		}
+		const now = new Date();
+		let membershipId: string;
+		if (current) {
+			await tx
+				.update(memberships)
+				.set({ state: "member", updatedAt: now })
+				.where(eq(memberships.id, current.id));
+			membershipId = current.id;
+		} else {
+			const created = await tx
+				.insert(memberships)
+				.values({ userId: input.targetUserId, assemblyId: input.assemblyId, state: "member" })
+				.returning({ id: memberships.id });
+			const row = created[0];
+			if (!row) throw new Error("Membership insert failed");
+			membershipId = row.id;
+		}
+		await tx.insert(notifications).values([
+			{
+				userId: input.targetUserId,
+				kind: "join_accepted",
+				data: { assembly_id: input.assemblyId },
+				createdAt: now,
+				updatedAt: now,
+			},
+		]);
+		return { id: membershipId, state: "member" };
+	});
+}

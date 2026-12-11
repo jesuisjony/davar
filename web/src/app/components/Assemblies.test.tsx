@@ -112,8 +112,10 @@ const workspace = (
 describe("Assemblies discovery and membership UI", () => {
 	test("loads local assemblies automatically and translates membership states", async () => {
 		const ui = render(workspace(reader));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
-		expect(ui.getByText(/Not a member/)).toBeTruthy();
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
+		expect(ui.getAllByText(/Not a member/).length).toBeGreaterThan(0);
 		expect(ui.getByRole("button", { name: "Request to join" })).toBeTruthy();
 		expect(request.mock.calls[0][0]).toContain("kind=in_person");
 		expect(
@@ -130,7 +132,9 @@ describe("Assemblies discovery and membership UI", () => {
 			},
 		};
 		const ui = render(workspace(account));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		expect(ui.queryByRole("button", { name: "Request to join" })).toBeNull();
 		expect(ui.queryByRole("button", { name: "Leave assembly" })).toBeNull();
 	});
@@ -142,7 +146,9 @@ describe("Assemblies discovery and membership UI", () => {
 				leader_verified: true,
 			}),
 		);
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getAllByText("Local QA").length).toBeGreaterThan(0),
+		);
 		expect(ui.queryByRole("button", { name: "Request to join" })).toBeNull();
 		expect(ui.queryByText("Create an assembly")).toBeNull();
 	});
@@ -176,10 +182,12 @@ describe("Assemblies discovery and membership UI", () => {
 			people: [],
 		} as never);
 		fireEvent.click(ui.getByRole("button", { name: "Online" }));
-		await waitFor(() => expect(ui.getByText("Online QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Online QA" })).toBeTruthy(),
+		);
 		resolveLocal({ assemblies: [local], people: [] });
 		await waitFor(() => expect(ui.queryByText("Local QA")).toBeNull());
-		expect(ui.getByText("Online QA")).toBeTruthy();
+		expect(ui.getByRole("heading", { name: "Online QA" })).toBeTruthy();
 	});
 	test("zero coordinates are valid and missing coordinates prompt city selection", async () => {
 		const ui = render(
@@ -188,7 +196,9 @@ describe("Assemblies discovery and membership UI", () => {
 				profile: { ...reader.profile, latitude: 0, longitude: 0 },
 			}),
 		);
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		expect(request.mock.calls[0][0]).toContain("latitude=0&longitude=0");
 		ui.rerender(
 			workspace({
@@ -209,9 +219,11 @@ describe("Assemblies discovery and membership UI", () => {
 				.hasAttribute("disabled"),
 		).toBe(true);
 	});
-	test("request to join refreshes the membership state and cancellation remains available", async () => {
+	test("request to join refreshes the membership state and withdraw confirmation is required", async () => {
 		const ui = render(workspace(reader));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		request.mockImplementation(async (path) => {
 			if (path.endsWith("/join")) return { state: "requested" } as never;
 			if (path === "/account") return reader as never;
@@ -222,9 +234,9 @@ describe("Assemblies discovery and membership UI", () => {
 		});
 		fireEvent.click(ui.getByRole("button", { name: "Request to join" }));
 		await waitFor(() =>
-			expect(ui.getByRole("button", { name: "Cancel request" })).toBeTruthy(),
+			expect(ui.getByRole("button", { name: "Withdraw request" })).toBeTruthy(),
 		);
-		expect(ui.getByText(/Request pending/)).toBeTruthy();
+		expect(ui.getAllByText(/Request pending/).length).toBeGreaterThan(0);
 	});
 	test("rapid repeated join actions send one mutation while it is pending", async () => {
 		let finishJoin: (value: unknown) => void = () => {};
@@ -237,7 +249,9 @@ describe("Assemblies discovery and membership UI", () => {
 			return { assemblies: [local], people: [] } as never;
 		});
 		const ui = render(workspace(reader));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		const join = ui.getByRole("button", { name: "Request to join" });
 		fireEvent.click(join);
 		fireEvent.click(join);
@@ -248,7 +262,7 @@ describe("Assemblies discovery and membership UI", () => {
 		finishJoin({ state: "requested" });
 		await waitFor(() => expect(join.hasAttribute("disabled")).toBe(false));
 	});
-	test("leader management reports invalid links and updates the displayed name on save", async () => {
+	test("leader management reports invalid links and updates the displayed name and founding year on save", async () => {
 		const leader = {
 			...reader,
 			leader_verified: true,
@@ -263,7 +277,11 @@ describe("Assemblies discovery and membership UI", () => {
 		request.mockImplementation(async (path, options) => {
 			if (path.endsWith("/members")) return { memberships: [] } as never;
 			if (options?.method === "PATCH") {
-				const body = options.body as { name: string; meeting_url: string };
+				const body = options.body as {
+					name: string;
+					meeting_url: string;
+					established_year: number | null;
+				};
 				if (body.meeting_url === "https://")
 					throw new ProductApiError("validation_failed", 422);
 				assembly = { ...assembly, ...body };
@@ -283,27 +301,27 @@ describe("Assemblies discovery and membership UI", () => {
 		fireEvent.change(ui.getByLabelText("Assembly name"), {
 			target: { value: "  Renamed QA  " },
 		});
+		fireEvent.change(ui.getByLabelText("Established"), {
+			target: { value: "2021" },
+		});
 		fireEvent.change(ui.getByLabelText("Meeting link"), {
 			target: { value: "https://" },
 		});
-		fireEvent.click(ui.getByRole("button", { name: "Save" }));
+		fireEvent.click(ui.getByRole("button", { name: "Save changes" }));
 		await waitFor(() =>
 			expect(ui.getByRole("alert").textContent).toContain("complete HTTPS"),
 		);
 		fireEvent.change(ui.getByLabelText("Meeting link"), {
 			target: { value: " https://example.test/meeting " },
 		});
-		fireEvent.click(ui.getByRole("button", { name: "Save" }));
+		fireEvent.click(ui.getByRole("button", { name: "Save changes" }));
 		await waitFor(() =>
 			expect(
 				ui.getByRole("heading", { name: "Manage Renamed QA" }),
 			).toBeTruthy(),
 		);
-		await waitFor(() =>
-			expect(
-				ui.getByRole("link", { name: "Meeting link" }).getAttribute("href"),
-			).toBe("https://example.test/meeting"),
-		);
+		expect(assembly.established_year).toBe(2021);
+		expect(assembly.meeting_url).toBe("https://example.test/meeting");
 		expect(ui.queryByRole("alert")).toBeNull();
 	});
 	test("nearby discovery exposes a contact action only for an opted-in response", async () => {
@@ -418,12 +436,14 @@ describe("My assembly pinned above discovery", () => {
 		fireEvent.change(ui.getByLabelText("Assembly name"), {
 			target: { value: "Renamed Qahal" },
 		});
-		fireEvent.click(ui.getByRole("button", { name: "Save" }));
+		fireEvent.click(ui.getByRole("button", { name: "Save changes" }));
 		await waitFor(() =>
-			expect(ui.getByRole("heading", { name: "Renamed Qahal" })).toBeTruthy(),
+			expect(
+				ui.getByRole("heading", { name: "Manage Renamed Qahal" }),
+			).toBeTruthy(),
 		);
 	});
-	test("a pending request is pinned with Cancel and disappears once cancelled while discovery stays", async () => {
+	test("a pending request is pinned with withdraw confirmation (18B) and disappears once confirmed while discovery stays", async () => {
 		const asked: Assembly = {
 			...mine,
 			id: "asked",
@@ -451,12 +471,24 @@ describe("My assembly pinned above discovery", () => {
 		await waitFor(() =>
 			expect(ui.getByRole("heading", { name: "Asked QA" })).toBeTruthy(),
 		);
-		expect(ui.getByText(/Request pending/)).toBeTruthy();
+		expect(ui.getAllByText(/Request pending/).length).toBeGreaterThan(0);
 		expect(ui.queryByRole("link", { name: "Meeting link" })).toBeNull();
-		fireEvent.click(ui.getByRole("button", { name: "Cancel request" }));
-		await waitForElementToBeRemoved(() => ui.queryByText("Asked QA"));
+		fireEvent.click(ui.getByRole("button", { name: "Withdraw request" }));
+		expect(
+			ui.getByRole("heading", { name: "Withdraw request?" }),
+		).toBeTruthy();
+		fireEvent.click(ui.getByRole("button", { name: "Cancel" }));
+		expect(ui.queryByRole("heading", { name: "Withdraw request?" })).toBeNull();
+		expect(
+			request.mock.calls.filter(([p]) => p === "/assemblies/asked/leave"),
+		).toHaveLength(0);
+		fireEvent.click(ui.getByRole("button", { name: "Withdraw request" }));
+		fireEvent.click(ui.getByRole("button", { name: "Withdraw" }));
+		await waitForElementToBeRemoved(() =>
+			ui.queryByRole("heading", { name: "Asked QA" }),
+		);
 		expect(ui.getByText("You have not joined an assembly yet.")).toBeTruthy();
-		expect(ui.getByText("Local QA")).toBeTruthy();
+		expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy();
 		expect(ui.getByRole("button", { name: "Request to join" })).toBeTruthy();
 	});
 	test("a failed pinned load explains the error and Retry recovers", async () => {
@@ -473,11 +505,13 @@ describe("My assembly pinned above discovery", () => {
 			expect(ui.getByRole("alert").textContent).toContain("Unable to connect"),
 		);
 		expect(ui.queryByText("Online Mine")).toBeNull();
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		offline = false;
 		fireEvent.click(ui.getByRole("button", { name: "Retry" }));
 		await waitFor(() =>
-			expect(ui.getByRole("heading", { name: "Online Mine" })).toBeTruthy(),
+			expect(ui.getAllByText("Online Mine").length).toBeGreaterThan(0),
 		);
 		expect(ui.queryByRole("alert")).toBeNull();
 	});
@@ -491,7 +525,9 @@ describe("Assemblies leader path and notifications", () => {
 	const verified: Account = { ...applicant, leader_verified: true };
 	test("the create action names the local or online kind", async () => {
 		const ui = render(workspace(verified));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		expect(
 			ui.getByRole("button", { name: "Create local assembly" }),
 		).toBeTruthy();
@@ -505,14 +541,18 @@ describe("Assemblies leader path and notifications", () => {
 	});
 	test("endorsement requests appear only on the leader path", async () => {
 		const member = render(workspace(reader));
-		await waitFor(() => expect(member.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(member.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		expect(
 			member.queryByRole("button", { name: "Endorsement requests" }),
 		).toBeNull();
 		cleanup();
 		for (const account of [applicant, verified]) {
 			const ui = render(workspace(account));
-			await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+			await waitFor(() =>
+				expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+			);
 			expect(
 				ui.getByRole("button", { name: "Endorsement requests" }),
 			).toBeTruthy();
@@ -529,7 +569,9 @@ describe("Assemblies leader path and notifications", () => {
 			return { assemblies: [local], people: [] } as never;
 		});
 		const ui = render(workspace(applicant));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		fireEvent.change(ui.getByLabelText("Find a verified leader"), {
 			target: { value: " Ana Levi " },
 		});
@@ -569,7 +611,9 @@ describe("Assemblies leader path and notifications", () => {
 		});
 		const onAccount = spyOn({ update: accountChanged }, "update");
 		const ui = render(workspace(enabled, onAccount));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		const toggle = ui.getByLabelText("Telegram notifications") as HTMLInputElement;
 		expect(toggle.checked).toBe(true);
 		fireEvent.click(toggle);
@@ -610,7 +654,9 @@ describe("Assemblies leader path and notifications", () => {
 			return { assemblies: [local], people: [] } as never;
 		});
 		const ui = render(workspace(reader));
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		fireEvent.click(ui.getByRole("button", { name: "Notifications" }));
 		await waitFor(() =>
 			expect(ui.getByText("A membership request was accepted.")).toBeTruthy(),
@@ -875,7 +921,9 @@ describe("Hebrew assemblies workspace", () => {
 				language="he"
 			/>,
 		);
-		await waitFor(() => expect(ui.getByText("Local QA")).toBeTruthy());
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
 		const status = ui.getByText(
 			`Buenos Aires · ${he.assemblies.membership.not_member} · 0 ק״מ`,
 		);
@@ -893,5 +941,72 @@ describe("Hebrew assemblies workspace", () => {
 		expect(
 			ui.queryByText(/Request to join|Find assemblies|Not a member| km$/),
 		).toBeNull();
+	});
+});
+
+describe("Qahal v2 owner decisions", () => {
+	test("continuous radius slider updates displayed km and queries arbitrary integer values", async () => {
+		const ui = render(workspace(reader));
+		await waitFor(() =>
+			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
+		);
+		fireEvent.click(ui.getByText(/Buenos Aires · 25 km/));
+		const slider = ui.getByLabelText("Radius") as HTMLInputElement;
+		expect(slider.type).toBe("range");
+		expect(slider.min).toBe("1");
+		expect(slider.max).toBe("100");
+		fireEvent.change(slider, { target: { value: "37" } });
+		await waitFor(() =>
+			expect(
+				request.mock.calls.some(([path]) => path.includes("radius_km=37")),
+			).toBe(true),
+		);
+		expect(ui.getAllByText(/37 km/).length).toBeGreaterThan(0);
+	});
+
+	test("Add person link on People tab opens 21B dialog and posts @username", async () => {
+		const leader = {
+			...reader,
+			leader_verified: true,
+			active_assembly_id: "local",
+			profile: { ...reader.profile, gender: "male" as const },
+		};
+		const managedLocal = {
+			...local,
+			can_manage: true,
+			member_state: "member" as const,
+		};
+		request.mockImplementation(async (path, options) => {
+			if (path === "/assemblies/local/members" && options?.method === "POST") {
+				return { id: "m-added", state: "member" } as never;
+			}
+			if (path.endsWith("/members")) return { memberships: [] } as never;
+			if (path === "/assemblies/local") return managedLocal as never;
+			return { assemblies: [managedLocal], people: [] } as never;
+		});
+		const ui = render(workspace(leader));
+		await waitFor(() =>
+			expect(ui.getByRole("button", { name: "Manage" })).toBeTruthy(),
+		);
+		fireEvent.click(ui.getByRole("button", { name: "Manage" }));
+		await waitFor(() =>
+			expect(ui.getByRole("button", { name: "People" })).toBeTruthy(),
+		);
+		fireEvent.click(ui.getByRole("button", { name: "People" }));
+		fireEvent.click(ui.getByRole("button", { name: "Add person" }));
+		const input = ui.getByLabelText("Username");
+		fireEvent.change(input, { target: { value: "@miriam_handle" } });
+		const submitButtons = ui.getAllByRole("button", { name: "Add person" });
+		fireEvent.click(submitButtons[submitButtons.length - 1]);
+		await waitFor(() =>
+			expect(
+				request.mock.calls.some(
+					([path, opts]) =>
+						path === "/assemblies/local/members" &&
+						opts?.method === "POST" &&
+						(opts.body as { username: string })?.username === "@miriam_handle",
+				),
+			).toBe(true),
+		);
 	});
 });

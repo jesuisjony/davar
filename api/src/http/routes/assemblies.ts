@@ -11,7 +11,7 @@ import {
 	type Profile,
 } from "../../services/profiles.js";
 import { canCreateAssembly } from "../../services/policy.js";
-import { decideMembership, requestMembership } from "../../services/memberships.js";
+import { addMemberByUsername, decideMembership, requestMembership } from "../../services/memberships.js";
 import { checkRateLimit } from "../../services/rateLimit.js";
 import { inviteGateEnabled, requireAssemblyAccess } from "../auth.js";
 import { parseBody, uuidParam, ValidationError } from "../validation.js";
@@ -37,6 +37,10 @@ const updateSchema = z.object({
 
 const decideSchema = z.object({
 	decision: z.string(),
+});
+
+const addMemberSchema = z.object({
+	username: z.string().trim().min(1).max(120),
 });
 
 function roundCoordinate(value: number): number {
@@ -499,6 +503,53 @@ assemblyRoutes.get("/assemblies/:id/members", async (c) => {
 		});
 	}
 	return c.json({ memberships: result });
+});
+
+assemblyRoutes.post("/assemblies/:id/members", async (c) => {
+	const { db, config } = c.get("deps");
+	const user = await requireAssemblyAccess(db, config, c, c.get("deps").env, c.get("deps").flags);
+	if (!completedOnboarding(user.profile)) {
+		throw new DomainError("onboarding_required", 403);
+	}
+	const assembly = await managedAssembly(db, uuidParam(c, "id"), user.id);
+	const body = parseBody(addMemberSchema, await c.req.json().catch(() => ({})));
+	const normalized = body.username.replace(/^@+/, "").trim().toLowerCase();
+	if (!normalized) throw new DomainError("validation_failed");
+	const keys = decryptionKeys(config);
+	const allUsers = await db
+		.select({ id: users.id, displayName: users.displayName })
+		.from(users)
+		.limit(1000);
+	let targetUserId: string | null = null;
+	for (const candidate of allUsers) {
+		const name = (await dec(candidate.displayName, keys))?.replace(/^@+/, "").trim().toLowerCase();
+		if (name && name === normalized) {
+			targetUserId = candidate.id;
+			break;
+		}
+	}
+	if (!targetUserId) {
+		const allIdentities = await db
+			.select({ userId: identities.userId, subject: identities.subject })
+			.from(identities)
+			.limit(1000);
+		for (const identity of allIdentities) {
+			const subj = (await dec(identity.subject, keys))?.replace(/^@+/, "").trim().toLowerCase();
+			if (subj && subj === normalized) {
+				targetUserId = identity.userId;
+				break;
+			}
+		}
+	}
+	if (!targetUserId) throw new DomainError("not_found", 404);
+	return c.json(
+		await addMemberByUsername(db, {
+			actorId: user.id,
+			assemblyId: assembly.id,
+			targetUserId,
+		}),
+		201,
+	);
 });
 
 assemblyRoutes.post("/assemblies/:id/memberships/:membership_id/decision", async (c) => {

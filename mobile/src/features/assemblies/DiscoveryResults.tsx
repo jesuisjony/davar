@@ -1,95 +1,168 @@
-import { Pressable, Text, View } from "react-native";
-import { ChevronRight, Users } from "lucide-react-native";
+import { Text, View } from "react-native";
+import {
+	Globe,
+	MessageCircle,
+	UserRound,
+	Users,
+} from "lucide-react-native";
 import type { Assembly, AssemblyPerson } from "@davar/shared/productContracts";
-import { Action, Card, Copy, useProductStyle } from "../product/ui";
 import { useTranslation } from "@/src/i18n/useTranslation";
+import { useProductStyle } from "../product/ui";
+import { ListRow, QuietButton } from "./v2Ui";
 
 export function DiscoveryResults({
-  assemblies,
-  people,
-  searched,
-  busy,
-  onOpen,
-  onContact,
+	assemblies,
+	people,
+	kind,
+	searched,
+	busy,
+	onOpen,
+	onContact,
+	onChangeArea,
+	onRefresh,
 }: {
-  assemblies: Assembly[];
-  people: AssemblyPerson[];
-  searched: boolean;
-  busy: boolean;
-  onOpen: (assembly: Assembly) => void;
-  onContact: (url: string) => void;
+	assemblies: Assembly[];
+	people: AssemblyPerson[];
+	kind: "in_person" | "online";
+	searched: boolean;
+	busy: boolean;
+	onOpen: (assembly: Assembly) => void;
+	onContact: (url: string) => void;
+	onChangeArea?: () => void;
+	onRefresh?: () => void;
 }) {
-  const { colors, rtl } = useProductStyle();
-  const { t } = useTranslation();
-  return (
-    <>
-      <View>
-        {assemblies.map((assembly) => (
-          <Pressable
-            key={assembly.id}
-            accessibilityRole="button"
-            accessibilityLabel={assembly.name}
-            onPress={() => onOpen(assembly)}
-            style={{
-              flexDirection: rtl ? "row-reverse" : "row",
-              gap: 16,
-              alignItems: "center",
-              paddingVertical: 18,
-              borderBottomWidth: 1,
-              borderColor: colors.border,
-            }}
-          >
-            <Users size={28} color={colors.primaryDeep} strokeWidth={1.7} />
-            <View style={{ flex: 1, gap: 4 }}>
-              <Text
-                style={{
-                  fontFamily: "Inter_600SemiBold",
-                  fontSize: 22,
-                  color: colors.textPrimary,
-                }}
-              >
-                {assembly.name}
-              </Text>
-              <Text
-                style={{
-                  fontFamily: "Inter_400Regular",
-                  fontSize: 13,
-                  color: colors.textSecondary,
-                }}
-              >
-                {assembly.city || t("assemblies.kind.online")}
-                {assembly.distance_km !== null
-                  ? " · " +
-                    t("assemblies.discovery.distance", {
-                      distance: assembly.distance_km,
-                    })
-                  : ""}
-                {assembly.can_manage
-                  ? " · " + t("assemblies.discovery.yourQahal")
-                  : ""}
-              </Text>
-            </View>
-            <ChevronRight size={18} color={colors.textSecondary} />
-          </Pressable>
-        ))}
-      </View>
-      {searched && !assemblies.length ? (
-        <Copy>{t("assemblies.discovery.empty")}</Copy>
-      ) : null}
-      {people.map((person) => (
-        <Card key={person.id}>
-          <Copy>
-            {person.name} · {person.area}
-          </Copy>
-          {person.contact_url ? (
-            <Action
-              label={t("assemblies.discovery.contactTelegram")}
-              disabled={busy}
-              onPress={() => onContact(person.contact_url!)}
-            />
-          ) : null}
-        </Card>
-      ))}
-    </>
-  );
+	const { colors, rtl } = useProductStyle();
+	const { t } = useTranslation();
+
+	return (
+		<View style={{ gap: 16 }}>
+			{assemblies.length > 0 ? (
+				<View>
+					{assemblies.map((assembly) => {
+						const parts = [assembly.city || t("assemblies.kind.online")];
+						if (assembly.distance_km !== null) {
+							parts.push(
+								t("assemblies.discovery.distance", {
+									distance: assembly.distance_km,
+								}),
+							);
+						}
+						if (assembly.can_manage) {
+							parts.push(t("assemblies.discovery.yourQahal"));
+						}
+						return (
+							<ListRow
+								key={assembly.id}
+								testID={`assembly-row-${assembly.id}`}
+								leading={
+									assembly.kind === "online" ? (
+										<Globe
+											size={22}
+											color={colors.primaryDeep}
+											strokeWidth={1.7}
+										/>
+									) : (
+										<Users
+											size={22}
+											color={colors.primaryDeep}
+											strokeWidth={1.7}
+										/>
+									)
+								}
+								title={assembly.name}
+								meta={parts.join(" · ")}
+								onPress={() => onOpen(assembly)}
+							/>
+						);
+					})}
+				</View>
+			) : null}
+
+			{searched && !assemblies.length ? (
+				<View style={{ gap: 8, paddingVertical: 8 }}>
+					<Text
+						style={{
+							fontFamily: "Inter_600SemiBold",
+							fontSize: 16,
+							color: colors.textPrimary,
+							textAlign: rtl ? "right" : "left",
+						}}
+					>
+						{kind === "online"
+							? t("assemblies.v2.noOnlineTitle")
+							: t("assemblies.v2.tryWiderArea")}
+					</Text>
+					<Text
+						style={{
+							fontFamily: "Inter_400Regular",
+							fontSize: 14,
+							lineHeight: 20,
+							color: colors.textSecondary,
+							textAlign: rtl ? "right" : "left",
+						}}
+					>
+						{kind === "online"
+							? t("assemblies.v2.noOnlineSubtitle")
+							: t("assemblies.v2.noneInRadius")}
+					</Text>
+					{kind === "online" && onRefresh ? (
+						<QuietButton
+							label={t("assemblies.discovery.refresh")}
+							disabled={busy}
+							onPress={onRefresh}
+						/>
+					) : onChangeArea ? (
+						<QuietButton
+							label={t("assemblies.v2.changeArea")}
+							disabled={busy}
+							onPress={onChangeArea}
+						/>
+					) : null}
+				</View>
+			) : null}
+
+			{people.length > 0 ? (
+				<View style={{ gap: 4 }}>
+					<Text
+						style={{
+							fontFamily: "Inter_600SemiBold",
+							fontSize: 13,
+							color: colors.textSecondary,
+							textAlign: rtl ? "right" : "left",
+						}}
+					>
+						{t("assemblies.v2.peopleNearby")}
+					</Text>
+					{people.map((person) => (
+						<ListRow
+							key={person.id}
+							leading={
+								<UserRound
+									size={22}
+									color={colors.primaryDeep}
+									strokeWidth={1.7}
+								/>
+							}
+							title={person.name}
+							meta={person.area}
+							trailing={
+								person.contact_url ? (
+									<MessageCircle
+										size={18}
+										color={colors.primaryDeep}
+										strokeWidth={1.7}
+									/>
+								) : null
+							}
+							onPress={
+								person.contact_url && !busy
+									? () => onContact(person.contact_url!)
+									: undefined
+							}
+						/>
+					))}
+				</View>
+			) : null}
+		</View>
+	);
 }

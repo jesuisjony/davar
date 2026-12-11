@@ -56,9 +56,11 @@ export function ProductScreen({
 	const content = (
 		<main
 			dir={language === "he" ? "rtl" : "ltr"}
-			className="max-w-4xl mx-auto px-6 pb-24 space-y-5 text-[var(--text-primary)]"
+			className="max-w-[1160px] mx-auto px-6 sm:px-10 pb-24 space-y-6 text-[var(--text-primary)]"
 		>
-			<h1 className="text-3xl font-semibold">{t("tabs.assemblies")}</h1>
+			{!account ? (
+				<h1 className="qahal-title">{t("tabs.assemblies")}</h1>
+			) : null}
 			{error || sessionError ? (
 				<p role="status">{error || sessionError}</p>
 			) : null}
@@ -74,21 +76,23 @@ export function ProductScreen({
 			)}
 
 			{account ? (
-				<details>
-					<summary>Linked identities</summary>
-					<p>{account.providers.join(", ") || "Guest"}</p>
-					{signIn}
-				</details>
-			) : null}
-			{account
-				? button(
+				<div className="pt-6 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-4 text-sm text-[var(--text-secondary)]">
+					<details>
+						<summary className="cursor-pointer">Linked identities</summary>
+						<div className="mt-3 space-y-2">
+							<p>{account.providers.join(", ") || "Guest"}</p>
+							{signIn}
+						</div>
+					</details>
+					{button(
 						"Sign out",
 						() =>
 							void run(async () => {
 								await webSession.logout();
 							}),
-					)
-				: null}
+					)}
+				</div>
+			) : null}
 		</main>
 	);
 	return (

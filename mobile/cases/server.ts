@@ -2,44 +2,156 @@ import { join } from "node:path";
 
 const dataRoot = join(import.meta.dir, "..", "..", "web", "public", "data");
 const capabilities = {
-  flags: {
-    ai_provider_connections: false,
-    ai_shared_openrouter: true,
-    assemblies: true,
-    commentary: true,
-    account_sign_in: false,
-  },
-  ai: { available: true, shared_openrouter: true, providers: [] },
+	flags: {
+		ai_provider_connections: false,
+		ai_shared_openrouter: true,
+		assemblies: true,
+		commentary: true,
+		account_sign_in: false,
+	},
+	ai: { available: true, shared_openrouter: true, providers: [] },
 };
 
+const state = {
+	pendingIds: ["pending-1"],
+	palermo: {
+		id: "palermo",
+		name: "Qahal Palermo",
+		kind: "in_person",
+		city: "Buenos Aires",
+		member_state: "member",
+		can_manage: true,
+		distance_km: 2.4,
+		meeting_url: "https://meet.example/qahal-palermo",
+		established_year: 2019,
+		leader_name: "David",
+		member_count: 38,
+	},
+	pendingAssembly: {
+		id: "pending-1",
+		name: "Qahal Recoleta",
+		kind: "in_person",
+		city: "Buenos Aires",
+		member_state: "requested",
+		can_manage: false,
+		distance_km: 4.1,
+		meeting_url: null,
+		established_year: 2020,
+		leader_name: "Yosef",
+		member_count: 24,
+	},
+	members: [
+		{
+			id: "m-leader",
+			state: "member",
+			user: { id: "u-leader", name: "David", gender: "male", age: 38, contact_url: null },
+		},
+		{
+			id: "m-rut",
+			state: "member",
+			user: { id: "u-rut", name: "Rut", gender: "female", age: 31, contact_url: null },
+		},
+	],
+};
+
+function qaAccount() {
+	return {
+		id: "qa-leader",
+		display_name: "David",
+		admitted: true,
+		onboarding_complete: true,
+		leader_verified: true,
+		active_assembly_id: "palermo",
+		pending_assembly_ids: [...state.pendingIds],
+		discoverable: false,
+		contact_visible: false,
+		consultations_remaining: 3,
+		providers: ["email"],
+		settings: {},
+		settings_version: 1,
+		profile: {
+			experience: "leader",
+			gender: "male",
+			city: "Buenos Aires",
+			latitude: -34.6,
+			longitude: -58.4,
+			visibility_reviewed: true,
+			answers: { "1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true },
+		},
+	};
+}
+
 const server = Bun.serve({
-  hostname: "127.0.0.1",
-  port: Number(process.env.CASES_PORT ?? 8130),
-  async fetch(request) {
-    const { pathname } = new URL(request.url);
-    if (pathname.endsWith("/capabilities")) return Response.json(capabilities);
-    if (pathname.endsWith("/articles"))
-      return Response.json({ articles: [], next_offset: null });
-    if (pathname.startsWith("/data/")) {
-      const file = Bun.file(join(dataRoot, pathname.slice(6)));
-      if (await file.exists()) return new Response(file);
-    }
-    console.log(`cases server: 404 ${request.method} ${pathname}`);
-    return new Response("not found", { status: 404 });
-  },
+	hostname: "127.0.0.1",
+	port: Number(process.env.CASES_PORT ?? 8130),
+	async fetch(request) {
+		const { pathname } = new URL(request.url);
+		if (pathname.endsWith("/capabilities")) return Response.json(capabilities);
+		if (pathname.endsWith("/articles"))
+			return Response.json({ articles: [], next_offset: null });
+		if (pathname.endsWith("/auth/exchange") && request.method === "POST")
+			return Response.json({ token: "qa-session-token" });
+		if (pathname.endsWith("/account") && request.method === "GET")
+			return Response.json(qaAccount());
+		if (pathname.endsWith("/assemblies") && request.method === "GET")
+			return Response.json({
+				assemblies: [state.palermo, state.pendingAssembly],
+				people: [],
+			});
+		if (pathname.endsWith("/assemblies/palermo") && request.method === "GET")
+			return Response.json(state.palermo);
+		if (pathname.endsWith("/assemblies/palermo") && request.method === "PATCH") {
+			const body = (await request.json()) as {
+				name?: string;
+				meeting_url?: string | null;
+				established_year?: number | null;
+			};
+			if (body.name !== undefined) state.palermo.name = body.name;
+			if (body.meeting_url !== undefined) state.palermo.meeting_url = body.meeting_url;
+			if (body.established_year !== undefined)
+				state.palermo.established_year = body.established_year;
+			return Response.json(state.palermo);
+		}
+		if (pathname.endsWith("/assemblies/palermo/members") && request.method === "GET")
+			return Response.json({ memberships: state.members });
+		if (pathname.endsWith("/assemblies/palermo/members") && request.method === "POST") {
+			const body = (await request.json()) as { username?: string };
+			const clean = (body.username ?? "").replace(/^@+/, "").trim() || "Miriam";
+			state.members.push({
+				id: `m-${state.members.length + 1}`,
+				state: "member",
+				user: { id: `u-${state.members.length + 1}`, name: clean, gender: null, age: null, contact_url: null },
+			});
+			state.palermo.member_count = state.members.length;
+			return Response.json({ id: `m-${state.members.length}`, state: "member" }, { status: 201 });
+		}
+		if (pathname.endsWith("/assemblies/pending-1") && request.method === "GET")
+			return Response.json(state.pendingAssembly);
+		if (pathname.endsWith("/assemblies/pending-1/leave") && request.method === "DELETE") {
+			state.pendingIds = [];
+			state.pendingAssembly.member_state = "not_member";
+			return new Response(null, { status: 204 });
+		}
+		if (pathname.startsWith("/data/")) {
+			const file = Bun.file(join(dataRoot, pathname.slice(6)));
+			if (await file.exists()) return new Response(file);
+		}
+		console.log(`cases server: 404 ${request.method} ${pathname}`);
+		return new Response("not found", { status: 404 });
+	},
 });
 
 const owner = Number(process.env.CASES_OWNER);
 if (owner)
-  setInterval(() => {
-    try {
-      process.kill(owner, 0);
-    } catch {
-      server.stop(true);
-      process.exit(0);
-    }
-  }, 500);
+	setInterval(() => {
+		try {
+			process.kill(owner, 0);
+		} catch {
+			server.stop(true);
+			process.exit(0);
+		}
+	}, 500);
 
 if (process.env.CASES_READY)
-  await Bun.write(process.env.CASES_READY, `${process.pid}\n`);
+	await Bun.write(process.env.CASES_READY, `${process.pid}\n`);
 console.log(`cases server: ${server.url}`);

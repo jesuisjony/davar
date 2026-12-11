@@ -62,5 +62,10 @@ export function createAssembliesClient(api: Pick<ProductClient, "request">) {
 					`/assemblies/${id}/members`,
 				)
 			).memberships,
+		addMember: (id: string, username: string) =>
+			api.request<{ id: string; state: string }>(`/assemblies/${id}/members`, {
+				method: "POST",
+				body: { username },
+			}),
 	};
 }

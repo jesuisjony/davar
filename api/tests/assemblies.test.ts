@@ -1063,4 +1063,59 @@ describe("endorsement scenarios", () => {
 		expect(listed.body.endorsements.map((item: { state: string }) => item.state)).toEqual(["requested"]);
 		expect((await call(app, "/account", candidate)).body.leader_verified).toBe(false);
 	});
+
+	test("leaders can add a person by @username and respect single-assembly membership", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const created = (await (
+			await app.request("/api/v1/assemblies", {
+				method: "POST",
+				headers: lead.headers,
+				body: JSON.stringify({ name: "Qahal Palermo", kind: "online" }),
+			})
+		).json()) as { id: string };
+
+		const inviteeId = await createUser({
+			displayName: "Miriam",
+			profile: {
+				experience: "experienced",
+				city: "Buenos Aires",
+				gender: "female",
+				visibility_reviewed: true,
+				answers: { "1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true },
+			},
+		});
+		await identify(inviteeId, "miriam_handle");
+
+		const added = await app.request(`/api/v1/assemblies/${created.id}/members`, {
+			method: "POST",
+			headers: lead.headers,
+			body: JSON.stringify({ username: "@miriam_handle" }),
+		});
+		expect(added.status).toBe(201);
+		expect(await added.json()).toMatchObject({ state: "member" });
+
+		const missing = await app.request(`/api/v1/assemblies/${created.id}/members`, {
+			method: "POST",
+			headers: lead.headers,
+			body: JSON.stringify({ username: "@nobody_here" }),
+		});
+		expect(missing.status).toBe(404);
+
+		const secondLead = await leader();
+		const second = (await (
+			await app.request("/api/v1/assemblies", {
+				method: "POST",
+				headers: secondLead.headers,
+				body: JSON.stringify({ name: "Qahal Recoleta", kind: "online" }),
+			})
+		).json()) as { id: string };
+		const conflict = await app.request(`/api/v1/assemblies/${second.id}/members`, {
+			method: "POST",
+			headers: secondLead.headers,
+			body: JSON.stringify({ username: "@miriam_handle" }),
+		});
+		expect(conflict.status).toBe(409);
+		expect(await conflict.json()).toEqual({ error: { code: "already_member_elsewhere" } });
+	});
 });

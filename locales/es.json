@@ -134,6 +134,90 @@
         "requests": "Solicitudes ({count})"
       }
     },
+    "v2": {
+      "close": "Cerrar",
+      "subtitle": "Encuentra una congregación local o en línea.",
+      "searchPlaceholder": "Buscar por nombre o ciudad",
+      "localAssembly": "Asamblea local",
+      "onlineAssembly": "Asamblea en línea",
+      "setAreaTitle": "Define tu zona",
+      "setAreaSubtitle": "La búsqueda local usa una ciudad y un radio. Tu ubicación exacta nunca se muestra.",
+      "searchRadius": "Radio de búsqueda",
+      "saveArea": "Guardar zona",
+      "changeArea": "Cambiar zona",
+      "tryWiderArea": "Prueba un radio mayor",
+      "noneInRadius": "No hay asambleas dentro del radio seleccionado.",
+      "peopleNearby": "Personas cercanas",
+      "noOnlineTitle": "Todavía no hay asambleas en línea",
+      "noOnlineSubtitle": "Crea una o inténtalo más tarde.",
+      "facts": {
+        "leader": "Líder",
+        "verified": "verificado",
+        "established": "Fundada",
+        "place": "Lugar",
+        "members": "Miembros",
+        "peopleCount": "{count} personas",
+        "acceptedMembers": "Miembros aceptados",
+        "assembly": "Asamblea",
+        "status": "Estado",
+        "underReview": "En revisión",
+        "membersOnly": "Solo miembros",
+        "sex": "Sexo",
+        "age": "Edad",
+        "location": "Ubicación",
+        "contact": "Contacto"
+      },
+      "detail": {
+        "privateMeetingNote": "El enlace de la reunión es privado. Los miembros aceptados ven los detalles semanales.",
+        "meetingRevealedNote": "El enlace de la reunión se muestra cuando se acepta la solicitud.",
+        "memberLinkNote": "Solo los miembros aceptados ven este enlace.",
+        "privateReviewNote": "Los líderes revisan las solicitudes en privado. Solo una congregación a la vez.",
+        "oneAssemblyNote": "Puedes pertenecer a una asamblea a la vez.",
+        "pendingSubtitle": "Te avisaremos cuando los líderes respondan.",
+        "copyMeetingLink": "Copiar enlace de la reunión",
+        "copiedMeetingLink": "Enlace copiado",
+        "viewPrivacyPolicy": "Ver política de privacidad"
+      },
+      "withdraw": {
+        "action": "Retirar solicitud",
+        "title": "¿Retirar solicitud?",
+        "body": "Los líderes de {name} dejarán de ver tu solicitud. Podrás pedir unirte de nuevo más tarde.",
+        "confirm": "Retirar",
+        "cancel": "Cancelar"
+      },
+      "manage": {
+        "heading": "Administrar",
+        "identity": "Identidad",
+        "membership": "Membresía",
+        "gathering": "Reunión",
+        "visibility": "Visibilidad",
+        "saveChanges": "Guardar cambios",
+        "managePeople": "Administrar personas",
+        "assemblyTab": "Asamblea",
+        "qahalTab": "Qahal",
+        "peopleTab": "Personas",
+        "requestsTab": "Solicitudes",
+        "requestsCountTab": "Solicitudes · {count}",
+        "establishedYear": "Fundada",
+        "requestedToJoin": "Solicitó unirse a {name}.",
+        "noRequests": "No hay solicitudes pendientes.",
+        "addPerson": "Añadir persona",
+        "username": "Nombre de usuario",
+        "addPersonHint": "Se unirá a {name} como miembro.",
+        "personAdded": "Persona añadida a la asamblea."
+      },
+      "create": {
+        "action": "Crear asamblea",
+        "privateLinksNote": "Los enlaces de reunión permanecen privados."
+      },
+      "starting": {
+        "eyebrow": "Camino · Principiante",
+        "title": "Sigue aprendiendo antes de unirte"
+      },
+      "profile": {
+        "title": "Perfil y preferencias"
+      }
+    },
     "endorsements": {
       "title": "Verificación de líder",
       "intro": "Dos líderes verificados deben avalarte de forma independiente. Si uno lo rechaza, tendrás que contactar con soporte.",
