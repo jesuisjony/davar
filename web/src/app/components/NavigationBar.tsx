@@ -87,6 +87,22 @@ interface NavigationBarProps {
 	onTranslationOnlyChange: (show: boolean) => void;
 }
 
+const PRIMARY_NAV_LABELS = {
+	assemblies: "tabs.assemblies",
+	commentary: "tabs.commentary",
+	verse: "tabs.scripture",
+	widgets: "calendar.nav",
+	settings: "settings.title",
+} as const;
+
+const PRIMARY_NAV_IDS = [
+	"assemblies",
+	"commentary",
+	"verse",
+	"widgets",
+	"settings",
+] as const satisfies readonly (keyof typeof PRIMARY_NAV_LABELS)[];
+
 export function NavigationBar({
 	activeDestination,
 	onDestinationClick,
@@ -619,9 +635,9 @@ export function NavigationBar({
 	};
 
 	const centeredNavDestinations = centerPrimaryDestination(
-		(["assemblies", "commentary", "verse", "widgets", "settings"] as const)
-			.filter((id) => destinationOpen(capabilities, id))
-			.map((id) => ({ id })),
+		PRIMARY_NAV_IDS.filter((id) => destinationOpen(capabilities, id)).map(
+			(id) => ({ id }),
+		),
 	);
 
 	return (
@@ -680,16 +696,7 @@ export function NavigationBar({
 									}
 									className={`flex-1 px-1 py-2 rounded-full text-[10px] sm:flex-none sm:px-[14px] sm:text-[13px] text-[var(--text-primary)] ${(destination.id === "settings" ? settingsOpen : activeDestination === destination.id) ? "bg-[var(--accent-glow)]" : ""}`}
 								>
-									{destination.id === "verse"
-										? t("tabs.scripture")
-										: destination.id === "widgets"
-											? t("calendar.nav")
-											: destination.id === "settings"
-												? t("settings.title")
-												: destination.id === "assemblies"
-													? t("tabs.assemblies")
-													: destination.id[0].toUpperCase() +
-														destination.id.slice(1)}
+									{t(PRIMARY_NAV_LABELS[destination.id])}
 								</button>
 						))}
 					</div>

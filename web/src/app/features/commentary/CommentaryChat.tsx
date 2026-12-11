@@ -348,7 +348,7 @@ function Markdown({
 						title={commentaryCitationLabel(citation)}
 						aria-haspopup="dialog"
 						onClick={() => onCite(citation)}
-						className={`${citationChip} hover:bg-[var(--accent-light)] ${focusRing}`}
+						className={`${citationChip} hover:bg-[var(--accent-light)] dark:hover:bg-[var(--accent-glow-dark)] ${focusRing}`}
 					>
 						{number}
 					</button>
@@ -748,7 +748,9 @@ export function ChatPanel({
 		dispatch({ type: "opening", conversationId: id });
 		void run(() => openConversation(productApi, dispatch, id));
 	};
-	const startNew = () => {
+	const startNew = (keep = true) => {
+		if (keep && conversation)
+			setHistory((saved) => historyWith(saved ?? [], conversation));
 		setDrawer(false);
 		setEditing(false);
 		dispatch({ type: "cleared" });
@@ -779,7 +781,7 @@ export function ChatPanel({
 							await productApi.request(`/conversations/${conversation.id}`, {
 								method: "DELETE",
 							});
-							startNew();
+							startNew(false);
 							setPrompt("");
 							setHistory(
 								(saved) =>
@@ -796,7 +798,7 @@ export function ChatPanel({
 			busy={busy}
 			t={t}
 			onOpen={open}
-			onNew={startNew}
+			onNew={() => startNew()}
 		/>
 	);
 	return (
@@ -820,7 +822,7 @@ export function ChatPanel({
 						disabled={busy}
 						onClick={() => {
 							setDrawer(true);
-							void run(loadHistory);
+							if (accountId) void run(loadHistory);
 						}}
 					/>
 					{contextLabel ? (
@@ -839,7 +841,7 @@ export function ChatPanel({
 						label={t("commentaryChat.newConversation")}
 						icon={Plus}
 						disabled={busy}
-						onClick={startNew}
+						onClick={() => startNew()}
 						className="lg:hidden"
 					/>
 					<Menu

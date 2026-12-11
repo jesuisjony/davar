@@ -472,17 +472,21 @@ export const VerseCard = ({
 }: VerseCardProps) => {
   const besorahTextVersion = useAppStore(s => s.besorahTextVersion);
   const askCommentary = (word?: DisplayVerse["words"][number]) => {
-    Alert.alert("Commentary", "Ask about this " + (word ? "word" : "verse") + "?", [
-      {text: "Cancel", style: "cancel"},
-      {text: "Ask in Commentary", onPress: () => {
-        useCommentaryContext.getState().setContext(scriptureContext({
-          bookId: verse.bookId, chapter: verse.sourceChapter, verse: verse.sourceVerse,
-          edition: verse.edition || (isBesorah ? besorahTextVersion : "oe"),
-          ...(word ? {word: {index: verse.words.indexOf(word), text: word.text}} : {}),
-        }));
-        router.push("/commentary" as never);
-      }},
-    ]);
+    Alert.alert(
+      t("tabs.commentary"),
+      t(word ? "commentaryChat.askWordPrompt" : "commentaryChat.askVersePrompt"),
+      [
+        {text: t("commentaryChat.cancelEdit"), style: "cancel"},
+        {text: t("commentaryChat.askAction"), onPress: () => {
+          useCommentaryContext.getState().setContext(scriptureContext({
+            bookId: verse.bookId, chapter: verse.sourceChapter, verse: verse.sourceVerse,
+            edition: verse.edition || (isBesorah ? besorahTextVersion : "oe"),
+            ...(word ? {word: {index: verse.words.indexOf(word), text: word.text}} : {}),
+          }));
+          router.push("/commentary" as never);
+        }},
+      ],
+    );
   };
   const themeMode = useAppStore((state: AppState) => state.themeMode);
   const hebrewFontScale = useAppStore(

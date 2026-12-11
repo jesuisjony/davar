@@ -143,25 +143,32 @@ function CommentaryScreen() {
 	const connectedProvider = connections.find((c) =>
 		capabilities.ai.providers.includes(c.provider),
 	);
-	const owner = useRef(accountId);
+	const { dispatch } = chat;
+	const [owner, setOwner] = useState(accountId);
+	if (owner !== accountId) {
+		setOwner(accountId);
+		if (owner) {
+			dispatch({ type: "cleared" });
+			setPrompt("");
+			setEditing(false);
+		}
+		setHistory([]);
+		setConnections([]);
+	}
 	const scroll = useRef<ScrollView>(null);
 	const request = useRef<AbortController | null>(null);
 	const pending = pendingQuestion(reply);
 	const draft = draftText(reply);
 	const inProgress = replyInProgress(reply);
 	const settled = reply.kind === "idle";
-	const { dispatch } = chat;
 	useEffect(() => {
 		if (article) scroll.current?.scrollTo({ y: 0, animated: false });
 	}, [article]);
+	const loadHistory = useCallback(async () => {
+		const response = await productApi.request<unknown>("/conversations");
+		setHistory(conversationSummaries(response));
+	}, []);
 	useEffect(() => {
-		if (owner.current && owner.current !== accountId) {
-			dispatch({ type: "cleared" });
-			setPrompt("");
-		}
-		owner.current = accountId;
-		setHistory([]);
-		setConnections([]);
 		if (!accountId) return;
 		let active = true;
 		productApi
@@ -180,7 +187,7 @@ function CommentaryScreen() {
 		return () => {
 			active = false;
 		};
-	}, [accountId, canConnect, dispatch]);
+	}, [accountId, canConnect]);
 	useEffect(() => () => request.current?.abort(), []);
 	const loadArticles = useCallback(
 		(offset = 0) => loadArticlePage(productApi, offset, setShelf),
@@ -198,7 +205,7 @@ function CommentaryScreen() {
 		try {
 			await action();
 		} catch (e) {
-			setError(e instanceof Error ? e.message : "Unavailable");
+			setError(e instanceof Error ? e.message : t("commentaryChat.unavailable"));
 		} finally {
 			setBusy(false);
 		}
@@ -208,7 +215,9 @@ function CommentaryScreen() {
 		setMode("articles");
 		setArticle(null);
 	}
-	function startNew() {
+	function startNew(keep = true) {
+		if (keep && conversation)
+			setHistory((saved) => historyWith(saved, conversation));
 		setSheet(null);
 		setEditing(false);
 		dispatch({ type: "cleared" });
@@ -308,8 +317,10 @@ function CommentaryScreen() {
 								await productApi.request(`/conversations/${conversation.id}`, {
 									method: "DELETE",
 								});
-								startNew();
-								setHistory(history.filter((h) => h.id !== conversation.id));
+								startNew(false);
+								setHistory((saved) =>
+									saved.filter((h) => h.id !== conversation.id),
+								);
 							});
 						},
 					},
@@ -357,7 +368,10 @@ function CommentaryScreen() {
 							label={t("commentaryChat.history")}
 							icon={History}
 							disabled={!accountId}
-							onPress={() => setSheet("history")}
+							onPress={() => {
+								setSheet("history");
+								if (accountId) void run(loadHistory);
+							}}
 						/>
 					)}
 					<View style={{ flex: 1, flexDirection: row, alignItems: "center" }}>
@@ -393,7 +407,7 @@ function CommentaryScreen() {
 								label={t("commentaryChat.newConversation")}
 								icon={Plus}
 								disabled={busy}
-								onPress={startNew}
+								onPress={() => startNew()}
 							/>
 							<IconButton
 								label={t("commentaryChat.more")}
@@ -686,7 +700,7 @@ function CommentaryScreen() {
 			</KeyboardAvoidingView>
 			<Sheet open={sheet === "history"} title={t("commentaryChat.history")} onClose={() => setSheet(null)}>
 				<View style={{ flexDirection: row, marginHorizontal: -12 }}>
-					<Pill label={t("commentaryChat.newConversation")} icon={Plus} onPress={startNew} />
+					<Pill label={t("commentaryChat.newConversation")} icon={Plus} onPress={() => startNew()} />
 				</View>
 				{items.length ? (
 					items.map((item) => (

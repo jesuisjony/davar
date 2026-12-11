@@ -1,6 +1,7 @@
 import { type ReactNode, useEffect, useState } from "react";
 import {
 	Animated,
+	Linking,
 	Modal,
 	Pressable,
 	ScrollView,
@@ -194,7 +195,7 @@ export function Sheet({
 
 export function Question({ text, onEdit }: { text: string; onEdit?: () => void }) {
 	const { t } = useTranslation();
-	const { colors, rtl } = useChatColors();
+	const { colors, rtl, start } = useChatColors();
 	return (
 		<View style={{ alignItems: rtl ? "flex-start" : "flex-end", gap: 2 }}>
 			<View
@@ -215,6 +216,7 @@ export function Question({ text, onEdit }: { text: string; onEdit?: () => void }
 						fontSize: 15,
 						lineHeight: 22,
 						color: colors.textPrimary,
+						textAlign: start,
 						writingDirection: rtl ? "rtl" : "ltr",
 					}}
 				>
@@ -316,7 +318,26 @@ export function AnswerText({
 								{` ${number} `}
 							</Text>
 						);
-					if (!citation) return <Text key={node.key} style={styles.link}>{children}</Text>;
+					if (!citation) {
+						const href =
+							typeof node.attributes.href === "string"
+								? node.attributes.href
+								: "";
+						return (
+							<Text
+								key={node.key}
+								accessibilityRole={/^https?:\/\//i.test(href) ? "link" : undefined}
+								onPress={
+									/^https?:\/\//i.test(href)
+										? () => void Linking.openURL(href).catch(() => undefined)
+										: undefined
+								}
+								style={styles.link}
+							>
+								{children}
+							</Text>
+						);
+					}
 					return (
 						<Text
 							key={node.key}
@@ -521,13 +542,14 @@ export function Notice({
 	alert?: boolean;
 	actions: ReactNode;
 }) {
-	const { colors, row, start, accent, glow } = useChatColors();
+	const { colors, rtl, row, start, accent, glow } = useChatColors();
 	return (
 		<View accessibilityRole={alert ? "alert" : undefined} style={{ gap: 8 }}>
 			{title ? (
 				<>
 					<View
 						style={{
+							alignSelf: rtl ? "flex-end" : "flex-start",
 							width: 40,
 							height: 40,
 							borderRadius: 20,
@@ -645,7 +667,7 @@ export function Composer({
 	disabled: boolean;
 }) {
 	const { t } = useTranslation();
-	const { colors, row, start, raised } = useChatColors();
+	const { colors, rtl, row, start, raised } = useChatColors();
 	const inProgress = replyInProgress(reply);
 	const canSend = !disabled && !!value.trim() && !inProgress;
 	return (
@@ -664,8 +686,9 @@ export function Composer({
 					flexDirection: row,
 					alignItems: "flex-end",
 					gap: 8,
-					padding: 6,
-					paddingStart: 18,
+					paddingVertical: 6,
+					paddingLeft: rtl ? 6 : 18,
+					paddingRight: rtl ? 18 : 6,
 					borderRadius: 26,
 					backgroundColor: colors.background,
 					...raised,

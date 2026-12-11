@@ -83,3 +83,25 @@ test("assemblies tab uses the translated label", async () => {
 	expect(hebrew).not.toContain("Assemblies");
 	expect(spanish).toContain(">Asambleas</button>");
 });
+
+test("commentary tab uses the translated label", async () => {
+	const request = spyOn(productApi, "request").mockImplementation(
+		async () =>
+			({
+				...CLOSED_CAPABILITIES,
+				flags: { ...CLOSED_CAPABILITIES.flags, commentary: true },
+			}) as never,
+	);
+	await capabilitiesStore.refresh();
+	const hebrew = renderToStaticMarkup(
+		<NavigationBar {...props} language="he" />,
+	);
+	const spanish = renderToStaticMarkup(
+		<NavigationBar {...props} language="es" />,
+	);
+	request.mockRestore();
+	await capabilitiesStore.refresh();
+	expect(hebrew).toContain(">פרשנות</button>");
+	expect(hebrew).not.toContain("Commentary");
+	expect(spanish).toContain(">Comentario</button>");
+});
