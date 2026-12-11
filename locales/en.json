@@ -756,6 +756,10 @@
     "close": "Close",
     "more": "More options",
     "signInTitle": "Sign in to keep asking",
+    "unavailable": "Unavailable",
+    "askVersePrompt": "Ask about this verse?",
+    "askWordPrompt": "Ask about this word?",
+    "askAction": "Ask in Commentary",
     "followUpsLabel": "Suggested follow-ups",
     "followUps": {
       "source": "What else does “{title}” teach?",

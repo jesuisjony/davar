@@ -756,6 +756,10 @@
     "close": "Cerrar",
     "more": "Más opciones",
     "signInTitle": "Inicia sesión para seguir preguntando",
+    "unavailable": "No disponible",
+    "askVersePrompt": "¿Preguntar sobre este versículo?",
+    "askWordPrompt": "¿Preguntar sobre esta palabra?",
+    "askAction": "Preguntar en Comentario",
     "followUpsLabel": "Preguntas de seguimiento sugeridas",
     "followUps": {
       "source": "¿Qué más enseña «{title}»?",

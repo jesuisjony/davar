@@ -688,8 +688,10 @@ export function NavigationBar({
 												? t("settings.title")
 												: destination.id === "assemblies"
 													? t("tabs.assemblies")
-													: destination.id[0].toUpperCase() +
-														destination.id.slice(1)}
+													: destination.id === "commentary"
+														? t("tabs.commentary")
+														: destination.id[0].toUpperCase() +
+															destination.id.slice(1)}
 								</button>
 						))}
 					</div>

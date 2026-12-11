@@ -847,3 +847,58 @@ test("the chat carries none of the old page chrome and names the passage in the 
 	fireEvent.keyDown(menu, { key: "Escape" });
 	expect(ui.queryByRole("menu")).toBeNull();
 });
+
+test("starting a new chat keeps the previous conversation in history", async () => {
+	const ui = await answeredChat();
+	await waitFor(() =>
+		expect(ui.getByRole("button", { name: "Copy answer" })).toBeTruthy(),
+	);
+	fireEvent.click(ui.getAllByRole("button", { name: "New conversation" })[0]);
+	expect(
+		within(ui.getByRole("navigation", { name: "Conversation history" })).getByRole(
+			"button",
+			{ name: "What is Abba?" },
+		),
+	).toBeTruthy();
+});
+
+test("signed-out history drawer opens without requesting private conversations", async () => {
+	await serveRoutes({ "/capabilities": enabled });
+	const ui = render(<ChatHost account={null} />);
+	fireEvent.click(ui.getByRole("button", { name: "History" }));
+	expect(ui.getByRole("dialog", { name: "History" })).toBeTruthy();
+	expect(
+		request.mock.calls.filter(([path]) => path === "/conversations"),
+	).toHaveLength(0);
+});
+
+test("provider sheet requires api key and model id before enabling submit", async () => {
+	const available = {
+		...enabled,
+		flags: { ...enabled.flags, ai_provider_connections: true },
+		ai: { available: false, shared_openrouter: false, providers: ["openai"] },
+	};
+	await serveRoutes({
+		"/capabilities": available,
+		"/articles": { articles: [] },
+		"/provider_connections": { connections: [] },
+	});
+	const ui = render(<CommentaryScreen {...props} />);
+	fireEvent.click(
+		await waitFor(() => ui.getByRole("button", { name: "Connect your AI" })),
+	);
+	const sheet = ui.getByRole("dialog", { name: "Connect your AI" });
+	const submit = within(sheet).getByRole("button", {
+		name: "Connect an AI provider",
+	}) as HTMLButtonElement;
+	expect(submit.disabled).toBe(true);
+	fireEvent.change(within(sheet).getByLabelText("API key"), {
+		target: { value: "sk-test" },
+	});
+	expect(submit.disabled).toBe(true);
+	fireEvent.change(within(sheet).getByLabelText("Model ID"), {
+		target: { value: "gpt-4o-mini" },
+	});
+	expect(submit.disabled).toBe(false);
+});
+

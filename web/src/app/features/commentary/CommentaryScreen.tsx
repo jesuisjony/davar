@@ -74,17 +74,22 @@ export function Commentary({
 	context,
 }: CommentaryProps) {
 	const { capabilities, ready } = useSettledCapabilities();
+	const { t } = useTranslation(language);
+	const unavailable = t("commentaryChat.unavailable");
 	const [activity, setActivity] = useState({ busy: false, error: "" });
-	const run = useCallback<Run>(async (action) => {
-		setActivity({ busy: true, error: "" });
-		let error = "";
-		try {
-			await action();
-		} catch (failure) {
-			error = failure instanceof Error ? failure.message : "Unavailable";
-		}
-		setActivity({ busy: false, error });
-	}, []);
+	const run = useCallback<Run>(
+		async (action) => {
+			setActivity({ busy: true, error: "" });
+			let error = "";
+			try {
+				await action();
+			} catch (failure) {
+				error = failure instanceof Error ? failure.message : unavailable;
+			}
+			setActivity({ busy: false, error });
+		},
+		[unavailable],
+	);
 	const report = useCallback(
 		(error: string) => setActivity((now) => ({ ...now, error })),
 		[],
@@ -229,7 +234,9 @@ function ProviderSheet({
 			</label>
 			{field(t("featureAvailability.apiKey"), credential, setCredential, true)}
 			{field(t("featureAvailability.modelId"), model, setModel)}
-			{button(
+			{productControls(
+				busy || !chosen || !credential.trim() || !model.trim(),
+			).button(
 				t("featureAvailability.connectProvider"),
 				() =>
 					void run(async () => {
