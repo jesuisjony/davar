@@ -138,11 +138,18 @@ describe("assemblies access", () => {
 		expect(badArea.status).toBe(422);
 		expect(await badArea.json()).toEqual({ error: { code: "invalid_area" } });
 
-		const badRadius = await app.request(
+		for (const radius of ["0", "101", "7.5"]) {
+			const badRadius = await app.request(
+				`/api/v1/assemblies?kind=in_person&latitude=0&longitude=0&radius_km=${radius}`,
+				{ headers },
+			);
+			expect(badRadius.status).toBe(422);
+		}
+		const freeRadius = await app.request(
 			"/api/v1/assemblies?kind=in_person&latitude=0&longitude=0&radius_km=7",
 			{ headers },
 		);
-		expect(badRadius.status).toBe(422);
+		expect(freeRadius.status).toBe(200);
 	});
 });
 
@@ -529,6 +536,41 @@ describe("assembly lifecycle", () => {
 		expect(body.city).toBe(null);
 	});
 
+	test("leaders set the founding year and every viewer sees the leader and member count", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Founded", kind: "online" });
+		const fresh = await call(app, `/assemblies/${assembly}`, lead);
+		expect(fresh.body).toMatchObject({ established_year: null, member_count: 1 });
+		expect(typeof fresh.body.leader_name).toBe("string");
+
+		const year = new Date().getUTCFullYear();
+		for (const established_year of [1799, year + 1, 2019.5, "2019"]) {
+			const rejected = await call(app, `/assemblies/${assembly}`, lead, "PATCH", { established_year });
+			expect(rejected.status).toBe(422);
+		}
+		const founded = await call(app, `/assemblies/${assembly}`, lead, "PATCH", { established_year: 2019 });
+		expect(founded.status).toBe(200);
+		expect(founded.body.established_year).toBe(2019);
+
+		const renamed = await call(app, `/assemblies/${assembly}`, lead, "PATCH", { name: "Still founded" });
+		expect(renamed.body).toMatchObject({ name: "Still founded", established_year: 2019 });
+
+		const visitor = await reader();
+		const seen = await call(app, `/assemblies/${assembly}`, visitor);
+		expect(seen.body).toMatchObject({
+			established_year: 2019,
+			leader_name: fresh.body.leader_name,
+			member_count: 1,
+		});
+
+		const rival = await call(app, `/assemblies/${assembly}`, await leader(), "PATCH", { established_year: 2000 });
+		expect(rival.status).toBe(404);
+
+		const cleared = await call(app, `/assemblies/${assembly}`, lead, "PATCH", { established_year: null });
+		expect(cleared.body.established_year).toBe(null);
+	});
+
 	test("leaders directory filters by name", async () => {
 		const { app } = makeTestContext();
 		const lead = await leader();
@@ -688,7 +730,7 @@ describe("assembly discovery scenarios", () => {
 			"latitude=91&longitude=0",
 			"latitude=0&longitude=181",
 			"latitude=NaN&longitude=0",
-			"latitude=0&longitude=0&radius_km=1",
+			"latitude=0&longitude=0&radius_km=0",
 			"latitude=&longitude=",
 		]) {
 			const rejected = await call(app, `/assemblies?kind=in_person&${area}`, visitor);
@@ -1020,5 +1062,60 @@ describe("endorsement scenarios", () => {
 		const listed = await call(app, "/endorsements", endorser);
 		expect(listed.body.endorsements.map((item: { state: string }) => item.state)).toEqual(["requested"]);
 		expect((await call(app, "/account", candidate)).body.leader_verified).toBe(false);
+	});
+
+	test("leaders can add a person by @username and respect single-assembly membership", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const created = (await (
+			await app.request("/api/v1/assemblies", {
+				method: "POST",
+				headers: lead.headers,
+				body: JSON.stringify({ name: "Qahal Palermo", kind: "online" }),
+			})
+		).json()) as { id: string };
+
+		const inviteeId = await createUser({
+			displayName: "Miriam",
+			profile: {
+				experience: "experienced",
+				city: "Buenos Aires",
+				gender: "female",
+				visibility_reviewed: true,
+				answers: { "1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true },
+			},
+		});
+		await identify(inviteeId, "miriam_handle");
+
+		const added = await app.request(`/api/v1/assemblies/${created.id}/members`, {
+			method: "POST",
+			headers: lead.headers,
+			body: JSON.stringify({ username: "@miriam_handle" }),
+		});
+		expect(added.status).toBe(201);
+		expect(await added.json()).toMatchObject({ state: "member" });
+
+		const missing = await app.request(`/api/v1/assemblies/${created.id}/members`, {
+			method: "POST",
+			headers: lead.headers,
+			body: JSON.stringify({ username: "@nobody_here" }),
+		});
+		expect(missing.status).toBe(404);
+
+		const secondLead = await leader();
+		const second = (await (
+			await app.request("/api/v1/assemblies", {
+				method: "POST",
+				headers: secondLead.headers,
+				body: JSON.stringify({ name: "Qahal Recoleta", kind: "online" }),
+			})
+		).json()) as { id: string };
+		const conflict = await app.request(`/api/v1/assemblies/${second.id}/members`, {
+			method: "POST",
+			headers: secondLead.headers,
+			body: JSON.stringify({ username: "@miriam_handle" }),
+		});
+		expect(conflict.status).toBe(409);
+		expect(await conflict.json()).toEqual({ error: { code: "already_member_elsewhere" } });
 	});
 });

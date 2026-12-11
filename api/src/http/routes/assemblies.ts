@@ -11,7 +11,7 @@ import {
 	type Profile,
 } from "../../services/profiles.js";
 import { canCreateAssembly } from "../../services/policy.js";
-import { decideMembership, requestMembership } from "../../services/memberships.js";
+import { addMemberByUsername, decideMembership, requestMembership } from "../../services/memberships.js";
 import { checkRateLimit } from "../../services/rateLimit.js";
 import { inviteGateEnabled, requireAssemblyAccess } from "../auth.js";
 import { parseBody, uuidParam, ValidationError } from "../validation.js";
@@ -26,15 +26,21 @@ const createSchema = z.object({
 	latitude: z.number().optional().nullable(),
 	longitude: z.number().optional().nullable(),
 	meeting_url: z.string().optional().nullable(),
+	established_year: z.number().int().optional().nullable(),
 });
 
 const updateSchema = z.object({
 	name: z.string().min(1).max(120).optional(),
 	meeting_url: z.string().nullable().optional(),
+	established_year: z.number().int().nullable().optional(),
 });
 
 const decideSchema = z.object({
 	decision: z.string(),
+});
+
+const addMemberSchema = z.object({
+	username: z.string().trim().min(1).max(120),
 });
 
 function roundCoordinate(value: number): number {
@@ -57,6 +63,13 @@ function assertMeetingUrl(value: unknown): void {
 	}
 	if (!parsed || parsed.protocol !== "https:" || !parsed.host) {
 		throw new ValidationError(invalid);
+	}
+}
+
+function assertEstablishedYear(value: number | null | undefined): void {
+	if (value === undefined || value === null) return;
+	if (value < 1800 || value > new Date().getUTCFullYear()) {
+		throw new ValidationError({ established_year: ["must be a past or current year"] });
 	}
 }
 
@@ -83,6 +96,7 @@ export interface AssemblyRow {
 	latitude: string | null;
 	longitude: string | null;
 	meetingUrl: string | null;
+	establishedYear: number | null;
 }
 
 export async function assemblyShape(
@@ -97,6 +111,11 @@ export async function assemblyShape(
 		.from(memberships)
 		.where(eq(memberships.assemblyId, assembly.id));
 	const membership = memberRows.find((item) => item.userId === userId);
+	const leader = await db
+		.select({ displayName: users.displayName })
+		.from(users)
+		.where(eq(users.id, assembly.leaderId))
+		.limit(1);
 	const managed = assembly.leaderId === userId;
 	const memberState =
 		membership && (membership.state === "member" || membership.state === "requested")
@@ -114,6 +133,9 @@ export async function assemblyShape(
 			managed || membership?.state === "member"
 				? await dec(assembly.meetingUrl, decryptionKeys(config))
 				: null,
+		established_year: assembly.establishedYear,
+		leader_name: leader[0] ? await dec(leader[0].displayName, decryptionKeys(config)) : null,
+		member_count: memberRows.filter((item) => item.state === "member").length,
 	};
 }
 
@@ -202,7 +224,9 @@ assemblyRoutes.get("/assemblies", async (c) => {
 		lat > 90 ||
 		lon < -180 ||
 		lon > 180 ||
-		![10, 25, 50, 100].includes(radius)
+		!Number.isInteger(radius) ||
+		radius < 1 ||
+		radius > 100
 	) {
 		throw new DomainError("invalid_area");
 	}
@@ -294,6 +318,7 @@ assemblyRoutes.post("/assemblies", async (c) => {
 		throw new DomainError("leader_verification_required", 403);
 	}
 	assertMeetingUrl(body.meeting_url);
+	assertEstablishedYear(body.established_year);
 	const attributes: {
 		name: string;
 		kind: string;
@@ -301,6 +326,7 @@ assemblyRoutes.post("/assemblies", async (c) => {
 		latitude: string | null;
 		longitude: string | null;
 		meetingUrl: string | null;
+		establishedYear: number | null;
 	} = {
 		name: body.name,
 		kind: body.kind,
@@ -310,6 +336,7 @@ assemblyRoutes.post("/assemblies", async (c) => {
 		meetingUrl: body.meeting_url
 			? await enc(body.meeting_url, config.encryptionPrimaryKey)
 			: null,
+		establishedYear: body.established_year ?? null,
 	};
 	if (attributes.kind === "in_person") {
 		if (typeof user.profile.latitude !== "number" || typeof user.profile.longitude !== "number") {
@@ -368,8 +395,12 @@ const updateAssembly = async (c: Context<{ Variables: AppVariables }>) => {
 	}
 	const assembly = await managedAssembly(db, uuidParam(c, "id"), user.id);
 	const body = parseBody(updateSchema, await c.req.json().catch(() => ({})));
-	const update: { name?: string; meetingUrl?: string | null } = {};
+	const update: { name?: string; meetingUrl?: string | null; establishedYear?: number | null } = {};
 	if (body.name !== undefined) update.name = body.name;
+	if (body.established_year !== undefined) {
+		assertEstablishedYear(body.established_year);
+		update.establishedYear = body.established_year;
+	}
 	if (body.meeting_url !== undefined) {
 		assertMeetingUrl(body.meeting_url);
 		update.meetingUrl = body.meeting_url
@@ -472,6 +503,53 @@ assemblyRoutes.get("/assemblies/:id/members", async (c) => {
 		});
 	}
 	return c.json({ memberships: result });
+});
+
+assemblyRoutes.post("/assemblies/:id/members", async (c) => {
+	const { db, config } = c.get("deps");
+	const user = await requireAssemblyAccess(db, config, c, c.get("deps").env, c.get("deps").flags);
+	if (!completedOnboarding(user.profile)) {
+		throw new DomainError("onboarding_required", 403);
+	}
+	const assembly = await managedAssembly(db, uuidParam(c, "id"), user.id);
+	const body = parseBody(addMemberSchema, await c.req.json().catch(() => ({})));
+	const normalized = body.username.replace(/^@+/, "").trim().toLowerCase();
+	if (!normalized) throw new DomainError("validation_failed");
+	const keys = decryptionKeys(config);
+	const allUsers = await db
+		.select({ id: users.id, displayName: users.displayName })
+		.from(users)
+		.limit(1000);
+	let targetUserId: string | null = null;
+	for (const candidate of allUsers) {
+		const name = (await dec(candidate.displayName, keys))?.replace(/^@+/, "").trim().toLowerCase();
+		if (name && name === normalized) {
+			targetUserId = candidate.id;
+			break;
+		}
+	}
+	if (!targetUserId) {
+		const allIdentities = await db
+			.select({ userId: identities.userId, subject: identities.subject })
+			.from(identities)
+			.limit(1000);
+		for (const identity of allIdentities) {
+			const subj = (await dec(identity.subject, keys))?.replace(/^@+/, "").trim().toLowerCase();
+			if (subj && subj === normalized) {
+				targetUserId = identity.userId;
+				break;
+			}
+		}
+	}
+	if (!targetUserId) throw new DomainError("not_found", 404);
+	return c.json(
+		await addMemberByUsername(db, {
+			actorId: user.id,
+			assemblyId: assembly.id,
+			targetUserId,
+		}),
+		201,
+	);
 });
 
 assemblyRoutes.post("/assemblies/:id/memberships/:membership_id/decision", async (c) => {

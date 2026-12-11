@@ -58,6 +58,9 @@ export type Assembly = {
 	can_manage: boolean;
 	distance_km: number | null;
 	meeting_url: string | null;
+	established_year: number | null;
+	leader_name: string | null;
+	member_count: number;
 };
 export type MembershipRequest = {
 	id: string;

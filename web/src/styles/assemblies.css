@@ -66,15 +66,15 @@
 .assemblies-heading {
 	font-family: "Manrope", "Inter", sans-serif;
 	font-size: 34px;
-	font-weight: 400;
+	font-weight: 600;
 	line-height: 38px;
 	text-align: center;
 }
 
 .assemblies-copy {
 	color: var(--text-secondary);
-	font-size: 14px;
-	line-height: 20.3px;
+	font-size: 15px;
+	line-height: 1.5;
 	text-align: center;
 }
 
@@ -137,8 +137,10 @@
 }
 
 .assemblies-error {
-	font-size: 12px;
-	line-height: 17px;
+	color: var(--destructive);
+	font-size: 13px;
+	line-height: 1.45;
+	text-align: center;
 }
 
 .assemblies-continue {
@@ -207,4 +209,437 @@
 	.assemblies-spinner {
 		animation: none;
 	}
+}
+
+/* Qahal v2 (08b) layout and shared primitives */
+.qahal-desk {
+	display: grid;
+	grid-template-columns: minmax(300px, 390px) 1px minmax(0, 1fr);
+	gap: 0;
+	align-items: start;
+	padding-top: 12px;
+}
+
+.qahal-desk--manage {
+	grid-template-columns: minmax(220px, 280px) 1px minmax(0, 1fr);
+}
+
+.qahal-rail {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding-inline-end: 36px;
+}
+
+.qahal-divider {
+	width: 1px;
+	min-height: 480px;
+	height: 100%;
+	background: var(--border);
+}
+
+.qahal-main {
+	display: flex;
+	flex-direction: column;
+	gap: 28px;
+	padding-inline-start: 48px;
+	min-width: 0;
+}
+
+.qahal-columns {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
+	gap: 48px;
+	align-items: start;
+}
+
+.qahal-columns--equal {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 920px) {
+	.qahal-desk,
+	.qahal-desk--manage {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 28px;
+	}
+	.qahal-rail {
+		padding-inline-end: 0;
+	}
+	.qahal-divider {
+		display: none;
+	}
+	.qahal-main {
+		padding-inline-start: 0;
+	}
+	.qahal-columns,
+	.qahal-columns--equal {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 24px;
+	}
+}
+
+.qahal-title {
+	font-family: "Manrope", "Inter", sans-serif;
+	font-size: 34px;
+	font-weight: 600;
+	line-height: 1.15;
+	color: var(--text-primary);
+	margin: 0;
+}
+
+[dir="rtl"] .qahal-title,
+[dir="rtl"] .qahal-h2 {
+	font-family: "Arimo", "Inter", sans-serif;
+}
+
+.qahal-h2 {
+	font-family: "Manrope", "Inter", sans-serif;
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.25;
+	color: var(--text-primary);
+	margin: 0;
+}
+
+.qahal-subtitle {
+	font-size: 15px;
+	line-height: 1.5;
+	color: var(--text-secondary);
+	margin: 0;
+}
+
+.qahal-section-label {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--text-secondary);
+	margin: 0;
+}
+
+.qahal-input-wrap {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 11px 14px;
+	border-radius: 12px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	color: var(--text-secondary);
+}
+
+.qahal-input-wrap:focus-within {
+	border-color: var(--accent);
+}
+
+.qahal-input {
+	width: 100%;
+	min-width: 0;
+	background: transparent;
+	border: none;
+	outline: none;
+	font-size: 14px;
+	color: var(--text-primary);
+}
+
+.qahal-input::placeholder {
+	color: var(--text-secondary);
+}
+
+.qahal-tabs {
+	display: flex;
+	gap: 24px;
+	border-bottom: 1px solid var(--border);
+}
+
+.qahal-tab {
+	padding: 10px 0;
+	margin-bottom: -1px;
+	font-size: 15px;
+	font-weight: 400;
+	color: var(--text-secondary);
+	background: transparent;
+	border: none;
+	border-bottom: 2px solid transparent;
+	cursor: pointer;
+}
+
+.qahal-tab--active {
+	color: var(--text-primary);
+	font-weight: 600;
+	border-bottom-color: var(--accent);
+}
+
+.qahal-row {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	width: 100%;
+	padding: 16px 12px;
+	border: none;
+	border-bottom: 1px solid var(--border);
+	background: transparent;
+	text-align: start;
+	color: var(--text-primary);
+	cursor: pointer;
+	transition: background-color 140ms ease;
+}
+
+.qahal-row:hover {
+	background: color-mix(in srgb, var(--muted) 65%, transparent);
+}
+
+.qahal-row--selected {
+	background: var(--muted);
+	border-radius: 12px;
+	border-bottom-color: transparent;
+}
+
+.qahal-row-title {
+	font-size: 17px;
+	font-weight: 500;
+	line-height: 1.3;
+	color: var(--text-primary);
+	margin: 0;
+}
+
+.qahal-row-meta {
+	font-size: 13px;
+	line-height: 1.4;
+	color: var(--text-secondary);
+	margin: 2px 0 0;
+}
+
+.qahal-fact {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 14px 0;
+	border-bottom: 1px solid var(--border);
+}
+
+.qahal-fact-label {
+	font-size: 14px;
+	color: var(--text-secondary);
+}
+
+.qahal-fact-value {
+	font-size: 15px;
+	color: var(--text-primary);
+	text-align: end;
+}
+
+.qahal-fact-value--accent {
+	color: var(--accent-deep);
+}
+
+.qahal-fact-value--warning {
+	color: #9a6b2f;
+}
+
+.dark .qahal-fact-value--warning {
+	color: #d4a75a;
+}
+
+.qahal-primary {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	padding: 12px 24px;
+	border: none;
+	border-radius: 16px;
+	background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+	box-shadow: 2px 3px 10px color-mix(in srgb, var(--neomorph-shadow-dark) 45%, transparent);
+	color: #ffffff;
+	font-size: 15px;
+	font-weight: 500;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.qahal-primary:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.qahal-primary--destructive {
+	background: var(--destructive);
+}
+
+.qahal-quiet {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 0;
+	border: none;
+	background: transparent;
+	color: var(--accent-deep);
+	font-size: 15px;
+	font-weight: 500;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.qahal-quiet:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.qahal-back {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 4px 0;
+	border: none;
+	background: transparent;
+	color: var(--accent-deep);
+	font-size: 15px;
+	font-weight: 500;
+	cursor: pointer;
+	align-self: flex-start;
+}
+
+.qahal-caption {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	font-size: 13px;
+	line-height: 1.45;
+	color: var(--text-secondary);
+}
+
+.qahal-menu-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	width: 100%;
+	padding: 10px 12px;
+	border: none;
+	border-radius: 12px;
+	background: transparent;
+	color: var(--text-secondary);
+	font-size: 15px;
+	text-align: start;
+	cursor: pointer;
+}
+
+.qahal-menu-item--active {
+	background: var(--muted);
+	color: var(--text-primary);
+	font-weight: 600;
+}
+
+.qahal-slider {
+	width: 100%;
+	height: 4px;
+	appearance: none;
+	-webkit-appearance: none;
+	border-radius: 999px;
+	background: var(--muted);
+	accent-color: var(--accent);
+	cursor: pointer;
+}
+
+.qahal-slider::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 22px;
+	height: 22px;
+	border-radius: 999px;
+	background: var(--surface-elevated);
+	border: 2px solid var(--accent);
+	box-shadow: 1px 2px 6px color-mix(in srgb, var(--neomorph-shadow-dark) 45%, transparent);
+}
+
+.qahal-option {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	width: 100%;
+	padding: 16px 0;
+	border: none;
+	border-bottom: 1px solid var(--border);
+	background: transparent;
+	text-align: start;
+	color: var(--text-primary);
+	cursor: pointer;
+}
+
+.qahal-option:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+
+.qahal-radio {
+	width: 22px;
+	height: 22px;
+	flex: none;
+	border-radius: 999px;
+	border: 1.5px solid var(--glass-border);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.qahal-radio--on {
+	border-color: var(--accent);
+	background: var(--accent);
+	color: #ffffff;
+}
+
+.qahal-toggle-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 16px 0;
+	border-bottom: 1px solid var(--border);
+}
+
+.qahal-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 80;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	background: rgba(0, 0, 0, 0.32);
+}
+
+.qahal-modal {
+	width: 100%;
+	max-width: 440px;
+	padding: 24px;
+	border-radius: 24px;
+	background: var(--background);
+	border: 1px solid var(--border);
+	box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.qahal-skeleton-row {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 16px 0;
+	border-bottom: 1px solid var(--border);
+}
+
+.qahal-skeleton-dot {
+	width: 22px;
+	height: 22px;
+	border-radius: 999px;
+	background: var(--skeleton-bg);
+	flex: none;
+}
+
+.qahal-skeleton-line {
+	height: 12px;
+	border-radius: 6px;
+	background: var(--skeleton-bg);
 }

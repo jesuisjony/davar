@@ -1,4 +1,5 @@
-import { useState, type ReactNode } from "react";
+import { Check, UserRound } from "lucide-react";
+import { type ReactNode, useState } from "react";
 import type { Account } from "@davar/shared/productContracts";
 import {
 	qahalQuestionIds,
@@ -7,6 +8,7 @@ import {
 } from "@davar/shared/qahalQuestions";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import type { AssemblyButton } from "./types";
+
 export function AssemblyOnboarding({
 	step,
 	account,
@@ -14,7 +16,6 @@ export function AssemblyOnboarding({
 	run,
 	save,
 	city,
-	button,
 	language,
 }: {
 	step: NonNullable<ReturnType<typeof qahalOnboardingStep>>;
@@ -33,82 +34,182 @@ export function AssemblyOnboarding({
 	);
 	const keys = qahalQuestionIds(profile.experience);
 	const next = keys.find((key) => profile.answers?.[key] === undefined);
+
+	function optionRow(
+		label: string,
+		description: string | null,
+		selected: boolean,
+		onClick: () => void,
+		disabled = false,
+	) {
+		return (
+			<button
+				type="button"
+				aria-label={label}
+				disabled={busy || disabled}
+				onClick={onClick}
+				className="qahal-option"
+			>
+				<span className="min-w-0 flex-1">
+					<span className="block text-[16px] font-medium">{label}</span>
+					{description ? (
+						<span className="block text-[13px] text-[var(--text-secondary)] mt-1">
+							{description}
+						</span>
+					) : null}
+				</span>
+				<span
+					className={`qahal-radio ${selected ? "qahal-radio--on" : ""}`}
+					aria-hidden="true"
+				>
+					{selected ? <Check size={14} strokeWidth={2.5} /> : null}
+				</span>
+			</button>
+		);
+	}
+
 	let body: ReactNode = null;
-	if (step === "experience")
+	if (step === "experience") {
+		const hints = {
+			starting: "assemblies.onboarding.hints.starting",
+			experienced: "assemblies.onboarding.hints.confess",
+			leader: "assemblies.onboarding.hints.leader",
+		} as const;
 		body = (
-			<>
-				<h2 className="text-[34px] text-center font-semibold">
-					{t("assemblies.onboarding.pathTitle")}
-				</h2>
-				{(["starting", "experienced", "leader"] as const).map((experience) => (
-					<div key={experience}>
-						{button(t(`assemblies.onboarding.experience.${experience}`), () =>
-							save({ profile: { experience } }),
-						)}
-					</div>
-				))}
-			</>
+			<div className="max-w-lg mx-auto space-y-6 py-4">
+				<div className="space-y-2">
+					<h2 className="qahal-title">{t("assemblies.onboarding.pathTitle")}</h2>
+					<p className="qahal-subtitle">{t("assemblies.onboarding.pathIntro")}</p>
+				</div>
+				<div>
+					{(["starting", "experienced", "leader"] as const).map((experience) => (
+						<div key={experience}>
+							{optionRow(
+								t(`assemblies.onboarding.experience.${experience}`),
+								t(hints[experience]),
+								profile.experience === experience,
+								() => void run(() => save({ profile: { experience } })),
+							)}
+						</div>
+					))}
+				</div>
+			</div>
 		);
-	else if (step === "questions" && next)
+	} else if (step === "questions" && next) {
 		body = (
-			<>
-				<h2 className="text-[28px] font-semibold text-center">
-					{t(qahalQuestionKey(next))}
-				</h2>
-				<p>
-					{t("assemblies.onboarding.progress", {
-						current: keys.indexOf(next) + 1,
-						total: keys.length,
-					})}
-				</p>
-				{button(t("assemblies.onboarding.yes"), () =>
-					save({ profile: { answers: { ...profile.answers, [next]: true } } }),
-				)}
-				{button(t("assemblies.onboarding.no"), () =>
-					save({ profile: { answers: { ...profile.answers, [next]: false } } }),
-				)}
-			</>
+			<div className="max-w-lg mx-auto space-y-6 py-4">
+				<div className="space-y-2">
+					<h2 className="qahal-title">{t(qahalQuestionKey(next))}</h2>
+					<p className="qahal-subtitle">
+						{t("assemblies.onboarding.progress", {
+							current: keys.indexOf(next) + 1,
+							total: keys.length,
+						})}
+					</p>
+				</div>
+				<div>
+					{optionRow(
+						t("assemblies.onboarding.yes"),
+						t("assemblies.onboarding.hints.confess"),
+						false,
+						() =>
+							void run(() =>
+								save({
+									profile: { answers: { ...profile.answers, [next]: true } },
+								}),
+							),
+					)}
+					{optionRow(
+						t("assemblies.onboarding.no"),
+						t("assemblies.onboarding.hints.notReady"),
+						false,
+						() =>
+							void run(() =>
+								save({
+									profile: { answers: { ...profile.answers, [next]: false } },
+								}),
+							),
+					)}
+				</div>
+			</div>
 		);
-	else if (step === "name")
+	} else if (step === "name") {
 		body = (
-			<>
-				<h2 className="text-[34px] text-center font-semibold">
-					{t("assemblies.onboarding.nameTitle")}
-				</h2>
-				<label>
-					{t("assemblies.onboarding.nameTitle")}
-					<input
-						value={name}
-						onChange={(e) => setName(e.target.value)}
-						className="block p-3 rounded-xl bg-[var(--neomorph-bg)]"
-					/>
+			<div className="max-w-lg mx-auto space-y-6 py-4">
+				<h2 className="qahal-title">{t("assemblies.onboarding.nameTitle")}</h2>
+				<label className="block space-y-2">
+					<span className="text-[13px] text-[var(--text-secondary)]">
+						{t("assemblies.onboarding.nameTitle")}
+					</span>
+					<span className="qahal-input-wrap">
+						<UserRound size={16} aria-hidden="true" />
+						<input
+							aria-label={t("assemblies.onboarding.nameTitle")}
+							value={name}
+							onChange={(e) => setName(e.target.value)}
+							className="qahal-input"
+						/>
+					</span>
 				</label>
-				{button(
-					t("assemblies.gender.male"),
-					() => save({ display_name: name, profile: { gender: "male" } }),
-					!name.trim(),
-				)}
-				{button(
-					t("assemblies.gender.female"),
-					() => save({ display_name: name, profile: { gender: "female" } }),
-					!name.trim() || profile.experience === "leader",
-				)}
-			</>
+				<p className="text-[13px] text-[var(--text-secondary)]">
+					{t("assemblies.onboarding.genderNote")}
+				</p>
+				<div>
+					{optionRow(
+						t("assemblies.gender.male"),
+						null,
+						false,
+						() =>
+							void run(() =>
+								save({ display_name: name, profile: { gender: "male" } }),
+							),
+						!name.trim(),
+					)}
+					{optionRow(
+						t("assemblies.gender.female"),
+						null,
+						false,
+						() =>
+							void run(() =>
+								save({ display_name: name, profile: { gender: "female" } }),
+							),
+						!name.trim() || profile.experience === "leader",
+					)}
+				</div>
+			</div>
 		);
-	else if (step === "city")
+	} else if (step === "city") {
 		body = (
-			<>
-				<p>{t("assemblies.onboarding.cityIntro")}</p>
+			<div className="max-w-lg mx-auto space-y-6 py-4">
+				<div className="space-y-2">
+					<h2 className="qahal-title">{t("assemblies.onboarding.cityTitle")}</h2>
+					<p className="qahal-subtitle">
+						{t("assemblies.onboarding.cityIntro")}
+					</p>
+				</div>
 				{city}
-			</>
+			</div>
 		);
-	else if (step === "visibility")
+	} else if (step === "visibility") {
 		body = (
-			<>
-				<h2 className="text-[34px] text-center font-semibold">
-					{t("assemblies.onboarding.visibilityTitle")}
-				</h2>
-				<label>
+			<div className="max-w-lg mx-auto space-y-6 py-4">
+				<div className="space-y-2">
+					<h2 className="qahal-title">
+						{t("assemblies.onboarding.visibilityTitle")}
+					</h2>
+					<p className="qahal-subtitle">
+						{t("assemblies.onboarding.visibilityIntro")}
+					</p>
+				</div>
+				<label className="qahal-toggle-row cursor-pointer">
+					<span className="min-w-0 flex-1">
+						<span className="block text-[15px] font-medium">
+							{t("assemblies.onboarding.visibleNearby")}
+						</span>
+						<span className="block text-[13px] text-[var(--text-secondary)] mt-1">
+							{t("assemblies.onboarding.shareMyNameCity")}
+						</span>
+					</span>
 					<input
 						type="checkbox"
 						disabled={busy}
@@ -116,14 +217,21 @@ export function AssemblyOnboarding({
 						onChange={(e) =>
 							void run(() => save({ discoverable: e.target.checked }))
 						}
-					/>{" "}
-					{t("assemblies.onboarding.shareMyNameCity")}
+					/>
 				</label>
-				{button(t("assemblies.continue"), () =>
-					save({ profile: { visibility_reviewed: true } }),
-				)}
-			</>
+				<button
+					type="button"
+					disabled={busy}
+					onClick={() =>
+						void run(() => save({ profile: { visibility_reviewed: true } }))
+					}
+					className="qahal-primary w-full"
+				>
+					{t("assemblies.continue")}
+				</button>
+			</div>
 		);
+	}
 
 	return body;
 }

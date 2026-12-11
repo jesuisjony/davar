@@ -8,6 +8,7 @@ import {
 	jsonb,
 	numeric,
 	pgTable,
+	smallint,
 	text,
 	timestamp,
 	uniqueIndex,
@@ -112,12 +113,17 @@ export const assemblies = pgTable(
 		latitude: numeric("latitude", { precision: 5, scale: 2 }),
 		longitude: numeric("longitude", { precision: 6, scale: 2 }),
 		meetingUrl: text("meeting_url"),
+		establishedYear: smallint("established_year"),
 		sourceId: text("source_id").unique(),
 		createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 		updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
 	},
 	(table) => [
 		check("assembly_kind", sql`kind IN ('in_person', 'online')`),
+		check(
+			"assembly_established_year",
+			sql`established_year IS NULL OR established_year BETWEEN 1800 AND 2100`,
+		),
 		check("assembly_latitude", sql`latitude IS NULL OR (latitude >= -90 AND latitude <= 90)`),
 		check(
 			"assembly_longitude",

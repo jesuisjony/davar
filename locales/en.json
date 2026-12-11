@@ -134,6 +134,90 @@
         "requests": "Requests ({count})"
       }
     },
+    "v2": {
+      "close": "Close",
+      "subtitle": "Find a local or online gathering.",
+      "searchPlaceholder": "Search by name or city",
+      "localAssembly": "Local assembly",
+      "onlineAssembly": "Online assembly",
+      "setAreaTitle": "Set your area",
+      "setAreaSubtitle": "Local discovery uses a city and radius. Your precise location is never shown.",
+      "searchRadius": "Search radius",
+      "saveArea": "Save area",
+      "changeArea": "Change area",
+      "tryWiderArea": "Try a wider area",
+      "noneInRadius": "No assemblies are within your selected radius.",
+      "peopleNearby": "People nearby",
+      "noOnlineTitle": "No online assemblies yet",
+      "noOnlineSubtitle": "Create one, or try again later.",
+      "facts": {
+        "leader": "Leader",
+        "verified": "verified",
+        "established": "Established",
+        "place": "Place",
+        "members": "Members",
+        "peopleCount": "{count} people",
+        "acceptedMembers": "Accepted members",
+        "assembly": "Assembly",
+        "status": "Status",
+        "underReview": "Under review",
+        "membersOnly": "Members only",
+        "sex": "Sex",
+        "age": "Age",
+        "location": "Location",
+        "contact": "Contact"
+      },
+      "detail": {
+        "privateMeetingNote": "The meeting link is private. Accepted members see the weekly details.",
+        "meetingRevealedNote": "The meeting link becomes visible after a join request is accepted.",
+        "memberLinkNote": "Only accepted members see this link.",
+        "privateReviewNote": "Leaders review requests privately. One congregation membership at a time.",
+        "oneAssemblyNote": "You can belong to one assembly at a time.",
+        "pendingSubtitle": "We’ll let you know when the leaders respond.",
+        "copyMeetingLink": "Copy meeting link",
+        "copiedMeetingLink": "Meeting link copied",
+        "viewPrivacyPolicy": "View privacy policy"
+      },
+      "withdraw": {
+        "action": "Withdraw request",
+        "title": "Withdraw request?",
+        "body": "The leaders of {name} will no longer see your request. You can ask to join again later.",
+        "confirm": "Withdraw",
+        "cancel": "Cancel"
+      },
+      "manage": {
+        "heading": "Manage",
+        "identity": "Identity",
+        "membership": "Membership",
+        "gathering": "Gathering",
+        "visibility": "Visibility",
+        "saveChanges": "Save changes",
+        "managePeople": "Manage people",
+        "assemblyTab": "Assembly",
+        "qahalTab": "Qahal",
+        "peopleTab": "People",
+        "requestsTab": "Requests",
+        "requestsCountTab": "Requests · {count}",
+        "establishedYear": "Established",
+        "requestedToJoin": "Requested to join {name}.",
+        "noRequests": "No pending requests.",
+        "addPerson": "Add person",
+        "username": "Username",
+        "addPersonHint": "They join {name} as a member.",
+        "personAdded": "Person added to the assembly."
+      },
+      "create": {
+        "action": "Create assembly",
+        "privateLinksNote": "Meeting links stay private."
+      },
+      "starting": {
+        "eyebrow": "Path · Starting",
+        "title": "Keep learning before joining"
+      },
+      "profile": {
+        "title": "Profile & preferences"
+      }
+    },
     "endorsements": {
       "title": "Leader verification",
       "intro": "Two verified leaders must independently endorse you. A decline requires support.",

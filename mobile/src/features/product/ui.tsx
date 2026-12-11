@@ -46,12 +46,12 @@ export function Page({
 					<Text
 						accessibilityRole="header"
 						style={{
-							fontSize: title === "Assemblies" ? 34 : 28,
+							fontSize: 28,
 							fontFamily: "Manrope_600SemiBold",
 							fontWeight: "600",
 							color: colors.textPrimary,
-							textAlign:
-								title === "Assemblies" ? "center" : rtl ? "right" : "left",
+							textAlign: rtl ? "right" : "left",
+							writingDirection: rtl ? "rtl" : "ltr",
 						}}
 					>
 						{title}
