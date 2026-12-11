@@ -1,4 +1,5 @@
 import { join } from "node:path";
+import type { Assembly, MembershipRequest } from "@davar/shared/productContracts";
 
 const dataRoot = join(import.meta.dir, "..", "..", "web", "public", "data");
 const capabilities = {
@@ -12,7 +13,12 @@ const capabilities = {
 	ai: { available: true, shared_openrouter: true, providers: [] },
 };
 
-const state = {
+const state: {
+	pendingIds: string[];
+	palermo: Assembly;
+	pendingAssembly: Assembly;
+	members: MembershipRequest[];
+} = {
 	pendingIds: ["pending-1"],
 	palermo: {
 		id: "palermo",
