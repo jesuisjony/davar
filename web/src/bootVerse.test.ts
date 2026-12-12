@@ -237,3 +237,16 @@ test("index.html connects to the font hosts before the stylesheet", () => {
 	).toBeLessThan(sheet);
 	expect(head).toMatch(/family=Cardo[^"]*family=Inter[^"]*Suez\+One/);
 });
+
+test("the opening verse leaves room for the desktop scroll hint only while the reader still shows it", () => {
+	const showsHint = (
+		globalThis as typeof globalThis & {
+			__davarEarlyShowsScrollHint: (
+				stored: { desktopScrollHintCount?: number } | null,
+			) => boolean;
+		}
+	).__davarEarlyShowsScrollHint;
+	expect(showsHint(null)).toBe(true);
+	expect(showsHint({ desktopScrollHintCount: 4 })).toBe(true);
+	expect(showsHint({ desktopScrollHintCount: 5 })).toBe(false);
+});

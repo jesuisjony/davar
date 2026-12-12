@@ -28,17 +28,21 @@
         inset: 0;
         z-index: 2;
         display: flex;
+        flex-direction: column;
         align-items: center;
-        justify-content: center;
+        justify-content: safe center;
         box-sizing: border-box;
-        padding: 2rem;
+        padding: 179px 24px 16px;
+        overflow: hidden;
         pointer-events: auto;
         background: #faf6f0;
         color: #000;
       }
       #davar-early .early-verse {
         display: block;
-        width: min(100%, 56rem);
+        box-sizing: border-box;
+        width: min(100%, 896px);
+        padding: 56px 0 40px;
         direction: rtl;
         text-align: center;
         font-family: Cardo, serif;
@@ -60,11 +64,10 @@
       }
       #davar-early .early-translation-text {
         display: block;
-        margin: 0 auto;
-        max-width: 40rem;
+        padding: 0 16px;
         font-family: Inter, sans-serif;
         font-size: 17px;
-        line-height: 1.65;
+        line-height: 1.625;
         letter-spacing: 0;
         word-spacing: normal;
       }
@@ -94,11 +97,35 @@
         background-repeat: no-repeat;
         background-position: center;
       }
+      #davar-early.early-scroll-hint {
+        padding-bottom: 87.2px;
+      }
+      @media (max-width: 767px) {
+        #davar-early {
+          justify-content: flex-start;
+          padding-top: 202px;
+        }
+        #davar-early .early-word {
+          margin: 2px 4px;
+          padding: 2px 8px;
+        }
+      }
+      @media (max-width: 639px) {
+        #davar-early {
+          padding-top: 224px;
+        }
+        #davar-early .early-verse {
+          padding-top: 48px;
+        }
+      }
       #davar-early[hidden] {
         display: none;
       }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      id="davar-fonts"
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:wght@400;500;600;700&family=Manrope:wght@400&family=Suez+One&display=swap"
       media="print"
@@ -341,6 +368,12 @@
         return false;
       }
 
+      function earlyShowsScrollHint(stored) {
+        var count = Number(stored && stored.desktopScrollHintCount);
+        return !(count >= 5);
+      }
+      globalThis.__davarEarlyShowsScrollHint = earlyShowsScrollHint;
+
       function earlyTranslationColumn(viewportWidth) {
         var cap = viewportWidth >= 768 ? 896 : 768;
         var panel = Math.min(Math.max(viewportWidth - 48, 0), cap);
@@ -493,6 +526,40 @@
         paintObserver.observe(early, { childList: true, subtree: true });
       }
 
+      var EARLY_FONT_FACES = [
+        ["48px Cardo", "\u05d1\u05b0\u05bc\u05e8\u05b5\u05d0\u05e9\u05b4\u05c1\u05d9\u05ea \u05d1\u05b8\u05bc\u05e8\u05b8\u05d0"],
+        ["11px 'Suez One'", "\u05e9\u05c1\u05d9\u05e8 \u05d4\u05e9\u05d9\u05e8\u05d9\u05dd"],
+        ["17px Inter", "In \u1e0e"],
+      ];
+
+      function loadEarlyFonts(doc, waitMs) {
+        var fontSet = doc && doc.fonts;
+        if (!fontSet || typeof fontSet.load !== "function") {
+          return Promise.resolve();
+        }
+        var link = doc.getElementById("davar-fonts");
+        var sheet = new Promise(function (resolve) {
+          if (!link || link.media === "all") {
+            resolve();
+            return;
+          }
+          link.addEventListener("load", resolve);
+          link.addEventListener("error", resolve);
+        });
+        var faces = sheet.then(function () {
+          return Promise.all(
+            EARLY_FONT_FACES.map(function (face) {
+              return fontSet.load(face[0], face[1]).catch(function () {});
+            }),
+          );
+        });
+        var cap = new Promise(function (resolve) {
+          setTimeout(resolve, waitMs);
+        });
+        return Promise.race([faces, cap]).then(function () {});
+      }
+      globalThis.__davarLoadEarlyFonts = loadEarlyFonts;
+
       (function () {
         if (typeof document === "undefined") return;
         var early = document.querySelector("#davar-early");
@@ -504,11 +571,13 @@
         } catch (error) {
           stored = null;
         }
+        var fontsReady = loadEarlyFonts(document, 3000);
         var target = globalThis.__davarReadEarlyVerseTarget(
           location.pathname,
           stored,
         );
         if (!target) return;
+        var handedOff = false;
 
         var slot = {
           path: target.path,
@@ -563,9 +632,10 @@
           }
         }
 
-        slot.promise
-          .then(function (body) {
-            var verses = JSON.parse(body);
+        Promise.all([slot.promise, fontsReady])
+          .then(function (results) {
+            if (handedOff) return;
+            var verses = JSON.parse(results[0]);
             if (!Array.isArray(verses) || verses.length === 0) return;
             var row = verses[0];
             for (var index = 0; index < verses.length; index += 1) {
@@ -596,14 +666,16 @@
             mark.style.fontFamily = "Inter, sans-serif";
             mark.style.fontSize = "14px";
             mark.style.opacity = "0.5";
-            mark.style.marginLeft = "0.35em";
+            mark.style.marginLeft = "8px";
             verse.append(mark);
             for (var paintIndex = 0; paintIndex < words.length; paintIndex += 1) {
-              verse.append(document.createTextNode(" "));
               var span = document.createElement("span");
               span.className = "early-word";
               span.textContent = words[paintIndex];
               verse.append(span);
+              if (paintIndex < words.length - 1) {
+                verse.append(document.createTextNode(" "));
+              }
             }
             if (!earlyHidesTranslation(stored)) {
               var lines = earlyTranslationLines(
@@ -620,6 +692,10 @@
               }
               verse.append(translation);
             }
+            early.classList.toggle(
+              "early-scroll-hint",
+              earlyShowsScrollHint(stored),
+            );
             early.replaceChildren(verse);
             early.hidden = false;
             performance.mark("davar-early-verse");
@@ -627,6 +703,7 @@
           .catch(function () {});
 
         function hideEarlyVerse() {
+          handedOff = true;
           early.hidden = true;
           early.replaceChildren();
           observer.disconnect();
