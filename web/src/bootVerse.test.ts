@@ -155,3 +155,98 @@ test("react translation bars use the early line rule", () => {
 		);
 	}
 });
+
+type FakeFontDoc = {
+	fonts: { load: (font: string, text: string) => Promise<unknown> };
+	getElementById: (id: string) => {
+		media: string;
+		addEventListener: (type: string, listener: () => void) => void;
+	} | null;
+};
+
+const loadEarlyFonts = (
+	globalThis as typeof globalThis & {
+		__davarLoadEarlyFonts: (doc: FakeFontDoc, waitMs: number) => Promise<void>;
+	}
+).__davarLoadEarlyFonts;
+
+const hebrew = /[֐-׿]/;
+
+test("the opening verse waits for the hebrew faces of the reader and navbar fonts", async () => {
+	const loads: [string, string][] = [];
+	let finishSheet = () => {};
+	let settled = false;
+	const ready = loadEarlyFonts(
+		{
+			fonts: {
+				load: (font, text) => {
+					loads.push([font, text]);
+					return Promise.resolve([]);
+				},
+			},
+			getElementById: (id) =>
+				id === "davar-fonts"
+					? {
+							media: "print",
+							addEventListener: (type, listener) => {
+								if (type === "load") finishSheet = listener;
+							},
+						}
+					: null,
+		},
+		10_000,
+	).then(() => {
+		settled = true;
+	});
+	await Bun.sleep(5);
+	expect(loads).toEqual([]);
+	expect(settled).toBe(false);
+	finishSheet();
+	await ready;
+	const cardo = loads.find(([font]) => /\bCardo\b/.test(font));
+	const suez = loads.find(([font]) => /Suez One/.test(font));
+	expect(cardo?.[0]).toContain("48px");
+	expect(cardo?.[1]).toMatch(hebrew);
+	expect(cardo?.[1]).toContain(" ");
+	expect(suez?.[1]).toMatch(hebrew);
+	expect(suez?.[1]).toContain(" ");
+	expect(loads.some(([font]) => /\bInter\b/.test(font))).toBe(true);
+});
+
+test("a stalled font request does not hold the opening verse forever", async () => {
+	const started = performance.now();
+	await loadEarlyFonts(
+		{
+			fonts: { load: () => new Promise(() => {}) },
+			getElementById: () => ({ media: "all", addEventListener: () => {} }),
+		},
+		30,
+	);
+	expect(performance.now() - started).toBeLessThan(1000);
+});
+
+test("index.html connects to the font hosts before the stylesheet", () => {
+	const head = html.slice(0, html.indexOf("</head>"));
+	const sheet = head.indexOf('id="davar-fonts"');
+	expect(sheet).toBeGreaterThan(-1);
+	expect(
+		head.indexOf('rel="preconnect" href="https://fonts.gstatic.com"'),
+	).toBeLessThan(sheet);
+	expect(
+		head.indexOf('rel="preconnect" href="https://fonts.googleapis.com"'),
+	).toBeLessThan(sheet);
+	expect(head).toMatch(/family=Cardo[^"]*family=Inter[^"]*Suez\+One/);
+});
+
+test("the opening verse leaves room for the desktop scroll hint only while the reader still shows it", () => {
+	const showsHint = (
+		globalThis as typeof globalThis & {
+			__davarEarlyShowsScrollHint: (
+				stored: { desktopScrollHintCount?: number } | null,
+			) => boolean;
+		}
+	).__davarEarlyShowsScrollHint;
+	expect(showsHint(null)).toBe(true);
+	expect(showsHint({ desktopScrollHintCount: 4 })).toBe(true);
+	expect(showsHint({ desktopScrollHintCount: 5 })).toBe(false);
+});

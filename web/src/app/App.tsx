@@ -713,9 +713,11 @@ export default function App() {
 			</div>
 
 			{isScrollNavigationActive && desktopScrollHintCount < 5 && (
-				<div className="scroll-nav-hint" aria-live="polite">
-					<p>{t("verse.scrollNextHint")}</p>
-					{currentVerse > 1 && <p>{t("verse.scrollPreviousHint")}</p>}
+				<div className="scroll-nav-hint-slot">
+					<div className="scroll-nav-hint" aria-live="polite">
+						<p>{t("verse.scrollNextHint")}</p>
+						{currentVerse > 1 && <p>{t("verse.scrollPreviousHint")}</p>}
+					</div>
 				</div>
 			)}
 

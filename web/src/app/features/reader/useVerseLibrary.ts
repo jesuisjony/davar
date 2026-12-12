@@ -18,7 +18,7 @@ import {
 	readyHebrewChapter,
 	type VerseResponse,
 } from "../../services/staticData";
-import { formatBookDisplayName } from "../../utils/bookNameFormatter";
+import { displayBookName, hebrewBookName } from "../../utils/bookLabels";
 import type { RouteScreen } from "../../utils/routeState";
 import { resolveGreekOverlayLanguage } from "../../utils/translationConfig";
 import {
@@ -152,32 +152,12 @@ export function useVerseLibrary({
 	);
 
 	const getHebrewBookName = useCallback(
-		(book: string): string => {
-			const found = books.find(
-				(item) => item.name.toLowerCase() === book.toLowerCase(),
-			);
-			if (
-				besorahLanguage === "greek" &&
-				found?.section === "besorah" &&
-				GREEK_BESORAH_BOOK_NAMES[found.id]
-			) {
-				return GREEK_BESORAH_BOOK_NAMES[found.id];
-			}
-			return found?.hebrew_name ?? book;
-		},
+		(book: string): string => hebrewBookName(book, books, besorahLanguage),
 		[besorahLanguage, books],
 	);
 
 	const getDisplayBookName = useCallback(
-		(book: string): string => {
-			const found = books.find(
-				(item) => item.name.toLowerCase() === book.toLowerCase(),
-			);
-			if (language === "es") {
-				return formatBookDisplayName(found?.spanish_name || book);
-			}
-			return formatBookDisplayName(book);
-		},
+		(book: string): string => displayBookName(book, books, language),
 		[books, language],
 	);
 
