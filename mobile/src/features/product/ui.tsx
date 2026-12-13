@@ -3,6 +3,7 @@ import {
 	ScrollView,
 	Text,
 	TextInput,
+	type TextInputProps,
 	Pressable,
 	View,
 	ActivityIndicator,
@@ -106,30 +107,49 @@ export function Action({
 	label,
 	onPress,
 	disabled = false,
+	variant = "outline",
+	icon,
 }: {
 	label: string;
 	onPress: () => void;
 	disabled?: boolean;
+	variant?: "outline" | "neutral" | "primary";
+	icon?: ReactNode;
 }) {
-	const { colors } = useProductStyle();
+	const { colors, rtl } = useProductStyle();
+	const background = {
+		outline: colors.surface,
+		neutral: colors.surfaceElevated,
+		primary: colors.primaryDeep,
+	}[variant];
 	return (
 		<Pressable
 			accessibilityRole="button"
 			accessibilityLabel={label}
+			accessibilityState={{ disabled }}
 			disabled={disabled}
 			onPress={onPress}
 			style={({ pressed }) => ({
 				padding: 14,
 				borderRadius: 24,
 				borderWidth: 1,
-				borderColor: colors.primary,
-				backgroundColor: pressed ? colors.primary : colors.surface,
-				opacity: disabled ? 0.45 : 1,
+				borderColor: variant === "outline" ? colors.primary : colors.border,
+				backgroundColor:
+					pressed && variant === "outline" ? colors.primary : background,
+				opacity: disabled ? 0.45 : pressed && variant !== "outline" ? 0.8 : 1,
+				...(icon && {
+					flexDirection: rtl ? "row-reverse" : "row",
+					alignItems: "center",
+					justifyContent: "center",
+					gap: 10,
+				}),
 			})}
 		>
+			{icon}
 			<Text
 				style={{
-					color: colors.textPrimary,
+					flexShrink: 1,
+					color: variant === "primary" ? colors.background : colors.textPrimary,
 					textAlign: "center",
 					fontWeight: "600",
 				}}
@@ -145,18 +165,24 @@ export function Field({
 	onChange,
 	secret = false,
 	multiline = false,
+	...inputProps
 }: {
 	label: string;
 	value: string;
 	onChange: (value: string) => void;
 	secret?: boolean;
 	multiline?: boolean;
-}) {
+} & Pick<
+	TextInputProps,
+	"testID" | "placeholder" | "keyboardType" | "autoComplete" | "autoCorrect"
+>) {
 	const { colors, rtl } = useProductStyle();
 	return (
 		<View style={{ gap: 6 }}>
 			<Copy>{label}</Copy>
 			<TextInput
+				{...inputProps}
+				placeholderTextColor={colors.textSecondary}
 				accessibilityLabel={label}
 				value={value}
 				onChangeText={onChange}
@@ -170,6 +196,8 @@ export function Field({
 					padding: 14,
 					color: colors.textPrimary,
 					textAlign: rtl ? "right" : "left",
+					writingDirection:
+						inputProps.keyboardType === "email-address" ? "ltr" : "auto",
 					minHeight: multiline ? 90 : 48,
 				}}
 			/>

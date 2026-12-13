@@ -1,19 +1,22 @@
 import {
 	type Account,
 	SIGN_IN_PROVIDERS,
+	type SignInProvider,
 } from "@davar/shared/productContracts";
-import { useState } from "react";
+import { brands, loadProviders, validEmail } from "@davar/shared/signIn";
+import { useEffect, useId, useState } from "react";
 import { NeumorphCard } from "../../components/NeumorphCard";
 import { useProductCapabilities } from "../../hooks/useProductCapabilities";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import { productApi } from "../../services/productApi";
-import { productControls } from "../product/controls";
+import { ProductButton, productControls } from "../product/controls";
+
 export function ProductSignIn({
 	language,
 	account,
 	busy,
 	run,
-	onStatus: setError,
+	onStatus,
 }: {
 	language: AppLanguage;
 	account: Account | null;
@@ -22,62 +25,137 @@ export function ProductSignIn({
 	onStatus: (message: string) => void;
 }) {
 	const [email, setEmail] = useState("");
+	const [invalid, setInvalid] = useState(false);
+	const errorId = useId();
+	const [available, setAvailable] = useState<Set<SignInProvider>>();
 	const { capabilities } = useProductCapabilities();
-	const { t } = useTranslation(language);
-	if (!capabilities.flags.account_sign_in) {
+	const { t, isRTL } = useTranslation(language);
+	const enabled = capabilities.flags.account_sign_in;
+	useEffect(() => {
+		if (!enabled) return;
+		let active = true;
+		void loadProviders(productApi).then((providers) => {
+			if (active) setAvailable(providers);
+		});
+		return () => {
+			active = false;
+		};
+	}, [enabled]);
+
+	if (!enabled) {
 		return (
 			<NeumorphCard className="p-6">
 				<p>{t("featureAvailability.signInUnavailable")}</p>
 			</NeumorphCard>
 		);
 	}
-	const { field, button } = productControls(busy);
+
+	const emailDisabled = busy || available?.has("email") === false;
+
+	function start(provider: SignInProvider) {
+		if (provider === "email" && emailDisabled) return;
+		if (provider === "email" && !validEmail(email.trim())) {
+			onStatus("");
+			setInvalid(true);
+			return;
+		}
+		setInvalid(false);
+		void run(async () => {
+			const result = await productApi.request<{ authorization_url: string }>(
+				`/auth/${provider}/start`,
+				{
+					method: "POST",
+					public: !account,
+					body: {
+						return_uri: window.location.origin + window.location.pathname,
+						link: !!account,
+						...(provider === "email" && { email: email.trim() }),
+					},
+				},
+			);
+			if (provider === "email") onStatus(t("settings.account.emailSent"));
+			else window.location.assign(result.authorization_url);
+		});
+	}
+
+	const { field } = productControls(busy);
 	return (
-		<NeumorphCard className="p-6 space-y-4">
-			<p>
-				{account
-					? "Link a verified identity to this account"
-					: "Scripture is always available without an account."}
-			</p>
-			{SIGN_IN_PROVIDERS.filter((p) => p !== "email").map((p) => (
-				<span key={p}>
-					{button(
-						p,
-						() =>
-							void run(async () => {
-								const result = await productApi.request<{
-									authorization_url: string;
-								}>(`/auth/${p}/start`, {
-									method: "POST",
-									public: !account,
-									body: {
-										return_uri:
-											window.location.origin + window.location.pathname,
-										link: !!account,
-									},
-								});
-								window.location.assign(result.authorization_url);
-							}),
+		<NeumorphCard className="p-6">
+			<div
+				dir={isRTL ? "rtl" : "ltr"}
+				className="space-y-5 text-[var(--text-primary)]"
+			>
+				<p className="text-center leading-relaxed">
+					{t(
+						account
+							? "settings.account.linkDescription"
+							: "settings.account.description",
 					)}
-				</span>
-			))}
-			{field("Email", email, setEmail)}
-			{button(
-				"Send magic link",
-				() =>
-					void run(async () => {
-						await productApi.request("/auth/email/start", {
-							method: "POST",
-							public: !account,
-							body: {
-								email,
-								link: !!account,
-								return_uri: window.location.origin + window.location.pathname,
-							},
-						});
-						setError("Check your email for a sign-in link.");
-					}),
-			)}
+				</p>
+				<div className="flex flex-col gap-3">
+					{SIGN_IN_PROVIDERS.filter((id) => id !== "email").map((id) => {
+						const { label, paths } = brands[id];
+						return (
+							<ProductButton
+								key={id}
+								variant="neutral"
+								disabled={busy || !available?.has(id)}
+								onClick={() => start(id)}
+							>
+								<svg
+									aria-hidden="true"
+									width="20"
+									height="20"
+									viewBox="0 0 24 24"
+								>
+									{paths.map(({ d, fill }) => (
+										<path key={d} d={d} fill={fill} />
+									))}
+								</svg>
+								{label}
+							</ProductButton>
+						);
+					})}
+				</div>
+				<hr className="border-[var(--border)]" />
+				<form
+					noValidate
+					className="space-y-3"
+					onSubmit={(event) => {
+						event.preventDefault();
+						start("email");
+					}}
+				>
+					{field(
+						t("settings.account.emailLabel"),
+						email,
+						(value) => {
+							setEmail(value);
+							setInvalid(false);
+						},
+						{
+							type: "email",
+							dir: "ltr",
+							autoComplete: "email",
+							placeholder: t("settings.account.emailPlaceholder"),
+							"aria-invalid": invalid,
+							"aria-describedby": invalid ? errorId : undefined,
+						},
+					)}
+					{invalid && (
+						<p id={errorId} role="alert" className="text-sm font-medium">
+							{t("settings.account.invalidEmail")}
+						</p>
+					)}
+					<ProductButton
+						type="submit"
+						variant="primary"
+						disabled={emailDisabled}
+					>
+						{t("settings.account.emailAction")}
+					</ProductButton>
+				</form>
+			</div>
 		</NeumorphCard>
 	);
 }

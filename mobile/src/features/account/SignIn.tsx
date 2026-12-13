@@ -1,6 +1,8 @@
 import { authReturnUri } from "@davar/shared/authReturnUri";
-import { Platform } from "react-native";
-import { useState } from "react";
+import { Platform, View } from "react-native";
+import { useEffect, useState } from "react";
+import Svg, { Path } from "react-native-svg";
+import { brands, loadProviders, validEmail } from "@davar/shared/signIn";
 import * as WebBrowser from "expo-web-browser";
 import {
 	SIGN_IN_PROVIDERS,
@@ -9,7 +11,7 @@ import {
 import { productApi, completeSignIn } from "./session";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { useProductCapabilities } from "../product/useProductCapabilities";
-import { Action, Card, Copy, Field } from "../product/ui";
+import { Action, Card, Copy, Field, useProductStyle } from "../product/ui";
 export function SignIn({
 	link = false,
 	telegramNotifications = false,
@@ -22,7 +24,20 @@ export function SignIn({
 	const [busy, setBusy] = useState(false);
 	const { capabilities } = useProductCapabilities();
 	const { t } = useTranslation();
-	if (!capabilities.flags.account_sign_in) {
+	const { colors } = useProductStyle();
+	const [available, setAvailable] = useState<Set<SignInProvider>>();
+	const enabled = capabilities.flags.account_sign_in;
+	useEffect(() => {
+		if (!enabled) return;
+		let active = true;
+		void loadProviders(productApi).then((providers) => {
+			if (active) setAvailable(providers);
+		});
+		return () => {
+			active = false;
+		};
+	}, [enabled]);
+	if (!enabled) {
 		return (
 			<Card>
 				<Copy>{t("featureAvailability.signInUnavailable")}</Copy>
@@ -30,6 +45,10 @@ export function SignIn({
 		);
 	}
 	async function start(provider: SignInProvider) {
+		if (provider === "email" && !validEmail(email.trim())) {
+			setStatus(t("settings.account.invalidEmail"));
+			return;
+		}
 		setBusy(true);
 		setStatus("");
 		try {
@@ -45,13 +64,13 @@ export function SignIn({
 				public: !link,
 				body: {
 					return_uri: returnUri,
-					email,
+					...(provider === "email" && { email: email.trim() }),
 					link,
 					notification_consent: telegramNotifications,
 				},
 			});
 			if (result.email_sent) {
-				setStatus("Check your email for a sign-in link.");
+				setStatus(t("settings.account.emailSent"));
 				return;
 			}
 			if (result.authorization_url) {
@@ -61,12 +80,16 @@ export function SignIn({
 				);
 				if (auth.type === "success") {
 					const code = new URL(auth.url).searchParams.get("code");
-					if (!code) throw new Error("Missing sign-in code");
+					if (!code) throw new Error(t("settings.account.missingCode"));
 					await completeSignIn(code);
 				}
 			}
 		} catch (error) {
-			setStatus(error instanceof Error ? error.message : "Sign-in unavailable");
+			setStatus(
+				error instanceof Error
+					? error.message
+					: t("settings.account.unavailable"),
+			);
 		} finally {
 			setBusy(false);
 		}
@@ -74,37 +97,80 @@ export function SignIn({
 	return (
 		<Card>
 			<Copy>
-				{link
-					? "Link another sign-in method"
-					: "Sign in to continue. Scripture is always available without an account."}
+				{t(
+					link
+						? "settings.account.linkDescription"
+						: "settings.account.description",
+				)}
 			</Copy>
-			{SIGN_IN_PROVIDERS.filter((p) =>
-				telegramNotifications ? p === "telegram" : p !== "email",
-			).map((provider) => (
-				<Action
-					key={provider}
-					label={
-						telegramNotifications
-							? "Allow Telegram notifications"
-							: provider === "x"
-								? "X"
-								: provider[0].toUpperCase() + provider.slice(1)
-					}
-					disabled={busy}
-					onPress={() => void start(provider)}
-				/>
-			))}
+			{SIGN_IN_PROVIDERS.map((provider) => {
+				if (
+					provider === "email" ||
+					(telegramNotifications && provider !== "telegram")
+				)
+					return null;
+				const brand = brands[provider];
+				return (
+					<Action
+						key={provider}
+						label={
+							telegramNotifications
+								? t("settings.account.allowTelegram")
+								: brand.label
+						}
+						variant="neutral"
+						icon={
+							<Svg
+								width={20}
+								height={20}
+								viewBox="0 0 24 24"
+								color={colors.textPrimary}
+							>
+								{brand.paths.map(({ d, fill }) => (
+									<Path key={d} d={d} fill={fill} />
+								))}
+							</Svg>
+						}
+						disabled={busy || !available?.has(provider)}
+						onPress={() => void start(provider)}
+					/>
+				);
+			})}
 			{!telegramNotifications ? (
 				<>
-					<Field label="Email" value={email} onChange={setEmail} />
+					<View
+						style={{
+							height: 1,
+							marginVertical: 6,
+							backgroundColor: colors.border,
+						}}
+					/>
+					<Field
+						label={t("settings.account.emailLabel")}
+						testID="sign-in-email"
+						placeholder={t("settings.account.emailPlaceholder")}
+						keyboardType="email-address"
+						autoComplete="email"
+						autoCorrect={false}
+						value={email}
+						onChange={(value) => {
+							setEmail(value);
+							setStatus("");
+						}}
+					/>
 					<Action
-						label="Send magic link"
-						disabled={busy || !email}
+						label={t("settings.account.emailAction")}
+						variant="primary"
+						disabled={busy || available?.has("email") === false}
 						onPress={() => void start("email")}
 					/>
 				</>
 			) : null}
-			{status ? <Copy>{status}</Copy> : null}
+			{status ? (
+				<View accessibilityLiveRegion="polite">
+					<Copy>{status}</Copy>
+				</View>
+			) : null}
 		</Card>
 	);
 }

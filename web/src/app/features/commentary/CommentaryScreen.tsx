@@ -232,7 +232,9 @@ function ProviderSheet({
 					))}
 				</select>
 			</label>
-			{field(t("featureAvailability.apiKey"), credential, setCredential, true)}
+			{field(t("featureAvailability.apiKey"), credential, setCredential, {
+				type: "password",
+			})}
 			{field(t("featureAvailability.modelId"), model, setModel)}
 			{productControls(
 				busy || !chosen || !credential.trim() || !model.trim(),
