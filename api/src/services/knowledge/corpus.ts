@@ -1,9 +1,10 @@
-import { readdirSync, statSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { Glob } from "bun";
 import { eq, inArray, not, sql } from "drizzle-orm";
 import type { DatabaseOrTx } from "../../db/client.js";
 import { knowledgeCorpora, knowledgeDocuments } from "../../db/schema.js";
+import { repoRoot, type CommentaryReference } from "../context.js";
 
 type Brand<T, B extends string> = T & { readonly __brand: B };
 
@@ -104,7 +105,16 @@ function markdownFiles(root: string, dir: string): string[] {
 		.sort();
 }
 
-function readArticle(path: string, src: string): KnowledgeDocument | null {
+function siteUrl(slug: string): string {
+	const route = slug
+		.replace(/^content\//, "")
+		.split("/")
+		.map((segment) => segment.replace(/\s/g, "-").replace(/&/g, "-and-").replace(/%/g, "-percent").replace(/[?#]/g, ""))
+		.join("/");
+	return SHAUL_SITE + encodeURI(route);
+}
+
+function readArticle(path: string, src: string): Extract<KnowledgeDocument, { kind: "article" }> | null {
 	const { meta, body } = splitFrontmatter(path, src);
 	const tags = strings(meta.tags);
 	if (meta.draft === true || meta.draft === "true" || meta.publish === false || meta.publish === "false") return null;
@@ -115,7 +125,7 @@ function readArticle(path: string, src: string): KnowledgeDocument | null {
 		sourceId: `shaul:${slug}` as ArticleSourceId,
 		path,
 		title: requiredString(path, meta, "title"),
-		url: SHAUL_SITE + slug.replace(/^content\//, ""),
+		url: siteUrl(slug),
 		tags,
 		references: strings(meta.references),
 		body,
@@ -176,6 +186,73 @@ export async function readShaulCheckout(root: string): Promise<CorpusSnapshot> {
 	}
 	const pairs = documents.map((document) => `${document.path}\t${document.sha256}`).sort();
 	return { digest: sha256([`format ${CORPUS_FORMAT}`, ...pairs].join("\n")) as CorpusDigest, documents };
+}
+
+function git(dir: string, ...args: string[]): string {
+	const result = Bun.spawnSync(["git", "-C", dir, ...args]);
+	if (result.exitCode !== 0) throw new Error(`git ${args.join(" ")} failed in ${dir}: ${result.stderr.toString().trim()}`);
+	return result.stdout.toString().trim();
+}
+
+export function shaulRevision(dir: string): string {
+	const dirty = git(dir, "status", "--porcelain");
+	if (dirty) throw new Error(`SHAUL_DIR has uncommitted changes, commit or discard them first:\n${dirty}`);
+	return git(dir, "rev-parse", "HEAD");
+}
+
+export interface ArticleImportRow {
+	source_id: string;
+	title: string;
+	locale: "es";
+	body: string;
+	source_url: string;
+	attribution: string;
+	publication_state: "published";
+	references: CommentaryReference[];
+	permissions: { public_display: true; ai_grounding: true };
+}
+
+export interface ArticleImportPayload {
+	schema_version: 1;
+	source_revision: string;
+	articles: ArticleImportRow[];
+}
+
+const UNPUBLISHED_PARTS = new Set(["private", "templates"]);
+const PRIVATE_PATH = /private\/(?:transcripts|sources)\/|knowledge\/private\/|\/Users\//i;
+
+function verifiedReferences(): Map<string, CommentaryReference> {
+	const path = join(repoRoot(), "data", "knowledge", "registries", "reference-mappings.json");
+	const { shaul_verified } = JSON.parse(readFileSync(path, "utf8")) as {
+		shaul_verified: Array<{ tag: string; reference: CommentaryReference }>;
+	};
+	return new Map(shaul_verified.map((row) => [row.tag, row.reference]));
+}
+
+export async function buildShaulArticles(root: string, revision: string): Promise<ArticleImportPayload> {
+	const verified = verifiedReferences();
+	const articles: ArticleImportRow[] = [];
+	for (const dir of ARTICLE_DIRS) {
+		for (const path of markdownFiles(root, dir)) {
+			if (path.split("/").some((part) => UNPUBLISHED_PARTS.has(part) || part.startsWith("."))) continue;
+			const src = await Bun.file(join(root, path)).text();
+			if (PRIVATE_PATH.test(src)) continue;
+			const article = readArticle(path, src);
+			if (!article) continue;
+			articles.push({
+				source_id: article.sourceId,
+				title: article.title,
+				locale: "es",
+				body: article.body,
+				source_url: article.url,
+				attribution: ARTICLE_ATTRIBUTION,
+				publication_state: "published",
+				references: [...new Set(article.references)].flatMap((tag) => verified.get(tag) ?? []),
+				permissions: { public_display: true, ai_grounding: true },
+			});
+		}
+	}
+	return { schema_version: 1, source_revision: revision, articles };
 }
 
 function counts(documents: readonly KnowledgeDocument[]): { articles: number; transcripts: number } {

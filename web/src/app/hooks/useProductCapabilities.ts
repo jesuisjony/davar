@@ -2,7 +2,10 @@ import { useEffect, useSyncExternalStore } from "react";
 import { createCapabilitiesStore } from "@davar/shared/productCapabilities";
 import { productApi, webSession } from "../services/productApi";
 
-export const capabilitiesStore = createCapabilitiesStore(productApi);
+export const capabilitiesStore = createCapabilitiesStore(productApi, {
+	read: (key) => globalThis.localStorage?.getItem(key) ?? null,
+	write: (key, value) => globalThis.localStorage?.setItem(key, value),
+});
 capabilitiesStore.setOwner(webSession.getSnapshot().account?.id ?? null);
 webSession.subscribe(() =>
 	capabilitiesStore.setOwner(webSession.getSnapshot().account?.id ?? null),

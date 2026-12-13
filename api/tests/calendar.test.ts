@@ -169,7 +169,7 @@ describe("articles", () => {
 		expect(((await filtered.json()) as { articles: unknown[] }).articles).toEqual([]);
 
 		const paged = (await (
-			await app.request("/api/v1/articles?locale=en&page=2")
+			await app.request("/api/v1/articles?locale=en&offset=100")
 		).json()) as { articles: unknown[]; next_offset: number | null };
 		expect(paged.articles).toEqual([]);
 		expect(paged.next_offset).toBe(null);
@@ -188,5 +188,45 @@ describe("articles", () => {
 			.limit(1);
 		const hidden = await app.request(`/api/v1/articles/${draft[0]?.id}`);
 		expect(hidden.status).toBe(404);
+	});
+
+	test("following next_offset walks every published article once", async () => {
+		const { app } = makeTestContext();
+		await testDb()
+			.db.insert(articles)
+			.values(
+				Array.from({ length: 101 }, (_, index) => ({
+					sourceId: `shaul:note:${String(index).padStart(3, "0")}`,
+					title: `Title ${index}`,
+					locale: "es",
+					body: null,
+					sourceUrl: `https://shaul.vercel.app/${index}`,
+					attribution: "Author",
+					revision: "rev-1",
+					inputHash: "hash",
+					publicationState: "published" as const,
+					references: [],
+					permissions: {},
+				})),
+			);
+		const seen: string[] = [];
+		let path: string | null = "/api/v1/articles";
+		const offsets: Array<number | null> = [];
+		while (path) {
+			const page = (await (await app.request(path)).json()) as {
+				articles: Array<{ source_id: string }>;
+				next_offset: number | null;
+			};
+			seen.push(...page.articles.map((article) => article.source_id));
+			offsets.push(page.next_offset);
+			path = page.next_offset === null ? null : `/api/v1/articles?offset=${page.next_offset}`;
+		}
+		expect(offsets).toEqual([100, null]);
+		expect(seen).toHaveLength(101);
+		expect(new Set(seen).size).toBe(101);
+
+		for (const offset of ["-1", "1.5", "abc"]) {
+			expect((await app.request(`/api/v1/articles?offset=${offset}`)).status).toBe(422);
+		}
 	});
 });
