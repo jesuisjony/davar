@@ -311,6 +311,18 @@ describe("conversations", () => {
 		expect(await sharedBuckets()).toBeGreaterThan(0);
 	});
 
+	test("a citation on an empty bullet triggers correction and the corrected answer drops empty bullets", async () => {
+		await knowledgeCorpus();
+		const corrected = "Grace frees the believer from the rule of sin [1].";
+		const scripted = generatorFor(["Grace frees the believer.\n- [1]", `${corrected}\n*\n• [1]`]);
+		const { app } = makeTestContext(scripted);
+		const { headers } = await identified();
+		const { json } = await ask(app, headers, { content: "What is grace?", request_id: "bullets_001" });
+		const answer = json as AnswerBody;
+		expect(answer.generation.attempts).toBe(2);
+		expect(answer.content).toBe(corrected);
+	});
+
 	test("an answer in the wrong language is retried once with a correction", async () => {
 		await knowledgeCorpus();
 		const scripted = generatorFor([

@@ -49,6 +49,25 @@ test("a citation range becomes one marker per passage", () => {
 	expect(check.badMarkers).toBe(0);
 });
 
+test("empty bullets leave only the sentence about missing evidence", () => {
+	const sentence = "El material presentado no aborda la cuestión de si Abá y Yehoshua son dos personas distintas o una misma persona.";
+	const check = checkAnswer(`${sentence}\n-\n-\n-`, 1, "es");
+	expect(check.text).toBe(sentence);
+	expect(check.defects).toEqual(["no_citations"]);
+});
+
+test("only bullets with content contribute citations", () => {
+	const check = checkAnswer("  * [9]\r\n- Uno [1].\r\n  • 【2】  \r\n- [1, 2]\r\n* Dos [2].", 2, "es");
+	expect(check.text).toBe("- Uno [1].\r\n* Dos [2].");
+	expect(check.defects).toEqual([]);
+});
+
+test("rewrites connect Christian questions to the corpus terms and verses", () => {
+	for (const term of ["Jesús", "Trinidad", "Abba y Yehoshua", "ejad", "Juan 10", "divinidad"]) {
+		expect(REWRITE_SYSTEM).toContain(term);
+	}
+});
+
 test("rewrites search the whole expression and its components and retain seven queries", () => {
 	expect(REWRITE_SYSTEM).toContain("4-7 queries");
 	expect(REWRITE_SYSTEM).toContain("whole phrase");
@@ -57,8 +76,16 @@ test("rewrites search the whole expression and its components and retain seven q
 	expect(parseRewrite(JSON.stringify({ queries: [...queries, "extra"] }))).toEqual(queries);
 });
 
-test("v2 answers explain component meanings only from cited teachings", () => {
-	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v2");
+test("missing evidence overrides the usual answer outline", () => {
+	for (const kind of ["definition", "objection", "general"] as const) {
+		const system = answerSystem(kind, "es");
+		expect(system).toContain("only one sentence stating what is missing, with no bullet list");
+		expect(system).toContain("Never emit empty bullets");
+	}
+});
+
+test("v3 answers explain component meanings only from cited teachings", () => {
+	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v3");
 	for (const kind of ["definition", "general"] as const) {
 		const system = answerSystem(kind, "en");
 		expect(system).toContain("theological meaning of each key word or root only when a numbered article [A] or transcript [T] states it");
