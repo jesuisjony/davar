@@ -6,6 +6,7 @@ import {
   Pressable,
   Text,
   TextInput,
+  StyleSheet,
   View,
   useWindowDimensions,
 } from "react-native";
@@ -37,6 +38,8 @@ import {
   calendarYear,
   confirmedMoadim,
   dayNavLabel,
+  formatBiblicalDate,
+  formatTimeCity,
   gregorianDateCaption,
   localSunsetClock,
   moedRowSubtitle,
@@ -73,7 +76,7 @@ function Caption({
         fontFamily: "Inter_400Regular",
         fontSize: 12,
         lineHeight: 18,
-        color: accent ? colors.primary : colors.textSecondary,
+        color: accent ? colors.primaryDeep : colors.textSecondary,
         textAlign: rtl ? "right" : "left",
         writingDirection: rtl ? "rtl" : "ltr",
       }}
@@ -86,12 +89,14 @@ function Row({
   icon: Icon,
   title,
   subtitle,
+  accessibilitySubtitle,
   onPress,
   confirmed,
 }: {
   icon: LucideIcon;
   title: string;
   subtitle?: string;
+  accessibilitySubtitle?: string;
   onPress?: () => void;
   confirmed?: boolean;
 }) {
@@ -132,13 +137,13 @@ function Row({
     gap: 12,
     paddingVertical: 9,
     minHeight: 52,
-    borderBottomWidth: 1,
-    borderColor: colors.border,
   };
   return onPress ? (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={[title, subtitle].filter(Boolean).join(", ")}
+      accessibilityLabel={[title, accessibilitySubtitle ?? subtitle]
+        .filter(Boolean)
+        .join(", ")}
       onPress={onPress}
       style={({ pressed }) => [style, { opacity: pressed ? 0.6 : 1 }]}
     >
@@ -241,10 +246,6 @@ export default function CalendarScreen() {
   const selected = offset === 0 ? calendar : (selectedCalendar ?? calendar);
   const day = selected?.days[0];
   const moadim = confirmedMoadim(day);
-  const displayMonth = (id: string) => {
-    const value = t(`calendar.months.${id}`);
-    return value.startsWith("calendar.") ? id.replaceAll("_", " ") : value;
-  };
   const rabbinicMonth = (id: string) => t(`calendar.rabbinicMonths.${id}`);
   const yearRows = annualMoadim(annual, year);
 
@@ -328,6 +329,7 @@ export default function CalendarScreen() {
             >
               <Search size={18} color={colors.textSecondary} />
               <TextInput
+                testID="calendar-city-search"
                 accessibilityLabel={t("calendar.searchCity")}
                 placeholder={t("calendar.searchCity")}
                 placeholderTextColor={colors.textSecondary}
@@ -372,6 +374,7 @@ export default function CalendarScreen() {
               <Caption>{t("calendar.searchUnavailable")}</Caption>
             ) : null}
           </View>
+          <Caption>{t("calendar.cityHint")}</Caption>
         </View>
       </Page>
     );
@@ -428,7 +431,7 @@ export default function CalendarScreen() {
                   flex: 1,
                   fontFamily: "Inter_400Regular",
                   fontSize: 13,
-                  color: colors.primary,
+                  color: colors.primaryDeep,
                   writingDirection: "ltr",
                   textAlign: rtl ? "right" : "left",
                 }}
@@ -518,12 +521,13 @@ export default function CalendarScreen() {
       </Page>
     );
 
-  const confirmed =
-    day?.month_status === "confirmed" && !!day.observation?.unaided;
+  const confirmed = day?.month_status === "confirmed";
+  const date = day && formatBiblicalDate(day.biblical, language, t);
+  const events = moadim.map((id) => t(`calendar.events.${id}`)).join(" · ");
   return (
     <Page title="">
       <View
-        style={{ width: "100%", maxWidth: 420, alignSelf: "center", gap: 20 }}
+        style={{ width: "100%", maxWidth: 420, alignSelf: "center", gap: 12 }}
       >
         <Header title={t("calendar.title")} />
         <View
@@ -585,110 +589,129 @@ export default function CalendarScreen() {
             )}
           </Pressable>
         </View>
-        <View style={{ alignItems: "center", gap: 8, paddingVertical: 12 }}>
-          <Text
-            style={{
-              fontFamily: "Manrope_400Regular",
-              fontSize: 72,
-              lineHeight: 104,
-              color: colors.textPrimary,
-            }}
-          >
-            {day?.biblical.day ?? "—"}
-          </Text>
-          <Text
-            style={{
-              fontFamily: "Manrope_400Regular",
-              fontSize: 22,
-              color: colors.textPrimary,
-              textAlign: "center",
-              writingDirection: rtl ? "rtl" : "ltr",
-            }}
-          >
-            {day?.biblical.day == null
-              ? t("calendar.awaitingMoon")
-              : day.biblical.month_id
-                ? displayMonth(day.biblical.month_id)
-                : t("calendar.dayOfMonth")}
-          </Text>
-          {day ? (
-            <>
-              <Caption>
-                {t("calendar.rabbinicDate", {
-                  day: day.rabbinic.day,
-                  month: rabbinicMonth(day.rabbinic.month_id),
-                  year: day.rabbinic.year,
-                })}
-              </Caption>
-              <Caption>
-                {gregorianDateCaption(day.civil_date, language, t)}
-              </Caption>
-            </>
-          ) : null}
-          {moadim.map((id) => (
-            <Pressable
-              key={id}
-              accessibilityRole="button"
-              onPress={() => setScreen("moadim")}
-              style={{
-                flexDirection: rtl ? "row-reverse" : "row",
-                alignItems: "center",
-                gap: 6,
-                borderRadius: 999,
-                paddingVertical: 7,
-                paddingHorizontal: 14,
-                backgroundColor: colors.primary + "1F",
-              }}
+        {day && date ? (
+          <View style={{ alignItems: "center", gap: 4, paddingVertical: 6 }}>
+            <View
+              accessible
+              accessibilityLabel={date.label}
+              style={{ alignItems: "center" }}
             >
-              <CalendarDays size={14} color={colors.primary} />
-              <Caption accent>{t(`calendar.events.${id}`)}</Caption>
-            </Pressable>
-          ))}
-        </View>
+              <Text
+                style={{
+                  fontFamily: "Manrope_400Regular",
+                  fontSize: 72,
+                  lineHeight: 88,
+                  color: colors.textPrimary,
+                }}
+              >
+                {day.biblical.day ?? "—"}
+              </Text>
+              <Text
+                style={{
+                  fontFamily: "Manrope_400Regular",
+                  fontSize: 20,
+                  color: colors.textPrimary,
+                  textAlign: "center",
+                  writingDirection: rtl ? "rtl" : "ltr",
+                }}
+              >
+                {date.month}
+              </Text>
+            </View>
+            <Caption>
+              {t("calendar.rabbinicDate", {
+                day: day.rabbinic.day,
+                month: rabbinicMonth(day.rabbinic.month_id),
+                year: day.rabbinic.year,
+              })}
+            </Caption>
+            <Caption>
+              {gregorianDateCaption(day.civil_date, language, t)}
+            </Caption>
+            {events ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={events}
+                onPress={() => setScreen("moadim")}
+                style={{
+                  flexDirection: rtl ? "row-reverse" : "row",
+                  alignItems: "center",
+                  minHeight: 44,
+                  gap: 6,
+                  borderRadius: 22,
+                  paddingVertical: 7,
+                  paddingHorizontal: 14,
+                  backgroundColor: colors.surfaceElevated,
+                }}
+              >
+                <CalendarDays size={14} color={colors.primaryDeep} />
+                <Text
+                  style={{
+                    flexShrink: 1,
+                    fontFamily: "Inter_500Medium",
+                    fontSize: 13,
+                    color: colors.textPrimary,
+                    textAlign: "center",
+                    writingDirection: rtl ? "rtl" : "ltr",
+                  }}
+                >
+                  {events}
+                </Text>
+              </Pressable>
+            ) : null}
+          </View>
+        ) : null}
         <View>
           <Row
             icon={Sunset}
             title={t("calendar.localSunset")}
-            subtitle={[
+            subtitle={formatTimeCity(
               localSunsetClock(
                 day?.sunset_at,
                 selected?.timezone ?? timezone,
                 language,
               ),
-              city?.city,
-              city?.country,
-            ]
-              .filter(Boolean)
-              .join(" · ")}
+              [city?.city, city?.country].filter(Boolean).join(", "),
+              language,
+            )}
             onPress={() => {
               setQuery("");
               setScreen("city");
             }}
           />
-          <Row
-            icon={Moon}
-            title={
-              confirmed
-                ? t("calendar.moonConfirmed")
-                : t("calendar.moonPending")
-            }
-            subtitle={
-              confirmed
-                ? t("calendar.sightedIsrael")
-                : t("calendar.waitingIsrael")
-            }
-            confirmed={confirmed}
-          />
+          {day ? (
+            <Row
+              icon={Moon}
+              title={
+                confirmed
+                  ? t("calendar.moonConfirmed")
+                  : t("calendar.waitingIsrael")
+              }
+              subtitle={
+                confirmed && day.observation?.unaided
+                  ? t("calendar.sightedIsrael")
+                  : undefined
+              }
+              confirmed={confirmed}
+            />
+          ) : null}
+        </View>
+        <View
+          style={{
+            borderTopWidth: StyleSheet.hairlineWidth,
+            borderColor: colors.border,
+          }}
+        >
           <Row
             icon={CalendarDays}
             title={t("calendar.appointedTimes")}
-            subtitle={t("calendar.moadimYear")}
+            accessibilitySubtitle={t("calendar.moadimYear")}
             onPress={() => setScreen("moadim")}
           />
           <Row
             icon={BookOpen}
             title={t("calendar.source")}
-            subtitle={t("calendar.sourceSubtitle")}
+            accessibilitySubtitle={t("calendar.sourceSubtitle")}
             onPress={() => setScreen("sources")}
           />
         </View>

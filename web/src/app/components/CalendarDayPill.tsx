@@ -1,6 +1,7 @@
 import { CalendarDays } from "lucide-react";
 import {
 	confirmedMoadim,
+	formatBiblicalDate,
 	readingCalendarPill,
 } from "@davar/shared/calendarPresentation";
 import { useCalendar } from "../hooks/useCalendar";
@@ -20,18 +21,10 @@ export function CalendarDayPill({
 	const pill = readingCalendarPill(calendarState, showEveryDay);
 	if (!pill) return null;
 	const day = pill.kind === "day" ? pill.day : undefined;
-	const month = day?.biblical.month_id;
-	const dayNumber = day?.biblical.day ?? "";
-	const translated = month ? t(`calendar.months.${month}`) : "";
 	const label =
 		pill.kind === "status"
 			? t(pill.messageKey)
-			: month
-				? t("calendar.dayWithMonth", {
-						month: translated.startsWith("calendar.") ? month : translated,
-						day: dayNumber,
-					})
-				: t("calendar.day", { day: dayNumber });
+			: formatBiblicalDate(pill.day.biblical, language, t).label;
 	return (
 		<button
 			type="button"

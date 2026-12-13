@@ -5,6 +5,8 @@ import {
 	calendarYear,
 	confirmedMoadim,
 	dayNavLabel,
+	formatBiblicalDate,
+	formatTimeCity,
 	gregorianDateCaption,
 	localSunsetClock,
 	moedRowSubtitle,
@@ -59,12 +61,14 @@ function Row({
 	icon: Icon,
 	title,
 	subtitle,
+	hint,
 	onClick,
 	confirmed,
 }: {
 	icon: LucideIcon;
 	title: string;
 	subtitle?: string;
+	hint?: string;
 	onClick?: () => void;
 	confirmed?: boolean;
 }) {
@@ -78,6 +82,7 @@ function Row({
 			/>
 			<span className="flex min-w-0 flex-1 flex-col gap-[3px] text-start">
 				<span className="text-sm font-medium">{title}</span>
+				{hint ? <span className="sr-only">{hint}</span> : null}
 				{subtitle ? (
 					<span className="text-xs leading-[18px] text-[var(--text-secondary)]">
 						{subtitle}
@@ -100,7 +105,7 @@ function Row({
 		</>
 	);
 	const className =
-		"flex w-full min-h-[52px] items-center gap-3 border-b border-[var(--border)] py-[9px] text-[var(--text-primary)]";
+		"flex w-full min-h-[52px] items-center gap-3 py-[9px] text-[var(--text-primary)]";
 	return onClick ? (
 		<button
 			type="button"
@@ -152,10 +157,6 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 	const moadim = confirmedMoadim(day);
 
 	const rows = annualMoadim(annual, year);
-	const monthLabel = (id: string) => {
-		const value = t(`calendar.months.${id}`);
-		return value.startsWith("calendar.") ? id.replaceAll("_", " ") : value;
-	};
 	const back = () => setScreen("calendar");
 	const header = (title: string, canGoBack = true) => (
 		<header className="flex items-center gap-3">
@@ -351,8 +352,8 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 			</>
 		);
 	else {
-		const confirmed =
-			day?.month_status === "confirmed" && !!day.observation?.unaided;
+		const confirmed = day?.month_status === "confirmed";
+		const date = day && formatBiblicalDate(day.biblical, language, t);
 		content = (
 			<>
 				{header(t("calendar.title"), false)}
@@ -389,88 +390,91 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 						{isRTL ? <ChevronLeft size={22} /> : <ChevronRight size={22} />}
 					</button>
 				</div>
-				<div className="flex flex-col items-center gap-2 py-3">
-					<p
-						className="text-[72px] leading-[104px]"
-						style={{ fontFamily: "Manrope, sans-serif" }}
-					>
-						{day?.biblical.day ?? "—"}
-					</p>
-					<p className="text-xl text-[var(--text-primary)]">
-						{day?.biblical.day == null
-							? t("calendar.awaitingMoon")
-							: day.biblical.month_id
-								? monthLabel(day.biblical.month_id)
-								: t("calendar.dayOfMonth")}
-					</p>
-					{day ? (
-						<>
-							<Caption>
-								{t("calendar.rabbinicDate", {
-									day: day.rabbinic.day,
-									month: t(`calendar.rabbinicMonths.${day.rabbinic.month_id}`),
-									year: day.rabbinic.year,
-								})}
-							</Caption>
-							<Caption>
-								{gregorianDateCaption(day.civil_date, language, t)}
-							</Caption>
-						</>
-					) : null}
-					{moadim.map((id) => (
-						<button
-							key={id}
-							type="button"
-							onClick={() => setScreen("moadim")}
-							className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-glow)] px-3.5 py-2 text-xs text-[var(--accent-deep)]"
-						>
-							<CalendarDays size={14} />
-							{t(`calendar.events.${id}`)}
-						</button>
-					))}
-				</div>
+				{day && date ? (
+					<div className="flex flex-col items-center gap-1 text-center">
+						<h2 className="flex flex-col gap-1" aria-label={date.label}>
+							<span
+								className="text-[72px] leading-[1.15]"
+								style={{ fontFamily: "Manrope, sans-serif" }}
+							>
+								{day.biblical.day ?? "—"}
+							</span>
+							<span className="text-xl">{date.month}</span>
+						</h2>
+						<Caption>
+							{t("calendar.rabbinicDate", {
+								day: day.rabbinic.day,
+								month: t(`calendar.rabbinicMonths.${day.rabbinic.month_id}`),
+								year: day.rabbinic.year,
+							})}
+						</Caption>
+						<Caption>
+							{gregorianDateCaption(day.civil_date, language, t)}
+						</Caption>
+						{moadim.length > 0 ? (
+							<button
+								type="button"
+								onClick={() => setScreen("moadim")}
+								className="mt-1 inline-flex min-h-11 max-w-full items-center gap-1.5 rounded-2xl bg-[var(--accent-glow)] px-3.5 py-2 text-sm text-[var(--text-primary)]"
+							>
+								<CalendarDays
+									size={16}
+									aria-hidden="true"
+									className="shrink-0 text-[var(--accent-deep)]"
+								/>
+								<span>
+									{moadim.map((id) => t(`calendar.events.${id}`)).join(" · ")}
+								</span>
+							</button>
+						) : null}
+					</div>
+				) : null}
 				<div>
 					<Row
 						icon={Sunset}
 						title={t("calendar.localSunset")}
-						subtitle={[
+						subtitle={formatTimeCity(
 							localSunsetClock(
 								day?.sunset_at,
 								current?.timezone ?? timezone,
 								language,
 							),
-							city?.city,
-							city?.country,
-						]
-							.filter(Boolean)
-							.join(", ")}
+							[city?.city, city?.country].filter(Boolean).join(", "),
+							language,
+						)}
 						onClick={() => {
 							setQuery("");
 							setScreen("city");
 						}}
 					/>
-					<Row
-						icon={Moon}
-						title={t(
-							confirmed ? "calendar.moonConfirmed" : "calendar.moonPending",
-						)}
-						subtitle={t(
-							confirmed ? "calendar.sightedIsrael" : "calendar.waitingIsrael",
-						)}
-						confirmed={confirmed}
-					/>
-					<Row
-						icon={CalendarDays}
-						title={t("calendar.appointedTimes")}
-						subtitle={t("calendar.moadimYear")}
-						onClick={() => setScreen("moadim")}
-					/>
-					<Row
-						icon={BookOpen}
-						title={t("calendar.source")}
-						subtitle={t("calendar.sourceSubtitle")}
-						onClick={() => setScreen("sources")}
-					/>
+					{day ? (
+						<Row
+							icon={Moon}
+							title={t(
+								confirmed ? "calendar.moonConfirmed" : "calendar.waitingIsrael",
+							)}
+							subtitle={
+								confirmed && day.observation?.unaided
+									? t("calendar.sightedIsrael")
+									: undefined
+							}
+							confirmed={confirmed}
+						/>
+					) : null}
+					<div className="border-t border-[var(--border)]">
+						<Row
+							icon={CalendarDays}
+							title={t("calendar.appointedTimes")}
+							hint={t("calendar.moadimYear")}
+							onClick={() => setScreen("moadim")}
+						/>
+						<Row
+							icon={BookOpen}
+							title={t("calendar.source")}
+							hint={t("calendar.sourceSubtitle")}
+							onClick={() => setScreen("sources")}
+						/>
+					</div>
 				</div>
 				{!day && (busy || dayBusy) ? (
 					<p role="status">{t("calendar.loading")}</p>

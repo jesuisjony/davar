@@ -1,9 +1,12 @@
+import { translate } from "../i18n/useTranslation";
 import { describe, expect, test } from "bun:test";
 import {
   annualMoadim,
   calendarSources,
   confirmedMoadim,
   dayNavLabel,
+  formatBiblicalDate,
+  formatTimeCity,
   gregorianDateCaption,
   localSunsetClock,
   moedRowSubtitle,
@@ -60,6 +63,39 @@ const calendarState = (
 });
 
 describe("calendar presentation", () => {
+  for (const [language, month, unknown, named, synced] of [
+    ["en", "Month", "Month ? / Day 3", "Aviv 3", "Last sync"],
+    ["es", "Mes", "Mes ? / Día 3", "Aviv 3", "Última sincronización"],
+    ["he", "חודש", "יום 3 / חודש ?", "3 אביב", "סנכרון אחרון"],
+  ] as const) {
+    test(`biblical dates and sync text in ${language}`, () => {
+      const t = translate.bind(null, language);
+      const date = (month_id: string | null, month_ordinal: number | null) =>
+        formatBiblicalDate({ day: 3, month_id, month_ordinal }, language, t);
+      expect(date("aviv", 10).label).toBe(named);
+      expect(date(null, null)).toEqual({ month: `${month} ?`, label: unknown });
+      for (const ordinal of [1, 10, 13]) {
+        expect(date(null, ordinal).label).toBe(unknown.replace("?", String(ordinal)));
+        expect(date("untranslated", ordinal).month).toBe(`${month} ${ordinal}`);
+      }
+      for (const ordinal of [0, 1.5, 14, NaN]) {
+        expect(date("tevet", ordinal).label).toBe(unknown);
+      }
+      expect(formatBiblicalDate(
+        { day: null, month_id: "aviv", month_ordinal: 1 }, language, t,
+      ).month).toBe(t("calendar.awaitingMoon"));
+      expect(t("calendar.checked", { date: "12:00" })).toBe(`${synced}: 12:00`);
+    });
+  }
+
+  test("sunset and city keep mixed direction values separate", () => {
+    expect(formatTimeCity("18:00", "Haifa", "he")).toBe(
+      "\u206818:00\u2069 · \u2068Haifa\u2069",
+    );
+    expect(formatTimeCity("18:00", "Haifa", "es")).toBe("18:00 · Haifa");
+    expect(formatTimeCity(null, "Haifa", "en")).toBe("Haifa");
+  });
+
   test("the day nav says today on the current day and the weekday on any other day", () => {
     const copy = { today: "Today", pending: "Loading" };
     expect(dayNavLabel(true, "2026-10-19", "en", copy)).toBe("Today");
