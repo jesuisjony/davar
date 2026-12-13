@@ -104,9 +104,9 @@ export const articleRoutes = new Hono<{ Variables: AppVariables }>();
 articleRoutes.get("/articles", async (c) => {
 	const { db } = c.get("deps");
 	const params = c.req.query();
-	const page = params.page === undefined ? 1 : Number(params.page);
-	if (!Number.isInteger(page) || page < 1) throw new DomainError("invalid_page");
-	return c.json(await articlePage(db, params.locale, (page - 1) * PAGE_SIZE));
+	const offset = params.offset === undefined ? 0 : Number(params.offset);
+	if (!Number.isInteger(offset) || offset < 0) throw new DomainError("invalid_offset");
+	return c.json(await articlePage(db, params.locale, offset));
 });
 
 articleRoutes.get("/articles/:id", async (c) => {

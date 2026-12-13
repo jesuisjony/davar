@@ -1,6 +1,7 @@
 import { expect, test } from "bun:test";
 import {
 	CLOSED_CAPABILITIES,
+	capabilitiesCacheKey,
 	createCapabilitiesStore,
 	normalizeCapabilities,
 	type ProductCapabilities,
@@ -123,4 +124,134 @@ test("a failed refresh drops previously enabled capabilities", async () => {
 		capabilities: CLOSED_CAPABILITIES,
 		ready: true,
 	});
+});
+
+function memoryCache(entries: Record<string, ProductCapabilities> = {}) {
+	const values = new Map(
+		Object.entries(entries).map(([key, value]) => [key, JSON.stringify(value)]),
+	);
+	return {
+		values,
+		read: (key: string) => values.get(key) ?? null,
+		write: (key: string, value: string) => {
+			values.set(key, value);
+		},
+	};
+}
+
+const apiUrl = "https://api.davar.test";
+
+function serverApi(answer: () => Promise<ProductCapabilities>) {
+	let authenticated = false;
+	return {
+		signIn: () => {
+			authenticated = true;
+		},
+		signOut: () => {
+			authenticated = false;
+		},
+		api: {
+			baseUrl: apiUrl,
+			authenticated: () => authenticated,
+			request: () => answer(),
+		} as unknown as Pick<ProductClient, "authenticated" | "request" | "baseUrl">,
+	};
+}
+
+test("a reload shows cached capabilities before the server answers, then the server overwrites them", async () => {
+	const cache = memoryCache({
+		[capabilitiesCacheKey(apiUrl, null)]: enabled,
+	});
+	let answer = (_value: ProductCapabilities) => {};
+	const { api } = serverApi(
+		() => new Promise((resolve) => (answer = resolve)),
+	);
+	const store = createCapabilitiesStore(api, cache);
+	expect(store.getSnapshot()).toEqual({ capabilities: enabled, ready: false });
+	const refresh = store.refresh();
+	answer(CLOSED_CAPABILITIES);
+	await refresh;
+	expect(store.getSnapshot()).toEqual({
+		capabilities: CLOSED_CAPABILITIES,
+		ready: true,
+	});
+	await Promise.resolve();
+	const reloaded = createCapabilitiesStore(api, cache);
+	expect(reloaded.getSnapshot().capabilities.flags.commentary).toBe(false);
+});
+
+test("a failed refresh closes and clears the cached capabilities", async () => {
+	const cache = memoryCache({
+		[capabilitiesCacheKey(apiUrl, null)]: enabled,
+	});
+	const { api } = serverApi(async () => {
+		throw new Error("offline");
+	});
+	const store = createCapabilitiesStore(api, cache);
+	await store.refresh();
+	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	await Promise.resolve();
+	expect(
+		createCapabilitiesStore(api, cache).getSnapshot().capabilities,
+	).toEqual(CLOSED_CAPABILITIES);
+});
+
+test("switching accounts or signing out only reads that account's own cache", async () => {
+	const cache = memoryCache({
+		[capabilitiesCacheKey(apiUrl, "reader")]: enabled,
+	});
+	const pending: ((value: ProductCapabilities) => void)[] = [];
+	const { api } = serverApi(
+		() => new Promise((resolve) => pending.push(resolve)),
+	);
+	const store = createCapabilitiesStore(api, cache);
+	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	store.setOwner("reader");
+	expect(store.getSnapshot()).toEqual({ capabilities: enabled, ready: false });
+	store.setOwner("other");
+	expect(store.getSnapshot()).toEqual({
+		capabilities: CLOSED_CAPABILITIES,
+		ready: false,
+	});
+	store.setOwner(null);
+	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	for (const resolve of pending) resolve(CLOSED_CAPABILITIES);
+	await Promise.resolve();
+	await Promise.resolve();
+	expect(cache.values.get(capabilitiesCacheKey(apiUrl, "reader"))).toBe(
+		JSON.stringify(enabled),
+	);
+	expect(cache.values.has(capabilitiesCacheKey(apiUrl, "other"))).toBe(false);
+});
+
+test("an asynchronous cache read never overrides a server answer or another account", async () => {
+	const stored = JSON.stringify(enabled);
+	const reads: ((value: string | null) => void)[] = [];
+	const cache = {
+		read: () => new Promise<string | null>((resolve) => reads.push(resolve)),
+		write: () => {},
+	};
+	const { api } = serverApi(async () => CLOSED_CAPABILITIES);
+	const store = createCapabilitiesStore(api, cache);
+	store.setOwner("reader");
+	await store.refresh();
+	for (const resolve of reads) resolve(stored);
+	await Promise.resolve();
+	expect(store.getSnapshot()).toEqual({
+		capabilities: CLOSED_CAPABILITIES,
+		ready: true,
+	});
+
+	const silent = serverApi(() => new Promise(() => {}));
+	const slow = createCapabilitiesStore(silent.api, cache);
+	slow.setOwner("reader");
+	const readerRead = reads.at(-1);
+	slow.setOwner("writer");
+	const writerRead = reads.at(-1);
+	readerRead?.(stored);
+	await Promise.resolve();
+	expect(slow.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	writerRead?.(stored);
+	await Promise.resolve();
+	expect(slow.getSnapshot()).toEqual({ capabilities: enabled, ready: false });
 });

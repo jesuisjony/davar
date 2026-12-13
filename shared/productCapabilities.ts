@@ -44,8 +44,28 @@ export function normalizeCapabilities(value: unknown): ProductCapabilities {
 	};
 }
 
-// Capabilities never fall back to yesterday's enabled flags or another account's state.
-export function createCapabilitiesStore(api: Pick<ProductClient, "request" | "authenticated">) {
+export type CapabilitiesCache = {
+	read(key: string): string | null | Promise<string | null>;
+	write(key: string, value: string): void | Promise<void>;
+};
+
+function cachedCapabilities(raw: string | null): ProductCapabilities | null {
+	if (!raw) return null;
+	try {
+		return normalizeCapabilities(JSON.parse(raw));
+	} catch {
+		return null;
+	}
+}
+
+export function capabilitiesCacheKey(apiUrl: string, owner: string | null): string {
+	return `davar.capabilities:${apiUrl}:${owner === null ? "anonymous" : `account:${owner}`}`;
+}
+
+export function createCapabilitiesStore(
+	api: Pick<ProductClient, "request" | "authenticated" | "baseUrl">,
+	cache?: CapabilitiesCache,
+) {
 	let owner: string | null = null;
 	let version = 0;
 	let pending: Promise<void> | null = null;
@@ -55,20 +75,47 @@ export function createCapabilitiesStore(api: Pick<ProductClient, "request" | "au
 		state = { capabilities, ready };
 		for (const listener of listeners) listener();
 	};
+	const key = () => capabilitiesCacheKey(api.baseUrl, owner);
+	const remember = (capabilities: ProductCapabilities) => {
+		if (!cache) return;
+		const target = key();
+		void Promise.resolve()
+			.then(() => cache.write(target, JSON.stringify(capabilities)))
+			.catch(() => {});
+	};
+	function hydrate() {
+		if (!cache) return;
+		const hydrateVersion = version;
+		const apply = (raw: string | null) => {
+			const capabilities = cachedCapabilities(raw);
+			if (capabilities && hydrateVersion === version && !state.ready) publish(capabilities, false);
+		};
+		try {
+			const raw = cache.read(key());
+			if (raw instanceof Promise) raw.then(apply, () => {});
+			else apply(raw);
+		} catch {}
+	}
 	function refresh(): Promise<void> {
 		if (pending) return pending;
 		const requestVersion = version;
 		const request = api.request<ProductCapabilities>("/capabilities", { public: !api.authenticated() })
 			.then((value) => {
-				if (requestVersion === version) publish(normalizeCapabilities(value), true);
+				if (requestVersion !== version) return;
+				const capabilities = normalizeCapabilities(value);
+				publish(capabilities, true);
+				remember(capabilities);
 			})
 			.catch(() => {
-				if (requestVersion === version) publish(CLOSED_CAPABILITIES, true);
+				if (requestVersion !== version) return;
+				publish(CLOSED_CAPABILITIES, true);
+				remember(CLOSED_CAPABILITIES);
 			})
 			.finally(() => { if (pending === request) pending = null; });
 		pending = request;
 		return request;
 	}
+	hydrate();
 	return {
 		getSnapshot: () => state,
 		subscribe: (listener: () => void) => {
@@ -82,6 +129,7 @@ export function createCapabilitiesStore(api: Pick<ProductClient, "request" | "au
 			version++;
 			pending = null;
 			publish(CLOSED_CAPABILITIES, false);
+			hydrate();
 			void refresh();
 		},
 	};
