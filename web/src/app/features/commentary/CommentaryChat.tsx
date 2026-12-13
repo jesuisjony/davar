@@ -100,7 +100,7 @@ function Suggestions({
 	onPick: (question: string) => void;
 }) {
 	return (
-		<ul aria-label={label} className="flex flex-wrap gap-2">
+		<ul aria-label={label} className="flex flex-col items-end gap-2">
 			{items.map(({ key, params }) => {
 				const question = t(key, params);
 				return (
@@ -594,7 +594,9 @@ function SourceSheet({
 							dir="auto"
 							className="border-s-2 border-[var(--accent)] ps-4 text-[15px] leading-7"
 						>
-							{citation.excerpt}
+							<ReactMarkdown allowedElements={["strong"]} unwrapDisallowed>
+								{citation.excerpt}
+							</ReactMarkdown>
 						</blockquote>
 					) : null}
 					<p dir="auto" className="text-[13px] text-[var(--text-secondary)]">

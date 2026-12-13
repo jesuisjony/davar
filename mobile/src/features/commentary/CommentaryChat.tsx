@@ -11,7 +11,7 @@ import {
 	TextInput,
 	View,
 } from "react-native";
-import Markdown from "react-native-markdown-display";
+import Markdown, { MarkdownIt } from "react-native-markdown-display";
 import MaskedView from "@react-native-masked-view/masked-view";
 import { LinearGradient } from "expo-linear-gradient";
 import {
@@ -541,9 +541,12 @@ export function Suggestions({
 	onPick: (question: string) => void;
 }) {
 	const { t } = useTranslation();
-	const { colors, row, start } = useChatColors();
+	const { colors, rtl, start } = useChatColors();
 	return (
-		<View accessibilityLabel={label} style={{ flexDirection: row, flexWrap: "wrap", gap: 8 }}>
+		<View
+			accessibilityLabel={label}
+			style={{ flexDirection: "column", alignItems: rtl ? "flex-start" : "flex-end", gap: 8 }}
+		>
 			{items.map(({ key, params }) => {
 				const question = t(key, params);
 				return (
@@ -636,6 +639,8 @@ export function Notice({
 	);
 }
 
+const excerptMarkdown = MarkdownIt("zero").enable("emphasis");
+
 export function SourceSheet({
 	citation,
 	onClose,
@@ -654,23 +659,36 @@ export function SourceSheet({
 			onClose={onClose}
 		>
 			{citation?.excerpt ? (
-				<Text
-					selectable
+				<Markdown
+					markdownit={excerptMarkdown}
+					rules={{
+						textgroup: (node, children, _parents, styles) => (
+							<Text key={node.key} selectable style={styles.textgroup}>
+								{children}
+							</Text>
+						),
+					}}
 					style={{
-						fontFamily: "Inter_400Regular",
-						fontSize: 15,
-						lineHeight: 24,
-						color: colors.textPrimary,
-						textAlign: start,
-						writingDirection: rtl ? "rtl" : "ltr",
-						borderLeftWidth: rtl ? 0 : 2,
-						borderRightWidth: rtl ? 2 : 0,
-						borderColor: accent,
-						paddingHorizontal: 14,
+						textgroup: {
+							fontFamily: "Inter_400Regular",
+							fontSize: 15,
+							lineHeight: 24,
+							color: colors.textPrimary,
+							textAlign: start,
+							writingDirection: rtl ? "rtl" : "ltr",
+						},
+						strong: { fontFamily: "Inter_700Bold" },
+						body: {
+							borderLeftWidth: rtl ? 0 : 2,
+							borderRightWidth: rtl ? 2 : 0,
+							borderColor: accent,
+							paddingHorizontal: 14,
+						},
+						paragraph: { marginTop: 0, marginBottom: 0 },
 					}}
 				>
 					{citation.excerpt}
-				</Text>
+				</Markdown>
 			) : null}
 			{citation ? (
 				<>

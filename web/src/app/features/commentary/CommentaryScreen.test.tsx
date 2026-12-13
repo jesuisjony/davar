@@ -488,6 +488,35 @@ test("citation markers become numbered chips that open their source", async () =
 	expect(ui.queryByRole("dialog", { name: "Reviewed source" })).toBeNull();
 });
 
+test("citation excerpts render Hebrew bold spans and keep embedded HTML inert", async () => {
+	serveChat(
+		async () => ({ id: "a1" }),
+		threadWith("A definition [1].", [
+			{
+				...source,
+				excerpt: '**(אל)** como poder, **(אלוה)** <img src="unsafe">',
+			},
+		]),
+	);
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	ask(ui, "What does this mean?");
+	fireEvent.click(
+		await waitFor(() =>
+			ui.getByRole("button", { name: "Source 1: Reviewed source — Meaning" }),
+		),
+	);
+	const sheet = ui.getByRole("dialog", { name: "Reviewed source" });
+	const excerpt = sheet.querySelector("blockquote");
+	expect(excerpt?.dir).toBe("auto");
+	expect(excerpt?.textContent).toContain("(אל) como poder, (אלוה)");
+	expect(excerpt?.textContent).not.toContain("**");
+	expect(
+		Array.from(sheet.querySelectorAll("strong"), (node) => node.textContent),
+	).toEqual(["(אל)", "(אלוה)"]);
+	expect(sheet.querySelector("img")).toBeNull();
+});
+
 test("Enter sends the question and Shift+Enter keeps writing", async () => {
 	serveChat(async () => ({ id: "a1" }));
 	await capabilitiesStore.refresh();
@@ -648,6 +677,13 @@ test("an answer can be copied and regenerated in place", async () => {
 	]);
 });
 
+function expectSenderStack(list: HTMLElement, direction: "ltr" | "rtl") {
+	expect(list.closest("[dir]")?.getAttribute("dir")).toBe(direction);
+	expect(Array.from(list.classList)).toEqual(
+		expect.arrayContaining(["flex", "flex-col", "items-end"]),
+	);
+}
+
 test("starter questions follow the passage in Hebrew and fill the composer", async () => {
 	serveChat(async () => ({ id: "a1" }));
 	await capabilitiesStore.refresh();
@@ -668,6 +704,7 @@ test("starter questions follow the passage in Hebrew and fill the composer", asy
 			}}
 		/>,
 	);
+	expectSenderStack(ui.getByRole("list", { name: "שאלות מוצעות" }), "rtl");
 	fireEvent.click(ui.getByRole("button", { name: "מה פירוש בראשית 1:1?" }));
 	expect((ui.getByLabelText("שאלו") as HTMLTextAreaElement).value).toBe(
 		"מה פירוש בראשית 1:1?",
@@ -765,6 +802,7 @@ test("suggested follow-ups after an answer ask the next question", async () => {
 	const followUps = await waitFor(() =>
 		ui.getByRole("list", { name: "Suggested follow-ups" }),
 	);
+	expectSenderStack(followUps, "ltr");
 	fireEvent.click(
 		within(followUps).getByRole("button", {
 			name: "What else does “Reviewed source” teach?",
