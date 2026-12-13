@@ -86,7 +86,11 @@ export function ProductSignIn({
 				className="space-y-5 text-[var(--text-primary)]"
 			>
 				<p className="text-center leading-relaxed">
-					{t(account ? "settings.account.linkDescription" : "settings.account.description")}
+					{t(
+						account
+							? "settings.account.linkDescription"
+							: "settings.account.description",
+					)}
 				</p>
 				<div className="flex flex-col gap-3">
 					{SIGN_IN_PROVIDERS.filter((id) => id !== "email").map((id) => {

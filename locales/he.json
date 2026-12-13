@@ -344,7 +344,7 @@
       "saved": "הגדרות הקריאה נשמרו.",
       "loaded": "הגדרות החשבון נטענו.",
       "emailPlaceholder": "name@example.com",
-      "invalidEmail": "יש להזין כתובת דוא״ל תקינה, לדוגמה name@example.com.",
+      "invalidEmail": "יש להזין כתובת דוא״ל תקינה.",
       "allowTelegram": "אישור התראות בטלגרם",
       "missingCode": "קוד ההתחברות חסר."
     },
