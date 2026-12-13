@@ -331,3 +331,29 @@ def test_g3134_two_word_lemma_keeps_both_transliteration_words():
     }
     format_greek_definitions([row])
     assert row["text_es"] == "μαρὰν ἀθά marán adsa de origen caldeo"
+
+
+def test_published_greek_definitions_preserve_source_words_references_and_hebrew():
+    entries = json.loads((LEXICON / "custom_definitions.json").read_text(encoding="utf-8"))
+    sources = {}
+    for key, entry in entries.items():
+        for row in entry["definitions"]:
+            source = row["source"]
+            if not source.startswith("tcysite-greek-"):
+                continue
+            path = LEXICON.parent / "raw/tcysite" / row["source_file"]
+            if path not in sources:
+                sources[path] = json.loads(path.read_text(encoding="utf-8"))
+            raw = sources[path]
+            index = row["source_row"]
+            if source == "tcysite-greek-master":
+                item = raw["items"][int(index)]
+                before = clean_html(item.get("entrada_impresa")) + " " + clean_html(item.get("definicion"))
+            elif source == "tcysite-greek-strong":
+                before = clean_html(raw["e"][index][3])
+            else:
+                before = clean_html(raw["e"][index])
+            try:
+                assert_lossless(before, row["text_es"])
+            except AssertionError as error:
+                raise AssertionError((key, source, index, error)) from error
