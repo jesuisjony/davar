@@ -1,6 +1,7 @@
 import * as Updates from "expo-updates";
 import React, { createContext, useContext, useEffect, useState } from "react";
-import { AppState } from "react-native";
+import { useTranslation } from "@/src/i18n/useTranslation";
+import { Alert, AppState } from "react-native";
 import { createUpdateService, type UpdateStatus } from "@/src/services/updates";
 
 const metadata = {
@@ -40,7 +41,16 @@ export function UpdatesProvider({ children }: React.PropsWithChildren) {
     return () => subscription.remove();
   }, [service]);
 
-  const { enabled, check, restart } = service;
+  const { enabled, check } = service;
+  const { t } = useTranslation();
+  async function restart() {
+    try {
+      await service.restart();
+    } catch {
+      Alert.alert(t("settings.updates.title"), t("settings.updates.error"));
+    }
+  }
+
   return (
     <UpdatesContext.Provider
       value={{ ...metadata, status, enabled, check, restart }}

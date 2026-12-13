@@ -104,3 +104,14 @@ test("development and disabled builds ignore checks, pending updates and restart
     expect(client.reloadAsync).not.toHaveBeenCalled();
   }
 });
+
+test("a failed restart can be retried offline without checking again", async () => {
+  const { service, client, statuses } = setup();
+  service.markPending();
+  client.reloadAsync.mockRejectedValueOnce(new Error("reload failed"));
+  await expect(service.restart()).rejects.toThrow("reload failed");
+  expect(statuses.at(-1)).toBe("ready");
+  await service.restart();
+  expect(client.reloadAsync).toHaveBeenCalledTimes(2);
+  expect(client.checkForUpdateAsync).not.toHaveBeenCalled();
+});

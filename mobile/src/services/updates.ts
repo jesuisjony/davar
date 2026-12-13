@@ -77,11 +77,7 @@ export function createUpdateService(
     },
     async restart() {
       if (!isReady()) return;
-      try {
-        await client.reloadAsync();
-      } catch {
-        publish("error");
-      }
+      await client.reloadAsync();
     },
   };
 }
