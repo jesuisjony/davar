@@ -99,6 +99,9 @@ function normalizeMarkers(raw: string): string {
 		)
 		.replace(/\(\s*((?:\[\d+\]\s*)+)\)/g, (_, group: string) => group.replace(/\s+/g, ""))
 		.replace(/([.!?])[ \t]*((?:\[\d+\])+)/g, " $2$1")
+		.split("\n")
+		.filter((line) => !/^[-*•]$/.test(stripMarkers(line).trim()))
+		.join("\n")
 		.trim();
 }
 
