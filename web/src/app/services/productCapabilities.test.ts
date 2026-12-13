@@ -11,6 +11,8 @@ import en from "../../../../locales/en.json" with { type: "json" };
 import es from "../../../../locales/es.json" with { type: "json" };
 import he from "../../../../locales/he.json" with { type: "json" };
 
+const apiUrl = "https://api.davar.test";
+
 const enabled: ProductCapabilities = {
 	flags: {
 		ai_provider_connections: false,
@@ -78,6 +80,7 @@ test("logout clears enabled capabilities immediately and discards late account r
 	const requests: { public: boolean }[] = [];
 	let authenticated = true;
 	const api = {
+		baseUrl: apiUrl,
 		authenticated: () => authenticated,
 		request: (_path: string, options: { public: boolean }) => {
 			requests.push(options);
@@ -85,7 +88,7 @@ test("logout clears enabled capabilities immediately and discards late account r
 				responses.push(resolve),
 			);
 		},
-	} as Pick<ProductClient, "authenticated" | "request">;
+	} as Pick<ProductClient, "authenticated" | "request" | "baseUrl">;
 	const store = createCapabilitiesStore(api);
 	store.setOwner("reader");
 	const first = store.refresh();
@@ -109,12 +112,13 @@ test("logout clears enabled capabilities immediately and discards late account r
 test("a failed refresh drops previously enabled capabilities", async () => {
 	let offline = false;
 	const api = {
+		baseUrl: apiUrl,
 		authenticated: () => false,
 		request: async () => {
 			if (offline) throw new Error("offline");
 			return enabled;
 		},
-	} as Pick<ProductClient, "authenticated" | "request">;
+	} as Pick<ProductClient, "authenticated" | "request" | "baseUrl">;
 	const store = createCapabilitiesStore(api);
 	await store.refresh();
 	expect(store.getSnapshot().capabilities.ai.available).toBe(true);
@@ -138,8 +142,6 @@ function memoryCache(entries: Record<string, ProductCapabilities> = {}) {
 		},
 	};
 }
-
-const apiUrl = "https://api.davar.test";
 
 function serverApi(answer: () => Promise<ProductCapabilities>) {
 	let authenticated = false;
