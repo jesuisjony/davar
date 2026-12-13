@@ -155,7 +155,7 @@ bun run jobs:notify     # Telegram outbox delivery
 bun run import:qahal / import:articles / import:observations  # IMPORT_FILE=... [APPLY=1]
 bun run import:knowledge  # SHAUL_DIR=<clean Shaul checkout> [APPLY=1]; re-importing the previous checkout rolls back
 bun run build:articles  # SHAUL_DIR=<clean Shaul checkout> [OUTPUT=articles.json]; writes the import:articles payload
-bun run operator:issue-invitation   # print a 7-digit code, 30 days, 100 uses
+bun run operator:issue-invitation   # print an 8-digit code, 30 days, 100 uses
 bun run operator:verify-leader      # USER_ID=... sets leader_verified for an eligible leader
 # From the repo root. The job commands call the same functions as the scheduler.
 bun scripts/control/index.ts job sync_calendar_observations

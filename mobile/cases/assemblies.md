@@ -11,6 +11,14 @@ steps:
   - app.press: Assemblies
   - app.wait: "route:assemblies"
   - app.see: { testId: assemblies-access, timeoutMs: 10000 }
+  - app.type: { testId: assemblies-code-input, text: "0123456" }
+  - app.see: { text: "Continue" }
+  - app.press: Continue
+  - app.see: { text: "Back" }
+  - app.press: Back
+  - app.type: { testId: assemblies-code-input, text: "01234567" }
+  - app.see: { text: "Back" }
+  - app.press: Back
   - app.deeplink: "davar://auth/callback?code=qa-leader"
   - app.see: { testId: assemblies-area-row, timeoutMs: 10000 }
   - app.press: "#assemblies-area-row"
@@ -41,6 +49,6 @@ steps:
   - app.see: { text: "Miriam", timeoutMs: 5000 }
 
 expected: |
-  Guest lands on the access code screen; authenticated leader can open the free
+  Guest reaches sign-in with Continue at seven digits and automatically at eight. An authenticated leader can open the free
   radius slider, confirm join request withdrawal via 18B, edit the founding year
   on Manage (20), and add a person via the 21B sheet.

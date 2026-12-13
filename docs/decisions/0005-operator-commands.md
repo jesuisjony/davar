@@ -8,7 +8,7 @@ Rails `davar:issue_invitation` prints a random 7-digit code and stores its diges
 
 `bun run operator:issue-invitation` and `bun run operator:verify-leader` are operator commands. They are not HTTP routes.
 
-The invitation command draws an integer in `0...10**7`, prints it zero-padded to 7 digits, and stores `accessCodeDigest` of that string with `max_uses` 100 and `expires_at` 30 days of 86400 seconds. A missing `USER_ID` fails with `USER_ID is required`. A missing or non-uuid id fails with `Couldn't find User with 'id'=...`. An ineligible user fails with `Eligible male leader onboarding required` and the flag stays false. An eligible user gets `leader_verified` set. The endorsement routes are unchanged.
+The invitation command draws an integer in `0...10**8`, prints it zero-padded to 8 digits, and stores `accessCodeDigest` of that string with `max_uses` 100 and `expires_at` 30 days of 86400 seconds. A missing `USER_ID` fails with `USER_ID is required`. A missing or non-uuid id fails with `Couldn't find User with 'id'=...`. An ineligible user fails with `Eligible male leader onboarding required` and the flag stays false. An eligible user gets `leader_verified` set. The endorsement routes are unchanged.
 
 ## Alternatives
 
