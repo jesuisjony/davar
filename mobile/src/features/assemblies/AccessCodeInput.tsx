@@ -44,6 +44,7 @@ export function AccessCodeInput({
     >
       {/* One native input preserves paste, backspace, and screen reader editing. */}
       <TextInput
+        testID="assemblies-code-input"
         accessibilityLabel={label}
         value={displayValue}
         onChangeText={(text) => {

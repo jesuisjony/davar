@@ -4,6 +4,7 @@ import { eq, sql } from "drizzle-orm";
 import { accessCodes, endorsements, users } from "../src/db/schema.js";
 import { accessCodeDigest } from "../src/services/admissions.js";
 import {
+	invitationCode,
 	issueInvitation,
 	LEADER_ELIGIBILITY_ERROR,
 	verifyLeader,
@@ -56,10 +57,15 @@ async function runCommand(
 }
 
 describe("operator invitation", () => {
-	test("stores a zero-padded 7-digit code for 30 days and 100 uses", async () => {
+	test("accepts the largest eight-digit code and rejects overflow", () => {
+		expect(invitationCode(99_999_999)).toBe("99999999");
+		expect(() => invitationCode(100_000_000)).toThrow("out of range");
+	});
+
+	test("stores a zero-padded 8-digit code for 30 days and 100 uses", async () => {
 		const now = new Date("2026-10-07T12:00:00.000Z");
 		const code = await issueInvitation(testDb().db, { now, value: 42 });
-		expect(code).toBe("0000042");
+		expect(code).toBe("00000042");
 		const row = await testDb()
 			.db.select()
 			.from(accessCodes)
@@ -76,7 +82,7 @@ describe("operator invitation", () => {
 		const result = await runCommand("src/jobs/issue-invitation.ts");
 		const after = Date.now();
 		expect(result.code).toBe(0);
-		expect(result.out).toMatch(/^\d{7}\n$/);
+		expect(result.out).toMatch(/^\d{8}\n$/);
 		const code = result.out.trim();
 		const row = await testDb()
 			.db.select()

@@ -682,20 +682,27 @@ describe("Assemblies invitation UI", () => {
 	);
 	test("numeric entry carries the code through sign-in and redeems once", async () => {
 		const ui = render(entry(null));
-		fireEvent.change(ui.getByRole("textbox", { name: "Access code" }), {
-			target: { value: "1234567" },
-		});
+		const input = ui.getByRole("textbox", { name: "Access code" });
+		expect(ui.container.querySelectorAll(".assemblies-code-slot")).toHaveLength(
+			8,
+		);
+		fireEvent.change(input, { target: { value: "0123456" } });
+		expect(
+			dom.sessionStorage.getItem("davar.assemblies.pendingCode"),
+		).toBeNull();
+		fireEvent.change(input, { target: { value: "01234567" } });
 		await waitFor(() =>
 			expect(ui.getByRole("button", { name: "Sign in" })).toBeTruthy(),
 		);
 		expect(dom.sessionStorage.getItem("davar.assemblies.pendingCode")).toBe(
-			"1234567",
+			"01234567",
 		);
 		const onAccount = spyOn({ update: accountChanged }, "update");
 		request.mockResolvedValueOnce(reader as never);
 		ui.rerender(entry({ ...reader, admitted: false }, onAccount));
 		await waitFor(() => expect(onAccount).toHaveBeenCalledTimes(1));
 		expect(request.mock.calls[0][0]).toBe("/account/admission");
+		expect(request.mock.calls[0][1]?.body).toEqual({ code: "01234567" });
 		expect(
 			dom.sessionStorage.getItem("davar.assemblies.pendingCode"),
 		).toBeNull();
@@ -704,7 +711,7 @@ describe("Assemblies invitation UI", () => {
 		request.mockRejectedValueOnce(new ProductApiError("invalid_code", 403));
 		const ui = render(entry({ ...reader, admitted: false }));
 		fireEvent.change(ui.getByRole("textbox", { name: "Access code" }), {
-			target: { value: "7654321" },
+			target: { value: "76543210" },
 		});
 		await waitFor(() => expect(ui.getByRole("alert")).toBeTruthy());
 		expect(
@@ -714,7 +721,7 @@ describe("Assemblies invitation UI", () => {
 		).toBe("true");
 		request.mockResolvedValueOnce(reader as never);
 		fireEvent.change(ui.getByRole("textbox", { name: "Access code" }), {
-			target: { value: "1234567" },
+			target: { value: "01234567" },
 		});
 		await waitFor(() => expect(request).toHaveBeenCalledTimes(2));
 	});
@@ -740,7 +747,7 @@ describe("Assemblies invitation UI", () => {
 		expect(ui.getByRole("textbox").getAttribute("dir")).toBe("ltr");
 	});
 	test("signing out clears invitation state and returns to code entry", async () => {
-		dom.sessionStorage.setItem("davar.assemblies.pendingCode", "1234567");
+		dom.sessionStorage.setItem("davar.assemblies.pendingCode", "01234567");
 		const ui = render(entry(reader));
 		expect(ui.getByText("Assemblies opened")).toBeTruthy();
 		ui.rerender(entry(null));
@@ -753,7 +760,9 @@ describe("Assemblies invitation UI", () => {
 	});
 	test("back clears a pending invitation and does not auto-redeem later", async () => {
 		const ui = render(entry(null));
-		fireEvent.change(ui.getByRole("textbox"), { target: { value: "1234567" } });
+		fireEvent.change(ui.getByRole("textbox"), {
+			target: { value: "01234567" },
+		});
 		await waitFor(() =>
 			expect(ui.getByRole("button", { name: "Back" })).toBeTruthy(),
 		);
@@ -838,6 +847,7 @@ test("leading-zero invitations remain seven-digit strings through persistence an
 	fireEvent.change(ui.getByRole("textbox", { name: "Access code" }), {
 		target: { value: "0000427" },
 	});
+	fireEvent.click(ui.getByRole("button", { name: "Continue" }));
 	await waitFor(() =>
 		expect(ui.getByRole("button", { name: "Sign in" })).toBeTruthy(),
 	);

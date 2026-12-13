@@ -4,7 +4,10 @@ import {
 	normalizeAccessCode,
 } from "../../../../shared/assemblyAccessCode";
 
-const CODE_SLOTS = [0, 1, 2, 3, 4, 5, 6] as const;
+const CODE_SLOTS = Array.from(
+	{ length: ACCESS_CODE_LENGTH },
+	(_, index) => index,
+);
 
 export function AccessCodeInput({
 	id,

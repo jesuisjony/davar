@@ -31,7 +31,12 @@ import { productApi, useSession } from "../account/session";
 import { SignIn } from "../account/SignIn";
 import { Action, Page, useProductStyle } from "../product/ui";
 import { AccessCodeInput } from "./AccessCodeInput";
-import { isCompleteAccessCode, normalizeAccessCode } from "./accessCode";
+import {
+  ACCESS_CODE_LENGTH,
+  LEGACY_ACCESS_CODE_LENGTH,
+  isCompleteAccessCode,
+  normalizeAccessCode,
+} from "./accessCode";
 import {
   clearPendingAssemblyCode,
   hasSeenAssembliesSplash,
@@ -60,6 +65,8 @@ export function AssembliesEntry({ children }: { children: ReactNode }) {
   const hasIdentity = !!account?.providers.length;
   const hasAccess = hasIdentity && !!account?.admitted;
   const working = busy || pasting;
+  const legacy = code.length === LEGACY_ACCESS_CODE_LENGTH;
+  const actionLabel = t(legacy ? "assemblies.continue" : "assemblies.paste");
 
   useEffect(() => {
     let active = true;
@@ -304,7 +311,8 @@ export function AssembliesEntry({ children }: { children: ReactNode }) {
               onChange={(value) => {
                 setCode(value);
                 setError("");
-                if (isCompleteAccessCode(value)) void continueFromHome(value);
+                if (value.length === ACCESS_CODE_LENGTH)
+                  void continueFromHome(value);
               }}
               editable={!working && sessionReady}
               onSubmit={() => void continueFromHome()}
@@ -319,13 +327,15 @@ export function AssembliesEntry({ children }: { children: ReactNode }) {
             ) : null}
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel={t("assemblies.paste")}
+              accessibilityLabel={actionLabel}
               accessibilityState={{
                 disabled: working || !sessionReady,
                 busy: working,
               }}
               disabled={working || !sessionReady}
-              onPress={() => void pasteFromClipboard()}
+              onPress={() =>
+                void (legacy ? continueFromHome() : pasteFromClipboard())
+              }
               style={({ pressed }) => [
                 styles.button,
                 {
@@ -343,9 +353,7 @@ export function AssembliesEntry({ children }: { children: ReactNode }) {
                 {working ? (
                   <ActivityIndicator color="#FFFFFF" />
                 ) : (
-                  <Text style={styles.buttonLabel}>
-                    {t("assemblies.paste")}
-                  </Text>
+                  <Text style={styles.buttonLabel}>{actionLabel}</Text>
                 )}
               </LinearGradient>
             </Pressable>

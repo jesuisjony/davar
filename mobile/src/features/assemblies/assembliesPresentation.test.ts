@@ -42,7 +42,8 @@ describe("shared Assemblies behavior on mobile", () => {
   test("invitation normalization preserves leading zeroes and rejects incomplete codes", () => {
     expect(normalizeAccessCode(" 012-3456 ")).toBe("0123456");
     expect(isCompleteAccessCode("0123456")).toBe(true);
-    for (const value of ["", "123456", "12345678", "DAVAR01"]) expect(isCompleteAccessCode(value)).toBe(false);
+    expect(isCompleteAccessCode("01234567")).toBe(true);
+    for (const value of ["", "123456", "123456789", "DAVAR01"]) expect(isCompleteAccessCode(value)).toBe(false);
   });
   test("city coordinates at zero are valid and missing or non-finite values are not", () => {
     expect(hasAssemblyLocation({latitude: 0, longitude: 0})).toBe(true);

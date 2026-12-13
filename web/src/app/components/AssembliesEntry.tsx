@@ -10,7 +10,9 @@ import {
 	useState,
 } from "react";
 import {
+	ACCESS_CODE_LENGTH,
 	isCompleteAccessCode,
+	LEGACY_ACCESS_CODE_LENGTH,
 	normalizeAccessCode,
 } from "../../../../shared/assemblyAccessCode";
 import { type AppLanguage, useTranslation } from "../hooks/useTranslation";
@@ -63,6 +65,8 @@ export function AssembliesEntry({
 	const hasIdentity = !!account?.providers.length;
 	const hasAccess = hasIdentity && !!account?.admitted;
 	const working = busy || pasting;
+	const legacy = code.length === LEGACY_ACCESS_CODE_LENGTH;
+	const actionLabel = t(legacy ? "assemblies.continue" : "assemblies.paste");
 
 	useEffect(() => {
 		if (stage !== "splash") return;
@@ -240,7 +244,8 @@ export function AssembliesEntry({
 					onChange={(value) => {
 						setCode(value);
 						setErrorKey("");
-						if (isCompleteAccessCode(value)) void continueFromHome(value);
+						if (value.length === ACCESS_CODE_LENGTH)
+							void continueFromHome(value);
 					}}
 				/>
 				{error ? (
@@ -253,7 +258,9 @@ export function AssembliesEntry({
 					type="button"
 					disabled={working || !sessionReady}
 					aria-busy={working}
-					onClick={() => void pasteFromClipboard()}
+					onClick={() =>
+						void (legacy ? continueFromHome() : pasteFromClipboard())
+					}
 				>
 					{working ? (
 						<LoaderCircle
@@ -261,7 +268,7 @@ export function AssembliesEntry({
 							aria-label={t("common.loading")}
 						/>
 					) : (
-						t("assemblies.paste")
+						actionLabel
 					)}
 				</button>
 			</form>

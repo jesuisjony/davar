@@ -5,7 +5,8 @@ import { accessCodeDigest } from "./admissions.js";
 import { decJson } from "./fields.js";
 import { completedOnboarding, type Profile } from "./profiles.js";
 
-const INVITATION_SPAN = 10 ** 7;
+const INVITATION_LENGTH = 8;
+const INVITATION_SPAN = 10 ** INVITATION_LENGTH;
 const INVITATION_DAYS = 30;
 const INVITATION_MAX_USES = 100;
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -18,7 +19,7 @@ export function invitationCode(value: number): string {
 	if (!Number.isInteger(value) || value < 0 || value >= INVITATION_SPAN) {
 		throw new Error("Invitation code is out of range");
 	}
-	return String(value).padStart(7, "0");
+	return String(value).padStart(INVITATION_LENGTH, "0");
 }
 
 export function randomInvitationValue(): number {
