@@ -15,6 +15,8 @@ import {
   useSafeAreaInsets,
 } from "react-native-safe-area-context";
 
+import { useUpdates } from "@/src/providers/UpdatesProvider";
+import { updatePresentation } from "@/src/services/updatePresentation";
 import { SettingsResources } from "@/src/components/SettingsResources";
 import { PillToggle } from "@/src/components/ui/PillToggle";
 import { SettingsDropdown } from "@/src/components/ui/SettingsDropdown";
@@ -92,6 +94,13 @@ const createStyles = (
       textAlign: isRTL ? "right" : "left",
       writingDirection: isRTL ? "rtl" : "ltr",
     },
+    updateDetail: {
+      fontFamily: typography.families.latinUI,
+      fontSize: typography.sizes.caption,
+      color: colors.textSecondary,
+      textAlign: isRTL ? "right" : "left",
+      writingDirection: isRTL ? "rtl" : "ltr",
+    },
     destructive: {
       color: dark ? "#FF8DA2" : "#D4183D",
     },
@@ -137,6 +146,13 @@ export default function SettingsScreen() {
     () => createStyles(colors, isRTL, state.themeMode === "dark"),
     [colors, isRTL, state.themeMode],
   );
+  const updates = useUpdates();
+  const { action, busy, buttonKey, messageKey } = updatePresentation(
+    updates.status,
+  );
+  const updateDisabled = !updates.enabled || busy;
+  const metadataValue = (value: string | null) =>
+    isRTL ? `\u2066${value ?? "—"}\u2069` : (value ?? "—");
   const greekAvailable = isGreekBesorahEnabled({
     EXPO_PUBLIC_GREEK_PREVIEW_ENABLED:
       process.env.EXPO_PUBLIC_GREEK_PREVIEW_ENABLED,
@@ -426,6 +442,44 @@ export default function SettingsScreen() {
           state.translationOnly,
           handleDisabledHebrewOptionPress,
         )}
+        <View style={{ gap: spacing[1] }}>
+          <View style={styles.row}>
+            <Text style={styles.label}>{t("settings.updates.title")}</Text>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={{ disabled: updateDisabled, busy }}
+              disabled={updateDisabled}
+              onPress={updates[action]}
+              style={({ pressed }) => [
+                styles.accountAction,
+                { minHeight: 44 },
+                (pressed || !updates.enabled) && { opacity: 0.55 },
+              ]}
+            >
+              <Text
+                accessibilityLiveRegion="polite"
+                style={styles.accountActionText}
+              >
+                {t(buttonKey)}
+              </Text>
+            </Pressable>
+          </View>
+          <Text style={styles.updateDetail}>
+            {t("settings.updates.metadata", {
+              runtime: metadataValue(updates.runtimeVersion),
+              channel: metadataValue(updates.channel),
+              build:
+                updates.isEmbeddedLaunch || !updates.updateId
+                  ? t("settings.updates.embedded")
+                  : metadataValue(updates.updateId),
+            })}
+          </Text>
+          {messageKey && (
+            <Text accessibilityLiveRegion="polite" style={styles.updateDetail}>
+              {t(messageKey)}
+            </Text>
+          )}
+        </View>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={t("settings.clearStorage.title")}

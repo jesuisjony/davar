@@ -324,6 +324,19 @@
   },
   "settings": {
     "title": "הגדרות",
+    "updates": {
+      "title": "עדכונים",
+      "metadata": "גרסת סביבת הריצה {runtime} · ערוץ {channel} · {build}",
+      "embedded": "גרסה מובנית",
+      "check": "בדיקת עדכונים",
+      "checking": "בודק…",
+      "downloading": "מוריד…",
+      "ready": "העדכון מוכן — הפעלה מחדש",
+      "upToDate": "האפליקציה מעודכנת",
+      "error": "העדכון נכשל. נא לנסות שוב.",
+      "banner": "העדכון מוכן · הפעלה מחדש",
+      "dismiss": "סגירת הודעת העדכון"
+    },
     "sections": {
       "general": "כללי",
       "offline": "לא מקוון"

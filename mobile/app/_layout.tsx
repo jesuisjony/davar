@@ -22,6 +22,8 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { BottomSheetModalProvider } from "@gorhom/bottom-sheet";
 
 import { destinationById } from "@davar/shared/destinations";
+import { UpdateBanner } from "@/src/components/UpdateBanner";
+import { UpdatesProvider } from "@/src/providers/UpdatesProvider";
 import { AppProvider } from "@/src/providers/AppProvider";
 import { ErrorBoundary } from "@/src/components/ErrorBoundary";
 import { useTranslation } from "@/src/i18n/useTranslation";
@@ -99,39 +101,42 @@ export default function RootLayout() {
         <BottomSheetModalProvider>
           <ErrorBoundary>
             <AppProvider>
-              <Stack initialRouteName="splash">
-                <Stack.Screen name="splash" options={{ headerShown: false }} />
-                <Stack.Screen
-                  name="(tabs)"
-                  options={({ route }) => {
-                    const focusedTab =
-                      getFocusedRouteName(route) ?? homeDestination.id;
-                    const tabTitles: Record<string, string> = {
-                      [homeDestination.id]: t("tabs.home"),
-                      [verseDestination.id]: t("tabs.verse"),
-                      [settingsDestination.id]: t("tabs.settings"),
-                    };
+              <UpdatesProvider>
+                <Stack initialRouteName="splash">
+                  <Stack.Screen name="splash" options={{ headerShown: false }} />
+                  <Stack.Screen
+                    name="(tabs)"
+                    options={({ route }) => {
+                      const focusedTab =
+                        getFocusedRouteName(route) ?? homeDestination.id;
+                      const tabTitles: Record<string, string> = {
+                        [homeDestination.id]: t("tabs.home"),
+                        [verseDestination.id]: t("tabs.verse"),
+                        [settingsDestination.id]: t("tabs.settings"),
+                      };
 
-                    return {
-                      headerShown: false,
-                      title: tabTitles[focusedTab] ?? t("tabs.home"),
-                    };
-                  }}
-                />
-                <Stack.Screen
-                  name="modal"
-                  options={{
-                    presentation: "modal",
-                    title: t("navigation.modal"),
-                  }}
-                />
-                <Stack.Screen
-                  name="verse-detail"
-                  options={{
-                    title: t("navigation.instances"),
-                  }}
-                />
-              </Stack>
+                      return {
+                        headerShown: false,
+                        title: tabTitles[focusedTab] ?? t("tabs.home"),
+                      };
+                    }}
+                  />
+                  <Stack.Screen
+                    name="modal"
+                    options={{
+                      presentation: "modal",
+                      title: t("navigation.modal"),
+                    }}
+                  />
+                  <Stack.Screen
+                    name="verse-detail"
+                    options={{
+                      title: t("navigation.instances"),
+                    }}
+                  />
+                </Stack>
+                <UpdateBanner />
+              </UpdatesProvider>
               <StatusBar style={themeMode === "dark" ? "light" : "dark"} />
             </AppProvider>
           </ErrorBoundary>
