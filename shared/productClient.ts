@@ -57,7 +57,7 @@ export class ProductClient {
 	private generation = 0;
 	private keys = new Set<string>();
 	constructor(
-		private baseUrl: string,
+		readonly baseUrl: string,
 		private storage: CacheStorage,
 		private transport: ProductTransport = (url, init) =>
 			globalThis.fetch(url, init),

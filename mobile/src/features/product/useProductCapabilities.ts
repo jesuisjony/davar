@@ -1,9 +1,13 @@
 import { useEffect, useSyncExternalStore } from "react";
 import { AppState } from "react-native";
+import AsyncStorage from "@react-native-async-storage/async-storage";
 import { createCapabilitiesStore } from "@davar/shared/productCapabilities";
 import { productApi, useSession } from "../account/session";
 
-export const capabilitiesStore = createCapabilitiesStore(productApi);
+export const capabilitiesStore = createCapabilitiesStore(productApi, {
+  read: (key) => AsyncStorage.getItem(key),
+  write: (key, value) => AsyncStorage.setItem(key, value),
+});
 capabilitiesStore.setOwner(useSession.getState().account?.id ?? null);
 useSession.subscribe((state) =>
   capabilitiesStore.setOwner(state.account?.id ?? null),
