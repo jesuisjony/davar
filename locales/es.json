@@ -604,6 +604,7 @@
     "preposition": "Preposición",
     "tapToNavigate": "Toca para navegar",
     "noMeanings": "Aún no hay sentidos.",
+    "instanceCounts": "Total {total} · Tanaj {tanakh} · Besorah {besorah}",
     "noInstances": "Aún no hay instancias.",
     "loadingDefinitions": "Cargando definiciones...",
     "contextualRelation": "Relación contextual entre idiomas",

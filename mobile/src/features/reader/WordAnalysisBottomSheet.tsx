@@ -1,5 +1,6 @@
 import { verseRefFromDisplayId } from "@davar/shared/contextualRelationships";
 import { formatDefinitionMeaningForDisplay } from "@davar/shared/definitionMeanings";
+import { getInstanceCounts } from "@davar/shared/instanceCounts";
 import { instanceSurface } from "@davar/shared/instanceSurface";
 import {
   GREEK_RECORDED_REVISION,
@@ -40,7 +41,7 @@ import { router } from "expo-router";
 import { getColors, radii, spacing, typography } from "@/src/theme";
 import { getNavigationDockContentPadding } from "@/src/constants/navigationDock";
 import { useAppStore, type AppState } from "@/src/store/useAppStore";
-import { formatVerseRef } from "@davar/shared/formatVerseRef";
+import { formatVerseRef, parseVerseReference } from "@davar/shared/formatVerseRef";
 import type { DisplayWord } from "@/src/services/scripture";
 import {
   stripCantillation,
@@ -679,6 +680,13 @@ const createStyles = (
       textAlign: "center",
       lineHeight: 22,
     },
+    instanceCounts: {
+      fontFamily: typography.families.latinUI,
+      fontSize: typography.sizes.caption,
+      color: colors.textSecondary,
+      textAlign: "center",
+      marginBottom: spacing[3],
+    },
     instancesContainer: {
       flexDirection: "row",
       flexWrap: "wrap",
@@ -687,20 +695,20 @@ const createStyles = (
     instancePill: {
       flexDirection: "row",
       alignItems: "center",
-      paddingVertical: spacing[2],
-      paddingHorizontal: spacing[3],
+      paddingVertical: spacing[1],
+      paddingHorizontal: spacing[2],
       borderRadius: radii.full,
-      backgroundColor: colors.surface,
-      borderWidth: 1,
+      backgroundColor: colors.surfaceElevated,
+      borderWidth: StyleSheet.hairlineWidth,
       borderColor: colors.border,
     },
     instancePillPressed: {
-      backgroundColor: colors.primaryLight,
+      opacity: 0.7,
       borderColor: colors.primary,
     },
     instanceRef: {
       fontFamily: typography.families.latinUI,
-      fontSize: typography.sizes.bodySmall,
+      fontSize: typography.sizes.caption,
       color: colors.textPrimary,
       fontWeight: "500",
     },
@@ -765,124 +773,6 @@ const createStyles = (
       marginTop: spacing[1],
     },
   });
-};
-
-// Map of book abbreviations to book IDs
-const bookAbbreviations: Record<string, string> = {
-  Gen: "genesis",
-  Exod: "exodus",
-  Ex: "exodus",
-  Lev: "leviticus",
-  Num: "numbers",
-  Deut: "deuteronomy",
-  Josh: "joshua",
-  Judg: "judges",
-  Ruth: "ruth",
-  "1Sam": "samuel1",
-  "2Sam": "samuel2",
-  "1Kgs": "kings1",
-  "2Kgs": "kings2",
-  "1Chr": "chronicles1",
-  "2Chr": "chronicles2",
-  Ezra: "ezra",
-  Neh: "nehemiah",
-  Esth: "esther",
-  Job: "job",
-  Ps: "psalms",
-  Prov: "proverbs",
-  Eccl: "ecclesiastes",
-  Song: "songofsolomon",
-  Isa: "isaiah",
-  Jer: "jeremiah",
-  Lam: "lamentations",
-  Ezek: "ezekiel",
-  Dan: "daniel",
-  Hos: "hosea",
-  Joel: "joel",
-  Amos: "amos",
-  Obad: "obadiah",
-  Jonah: "jonah",
-  Mic: "micah",
-  Nah: "nahum",
-  Hab: "habakkuk",
-  Zeph: "zephaniah",
-  Hag: "haggai",
-  Zech: "zechariah",
-  Mal: "malachi",
-  Matt: "matthew",
-  Mark: "mark",
-  Luke: "luke",
-  John: "john",
-  Acts: "acts",
-  Rom: "romans",
-  "1Cor": "corinthians1",
-  "2Cor": "corinthians2",
-  Gal: "galatians",
-  Eph: "ephesians",
-  Phil: "philippians",
-  Col: "colossians",
-  "1Thess": "thessalonians1",
-  "2Thess": "thessalonians2",
-  "1Tim": "timothy1",
-  "2Tim": "timothy2",
-  Titus: "titus",
-  Phlm: "philemon",
-  Heb: "hebrews",
-  Jas: "james",
-  "1Pet": "peter1",
-  "2Pet": "peter2",
-  "1John": "john1",
-  "2John": "john2",
-  "3John": "john3",
-  Jude: "jude",
-  Rev: "revelation",
-};
-
-const normalizedBookAbbreviations: Record<string, string> =
-  Object.entries(bookAbbreviations).reduce<Record<string, string>>(
-    (acc, [abbr, bookId]) => {
-      acc[abbr.toLowerCase()] = bookId;
-      return acc;
-    },
-    {},
-  );
-
-// Parse verse reference like "Gen 1:1" to verse ID like "genesis-1-1"
-const parseVerseReference = (ref: string): string | null => {
-  const normalizedRef = ref.trim();
-  if (!normalizedRef) {
-    return null;
-  }
-
-  // Supported formats:
-  // - Dot format from lexicon data: "gen.1.1"
-  // - Human-readable format: "Gen 1:1"
-  const dotMatch = normalizedRef.match(/^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)$/);
-  const spacedMatch = normalizedRef
-    .replace(/\s+/g, " ")
-    .match(/^([1-3]?[A-Za-z]+)\s+(\d+):(\d+)$/);
-
-  const match = dotMatch ?? spacedMatch;
-  if (!match) {
-    return null;
-  }
-
-  const [, bookAbbr, chapterValue, verseValue] = match;
-  const bookId = normalizedBookAbbreviations[bookAbbr.toLowerCase()];
-  if (!bookId) return null;
-
-  const chapter = Number.parseInt(chapterValue, 10);
-  const verse = Number.parseInt(verseValue, 10);
-  if (
-    !Number.isFinite(chapter) ||
-    chapter <= 0 ||
-    !Number.isFinite(verse) ||
-    verse <= 0
-  ) {
-    return null;
-  }
-
-  return `${bookId}-${chapter}-${verse}`;
 };
 
 const normalizeOfflineInstances = (occurrences: unknown): string[] => {
@@ -963,7 +853,7 @@ const WordAnalysisBottomSheetComponent = (
     (state: AppState) => state.hebrewFontScale,
   );
   const language = useAppStore((state: AppState) => state.language);
-  const { t } = useTranslation();
+  const { t, isRTL } = useTranslation();
   const colors = getColors(themeMode);
   const styles = useMemo(
     () => createStyles(colors, hebrewFontScale),
@@ -1518,9 +1408,10 @@ const WordAnalysisBottomSheetComponent = (
     return getDssCommentaryForLanguage(language, word);
   }, [language, word]);
 
+  const instanceCounts = getInstanceCounts(strongNumber);
   const isQumranTab = hasDssVariant && activeTab === "qumran";
   const activeStrongNumber = isQumranTab ? dssStrongNumber : strongNumber;
-  const occurrencesCount = lexiconEntry?.occurrences_count ?? 0;
+  const occurrencesCount = instanceCounts?.total ?? lexiconEntry?.occurrences_count ?? 0;
 
   return (
     <BottomSheet
@@ -1571,7 +1462,7 @@ const WordAnalysisBottomSheetComponent = (
                   {wordTransliteration}
                 </Text>
               ) : null}
-              {occurrencesCount > 0 && !isQumranTab && (
+              {occurrencesCount > 0 && activeTab === "masoretic" && (
                 <Text style={styles.occurrencesText}>
                   {t("wordCard.appearsCount", {
                     count: occurrencesCount,
@@ -1958,8 +1849,18 @@ const WordAnalysisBottomSheetComponent = (
                 <Text style={styles.sectionLabel}>
                   {t("wordCard.appearsIn")}
                 </Text>
+                {instanceCounts ? (
+                  <Text style={styles.instanceCounts}>
+                    {t("wordCard.instanceCounts", instanceCounts)}
+                  </Text>
+                ) : null}
                 {lexiconEntry?.instances?.length || word?.instances?.length ? (
-                  <View style={styles.instancesContainer}>
+                  <View
+                    style={[
+                      styles.instancesContainer,
+                      { direction: isRTL ? "rtl" : "ltr" },
+                    ]}
+                  >
                     {(
                       (lexiconEntry?.instances ?? word?.instances ?? []) as (
                         | string
@@ -1975,6 +1876,8 @@ const WordAnalysisBottomSheetComponent = (
                         return (
                           <Pressable
                             key={`${verseRef}-${index}`}
+                            accessibilityRole="button"
+                            hitSlop={spacing[1]}
                             style={({ pressed }) => [
                               styles.instancePill,
                               pressed && styles.instancePillPressed,
@@ -1990,7 +1893,9 @@ const WordAnalysisBottomSheetComponent = (
                               }
                             }}
                           >
-                            <Text style={styles.instanceRef}>{formatVerseRef(verseRef, language)}</Text>
+                            <Text style={styles.instanceRef}>
+                              {formatVerseRef(verseRef, language)}
+                            </Text>
                           </Pressable>
                         );
                       })}
@@ -1999,10 +1904,10 @@ const WordAnalysisBottomSheetComponent = (
                       word?.instances?.length ??
                       0) > 10 ? (
                       <Pressable
-                        style={styles.showMoreButton}
+                        style={styles.instancePill}
                         onPress={() => setShowAllInstances(true)}
                       >
-                        <Text style={styles.showMoreText}>
+                        <Text style={styles.instanceRef}>
                           {t("wordCard.showMore", {
                             count:
                               (lexiconEntry?.instances?.length ??

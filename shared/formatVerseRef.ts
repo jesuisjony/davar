@@ -1,89 +1,116 @@
+import { BOOKS, type BookRecord } from "./books";
+
 type Language = "en" | "es" | "he";
 
 const DISPLAY_ABBREV: Record<string, { en: string; es: string }> = {
-  gen: { en: "Gen", es: "Gén" },
-  exod: { en: "Exod", es: "Éx" },
-  ex: { en: "Exod", es: "Éx" },
-  lev: { en: "Lev", es: "Lev" },
-  num: { en: "Num", es: "Núm" },
-  deut: { en: "Deut", es: "Dt" },
-  josh: { en: "Josh", es: "Jos" },
-  judg: { en: "Judg", es: "Jue" },
+  genesis: { en: "Gen", es: "Gén" },
+  exodus: { en: "Exod", es: "Éx" },
+  leviticus: { en: "Lev", es: "Lev" },
+  numbers: { en: "Num", es: "Núm" },
+  deuteronomy: { en: "Deut", es: "Dt" },
+  joshua: { en: "Josh", es: "Jos" },
+  judges: { en: "Judg", es: "Jue" },
   ruth: { en: "Ruth", es: "Rut" },
-  "1sam": { en: "1 Sam", es: "1 Sam" },
-  "2sam": { en: "2 Sam", es: "2 Sam" },
-  "1kgs": { en: "1 Kgs", es: "1 Re" },
-  "2kgs": { en: "2 Kgs", es: "2 Re" },
-  "1chr": { en: "1 Chr", es: "1 Cró" },
-  "2chr": { en: "2 Chr", es: "2 Cró" },
+  samuel1: { en: "1 Sam", es: "1 Sam" },
+  samuel2: { en: "2 Sam", es: "2 Sam" },
+  kings1: { en: "1 Kgs", es: "1 Re" },
+  kings2: { en: "2 Kgs", es: "2 Re" },
+  chronicles1: { en: "1 Chr", es: "1 Cró" },
+  chronicles2: { en: "2 Chr", es: "2 Cró" },
   ezra: { en: "Ezra", es: "Esd" },
-  neh: { en: "Neh", es: "Neh" },
-  esth: { en: "Esth", es: "Est" },
+  nehemiah: { en: "Neh", es: "Neh" },
+  esther: { en: "Esth", es: "Est" },
   job: { en: "Job", es: "Job" },
-  ps: { en: "Ps", es: "Sal" },
-  prov: { en: "Prov", es: "Prov" },
-  eccl: { en: "Eccl", es: "Ecl" },
-  song: { en: "Song", es: "Cnt" },
-  isa: { en: "Isa", es: "Is" },
-  jer: { en: "Jer", es: "Jer" },
-  lam: { en: "Lam", es: "Lam" },
-  ezek: { en: "Ezek", es: "Ez" },
-  dan: { en: "Dan", es: "Dn" },
-  hos: { en: "Hos", es: "Os" },
+  psalms: { en: "Ps", es: "Sal" },
+  proverbs: { en: "Prov", es: "Prov" },
+  ecclesiastes: { en: "Eccl", es: "Ecl" },
+  songofsolomon: { en: "Song", es: "Cnt" },
+  isaiah: { en: "Isa", es: "Is" },
+  jeremiah: { en: "Jer", es: "Jer" },
+  lamentations: { en: "Lam", es: "Lam" },
+  ezekiel: { en: "Ezek", es: "Ez" },
+  daniel: { en: "Dan", es: "Dn" },
+  hosea: { en: "Hos", es: "Os" },
   joel: { en: "Joel", es: "Jl" },
   amos: { en: "Amos", es: "Am" },
-  obad: { en: "Obad", es: "Abd" },
+  obadiah: { en: "Obad", es: "Abd" },
   jonah: { en: "Jonah", es: "Jon" },
-  mic: { en: "Mic", es: "Miq" },
-  nah: { en: "Nah", es: "Nah" },
-  hab: { en: "Hab", es: "Hab" },
-  zeph: { en: "Zeph", es: "Sof" },
-  hag: { en: "Hag", es: "Ag" },
-  zech: { en: "Zech", es: "Zac" },
-  mal: { en: "Mal", es: "Mal" },
-  matt: { en: "Matt", es: "Mt" },
+  micah: { en: "Mic", es: "Miq" },
+  nahum: { en: "Nah", es: "Nah" },
+  habakkuk: { en: "Hab", es: "Hab" },
+  zephaniah: { en: "Zeph", es: "Sof" },
+  haggai: { en: "Hag", es: "Ag" },
+  zechariah: { en: "Zech", es: "Zac" },
+  malachi: { en: "Mal", es: "Mal" },
+  matthew: { en: "Matt", es: "Mt" },
   mark: { en: "Mark", es: "Mc" },
   luke: { en: "Luke", es: "Lc" },
   john: { en: "John", es: "Jn" },
   acts: { en: "Acts", es: "Hch" },
-  rom: { en: "Rom", es: "Rom" },
-  "1cor": { en: "1 Cor", es: "1 Cor" },
-  "2cor": { en: "2 Cor", es: "2 Cor" },
-  gal: { en: "Gal", es: "Gál" },
-  eph: { en: "Eph", es: "Ef" },
-  phil: { en: "Phil", es: "Flp" },
-  col: { en: "Col", es: "Col" },
-  "1thess": { en: "1 Thess", es: "1 Tes" },
-  "2thess": { en: "2 Thess", es: "2 Tes" },
-  "1tim": { en: "1 Tim", es: "1 Tim" },
-  "2tim": { en: "2 Tim", es: "2 Tim" },
+  romans: { en: "Rom", es: "Rom" },
+  corinthians1: { en: "1 Cor", es: "1 Cor" },
+  corinthians2: { en: "2 Cor", es: "2 Cor" },
+  galatians: { en: "Gal", es: "Gál" },
+  ephesians: { en: "Eph", es: "Ef" },
+  philippians: { en: "Phil", es: "Flp" },
+  colossians: { en: "Col", es: "Col" },
+  thessalonians1: { en: "1 Thess", es: "1 Tes" },
+  thessalonians2: { en: "2 Thess", es: "2 Tes" },
+  timothy1: { en: "1 Tim", es: "1 Tim" },
+  timothy2: { en: "2 Tim", es: "2 Tim" },
   titus: { en: "Titus", es: "Tit" },
-  phlm: { en: "Phlm", es: "Flm" },
-  heb: { en: "Heb", es: "Heb" },
-  jas: { en: "Jas", es: "Stg" },
-  "1pet": { en: "1 Pet", es: "1 Pe" },
-  "2pet": { en: "2 Pet", es: "2 Pe" },
-  "1john": { en: "1 John", es: "1 Jn" },
-  "2john": { en: "2 John", es: "2 Jn" },
-  "3john": { en: "3 John", es: "3 Jn" },
+  philemon: { en: "Phlm", es: "Flm" },
+  hebrews: { en: "Heb", es: "Heb" },
+  james: { en: "Jas", es: "Stg" },
+  peter1: { en: "1 Pet", es: "1 Pe" },
+  peter2: { en: "2 Pet", es: "2 Pe" },
+  john1: { en: "1 John", es: "1 Jn" },
+  john2: { en: "2 John", es: "2 Jn" },
+  john3: { en: "3 John", es: "3 Jn" },
   jude: { en: "Jude", es: "Jud" },
-  rev: { en: "Rev", es: "Ap" },
+  revelation: { en: "Rev", es: "Ap" },
 };
 
-/**
- * Format a raw lexicon verse reference for display.
- * Input:  "gen.1.1" or "1chr.9.27"
- * Output: "Gen 1:1" or "1 Chr 9:27" (language-aware)
- */
-export const formatVerseRef = (raw: string, lang?: Language): string => {
-  const parts = raw.split(".");
-  if (parts.length < 3) return raw;
-  const [book, chapter, verse] = parts;
-  const key = book.toLowerCase();
-  const displayLang = lang === "es" ? "es" : "en";
-  const entry = DISPLAY_ABBREV[key];
-  const displayBook = entry
-    ? entry[displayLang]
-    : book.charAt(0).toUpperCase() + book.slice(1);
-  return `${displayBook} ${chapter}:${verse}`;
+const bookByAlias = new Map<string, BookRecord>();
+for (const book of BOOKS) {
+  const aliases = [
+    book.id,
+    book.oe,
+    book.usfx,
+    DISPLAY_ABBREV[book.id].en,
+    book.id.replace(/^(.+)([123])$/, "$2$1"),
+  ];
+  if (book.id === "exodus") aliases.push("Ex");
+  for (const alias of aliases) {
+    if (alias) bookByAlias.set(alias.toLowerCase().replaceAll(" ", ""), book);
+  }
+}
+
+const readReference = (raw: string) => {
+  const match = raw.trim().match(
+    /^(Hutter )?([1-3]?\s*[a-z]+[1-3]?)(?:\.\s*|\s+)(\d+)[.:](\d+)((?:[-–,;]\s*(?:\d+:)?\d+)*)(?:\s+[\u0590-\u05ff ]+)?$/i,
+  );
+  if (!match) return null;
+  const [, source, alias, chapterText, verseText, suffix] = match;
+  const book = bookByAlias.get(alias.toLowerCase().replace(/\s+/g, ""));
+  const chapter = Number(chapterText);
+  const verse = Number(verseText);
+  if (!book || !Number.isSafeInteger(chapter) || !Number.isSafeInteger(verse)) {
+    return null;
+  }
+  if (chapter < 1 || verse < 1) return null;
+  return { source, book, chapter, verse, suffix };
+};
+
+export const parseVerseReference = (raw: string): string | null => {
+  const ref = readReference(raw);
+  return ref ? `${ref.book.id}-${ref.chapter}-${ref.verse}` : null;
+};
+
+export const formatVerseRef = (raw: string, lang: Language = "en"): string => {
+  const ref = readReference(raw);
+  if (!ref) return raw;
+  const { source, book, chapter, verse, suffix } = ref;
+  const label = lang === "he" ? book.hebrew_name : DISPLAY_ABBREV[book.id][lang];
+  return `${source ?? ""}${label} ${chapter}:${verse}${suffix}`;
 };

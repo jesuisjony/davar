@@ -1,6 +1,7 @@
 import { formatDefinitionMeaningForDisplay } from "@davar/shared/definitionMeanings";
 import type { VerseRef } from "@davar/shared/contextualRelationships";
 import { formatVerseRef } from "@davar/shared/formatVerseRef";
+import { getInstanceCounts } from "@davar/shared/instanceCounts";
 import { X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { useTranslation } from "../../hooks/useTranslation";
@@ -148,7 +149,8 @@ export function WordCard({
 	verse = null,
 	rawStrong,
 }: WordCardProps) {
-	const { t } = useTranslation(language);
+	const { t, isRTL } = useTranslation(language);
+	const instanceCounts = getInstanceCounts(strongNumber);
 	const [activeTab, setActiveTab] = useState<
 		"masoretic" | "qumran" | "instances"
 	>("masoretic");
@@ -1236,7 +1238,7 @@ export function WordCard({
 			) : (
 				<div className="space-y-6 text-center pb-6">
 					{/* Instances Section */}
-					<div className="pb-6">
+					<div className="pb-6" dir={isRTL ? "rtl" : "ltr"}>
 						<h3
 							className="mb-4"
 							style={{
@@ -1250,28 +1252,26 @@ export function WordCard({
 						>
 							{t("wordCard.tapToNavigate")}
 						</h3>
-						<div className="grid grid-cols-3 gap-2">
+						{instanceCounts && (
+							<p className="mb-3 text-xs text-[var(--text-secondary)]">
+								{t("wordCard.instanceCounts", instanceCounts)}
+							</p>
+						)}
+						<div className="flex flex-wrap gap-2">
 							{displayedData.instances.length > 0 ? (
 								instanceItems.map((item) => (
 									<button
 										type="button"
 										key={item.key}
 										onClick={() => onInstanceClick(item.value.verse)}
-										className="py-4 transition-all hover:bg-[var(--accent)] hover:text-[var(--accent-foreground)] rounded-[20px]"
-										style={{
-											backgroundColor: "var(--muted)",
-											fontFamily: "'Inter', sans-serif",
-											fontSize: "13px",
-											fontWeight: 600,
-											color: "var(--foreground)",
-										}}
+										className="rounded-full bg-[var(--muted)] px-2 py-1 text-xs font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--accent)] hover:text-[var(--accent-foreground)]"
 									>
 										{formatVerseRef(item.value.verse, language)}
 									</button>
 								))
 							) : (
 								<div
-									className="col-span-3 text-sm text-[var(--text-secondary)]"
+									className="text-sm text-[var(--text-secondary)]"
 									style={{ fontFamily: "'Inter', sans-serif" }}
 								>
 									{t("wordCard.noInstances")}
