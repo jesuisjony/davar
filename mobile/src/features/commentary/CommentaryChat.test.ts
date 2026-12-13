@@ -1,0 +1,93 @@
+import { expect, mock, test } from "bun:test";
+import { createElement, type ReactNode } from "react";
+
+const { renderToStaticMarkup } = import.meta.require("react-dom/server");
+
+let rtl = false;
+mock.module("../product/ui", () => ({
+  useProductStyle: () => ({ colors: {}, rtl }),
+}));
+mock.module("@/src/i18n/useTranslation", () => ({
+  useTranslation: () => ({ t: (key: string) => key }),
+}));
+mock.module("react-native", () => ({
+  Platform: { select: ({ ios }: { ios: unknown }) => ios },
+  StyleSheet: { create: Object, flatten: (style: unknown) => style },
+  View: "div",
+  Linking: {},
+  TouchableWithoutFeedback: "a",
+  AccessibilityInfo: {},
+  Animated: {},
+  Easing: {},
+  Modal: "div",
+  Pressable: "button",
+  ScrollView: "div",
+  TextInput: "input",
+  Text: ({
+    children,
+    style,
+    selectable,
+  }: {
+    children: ReactNode;
+    style: { fontWeight?: string };
+    selectable?: boolean;
+  }) =>
+    style?.fontWeight === "bold"
+      ? createElement("strong", null, children)
+      : selectable
+        ? createElement("span", null, children)
+        : children,
+}));
+mock.module("react-native-fit-image", () => ({ default: "img" }));
+mock.module("@react-native-masked-view/masked-view", () => ({
+  default: "div",
+}));
+mock.module("expo-linear-gradient", () => ({ LinearGradient: "div" }));
+mock.module("lucide-react-native", () => ({
+  ArrowUp: "i",
+  BookOpen: "i",
+  Check: "i",
+  ChevronDown: "i",
+  Copy: "i",
+  ExternalLink: "i",
+  Lock: "i",
+  Pencil: "i",
+  RefreshCw: "i",
+  Square: "i",
+  X: "i",
+}));
+
+const { Question, Suggestions, SourceSheet } = await import("./CommentaryChat");
+
+for (const direction of ["ltr", "rtl"]) {
+  test(`suggestions stack on the question side in ${direction}`, () => {
+    rtl = direction === "rtl";
+    const suggestions = Suggestions({
+      label: "Questions",
+      items: [{ key: "Why?" }, { key: "How?" }],
+      onPick: mock(),
+    });
+    expect(suggestions.props.style).toMatchObject({
+      flexDirection: "column",
+      alignItems: Question({ text: "Why?" }).props.style.alignItems,
+    });
+  });
+}
+
+test("source sheets render mixed Hebrew emphasis in selectable text", () => {
+  const sheet = SourceSheet({
+    citation: {
+      source_id: "study",
+      source_url: "https://example.test",
+      revision: "1",
+      attribution: "Study",
+      excerpt: "**(אל)** como poder, **(אלוה)**",
+    },
+    onClose: mock(),
+    onOpen: mock(),
+  });
+  const excerpt = renderToStaticMarkup(sheet.props.children[0]);
+  expect(excerpt).toContain(
+    "<span><strong>(אל)</strong> como poder, <strong>(אלוה)</strong></span>",
+  );
+});
