@@ -8,7 +8,7 @@ const capabilities = {
 		ai_shared_openrouter: true,
 		assemblies: true,
 		commentary: true,
-		account_sign_in: false,
+		account_sign_in: true,
 	},
 	ai: { available: true, shared_openrouter: true, providers: [] },
 };
@@ -87,12 +87,30 @@ function qaAccount() {
 	};
 }
 
+let emailRequests = 0;
 const server = Bun.serve({
 	hostname: "127.0.0.1",
 	port: Number(process.env.CASES_PORT ?? 8130),
 	async fetch(request) {
 		const { pathname } = new URL(request.url);
 		if (pathname.endsWith("/capabilities")) return Response.json(capabilities);
+		if (pathname.endsWith("/auth/providers"))
+			return Response.json({
+				providers: [
+					{ id: "google", available: true },
+					{ id: "apple", available: false },
+					{ id: "facebook", available: false },
+					{ id: "telegram", available: false },
+					{ id: "x", available: false },
+					{ id: "email", available: true },
+				],
+			});
+		if (pathname.endsWith("/auth/email/start") && request.method === "POST") {
+			const { email } = (await request.json()) as { email: string };
+			if (++emailRequests !== 1 || email !== "reader@example.com")
+				return new Response("Unexpected email request", { status: 400 });
+			return Response.json({ email_sent: true });
+		}
 		if (pathname.endsWith("/auth/guest") && request.method === "POST")
 			return Response.json({ token: "case-guest-token" });
 		if (pathname.endsWith("/auth/exchange") && request.method === "POST")
