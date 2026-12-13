@@ -173,7 +173,7 @@ def classify_term(value: Any) -> str:
     return "unknown"
 
 
-def clean_html(value: Any) -> str:
+def clean_html(value: Any, *, preserve_slots: bool = False) -> str:
     from .definition_hygiene import strip_definition_controls
 
     text = str(value or "")
@@ -183,7 +183,7 @@ def clean_html(value: Any) -> str:
     text = re.sub(r"<[^>]+>", "", text)
     text = html.unescape(text).replace("\xa0", " ")
     text = re.sub(r"[ \t]+", " ", text).strip()
-    return strip_definition_controls(text)
+    return text if preserve_slots else strip_definition_controls(text)
 
 
 def strong_core(value: str) -> tuple[int, str] | None:
@@ -533,7 +533,7 @@ def import_data(source_root: Path) -> dict[str, Any]:
             term=lemma,
             transliteration=transliteration,
             language="greek",
-            text_es=clean_html(row.get("definicion")),
+            text_es=clean_html(row.get("definicion"), preserve_slots=True),
             context=str(row.get("entrada_impresa") or "").strip(),
             source="tcysite-greek-master",
             source_file="greek/masterdiccionario.json",
@@ -548,9 +548,13 @@ def import_data(source_root: Path) -> dict[str, Any]:
     stats["output_entries"] = len(output)
     stats["fallback_rows_reported"] = len(fallback_rows)
 
+    from .definition_hygiene import format_greek_definitions
     from .tcysite_review import REPORT_PATH as REVIEW_REPORT_PATH, apply_reviews, load_decisions
 
     review_report = apply_reviews(output, load_decisions())
+
+    for entry in output.values():
+        format_greek_definitions(entry.get("definitions", []))
     write_json(CUSTOM_PATH, output)
     write_json(REVIEW_REPORT_PATH, review_report)
     report = {

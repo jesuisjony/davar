@@ -217,7 +217,9 @@ export const structureDefinitionMeanings = <T extends DefinitionMeaningInput>(
 			text: stripDefinitionControls(definition.text ?? ""),
 		}))
 		.filter((definition) => Boolean(definition.text.trim()))
-		.filter((definition) => !isBdbTechnicalScrap(definition.text)) as T[];
+		.filter(
+			(definition) => !isBdb(definition) || !isBdbTechnicalScrap(definition.text),
+		) as T[];
 
 	const empty: StructuredDefinitionMeanings<T> = {
 		gloss: [],

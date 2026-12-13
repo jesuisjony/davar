@@ -1,6 +1,8 @@
 """Phase 3 definition hygiene: BiDi strip, gloss length, fuller-in-primary."""
 
 import json
+import re
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -9,6 +11,7 @@ from scripts.dict.definition_hygiene import (
     DEFAULT_MAX_GLOSS_CHARS,
     audit_custom_definitions,
     audit_entry_definitions,
+    format_greek_definitions,
     has_forbidden_controls,
     is_detail_definition,
     strip_definition_controls,
@@ -221,3 +224,136 @@ def test_a_batch_whose_glosses_moved_up_one_definition_is_reported():
     ]
 
     assert len(reported) >= 5
+
+
+def assert_lossless(before: str, after: str):
+    def spanish_words(text):
+        words = re.findall(r"[a-záéíóúüñ]+", text.replace("ß", "á").lower())
+        return Counter(word for word in words if re.search("[a-z]", word))
+
+    def references(text):
+        refs = re.findall(r"\b\d?[A-ZÁÉÍÓÚ][a-záéíóú]*\.?\s*\d+:\d+(?:-\d+)?", text)
+        return Counter(re.sub(r"\s+", "", ref) for ref in refs)
+
+    def hebrew(text):
+        return Counter(re.findall("[\u0590-\u05ff]", text))
+
+    for tokens in (spanish_words, references, hebrew):
+        lost = tokens(before) - tokens(after)
+        assert not lost, (tokens.__name__, lost)
+
+
+def test_g2098_strong_and_master_restore_lemma_and_tuggy_hebrew_losslessly():
+    strong = {
+        "source": "tcysite-greek-strong",
+        "term": "εὐαγγέλιον",
+        "text_es": "εὐáíγέλéοí euanguélion de lo mismo que G2097 ; buen mensaje, i.e. el evangelio :- evangelio. ----",
+    }
+    detail = {
+        "source": "tcysite-greek-detail",
+        "term": "εὐαγγέλιον",
+        "text_es": (
+            "εὐáíγέλéοí\n\neuanguélion\n\nbuen mensaje:- evangelio.\n\n----\n\n"
+            "Diccionario Tuggy\n\nεὐαγγέλιον, ου, τό. Buena nueva, evangelio :"
+            "בְּשׂוֹרָה , בְּשׂרָה , 2Sa 4:10. Mat 4:23; Mar 1:14-15.\n\n----\n\n"
+            "Diccionario Vine NT\n\nmßs tarde εὐáíγέλéοí.¶"
+        ),
+    }
+    master = {
+        "source": "tcysite-greek-master",
+        "term": "εὐαγγέλιον",
+        "context": "εὐαγγέλιον, ου, τό.",
+        "text_es": "Buena nueva, evangelio: \u202b\u202c \u202b \u202c, \u202b\u202c \u202b \u202c, .; Flm. 13.",
+    }
+    rows = [strong, detail, master]
+    originals = [row["text_es"] for row in rows]
+    format_greek_definitions(rows)
+    for before, row in zip(originals, rows, strict=True):
+        assert_lossless(before, row["text_es"])
+    assert strong["text_es"] == (
+        "εὐαγγέλιον euanguélion de lo mismo que G2097; buen mensaje, i.e. el evangelio: evangelio."
+    )
+    assert detail["text_es"].startswith("εὐαγγέλιον\n")
+    assert detail["text_es"].endswith("más tarde εὐαγγέλιον.")
+    assert "----" not in detail["text_es"]
+    assert master["text_es"].startswith("εὐαγγέλιον, ου, τό. Buena nueva, evangelio:")
+    assert "בְּשׂוֹרָה, בְּשׂרָה" in master["text_es"]
+    assert "Flm. 13." in master["text_es"]
+    formatted = [row.copy() for row in rows]
+    format_greek_definitions(rows)
+    assert rows == formatted
+
+
+def test_master_leaves_ambiguous_hebrew_slots_unfilled():
+    detail = {
+        "source": "tcysite-greek-detail",
+        "term": "εὐαγγέλιον",
+        "text_es": "εὐαγγέλιον\n\nDiccionario Tuggy\n\nεὐαγγέλιον, ου, τό. Buena nueva: בְּשׂוֹרָה, בְּשׂרָה.",
+    }
+    master = {
+        "source": "tcysite-greek-master",
+        "term": "εὐαγγέλιον",
+        "context": "εὐαγγέλιον, ου, τό.",
+        "text_es": "Buena nueva: \u202b\u202c.",
+    }
+    format_greek_definitions([detail, master])
+    assert "Buena nueva" in master["text_es"]
+    assert not re.search("[\u0590-\u05ff]", master["text_es"])
+
+
+def test_g3021_master_rejoins_split_headword_and_removes_orphan_punctuation():
+    row = {
+        "source": "tcysite-greek-master",
+        "term": "λευκαίνω",
+        "context": "λευκαίνω. (fut.",
+        "text_es": "λευκανῶ; 1 aor. ἐλεύκανα; perf. pas. λελεύκασµαι). Blanquear, emblanquecer. N. T. ,.",
+    }
+    format_greek_definitions([row])
+    assert row["text_es"] == (
+        "λευκαίνω. (fut. λευκανῶ; 1 aor. ἐλεύκανα; perf. pas. λελεύκασμαι). "
+        "Blanquear, emblanquecer. N. T."
+    )
+
+
+@pytest.mark.parametrize("source", ["tcysite-greek-strong", "tcysite-greek-detail"])
+def test_d7989026_placeholder_does_not_replace_spanish_explanation(source):
+    text = "Debido a algunos cambios en el sistema de numeración no se incluyeron palabras griegas."
+    row = {"source": source, "term": "－", "text_es": text}
+    format_greek_definitions([row])
+    assert row["text_es"] == text
+
+
+def test_g3134_two_word_lemma_keeps_both_transliteration_words():
+    row = {
+        "source": "tcysite-greek-strong",
+        "term": "μαρὰν ἀθά",
+        "text_es": "μáñὰí� marán adsa de origen caldeo",
+    }
+    format_greek_definitions([row])
+    assert row["text_es"] == "μαρὰν ἀθά marán adsa de origen caldeo"
+
+
+def test_published_greek_definitions_preserve_source_words_references_and_hebrew():
+    entries = json.loads((LEXICON / "custom_definitions.json").read_text(encoding="utf-8"))
+    sources = {}
+    for key, entry in entries.items():
+        for row in entry["definitions"]:
+            source = row["source"]
+            if not source.startswith("tcysite-greek-"):
+                continue
+            path = LEXICON.parent / "raw/tcysite" / row["source_file"]
+            if path not in sources:
+                sources[path] = json.loads(path.read_text(encoding="utf-8"))
+            raw = sources[path]
+            index = row["source_row"]
+            if source == "tcysite-greek-master":
+                item = raw["items"][int(index)]
+                before = clean_html(item.get("entrada_impresa")) + " " + clean_html(item.get("definicion"))
+            elif source == "tcysite-greek-strong":
+                before = clean_html(raw["e"][index][3])
+            else:
+                before = clean_html(raw["e"][index])
+            try:
+                assert_lossless(before, row["text_es"])
+            except AssertionError as error:
+                raise AssertionError((key, source, index, error)) from error

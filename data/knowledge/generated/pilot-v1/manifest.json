@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "bundles/daniel/7/13.json",
-      "sha256": "00901a0d996a2fba3cc79fe42de183249d468c4a1bba780cf6a96248c4c2bce8"
+      "sha256": "7d79d72963f6976acb0f4d300b3be4dd06b0cfda9a470ee3d8e8fef5f7046c78"
     },
     {
       "path": "bundles/john/1/1.json",
-      "sha256": "9807fe7ee619ad5b3c2fa52ede2be9fbb39ae67251820dda89cf9c10efe7f4d0"
+      "sha256": "235d7dce30030c6d69e42fa8e7198409c2bc75c6a5a796fd0c909a863fe2afac"
     },
     {
       "path": "bundles/john/1/51.json",
-      "sha256": "31fec8b24b7578b11da1283ecb2a64d58d0511d148b9bb0e7352f5b36e8d7179"
+      "sha256": "dc9d19fffc628a496e1f7921358a05e6c29ccd88764aa0a9bcfaccb0bd279822"
     },
     {
       "path": "records/records.json",
-      "sha256": "06afa052a93707c8a14e9bc8ad585636963d6752f16534d1cb4715c6e5a12185"
+      "sha256": "f02bd0d769d4728efe42d0e01ac51b649ef99f0256ee5390d6ceedcebf1d033d"
     }
   ],
   "generator_version": "1.0.0",
-  "input_manifest_digest": "9225f42e04926c39c054b525016981b2b8e3648502e048a13d71ac30768970e8",
+  "input_manifest_digest": "3cbbe6d42140c739465e01ce14c473d374bdc71c5fe749c38c126de00d60a81e",
   "inputs": [
     {
       "id": "greek-lexicon",
@@ -76,7 +76,7 @@
       "path": "data/dict/lexicon/custom_definitions.json",
       "repository": "https://github.com/jhonnyisaacc/davar",
       "revision": "ff2e1ad93eb2cea7407d5e93e14b5a532d16f602",
-      "sha256": "8e7d8a27d14224c38ec55be01e772659e62fae6d5c143f36980e3ff0b8bd06d0"
+      "sha256": "6ce977374a5468ee2a2a41c7aa48a97db82ebb4d0974230198798714f8f7e8e0"
     },
     {
       "fixture_path": "tests/fixtures/knowledge/shaul/knowledge/concepts/son-of-man.yml",

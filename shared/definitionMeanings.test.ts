@@ -211,6 +211,23 @@ describe("structureDefinitionMeanings", () => {
 		).toBe(false);
 	});
 
+	test("G2098: keeps Greek study notes with abbreviations that BDB filters", () => {
+		const detail = {
+			text: "εὐαγγέλιον. Cristo (Rom 15:19, etc.). Cf. también el evangelio.",
+			source: "tcysite-greek-detail",
+		};
+		const gloss = { text: "Evangelio", source: "tcysite-eric" };
+		const structured = structureDefinitionMeanings([
+			gloss,
+			detail,
+			{ ...detail, source: "BDB" },
+		]);
+
+		expect(structured.gloss).toEqual([gloss]);
+		expect(structured.study).toEqual([detail]);
+		expect(structured.senses).toEqual([]);
+	});
+
 	test("G3056 Spanish: gloss order; detail in study; fuller separate", () => {
 		const structured = structureDefinitionMeanings([
 			{
