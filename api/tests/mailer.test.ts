@@ -127,3 +127,62 @@ describe("hosted SMTP password", () => {
 		expect(transports).toHaveLength(0);
 	});
 });
+
+describe("sign-in mail transport", () => {
+	const env = { RESEND_API_KEY: crypto.randomUUID() };
+
+	test("Resend receives the magic link over HTTPS without opening SMTP", async () => {
+		resetTransport();
+		using post = spyOn(globalThis, "fetch").mockResolvedValue(new Response(null, { status: 202 }));
+		await sendSignInMail({ ...message, env });
+		expect(transports).toHaveLength(0);
+		expect(post).toHaveBeenCalledTimes(1);
+		const [url, options] = post.mock.calls[0]!;
+		expect(url).toBe("https://api.resend.com/emails");
+		expect(options?.method).toBe("POST");
+		const headers = new Headers(options?.headers);
+		expect(headers.get("Authorization") === `Bearer ${env.RESEND_API_KEY}`).toBe(true);
+		expect(headers.get("Content-Type")).toBe("application/json");
+		expect(JSON.parse(String(options?.body))).toEqual({
+			from: message.mailFrom,
+			to: message.to,
+			subject: "Sign in to Davar",
+			text: "Open this link to sign in to Davar. It expires in 10 minutes and can be used once.\n\nhttps://api.example.test/api/v1/auth/email/callback?state=state-token",
+		});
+	});
+
+	test("Resend errors expose only the status and never retry over SMTP", async () => {
+		resetTransport();
+		using post = spyOn(globalThis, "fetch").mockResolvedValue(
+			new Response(env.RESEND_API_KEY, { status: 403 }),
+		);
+		await expect(sendSignInMail({ ...message, env })).rejects.toThrow(/^Resend delivery failed \(HTTP 403\)$/);
+		expect(post).toHaveBeenCalledTimes(1);
+		expect(transports).toHaveLength(0);
+	});
+
+	test("Resend uses a ten-second deadline and reports timeouts safely", async () => {
+		resetTransport();
+		const error = new DOMException(env.RESEND_API_KEY, "TimeoutError");
+		const signal = AbortSignal.abort(error);
+		using timeout = spyOn(AbortSignal, "timeout").mockReturnValue(signal);
+		using post = spyOn(globalThis, "fetch").mockRejectedValue(error);
+		await expect(sendSignInMail({ ...message, env })).rejects.toThrow(/^Resend delivery timed out$/);
+		expect(timeout).toHaveBeenCalledWith(10_000);
+		expect(post.mock.calls[0]?.[1]?.signal).toBe(signal);
+		expect(transports).toHaveLength(0);
+	});
+
+	test("an empty Resend key uses SMTP with ten-second timeouts", async () => {
+		resetTransport();
+		using post = spyOn(globalThis, "fetch").mockResolvedValue(new Response());
+		await sendSignInMail({ ...message, env: { RESEND_API_KEY: "" } });
+		expect(post).not.toHaveBeenCalled();
+		expect(transports).toHaveLength(1);
+		expect(transports[0]).toMatchObject({
+			connectionTimeout: 10_000,
+			greetingTimeout: 10_000,
+			socketTimeout: 10_000,
+		});
+	});
+});

@@ -3,6 +3,8 @@ import { join } from "node:path";
 import { randomUUID } from "node:crypto";
 import nodemailer from "nodemailer";
 
+const mailTimeoutMs = 10_000;
+
 export interface SentMail {
 	to: string[];
 	subject: string;
@@ -70,7 +72,36 @@ export async function sendSignInMail(input: {
 		return;
 	}
 	const env = input.env ?? process.env;
+	const message = { from: input.mailFrom, to: input.to, subject, text: body };
+	const apiKey = env.RESEND_API_KEY?.trim();
+	if (apiKey) {
+		const signal = AbortSignal.timeout(mailTimeoutMs);
+		let response: Response;
+		try {
+			response = await fetch("https://api.resend.com/emails", {
+				method: "POST",
+				headers: {
+					Authorization: `Bearer ${apiKey}`,
+					"Content-Type": "application/json",
+				},
+				body: JSON.stringify(message),
+				signal,
+			});
+		} catch (error) {
+			if (signal.aborted || (error instanceof Error && error.name === "TimeoutError")) {
+				throw new Error("Resend delivery timed out");
+			}
+			throw new Error("Resend delivery failed");
+		}
+		if (!response.ok) {
+			throw new Error(`Resend delivery failed (HTTP ${response.status})`);
+		}
+		return;
+	}
 	const transport = nodemailer.createTransport({
+		connectionTimeout: mailTimeoutMs,
+		greetingTimeout: mailTimeoutMs,
+		socketTimeout: mailTimeoutMs,
 		host: env.SMTP_HOST ?? "localhost",
 		port: Number(env.SMTP_PORT ?? 25),
 		secure: env.SMTP_SECURE === "1",
@@ -79,5 +110,5 @@ export async function sendSignInMail(input: {
 				? { user: env.SMTP_USER, pass: env.SMTP_PASS }
 				: undefined,
 	});
-	await transport.sendMail({ from: input.mailFrom, to: input.to, subject, text: body });
+	await transport.sendMail(message);
 }
