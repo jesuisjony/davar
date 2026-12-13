@@ -1,5 +1,5 @@
 import { join } from "node:path";
-import type { Assembly, MembershipRequest } from "@davar/shared/productContracts";
+import type { Assembly, CalendarResponse, MembershipRequest } from "@davar/shared/productContracts";
 
 const dataRoot = join(import.meta.dir, "..", "..", "web", "public", "data");
 const capabilities = {
@@ -93,6 +93,37 @@ const server = Bun.serve({
 	port: Number(process.env.CASES_PORT ?? 8130),
 	async fetch(request) {
 		const { pathname } = new URL(request.url);
+		if (pathname.endsWith("/calendar/locations"))
+			return Response.json({
+				cities: [{ city: "Jerusalem", country: "Israel", latitude: 31.78, longitude: 35.22 }],
+			});
+		if (pathname.endsWith("/calendar/upcoming")) {
+			const synced = new Date().toISOString();
+			return Response.json({
+				schema_version: 1,
+				year_start_status: "unresolved",
+				generated_at: synced,
+				source: {
+					name: "Calendar fixture",
+					url: null,
+					status: "ok",
+					last_checked_at: synced,
+					last_synced_at: synced,
+					stale: false,
+					review_count: 0,
+					development_fixture: true,
+				},
+				days: [14, 15].map((date, index) => ({
+					civil_date: `2026-12-${date}`,
+					biblical: { day: 3 + index, month_id: null, month_ordinal: index ? 10 : null },
+					rabbinic: { day: 4 + index, month_id: "tevet", year: 5787 },
+					month_status: index ? "confirmed" : "pending",
+					confirmation_id: index ? "fixture" : null,
+					year_start_status: "unresolved",
+					events: [],
+				})),
+			} satisfies CalendarResponse);
+		}
 		if (pathname.endsWith("/capabilities")) return Response.json(capabilities);
 		if (pathname.endsWith("/auth/providers"))
 			return Response.json({

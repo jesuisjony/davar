@@ -3,6 +3,7 @@ import { CalendarDays } from "lucide-react-native";
 import { Pressable, Text } from "react-native";
 import {
   confirmedMoadim,
+  formatBiblicalDate,
   readingCalendarPill,
 } from "@davar/shared/calendarPresentation";
 import { useAppStore } from "@/src/store/useAppStore";
@@ -13,25 +14,15 @@ import { useCalendar } from "./useCalendar";
 export function CalendarDayPill() {
   const calendarState = useCalendar();
   const everyDay = useAppStore((state) => state.showCalendarDayPill);
-  const dark = useAppStore((state) => state.themeMode === "dark");
-  const { t, isRTL } = useTranslation();
+  const { t, isRTL, language } = useTranslation();
   const { colors } = useProductStyle();
-  const color = dark ? colors.primary : colors.primaryDeep;
   const pill = readingCalendarPill(calendarState, everyDay);
   if (!pill) return null;
   const day = pill.kind === "day" ? pill.day : undefined;
-  const month = day?.biblical.month_id;
-  const dayNumber = day?.biblical.day ?? "";
-  const translated = month ? t(`calendar.months.${month}`) : "";
   const label =
     pill.kind === "status"
       ? t(pill.messageKey)
-      : month
-        ? t("calendar.dayWithMonth", {
-            month: translated.startsWith("calendar.") ? month : translated,
-            day: dayNumber,
-          })
-        : t("calendar.day", { day: dayNumber });
+      : formatBiblicalDate(pill.day.biblical, language, t).label;
   const moadim = confirmedMoadim(day).map((id) => t(`calendar.events.${id}`));
   return (
     <Pressable
@@ -51,15 +42,16 @@ export function CalendarDayPill() {
         paddingVertical: 7,
         paddingHorizontal: 14,
         marginBottom: 12,
-        backgroundColor: colors.primary + "1F",
+        backgroundColor: colors.surfaceElevated,
         opacity: pressed ? 0.65 : 1,
       })}
     >
-      <CalendarDays size={14} color={color} />
+      <CalendarDays size={14} color={colors.primaryDeep} />
       <Text
         style={{
           fontFamily: "Inter_500Medium",
-          color,
+          color: colors.textPrimary,
+          flexShrink: 1,
           fontSize: 12,
           writingDirection: isRTL ? "rtl" : "ltr",
         }}

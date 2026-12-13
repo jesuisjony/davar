@@ -6,6 +6,7 @@ import { CalendarPanel } from "../features/calendar/CalendarPanel";
 import { calendarClient } from "../hooks/useCalendar";
 import { type AppLanguage, translate } from "../hooks/useTranslation";
 import { installTestDom } from "../testDom";
+import { CalendarDayPill } from "./CalendarDayPill";
 
 installTestDom("http://localhost:5300/calendar");
 const { act, cleanup, fireEvent, render } = await import(
@@ -63,6 +64,132 @@ test("a shown day does not return to loading while a refresh is in flight", () =
 	expect(ui.queryByText(translate("en", "calendar.loading"))).toBeNull();
 	expect(ui.getByText("14")).toBeTruthy();
 });
+
+for (const busy of [true, false]) {
+	test(`no date or moon claim while ${busy ? "loading" : "offline"} without data`, () => {
+		snapshot.mockReturnValue({
+			...state,
+			busy,
+			error: busy ? null : "offline",
+			calendar: null,
+		});
+		const ui = render(<CalendarPanel language="en" />);
+		expect(ui.getByRole("status").textContent).toBe(
+			translate("en", busy ? "calendar.loading" : "calendar.unavailable"),
+		);
+		expect(ui.queryByRole("heading", { level: 2 })).toBeNull();
+		for (const key of [
+			"awaitingMoon",
+			"waitingIsrael",
+			"moonPending",
+			"moonConfirmed",
+		])
+			expect(ui.queryByText(translate("en", `calendar.${key}`))).toBeNull();
+	});
+}
+
+test("a confirmed month without an observation makes no sighting claim", () => {
+	const ui = render(<CalendarPanel language="en" />);
+	expect(ui.getByText("Aviv")).toBeTruthy();
+	expect(ui.getByText(translate("en", "calendar.moonConfirmed"))).toBeTruthy();
+	expect(ui.queryByText(translate("en", "calendar.waitingIsrael"))).toBeNull();
+	expect(ui.queryByText(translate("en", "calendar.sightedIsrael"))).toBeNull();
+});
+
+test("events share one action that opens the annual list", () => {
+	snapshot.mockReturnValue({
+		...state,
+		calendar: {
+			...annual,
+			days: [{ ...annual.days[0], events: ["pesach", "bikurim"] }],
+		},
+	});
+	const ui = render(<CalendarPanel language="en" />);
+	fireEvent.click(ui.getByRole("button", { name: "Pesach · Yom HaBikurim" }));
+	expect(ui.getByRole("heading", { name: "Moadim" })).toBeTruthy();
+});
+
+for (const [language, month, day, sync] of [
+	["en", "Month", "Day 3", "Last sync"],
+	["es", "Mes", "Día 3", "Última sincronización"],
+	["he", "חודש", "יום 3", "סנכרון אחרון"],
+] as const) {
+	for (const ordinal of [10, null]) {
+		test(`the hero and reader show ${month} ${ordinal ?? "?"} with a single day (${language})`, () => {
+			const biblical = {
+				day: 3,
+				month_id: "invalid_month",
+				month_ordinal: ordinal,
+			};
+			snapshot.mockReturnValue({
+				...state,
+				calendar: {
+					...annual,
+					days: [{ ...annual.days[0], biblical, events: [] }],
+				},
+			});
+			const ui = render(
+				<>
+					<CalendarPanel language={language} />
+					<CalendarDayPill
+						language={language}
+						showEveryDay
+						onOpenCalendar={() => {}}
+					/>
+				</>,
+			);
+			const caption = `${month} ${ordinal ?? "?"}`;
+			const label =
+				language === "he" ? `${day} / ${caption}` : `${caption} / ${day}`;
+			expect(ui.getByRole("heading", { name: label }).textContent).toBe(
+				`3${caption}`,
+			);
+			expect(ui.getByTestId("calendar-day-pill").textContent).toBe(label);
+		});
+	}
+
+	test(`a pending month with no day shows a dash and awaiting text (${language})`, () => {
+		const biblical = { day: null, month_id: null, month_ordinal: null };
+		snapshot.mockReturnValue({
+			...state,
+			calendar: {
+				...annual,
+				days: [{ ...annual.days[0], biblical, month_status: "pending" }],
+			},
+		});
+		const ui = render(<CalendarPanel language={language} />);
+		expect(ui.getByText("—")).toBeTruthy();
+		expect(
+			ui.getByText(translate(language, "calendar.awaitingMoon")),
+		).toBeTruthy();
+		expect(
+			ui.getByText(translate(language, "calendar.waitingIsrael")),
+		).toBeTruthy();
+		expect(
+			ui.queryByText(translate(language, "calendar.events.pesach")),
+		).toBeNull();
+	});
+
+	test(`Sources labels the last successful sync (${language})`, () => {
+		const synced = "2026-12-14T09:00:00Z";
+		const source = {
+			name: "israeli_new_moon_society",
+			url: null,
+			status: "ok",
+			last_checked_at: null,
+			last_synced_at: synced,
+			stale: false,
+			review_count: 0,
+			development_fixture: false,
+		};
+		snapshot.mockReturnValue({ ...state, calendar: { ...annual, source } });
+		const ui = render(<CalendarPanel language={language} />);
+		fireEvent.click(ui.getByText(translate(language, "calendar.source")));
+		expect(
+			ui.getByText(`${sync}: ${new Date(synced).toLocaleString(language)}`),
+		).toBeTruthy();
+	});
+}
 
 const rabbinicDate = {
 	en: "14 Nisan 5786",

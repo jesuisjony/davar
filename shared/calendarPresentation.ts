@@ -184,12 +184,57 @@ export function gregorianDateCaption(
 	});
 }
 
-function monthName(
-	id: string,
-	t: (key: string, params?: Record<string, string | number>) => string,
-): string {
+type Translate = (
+	key: string,
+	params?: Record<string, string | number>,
+) => string;
+
+function monthName(id: string | null, t: Translate): string | null {
+	if (!id) return null;
 	const value = t(`calendar.months.${id}`);
-	return value.startsWith("calendar.") ? id.replaceAll("_", " ") : value;
+	return value && value !== id && !value.startsWith("calendar.") ? value : null;
+}
+
+export function formatBiblicalDate(
+	{ day, month_id, month_ordinal }: CalendarDay["biblical"],
+	language: AppLanguage,
+	t: Translate,
+) {
+	if (day === null) {
+		const awaiting = t("calendar.awaitingMoon");
+		return { month: awaiting, label: awaiting };
+	}
+	const name = monthName(month_id, t);
+	if (name) {
+		return {
+			month: name,
+			label: t("calendar.dayWithMonth", { month: name, day }),
+		};
+	}
+	const number =
+		month_ordinal !== null &&
+		Number.isInteger(month_ordinal) &&
+		month_ordinal >= 1 &&
+		month_ordinal <= 13
+			? month_ordinal
+			: "?";
+	const month = t("calendar.monthNumber", { number });
+	const date = t("calendar.day", { day });
+	return {
+		month,
+		label: language === "he" ? `${date} / ${month}` : `${month} / ${date}`,
+	};
+}
+
+export function formatTimeCity(
+	time: string | null,
+	city: string,
+	language: AppLanguage,
+) {
+	return [time, city]
+		.filter(Boolean)
+		.map((value) => (language === "he" ? `\u2068${value}\u2069` : value))
+		.join(" · ");
 }
 
 function biblicalMoedLabel(
@@ -199,21 +244,18 @@ function biblicalMoedLabel(
 	if (days.length === 1) {
 		const day = days[0].biblical.day;
 		if (day === null) return null;
-		const month = days[0].biblical.month_id;
+		const month = monthName(days[0].biblical.month_id, t);
 		return month
-			? t("calendar.dayWithMonth", { month: monthName(month, t), day })
+			? t("calendar.dayWithMonth", { month, day })
 			: t("calendar.day", { day });
 	}
 	const first = days[0];
 	const last = days[days.length - 1];
-	if (
-		first.biblical.day === null ||
-		last.biblical.day === null ||
-		!first.biblical.month_id
-	)
+	const month = monthName(first.biblical.month_id, t);
+	if (first.biblical.day === null || last.biblical.day === null || !month)
 		return null;
 	return t("calendar.monthRange", {
-		month: monthName(first.biblical.month_id, t),
+		month,
 		first: first.biblical.day,
 		last: last.biblical.day,
 	});
