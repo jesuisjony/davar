@@ -1069,7 +1069,7 @@
       "path": "data/dict/lexicon/words.json",
       "repository": "https://github.com/jhonnyisaacc/davar",
       "revision": "ff2e1ad93eb2cea7407d5e93e14b5a532d16f602",
-      "sha256": "8d68705c3406b3d96ba87795475ad7cbba49ef8ac8e060d70a66db2aa2e15a78",
+      "sha256": "6537d865a01ef8c8c006331caac443d2198e475cf4aba96c1cb1af25c1605d88",
       "visibility": "public"
     },
     {
@@ -1079,7 +1079,7 @@
       "path": "data/dict/lexicon/custom_definitions.json",
       "repository": "https://github.com/jhonnyisaacc/davar",
       "revision": "ff2e1ad93eb2cea7407d5e93e14b5a532d16f602",
-      "sha256": "6ce977374a5468ee2a2a41c7aa48a97db82ebb4d0974230198798714f8f7e8e0",
+      "sha256": "675044fd733bfe4a98e16c10d04b3dac0b5e7a777824c8090ad632e15df81c78",
       "visibility": "public"
     },
     {

@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "bundles/daniel/7/13.json",
-      "sha256": "7d79d72963f6976acb0f4d300b3be4dd06b0cfda9a470ee3d8e8fef5f7046c78"
+      "sha256": "68b458e3f946b41aa141b8b663abe90640cf267f2299ca9d36ca5479a6610fb5"
     },
     {
       "path": "bundles/john/1/1.json",
-      "sha256": "235d7dce30030c6d69e42fa8e7198409c2bc75c6a5a796fd0c909a863fe2afac"
+      "sha256": "e531bba9c0ec51f3da5beab667441f44506636e20306c12d62523e8c2e49c437"
     },
     {
       "path": "bundles/john/1/51.json",
-      "sha256": "dc9d19fffc628a496e1f7921358a05e6c29ccd88764aa0a9bcfaccb0bd279822"
+      "sha256": "7978d1cb7eccc973be9f7efb840c0f842bf0eb6609135fe0ecdfccdea9782af0"
     },
     {
       "path": "records/records.json",
-      "sha256": "f02bd0d769d4728efe42d0e01ac51b649ef99f0256ee5390d6ceedcebf1d033d"
+      "sha256": "b2e39269c6eb1fbbb0b39700f8c73341845a8182279ef2c1d08d06620a3cee88"
     }
   ],
   "generator_version": "1.0.0",
-  "input_manifest_digest": "3cbbe6d42140c739465e01ce14c473d374bdc71c5fe749c38c126de00d60a81e",
+  "input_manifest_digest": "0f1abb012bb88d217ce7584402950e440b9a41744aadbfe22429957c542c5f81",
   "inputs": [
     {
       "id": "greek-lexicon",
@@ -67,7 +67,7 @@
       "path": "data/dict/lexicon/words.json",
       "repository": "https://github.com/jhonnyisaacc/davar",
       "revision": "ff2e1ad93eb2cea7407d5e93e14b5a532d16f602",
-      "sha256": "8d68705c3406b3d96ba87795475ad7cbba49ef8ac8e060d70a66db2aa2e15a78"
+      "sha256": "6537d865a01ef8c8c006331caac443d2198e475cf4aba96c1cb1af25c1605d88"
     },
     {
       "id": "custom",
@@ -76,7 +76,7 @@
       "path": "data/dict/lexicon/custom_definitions.json",
       "repository": "https://github.com/jhonnyisaacc/davar",
       "revision": "ff2e1ad93eb2cea7407d5e93e14b5a532d16f602",
-      "sha256": "6ce977374a5468ee2a2a41c7aa48a97db82ebb4d0974230198798714f8f7e8e0"
+      "sha256": "675044fd733bfe4a98e16c10d04b3dac0b5e7a777824c8090ad632e15df81c78"
     },
     {
       "fixture_path": "tests/fixtures/knowledge/shaul/knowledge/concepts/son-of-man.yml",
