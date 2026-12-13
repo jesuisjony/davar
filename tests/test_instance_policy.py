@@ -150,3 +150,40 @@ def test_medium_groups_and_invalid_nonfinite_scores():
     assert [r["book"] for r in result["surface_instances"]] == ["genesis"]*50+["exodus"]*50
     assert not process_instances([dict(instance(0), linguistic_signal=float("inf"))])["is_valid"]
     assert not process_instances([dict(instance(0), token=-1, word_positions=[])])["is_valid"]
+
+
+def test_signal_extraction_counts_both_endpoints_and_only_frontmatter(tmp_path):
+    from scripts.dict.extract_instance_signals import citations, prominence
+
+    links = tmp_path / "cross_references.txt"
+    links.write_text(
+        "From Verse\tTo Verse\tVotes\n"
+        "Gen.1.1\tJohn.1.1-John.1.3\t3\n"
+        "Ps.1.2\tGen.1.1\t2\n"
+        "Gen.1.1\tMic.6.8\t-4\n"
+    )
+    assert prominence(links) == {"gen.1.1": 5, "john.1.1": 3, "ps.1.2": 2}
+    (tmp_path / "note.md").write_text(
+        '---\nreferences:\n  - "#mijah_6_8"\n  - "#1_juan_1_1-3"\n---\n#juan_3_16'
+    )
+    (tmp_path / "other.md").write_text('---\nreferences: ["#mijah_6_8"]\n---\n')
+    assert citations(tmp_path) == {"mic.6.8": 2, "1john.1.1": 1}
+
+
+def test_blended_display_uses_citations_and_prominence_without_reordering_export():
+    refs = ["gen.26.5", "exod.12.49", "jer.31.33", "ps.1.2", "ps.119.1"]
+    result = process_instances(reversed(refs))
+    assert result["linguistic_signal_extractor_version"] == "verse-prominence-1"
+    assert [row["reference"] for row in result["instances"]] == refs
+    assert [row["reference"] for row in result["surface_instances"][:3]] == [
+        "jer.31.33", "gen.26.5", "ps.1.2"
+    ]
+    assert result["surface_instances"] == process_instances(refs)["surface_instances"]
+
+
+def test_diversity_and_bible_order_break_ties_without_external_signals():
+    refs = ["gen.99.1", "gen.99.2", "exod.99.1", "lev.99.1", "1sam.99.1", "1sam.99.2"]
+    result = process_instances(reversed(refs))
+    assert [row["reference"] for row in result["surface_instances"]] == [
+        "gen.99.1", "1sam.99.1", "exod.99.1", "lev.99.1", "1sam.99.2", "gen.99.2"
+    ]

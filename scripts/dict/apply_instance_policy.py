@@ -36,12 +36,12 @@ def apply(root: Path = ROOT, write: bool = False):
             source_file = path.parent / name / (key + ".json")
             if name != "custom_definitions" and source_file.exists():
                 records = json.loads(source_file.read_text()).get("occurrences", {}).get("references", [])
-            result = stamp(entry, records)
+            result = stamp(entry, records) if records or name != "custom_definitions" else process_instances([])
             report["entries"][f"{name}/{key}"] = {k: result[k] for k in ("tier", "instance_total", "instance_surface_count", "omitted_count", "findings", "is_valid")}
             report["errors"] += len(result["validation_errors"])
             if name == "custom_definitions":
-                entry["instances"] = result["instances"]
-                entry["surface_instances"] = result["surface_instances"]
+                if records:
+                    entry["surface_instances"] = result["surface_instances"]
             elif "occurrences" in entry:
                 entry["occurrences"]["references"] = [x["reference"] for x in result["instances"]]
                 entry["occurrences"]["surface_references"] = [x["reference"] for x in result["surface_instances"]]

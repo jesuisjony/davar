@@ -80,6 +80,11 @@ besorah:
   - tests/test_besorah_remediation.py
   - tests/test_merge_strongs.py
   - tests/test_delitzsch_review.py
+  - tests/test_instance_*.py
+  - scripts/dict/*instance*
+  - shared/instanceCounts.json
+  - data/dict/books/**
+  - data/greek/preview/**
   - data/dict/lexicon/**
   - shared/customEntryPublication.json
   - scripts/ci/**

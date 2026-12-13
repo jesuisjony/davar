@@ -230,7 +230,7 @@ jobs:
               python -m scripts.translit.benchmark data/translit/benchmark.json --fail-under 1.0
               ;;
             besorah)
-              python -m pytest -q tests/test_besorah_remediation.py tests/test_merge_strongs.py tests/test_delitzsch_review.py
+              python -m pytest -q tests/test_besorah_remediation.py tests/test_merge_strongs.py tests/test_delitzsch_review.py tests/test_instance_policy.py tests/test_instance_counts.py
               python -m scripts.delitzsch.review.remediate check
               ;;
             greek-source)

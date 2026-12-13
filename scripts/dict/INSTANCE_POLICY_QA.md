@@ -1,42 +1,49 @@
-# Instance policy integration (v1.1)
+# Instance policy v1.2
 
-PR #151 consolidates the runtime engine with PR #149's lexicon consolidation
-and validation hooks. PR #144 remains the separate design contract.
+The reader pins manual references first. The build ranks the remaining examples
+with `verse-prominence-1`. Full reference lists stay available for export.
+The reader shows up to 500 examples when the entry has at least 1,000 references.
 
-`instance_manifest.json` supplies canonical book order (including source-code
-aliases), canonical source priorities and publication independence groups.
-Unknown sources cannot gain priority or conflict votes through input ordering,
-caller-provided source counts, or aliases. Current missing linguistic signals
-are zero. Missing source IDs remain warnings; raw source payloads are retained.
+## Ranking
 
-Run:
+The first occurrence in Bible order earns 0.30. The first occurrence in each
+subsequent section earns 0.10. The sections are Torah, Neviim, Ketuvim, and Besorah.
 
-```bash
-.venv/bin/python -m pytest tests/test_instance_policy.py tests/test_delitzsch_review.py -q
-.venv/bin/python -m scripts.dict.apply_instance_policy --write
-.venv/bin/python -m scripts.dict.benchmark_instance_policy
+OpenBible.info cross-reference votes contribute up to 0.40. Shaul citations
+contribute up to 0.20. For each signal, divide `log1p(count)` by the largest
+`log1p(count)` for that entry. A missing signal contributes zero.
+
+Each selection subtracts 0.015 from the remaining scores in the same book
+and 0.005 from those in the same section. This favors variety among close
+scores. Bible order breaks ties. Explicitly scored records retain the original
+source ranking and medium-tier book grouping.
+
+## Rebuild the ranked lists
+
+The build reads the committed `instance_signals.tsv`. It runs offline from the
+repository root.
+
+```sh
+python -m scripts.dict.instance_counts
+python -m scripts.dict.apply_instance_policy --write
+python -m pytest tests/test_instance_policy.py tests/test_instance_counts.py tests/test_delitzsch_review.py -q
+python -m scripts.dict.benchmark_instance_policy
 ```
 
-The export updater reads original individual lexicon references so repeated
-runs retain the same pre-deduplication audit. It validates every entry before
-writing. `data/dict/reports/instance_policy.json.gz` includes every finding and
-uses deterministic gzip. Custom source arrays and full lexicon reference sets
-are preserved. Stable SHA fallback IDs are tie-breakers, not invented source IDs.
+The updater reads individual lexicon files to preserve duplicate findings.
+It validates entries before writing. The audit report is
+`data/dict/reports/instance_policy.json.gz`.
 
-The generated set contains 9,258 entries, with zero error findings: roots have
-11 high / 112 medium / 1,191 low; words 22 high / 253 medium / 7,085 low;
-custom entries 4 medium / 580 low. Full-set equality and unrelated-field
-preservation were checked against the previous exports. Added surface lists
-and metadata explain the large generated diff.
+## Refresh the signal table
 
-Web and mobile use `shared/instanceSurface.ts`: high-volume first-pass displays
-are capped at 500, medium custom surfaces retain the generated book-group order,
-counts reflect full sets, and original arrays remain available in static exports.
-Legacy manual display strings retain their original formatting. They are not
-silently parsed into invented token locations. Source-specific manual/OT/NT
-arrays remain available for audit.
+Download [Bible Cross References from OpenBible.info](https://a.openbible.info/data/cross-references.zip)
+under CC BY. Extract `cross_references.txt`. The current table uses the
+2026-12-07 release. Pass the file and the Shaul content directory to the extractor.
 
-Regression tests cover reversed input order, score and location validation,
-missing IDs, canonical JSON fallback hashes, source alias independence, top
-conflict ties, string references, source payload preservation, medium grouping,
-and high-tier limits. Web tests execute the same pure helper imported by mobile.
+```sh
+python -m scripts.dict.extract_instance_signals cross_references.txt /path/to/shaul/content
+```
+
+The extractor sums positive votes at both ends of each link. It counts
+references from Shaul note frontmatter and skips templates. Both sources
+credit the first verse of a range. The table contains only aggregate counts.

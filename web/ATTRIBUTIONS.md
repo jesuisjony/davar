@@ -5,6 +5,7 @@ This Figma Make file includes photos from [Unsplash](https://unsplash.com) used 
 ## Textual Data References
 
 - Besorah Strong's initial reference mapping source: https://www.ph4.org/b4_1.php?l=iw
+- Lexicon instance ranking uses [OpenBible.info Bible Cross References](https://www.openbible.info/labs/cross-references/) under CC BY. Davar sums positive votes for each verse across incoming and outgoing links.
 
 ## Greek Besorah
 
