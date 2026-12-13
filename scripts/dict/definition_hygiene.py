@@ -7,6 +7,7 @@ forbidden controls / fuller-in-primary mistakes without deleting licensed text.
 from __future__ import annotations
 
 import re
+import unicodedata
 from typing import Any, Iterable
 
 # Mirrors shared/definitionMeanings.ts UNICODE_CONTROLS
@@ -162,3 +163,89 @@ def audit_custom_definitions(
         "detail_as_short_hits": detail_as_short,
         "sample_issues": issues,
     }
+
+
+_HEBREW_SLOT = re.compile(r"(?:\u202b *\u202c *)*\u202b([ ;=)]*)\u202c")
+_HEBREW_PHRASE = re.compile(r"[\u0590-\u05ff]+(?: +[\u0590-\u05ff]+)*")
+
+
+def _restore_hebrew(master: str, detail: str) -> str:
+    if "\u202b" not in master:
+        return master
+    tuggy = detail.partition("Diccionario Tuggy")[2].partition("----")[0]
+    phrases = _HEBREW_PHRASE.findall(tuggy)
+    if not phrases or len(phrases) != len(_HEBREW_SLOT.findall(master)):
+        return master
+    words = iter(phrases)
+    return _HEBREW_SLOT.sub(lambda match: next(words) + match[1], master)
+
+
+_GREEK = r"\u0370-\u03ff\u1f00-\u1fff"
+_FONT_CHARS = "áíéóñÜüÍÓúÁÑÉ"
+_FONT = str.maketrans(_FONT_CHARS, "ανισράόΝΣϊΑΡΙ")
+_FONT_WORD = re.compile(fr"[{_GREEK}\u0300-\u036f{_FONT_CHARS}]+")
+
+
+def _repair_word(match: re.Match[str]) -> str:
+    word = match[0]
+    if not re.search(f"[{_GREEK}]", word):
+        return word
+    repaired = word.replace("íγ", "γγ").translate(_FONT).replace("\u0314Ρ", "Ῥ")
+    return unicodedata.normalize("NFC", repaired)
+
+
+def _clean_greek(text: str) -> str:
+    text = strip_definition_controls(text)
+    text = re.sub(r"[\x80-\x9f¶]", "", text.replace("µ", "μ"))
+    return _FONT_WORD.sub(_repair_word, text).replace("ß", "á")
+
+
+def _spacing(text: str) -> str:
+    text = re.sub(r"\s+([,;:.)])", r"\1", text)
+    text = re.sub(r"\(\s+", "(", text)
+    return re.sub(r"[ \t]{2,}", " ", text).strip()
+
+
+def _master_fragment(text: str) -> str:
+    text = re.sub(r"\(\s*\)", "", _clean_greek(text))
+    text = re.sub(r"[,;:.](?:\s*[,;:.])+", lambda m: "." if "." in m[0] else m[0][-1], text)
+    return _spacing(text)
+
+
+def _format_master(text: str, context: str, detail: str) -> str:
+    text = _master_fragment(_restore_hebrew(text, detail))
+    context = _master_fragment(context)
+    if context and not text.startswith(context):
+        text = context + ("" if context.endswith("(") else " ") + text
+    return _master_fragment(text)
+
+
+def _format_strong(text: str, term: str) -> str:
+    if re.search(f"[{_GREEK}]", term) and not text.startswith(term):
+        lead = text.split("\n", 1)[0].split(" ")[:len(term.split())]
+        for index, token in enumerate(lead):
+            if re.search("[A-Za-z]", token):
+                lead = lead[:index]
+                break
+        if lead:
+            text = term + text[len(" ".join(lead)):]
+    text = _clean_greek(text).replace(":-", ": ")
+    text = re.sub(r"\s*-{4,}\s*", "\n\n", text)
+    return _spacing(strip_definition_controls(re.sub(r"\n{3,}", "\n\n", text)))
+
+
+def format_greek_definitions(definitions: list[dict[str, Any]]) -> None:
+    details = [
+        row["text_es"] for row in definitions
+        if row.get("source") == "tcysite-greek-detail"
+    ]
+    detail = details[0] if len(details) == 1 else ""
+    for row in definitions:
+        source = row.get("source")
+        if source == "tcysite-greek-master":
+            text = _format_master(row["text_es"], row.get("context", ""), detail)
+        elif source in {"tcysite-greek-strong", "tcysite-greek-detail"}:
+            text = _format_strong(row["text_es"], row.get("term", ""))
+        else:
+            continue
+        row["text_es"] = text
