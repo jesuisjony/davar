@@ -207,7 +207,6 @@ export async function syncObservations(
 		return markUnavailable(db, state.id, (state.details ?? {}) as Record<string, unknown>, code, now);
 	}
 	const changed = entries.filter((entry) => !entry.unchanged);
-	const accepted = changed.filter((entry) => entry.parse_status === "ok");
 	const backfill = backfillForEntries(entries);
 	try {
 		return await db.transaction(async (tx) => {
@@ -227,6 +226,21 @@ export async function syncObservations(
 					return { status: current.status };
 				}
 			}
+			const missingTables = changed.filter((entry) => entry.reason === "no_observation_table");
+			if (missingTables.length) {
+				const ids = missingTables.map((entry) => sql`${entry.source_entry_id}`);
+				const witnesses = await tx.execute(sql`
+					SELECT DISTINCT provenance ->> 'source_entry_id' AS "entryId"
+					FROM new_moon_observations
+					WHERE source = ${FEED_SOURCE} AND verified
+						AND provenance ->> 'source_entry_id' IN (${sql.join(ids, sql`, `)})
+				`);
+				const witnessed = new Set(witnesses.map((row) => row.entryId));
+				for (const entry of missingTables) {
+					if (witnessed.has(entry.source_entry_id)) entry.parse_status = "requires_review";
+				}
+			}
+			const accepted = changed.filter((entry) => entry.parse_status === "ok");
 			const report = await observationImport(
 				tx,
 				{

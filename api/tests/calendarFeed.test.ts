@@ -81,6 +81,49 @@ describe("calendar feed", () => {
 		expect((same[0] as { count: number }).count).toBe(1);
 	});
 
+	test("announcements and updated forecasts create no starts", async () => {
+		const db = testDb().db;
+		for (const html of ["<p>Join the observation.</p>", "<p>Visibility predicted on 12/09/2026 at 18:14.</p>"]) {
+			const rssXml = rss(rssItem("forecast", "https://example.test/forecast", "Forecast", html));
+			expect(await syncObservations(db, { rssXml })).toMatchObject({
+				status: "ok", observations: 0, confirmations: 0,
+			});
+		}
+	});
+
+	test("a missing table preserves witnesses through retries until a recognized correction", async () => {
+		const db = testDb().db;
+		const sync = (html: string) => syncObservations(db, {
+			rssXml: rss(rssItem("report", "https://example.test/report", "Report", html)),
+		});
+		const verified = () => db.execute(sql`
+			SELECT source_id FROM new_moon_observations WHERE verified ORDER BY source_id
+		`);
+		const tables = Array.from({ length: 9 }, (_, i) =>
+			observationTable("12/09/2026", `Witness ${i}`, "Jerusalem", "18:14"),
+		);
+		const report = tables.join("");
+		expect(await sync(report)).toMatchObject({ status: "ok", observations: 9, confirmations: 1 });
+		const original = await verified();
+		expect(original).toHaveLength(9);
+		expect(await sync(report)).toMatchObject({ changed: 0, observations: 0, confirmations: 1 });
+		expect(await verified()).toEqual(original);
+
+		for (let attempt = 0; attempt < 2; attempt++) {
+			expect(await sync("<div>Witness list in a new format</div>")).toMatchObject({
+				status: "requires_review", review_count: 1, observations: 0, confirmations: 1,
+			});
+			expect(await verified()).toEqual(original);
+		}
+
+		const correction = observationTable("12/09/2026", "Witness 0", "Jerusalem", "18:14");
+		expect(await sync(correction)).toMatchObject({ status: "ok", review_count: 0, confirmations: 1 });
+		expect(await verified()).toHaveLength(1);
+		const withdrawn = observationTable("12/09/2026", "Witness 0", "Jerusalem", "");
+		expect(await sync(withdrawn)).toMatchObject({ status: "ok", confirmations: 0 });
+		expect(await verified()).toHaveLength(0);
+	});
+
 	test("feed fetching never holds the state row lock", async () => {
 		const db = testDb().db;
 		const feed = rss(
