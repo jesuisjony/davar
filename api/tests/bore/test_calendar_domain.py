@@ -13,6 +13,8 @@ from calendar.rules.moadim import UNRESOLVED_COUNTING_EVENTS
 from calendar.services.aviv_policy import ManualAvivAnchor, ManualAvivDeterminationPolicy, assign_month_identity
 from calendar.services.calendar_builder import CalendarBuilder
 from calendar.services.moadim_calculator import MoadimCalculator
+from calendar.sources.israeli_new_moon_society import IsraeliNewMoonSocietySource
+from calendar.sources.sync import apply_confirmations
 
 
 def _confirmation(day: date, suffix: str) -> MonthConfirmation:
@@ -237,3 +239,22 @@ def test_omer_family_is_not_silently_scheduled():
     assert "bikurim" not in emitted
     assert "omer" not in emitted
     assert "shavuot" not in emitted
+
+
+def test_nine_witnesses_on_one_evening_start_one_month():
+    now = datetime(2026, 9, 13, tzinfo=timezone.utc)
+    rows = "".join(
+        f"<tr><td>Witness {i}</td><td>Jerusalem</td><td>18:14</td></tr>"
+        for i in range(9)
+    )
+    report = IsraeliNewMoonSocietySource().parse_report(
+        "<table><tr><th>Observer</th><th>Location</th><th>Unaided</th></tr>"
+        f"<tr><td>12/09/2026</td></tr>{rows}</table>",
+        source_entry_id="synthetic", source_url="https://example.test/report", fetched_at=now,
+    )
+    confirmations = apply_confirmations(report.observations, now)
+    assert len(confirmations) == 1
+    assert len(confirmations[0].observers) == 9
+    months, days, _ = CalendarBuilder().build(confirmations, through=date(2026, 9, 14))
+    assert len(months) == 1
+    assert days[date(2026, 9, 13)].biblical.day == 1

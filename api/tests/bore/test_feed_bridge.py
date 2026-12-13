@@ -61,3 +61,19 @@ def test_reviewed_date_without_witnesses_does_not_create_a_confirmation():
     review = {"source_url": "https://example.test", "content_hash": hash_content(html),
               "observed_on": "2026-03-20"}
     assert parse(html, report_reviews=[review])["observations"] == []
+
+
+def test_changed_markup_is_distinct_from_a_recognized_empty_correction():
+    html = """<table><tr><th>Observer</th><th>Location</th><th>Unaided</th></tr>
+    <tr><td>12/9/2026</td></tr><tr><td>Witness</td><td>Jerusalem</td><td>18:54</td></tr></table>"""
+    original = parse(html)
+    assert len(original["observations"]) == 1
+    known = {original["source_entry_id"]: original["content_hash"]}
+    assert parse(html, known_hashes=known)["unchanged"]
+    missing = parse(html.replace("Unaided", "New format"), known_hashes=known)
+    assert missing["reason"] == "no_observation_table"
+    assert missing["observations"] == []
+    correction = parse(html.replace("18:54", ""), known_hashes=known)
+    assert correction["parse_status"] == "ok"
+    assert correction["reason"] == ""
+    assert correction["observations"] == []
