@@ -17,6 +17,7 @@ import {
 	pendingQuestion,
 	replyInProgress,
 	starterQuestions,
+	thinkingPhrases,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
 import {
@@ -437,6 +438,8 @@ test("English, Spanish and Hebrew name the same chat strings with the same place
 		),
 	])
 		expect(keys.has(starter.key)).toBe(true);
+	for (const phrase of thinkingPhrases)
+		expect(keys.has(`commentaryChat.thinking.${phrase}`)).toBe(true);
 });
 
 test("a chat store reveals an answer on its own and stop halts the reveal", async () => {

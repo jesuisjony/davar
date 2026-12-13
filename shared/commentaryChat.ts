@@ -227,6 +227,27 @@ export function scheduleCopiedReset(
 	return () => clearTimeout(timer);
 }
 
+export const thinkingPhrases = [
+	"shaul",
+	"dots",
+	"texts",
+	"midrash",
+	"roots",
+	"context",
+] as const;
+
+export const thinkingInterval = 2400;
+
+export function rotateThinking(
+	setPhrase: (next: (index: number) => number) => void,
+): () => void {
+	const timer = setInterval(
+		() => setPhrase((index) => (index + 1) % thinkingPhrases.length),
+		thinkingInterval,
+	);
+	return () => clearInterval(timer);
+}
+
 export function pendingQuestion(reply: Reply): string | null {
 	return reply.kind === "waiting" ||
 		reply.kind === "streaming" ||

@@ -435,7 +435,7 @@ function Workspace({
 						? t("featureAvailability.providerAi", {
 								provider: connected.provider,
 							})
-						: t("featureAvailability.sharedAi")
+						: undefined
 				}
 				starters={starterQuestions(context, language)}
 				onSend={(question, replace) => void send(question, replace)}

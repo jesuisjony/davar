@@ -14,8 +14,11 @@ import {
 	pendingQuestion,
 	type Reply,
 	replyInProgress,
+	rotateThinking,
 	type Starter,
 	scheduleCopiedReset,
+	thinkingInterval,
+	thinkingPhrases,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
@@ -160,7 +163,7 @@ function Composer({
 	inputRef: RefObject<HTMLTextAreaElement | null>;
 	reply: Reply;
 	placeholder: string;
-	note: string;
+	note?: string;
 	editing: boolean;
 	onCancelEdit: () => void;
 	onSend: () => void;
@@ -229,9 +232,11 @@ function Composer({
 					)}
 				</button>
 			</div>
-			<p className="px-2 pt-2 text-center text-[11px] text-[var(--text-secondary)]">
-				{note}
-			</p>
+			{note ? (
+				<p className="px-2 pt-2 text-center text-[11px] text-[var(--text-secondary)]">
+					{note}
+				</p>
+			) : null}
 		</div>
 	);
 }
@@ -266,19 +271,16 @@ function Question({
 	);
 }
 
-function Thinking({ label }: { label: string }) {
+function Thinking({ t }: { t: Translate }) {
+	const [phrase, setPhrase] = useState(0);
+	useEffect(() => rotateThinking(setPhrase), []);
 	return (
-		<p className="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
-			<span aria-hidden="true" className="flex gap-1">
-				{[0, 160, 320].map((delay) => (
-					<span
-						key={delay}
-						className="size-1.5 rounded-full bg-[var(--accent)] motion-safe:animate-pulse"
-						style={{ animationDelay: `${delay}ms` }}
-					/>
-				))}
-			</span>
-			{label}
+		<p
+			role="status"
+			className="commentary-thinking w-fit text-sm"
+			style={{ animationDuration: `${thinkingInterval}ms` }}
+		>
+			{t(`commentaryChat.thinking.${thinkingPhrases[phrase]}`)}
 		</p>
 	);
 }
@@ -438,8 +440,7 @@ function Answer({
 	const revealing =
 		reply.kind === "revealing" && reply.messageId === message.id;
 	const citations = message.citations ?? noCitations;
-	if (message.state === "pending")
-		return <Thinking label={t("commentaryChat.writing")} />;
+	if (message.state === "pending") return <Thinking t={t} />;
 	return (
 		<article aria-label={t("commentaryChat.davar")} className="space-y-3">
 			{message.state === "failed" ? (
@@ -694,7 +695,7 @@ export function ChatPanel({
 	contextLabel: string | null;
 	prompt: string;
 	setPrompt: (prompt: string) => void;
-	note: string;
+	note?: string;
 	starters: Starter[];
 	onSend: (question: string, replace: boolean) => void;
 	onStop: () => void;
@@ -915,9 +916,7 @@ export function ChatPanel({
 									/>
 								) : null}
 								{pending ? <Question text={pending} t={t} /> : null}
-								{reply.kind === "waiting" ? (
-									<Thinking label={t("commentaryChat.writing")} />
-								) : null}
+								{reply.kind === "waiting" ? <Thinking t={t} /> : null}
 								{draft !== null ? (
 									<article
 										aria-label={t("commentaryChat.davar")}
