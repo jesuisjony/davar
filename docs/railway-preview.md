@@ -93,10 +93,10 @@ Railway environment.
 
 ## Known hosted gaps
 
-- Railpack root `/api` omits repo `data/`. The API reads its own copy of
-  the book registry at `api/src/services/books.json`, and
-  `api/tests/books.test.ts` fails when it drifts from
-  `data/knowledge/registries/books.json`.
+- Railpack root `/api` omits repo `data/`. The API reads its own copies
+  of `books.json` and `reference-mappings.json` under `api/src/services/`,
+  and `api/tests/registries.test.ts` fails when either drifts from
+  `data/knowledge/registries/`.
 - No healthcheck path is configured. Re-adding `/up` requires that Host in
   `API_HOSTS`.
 
