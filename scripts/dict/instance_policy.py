@@ -5,8 +5,10 @@ manual, OT, or NT records and retain the original record for audit/display.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from collections import Counter, defaultdict
 from copy import deepcopy
+from dataclasses import dataclass, field
+from functools import cache
 import hashlib
 import json
 import math
@@ -16,11 +18,17 @@ import unicodedata
 from typing import Any, Iterable, Mapping
 
 
-POLICY_VERSION = "1.1"
 MISSING_POSITION = 2**31 - 1
 MANIFEST = json.loads(Path(__file__).with_name("instance_manifest.json").read_text())
+POLICY_VERSION = MANIFEST["version"]
 BOOK_ORDER = {book: index for index, book in enumerate(MANIFEST["books"])}
-BOOK_ORDER.update({alias: BOOK_ORDER[book] for alias, book in MANIFEST["book_aliases"].items()})
+BOOK_CODES = {book: code for code, book in MANIFEST["book_aliases"].items()}
+for book, code in list(BOOK_CODES.items()):
+    BOOK_CODES[book.replace("_", "")] = code
+    if book.endswith(("_1", "_2", "_3")):
+        BOOK_CODES["i" * int(book[-1]) + book[:-2]] = code
+BOOK_ORDER.update({code: BOOK_ORDER[book] for code, book in MANIFEST["book_aliases"].items()})
+BOOK_ORDER.update({alias: BOOK_ORDER[code] for alias, code in BOOK_CODES.items()})
 
 
 @dataclass(frozen=True)
@@ -237,6 +245,77 @@ def rank_instances(instances: Iterable[Mapping[str, Any]], config: InstancePolic
     ))
 
 
+def _section(book: str) -> str:
+    order = BOOK_ORDER.get(book, -1)
+    if order < 0:
+        return "unknown"
+    if order < BOOK_ORDER["joshua"]:
+        return "torah"
+    if order < BOOK_ORDER["psalms"]:
+        return "neviim"
+    if order < BOOK_ORDER["matthew"]:
+        return "ketuvim"
+    return "besorah"
+
+
+@cache
+def _verse_signals() -> dict[str, tuple[float, float]]:
+    with Path(__file__).with_name("instance_signals.tsv").open(encoding="utf-8") as table:
+        next(table)
+        signals = {}
+        for line in table:
+            ref, votes, citations = line.split()
+            signals[ref] = math.log1p(int(votes)), math.log1p(int(citations))
+    return signals
+
+
+def _rank_surface(records: list[dict[str, Any]], limit: int) -> list[dict[str, Any]]:
+    signals = _verse_signals()
+    values = []
+    for row in records:
+        book, chapter, verse, *_ = row["_reference_key"]
+        code = BOOK_CODES.get(book.lower(), book.lower())
+        votes, citations = signals.get(f"{code}.{chapter}.{verse}", (0, 0))
+        values.append((code, votes, citations))
+    max_votes = max(votes for _, votes, _ in values) or 1
+    max_citations = max(citations for _, _, citations in values) or 1
+    books = defaultdict(list)
+    sections = {}
+    seen_sections = set()
+    for index, (book, votes, citations) in enumerate(values):
+        section = _section(book)
+        first_in_section = index > 0 and section not in seen_sections
+        seen_sections.add(section)
+        sections[book] = section
+        score = (
+            0.30 * (index == 0)
+            + 0.10 * first_in_section
+            + 0.40 * votes / max_votes
+            + 0.20 * citations / max_citations
+        )
+        books[book].append((-score, index))
+    for candidates in books.values():
+        candidates.sort(reverse=True)
+
+    by_book = Counter()
+    by_section = Counter()
+
+    def priority(book: str) -> tuple[float, int]:
+        cost, index = books[book][-1]
+        return cost + 0.015 * by_book[book] + 0.005 * by_section[sections[book]], index
+
+    surface = []
+    while books and len(surface) < limit:
+        book = min(books, key=priority)
+        _, index = books[book].pop()
+        surface.append(records[index])
+        by_book[book] += 1
+        by_section[sections[book]] += 1
+        if not books[book]:
+            del books[book]
+    return surface
+
+
 def classify_tier(count: int, config: InstancePolicyConfig = DEFAULT_CONFIG) -> str:
     if count < config.medium_threshold:
         return "low"
@@ -286,9 +365,14 @@ def process_instances(instances: Iterable[Mapping[str, Any]], config: InstancePo
     findings.extend(conflict_findings)
     ranked = rank_instances(normalized, config)
     tier = classify_tier(len(ranked), config)
-    surface = ranked[: config.high_surface_limit] if tier == "high" else list(ranked)
-    if tier == "medium":
-        surface.sort(key=lambda x: (_book_order(x, config), _text(x.get("book"))))
+    limit = config.high_surface_limit if tier == "high" else len(ranked)
+    if any("linguistic_signal" in row or "signal_score" in row for row in ranked):
+        surface = ranked[:limit]
+        if tier == "medium":
+            surface.sort(key=lambda x: (_book_order(x, config), _text(x.get("book"))))
+    else:
+        canonical = sorted(ranked, key=lambda row: (_book_order(row, config), row["_reference_key"][1:]))
+        surface = _rank_surface(canonical, limit) if canonical else []
     if tier == "high" and len(surface) != min(config.high_surface_limit, len(ranked)):
         findings.append({"code": "surface_count_mismatch", "severity": "error"})
     for item in ranked:

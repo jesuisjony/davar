@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "linguistic_signal_extractor_version": "unavailable-0",
+  "version": "1.2",
+  "linguistic_signal_extractor_version": "verse-prominence-1",
   "books": [
     "genesis",
     "exodus",
@@ -122,6 +122,33 @@
     "ezra": "ezra",
     "neh": "nehemiah",
     "1chr": "chronicles_1",
-    "2chr": "chronicles_2"
+    "2chr": "chronicles_2",
+    "matt": "matthew",
+    "mark": "mark",
+    "luke": "luke",
+    "john": "john",
+    "acts": "acts",
+    "rom": "romans",
+    "1cor": "corinthians_1",
+    "2cor": "corinthians_2",
+    "gal": "galatians",
+    "eph": "ephesians",
+    "phil": "philippians",
+    "col": "colossians",
+    "1thess": "thessalonians_1",
+    "2thess": "thessalonians_2",
+    "1tim": "timothy_1",
+    "2tim": "timothy_2",
+    "titus": "titus",
+    "phlm": "philemon",
+    "heb": "hebrews",
+    "jas": "james",
+    "1pet": "peter_1",
+    "2pet": "peter_2",
+    "1john": "john_1",
+    "2john": "john_2",
+    "3john": "john_3",
+    "jude": "jude",
+    "rev": "revelation"
   }
 }

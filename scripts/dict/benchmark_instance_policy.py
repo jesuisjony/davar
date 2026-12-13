@@ -12,7 +12,7 @@ import json
 import time
 from pathlib import Path
 
-from .instance_policy import process_instances  # noqa: E402
+from .instance_policy import POLICY_VERSION, process_instances  # noqa: E402
 
 
 def make_instances(count: int) -> list[dict[str, object]]:
@@ -55,7 +55,7 @@ def run(sizes: list[int]) -> dict[str, object]:
                 == [item["stable_id"] for item in repeat["instances"]],
             }
         )
-    return {"policy_version": "1.1", "sizes": rows}
+    return {"policy_version": POLICY_VERSION, "sizes": rows}
 
 
 def main() -> None:

@@ -54,6 +54,7 @@ PYTHONPATH=. python -m pytest -q tests/test_hutter_morphology.py tests/test_hutt
 python -m pytest -q tools/bani/tests
 python -m pytest -q tests/test_translit_benchmark.py tests/test_dss_transformation.py
 python -m pytest -q tests/test_besorah_remediation.py tests/test_merge_strongs.py tests/test_delitzsch_review.py
+python -m pytest -q tests/test_instance_policy.py tests/test_instance_counts.py
 PYTHONPATH=. python -m pytest -q tests/test_greek_*.py tests/test_definition_hygiene.py
 python -m pytest -q tests/test_hutter_transcription.py
 python -m pytest -q tests/test_relationship_candidates.py

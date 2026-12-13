@@ -7,8 +7,15 @@ description: >
 steps:
   - app.deeplink: "davar://verse"
   - app.wait: "route:verse"
-  - app.press: "#verse-word"
+  - app.see: "#verse-word"
+  - app.press: "בְּרֵאשִׁית"
   - app.see: "#word-card-header"
+  - app.press: Instances
+  - app.see: { text: "Total 81 · Tanaj 51 · Besorah 30" }
+  - app.see: { text: "Gen 1:1" }
+  - app.press: "Prov 1:7"
+  - app.wait: "route:verse-detail"
+  - app.see: { testId: reading-location-chip, text: "Proverbs · ⁦1⁩" }
 
 expected: |
-  The word sheet shows the header of the tapped word's card.
+  The card shows the word header and token counts. Tapping Prov 1:7 opens Proverbs 1.

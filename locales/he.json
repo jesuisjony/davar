@@ -604,6 +604,7 @@
     "preposition": "מילית",
     "tapToNavigate": "הקש כדי לנווט",
     "noMeanings": "עדיין אין הוראות.",
+    "instanceCounts": "סה״כ {total} · תנ״ך {tanakh} · בשורה {besorah}",
     "noInstances": "עדיין אין מופעים.",
     "loadingDefinitions": "טוען הגדרות...",
     "contextualRelation": "קשר הקשרי בין לשונות",
