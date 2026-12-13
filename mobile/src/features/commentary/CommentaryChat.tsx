@@ -1,6 +1,8 @@
 import { type ReactNode, useEffect, useState } from "react";
 import {
+	AccessibilityInfo,
 	Animated,
+	Easing,
 	Linking,
 	Modal,
 	Pressable,
@@ -10,6 +12,8 @@ import {
 	View,
 } from "react-native";
 import Markdown from "react-native-markdown-display";
+import MaskedView from "@react-native-masked-view/masked-view";
+import { LinearGradient } from "expo-linear-gradient";
 import {
 	ArrowUp,
 	BookOpen,
@@ -29,8 +33,11 @@ import {
 	idleChat,
 	type Reply,
 	replyInProgress,
+	rotateThinking,
 	type Starter,
 	scheduleCopiedReset,
+	thinkingInterval,
+	thinkingPhrases,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
@@ -232,41 +239,81 @@ export function Question({ text, onEdit }: { text: string; onEdit?: () => void }
 
 export function Thinking() {
 	const { t } = useTranslation();
-	const { colors, row, accent } = useChatColors();
-	const [pulse] = useState(() => new Animated.Value(0));
+	const { colors, rtl, start } = useChatColors();
+	const [phrase, setPhrase] = useState(0);
+	const [width, setWidth] = useState(0);
+	const [sweep] = useState(() => new Animated.Value(0));
+	useEffect(() => rotateThinking(setPhrase), []);
 	useEffect(() => {
-		const loop = Animated.loop(
-			Animated.timing(pulse, { toValue: 1, duration: 900, useNativeDriver: true }),
-		);
-		loop.start();
-		return () => loop.stop();
-	}, [pulse]);
+		let loop: Animated.CompositeAnimation | undefined;
+		let mounted = true;
+		void AccessibilityInfo.isReduceMotionEnabled().then((reduced) => {
+			if (!mounted || reduced) return;
+			loop = Animated.loop(
+				Animated.timing(sweep, {
+					toValue: 1,
+					duration: thinkingInterval,
+					easing: Easing.inOut(Easing.ease),
+					useNativeDriver: true,
+				}),
+			);
+			loop.start();
+		});
+		return () => {
+			mounted = false;
+			loop?.stop();
+		};
+	}, [sweep]);
+	const label = t(`commentaryChat.thinking.${thinkingPhrases[phrase]}`);
+	const band = width * 0.6;
+	const text = (
+		<Text
+			style={{
+				fontFamily: "Inter_400Regular",
+				fontSize: 14,
+				color: colors.textSecondary,
+				textAlign: start,
+				writingDirection: rtl ? "rtl" : "ltr",
+			}}
+		>
+			{label}
+		</Text>
+	);
 	return (
 		<View
 			accessible
+			accessibilityLabel={label}
 			accessibilityLiveRegion="polite"
-			style={{ flexDirection: row, alignItems: "center", gap: 8 }}
+			onLayout={(event) => setWidth(event.nativeEvent.layout.width)}
+			style={{ alignSelf: rtl ? "flex-end" : "flex-start" }}
 		>
-			<View style={{ flexDirection: "row", gap: 4 }}>
-				{[0, 1, 2].map((dot) => (
-					<Animated.View
-						key={dot}
-						style={{
-							width: 6,
-							height: 6,
-							borderRadius: 3,
-							backgroundColor: accent,
-							opacity: pulse.interpolate({
-								inputRange: [0, 0.33, 0.66, 1],
-								outputRange: [0, 1, 2, 3].map((step) => (step === dot + 1 ? 1 : 0.3)),
-							}),
-						}}
+			<MaskedView maskElement={text}>
+				{text}
+				<Animated.View
+					style={{
+						position: "absolute",
+						top: 0,
+						bottom: 0,
+						left: 0,
+						width: band,
+						transform: [
+							{
+								translateX: sweep.interpolate({
+									inputRange: [0, 1],
+									outputRange: rtl ? [width, -band] : [-band, width],
+								}),
+							},
+						],
+					}}
+				>
+					<LinearGradient
+						colors={[colors.textSecondary, colors.textPrimary, colors.textSecondary]}
+						start={{ x: 0, y: 0.5 }}
+						end={{ x: 1, y: 0.5 }}
+						style={{ flex: 1 }}
 					/>
-				))}
-			</View>
-			<Text style={{ fontFamily: "Inter_400Regular", fontSize: 14, color: colors.textSecondary }}>
-				{t("commentaryChat.writing")}
-			</Text>
+				</Animated.View>
+			</MaskedView>
 		</View>
 	);
 }
@@ -659,7 +706,7 @@ export function Composer({
 	onChange: (value: string) => void;
 	reply: Reply;
 	placeholder: string;
-	note: string;
+	note?: string;
 	editing: boolean;
 	onCancelEdit: () => void;
 	onSend: () => void;
@@ -735,9 +782,11 @@ export function Composer({
 					)}
 				</Pressable>
 			</View>
-			<Text style={{ fontFamily: "Inter_400Regular", fontSize: 11, color: colors.textSecondary, textAlign: "center" }}>
-				{note}
-			</Text>
+			{note ? (
+				<Text style={{ fontFamily: "Inter_400Regular", fontSize: 11, color: colors.textSecondary, textAlign: "center" }}>
+					{note}
+				</Text>
+			) : null}
 		</View>
 	);
 }

@@ -1,4 +1,5 @@
-import { afterEach, expect, spyOn, test } from "bun:test";
+import { afterEach, expect, jest, spyOn, test } from "bun:test";
+import { thinkingInterval } from "@davar/shared/commentaryChat";
 import { ProductApiError } from "@davar/shared/productClient";
 import { CLOSED_CAPABILITIES } from "@davar/shared/productCapabilities";
 import type {
@@ -14,7 +15,7 @@ import { installTestDom } from "../../testDom";
 import { Commentary } from "./CommentaryScreen";
 
 installTestDom("http://localhost:5300/commentary");
-const { cleanup, fireEvent, render, waitFor, within } = await import(
+const { act, cleanup, fireEvent, render, waitFor, within } = await import(
 	"@testing-library/react"
 );
 let request = spyOn(productApi, "request");
@@ -182,7 +183,7 @@ test("AI errors explain themselves, offer a retry, and lead to public articles",
 		within(alert).getByRole("button", { name: "Read Shaul’s articles" }),
 	);
 	await waitFor(() => expect(ui.getByText("Public study")).toBeTruthy());
-	expect(ui.queryByLabelText("Ask Davar")).toBeNull();
+	expect(ui.queryByLabelText("Ask")).toBeNull();
 });
 
 test("approved API connections remain reachable when shared AI is disabled", async () => {
@@ -265,7 +266,7 @@ test("a question is sent with the reader's interface language", async () => {
 	stream = spyOn(productApi, "stream").mockImplementation(async () => {});
 	await capabilitiesStore.refresh();
 	const ui = render(<CommentaryScreen {...props} language="es" />);
-	fireEvent.change(ui.getByLabelText("Pregunta a Davar"), {
+	fireEvent.change(ui.getByLabelText("Preguntar"), {
 		target: { value: "¿Qué es Abá?" },
 	});
 	fireEvent.click(ui.getByRole("button", { name: "Enviar" }));
@@ -381,7 +382,7 @@ const editLastQuestion = async (ui: ReturnType<typeof render>) =>
 	);
 
 const ask = (ui: ReturnType<typeof render>, question: string) => {
-	fireEvent.change(ui.getByLabelText("Ask Davar"), {
+	fireEvent.change(ui.getByLabelText("Ask"), {
 		target: { value: question },
 	});
 	fireEvent.click(ui.getByRole("button", { name: "Send" }));
@@ -393,12 +394,12 @@ test("a question shows at once, waits behind a typing indicator, then the answer
 	await capabilitiesStore.refresh();
 	const ui = render(<ChatHost />);
 	ask(ui, "What is Abba?");
-	await waitFor(() => expect(ui.getByText("Davar is writing…")).toBeTruthy());
+	await waitFor(() =>
+		expect(ui.getByRole("status").textContent).toBe("Searching in Shaul…"),
+	);
 	expect(ui.getByText("What is Abba?", { selector: "p" })).toBeTruthy();
 	expect(ui.queryByRole("article", { name: "Davar" })).toBeNull();
-	expect((ui.getByLabelText("Ask Davar") as HTMLTextAreaElement).value).toBe(
-		"",
-	);
+	expect((ui.getByLabelText("Ask") as HTMLTextAreaElement).value).toBe("");
 	expect(ui.getByRole("button", { name: "Stop" })).toBeTruthy();
 	expect(ui.queryByRole("button", { name: "Send" })).toBeNull();
 
@@ -408,7 +409,7 @@ test("a question shows at once, waits behind a typing indicator, then the answer
 	);
 	const firstGlimpse =
 		ui.getByRole("article", { name: "Davar" }).textContent ?? "";
-	expect(ui.queryByText("Davar is writing…")).toBeNull();
+	expect(ui.queryByRole("status")).toBeNull();
 	await waitFor(
 		() =>
 			expect(ui.getByRole("article", { name: "Davar" }).textContent).toContain(
@@ -421,6 +422,34 @@ test("a question shows at once, waits behind a typing indicator, then the answer
 	expect(firstGlimpse.length).toBeLessThan(longAnswer.length);
 	expect(ui.getByRole("button", { name: "Send" })).toBeTruthy();
 	expect(questionsSent()).toEqual(["What is Abba?"]);
+});
+
+test("while Davar thinks, the indicator moves through study phrases and starts over", async () => {
+	serveChat(() => gate().promise);
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	jest.useFakeTimers();
+	try {
+		ask(ui, "What is Abba?");
+		const shown: (string | null)[] = [];
+		for (let step = 0; step < 7; step++) {
+			shown.push(ui.getByRole("status").textContent);
+			act(() => {
+				jest.advanceTimersByTime(thinkingInterval);
+			});
+		}
+		expect(shown).toEqual([
+			"Searching in Shaul…",
+			"Connecting the dots…",
+			"Inquiring in the texts…",
+			"A bit of midrash here and there…",
+			"Tracing the Hebrew roots…",
+			"Weighing the context…",
+			"Searching in Shaul…",
+		]);
+	} finally {
+		jest.useRealTimers();
+	}
 });
 
 test("citation markers become numbered chips that open their source", async () => {
@@ -463,7 +492,7 @@ test("Enter sends the question and Shift+Enter keeps writing", async () => {
 	serveChat(async () => ({ id: "a1" }));
 	await capabilitiesStore.refresh();
 	const ui = render(<ChatHost />);
-	const field = ui.getByLabelText("Ask Davar");
+	const field = ui.getByLabelText("Ask");
 	fireEvent.keyDown(field, { key: "Enter" });
 	expect(
 		(ui.getByRole("button", { name: "Send" }) as HTMLButtonElement).disabled,
@@ -485,10 +514,10 @@ test("stopping a wait gives the question back and ignores the late answer", asyn
 	fireEvent.click(
 		await waitFor(() => ui.getByRole("button", { name: "Stop" })),
 	);
-	expect((ui.getByLabelText("Ask Davar") as HTMLTextAreaElement).value).toBe(
+	expect((ui.getByLabelText("Ask") as HTMLTextAreaElement).value).toBe(
 		"What is Abba?",
 	);
-	expect(ui.queryByText("Davar is writing…")).toBeNull();
+	expect(ui.queryByRole("status")).toBeNull();
 	expect(ui.queryByText("What is Abba?", { selector: "p" })).toBeNull();
 	reply.open({ id: "a1" });
 	await waitFor(() =>
@@ -537,9 +566,9 @@ test("a used free consultation explains the limit and leads to Shaul’s article
 	await waitFor(() =>
 		expect(ui.getByRole("button", { name: "Back to chat" })).toBeTruthy(),
 	);
-	expect(ui.queryByLabelText("Ask Davar")).toBeNull();
+	expect(ui.queryByLabelText("Ask")).toBeNull();
 	fireEvent.click(ui.getByRole("button", { name: "Back to chat" }));
-	expect(ui.getByLabelText("Ask Davar")).toBeTruthy();
+	expect(ui.getByLabelText("Ask")).toBeTruthy();
 });
 
 test("with provider connections on, the quota notice leads to connecting an AI", async () => {
@@ -640,7 +669,7 @@ test("starter questions follow the passage in Hebrew and fill the composer", asy
 		/>,
 	);
 	fireEvent.click(ui.getByRole("button", { name: "מה פירוש בראשית 1:1?" }));
-	expect((ui.getByLabelText("שאלו את דבר") as HTMLTextAreaElement).value).toBe(
+	expect((ui.getByLabelText("שאלו") as HTMLTextAreaElement).value).toBe(
 		"מה פירוש בראשית 1:1?",
 	);
 	expect(ui.getByRole("button", { name: "שליחה" })).toBeTruthy();
@@ -659,13 +688,13 @@ test("the thread follows new content until the reader scrolls up, then offers a 
 		configurable: true,
 		value: 400,
 	});
-	fireEvent.change(ui.getByLabelText("Ask Davar"), { target: { value: "F" } });
+	fireEvent.change(ui.getByLabelText("Ask"), { target: { value: "F" } });
 	expect(thread.scrollTop).toBe(1000);
 	expect(ui.queryByRole("button", { name: "Jump to latest" })).toBeNull();
 
 	thread.scrollTop = 100;
 	fireEvent.scroll(thread);
-	fireEvent.change(ui.getByLabelText("Ask Davar"), { target: { value: "Fo" } });
+	fireEvent.change(ui.getByLabelText("Ask"), { target: { value: "Fo" } });
 	expect(thread.scrollTop).toBe(100);
 	fireEvent.click(ui.getByRole("button", { name: "Jump to latest" }));
 	expect(thread.scrollTop).toBe(1000);
@@ -688,7 +717,7 @@ test("streamed text appears before the stored answer arrives and is announced po
 		return article;
 	});
 	expect(draft.getAttribute("aria-busy")).toBe("true");
-	expect(ui.queryByText("Davar is writing…")).toBeNull();
+	expect(ui.queryByRole("status")).toBeNull();
 	expect(ui.getByRole("button", { name: "Stop" })).toBeTruthy();
 	reply.open(undefined);
 	await waitFor(() =>
@@ -701,7 +730,7 @@ test("streamed text appears before the stored answer arrives and is announced po
 test("the last question can be edited and resent in place of the last exchange", async () => {
 	const ui = await answeredChat();
 	await editLastQuestion(ui);
-	const field = ui.getByLabelText("Ask Davar") as HTMLTextAreaElement;
+	const field = ui.getByLabelText("Ask") as HTMLTextAreaElement;
 	expect(field.value).toBe("What is Abba?");
 	expect(ui.getByText("Editing your last question")).toBeTruthy();
 	fireEvent.change(field, { target: { value: "What is Imma?" } });
@@ -724,9 +753,7 @@ test("editing can be cancelled without sending", async () => {
 	const ui = await answeredChat();
 	await editLastQuestion(ui);
 	fireEvent.click(ui.getByRole("button", { name: "Cancel" }));
-	expect((ui.getByLabelText("Ask Davar") as HTMLTextAreaElement).value).toBe(
-		"",
-	);
+	expect((ui.getByLabelText("Ask") as HTMLTextAreaElement).value).toBe("");
 	expect(questionsSent()).toEqual(["What is Abba?"]);
 });
 
@@ -761,7 +788,7 @@ test("a new chat clears the thread and starts from the passage again", async () 
 	expect(
 		ui.getByRole("heading", { name: "What do you want to understand today?" }),
 	).toBeTruthy();
-	expect(document.activeElement).toBe(ui.getByLabelText("Ask Davar"));
+	expect(document.activeElement).toBe(ui.getByLabelText("Ask"));
 });
 
 test("a reader without an account starts a guest session by sending the first question", async () => {
@@ -836,7 +863,7 @@ test("the chat carries none of the old page chrome and names the passage in the 
 	])
 		expect(ui.queryByText(leftover)).toBeNull();
 	expect(ui.queryByRole("heading", { level: 1 })).toBeNull();
-	expect(ui.getByText("IA gratuita mediante OpenRouter")).toBeTruthy();
+	expect(ui.container.textContent).not.toContain("OpenRouter");
 	fireEvent.click(ui.getByRole("button", { name: "Más opciones" }));
 	const menu = ui.getByRole("menu");
 	expect(

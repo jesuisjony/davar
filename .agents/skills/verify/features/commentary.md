@@ -34,13 +34,13 @@ The commentary screen answers a question from the Shaul articles and the video l
 
 ## Driving it with scripts/control
 
-- **Open.** `bun scripts/control/web.ts drive open /commentary`. Signed out, the text shows `What do you want to understand today?`, the starter questions, and `Free AI through OpenRouter` under the composer. No sign-in panel shows until it is needed.
-- **Ask.** `drive type "Ask Davar" "What is the Son of Man?"`, then `drive click Send`. The first send starts a guest session on its own. The text shows `You: <question>` and `Davar is writing…` until the first streamed text arrives, and the send button is named `Stop` while the answer streams.
+- **Open.** `bun scripts/control/web.ts drive open /commentary`. Signed out, the text shows `What do you want to understand today?` and the starter questions. No note shows under the composer unless a provider is connected. No sign-in panel shows until it is needed.
+- **Ask.** `drive type "Ask" "What is the Son of Man?"`, then `drive click Send`. The first send starts a guest session on its own. The text shows `You: <question>` and a study phrase such as `Searching in Shaul…`, which changes every 2.4 s until the first streamed text arrives, and the send button is named `Stop` while the answer streams.
 - **Wait for the answer.** `drive wait "Sources ("` prints `ms` until the collapsed source list appears under the finished answer.
 - **Proof.** `bun scripts/control/web.ts evidence`. The thread reads `You: <question>`, then the answer as plain Markdown with numbered citation chips (buttons named `Source <k>: <label>`), `Sources (<n>)`, the copy and regenerate buttons, and suggested follow-ups. `drive click "Source 1: <label>"` opens a sheet with the cited passage and `Open source`.
 - **Menu.** `drive click More options` lists `Shaul’s articles`, and for an open conversation `Reset memory` and `Delete conversation`.
 - **History.** At the phone width, `drive click History` opens the conversation list in a sheet, and clicking a title reopens it. On a wide window the list sits beside the chat.
-- **Language.** `drive open /settings`, then `drive select Language Español` (or `drive select Language עברית`, `drive select Idioma Inglés`). The chat labels follow the language, for example `Pregunta a Davar` and `Enviar`, or `שאלו את דבר` and `שליחה`. Reopening `/commentary` drops the guest session, so start a new one.
+- **Language.** `drive open /settings`, then `drive select Language Español` (or `drive select Language עברית`, `drive select Idioma Inglés`). The chat labels follow the language, for example `Preguntar` and `Enviar`, or `שאלו` and `שליחה`. Reopening `/commentary` drops the guest session, so start a new one.
 
 ## Mobile
 

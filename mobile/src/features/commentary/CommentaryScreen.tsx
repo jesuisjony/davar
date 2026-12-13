@@ -685,7 +685,7 @@ function CommentaryScreen() {
 						note={
 							connectedProvider
 								? t("featureAvailability.providerAi", { provider: connectedProvider.provider })
-								: t("featureAvailability.sharedAi")
+								: undefined
 						}
 						editing={editing}
 						onCancelEdit={() => {
