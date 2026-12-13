@@ -329,7 +329,7 @@ describe("conversations", () => {
 
 	test("when the retry is worse, the stored record describes the answer that was kept", async () => {
 		await knowledgeCorpus();
-		const long = `${"Grace frees the believer from the rule of sin and keeps the Torah in force [1]. ".repeat(10)}`;
+		const long = `${"Grace frees the believer from the rule of sin and keeps the Torah in force [1]. ".repeat(12)}`;
 		const scripted = generatorFor([long, "Grace and the law are both important topics for every believer today."]);
 		const { app } = makeTestContext(scripted);
 		const { headers } = await identified();
