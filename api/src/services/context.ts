@@ -1,45 +1,11 @@
-import { existsSync, readFileSync } from "node:fs";
-import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { DomainError } from "../lib/errors.js";
+import { BOOK_IDS } from "./books.js";
 
-let bookIds: Set<string> | null = null;
-
-export function repoRoot(): string {
-	const override = process.env.DAVAR_REPO_ROOT;
-	if (override) return override;
-	let dir = process.cwd();
-	for (let depth = 0; depth < 5; depth++) {
-		try {
-			readFileSync(join(dir, "data", "knowledge", "registries", "books.json"), "utf8");
-			return dir;
-		} catch {
-			dir = join(dir, "..");
-		}
-	}
-	return process.cwd();
-}
+const API_ROOT = fileURLToPath(new URL("../..", import.meta.url));
 
 export function apiPackageRoot(env: NodeJS.ProcessEnv = process.env): string {
-	const override = env.DAVAR_API_ROOT?.trim();
-	if (override) return override;
-	const cwd = process.cwd();
-	if (existsSync(join(cwd, "lib", "bore", "bridge.py"))) return cwd;
-	return join(repoRoot(), "api");
-}
-
-export function loadBookIds(root?: string): Set<string> {
-	if (bookIds) return bookIds;
-	const raw = readFileSync(
-		join(root ?? repoRoot(), "data", "knowledge", "registries", "books.json"),
-		"utf8",
-	);
-	const books = JSON.parse(raw) as Array<{ id: string }>;
-	bookIds = new Set(books.map((book) => book.id));
-	return bookIds;
-}
-
-export function resetBookIds(): void {
-	bookIds = null;
+	return env.DAVAR_API_ROOT?.trim() || API_ROOT;
 }
 
 export interface CommentaryReference {
@@ -71,10 +37,7 @@ const ALLOWED_KEYS = new Set([
 	"selected_text",
 ]);
 
-export function validateCommentaryContext(
-	context: unknown,
-	books: Set<string> = loadBookIds(),
-): null | CommentaryContextInput {
+export function validateCommentaryContext(context: unknown): null | CommentaryContextInput {
 	if (context === null || context === undefined) return null;
 	if (typeof context !== "object" || Array.isArray(context)) {
 		throw new DomainError("invalid_context");
@@ -90,7 +53,7 @@ export function validateCommentaryContext(
 		(ref as CommentaryReference).system_id === "davar-v1" &&
 		(ref as CommentaryReference).kind === "verse" &&
 		typeof (ref as CommentaryReference).book_id === "string" &&
-		books.has((ref as CommentaryReference).book_id as string) &&
+		BOOK_IDS.has((ref as CommentaryReference).book_id as string) &&
 		Number.isInteger((ref as CommentaryReference).chapter) &&
 		((ref as CommentaryReference).chapter as number) > 0 &&
 		Number.isInteger((ref as CommentaryReference).verse) &&

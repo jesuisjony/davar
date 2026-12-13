@@ -3,7 +3,7 @@ import { streamSSE } from "hono/streaming";
 import { and, desc, eq, sql } from "drizzle-orm";
 import { z } from "zod";
 import { conversations, messages } from "../../db/schema.js";
-import { DomainError } from "../../lib/errors.js";
+import { DomainError, logRequestError } from "../../lib/errors.js";
 import { decryptionKeys } from "../../lib/config.js";
 import { dec, decJson, enc } from "../../services/fields.js";
 import { askCommentary, type AnswerShape } from "../../services/commentary.js";
@@ -190,6 +190,7 @@ conversationRoutes.post("/conversations/:id/messages", async (c) => {
 			await stream.writeSSE({ event: "done", data: JSON.stringify(messageShape(answer)) });
 		} catch (error) {
 			clearInterval(heartbeat);
+			if (!(error instanceof DomainError)) logRequestError(error, c.req.method, c.req.routePath);
 			const failure = error instanceof DomainError ? error : new DomainError("provider_response_unavailable", 503);
 			await stream.writeSSE({
 				event: "error",

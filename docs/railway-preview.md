@@ -93,10 +93,10 @@ Railway environment.
 
 ## Known hosted gaps
 
-- Railpack root `/api` omits repo `data/`. `loadBookIds()` reads
-  `data/knowledge/registries/books.json` via `DAVAR_REPO_ROOT` or walked
-  parents. Copy the registry into the image, change the build layout, or
-  set `DAVAR_REPO_ROOT` if commentary validation throws `ENOENT`.
+- Railpack root `/api` omits repo `data/`. The API reads its own copies
+  of `books.json` and `reference-mappings.json` under `api/src/services/`,
+  and `api/tests/registries.test.ts` fails when either drifts from
+  `data/knowledge/registries/`.
 - No healthcheck path is configured. Re-adding `/up` requires that Host in
   `API_HOSTS`.
 

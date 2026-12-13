@@ -714,4 +714,29 @@ describe("streamed answers", () => {
 		const me = await app.request("/api/v1/account", { headers });
 		expect(((await me.json()) as { consultations_remaining: number }).consultations_remaining).toBe(1);
 	});
+
+	test("an unexpected failure is logged with its route and code but never the request", async () => {
+		const { app } = makeTestContext(generatorFor(GRACE_ANSWER));
+		const { headers } = await identified();
+		const conversation = await conversationFor(app, headers);
+		const lines: string[] = [];
+		const original = console.error;
+		console.error = (...args: unknown[]) => {
+			lines.push(args.map(String).join(" "));
+		};
+		await testDb().db.execute(sql`ALTER TABLE messages RENAME TO messages_hidden`);
+		let events: StreamEvent[];
+		try {
+			const res = await streamed(app, headers, conversation, { content: "Are believers under grace?", request_id: "leaky_request_001", locale: "en" });
+			events = streamEvents(await res.text());
+		} finally {
+			await testDb().db.execute(sql`ALTER TABLE messages_hidden RENAME TO messages`);
+			console.error = original;
+		}
+		expect(events.at(-1)).toEqual({ event: "error", data: { code: "provider_response_unavailable", status: 503 } });
+		expect(lines.map((line) => JSON.parse(line))).toEqual([
+			{ event: "request_error", name: expect.any(String), code: "42P01", method: "POST", route: "/api/v1/conversations/:id/messages" },
+		]);
+		expect(lines.join("\n")).not.toContain("leaky_request_001");
+	});
 });

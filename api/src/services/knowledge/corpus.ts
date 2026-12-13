@@ -1,10 +1,11 @@
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { Glob } from "bun";
 import { eq, inArray, not, sql } from "drizzle-orm";
 import type { DatabaseOrTx } from "../../db/client.js";
 import { knowledgeCorpora, knowledgeDocuments } from "../../db/schema.js";
-import { repoRoot, type CommentaryReference } from "../context.js";
+import type { CommentaryReference } from "../context.js";
+import referenceMappings from "./reference-mappings.json";
 
 type Brand<T, B extends string> = T & { readonly __brand: B };
 
@@ -221,16 +222,11 @@ export interface ArticleImportPayload {
 const UNPUBLISHED_PARTS = new Set(["private", "templates"]);
 const PRIVATE_PATH = /private\/(?:transcripts|sources)\/|knowledge\/private\/|\/Users\//i;
 
-function verifiedReferences(): Map<string, CommentaryReference> {
-	const path = join(repoRoot(), "data", "knowledge", "registries", "reference-mappings.json");
-	const { shaul_verified } = JSON.parse(readFileSync(path, "utf8")) as {
-		shaul_verified: Array<{ tag: string; reference: CommentaryReference }>;
-	};
-	return new Map(shaul_verified.map((row) => [row.tag, row.reference]));
-}
+const VERIFIED_REFERENCES: ReadonlyMap<string, CommentaryReference> = new Map(
+	referenceMappings.shaul_verified.map((row) => [row.tag, row.reference]),
+);
 
 export async function buildShaulArticles(root: string, revision: string): Promise<ArticleImportPayload> {
-	const verified = verifiedReferences();
 	const articles: ArticleImportRow[] = [];
 	for (const dir of ARTICLE_DIRS) {
 		for (const path of markdownFiles(root, dir)) {
@@ -247,7 +243,7 @@ export async function buildShaulArticles(root: string, revision: string): Promis
 				source_url: article.url,
 				attribution: ARTICLE_ATTRIBUTION,
 				publication_state: "published",
-				references: [...new Set(article.references)].flatMap((tag) => verified.get(tag) ?? []),
+				references: [...new Set(article.references)].flatMap((tag) => VERIFIED_REFERENCES.get(tag) ?? []),
 				permissions: { public_display: true, ai_grounding: true },
 			});
 		}
