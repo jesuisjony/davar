@@ -1,3 +1,5 @@
+import { pgErrorCode } from "./pgErrors.js";
+
 export class DomainError extends Error {
 	readonly code: string;
 	readonly status: number;
@@ -8,6 +10,18 @@ export class DomainError extends Error {
 		this.code = code;
 		this.status = status;
 	}
+}
+
+export function logRequestError(error: unknown, method: string, route: string): void {
+	console.error(
+		JSON.stringify({
+			event: "request_error",
+			name: (error as Error)?.name ?? "Error",
+			code: pgErrorCode(error),
+			method,
+			route,
+		}),
+	);
 }
 
 export function errorBody(error: DomainError): { error: { code: string } } {

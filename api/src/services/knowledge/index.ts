@@ -1,8 +1,9 @@
 import { Database } from "bun:sqlite";
-import { existsSync, mkdirSync, readFileSync, renameSync, rmSync } from "node:fs";
+import { existsSync, mkdirSync, renameSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import type { DatabaseOrTx } from "../../db/client.js";
-import { repoRoot, type CommentaryReference } from "../context.js";
+import type { CommentaryReference } from "../context.js";
+import { SPANISH_BOOK_NAMES } from "../books.js";
 import {
 	activeCorpus,
 	ARTICLE_ATTRIBUTION,
@@ -189,20 +190,9 @@ function ftsQuery(query: string): string {
 		.join(" OR ");
 }
 
-let spanishBookNames: Map<string, string> | null = null;
-
 function referenceQuery(reference: CommentaryReference | null): string | null {
 	if (!reference?.book_id || !reference.chapter) return null;
-	spanishBookNames ??= new Map(
-		(
-			JSON.parse(readFileSync(join(repoRoot(), "data", "knowledge", "registries", "books.json"), "utf8")) as Array<{
-				id: string;
-				spanish_name: string;
-				ts2009?: { spanish?: string };
-			}>
-		).map((book) => [book.id, book.ts2009?.spanish ?? book.spanish_name]),
-	);
-	const name = spanishBookNames.get(reference.book_id);
+	const name = SPANISH_BOOK_NAMES.get(reference.book_id);
 	return name ? `"${name} ${reference.chapter}"` : null;
 }
 
