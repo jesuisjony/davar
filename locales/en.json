@@ -324,6 +324,19 @@
   },
   "settings": {
     "title": "Settings",
+    "updates": {
+      "title": "Updates",
+      "metadata": "Runtime {runtime} · Channel {channel} · {build}",
+      "embedded": "Embedded build",
+      "check": "Check for updates",
+      "checking": "Checking…",
+      "downloading": "Downloading…",
+      "ready": "Update ready — Restart",
+      "upToDate": "Up to date",
+      "error": "Update failed. Please try again.",
+      "banner": "Update ready · Restart",
+      "dismiss": "Dismiss update banner"
+    },
     "sections": {
       "general": "General",
       "offline": "Offline"

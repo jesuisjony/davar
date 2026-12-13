@@ -324,6 +324,19 @@
   },
   "settings": {
     "title": "Ajustes",
+    "updates": {
+      "title": "Actualizaciones",
+      "metadata": "Versión de ejecución {runtime} · Canal {channel} · {build}",
+      "embedded": "Versión integrada",
+      "check": "Buscar actualizaciones",
+      "checking": "Buscando…",
+      "downloading": "Descargando…",
+      "ready": "Actualización lista — Reiniciar",
+      "upToDate": "Al día",
+      "error": "Error al actualizar. Inténtalo de nuevo.",
+      "banner": "Actualización lista · Reiniciar",
+      "dismiss": "Cerrar aviso de actualización"
+    },
     "sections": {
       "general": "General",
       "offline": "Sin conexión"

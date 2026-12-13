@@ -11,7 +11,7 @@ import {
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import Constants from "expo-constants";
-import * as Updates from "expo-updates";
+import { useUpdates } from "@/src/providers/UpdatesProvider";
 import {
   destinationById,
   type Destination,
@@ -261,26 +261,22 @@ export default function HomeScreen() {
   const { t, language } = useTranslation();
   const router = useRouter();
   const [codepushCount, setCodepushCount] = useState(0);
-  const [codepushVersion, setCodepushVersion] = useState("embedded");
+  const updates = useUpdates();
+  const codepushVersion = updates.updateId ?? "embedded";
+  const currentUpdateId = updates.fullUpdateId ?? "embedded";
 
   const appVersion =
     Constants.expoConfig?.version ?? Constants.nativeAppVersion ?? "1.0.0";
   const buildNumber = Constants.nativeBuildVersion ?? "dev";
-  const runtimeVersion = Updates.runtimeVersion ?? "embedded";
-  const updateChannel = Updates.channel ?? "none";
-  const launchSource = Updates.isEmbeddedLaunch ? "embedded" : "downloaded";
+  const runtimeVersion = updates.runtimeVersion ?? "embedded";
+  const updateChannel = updates.channel ?? "none";
+  const launchSource = updates.isEmbeddedLaunch ? "embedded" : "downloaded";
 
   useEffect(() => {
     let isMounted = true;
 
     const syncCodepushMetadata = async () => {
       try {
-        const currentUpdateId = Updates.updateId ?? "embedded";
-        const shortVersion =
-          currentUpdateId === "embedded"
-            ? "embedded"
-            : currentUpdateId.slice(0, 8);
-
         const previousCount = await loadCodepushCount();
         const lastSeenUpdateId = await loadLastSeenUpdateId();
 
@@ -302,7 +298,6 @@ export default function HomeScreen() {
         }
 
         setCodepushCount(nextCount);
-        setCodepushVersion(shortVersion);
       } catch (error) {
         console.error("Failed to sync codepush metadata:", error);
       }
@@ -313,7 +308,7 @@ export default function HomeScreen() {
     return () => {
       isMounted = false;
     };
-  }, []);
+  }, [currentUpdateId]);
 
   const openUrlSafely = async (url: string) => {
     try {
