@@ -3,6 +3,13 @@ set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 root=$PWD
 
+if ! scripts/check-paths-guard.sh native-build \
+  mobile/app.json mobile/eas.json mobile/package.json bun.lock \
+  'mobile/ios/**' 'mobile/android/**'; then
+  echo "These changes can't ship over the air. Add the native-build label only if a store build is planned." >&2
+  exit 1
+fi
+
 venv=$(git rev-parse --git-path verify-venv)
 [[ -x $venv/bin/python ]] || python3 -m venv "$venv"
 venv=$(cd "$venv" && pwd)
