@@ -49,6 +49,7 @@ import { fetchMetadata } from "@/src/services/metadata";
 import type { BookResponse, TranslationFootnote } from "@/src/types/api";
 import {
   fetchGreekChapterVerses,
+  prefetchNeighborChapters,
   readChapterSourceFirst,
   type DisplayVerse,
 } from "@/src/services/scripture";
@@ -72,7 +73,10 @@ export const VerseDetailContent = () => {
   const themeMode = useAppStore((state: AppState) => state.themeMode);
   const colors = getColors(themeMode);
   const { height: screenHeight, width: screenWidth } = useWindowDimensions();
-  const layout = useMemo(() => getResponsiveLayout(screenWidth, screenHeight), [screenWidth, screenHeight]);
+  const layout = useMemo(
+    () => getResponsiveLayout(screenWidth, screenHeight),
+    [screenWidth, screenHeight],
+  );
   const styles = useMemo(() => createStyles(colors, layout), [colors, layout]);
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
@@ -137,8 +141,8 @@ export const VerseDetailContent = () => {
   const verseBottomPadding = bottomContentInset + spacing[8];
 
   // Standalone screens use local state so they never touch the global store
-  const [localVerseId, setLocalVerseId] = useState(
-    () => normalizeVerseId(paramId),
+  const [localVerseId, setLocalVerseId] = useState(() =>
+    normalizeVerseId(paramId),
   );
   const effectiveVerseId = isStandaloneVerseDetailRoute
     ? localVerseId
@@ -166,7 +170,10 @@ export const VerseDetailContent = () => {
     ? spacing[1]
     : spacing[16];
   const contentTopPadding =
-    navigationRowTop + layout.controlHeight + spacing[6] + (hasCalendarDayPill ? 40 : 0);
+    navigationRowTop +
+    layout.controlHeight +
+    spacing[6] +
+    (hasCalendarDayPill ? 40 : 0);
 
   const chapterScrollOffsets = useRef(new Map<string, number>());
   const chapterMeasurements = useRef(new Map<string, Map<number, number>>());
@@ -194,11 +201,7 @@ export const VerseDetailContent = () => {
   const previousTranslationOnlyRef = useRef(translationOnly);
 
   useEffect(() => {
-    if (
-      previousTranslationOnlyRef.current &&
-      !translationOnly &&
-      verse
-    ) {
+    if (previousTranslationOnlyRef.current && !translationOnly && verse) {
       setEffectiveVerseId(
         `${verse.bookId}-${verse.sourceChapter}-${verse.sourceVerse}`,
       );
@@ -235,7 +238,9 @@ export const VerseDetailContent = () => {
     showFullChapter && seferMode && (translationOnly || hebrewOnly);
 
   const [showWordHint] = useState(false);
-  const swipeSyncTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const swipeSyncTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(
+    null,
+  );
   const listRef = useRef<FlatList<(typeof orderedVerses)[number]>>(null);
   const verseScrollMetricsRef = useRef<
     Record<
@@ -494,7 +499,8 @@ export const VerseDetailContent = () => {
         return;
       }
 
-      const nextIndex = direction === "next" ? activeIndex + 1 : activeIndex - 1;
+      const nextIndex =
+        direction === "next" ? activeIndex + 1 : activeIndex - 1;
       if (nextIndex < 0) {
         showBoundaryToast("previous");
         return;
@@ -688,23 +694,22 @@ export const VerseDetailContent = () => {
 
       try {
         const useGreekSource =
-          isBesorah &&
-          besorahLanguage === "greek" &&
-          !translationOnly;
+          isBesorah && besorahLanguage === "greek" && !translationOnly;
         const hideTranslations =
           !useGreekSource && !translationOnly && language === "he";
         const greekOverlayLanguage = useGreekSource
           ? resolveGreekOverlayLanguage(language, translationOnly)
           : undefined;
-        const hebrewTranslationLanguage: "en" | "es" | undefined = translationOnly
-          ? language === "es"
-            ? "es"
-            : "en"
-          : hideTranslations
-            ? undefined
-            : language === "es"
+        const hebrewTranslationLanguage: "en" | "es" | undefined =
+          translationOnly
+            ? language === "es"
               ? "es"
-              : "en";
+              : "en"
+            : hideTranslations
+              ? undefined
+              : language === "es"
+                ? "es"
+                : "en";
         const chapterOptions = {
           language: hebrewTranslationLanguage,
           hebrewOnly: hideTranslations,
@@ -726,6 +731,15 @@ export const VerseDetailContent = () => {
           });
           if (!isCurrentLoad()) return;
           setChapterVerses(verses);
+          if (isConnected !== false) {
+            for (const neighbor of [chapter - 1, chapter + 1]) {
+              if (neighbor < 1) continue;
+              void fetchGreekChapterVerses(bookId, neighbor, {
+                language: greekOverlayLanguage,
+                isConnected,
+              }).catch(() => undefined);
+            }
+          }
           return;
         }
         if (!sourceFirst) {
@@ -736,6 +750,9 @@ export const VerseDetailContent = () => {
           if (!isCurrentLoad()) return;
           setChapterVerses(verses);
           setIsLoading(false);
+          if (isConnected !== false) {
+            prefetchNeighborChapters(bookId, chapter, chapterOptions);
+          }
           if (showQumran) {
             const enriched = await readChapterSourceFirst(bookId, chapter, {
               ...chapterOptions,
@@ -775,6 +792,10 @@ export const VerseDetailContent = () => {
           if (!isCurrentLoad()) return;
           setChapterVerses(settled);
           setTranslationPending(false);
+          prefetchNeighborChapters(bookId, chapter, {
+            ...chapterOptions,
+            showDss: showQumran,
+          });
         } catch (settleError) {
           if (!isCurrentLoad()) return;
           setTranslationPending(false);
@@ -866,77 +887,90 @@ export const VerseDetailContent = () => {
               </Text>
             </View>
           ) : null}
-          {showFullChapter ? (
-            !isLoading && orderedVerses[0]?.id.startsWith(`${bookId}-${chapter}-`) && (
-            <FullChapterView
-              verses={orderedVerses}
-              locationKey={`${bookId}-${chapter}:${screenWidth}:${hebrewFontScale}:${hebrewOnly}:${translationOnly}:${language}:${besorahLanguage}:${besorahTextVersion}:${showNikud}:${showCantillation}`}
-              targetId={effectiveVerseId}
-              offsets={chapterScrollOffsets.current}
-              measurements={chapterMeasurements.current}
-              topPadding={contentTopPadding}
-              style={styles.chapterTranslationScroll}
-              contentStyle={[styles.chapterTranslationContent, { paddingTop: contentTopPadding }]}
-              gap={layout.chapterGap}
-              renderVerse={item => (
-                <VerseCard verse={item} variant="detail" showWordHint={false}
-                  translationPending={translationPending}
-                  selectedWord={item.id === selectedWordVerseId ? selectedWord : null}
-                  isBesorah={isBesorah} onVersePress={handleOpenNavigationSheet}
-                  onWordPress={word => handleWordPress(word, item.id)} />
-              )}
-              renderFlow={isChapterFlowMode ? (flowItems) => (
-                <ChapterFlow
-                  flowItems={flowItems}
-                  translationOnly={translationOnly}
-                  language={language}
-                  styles={styles}
-                  colors={colors}
-                  hebrewFontScale={hebrewFontScale}
-                  textScale={layout.textScale}
-                  besorahLanguage={besorahLanguage}
-                  showNikud={showNikud}
-                  showCantillation={showCantillation}
-                  selectedWordVerseId={selectedWordVerseId}
-                  selectedWord={selectedWord}
-                  onTogglePills={handleTogglePills}
-                  onWordPress={handleWordPress}
-                  onFootnotePress={setActiveFlowFootnote}
-                  t={t}
+          {showFullChapter
+            ? !isLoading &&
+              orderedVerses[0]?.id.startsWith(`${bookId}-${chapter}-`) && (
+                <FullChapterView
+                  verses={orderedVerses}
+                  locationKey={`${bookId}-${chapter}:${screenWidth}:${hebrewFontScale}:${hebrewOnly}:${translationOnly}:${language}:${besorahLanguage}:${besorahTextVersion}:${showNikud}:${showCantillation}`}
+                  targetId={effectiveVerseId}
+                  offsets={chapterScrollOffsets.current}
+                  measurements={chapterMeasurements.current}
+                  topPadding={contentTopPadding}
+                  style={styles.chapterTranslationScroll}
+                  contentStyle={[
+                    styles.chapterTranslationContent,
+                    { paddingTop: contentTopPadding },
+                  ]}
+                  gap={layout.chapterGap}
+                  renderVerse={(item) => (
+                    <VerseCard
+                      verse={item}
+                      variant="detail"
+                      showWordHint={false}
+                      translationPending={translationPending}
+                      selectedWord={
+                        item.id === selectedWordVerseId ? selectedWord : null
+                      }
+                      isBesorah={isBesorah}
+                      onVersePress={handleOpenNavigationSheet}
+                      onWordPress={(word) => handleWordPress(word, item.id)}
+                    />
+                  )}
+                  renderFlow={
+                    isChapterFlowMode
+                      ? (flowItems) => (
+                          <ChapterFlow
+                            flowItems={flowItems}
+                            translationOnly={translationOnly}
+                            language={language}
+                            styles={styles}
+                            colors={colors}
+                            hebrewFontScale={hebrewFontScale}
+                            textScale={layout.textScale}
+                            besorahLanguage={besorahLanguage}
+                            showNikud={showNikud}
+                            showCantillation={showCantillation}
+                            selectedWordVerseId={selectedWordVerseId}
+                            selectedWord={selectedWord}
+                            onTogglePills={handleTogglePills}
+                            onWordPress={handleWordPress}
+                            onFootnotePress={setActiveFlowFootnote}
+                            t={t}
+                          />
+                        )
+                      : undefined
+                  }
                 />
-              ) : undefined}
-            />
-            )
-          ) : (
-            isVersePagerReady && (
-              <FlatList
-                // A new chapter or height needs a fresh initialScrollIndex.
-                key={`${bookId}-${chapter}:${pageHeight}`}
-                ref={listRef}
-                data={orderedVerses}
-                keyExtractor={keyExtractor}
-                renderItem={renderVersePage}
-                directionalLockEnabled
-                scrollEnabled={false}
-                showsVerticalScrollIndicator={false}
-                decelerationRate="fast"
-                snapToInterval={pageHeight}
-                snapToAlignment="start"
-                windowSize={5}
-                initialNumToRender={3}
-                maxToRenderPerBatch={4}
-                updateCellsBatchingPeriod={50}
-                initialScrollIndex={Math.max(currentIndex, 0)}
-                getItemLayout={(_, index) => ({
-                  length: pageHeight,
-                  offset: pageHeight * index,
-                  index,
-                })}
-                viewabilityConfig={viewabilityConfigRef.current}
-                onViewableItemsChanged={onViewableItemsChanged.current}
-              />
-            )
-          )}
+              )
+            : isVersePagerReady && (
+                <FlatList
+                  // A new chapter or height needs a fresh initialScrollIndex.
+                  key={`${bookId}-${chapter}:${pageHeight}`}
+                  ref={listRef}
+                  data={orderedVerses}
+                  keyExtractor={keyExtractor}
+                  renderItem={renderVersePage}
+                  directionalLockEnabled
+                  scrollEnabled={false}
+                  showsVerticalScrollIndicator={false}
+                  decelerationRate="fast"
+                  snapToInterval={pageHeight}
+                  snapToAlignment="start"
+                  windowSize={5}
+                  initialNumToRender={3}
+                  maxToRenderPerBatch={4}
+                  updateCellsBatchingPeriod={50}
+                  initialScrollIndex={Math.max(currentIndex, 0)}
+                  getItemLayout={(_, index) => ({
+                    length: pageHeight,
+                    offset: pageHeight * index,
+                    index,
+                  })}
+                  viewabilityConfig={viewabilityConfigRef.current}
+                  onViewableItemsChanged={onViewableItemsChanged.current}
+                />
+              )}
           {shouldShowSwipeHint && !showFullChapter ? (
             <View
               pointerEvents="none"

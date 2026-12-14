@@ -4,6 +4,12 @@ import {
   appendStaticDataVersion,
   shouldVersionStaticPath,
 } from "@davar/shared/staticDataPaths";
+import {
+  noteStaticDataVersion,
+  recallStaticPayload,
+  rememberStaticPayload,
+  resetStaticPayloadCacheForTests,
+} from "@/src/services/staticPayloadCache";
 
 const DEV_STATIC_DATA_BASE_URL = "http://127.0.0.1:5173/data";
 const PROD_STATIC_DATA_BASE_URL = "https://davar.bible/data";
@@ -101,7 +107,8 @@ const resolveFirstStaticBaseCandidate = (url: string): string => {
 };
 
 const resolveStaticDataBaseUrl = (): string => {
-  const configuredDataBase = process.env.EXPO_PUBLIC_STATIC_DATA_BASE_URL?.trim();
+  const configuredDataBase =
+    process.env.EXPO_PUBLIC_STATIC_DATA_BASE_URL?.trim();
   if (configuredDataBase) {
     return resolveFirstStaticBaseCandidate(configuredDataBase);
   }
@@ -112,12 +119,15 @@ const resolveStaticDataBaseUrl = (): string => {
 };
 
 const buildStaticDataBaseCandidates = (): string[] => {
-  const configuredDataBase = process.env.EXPO_PUBLIC_STATIC_DATA_BASE_URL?.trim();
+  const configuredDataBase =
+    process.env.EXPO_PUBLIC_STATIC_DATA_BASE_URL?.trim();
   const candidates = [
     ...(configuredDataBase
       ? expandAndroidLoopbackCandidates(configuredDataBase)
       : []),
-    ...(__DEV__ ? expandAndroidLoopbackCandidates(DEV_STATIC_DATA_BASE_URL) : []),
+    ...(__DEV__
+      ? expandAndroidLoopbackCandidates(DEV_STATIC_DATA_BASE_URL)
+      : []),
     normalizeBaseUrl(PROD_STATIC_DATA_BASE_URL),
   ];
 
@@ -154,7 +164,8 @@ let preferredStaticDataBase: string | null = null;
 let preferredTs2009Base: string | null = null;
 
 const STATIC_DATA_BASE_URL = resolveStaticDataBaseUrl();
-const STATIC_BUNDLES_BASE_URL = resolveStaticBundlesBaseUrl(STATIC_DATA_BASE_URL);
+const STATIC_BUNDLES_BASE_URL =
+  resolveStaticBundlesBaseUrl(STATIC_DATA_BASE_URL);
 const STATIC_DATA_BASE_CANDIDATES = buildStaticDataBaseCandidates();
 const STATIC_BUNDLES_BASE_CANDIDATES = buildStaticBundlesBaseCandidates(
   STATIC_DATA_BASE_CANDIDATES,
@@ -199,7 +210,10 @@ const buildNetworkHint = (requestUrl: string): string => {
     const parsed = new URL(requestUrl);
     const host = parsed.hostname;
 
-    if (Platform.OS === "android" && (host === "10.0.2.2" || LOOPBACK_HOSTS.has(host))) {
+    if (
+      Platform.OS === "android" &&
+      (host === "10.0.2.2" || LOOPBACK_HOSTS.has(host))
+    ) {
       return " In Android dev builds on a physical device, set EXPO_PUBLIC_STATIC_DATA_BASE_URL and EXPO_PUBLIC_STATIC_BUNDLES_BASE_URL to your machine LAN IP (example: http://192.168.1.50:5173/data).";
     }
   } catch {
@@ -230,7 +244,9 @@ const fetchWithTimeout = async (requestUrl: string): Promise<Response> => {
     return await fetch(requestUrl, { signal: controller.signal });
   } catch (error) {
     if (error instanceof Error && error.name === "AbortError") {
-      throw new Error(`Network request timed out after ${STATIC_FETCH_TIMEOUT_MS}ms`);
+      throw new Error(
+        `Network request timed out after ${STATIC_FETCH_TIMEOUT_MS}ms`,
+      );
     }
     throw error;
   } finally {
@@ -289,7 +305,9 @@ const loadStaticDataVersion = async (): Promise<string | null> => {
           version?: string;
           data_version?: string;
         }>("version.json");
-        return payload.version ?? payload.data_version ?? null;
+        const version = payload.version ?? payload.data_version ?? null;
+        void noteStaticDataVersion(version);
+        return version;
       } catch {
         return null;
       }
@@ -304,6 +322,13 @@ export const resetStaticDataRequestCachesForTests = (): void => {
   staticDataVersionPromise = null;
   preferredStaticDataBase = null;
   preferredTs2009Base = null;
+  resetStaticPayloadCacheForTests();
+};
+
+const recallIntoCache = async <T>(cacheKey: string): Promise<T | null> => {
+  const recalled = await recallStaticPayload<T>(cacheKey);
+  if (recalled !== null) staticDataCache.set(cacheKey, recalled);
+  return recalled;
 };
 
 export const staticDataRequest = async <T>(
@@ -324,6 +349,9 @@ export const staticDataRequest = async <T>(
   }
 
   const requestPromise = (async () => {
+    const recalled = await recallIntoCache<T>(cacheKey);
+    if (recalled !== null) return recalled;
+
     const errors: string[] = [];
     const version =
       normalizedPath !== "version.json" &&
@@ -372,6 +400,7 @@ export const staticDataRequest = async <T>(
       );
       staticDataCache.set(cacheKey, parsed as unknown);
       preferredStaticDataBase = baseUrl;
+      void rememberStaticPayload(cacheKey, parsed);
       return parsed;
     }
 
@@ -395,6 +424,9 @@ export const ts2009Request = async <T>(relativePath: string): Promise<T> => {
   if (staticDataCache.has(cacheKey)) {
     return staticDataCache.get(cacheKey) as T;
   }
+
+  const recalled = await recallIntoCache<T>(cacheKey);
+  if (recalled !== null) return recalled;
 
   const errors: string[] = [];
 
@@ -433,12 +465,84 @@ export const ts2009Request = async <T>(relativePath: string): Promise<T> => {
     );
     staticDataCache.set(cacheKey, parsed as unknown);
     preferredTs2009Base = baseUrl;
+    void rememberStaticPayload(cacheKey, parsed);
     return parsed;
   }
 
   throw new Error(
     `TS2009 request failed for ${normalizedPath} on all candidates: ${errors.join(" | ")}`,
   );
+};
+
+const originForDataBase = (base: string): string => base.replace(/\/data$/, "");
+
+export const tthChapterRequest = async <T>(
+  bookId: string,
+  chapter: number,
+): Promise<T> => {
+  const cacheKey = `tth:${bookId}/${chapter}.json`;
+  if (staticDataCache.has(cacheKey)) {
+    return staticDataCache.get(cacheKey) as T;
+  }
+
+  const inflight = staticDataInflight.get(cacheKey);
+  if (inflight) return inflight as Promise<T>;
+
+  const requestPromise = (async () => {
+    const recalled = await recallIntoCache<T>(cacheKey);
+    if (recalled !== null) return recalled;
+
+    const errors: string[] = [];
+    const origins = (
+      preferredStaticDataBase
+        ? [preferredStaticDataBase]
+        : STATIC_DATA_BASE_CANDIDATES
+    ).map(originForDataBase);
+
+    for (const origin of origins) {
+      const requestUrl = `${origin}/api/tth-chapter/${bookId}/${chapter}.json`;
+      let response: Response;
+      try {
+        response = await fetchWithTimeout(requestUrl);
+      } catch (error) {
+        errors.push(
+          wrapFetchNetworkError(requestUrl, `TTH ${bookId} ${chapter}`, error)
+            .message,
+        );
+        continue;
+      }
+
+      const contentType = response.headers.get("content-type") || "";
+      const payload = await response.text();
+      if (!response.ok) {
+        errors.push(
+          `TTH chapter request failed for ${bookId} ${chapter} with status ${response.status} (url: ${requestUrl}, preview: ${truncateForError(payload) || "[empty]"})`,
+        );
+        continue;
+      }
+
+      const parsed = parseStaticJsonPayload<T>(
+        payload,
+        requestUrl,
+        contentType,
+        `TTH ${bookId} ${chapter}`,
+      );
+      staticDataCache.set(cacheKey, parsed as unknown);
+      void rememberStaticPayload(cacheKey, parsed);
+      return parsed;
+    }
+
+    throw new Error(
+      `TTH chapter request failed for ${bookId} ${chapter} on all candidates: ${errors.join(" | ")}`,
+    );
+  })();
+
+  staticDataInflight.set(cacheKey, requestPromise);
+  try {
+    return await requestPromise;
+  } finally {
+    staticDataInflight.delete(cacheKey);
+  }
 };
 
 export const staticBundleRequest = async <T>(

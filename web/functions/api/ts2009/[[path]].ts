@@ -1,3 +1,5 @@
+import { sliceTs2009Chapter } from "../../../../shared/chapterSlice";
+
 type Ts2009BucketObject = {
 	body: ReadableStream<Uint8Array> | null;
 	httpEtag?: string;
@@ -72,6 +74,13 @@ const handleGet = async (context: Ts2009Context): Promise<Response> => {
 	}
 
 	if (!object?.body) {
+		const sliced = await sliceChapterFromBook(bucket, objectKey);
+		if (sliced) {
+			return new Response(JSON.stringify(sliced), {
+				status: 200,
+				headers: buildJsonHeaders(),
+			});
+		}
 		return new Response("Not Found", { status: 404 });
 	}
 
@@ -87,6 +96,30 @@ const handleGet = async (context: Ts2009Context): Promise<Response> => {
 		status: 200,
 		headers: buildJsonHeaders(object.httpEtag),
 	});
+};
+
+const CHAPTER_FILE = /^([a-z0-9_]+)\/(\d+)\.json$/;
+
+const sliceChapterFromBook = async (
+	bucket: Ts2009Context["env"]["TS2009_BUCKET"],
+	objectKey: string,
+): Promise<{ chapter: number; verses: Record<string, string> } | null> => {
+	const match = CHAPTER_FILE.exec(objectKey);
+	if (!match) return null;
+	let book: Ts2009BucketObject | null;
+	try {
+		book = await bucket.get(`${match[1]}.json`);
+	} catch {
+		return null;
+	}
+	if (!book?.body) return null;
+	let payload: unknown;
+	try {
+		payload = JSON.parse(await new Response(book.body).text());
+	} catch {
+		return null;
+	}
+	return sliceTs2009Chapter(payload, Number(match[2]));
 };
 
 export const onRequest = async (context: Ts2009Context): Promise<Response> => {

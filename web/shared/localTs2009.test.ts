@@ -68,6 +68,55 @@ describe("local TS2009 route", () => {
 		expect(await response?.text()).toBe("");
 		expect(requests[0].options?.method).toBe("HEAD");
 	});
+	test("serves one chapter from the local book without a network call", async () => {
+		await Bun.write(
+			join(dataRoot, "bereshit.json"),
+			JSON.stringify({
+				chapters: [
+					{
+						number: 1,
+						verses: [
+							{ number: 1, text: "In the beginning".padEnd(900, " ") },
+							{ number: 2, text: "The earth" },
+						],
+					},
+					{ number: 2, verses: [{ number: 1, text: "Finished" }] },
+				],
+			}),
+		);
+		const response = await serveLocalTs2009(
+			request("bereshit/1.json", {
+				headers: { "Accept-Encoding": "gzip" },
+			}),
+			dataRoot,
+			"off",
+		);
+		expect(response?.status).toBe(200);
+		expect(response?.headers.get("content-encoding")).toBe("gzip");
+		expect(requests).toHaveLength(0);
+		if (!response) throw new Error("Expected a chapter response");
+		const json = JSON.parse(
+			new TextDecoder().decode(
+				Bun.gunzipSync(new Uint8Array(await response.arrayBuffer())),
+			),
+		);
+		expect(json.verses["1"].startsWith("In the beginning")).toBe(true);
+		expect(json.verses["2"]).toBe("The earth");
+		expect(json.chapters).toBeUndefined();
+	});
+	test("slices a remote book when the chapter file is not local", async () => {
+		const response = await serveLocalTs2009(
+			request("bereshit/1.json"),
+			dataRoot,
+			"https://davar.bible",
+		);
+		expect(response?.status).toBe(200);
+		if (!response) throw new Error("Expected a chapter response");
+		expect((await response.json()).verses["1"]).toBe("Mock English text");
+		expect(requests[0].url).toBe(
+			"https://davar.bible/api/ts2009/bereshit.json",
+		);
+	});
 	test("can disable the remote fallback", async () => {
 		expect((await serveLocalTs2009(request(), dataRoot, "off"))?.status).toBe(
 			404,

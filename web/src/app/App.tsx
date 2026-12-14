@@ -459,7 +459,14 @@ export default function App() {
 												currentChapter < chapterCount
 											}
 										/>
-									) : isLoading ? null : (
+									) : isLoading ? (
+										<div className="space-y-3 px-1 py-4" aria-hidden="true">
+											<Skeleton className="h-4 w-24" />
+											<Skeleton className="h-6 w-full" />
+											<Skeleton className="h-6 w-11/12" />
+											<Skeleton className="h-6 w-4/5" />
+										</div>
+									) : (
 										<NeumorphCard>
 											<p className="text-sm text-gray-500">
 												{t("verse.selectBookPrompt")}
@@ -511,9 +518,8 @@ export default function App() {
 												(item) => item.text,
 											) ?? [];
 										const wordSenseMeanings =
-											wordAnalysisForCard?.senses?.map(
-												(item) => item.text,
-											) ?? [];
+											wordAnalysisForCard?.senses?.map((item) => item.text) ??
+											[];
 										const wordFullerMeanings =
 											wordAnalysisForCard?.fuller_definitions?.map(
 												(item) => item.text,

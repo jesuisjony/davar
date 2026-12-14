@@ -444,6 +444,105 @@ describe("chapter and lexicon loaders", () => {
 		).toBe(false);
 	});
 
+	test("uses a chapter-sized TS2009 response and skips the book", async () => {
+		setTestFetch(async (input) => {
+			const url = String(input);
+			recordedRequests.push(url);
+			const path = new URL(url, "https://davar.test").pathname;
+			if (path.endsWith("/data/version.json")) {
+				return jsonResponse({ version: "test-1" });
+			}
+			if (path.endsWith("/data/metadata.json")) {
+				return jsonResponse({
+					books: [
+						{
+							id: "genesis",
+							name: "Genesis",
+							section: "torah",
+							chapters: 50,
+							order: 1,
+							hebrew_name: "בראשית",
+							hebrew_transliteration: "Bereshit",
+							spanish_name: "Génesis",
+						},
+					],
+				});
+			}
+			if (path.endsWith("/data/oe/genesis/1.json")) {
+				return jsonResponse([
+					{ chapter: 1, verse: 1, hebrew: "בְּרֵאשִׁית", words: [] },
+				]);
+			}
+			if (path.endsWith("/data/translit/genesis/1.json")) {
+				return jsonResponse({ verses: [] });
+			}
+			if (path === "/api/ts2009/bereshit/1.json") {
+				return jsonResponse({
+					chapter: 1,
+					verses: { "1": "Chapter file" },
+				});
+			}
+			return jsonResponse({ error: path }, 404);
+		});
+
+		const verses = await getChapterVerses("genesis", 1, { language: "en" });
+		expect(verses[0]?.translation).toBe("Chapter file");
+		expect(requestedPaths()).toContain("/api/ts2009/bereshit/1.json");
+		expect(requestedPaths()).not.toContain("/data/ts2009/genesis/1.json");
+		expect(
+			requestedPaths().some((path) =>
+				path.endsWith("/api/ts2009/bereshit.json"),
+			),
+		).toBe(false);
+	});
+
+	test("loads Spanish from a chapter slice and skips the whole book", async () => {
+		setTestFetch(async (input) => {
+			const url = String(input);
+			recordedRequests.push(url);
+			const path = new URL(url, "https://davar.test").pathname;
+			if (path.endsWith("/data/version.json")) {
+				return jsonResponse({ version: "test-1" });
+			}
+			if (path.endsWith("/data/metadata.json")) {
+				return jsonResponse({
+					books: [
+						{
+							id: "genesis",
+							name: "Genesis",
+							section: "torah",
+							chapters: 50,
+							order: 1,
+							hebrew_name: "בראשית",
+							hebrew_transliteration: "Bereshit",
+							spanish_name: "Génesis",
+						},
+					],
+				});
+			}
+			if (path.endsWith("/data/oe/genesis/1.json")) {
+				return jsonResponse([
+					{ chapter: 1, verse: 1, hebrew: "בְּרֵאשִׁית", words: [] },
+				]);
+			}
+			if (path.endsWith("/data/translit/genesis/1.json")) {
+				return jsonResponse({ verses: [] });
+			}
+			if (path === "/api/tth-chapter/bereshit/1.json") {
+				return jsonResponse({
+					chapter: 1,
+					verses: [{ verse: 1, tth: "Capítulo" }],
+				});
+			}
+			return jsonResponse({ error: path }, 404);
+		});
+
+		const verses = await getChapterVerses("genesis", 1, { language: "es" });
+		expect(verses[0]?.translation).toBe("Capítulo");
+		expect(requestedPaths()).toContain("/api/tth-chapter/bereshit/1.json");
+		expect(requestedPaths()).not.toContain("/data/tth/bereshit.json");
+	});
+
 	test("loads Spanish from TTH and skips BES when that chapter is present", async () => {
 		const verses = await getChapterVerses("genesis", 1, { language: "es" });
 		expect(verses[0]?.translation).toBe("En el principio");

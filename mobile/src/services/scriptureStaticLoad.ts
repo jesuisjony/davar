@@ -1,4 +1,4 @@
-import { staticDataRequest } from "@/src/services/api";
+import { staticDataRequest, tthChapterRequest } from "@/src/services/api";
 import { fetchTranslationVerses } from "@/src/services/database";
 import {
   besBookAssetPath,
@@ -55,6 +55,32 @@ type StaticTranslationChapter = {
 
 type StaticTranslationBook = {
   chapters?: StaticTranslationChapter[];
+};
+
+let tthChapterApiUnavailable = false;
+
+export const resetTthChapterApiForTests = (): void => {
+  tthChapterApiUnavailable = false;
+};
+
+const loadTthBook = async (
+  tthBookId: string,
+  requiredChapters: number[],
+): Promise<StaticTranslationBook> => {
+  if (!tthChapterApiUnavailable && requiredChapters.length > 0) {
+    try {
+      const chapters = await Promise.all(
+        requiredChapters.map((chapter) =>
+          tthChapterRequest<StaticTranslationChapter>(tthBookId, chapter),
+        ),
+      );
+      return { chapters };
+    } catch {
+      tthChapterApiUnavailable = true;
+    }
+  }
+
+  return staticDataRequest<StaticTranslationBook>(tthBookAssetPath(tthBookId));
 };
 
 export type StaticDssDifference = {
@@ -165,6 +191,38 @@ const parseTranslationFootnotes = (
   return parsed.length > 0 ? parsed : undefined;
 };
 
+const absorbTranslationBook = (
+  translationBook: StaticTranslationBook,
+  requiredChapters: number[],
+  translationMap: Map<string, TranslationEntry>,
+  translationTitleMap: Map<number, string>,
+  source: "tth" | "bes",
+): void => {
+  for (const translationChapter of requiredChapters) {
+    const chapterData = (translationBook.chapters ?? []).find(
+      (item) => item.chapter === translationChapter,
+    );
+    if (!chapterData?.verses) continue;
+
+    const title = chapterData.title?.trim();
+    if (
+      title &&
+      (source === "tth" || !translationTitleMap.has(translationChapter))
+    ) {
+      translationTitleMap.set(translationChapter, title);
+    }
+
+    for (const verse of chapterData.verses) {
+      const key = `${translationChapter}-${verse.verse}`;
+      if (source === "bes" && translationMap.get(key)?.text.trim()) continue;
+      translationMap.set(key, {
+        text: source === "tth" ? (verse.tth ?? "") : (verse.bes ?? ""),
+        footnotes: parseTranslationFootnotes(verse.footnotes),
+      });
+    }
+  }
+};
+
 export const loadStaticTranslationsForChapter = async (
   bookId: string,
   sourceVerses: StaticChapterVerse[],
@@ -196,37 +254,18 @@ export const loadStaticTranslationsForChapter = async (
     const tthBookId = resolveTthBookId(bookId);
     if (tthBookId) {
       try {
-        const translationBook = await staticDataRequest<StaticTranslationBook>(
-          tthBookAssetPath(tthBookId),
+        const translationBook = await loadTthBook(
+          tthBookId,
+          requiredTranslationChapters,
         );
 
-        for (const translationChapter of requiredTranslationChapters) {
-          const chapterData = (translationBook.chapters ?? []).find(
-            (item) => item.chapter === translationChapter,
-          );
-
-          if (!chapterData?.verses) {
-            continue;
-          }
-
-          if (
-            typeof chapterData.title === "string" &&
-            chapterData.title.trim()
-          ) {
-            translationTitleMap.set(
-              translationChapter,
-              chapterData.title.trim(),
-            );
-          }
-
-          for (const verse of chapterData.verses) {
-            const text = verse.tth ?? "";
-            translationMap.set(`${translationChapter}-${verse.verse}`, {
-              text,
-              footnotes: parseTranslationFootnotes(verse.footnotes),
-            });
-          }
-        }
+        absorbTranslationBook(
+          translationBook,
+          requiredTranslationChapters,
+          translationMap,
+          translationTitleMap,
+          "tth",
+        );
 
         const tthCoversRequiredChapters = requiredTranslationChapters.every(
           (translationChapter) =>
@@ -255,34 +294,13 @@ export const loadStaticTranslationsForChapter = async (
         besBookAssetPath(bookId),
       );
 
-      for (const translationChapter of requiredTranslationChapters) {
-        const chapterData = (translationBook.chapters ?? []).find(
-          (item) => item.chapter === translationChapter,
-        );
-
-        if (!chapterData?.verses) {
-          continue;
-        }
-
-        if (
-          !translationTitleMap.has(translationChapter) &&
-          typeof chapterData.title === "string" &&
-          chapterData.title.trim()
-        ) {
-          translationTitleMap.set(translationChapter, chapterData.title.trim());
-        }
-
-        for (const verse of chapterData.verses) {
-          const key = `${translationChapter}-${verse.verse}`;
-          if (!hasTranslationText(translationMap.get(key))) {
-            const text = verse.bes ?? "";
-            translationMap.set(key, {
-              text,
-              footnotes: parseTranslationFootnotes(verse.footnotes),
-            });
-          }
-        }
-      }
+      absorbTranslationBook(
+        translationBook,
+        requiredTranslationChapters,
+        translationMap,
+        translationTitleMap,
+        "bes",
+      );
     } catch {
       // Translation is optional; return SQLite fallback below when available.
     }

@@ -1,3 +1,4 @@
+import { ts2009ChapterVerseRecord } from "../../../../shared/chapterSlice";
 import {
 	ts2009ApiBookPath,
 	ts2009BookAssetPath,
@@ -19,6 +20,7 @@ const ts2009BookFileCache = new Map<
 	Promise<RawTs2009BookPayload | null>
 >();
 let ts2009ChapterFilesUnavailable = false;
+let ts2009ApiChaptersUnavailable = false;
 
 type RawTs2009BookVerse = {
 	number?: number;
@@ -37,36 +39,6 @@ type RawTs2009BookPayload = {
 	chapters?:
 		| RawTs2009BookChapter[]
 		| Record<string, RawTs2009BookChapter | RawTs2009BookVerse[]>;
-};
-
-const parseTs2009BookVerseText = (verse: RawTs2009BookVerse): string | null => {
-	if (typeof verse.translation === "string") return verse.translation;
-	if (typeof verse.text === "string") return verse.text;
-	return null;
-};
-
-const extractTs2009ChapterVersesFromBook = (
-	payload: RawTs2009BookPayload,
-	chapter: number,
-): RawTs2009BookVerse[] | null => {
-	const chapters = payload.chapters;
-	if (!chapters) return null;
-
-	if (Array.isArray(chapters)) {
-		const chapterMatch = chapters.find((entry) => {
-			const chapterNumber = Number(entry.number ?? entry.chapter ?? Number.NaN);
-			return Number.isFinite(chapterNumber) && chapterNumber === chapter;
-		});
-
-		return Array.isArray(chapterMatch?.verses) ? chapterMatch.verses : null;
-	}
-
-	const chapterEntry = chapters[String(chapter)];
-	if (Array.isArray(chapterEntry)) {
-		return chapterEntry;
-	}
-
-	return Array.isArray(chapterEntry?.verses) ? chapterEntry.verses : null;
 };
 
 const normalizePsalmsTs2009VerseMap = (
@@ -175,23 +147,52 @@ const loadTs2009BookFile = (
 	return bookPromise;
 };
 
+const verseMapFromRecord = (
+	bookId: string,
+	chapter: number,
+	verses: Record<string, string>,
+): Map<number, string> | null => {
+	const normalized =
+		bookId.toLowerCase() === "psalms"
+			? normalizePsalmsTs2009VerseMap(chapter, verses)
+			: verses;
+	const verseMap = new Map<number, string>();
+	for (const [verseKey, translation] of Object.entries(normalized)) {
+		const verseNumber = Number(verseKey);
+		if (Number.isFinite(verseNumber) && translation) {
+			verseMap.set(verseNumber, translation);
+		}
+	}
+	return verseMap.size > 0 ? verseMap : null;
+};
+
 const loadTs2009ChapterFromChapterFile = async (
 	bookId: string,
 	chapter: number,
 ): Promise<Map<number, string> | null> => {
+	if (!ts2009ApiChaptersUnavailable) {
+		const stem = ts2009BookFileStems(bookId)[0];
+		if (stem) {
+			try {
+				const payload = await fetchJson<unknown>(
+					`/api/ts2009/${stem}/${chapter}.json`,
+				);
+				const verses = ts2009ChapterVerseRecord(payload, chapter);
+				const verseMap = verses
+					? verseMapFromRecord(bookId, chapter, verses)
+					: null;
+				if (verseMap) return verseMap;
+			} catch {
+				ts2009ApiChaptersUnavailable = true;
+			}
+		}
+	}
+
 	try {
 		const staticChapter = await fetchJson<{
 			verses?: Record<string, string>;
 		}>(`/data/${ts2009ChapterAssetPath(bookId, chapter)}`);
-		const verses = staticChapter.verses ?? {};
-		const verseMap = new Map<number, string>();
-		for (const [verseKey, translation] of Object.entries(verses)) {
-			const verseNumber = Number(verseKey);
-			if (Number.isFinite(verseNumber) && typeof translation === "string") {
-				verseMap.set(verseNumber, translation);
-			}
-		}
-		return verseMap.size > 0 ? verseMap : null;
+		return verseMapFromRecord(bookId, chapter, staticChapter.verses ?? {});
 	} catch {
 		// Chapter files are unpublished. Later chapters go straight to the book file.
 		ts2009ChapterFilesUnavailable = true;
@@ -209,43 +210,10 @@ const verseMapFromBookFile = async (
 			continue;
 		}
 
-		const chapterVerses = extractTs2009ChapterVersesFromBook(
-			staticBook,
-			chapter,
-		);
-		if (!chapterVerses || chapterVerses.length === 0) {
-			continue;
-		}
-
-		const rawVerseMap: Record<string, string> = {};
-		for (const [index, verse] of chapterVerses.entries()) {
-			const verseNumber = Number(verse.number ?? verse.verse ?? index + 1);
-			const verseText = parseTs2009BookVerseText(verse);
-			if (!Number.isFinite(verseNumber) || !verseText) {
-				continue;
-			}
-
-			rawVerseMap[String(verseNumber)] = verseText;
-		}
-
-		const normalizedVerseMap =
-			bookId.toLowerCase() === "psalms"
-				? normalizePsalmsTs2009VerseMap(chapter, rawVerseMap)
-				: rawVerseMap;
-
-		const verseMap = new Map<number, string>();
-		for (const [verseKey, verseText] of Object.entries(normalizedVerseMap)) {
-			const verseNumber = Number(verseKey);
-			if (!Number.isFinite(verseNumber)) {
-				continue;
-			}
-
-			verseMap.set(verseNumber, verseText);
-		}
-
-		if (verseMap.size > 0) {
-			return verseMap;
-		}
+		const chapterVerses = ts2009ChapterVerseRecord(staticBook, chapter);
+		if (!chapterVerses) continue;
+		const verseMap = verseMapFromRecord(bookId, chapter, chapterVerses);
+		if (verseMap) return verseMap;
 	}
 
 	return null;
@@ -317,6 +285,7 @@ export const fetchCachedTs2009Translation = async (
 
 export const resetTs2009Caches = (): void => {
 	ts2009ChapterFilesUnavailable = false;
+	ts2009ApiChaptersUnavailable = false;
 	ts2009Cache.clear();
 	ts2009ChapterCache.clear();
 	ts2009BookFileCache.clear();

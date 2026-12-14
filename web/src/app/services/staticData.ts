@@ -45,7 +45,11 @@ import {
 	TTH_BOOK_MAPPING,
 } from "../../../../shared/translationConfig";
 import { getSourceChaptersForTranslationChapter } from "../../../../shared/versification";
-import { fetchJson, resetStaticDataFetchCaches } from "./staticDataFetch";
+import {
+	fetchJson,
+	resetStaticDataFetchCaches,
+	warmStaticDataVersion,
+} from "./staticDataFetch";
 import {
 	type DefinitionItem,
 	loadLexiconEntryAsset,
@@ -528,6 +532,30 @@ const sanitizeShirHashirimTth = (text?: string): string | undefined => {
 	});
 };
 
+let tthChapterApiUnavailable = false;
+
+const loadTthBook = async (
+	tthBookId: string,
+	requiredChapters: number[],
+): Promise<RawTranslationBook> => {
+	if (!tthChapterApiUnavailable && requiredChapters.length > 0) {
+		try {
+			const chapters = await Promise.all(
+				requiredChapters.map((chapter) =>
+					fetchJson<NonNullable<RawTranslationBook["chapters"]>[number]>(
+						`/api/tth-chapter/${tthBookId}/${chapter}.json`,
+					),
+				),
+			);
+			return { chapters };
+		} catch {
+			tthChapterApiUnavailable = true;
+		}
+	}
+
+	return fetchJson<RawTranslationBook>(`/data/${tthBookAssetPath(tthBookId)}`);
+};
+
 const loadTranslationChapter = async (
 	bookId: string,
 	requiredChapters: number[],
@@ -541,9 +569,7 @@ const loadTranslationChapter = async (
 	const tthBookId = resolveTthBookId(bookId);
 	if (tthBookId) {
 		try {
-			const translationBook = await fetchJson<RawTranslationBook>(
-				`/data/${tthBookAssetPath(tthBookId)}`,
-			);
+			const translationBook = await loadTthBook(tthBookId, requiredChapters);
 
 			for (const translationChapter of requiredChapters) {
 				const chapterData = translationBook.chapters?.find(
@@ -1118,6 +1144,7 @@ export const getChapterVerses = async (
 	chapter: number,
 	options?: ChapterVerseOptions,
 ): Promise<VerseResponse[]> => {
+	warmStaticDataVersion();
 	const metadata = await loadMetadata();
 	const bookEntry = findBook(metadata.books, book);
 
@@ -1184,10 +1211,16 @@ export const getChapterVerses = async (
 
 	if (needsSpanishTranslation) {
 		const tthBookId = resolveTthBookId(bookEntry.id);
-		if (tthBookId) {
-			void fetchJson(`/data/${tthBookAssetPath(tthBookId)}`).catch(
-				() => undefined,
-			);
+		const guessedChapters =
+			referenceMode === "translation" ? [chapter] : sourceChapters;
+		if (tthBookId && !tthChapterApiUnavailable) {
+			for (const guessedChapter of guessedChapters) {
+				void fetchJson(
+					`/api/tth-chapter/${tthBookId}/${guessedChapter}.json`,
+				).catch(() => {
+					tthChapterApiUnavailable = true;
+				});
+			}
 		}
 	}
 
@@ -1727,6 +1760,7 @@ export const loadPrefix = async (prefixId: string): Promise<unknown> => {
 };
 
 export const resetStaticDataCachesForTests = (): void => {
+	tthChapterApiUnavailable = false;
 	resetStaticDataFetchCaches();
 	resetTs2009Caches();
 	metadataPromise = null;

@@ -113,6 +113,18 @@ const wantsSourceFirst = (
   !options?.hebrewOnly &&
   (options?.language === "en" || options?.language === "es");
 
+export const prefetchNeighborChapters = (
+  bookId: string,
+  chapter: number,
+  options?: ChapterReadOptions,
+): void => {
+  if (options?.isConnected === false) return;
+  for (const neighbor of [chapter - 1, chapter + 1]) {
+    if (neighbor < 1) continue;
+    void fetchChapterVerses(bookId, neighbor, options).catch(() => undefined);
+  }
+};
+
 export const readChapterSourceFirst = (
   bookId: string,
   chapter: number,
