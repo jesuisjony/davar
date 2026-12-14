@@ -1,6 +1,5 @@
 import { selectDssTransliteration } from "@davar/shared/dssTransliteration";
-import { tthBookAssetPath } from "@davar/shared/scripturePaths";
-import { staticDataRequest } from "@/src/services/api";
+import { tthChapterRequest } from "@/src/services/api";
 import { removeMaqafForDisplay } from "@/src/utils/hebrew";
 import {
   type BesorahTextVersion,
@@ -292,9 +291,13 @@ export const fetchChapterVersesStatic = async (
   if (!options?.hebrewOnly && options?.language === "es") {
     const tthBookId = resolveTthBookId(bookId);
     if (tthBookId) {
-      void staticDataRequest(tthBookAssetPath(tthBookId)).catch(
-        () => undefined,
-      );
+      const guessedChapters =
+        referenceMode === "translation" ? [chapter] : sourceChapters;
+      for (const guessedChapter of guessedChapters) {
+        void tthChapterRequest(tthBookId, guessedChapter).catch(
+          () => undefined,
+        );
+      }
     }
   }
 

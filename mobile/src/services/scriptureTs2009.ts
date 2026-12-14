@@ -1,4 +1,5 @@
 import { staticDataRequest, ts2009Request } from "@/src/services/api";
+import { ts2009ChapterVerseRecord } from "@davar/shared/chapterSlice";
 import {
   ts2009BookAssetPath,
   ts2009BookFileName,
@@ -12,6 +13,7 @@ const ts2009ChapterCache = new Map<
   Promise<Map<number, string> | null>
 >();
 let ts2009ChapterFilesUnavailable = false;
+let ts2009ApiChaptersUnavailable = false;
 
 type Ts2009BookVerse = {
   number?: number;
@@ -32,36 +34,6 @@ type Ts2009BookPayload = {
     | Record<string, Ts2009BookChapter | Ts2009BookVerse[]>;
 };
 
-const parseTs2009VerseText = (verse: Ts2009BookVerse): string | null => {
-  if (typeof verse.text === "string") return verse.text;
-  if (typeof verse.translation === "string") return verse.translation;
-  return null;
-};
-
-const extractTs2009ChapterFromBook = (
-  payload: Ts2009BookPayload,
-  chapter: number,
-): Ts2009BookVerse[] | null => {
-  const chapters = payload.chapters;
-  if (!chapters) return null;
-
-  if (Array.isArray(chapters)) {
-    const chapterMatch = chapters.find((entry) => {
-      const chapterNumber = Number(entry.number ?? entry.chapter ?? Number.NaN);
-      return Number.isFinite(chapterNumber) && chapterNumber === chapter;
-    });
-
-    return Array.isArray(chapterMatch?.verses) ? chapterMatch.verses : null;
-  }
-
-  const chapterEntry = chapters[String(chapter)];
-  if (Array.isArray(chapterEntry)) {
-    return chapterEntry;
-  }
-
-  return Array.isArray(chapterEntry?.verses) ? chapterEntry.verses : null;
-};
-
 const fetchTs2009ChapterFromBookFile = async (
   bookId: string,
   chapter: number,
@@ -79,26 +51,9 @@ const fetchTs2009ChapterFromBookFile = async (
         );
       }
 
-      const chapterVerses = extractTs2009ChapterFromBook(staticBook, chapter);
-      if (!chapterVerses || chapterVerses.length === 0) {
-        continue;
-      }
-
-      const verseMap = new Map<number, string>();
-      for (const [index, verse] of chapterVerses.entries()) {
-        const verseNumber = Number(verse.number ?? verse.verse ?? index + 1);
-        const verseText = parseTs2009VerseText(verse);
-
-        if (!Number.isFinite(verseNumber) || !verseText) {
-          continue;
-        }
-
-        verseMap.set(verseNumber, verseText);
-      }
-
-      if (verseMap.size > 0) {
-        return verseMap;
-      }
+      const chapterVerses = ts2009ChapterVerseRecord(staticBook, chapter);
+      const verseMap = chapterVerses ? verseMapFromRecord(chapterVerses) : null;
+      if (verseMap) return verseMap;
     } catch {
       // Keep probing candidate names.
     }
@@ -107,9 +62,23 @@ const fetchTs2009ChapterFromBookFile = async (
   return null;
 };
 
+const verseMapFromRecord = (
+  verses: Record<string, string>,
+): Map<number, string> | null => {
+  const verseMap = new Map<number, string>();
+  for (const [verseKey, translation] of Object.entries(verses)) {
+    const verseNumber = Number(verseKey);
+    if (Number.isFinite(verseNumber) && translation) {
+      verseMap.set(verseNumber, translation);
+    }
+  }
+  return verseMap.size > 0 ? verseMap : null;
+};
+
 export const resetTs2009ChapterCacheForTests = (): void => {
   ts2009ChapterCache.clear();
   ts2009ChapterFilesUnavailable = false;
+  ts2009ApiChaptersUnavailable = false;
 };
 
 export const fetchTs2009ChapterStatic = (
@@ -124,24 +93,29 @@ export const fetchTs2009ChapterStatic = (
   }
 
   const promise = (async (): Promise<Map<number, string> | null> => {
+    if (!ts2009ApiChaptersUnavailable) {
+      const stem = ts2009BookFileStems(bookId)[0];
+      if (stem) {
+        try {
+          const payload = await ts2009Request<unknown>(
+            `${stem}/${chapter}.json`,
+          );
+          const verses = ts2009ChapterVerseRecord(payload, chapter);
+          const verseMap = verses ? verseMapFromRecord(verses) : null;
+          if (verseMap) return verseMap;
+        } catch {
+          ts2009ApiChaptersUnavailable = true;
+        }
+      }
+    }
+
     if (!ts2009ChapterFilesUnavailable) {
       try {
         const staticChapter = await staticDataRequest<{
           verses?: Record<string, string>;
         }>(ts2009ChapterAssetPath(bookId, chapter));
-
-        const verses = staticChapter.verses ?? {};
-        const verseMap = new Map<number, string>();
-        for (const [verseKey, translation] of Object.entries(verses)) {
-          const verseNumber = Number(verseKey);
-          if (Number.isFinite(verseNumber) && typeof translation === "string") {
-            verseMap.set(verseNumber, translation);
-          }
-        }
-
-        if (verseMap.size > 0) {
-          return verseMap;
-        }
+        const verseMap = verseMapFromRecord(staticChapter.verses ?? {});
+        if (verseMap) return verseMap;
       } catch {
         // Chapter files are unpublished. Later chapters go straight to the book file.
         ts2009ChapterFilesUnavailable = true;

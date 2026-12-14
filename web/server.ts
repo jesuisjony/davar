@@ -1,5 +1,7 @@
 import { join } from "node:path";
+import { compressedResponse } from "./shared/compressedResponse";
 import { serveLocalTs2009 } from "./shared/localTs2009";
+import { serveTthChapter } from "./shared/tthChapter";
 
 const port = Number(process.env.PORT ?? 5173);
 const hostname = process.env.HOST ?? "0.0.0.0";
@@ -20,6 +22,18 @@ Bun.serve({
 		const url = new URL(req.url);
 		const pathname = decodeURIComponent(url.pathname);
 
+		if (pathname.startsWith("/api/tth-chapter/")) {
+			const tthDirectories = [
+				join(distDir.pathname, "data", "tth"),
+				join(import.meta.dir, "public", "data", "tth"),
+				join(import.meta.dir, "data", "tth"),
+			];
+			return (
+				(await serveTthChapter(req, tthDirectories)) ??
+				new Response("Not Found", { status: 404 })
+			);
+		}
+
 		if (pathname.startsWith("/data/")) {
 			const assetPath = pathname.startsWith("/") ? pathname.slice(1) : pathname;
 			const file = Bun.file(new URL(assetPath, distDir));
@@ -28,13 +42,18 @@ Bun.serve({
 					pathname === "/data/version.json" ||
 					pathname === "/data/manifest.json" ||
 					pathname === "/data/metadata.json";
-				return new Response(file, {
-					headers: {
-						"Cache-Control": isVersionDocument
-							? "public, max-age=60, must-revalidate"
-							: "public, max-age=31536000, immutable",
-					},
+				const headers = new Headers({
+					"Cache-Control": isVersionDocument
+						? "public, max-age=60, must-revalidate"
+						: "public, max-age=31536000, immutable",
+					"Content-Type": file.type || "application/json",
+					"X-Content-Type-Options": "nosniff",
 				});
+				return compressedResponse(
+					req,
+					new Uint8Array(await file.arrayBuffer()),
+					headers,
+				);
 			}
 			return new Response("Not Found", { status: 404 });
 		}

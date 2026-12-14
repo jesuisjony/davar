@@ -2,6 +2,14 @@ import {
 	appendStaticDataVersion,
 	shouldVersionStaticPath,
 } from "../../../../shared/staticDataPaths";
+import {
+	emptyStaticPayloadStore,
+	notePayloadVersion,
+	parseStaticPayloadStore,
+	readPayloadEntry,
+	rememberPayloadEntry,
+	type StaticPayloadStore,
+} from "../../../../shared/staticPayloadStore";
 
 const MAX_CACHE_SIZE = 400;
 const jsonCache = new Map<string, Promise<unknown>>();
@@ -146,6 +154,46 @@ const parseStaticJson = async <T>(
 	}
 };
 
+const PERSIST_KEY = "davar.staticPayloads.v1";
+
+const canPersistPayloads = (): boolean =>
+	typeof window !== "undefined" && typeof localStorage !== "undefined";
+
+const readPersistStore = (): StaticPayloadStore => {
+	if (!canPersistPayloads()) return emptyStaticPayloadStore();
+	try {
+		return parseStaticPayloadStore(localStorage.getItem(PERSIST_KEY));
+	} catch {
+		return emptyStaticPayloadStore();
+	}
+};
+
+const writePersistStore = (store: StaticPayloadStore): void => {
+	if (!canPersistPayloads()) return;
+	try {
+		localStorage.setItem(PERSIST_KEY, JSON.stringify(store));
+	} catch {
+		// A full or blocked store still leaves the in-memory cache.
+	}
+};
+
+const recallStaticPayload = <T>(path: string): T | null =>
+	readPayloadEntry<T>(readPersistStore(), normalizeStaticPath(path));
+
+const rememberStaticPayload = (path: string, value: unknown): void => {
+	const next = rememberPayloadEntry(
+		readPersistStore(),
+		normalizeStaticPath(path),
+		value,
+	);
+	if (next) writePersistStore(next);
+};
+
+const noteStaticDataVersion = (version: string | null): void => {
+	const next = notePayloadVersion(readPersistStore(), version);
+	if (next) writePersistStore(next);
+};
+
 const loadStaticDataVersion = async (): Promise<string | null> => {
 	if (!staticDataVersionPromise) {
 		staticDataVersionPromise = (async () => {
@@ -154,7 +202,9 @@ const loadStaticDataVersion = async (): Promise<string | null> => {
 					version?: string;
 					data_version?: string;
 				}>("/data/version.json", { versioned: false, cache: "no-cache" });
-				return payload.version ?? payload.data_version ?? null;
+				const version = payload.version ?? payload.data_version ?? null;
+				noteStaticDataVersion(version);
+				return version;
 			} catch {
 				return null;
 			}
@@ -162,6 +212,10 @@ const loadStaticDataVersion = async (): Promise<string | null> => {
 	}
 
 	return staticDataVersionPromise;
+};
+
+export const warmStaticDataVersion = (): void => {
+	void loadStaticDataVersion();
 };
 
 export const fetchJson = async <T>(
@@ -182,6 +236,9 @@ export const fetchJson = async <T>(
 		if (earlyBody !== null) {
 			return JSON.parse(earlyBody) as T;
 		}
+
+		const recalled = recallStaticPayload<T>(path);
+		if (recalled !== null) return recalled;
 
 		const errors: string[] = [];
 		const isApi = normalizeStaticPath(path).startsWith("/api/");
@@ -207,6 +264,7 @@ export const fetchJson = async <T>(
 					path,
 				);
 				staticBaseResolved = true;
+				rememberStaticPayload(path, parsed);
 				return parsed;
 			} catch (error) {
 				const message = error instanceof Error ? error.message : String(error);
@@ -239,4 +297,11 @@ export const resetStaticDataFetchCaches = (): void => {
 	staticDataVersionPromise = null;
 	preferredStaticBase = "";
 	staticBaseResolved = false;
+	if (canPersistPayloads()) {
+		try {
+			localStorage.removeItem(PERSIST_KEY);
+		} catch {
+			// Ignore a blocked store while tests reset the in-memory cache.
+		}
+	}
 };
