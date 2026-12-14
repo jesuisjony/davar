@@ -755,7 +755,7 @@ export function Composer({
 					paddingLeft: rtl ? 6 : 18,
 					paddingRight: rtl ? 18 : 6,
 					borderRadius: 26,
-					backgroundColor: colors.background,
+					backgroundColor: colors.askField,
 					...raised,
 				}}
 			>
@@ -763,7 +763,7 @@ export function Composer({
 					testID="commentary-input"
 					accessibilityLabel={t("commentaryChat.composerLabel")}
 					placeholder={placeholder}
-					placeholderTextColor={colors.textSecondary}
+					placeholderTextColor={colors.askPlaceholder}
 					value={value}
 					onChangeText={onChange}
 					multiline
