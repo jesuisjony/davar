@@ -5,6 +5,7 @@ import { testDb } from "./helper.js";
 import { makeTestContext, seedFeedState, truncateAll } from "./helper.js";
 import { backfillForEntries, monthAnchors, reportReviews } from "../src/services/calendarConfig.js";
 import { consumerStatus, feedState } from "../src/services/feedState.js";
+import { biblicalCalendar } from "../src/services/calendar.js";
 import { observationWindowOpen } from "../src/services/window.js";
 import { syncObservations } from "../src/services/sync.js";
 import { observationImport } from "../src/services/imports.js";
@@ -25,7 +26,7 @@ function rss(items: string): string {
 
 describe("calendar feed", () => {
 	test("pinned configs parse", () => {
-		expect(monthAnchors()).toHaveLength(3);
+		expect(monthAnchors()).toHaveLength(4);
 		expect(monthAnchors()[0]).toMatchObject({ starts_on_evening: "2026-01-20", month_ordinal: 11 });
 		expect(reportReviews()).toHaveLength(2);
 		expect(backfillForEntries([{ source_url: "https://example.test/other" }])).toEqual([]);
@@ -261,6 +262,37 @@ describe("calendar feed", () => {
 			false,
 		);
 		expect(await observationWindowOpen(db, new Date("2026-10-07T00:00:00Z"))).toBe(false);
+	});
+
+	test("the November sighting names December even without an October confirmation", async () => {
+		const db = testDb().db;
+		const feed = rss(
+			rssItem(
+				"november",
+				"https://moonsocil.blogspot.com/2026/11/new-moon-kislev-5787.html",
+				"New Moon Kislev 5787",
+				observationTable("11/11/2026", "Test Observer", "Jerusalem", "17:14"),
+			),
+		);
+		await syncObservations(db, { rssXml: feed });
+		const { days } = await biblicalCalendar(db, {
+			instant: "2026-12-11T10:00:00Z",
+			latitude: 31.78,
+			longitude: 35.23,
+			timezone: "Asia/Jerusalem",
+			count: 4,
+		});
+		expect(days[0]).toMatchObject({
+			month_status: "confirmed",
+			biblical: { day: 30, month_id: "ninth_month", month_ordinal: 9 },
+		});
+		for (const [index, day] of days.slice(1).entries()) {
+			expect(day).toMatchObject({
+				month_status: "pending",
+				biblical: { day: index + 1, month_id: "tenth_month", month_ordinal: 10 },
+			});
+		}
+		expect(days[3]?.civil_date).toBe("2026-12-14");
 	});
 
 	test("live calendar attaches witness evidence and consumer status", async () => {
