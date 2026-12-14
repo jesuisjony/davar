@@ -26,7 +26,7 @@ function rss(items: string): string {
 
 describe("calendar feed", () => {
 	test("pinned configs parse", () => {
-		expect(monthAnchors()).toHaveLength(3);
+		expect(monthAnchors()).toHaveLength(4);
 		expect(monthAnchors()[0]).toMatchObject({ starts_on_evening: "2026-01-20", month_ordinal: 11 });
 		expect(reportReviews()).toHaveLength(2);
 		expect(backfillForEntries([{ source_url: "https://example.test/other" }])).toEqual([]);
