@@ -19,6 +19,17 @@ const passage = {
 };
 
 function citation({ source, text }: Passage) {
+	if (source.kind === "scripture") {
+		return {
+			source_id: source.sourceId,
+			kind: source.kind,
+			title: source.title,
+			text,
+			url: source.url,
+			attribution: source.attribution,
+			section: null,
+		};
+	}
 	return {
 		source_id: source.sourceId,
 		kind: source.kind,

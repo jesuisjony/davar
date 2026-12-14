@@ -106,7 +106,7 @@ export type Article = {
 	permissions?: { public_display?: boolean; ai_grounding?: boolean };
 };
 export type Citation = {
-	kind?: "article" | "transcript";
+	kind?: "article" | "transcript" | "scripture";
 	article_id?: string;
 	title?: string;
 	section_labels?: string[];

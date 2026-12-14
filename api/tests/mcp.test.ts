@@ -37,11 +37,12 @@ async function call(name: string, args: Record<string, unknown>) {
 	return response.structuredContent as Record<string, unknown>;
 }
 
-test("stateless discovery advertises only the five public read-only tools", async () => {
+test("stateless discovery advertises only the six public read-only tools", async () => {
 	expect(client.getInstructions()).toContain("Yehoshua");
+	expect(client.getInstructions()).toContain("search_verses");
 	const { tools } = await client.listTools();
 	expect(tools.map(({ name }) => name).sort()).toEqual([
-		"get_calendar", "get_scripture", "get_source", "search_knowledge", "search_locations",
+		"get_calendar", "get_scripture", "get_source", "search_knowledge", "search_locations", "search_verses",
 	]);
 	for (const tool of tools) {
 		expect(tool.title).toBeTruthy();
@@ -108,6 +109,20 @@ for (const mode of ["today", "upcoming"]) {
 		expect(data.days).toHaveLength(mode === "today" ? 1 : 3);
 	});
 }
+
+test("verse search cites the Amalekite's own words", async () => {
+	const data = await call("search_verses", {
+		query: "El que dijo que mató a Shaul rey de Israel, ¿de dónde era?",
+		locale: "es",
+	});
+	const verses = data.verses as Array<{ title: string; text: string }>;
+	expect(data.coverage).toBe("ok");
+	expect(data.attribution).toContain("Natanael Doldan");
+	expect(verses.map(({ title }) => title)).toEqual(expect.arrayContaining(["2 Samuel 1:8", "2 Samuel 1:13"]));
+	for (const title of ["2 Samuel 1:8", "2 Samuel 1:13"]) {
+		expect(verses.find((verse) => verse.title === title)?.text.toLowerCase()).toContain("amalek");
+	}
+});
 
 test("location search returns public coordinates", async () => {
 	const { cities } = await call("search_locations", { q: "Jeru" });

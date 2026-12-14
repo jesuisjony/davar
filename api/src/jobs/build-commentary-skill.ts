@@ -14,7 +14,7 @@ Connect to Davar using the instructions at https://davar.bible/connect.
 
 ## Find evidence
 
-Pass the reader's locale (en, es or he) to search_knowledge. Use query and related_queries for four to seven short searches. Include the book and chapter in reference when known. For follow-ups, resolve pronouns from the conversation before searching again.
+Pass the reader's locale (en, es or he) to search_knowledge. Use query and related_queries for four to seven short searches. Include the book and chapter in reference when known. For a factual question about the biblical text (who did what, or where someone was from), call search_verses and cite only the book, chapter, and verse it returns. Use get_scripture when the reference is already known. For follow-ups, resolve pronouns from the conversation before searching again.
 
 ${REWRITE_GUIDANCE}
 
