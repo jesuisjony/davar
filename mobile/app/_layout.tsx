@@ -1,4 +1,7 @@
-import { Manrope_400Regular, Manrope_600SemiBold } from "@expo-google-fonts/manrope";
+import {
+  Manrope_400Regular,
+  Manrope_600SemiBold,
+} from "@expo-google-fonts/manrope";
 import { useSession } from "@/src/features/account/session";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
@@ -22,7 +25,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { BottomSheetModalProvider } from "@gorhom/bottom-sheet";
 
 import { destinationById } from "@davar/shared/destinations";
-import { UpdateBanner } from "@/src/components/UpdateBanner";
+import { UpdatePrompt } from "@/src/components/UpdatePrompt";
 import { UpdatesProvider } from "@/src/providers/UpdatesProvider";
 import { AppProvider } from "@/src/providers/AppProvider";
 import { ErrorBoundary } from "@/src/components/ErrorBoundary";
@@ -47,15 +50,19 @@ LogBox.ignoreLogs([
 ]);
 
 const getFocusedRouteName = (route: unknown) => {
-  const state = (route as {
-    state?: { index?: number; routes?: { name?: string }[] };
-  })?.state;
+  const state = (
+    route as {
+      state?: { index?: number; routes?: { name?: string }[] };
+    }
+  )?.state;
   const index = state?.index ?? 0;
   return state?.routes?.[index]?.name;
 };
 
 export default function RootLayout() {
-  useEffect(() => { void useSession.getState().restore(); }, []);
+  useEffect(() => {
+    void useSession.getState().restore();
+  }, []);
   const [fontsLoaded, fontError] = useFonts({
     Manrope_400Regular,
     Manrope_600SemiBold,
@@ -103,7 +110,10 @@ export default function RootLayout() {
             <AppProvider>
               <UpdatesProvider>
                 <Stack initialRouteName="splash">
-                  <Stack.Screen name="splash" options={{ headerShown: false }} />
+                  <Stack.Screen
+                    name="splash"
+                    options={{ headerShown: false }}
+                  />
                   <Stack.Screen
                     name="(tabs)"
                     options={({ route }) => {
@@ -135,7 +145,7 @@ export default function RootLayout() {
                     }}
                   />
                 </Stack>
-                <UpdateBanner />
+                <UpdatePrompt />
               </UpdatesProvider>
               <StatusBar style={themeMode === "dark" ? "light" : "dark"} />
             </AppProvider>

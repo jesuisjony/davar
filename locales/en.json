@@ -336,7 +336,14 @@
       "upToDate": "Up to date",
       "error": "Update failed. Please try again.",
       "banner": "Update ready · Restart",
-      "dismiss": "Dismiss update banner"
+      "dismiss": "Dismiss update banner",
+      "prompt": {
+        "logo": "Davar logo",
+        "message": "A new update is ready. It only takes a few seconds.",
+        "update": "Update",
+        "skip": "Skip",
+        "updating": "Updating…"
+      }
     },
     "sections": {
       "general": "General",

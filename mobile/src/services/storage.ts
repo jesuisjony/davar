@@ -21,6 +21,7 @@ const STORAGE_KEYS = {
   currentVerseId: "davar.currentVerseId",
   codepushCount: "davar.codepushCount",
   lastSeenUpdateId: "davar.lastSeenUpdateId",
+  skippedUpdateIds: "davar.skippedUpdateIds",
 };
 
 export const loadThemeMode = async () => {
@@ -220,6 +221,28 @@ export const loadLastSeenUpdateId = async (): Promise<string | null> => {
 
 export const saveLastSeenUpdateId = async (id: string) => {
   await AsyncStorage.setItem(STORAGE_KEYS.lastSeenUpdateId, id);
+};
+
+export const loadSkippedUpdateIds = async (): Promise<string[]> => {
+  const value = await AsyncStorage.getItem(STORAGE_KEYS.skippedUpdateIds);
+  if (!value) return [];
+  try {
+    const parsed = JSON.parse(value);
+    return Array.isArray(parsed)
+      ? parsed.filter(
+          (id): id is string => typeof id === "string" && id.length > 0,
+        )
+      : [];
+  } catch {
+    return [];
+  }
+};
+
+export const saveSkippedUpdateIds = async (ids: readonly string[]) => {
+  await AsyncStorage.setItem(
+    STORAGE_KEYS.skippedUpdateIds,
+    JSON.stringify(ids),
+  );
 };
 
 export const clearStorage = async () => {

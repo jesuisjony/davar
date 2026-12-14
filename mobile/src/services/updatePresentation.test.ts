@@ -1,11 +1,21 @@
 import { describe, expect, test } from "bun:test";
-import { formatUpdateMetadata, updatePresentation } from "./updatePresentation";
+import { translate } from "../i18n/useTranslation";
+import {
+  formatUpdateMetadata,
+  rememberSkippedUpdate,
+  shouldShowUpdatePrompt,
+  updatePresentation,
+} from "./updatePresentation";
 
 describe("update actions", () => {
-  test("dismissal hides the banner but keeps Restart in Settings", () => {
-    expect(updatePresentation("ready").showBanner).toBe(true);
-    expect(updatePresentation("ready", true)).toEqual({
-      showBanner: false,
+  test("an available update uses Update, and a downloaded one still restarts", () => {
+    expect(updatePresentation("available")).toEqual({
+      action: "apply",
+      buttonKey: "settings.updates.prompt.update",
+      busy: false,
+      messageKey: null,
+    });
+    expect(updatePresentation("ready")).toEqual({
       action: "restart",
       buttonKey: "settings.updates.ready",
       busy: false,
@@ -13,10 +23,62 @@ describe("update actions", () => {
     });
   });
 
+  test("the prompt shows for a new update and stays hidden after that id is skipped", () => {
+    const offer = {
+      enabled: true,
+      online: true,
+      status: "available" as const,
+      updateId: "update-a",
+      skippedIds: [] as string[],
+    };
+    expect(shouldShowUpdatePrompt(offer)).toBe(true);
+    const skipped = rememberSkippedUpdate(offer.skippedIds, "update-a");
+    expect(shouldShowUpdatePrompt({ ...offer, skippedIds: skipped })).toBe(
+      false,
+    );
+    expect(
+      shouldShowUpdatePrompt({
+        ...offer,
+        updateId: "update-b",
+        skippedIds: skipped,
+      }),
+    ).toBe(true);
+    expect(shouldShowUpdatePrompt({ ...offer, online: false })).toBe(false);
+    expect(shouldShowUpdatePrompt({ ...offer, enabled: false })).toBe(false);
+    expect(shouldShowUpdatePrompt({ ...offer, updateId: null })).toBe(false);
+    expect(shouldShowUpdatePrompt({ ...offer, status: "upToDate" })).toBe(
+      false,
+    );
+    expect(shouldShowUpdatePrompt({ ...offer, status: "error" })).toBe(false);
+    expect(
+      shouldShowUpdatePrompt({
+        ...offer,
+        status: "downloading",
+        skippedIds: skipped,
+      }),
+    ).toBe(false);
+  });
+
+  test("the prompt copy exists in English, Spanish and Hebrew", () => {
+    for (const language of ["en", "es", "he"] as const) {
+      for (const key of ["message", "update", "skip", "updating", "logo"]) {
+        const value = translate(language, `settings.updates.prompt.${key}`);
+        expect(value).not.toBe(`settings.updates.prompt.${key}`);
+        expect(value.length).toBeGreaterThan(0);
+      }
+    }
+    expect(translate("en", "settings.updates.prompt.message")).toContain(
+      "few seconds",
+    );
+    expect(translate("es", "settings.updates.prompt.update")).toBe(
+      "Actualizar",
+    );
+    expect(translate("he", "settings.updates.prompt.skip")).toBe("דלג");
+  });
+
   for (const status of ["checking", "downloading"] as const) {
     test(`${status} replaces Check with a disabled progress label`, () => {
       expect(updatePresentation(status)).toMatchObject({
-        showBanner: false,
         busy: true,
         buttonKey: `settings.updates.${status}`,
         messageKey: null,
@@ -27,7 +89,6 @@ describe("update actions", () => {
   for (const status of ["idle", "upToDate", "error"] as const) {
     test(`${status} allows checking again and shows any result inline`, () => {
       expect(updatePresentation(status)).toEqual({
-        showBanner: false,
         busy: false,
         action: "check",
         buttonKey: "settings.updates.check",

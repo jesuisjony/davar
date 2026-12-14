@@ -336,7 +336,14 @@
       "upToDate": "Al día",
       "error": "Error al actualizar. Inténtalo de nuevo.",
       "banner": "Actualización lista · Reiniciar",
-      "dismiss": "Cerrar aviso de actualización"
+      "dismiss": "Cerrar aviso de actualización",
+      "prompt": {
+        "logo": "Logotipo de Davar",
+        "message": "Hay una actualización nueva. Solo tarda unos segundos.",
+        "update": "Actualizar",
+        "skip": "Omitir",
+        "updating": "Actualizando…"
+      }
     },
     "sections": {
       "general": "General",

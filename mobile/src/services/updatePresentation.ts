@@ -1,19 +1,53 @@
 import type { UpdateStatus } from "./updates";
 
-export function updatePresentation(status: UpdateStatus, dismissed = false) {
-  const ready = status === "ready";
+export function updatePresentation(status: UpdateStatus) {
   const busy = status === "checking" || status === "downloading";
   return {
-    showBanner: ready && !dismissed,
-    action: ready ? "restart" : "check",
+    action:
+      status === "ready"
+        ? "restart"
+        : status === "available"
+          ? "apply"
+          : "check",
     busy,
     buttonKey:
-      ready || busy ? `settings.updates.${status}` : "settings.updates.check",
+      status === "available"
+        ? "settings.updates.prompt.update"
+        : status === "ready" || busy
+          ? `settings.updates.${status}`
+          : "settings.updates.check",
     messageKey:
       status === "error" || status === "upToDate"
         ? `settings.updates.${status}`
         : null,
   } as const;
+}
+
+export function shouldShowUpdatePrompt({
+  enabled,
+  online,
+  status,
+  updateId,
+  skippedIds,
+}: {
+  enabled: boolean;
+  online: boolean;
+  status: UpdateStatus;
+  updateId: string | null;
+  skippedIds: readonly string[];
+}) {
+  if (!enabled || !online || !updateId || skippedIds.includes(updateId))
+    return false;
+  return (
+    status === "available" || status === "downloading" || status === "ready"
+  );
+}
+
+export function rememberSkippedUpdate(
+  skipped: readonly string[],
+  updateId: string,
+) {
+  return skipped.includes(updateId) ? [...skipped] : [...skipped, updateId];
 }
 
 type UpdateMetadata = {
