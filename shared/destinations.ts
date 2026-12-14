@@ -42,6 +42,16 @@ export function destinationOpen(capabilities: ProductCapabilities, id: Destinati
   return capabilities.flags[destination.flag] === true;
 }
 
+export type DestinationAccess = "open" | "closed" | "pending";
+
+export function assembliesAccess(
+  capabilities: ProductCapabilities,
+  ready: boolean,
+): DestinationAccess {
+  if (!ready) return "pending";
+  return capabilities.flags.assemblies === true ? "open" : "closed";
+}
+
 function destinationIsPrimary(id: string): boolean {
   const destination = destinationsById.get(id as DestinationId);
   return destination != null && "primary" in destination && destination.primary === true;

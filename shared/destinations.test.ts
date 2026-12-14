@@ -1,9 +1,22 @@
 import { describe, expect, test } from "bun:test";
-import { centerPrimaryDestination } from "./destinations";
+import { CLOSED_CAPABILITIES } from "./productCapabilities";
+import { assembliesAccess, centerPrimaryDestination } from "./destinations";
 
 function centeredIds(ids: readonly string[]): string[] {
   return centerPrimaryDestination(ids.map((id) => ({ id }))).map((item) => item.id);
 }
+
+describe("assembliesAccess", () => {
+  test("stays pending until capabilities are known, then follows the flag", () => {
+    expect(assembliesAccess(CLOSED_CAPABILITIES, false)).toBe("pending");
+    expect(assembliesAccess(CLOSED_CAPABILITIES, true)).toBe("closed");
+    const open = {
+      ...CLOSED_CAPABILITIES,
+      flags: { ...CLOSED_CAPABILITIES.flags, assemblies: true },
+    };
+    expect(assembliesAccess(open, true)).toBe("open");
+  });
+});
 
 describe("centerPrimaryDestination", () => {
   test("puts one neighbor on each side when only calendar and settings remain", () => {

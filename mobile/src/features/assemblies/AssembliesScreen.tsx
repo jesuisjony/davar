@@ -1,5 +1,6 @@
 import { createAssembliesClient } from "@davar/shared/assembliesClient";
-import { destinationOpen } from "@davar/shared/destinations";
+import { assembliesAccess, destinationById } from "@davar/shared/destinations";
+import { Redirect } from "expo-router";
 import {
 	assembliesErrorMessage,
 	assemblyMembershipLabel,
@@ -55,17 +56,14 @@ import {
 } from "./v2Ui";
 
 const assembliesApi = createAssembliesClient(productApi);
+const verseHref = `/(tabs)/${destinationById("verse").id as "verse"}` as const;
 
 export default function AssembliesScreen() {
 	const accountId = useSession((s) => s.account?.id);
-	const { capabilities } = useProductCapabilities();
-	const { t } = useTranslation();
-	if (!destinationOpen(capabilities, "assemblies"))
-		return (
-			<Page title={t("tabs.assemblies")}>
-				<Copy>{t("featureAvailability.assembliesUnavailable")}</Copy>
-			</Page>
-		);
+	const { capabilities, ready } = useProductCapabilities();
+	const access = assembliesAccess(capabilities, ready);
+	if (access === "closed") return <Redirect href={verseHref} />;
+	if (access !== "open") return null;
 	return (
 		<AssembliesEntry>
 			<AssembliesContent key={accountId || "guest"} />
