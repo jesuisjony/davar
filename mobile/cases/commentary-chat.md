@@ -19,11 +19,11 @@ steps:
   - app.press: "#commentary-input"
   - app.type: { text: "What does this mean?" }
   - app.see: "#commentary-input"
-  - app.see: "What does this mean?"
+  - app.see: { testId: commentary-input, text: "What does this mean?" }
   - app.see: "Sources (1)"
   - app.run: { flow: dismiss-keyboard.json }
   - app.see: "#commentary-input"
-  - app.see: "What does this mean?"
+  - app.see: { testId: commentary-input, text: "What does this mean?" }
   - app.see: "#commentary-send"
   - app.press: "Sources (1)"
   - app.see: "Case note on Son of Man — Meaning"
