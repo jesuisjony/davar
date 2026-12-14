@@ -1,3 +1,4 @@
+import { APP_VERSION } from "@davar/shared/appVersion";
 import {
 	centerPrimaryDestination,
 	destinationOpen,
@@ -883,6 +884,12 @@ export function NavigationBar({
 							onDestinationClick(screen);
 						}}
 					/>
+					<p
+						dir="ltr"
+						className="mt-2 text-center text-xs text-[var(--text-secondary)]"
+					>
+						{APP_VERSION}
+					</p>
 				</section>
 			)}
 		</div>

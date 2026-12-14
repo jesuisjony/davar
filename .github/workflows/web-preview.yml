@@ -6,6 +6,8 @@ on:
     paths:
       - "web/**"
       - "shared/**"
+      - "version.txt"
+      - ".release-please-manifest.json"
       - "scripts/generate-static-data/**"
       - "scripts/preview-api-url.sh"
       - ".github/workflows/web-preview.yml"

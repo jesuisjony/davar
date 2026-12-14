@@ -105,3 +105,14 @@ test("commentary tab uses the translated label", async () => {
 	expect(hebrew).not.toContain("Commentary");
 	expect(spanish).toContain(">Comentario</button>");
 });
+
+test("the settings dropdown shows the release version only when open", async () => {
+	const version = (
+		await Bun.file(new URL("../../../../version.txt", import.meta.url)).text()
+	).trim();
+	expect(version).toMatch(/^\d+\.\d+\.\d+$/);
+	const open = renderToStaticMarkup(<NavigationBar {...props} settingsOpen />);
+	const closed = renderToStaticMarkup(<NavigationBar {...props} />);
+	expect(open).toContain(`>${version}<`);
+	expect(closed).not.toContain(`>${version}<`);
+});

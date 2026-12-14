@@ -15,6 +15,7 @@ done
 [[ -s $ready ]] || { echo "cases: the fixture server did not start on port $port" >&2; exit 1; }
 
 export NODE_PATH=$PWD/node_modules
+export EXPECTED_APP_VERSION=$(<../version.txt)
 export EXPO_PUBLIC_API_URL=http://127.0.0.1:$port
 export EXPO_PUBLIC_STATIC_DATA_BASE_URL=http://127.0.0.1:$port/data
 if [[ -z ${LYNKEUS_TOKEN:-} ]]; then

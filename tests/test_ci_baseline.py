@@ -76,6 +76,10 @@ class BranchNameTest(unittest.TestCase):
             result = run_py("branch_name.py", [name])
             self.assertEqual(result.returncode, 0, name + result.stderr)
 
+    def test_only_main_release_branch_is_exempt(self) -> None:
+        self.assertEqual(run_py("branch_name.py", ["release-please--branches--main"]).returncode, 0)
+        self.assertEqual(run_py("branch_name.py", ["release-please--branches--main-extra"]).returncode, 1)
+
     def test_cursor_prefix_and_empty_fail(self) -> None:
         staging = run_py("branch_name.py", ["staging"])
         self.assertEqual(staging.returncode, 1)
