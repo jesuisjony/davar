@@ -5,7 +5,6 @@ import {
 	AccessibilityInfo,
 	KeyboardAvoidingView,
 	Linking,
-	Platform,
 	Pressable,
 	ScrollView,
 	Text,
@@ -352,10 +351,7 @@ function CommentaryScreen() {
 				paddingBottom: getNavigationDockContentPadding(insets.bottom),
 			}}
 		>
-			<KeyboardAvoidingView
-				behavior={Platform.OS === "ios" ? "padding" : undefined}
-				style={{ flex: 1 }}
-			>
+			<KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
 				<View
 					style={{
 						paddingHorizontal: 8,
@@ -428,6 +424,12 @@ function CommentaryScreen() {
 				</View>
 				<ScrollView
 					ref={scroll}
+					style={{ flex: 1 }}
+					onLayout={() => {
+						if (mode === "chat" && thread && atBottom) {
+							scroll.current?.scrollToEnd({ animated: false });
+						}
+					}}
 					keyboardShouldPersistTaps="handled"
 					scrollEventThrottle={100}
 					onScroll={({ nativeEvent }) =>
