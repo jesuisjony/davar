@@ -327,6 +327,7 @@
     "updates": {
       "title": "Actualizaciones",
       "metadata": "Versión de ejecución {runtime} · Canal {channel} · {build}",
+      "runtime": "ejecución",
       "embedded": "Versión integrada",
       "check": "Buscar actualizaciones",
       "checking": "Buscando…",

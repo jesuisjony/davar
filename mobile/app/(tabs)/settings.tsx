@@ -1,4 +1,5 @@
 import { Fragment, useMemo, type ReactNode } from "react";
+import Constants from "expo-constants";
 import { router } from "expo-router";
 import { useShallow } from "zustand/react/shallow";
 import { ChevronLeft, ChevronRight } from "lucide-react-native";
@@ -16,7 +17,10 @@ import {
 } from "react-native-safe-area-context";
 
 import { useUpdates } from "@/src/providers/UpdatesProvider";
-import { updatePresentation } from "@/src/services/updatePresentation";
+import {
+  formatUpdateMetadata,
+  updatePresentation,
+} from "@/src/services/updatePresentation";
 import { SettingsResources } from "@/src/components/SettingsResources";
 import { PillToggle } from "@/src/components/ui/PillToggle";
 import { SettingsDropdown } from "@/src/components/ui/SettingsDropdown";
@@ -101,6 +105,14 @@ const createStyles = (
       textAlign: isRTL ? "right" : "left",
       writingDirection: isRTL ? "rtl" : "ltr",
     },
+    versionFooter: {
+      marginTop: spacing[2],
+      fontFamily: typography.families.latinUI,
+      fontSize: typography.sizes.caption,
+      color: colors.textTertiary,
+      textAlign: "center",
+      writingDirection: isRTL ? "rtl" : "ltr",
+    },
     destructive: {
       color: dark ? "#FF8DA2" : "#D4183D",
     },
@@ -151,8 +163,13 @@ export default function SettingsScreen() {
     updates.status,
   );
   const updateDisabled = !updates.enabled || busy;
-  const metadataValue = (value: string | null) =>
-    isRTL ? `\u2066${value ?? "—"}\u2069` : (value ?? "—");
+  const { metadata, footer } = formatUpdateMetadata(updates, {
+    appVersion:
+      Constants.expoConfig?.version ?? Constants.nativeAppVersion ?? "1.0.0",
+    runtimeLabel: t("settings.updates.runtime"),
+    embeddedLabel: t("settings.updates.embedded"),
+    isRTL,
+  });
   const greekAvailable = isGreekBesorahEnabled({
     EXPO_PUBLIC_GREEK_PREVIEW_ENABLED:
       process.env.EXPO_PUBLIC_GREEK_PREVIEW_ENABLED,
@@ -465,14 +482,7 @@ export default function SettingsScreen() {
             </Pressable>
           </View>
           <Text style={styles.updateDetail}>
-            {t("settings.updates.metadata", {
-              runtime: metadataValue(updates.runtimeVersion),
-              channel: metadataValue(updates.channel),
-              build:
-                updates.isEmbeddedLaunch || !updates.updateId
-                  ? t("settings.updates.embedded")
-                  : metadataValue(updates.updateId),
-            })}
+            {t("settings.updates.metadata", metadata)}
           </Text>
           {messageKey && (
             <Text accessibilityLiveRegion="polite" style={styles.updateDetail}>
@@ -491,6 +501,13 @@ export default function SettingsScreen() {
           </Text>
         </Pressable>
         <SettingsResources />
+        <Text
+          style={styles.versionFooter}
+          numberOfLines={1}
+          adjustsFontSizeToFit
+        >
+          {footer}
+        </Text>
       </ScrollView>
     </SafeAreaView>
   );
