@@ -12,6 +12,7 @@ import { scriptureContext } from "@davar/shared/productContracts";
 import type { ComponentProps } from "react";
 import { VerseDisplay } from "../../components/VerseDisplay";
 import { capabilitiesStore } from "../../hooks/useProductCapabilities";
+import { translate } from "../../hooks/useTranslation";
 import { productApi } from "../../services/productApi";
 import { installTestDom } from "../../testDom";
 import { useScreenNavigation } from "../reader/useScreenNavigation";
@@ -652,6 +653,100 @@ test("a rate limit keeps the question and retries it on request", async () => {
 	);
 	expect(ui.queryByRole("alert")).toBeNull();
 	expect(questionsSent()).toEqual(["What is Abba?", "What is Abba?"]);
+});
+
+test("negative feedback sends the answer ID and note once without asking another question", async () => {
+	const thread = threadWith("Abba means father.", [source]);
+	thread.messages[1].generation = { prompt_version: "test-v1" };
+	serveChat(async () => ({}), thread);
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	ask(ui, "What is Abba?");
+	const down = await waitFor(() =>
+		ui.getByRole("button", { name: "Not helpful" }),
+	);
+	fireEvent.click(down);
+	expect(down.getAttribute("aria-pressed")).toBe("true");
+	const answer = within(ui.getByRole("article"));
+	fireEvent.change(answer.getByLabelText("What should be better?"), {
+		target: { value: "  Explain the source.  " },
+	});
+	request.mockResolvedValueOnce({ ok: true });
+	fireEvent.click(answer.getByRole("button", { name: "Send" }));
+	await waitFor(() =>
+		expect(answer.getByText("Thanks, feedback sent")).toBeTruthy(),
+	);
+	expect(
+		request.mock.calls.filter(([path]) => path === "/answer-feedback"),
+	).toEqual([
+		[
+			"/answer-feedback",
+			{
+				method: "POST",
+				body: {
+					message_id: "a1",
+					rating: "down",
+					text: "Explain the source.",
+					locale: "en",
+					platform: "web",
+					app_version: expect.any(String),
+					prompt_version: "test-v1",
+				},
+			},
+		],
+	]);
+	expect(questionsSent()).toEqual(["What is Abba?"]);
+});
+
+test("cancel clears the rating and a text-only note survives a failed send", async () => {
+	const ui = await answeredChat();
+	fireEvent.click(
+		await waitFor(() => ui.getByRole("button", { name: "Helpful" })),
+	);
+	const answer = within(ui.getByRole("article"));
+	fireEvent.click(answer.getByRole("button", { name: "Cancel" }));
+	fireEvent.click(answer.getByRole("button", { name: "Write feedback" }));
+	const send = answer.getByRole("button", { name: "Send" });
+	expect(send.hasAttribute("disabled")).toBe(true);
+	const note = answer.getByLabelText("What should be better?");
+	fireEvent.change(note, { target: { value: "More detail please" } });
+	request.mockRejectedValueOnce(new Error("Offline"));
+	fireEvent.click(send);
+	await waitFor(() => expect(answer.getByRole("alert")).toBeTruthy());
+	expect(answer.getByDisplayValue("More detail please")).toBeTruthy();
+	request.mockResolvedValueOnce({ ok: true });
+	fireEvent.click(send);
+	await waitFor(() =>
+		expect(answer.getByText("Thanks, feedback sent")).toBeTruthy(),
+	);
+	expect(request.mock.calls.at(-1)?.[1]?.body).toMatchObject({
+		message_id: "a1",
+		rating: null,
+		text: "More detail please",
+	});
+});
+
+test("Hebrew feedback follows the chat direction and accepts a thumb alone", async () => {
+	serveChat(async () => ({}), threadWith("Abba means father."));
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost language="he" />);
+	const label = (key: string) => translate("he", `commentaryChat.${key}`);
+	fireEvent.change(ui.getByLabelText(label("composerLabel")), {
+		target: { value: "What is Abba?" },
+	});
+	fireEvent.click(ui.getByRole("button", { name: label("send") }));
+	const up = await waitFor(() =>
+		ui.getByRole("button", { name: label("feedbackUp") }),
+	);
+	expect(up.closest("[dir]")?.getAttribute("dir")).toBe("rtl");
+	fireEvent.click(up);
+	const answer = within(ui.getByRole("article"));
+	request.mockResolvedValueOnce({ ok: true });
+	fireEvent.click(answer.getByRole("button", { name: label("feedbackSend") }));
+	await waitFor(() => expect(answer.getByText(label("feedbackSent"))).toBeTruthy());
+	expect(request.mock.calls.at(-1)?.[1]?.body).toMatchObject({
+		locale: "he", rating: "up", text: "",
+	});
 });
 
 test("an answer can be copied and regenerated in place", async () => {

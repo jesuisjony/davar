@@ -16,6 +16,14 @@ steps:
   - app.press: "What is the Son of Man?"
   - app.press: "#commentary-send"
   - app.see: { text: "Sources (1)", timeoutMs: 10000 }
+  - app.press: "Write feedback"
+  - app.see: "#feedback-input"
+  - app.press: "Cancel"
+  - app.press: "Not helpful"
+  - app.press: "#feedback-input"
+  - app.type: { text: "Explain the source." }
+  - app.press: "#feedback-send"
+  - app.see: "Thanks, feedback sent"
   - app.press: "#commentary-input"
   - app.type: { text: "What does this mean?" }
   - app.see: "#commentary-input"

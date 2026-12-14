@@ -4,6 +4,8 @@ import { createElement, type ReactNode } from "react";
 const { renderToStaticMarkup } = import.meta.require("react-dom/server");
 
 let rtl = false;
+mock.module("expo-constants", () => ({ default: {} }));
+mock.module("../account/session", () => ({ productApi: {} }));
 mock.module("../product/ui", () => ({
   useProductStyle: () => ({ colors: {}, rtl }),
 }));
@@ -52,6 +54,9 @@ mock.module("lucide-react-native", () => ({
   Copy: "i",
   ExternalLink: "i",
   Lock: "i",
+  MessageSquare: "i",
+  ThumbsDown: "i",
+  ThumbsUp: "i",
   Pencil: "i",
   RefreshCw: "i",
   Square: "i",

@@ -1,5 +1,5 @@
 import type { ProductClient } from "./productClient";
-import type { AnswerFeedback } from "./productContracts";
+import type { AnswerFeedback, ChatMessage } from "./productContracts";
 
 type FeedbackState = Pick<AnswerFeedback, "rating" | "text"> & {
 	status: "closed" | "editing" | "sending" | "failed" | "sent";
@@ -29,7 +29,7 @@ export function feedbackReducer(
 ): FeedbackState {
 	switch (action.type) {
 		case "open":
-			return { ...state, status: "editing", rating: action.rating };
+			return { ...state, status: "editing", rating: state.rating === action.rating ? null : action.rating };
 		case "text":
 			return { ...state, status: "editing", text: action.text };
 		case "cancel":
@@ -42,9 +42,28 @@ export function feedbackReducer(
 	}
 }
 
-export function sendAnswerFeedback(client: ProductClient, body: AnswerFeedback) {
-	return client.request<{ ok: true }>("/answer-feedback", {
-		method: "POST",
-		body,
-	});
+export async function sendAnswerFeedback(
+	client: ProductClient,
+	message: ChatMessage,
+	state: FeedbackState,
+	dispatch: (action: FeedbackAction) => void,
+	app: Pick<AnswerFeedback, "locale" | "platform" | "app_version">,
+) {
+	if (!canSendFeedback(state)) return;
+	dispatch({ type: "sending" });
+	try {
+		await client.request("/answer-feedback", {
+			method: "POST",
+			body: {
+				...app,
+				message_id: message.id,
+				rating: state.rating,
+				text: state.text.trim(),
+				prompt_version: message.generation?.prompt_version ?? null,
+			} satisfies AnswerFeedback,
+		});
+		dispatch({ type: "sent" });
+	} catch {
+		dispatch({ type: "failed" });
+	}
 }
