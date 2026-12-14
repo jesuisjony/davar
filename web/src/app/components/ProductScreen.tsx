@@ -1,4 +1,4 @@
-import { destinationOpen } from "@davar/shared/destinations";
+import { assembliesAccess } from "@davar/shared/destinations";
 import { useCallback, useState } from "react";
 import { ProductSignIn } from "../features/account/ProductSignIn";
 import { useWebSession } from "../features/account/useWebSession";
@@ -9,13 +9,12 @@ import { useTranslation } from "../hooks/useTranslation";
 import { webSession } from "../services/productApi";
 import { AssembliesEntry } from "./AssembliesEntry";
 export function ProductScreen({
-	screen,
 	language,
 }: {
 	screen: "assemblies";
 	language: "en" | "es" | "he";
 }) {
-	const { capabilities } = useProductCapabilities();
+	const { capabilities, ready } = useProductCapabilities();
 	const { t } = useTranslation(language);
 	const { account, ready: sessionReady, error: sessionError } = useWebSession();
 	const setAccount = webSession.setAccount;
@@ -42,17 +41,7 @@ export function ProductScreen({
 			onStatus={setError}
 		/>
 	);
-	if (!destinationOpen(capabilities, screen)) {
-		return (
-			<main
-				dir={language === "he" ? "rtl" : "ltr"}
-				className="max-w-4xl mx-auto px-6 py-12 text-[var(--text-primary)]"
-			>
-				<h1 className="text-3xl font-semibold">{t("tabs.assemblies")}</h1>
-				<p className="mt-4">{t("featureAvailability.assembliesUnavailable")}</p>
-			</main>
-		);
-	}
+	if (assembliesAccess(capabilities, ready) !== "open") return null;
 	const content = (
 		<main
 			dir={language === "he" ? "rtl" : "ltr"}

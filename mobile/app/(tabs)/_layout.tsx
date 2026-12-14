@@ -29,6 +29,7 @@ import {
 } from "lucide-react-native";
 import { useAppStore } from "@/src/store/useAppStore";
 import {
+  assembliesAccess,
   centerPrimaryDestination,
   destinationOpen,
   type DestinationId,
@@ -238,10 +239,14 @@ function NavigationDock({ state, navigation }: BottomTabBarProps) {
 
 export default function TabLayout() {
   const { t } = useTranslation();
+  const { capabilities, ready } = useProductCapabilities();
+  const assembliesOpen = assembliesAccess(capabilities, ready) === "open";
 
   return (
     <Tabs
-      initialRouteName="index"
+      initialRouteName="verse"
+      // History returns to the previous tab. The default, firstRoute, opens Assemblies.
+      backBehavior="history"
       screenOptions={{
         headerShown: process.env.EXPO_PUBLIC_DEV_SANDBOX === "1",
         header: () => <SandboxBanner />,
@@ -249,7 +254,14 @@ export default function TabLayout() {
       tabBar={(props) => <NavigationDock {...props} />}
     >
       {destinations.map(({ id, labelKey }) => (
-        <Tabs.Screen key={id} name={id} options={{ title: t(labelKey) }} />
+        <Tabs.Screen
+          key={id}
+          name={id}
+          options={{
+            title: t(labelKey),
+            href: id === "assemblies" && !assembliesOpen ? null : undefined,
+          }}
+        />
       ))}
       {hidden.map((name) => (
         <Tabs.Screen key={name} name={name} options={{ href: null }} />

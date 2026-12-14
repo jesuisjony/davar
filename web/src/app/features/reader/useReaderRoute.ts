@@ -1,8 +1,11 @@
-import { useEffect, useRef } from "react";
+import { assembliesAccess } from "@davar/shared/destinations";
+import { useCallback, useEffect, useRef } from "react";
+import { useProductCapabilities } from "../../hooks/useProductCapabilities";
 import type { BookResponse } from "../../services/staticData";
 import {
 	buildRoutePath,
 	findCanonicalBook,
+	hiddenAssembliesHistory,
 	parseRoutePath,
 	type RouteScreen,
 	type RouteState,
@@ -33,11 +36,39 @@ export function useReaderRoute({
 	setSettingsOpen: (open: boolean) => void;
 	handleOpenScreen: (screen: RouteScreen) => void;
 }) {
+	const { capabilities, ready } = useProductCapabilities();
 	const currentScreenRef = useRef(currentScreen);
 	const booksRef = useRef<BookResponse[]>(books);
 	const lastUrlRef = useRef<string | null>(null);
 	const pendingRouteRef = useRef<RouteState | null | undefined>(undefined);
 	const isHandlingPopStateRef = useRef(false);
+	const readingRef = useRef({ currentBook, currentChapter, currentVerse });
+	readingRef.current = { currentBook, currentChapter, currentVerse };
+
+	const replaceHiddenAssemblies = useCallback(
+		(pathname: string): boolean => {
+			const reading = readingRef.current;
+			const hidden = hiddenAssembliesHistory(
+				pathname,
+				assembliesAccess(capabilities, ready),
+				buildRoutePath({
+					screen: "verse",
+					book: reading.currentBook,
+					chapter: reading.currentChapter,
+					verse: reading.currentVerse,
+				}),
+			);
+			if (!hidden || typeof window === "undefined") return false;
+			window.history.replaceState(null, "", hidden.pathname);
+			lastUrlRef.current = hidden.pathname;
+			setSettingsOpen(false);
+			setCurrentScreen("verse");
+			return true;
+		},
+		[capabilities, ready, setCurrentScreen, setSettingsOpen],
+	);
+	const replaceRef = useRef(replaceHiddenAssemblies);
+	replaceRef.current = replaceHiddenAssemblies;
 
 	useEffect(() => {
 		currentScreenRef.current = currentScreen;
@@ -107,6 +138,12 @@ export function useReaderRoute({
 		if (typeof window === "undefined") return;
 		const handlePopState = () => {
 			isHandlingPopStateRef.current = true;
+			if (replaceRef.current(window.location.pathname)) {
+				window.setTimeout(() => {
+					isHandlingPopStateRef.current = false;
+				}, 0);
+				return;
+			}
 			const route = parseRoutePath(window.location.pathname);
 			setSettingsOpen(route?.screen === "settings");
 
@@ -166,6 +203,7 @@ export function useReaderRoute({
 	useEffect(() => {
 		if (typeof window === "undefined") return;
 		if (isHandlingPopStateRef.current) return;
+		if (replaceHiddenAssemblies(window.location.pathname)) return;
 
 		const path = buildRoutePath({
 			screen: currentScreen,
@@ -184,7 +222,13 @@ export function useReaderRoute({
 		if (lastUrlRef.current === path) return;
 		window.history.pushState(null, "", path);
 		lastUrlRef.current = path;
-	}, [currentBook, currentChapter, currentScreen, currentVerse]);
+	}, [
+		currentBook,
+		currentChapter,
+		currentScreen,
+		currentVerse,
+		replaceHiddenAssemblies,
+	]);
 
 	useEffect(() => {
 		const handleOnline = () => {
