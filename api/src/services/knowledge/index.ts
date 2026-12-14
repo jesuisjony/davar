@@ -16,6 +16,7 @@ import {
 	type KnowledgeDocument,
 	type TranscriptSourceId,
 } from "./corpus.js";
+import { ftsQuery } from "./query.js";
 
 export const INDEX_FORMAT = 2;
 
@@ -185,22 +186,6 @@ function buildIndexFile(documents: readonly KnowledgeDocument[], file: string): 
 		rmSync(partial, { force: true });
 		throw error;
 	}
-}
-
-function ftsQuery(query: string): string {
-	const phrases = query.match(/"[^"]+"|\S+/g) ?? [];
-	return phrases
-		.map((phrase) =>
-			phrase
-				.replace(/"/g, "")
-				.normalize("NFKD")
-				.replace(/[\u0300-\u036f]/g, "")
-				.replace(/[^\p{L}\p{N}\s]/gu, " ")
-				.trim(),
-		)
-		.filter((phrase) => phrase.length > 1)
-		.map((phrase) => `"${phrase}"`)
-		.join(" OR ");
 }
 
 function referenceQuery(reference: CommentaryReference | null): string | null {
