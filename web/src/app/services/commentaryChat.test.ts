@@ -686,7 +686,7 @@ test("follow-up questions name the first cited source and the passage the reader
 	expect(chipLocale({}, "en")).toBe("en");
 	expect(
 		followUpQuestions(cited, context, chipLocale({ locale: "es" }, "en"))[2]?.params?.reference,
-	).toBe(contextLabel(context, "es"));
+	).toBe(contextLabel(context, "es") ?? undefined);
 });
 
 test("the store paces streamed text even when it arrives all at once", async () => {
