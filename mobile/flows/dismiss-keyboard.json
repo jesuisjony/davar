@@ -1,0 +1,4 @@
+{
+  "name": "Dismiss keyboard",
+  "steps": [{ "dismissKeyboard": true }]
+}

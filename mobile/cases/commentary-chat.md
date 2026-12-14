@@ -16,6 +16,15 @@ steps:
   - app.press: "What is the Son of Man?"
   - app.press: "#commentary-send"
   - app.see: { text: "Sources (1)", timeoutMs: 10000 }
+  - app.press: "#commentary-input"
+  - app.type: { text: "What does this mean?" }
+  - app.see: "#commentary-input"
+  - app.see: { testId: commentary-input, text: "What does this mean?" }
+  - app.see: "Sources (1)"
+  - app.run: { flow: dismiss-keyboard.json }
+  - app.see: "#commentary-input"
+  - app.see: { testId: commentary-input, text: "What does this mean?" }
+  - app.see: "#commentary-send"
   - app.press: "Sources (1)"
   - app.see: "Case note on Son of Man — Meaning"
   - app.press: "Case note on Son of Man — Meaning"
@@ -32,6 +41,7 @@ steps:
   - app.see: "#commentary-input"
 
 expected: |
+  The follow-up draft stays visible while typing and after keyboard dismissal.
   The commentary chat streams a grounded answer with expandable sources, opens
   the citation excerpt sheet, and navigates to and from Shaul's articles via
   the overflow menu.
