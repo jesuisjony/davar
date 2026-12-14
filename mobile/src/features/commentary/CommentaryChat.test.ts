@@ -16,14 +16,15 @@ mock.module("@/src/i18n/useTranslation", () => ({
 mock.module("react-native", () => ({
   Platform: { select: ({ ios }: { ios: unknown }) => ios },
   StyleSheet: { create: Object, flatten: (style: unknown) => style },
-  View: "div",
+  View: ({ children }: { children: ReactNode }) => createElement("div", null, children),
   Linking: {},
   TouchableWithoutFeedback: "a",
   AccessibilityInfo: {},
   Animated: {},
   Easing: {},
   Modal: "div",
-  Pressable: "button",
+  Pressable: ({ accessibilityLabel }: { accessibilityLabel: string }) =>
+    createElement("button", { "aria-label": accessibilityLabel }),
   ScrollView: "div",
   TextInput: "input",
   Text: ({
@@ -63,7 +64,7 @@ mock.module("lucide-react-native", () => ({
   X: "i",
 }));
 
-const { Question, Suggestions, SourceSheet } = await import("./CommentaryChat");
+const { Answer, Question, Suggestions, SourceSheet } = await import("./CommentaryChat");
 
 for (const direction of ["ltr", "rtl"]) {
   test(`suggestions stack on the question side in ${direction}`, () => {
@@ -108,4 +109,30 @@ test("source sheets render mixed Hebrew emphasis in selectable text", () => {
   expect(excerpt).toContain(
     "<span><strong>(אל)</strong> como poder, <strong>(אלוה)</strong></span>",
   );
+});
+
+test("feedback appears only after a completed answer finishes revealing", () => {
+  const answer = (state: "complete" | "failed", revealing = false) =>
+    renderToStaticMarkup(
+      createElement(Answer, {
+        message: {
+          id: "answer",
+          role: "assistant",
+          state,
+          content: "Grounded answer",
+          citations: [],
+          generation: {},
+        },
+        reply: revealing
+          ? { kind: "revealing", shown: 3, messageId: "answer" }
+          : { kind: "idle" },
+        onCite: mock(),
+      }),
+    );
+  const complete = answer("complete");
+  expect(complete).toContain("commentaryChat.feedbackUp");
+  expect(complete).toContain("commentaryChat.feedbackDown");
+  expect(complete).toContain("commentaryChat.feedbackNote");
+  expect(answer("failed")).not.toContain("commentaryChat.feedback");
+  expect(answer("complete", true)).not.toContain("commentaryChat.feedback");
 });

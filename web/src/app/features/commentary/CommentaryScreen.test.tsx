@@ -743,9 +743,13 @@ test("Hebrew feedback follows the chat direction and accepts a thumb alone", asy
 	const answer = within(ui.getByRole("article"));
 	request.mockResolvedValueOnce({ ok: true });
 	fireEvent.click(answer.getByRole("button", { name: label("feedbackSend") }));
-	await waitFor(() => expect(answer.getByText(label("feedbackSent"))).toBeTruthy());
+	await waitFor(() =>
+		expect(answer.getByText(label("feedbackSent"))).toBeTruthy(),
+	);
 	expect(request.mock.calls.at(-1)?.[1]?.body).toMatchObject({
-		locale: "he", rating: "up", text: "",
+		locale: "he",
+		rating: "up",
+		text: "",
 	});
 });
 
