@@ -526,6 +526,11 @@ def legacy(base: str, root=ROOT):
                             # service tests can race on shared chapter fixtures.
                             cmd = ["bun", "test"]
                             if app == "mobile":
+                                run(
+                                    ["bun", "install", "--frozen-lockfile", "--ignore-scripts"],
+                                    checkout / app,
+                                    env,
+                                )
                                 cmd.append("--isolate")
                             run([*cmd, *tests], checkout / app, env)
 
