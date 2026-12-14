@@ -17,7 +17,7 @@ import {
 	type TranscriptSourceId,
 } from "./corpus.js";
 
-export const INDEX_FORMAT = 1;
+export const INDEX_FORMAT = 2;
 
 export const RETRIEVAL = {
 	columnWeights: { title: 6, heading: 3, tags: 4, text: 1 },
@@ -73,11 +73,13 @@ export interface KnowledgeIndex {
 	readonly revision: string;
 	passages(queries: readonly string[]): Passage[];
 	evidence(request: EvidenceRequest): EvidenceItem[];
+	source(sourceId: string, section?: string, startSeconds?: number): Passage | null;
 }
 
 const SCHEMA = `
 CREATE TABLE sources(source_id TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT NOT NULL, url TEXT NOT NULL, channel TEXT, thesis TEXT, conclusion TEXT, pending TEXT);
-CREATE TABLE chunks(id INTEGER PRIMARY KEY, source_id TEXT NOT NULL, kind TEXT NOT NULL, title TEXT NOT NULL, heading TEXT NOT NULL, tags TEXT NOT NULL, text TEXT NOT NULL, section TEXT, start_seconds INTEGER);
+CREATE TABLE chunks(id INTEGER PRIMARY KEY, source_id TEXT NOT NULL, kind TEXT NOT NULL, title TEXT NOT NULL, heading TEXT NOT NULL, tags TEXT NOT NULL, text TEXT NOT NULL, section TEXT, start_seconds INTEGER, midpoint_seconds INTEGER);
+CREATE INDEX chunks_source ON chunks(source_id, start_seconds);
 CREATE VIRTUAL TABLE fts USING fts5(title, heading, tags, text, content='chunks', content_rowid='id', tokenize="unicode61 remove_diacritics 2");
 `;
 
@@ -111,7 +113,7 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 		"INSERT INTO sources(source_id, kind, title, url, channel, thesis, conclusion, pending) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
 	);
 	const chunk = db.prepare(
-		"INSERT INTO chunks(source_id, kind, title, heading, tags, text, section, start_seconds) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+		"INSERT INTO chunks(source_id, kind, title, heading, tags, text, section, start_seconds, midpoint_seconds) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
 	);
 	const ordered = [...documents].sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
 	for (const document of ordered) {
@@ -132,7 +134,7 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 				const heading = section.match(/^##\s+(.*)/)?.[1] ?? "";
 				const { words, overlap } = RETRIEVAL.articleWindow;
 				for (const [, text] of windows(section.split(/\s+/).filter(Boolean), words, overlap)) {
-					chunk.run(document.sourceId, "article", document.title, heading, tags, text, heading || null, null);
+					chunk.run(document.sourceId, "article", document.title, heading, tags, text, heading || null, null, null);
 				}
 			}
 			continue;
@@ -150,8 +152,9 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 			}
 		}
 		const { words: size, overlap } = RETRIEVAL.transcriptWindow;
+		const midpoint = words.length <= size ? seconds[Math.floor(words.length / 2)] : null;
 		for (const [start, text] of windows(words, size, overlap)) {
-			chunk.run(document.sourceId, "transcript", document.title, document.channel, "", text, null, seconds[start] ?? 0);
+			chunk.run(document.sourceId, "transcript", document.title, document.channel, "", text, null, seconds[start] ?? 0, midpoint ?? null);
 		}
 	}
 }
@@ -242,8 +245,8 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		`SELECT c.source_id, c.kind, s.title, s.url, s.channel, c.text, c.section, c.start_seconds
 		 FROM chunks c JOIN sources s ON s.source_id = c.source_id WHERE c.id = ?`,
 	);
-	const card = db.query<{ title: string; url: string; thesis: string; conclusion: string; pending: string }, [string]>(
-		"SELECT title, url, thesis, conclusion, pending FROM sources WHERE source_id = ?",
+	const card = db.query<{ source_id: ArticleSourceId; title: string; url: string; thesis: string; conclusion: string; pending: string }, [string]>(
+		"SELECT source_id, title, url, thesis, conclusion, pending FROM sources WHERE source_id = ? AND kind = 'article'",
 	);
 
 	function passages(queries: readonly string[]): Passage[] {
@@ -274,23 +277,58 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		return out;
 	}
 
+	function articleCard(sourceId: string): Passage | null {
+		const row = card.get(sourceId);
+		if (!row) return null;
+		return {
+			source: { kind: "article", sourceId: row.source_id, title: row.title, url: row.url, attribution: ARTICLE_ATTRIBUTION, section: null },
+			text: [
+				`Tesis: ${row.thesis}`,
+				`Conclusión: ${row.conclusion}`,
+				...(row.pending ? [`Pendiente de verificar: ${row.pending}`] : []),
+			].join("\n"),
+		};
+	}
+
+	const sectionChunks = db.query<ChunkRow, [string, string]>(
+		`SELECT c.source_id, c.kind, s.title, s.url, s.channel, c.text, c.section, c.start_seconds
+		 FROM chunks c JOIN sources s ON s.source_id = c.source_id
+		 WHERE c.source_id = ? AND c.section = ? ORDER BY c.id`,
+	);
+	const moment = db.query<ChunkRow & { midpoint_seconds: number | null }, [string, number]>(
+		`SELECT c.source_id, c.kind, s.title, s.url, s.channel, c.text, c.section, c.start_seconds, c.midpoint_seconds
+		 FROM chunks c JOIN sources s ON s.source_id = c.source_id
+		 WHERE c.source_id = ? AND c.start_seconds <= ? ORDER BY c.start_seconds DESC LIMIT 1`,
+	);
+
+	function source(sourceId: string, section?: string, startSeconds?: number): Passage | null {
+		if (section !== undefined) {
+			if (startSeconds !== undefined) return null;
+			const [first, ...rest] = sectionChunks.all(sourceId, section);
+			if (!first) return null;
+			const tail = rest.map((row) => row.text.split(" ").slice(RETRIEVAL.articleWindow.overlap).join(" "));
+			return { source: sourceRef(first), text: [first.text, ...tail].join(" ") };
+		}
+		if (startSeconds === undefined) return articleCard(sourceId);
+		const row = moment.get(sourceId, startSeconds);
+		if (!row) return null;
+		if (row.midpoint_seconds === null) return { source: sourceRef(row), text: row.text };
+		const words = row.text.split(" ");
+		const half = Math.floor(words.length / 2);
+		if (row.midpoint_seconds > row.start_seconds! && startSeconds >= row.midpoint_seconds) {
+			return { source: sourceRef({ ...row, start_seconds: row.midpoint_seconds }), text: words.slice(half).join(" ") };
+		}
+		const text = words.slice(0, half).join(" ");
+		return text ? { source: sourceRef(row), text } : null;
+	}
+
 	function evidence({ question, queries, reference }: EvidenceRequest): EvidenceItem[] {
 		const extra = referenceQuery(reference);
 		const ranked = passages([question, ...queries, ...(extra ? [extra] : [])]);
 		const articles = [
 			...new Set(ranked.flatMap((passage) => (passage.source.kind === "article" ? [passage.source.sourceId] : []))),
 		].slice(0, RETRIEVAL.cardArticles);
-		const cards = articles.map((sourceId): Passage => {
-			const row = card.get(sourceId)!;
-			return {
-				source: { kind: "article", sourceId, title: row.title, url: row.url, attribution: ARTICLE_ATTRIBUTION, section: null },
-				text: [
-					`Tesis: ${row.thesis}`,
-					`Conclusión: ${row.conclusion}`,
-					...(row.pending ? [`Pendiente de verificar: ${row.pending}`] : []),
-				].join("\n"),
-			};
-		});
+		const cards = articles.map((sourceId) => articleCard(sourceId)!);
 		return [
 			...cards.map((passage, i) => ({ ...passage, n: i + 1, role: "card" as const })),
 			...ranked.slice(0, RETRIEVAL.passagesAfterCards).map((passage, i) => ({
@@ -301,7 +339,7 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		];
 	}
 
-	return { digest, revision, passages, evidence };
+	return { digest, revision, passages, evidence, source };
 }
 
 const RETRIEVAL_KEY = new Bun.CryptoHasher("sha256")

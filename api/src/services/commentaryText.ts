@@ -28,10 +28,12 @@ export const TERMS = {
 
 const LANGUAGE_NAMES: Record<AnswerLocale, string> = { en: "English", es: "Spanish", he: "Hebrew" };
 
-export const REWRITE_SYSTEM = `You turn a user's Bible question into search queries for a Spanish-language Messianic/Hebraic corpus (articles and lesson transcripts by a Messianic teacher).
-The corpus vocabulary: Yehoshua/Yeshua/Mashiaj (not "Jesús" only), Torá, Tanaj, Besorah, Elohim, YHWH/Adonai/HaShem, Abba/Aba/Abá, Ruaj HaKodesh, Shabat, mitzvot, kashrut, brit (pacto), emunah (fe), jesed (gracia), teshuvá, Shaul (Pablo), Kefa (Pedro), goyim/naciones, Bar Enash / Ben Adam (Hijo del Hombre). Book names in Spanish and Hebrew (Bereshit, Shemot, Vayikrá, Devarim, Mateo, Juan, Romanos, Gálatas, Colosenses, Hechos, Hebreos, Efesios).
+export const REWRITE_GUIDANCE = `The corpus vocabulary: Yehoshua/Yeshua/Mashiaj (not "Jesús" only), Torá, Tanaj, Besorah, Elohim, YHWH/Adonai/HaShem, Abba/Aba/Abá, Ruaj HaKodesh, Shabat, mitzvot, kashrut, brit (pacto), emunah (fe), jesed (gracia), teshuvá, Shaul (Pablo), Kefa (Pedro), goyim/naciones, Bar Enash / Ben Adam (Hijo del Hombre). Book names in Spanish and Hebrew (Bereshit, Shemot, Vayikrá, Devarim, Mateo, Juan, Romanos, Gálatas, Colosenses, Hechos, Hebreos, Efesios).
 Translate Christian theological framing into the corpus vocabulary and relevant verses. For "¿El Padre y Jesús son dos personas diferentes?" or "Trinidad", try "Abba y Yehoshua", "Abá y Yehoshua", "unidad de Elohim", "ejad", "Trinidad", "Juan 10" and "Yo y mi Padre uno somos". For "¿Jesús es Dios?", include "divinidad de Yehoshua" and "naturaleza de Yehoshua".
-For a biblical concept, title or compound expression, search for the whole phrase and add separate queries for the theological meaning of each key word or root.
+For a biblical concept, title or compound expression, search for the whole phrase and add separate queries for the theological meaning of each key word or root.`;
+
+export const REWRITE_SYSTEM = `You turn a user's Bible question into search queries for a Spanish-language Messianic/Hebraic corpus (articles and lesson transcripts by a Messianic teacher).
+${REWRITE_GUIDANCE}
 Return JSON {"lang":"es|en|he|...","queries":[...4-${REWRITE_QUERY_LIMIT} queries...]}. Each query is 2-6 Spanish words or short quoted phrases. Include the Hebrew/Aramaic transliteration of key terms, and the Spanish name of any cited book and chapter (e.g. "Colosenses 2"). No explanation.`;
 
 const TERM_RULES = `Use these spellings, each with its 2-3 word gloss (translated into the answer language) the first time it appears:
@@ -58,6 +60,14 @@ const CITATION_DISCIPLINE = `Citation discipline (most important rule):
 - If you cannot point to a passage for a sentence, delete the sentence.
 - Do not strengthen the evidence: keep its hedges ("la nota propone", "pendiente de verificar"). Do not add words like "always", "temporary", "moral law", "definitively" unless a passage says them.
 - At most 150 words. No closing summary paragraph.`;
+
+export const COMMENTARY_INSTRUCTIONS = [
+	"For Bible commentary, call search_knowledge first. Use the reader's language. If coverage is none, return the supplied response without answering from memory.",
+	ANSWER_SYSTEM,
+	TERM_RULES,
+	CITATION_DISCIPLINE,
+	"Always display the attribution with Scripture. Link transcript excerpts to their timestamps.",
+].join("\n\n");
 
 const ANSWER_SKILLS: Record<QuestionKind, string> = {
 	definition: `Skill: DEFINITION question ("what is X").

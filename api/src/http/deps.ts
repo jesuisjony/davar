@@ -1,3 +1,4 @@
+import type { LoadBook } from "../services/scripture.js";
 import type { DatabaseOrTx } from "../db/client.js";
 import type { ServerConfig } from "../lib/config.js";
 import type { SentMail } from "../services/mailer.js";
@@ -17,6 +18,7 @@ export interface AppDeps {
 	config: ServerConfig;
 	env: NodeJS.ProcessEnv;
 	http?: ProviderHttp;
+	loadBook?: LoadBook;
 	generator?: (input: GeneratorInput) => Promise<string>;
 	outbox?: SentMail[];
 	rootDir?: string;
