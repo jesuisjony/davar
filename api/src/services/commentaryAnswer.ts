@@ -159,9 +159,11 @@ function excerptOf(text: string): string {
 	return `${cut.slice(0, Math.max(cut.lastIndexOf(" "), EXCERPT_LIMIT / 2))}…`;
 }
 
-function citationFor(item: EvidenceItem, revision: string): Citation {
+type AnswerEvidence = EvidenceItem & { citationText?: string };
+
+function citationFor(item: AnswerEvidence, revision: string): Citation {
 	const { source } = item;
-	const excerpt = excerptOf(item.text);
+	const excerpt = excerptOf(item.citationText ?? item.text);
 	if (source.kind === "transcript") {
 		return {
 			kind: "transcript",
@@ -201,7 +203,7 @@ function citationFor(item: EvidenceItem, revision: string): Citation {
 
 export function citeAnswer(
 	text: string,
-	items: readonly EvidenceItem[],
+	items: readonly AnswerEvidence[],
 	revision: string,
 ): { text: string; citations: Citation[] } {
 	const numbers = new Map<string, number>();
@@ -253,11 +255,21 @@ function prepare(items: readonly EvidenceItem[]): EvidenceItem[] {
 		.filter((item) => item.text.length > 0);
 }
 
-function combineEvidence(kind: QuestionKind, notes: readonly EvidenceItem[], verses: readonly EvidenceItem[]): EvidenceItem[] {
+function combineEvidence(kind: QuestionKind, notes: readonly EvidenceItem[], verses: readonly EvidenceItem[]): AnswerEvidence[] {
 	const verseItems = verses.slice(0, 6);
 	const noteItems = notes.slice(0, kind === "narrative" ? 3 : 9);
 	const ordered = kind === "narrative" ? [...verseItems, ...noteItems] : [...noteItems, ...verseItems];
-	return ordered.slice(0, 9).map((item, index) => ({ ...item, n: index + 1 }));
+	const items: AnswerEvidence[] = ordered.slice(0, 9).map((item, index) => ({ ...item, n: index + 1 }));
+	for (const item of items) {
+		if (items.length >= 9) break;
+		if (!item.thesisMatched) continue;
+		const [thesis, ...rest] = item.text.split("\n");
+		if (!thesis?.startsWith("Tesis: ") || !rest.length) continue;
+		item.citationText = item.text;
+		item.text = rest.join("\n");
+		items.push({ source: item.source, text: thesis.replace(/^Tesis: /, "# Tesis "), role: "passage", n: items.length + 1 });
+	}
+	return items;
 }
 
 function evidenceBlob(items: readonly EvidenceItem[]): string {
