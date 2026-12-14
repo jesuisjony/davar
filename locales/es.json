@@ -777,6 +777,19 @@
     "copied": "Copiada",
     "telegramLead": "¿Prefieres el chat? Escribe al desarrollador en Telegram"
   },
+  "connect": {
+    "title": "Conectar Davar",
+    "intro": "Consulta las Escrituras, notas de estudio y fechas bíblicas desde el chat. No necesitas una cuenta de Davar.",
+    "copy": "Copiar URL",
+    "copied": "Copiada",
+    "manual": "Selecciona y copia la URL de arriba.",
+    "claude": "Abre Configuración → Conectores → Añadir conector personalizado.",
+    "grok": "Abre Conectores → Nuevo conector → Personalizado.",
+    "save": "Llama al conector Davar, pega la URL del servidor y guarda los cambios. Activa Davar en el chat.",
+    "try": "Prueba esta pregunta",
+    "question": "¿Qué dicen las fuentes de Davar sobre el Shabat? Muéstrame las citas.",
+    "notice": "El chat envía los términos de búsqueda a Davar. Comprueba la respuesta con las fuentes que devuelve Davar."
+  },
   "commentarySources": {
     "description": "Comentarios publicados y enlaces a las fuentes originales.",
     "sourceLabel": "Fuente",

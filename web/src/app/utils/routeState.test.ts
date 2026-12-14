@@ -47,6 +47,7 @@ describe("route state", () => {
       ["/settings", "settings"],
       ["/sources", "sources"],
       ["/commentary-sources", "commentarySources"],
+      ["/connect", "connect"],
       ["/support", "support"],
       ["/account", "account"],
     ] as const;

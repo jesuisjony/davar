@@ -18,6 +18,9 @@ export const productApi = new ProductClient(
 	createMemoryCacheStorage(),
 );
 export const webSession = createAccountSession(productApi);
+export function mcpServerUrl(): string {
+	return `${publicApiUrl().replace(/\/+$/, "")}/mcp`;
+}
 export function acceptSessionToken(token: string): Promise<Account> {
 	return webSession.acceptToken(token);
 }

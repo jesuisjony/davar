@@ -29,7 +29,7 @@ export function SettingsResources({
 			>
 				{t("settings.links.title")}
 			</h2>
-			{SETTINGS_RESOURCES.map((item) => (
+			{[...SETTINGS_RESOURCES, { id: "connect" as const, label: "connect.title" }].map((item) => (
 				<button
 					key={item.id}
 					type="button"
