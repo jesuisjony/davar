@@ -46,3 +46,19 @@ test("commentary section recall and wasted evidence slots", async () => {
 		expect(waste).toBeLessThanOrEqual(baseline[mode].waste);
 	}
 });
+
+test("raw title variants retrieve the Ben HaElohim section without rewrites", async () => {
+	const snapshot = await readShaulCheckout(join(import.meta.dir, "fixtures/commentary-eval"));
+	const index = indexFromDocuments(snapshot, mkdtempSync(join(tmpdir(), "commentary-titles-")), revision);
+	const questions = [
+		...cases.filter(({ id }) => id.startsWith("ben-")).map(({ q }) => q),
+		"Ben Ha’Elohim",
+		"Bar Eloha",
+		"מָה פֵּרוּשׁ בֶּן הָאֱלֹהִים?",
+	];
+	for (const question of questions) {
+		const evidence = index.evidence({ question, queries: [], reference: null });
+		const sections = evidence.flatMap(({ source }) => source.kind === "article" ? [source.sourceId + "#" + source.section] : []);
+		expect(sections, question).toContain("shaul:content/besorah/juan_conceptos_deidad#Ben HaElohim / Bar Elohim (בן האלהים)");
+	}
+});
