@@ -4,7 +4,9 @@ import { join } from "node:path";
 import { answer, type AnswerOutcome, type Complete } from "../../src/services/commentaryAnswer.js";
 import { readShaulCheckout } from "../../src/services/knowledge/corpus.js";
 import { indexFromDocuments } from "../../src/services/knowledge/index.js";
-import { loadQuestions, type EvalQuestion } from "./questions.js";
+import { cases } from "./fixture";
+import { qualityIssues } from "./quality";
+import { loadQuestions } from "./questions.js";
 
 const shaulDir = process.env.SHAUL_DIR;
 if (!shaulDir) throw new Error("SHAUL_DIR is required");
@@ -17,6 +19,7 @@ const ATTEMPTS = 3;
 interface Row {
 	id: string;
 	outcome: AnswerOutcome["kind"];
+	issues: string[];
 	text: string;
 	ms: number;
 	cost: number;
@@ -55,13 +58,14 @@ function openrouter(usage: { cost: number; calls: number }): Complete {
 	};
 }
 
-const questions = await loadQuestions();
+const original = await loadQuestions();
+const questions = [...original, ...cases.filter(item => !original.some(q => q.id === item.id))];
 const snapshot = await readShaulCheckout(shaulDir);
 const indexDir = mkdtempSync(join(tmpdir(), "davar-knowledge-answers-"));
 const index = indexFromDocuments(snapshot, indexDir, "eval");
 
 const outcomes = new Map<string, AnswerOutcome>();
-async function run(question: EvalQuestion): Promise<Row> {
+async function run(question: (typeof questions)[number]): Promise<Row> {
 	const usage = { cost: 0, calls: 0 };
 	const started = performance.now();
 	const outcome = await answer(
@@ -72,6 +76,7 @@ async function run(question: EvalQuestion): Promise<Row> {
 	return {
 		id: question.id,
 		outcome: outcome.kind,
+		issues: qualityIssues(question.id, question.locale, outcome, question.locale === "en" ? "es" : "en"),
 		text: outcome.kind === "answered" ? outcome.text : "",
 		ms: Math.round(performance.now() - started),
 		...usage,
@@ -108,6 +113,7 @@ for (const row of rows) {
 		[
 			row.id.padEnd(16),
 			outcome.kind.padEnd(8),
+			`quality ${row.issues.join("+") || "ok"}`,
 			outcome.trace.questionKind.padEnd(10),
 			`uncited ${final.uncitedSentences}/${final.sentences}`,
 			`words ${final.words}`,
@@ -123,6 +129,7 @@ const latencies = rows.map((row) => row.ms).sort((a, b) => a - b);
 console.log(
 	[
 		`model ${MODEL}`,
+		`quality ${rows.filter(row => !row.issues.length).length}/${rows.length}`,
 		`answered ${rows.filter((row) => row.outcome === "answered").length}/${rows.length}`,
 		`rejected ${totals.rejected}`,
 		`uncited ${totals.uncited}/${totals.sentences} (${Math.round((100 * totals.uncited) / Math.max(totals.sentences, 1))}%)`,
