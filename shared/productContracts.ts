@@ -131,6 +131,7 @@ export type ChatMessage = {
 		prompt_version?: string;
 		input_hash?: string;
 		material_state?: "generated";
+		locale?: "en" | "es" | "he";
 	};
 };
 export type Conversation = {

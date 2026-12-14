@@ -26,8 +26,14 @@ const response: Extract<AnswerOutcome, { kind: "answered" }> = {
 
 test("answer checks distinguish the language of the question, answer and chips", () => {
 	expect(qualityIssues("ben-es", "es", response, "es")).toEqual([]);
-	expect(qualityIssues("ben-es", "es", response, "en")).toEqual(["chip_language"]);
-	expect(qualityIssues("ben-en", "en", response, "es")).toEqual(["answer_language"]);
+	expect(qualityIssues("ben-es", "es", response, "en")).toEqual([]);
+	expect(qualityIssues("ben-en", "en", response, "es")).toEqual(["answer_language", "chip_language"]);
+});
+
+test("a class verification note is not an answer", () => {
+	const note =
+		"La clase aún debe verificar la exactitud de los términos griegos y arameos relacionados con Abba.";
+	expect(qualityIssues("aba-es", "es", { ...response, text: note }, "es")).toEqual(["word_breakdown", "editorial"]);
 });
 
 test("a phrase translation and repeated citations do not satisfy a definition", () => {

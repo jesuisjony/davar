@@ -355,6 +355,17 @@ const generalStarters: Starter[] = ["sonOfMan", "sonOfGod", "father", "faith"].m
 	(id) => ({ key: `commentaryChat.starters.${id}` }),
 );
 
+const CHIP_LOCALES = ["en", "es", "he"] as const;
+export type ChipLocale = (typeof CHIP_LOCALES)[number];
+
+export function chipLocale(
+	generation: { locale?: string | null } | null | undefined,
+	ui: ChipLocale,
+): ChipLocale {
+	const locale = generation?.locale;
+	return locale === "en" || locale === "es" || locale === "he" ? locale : ui;
+}
+
 export function followUpQuestions(
 	message: Pick<ChatMessage, "citations">,
 	context: CommentaryContext | null | undefined,

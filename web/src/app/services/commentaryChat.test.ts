@@ -10,6 +10,7 @@ import {
 	conversationSummaries,
 	draftMarkdown,
 	draftText,
+	chipLocale,
 	followUpQuestions,
 	historyWith,
 	idleChat,
@@ -681,6 +682,11 @@ test("follow-up questions name the first cited source and the passage the reader
 		contextLabel({ ...context, kind: "word", selected_text: " Elohim " }, "he"),
 	).toBe(`${contextLabel(context, "he")} · Elohim`);
 	expect(contextLabel(null, "en")).toBeNull();
+	expect(chipLocale({ locale: "es" }, "en")).toBe("es");
+	expect(chipLocale({}, "en")).toBe("en");
+	expect(
+		followUpQuestions(cited, context, chipLocale({ locale: "es" }, "en"))[2]?.params?.reference,
+	).toBe(contextLabel(context, "es"));
 });
 
 test("the store paces streamed text even when it arrives all at once", async () => {

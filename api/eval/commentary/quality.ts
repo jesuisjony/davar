@@ -1,9 +1,9 @@
 import en from "../../../locales/en.json";
 import es from "../../../locales/es.json";
 import he from "../../../locales/he.json";
-const { followUpQuestions } = require("../../../shared/commentaryChat");
+const { chipLocale, followUpQuestions } = require("../../../shared/commentaryChat");
 import type { AnswerOutcome } from "../../src/services/commentaryAnswer";
-import { detectLanguage, type AnswerLocale } from "../../src/services/commentaryText";
+import { detectLanguage, isEditorial, type AnswerLocale } from "../../src/services/commentaryText";
 
 const translations = { en, es, he };
 
@@ -38,8 +38,10 @@ export function qualityIssues(id: string, locale: AnswerLocale, outcome: AnswerO
 	const cited = new Set(outcome.citations.map((item) => item.source_id));
 	if (available.size >= 3 && cited.size < 3) issues.push("source_count");
 	if (!hasBreakdown(id, outcome.text)) issues.push("word_breakdown");
-	const chips = followUpQuestions(outcome, null, ui);
-	const labels = translations[ui].commentaryChat.followUps;
+	if (isEditorial(outcome.text)) issues.push("editorial");
+	const shown = chipLocale({ locale }, ui) as AnswerLocale;
+	const chips = followUpQuestions(outcome, null, shown);
+	const labels = translations[shown].commentaryChat.followUps;
 	if (
 		!chips.length ||
 		chips.some(({ key }: { key: string }) => {
