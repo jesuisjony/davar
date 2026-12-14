@@ -19,7 +19,7 @@
 
   /* Light theme foundations – warm manuscript cream */
   --background: #faf6f0; /* Shafan-inspired warm parchment */
-  --ask-field: #e4d6c6; /* Commentary Ask box, darker than the page */
+  --ask-field: #f0e9df; /* Commentary Ask box, darker than the page */
   --ask-placeholder: #4a433c;
   --foreground: #000000;
   --text-primary: #000000;
@@ -78,7 +78,7 @@
 
     /* Deep warm brown backgrounds */
     --background: #3c3836;
-    --ask-field: #2c2927; /* Commentary Ask box, darker than the page */
+    --ask-field: #34302e; /* Commentary Ask box, darker than the page */
     --ask-placeholder: #c4b49a;
     --foreground: #d5c4a1;
     --muted: rgba(255, 255, 255, 0.08);
