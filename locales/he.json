@@ -327,6 +327,7 @@
     "updates": {
       "title": "עדכונים",
       "metadata": "גרסת סביבת הריצה {runtime} · ערוץ {channel} · {build}",
+      "runtime": "סביבת ריצה",
       "embedded": "גרסה מובנית",
       "check": "בדיקת עדכונים",
       "checking": "בודק…",

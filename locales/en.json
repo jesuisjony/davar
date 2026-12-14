@@ -327,6 +327,7 @@
     "updates": {
       "title": "Updates",
       "metadata": "Runtime {runtime} · Channel {channel} · {build}",
+      "runtime": "runtime",
       "embedded": "Embedded build",
       "check": "Check for updates",
       "checking": "Checking…",
