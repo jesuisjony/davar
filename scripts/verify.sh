@@ -28,7 +28,7 @@ trap '"$pg_bin/pg_ctl" -D "$pg_data" -m fast -w stop >/dev/null; rm -rf "$pg_dat
   PYTHONPATH=lib/bore python -m pytest tests/bore -q
 )
 
-(cd web && bun install --frozen-lockfile && bun run lint && bun run build && bun test)
+(cd web && bun install --frozen-lockfile && bun run lint && bun x tsc --noEmit && bun run build && bun test)
 
 (cd mobile && bun install --frozen-lockfile && bun run lint && bun run test)
 
