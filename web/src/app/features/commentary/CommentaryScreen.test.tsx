@@ -797,6 +797,58 @@ test("editing can be cancelled without sending", async () => {
 	expect(questionsSent()).toEqual(["What is Abba?"]);
 });
 
+function channel(hex: string): number[] {
+	const value = Number.parseInt(hex.slice(1), 16);
+	return [(value >> 16) & 255, (value >> 8) & 255, value & 255];
+}
+
+function luminance(hex: string): number {
+	const linear = channel(hex).map((part) => {
+		const s = part / 255;
+		return s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+	});
+	return 0.2126 * linear[0]! + 0.7152 * linear[1]! + 0.0722 * linear[2]!;
+}
+
+function contrast(foreground: string, background: string): number {
+	const [lighter, darker] = [luminance(foreground), luminance(background)].sort(
+		(a, b) => b - a,
+	);
+	return (lighter! + 0.05) / (darker! + 0.05);
+}
+
+function themeBlock(css: string, start: string): string {
+	const at = css.indexOf(start);
+	return css.slice(at, css.indexOf("}", at));
+}
+
+function token(block: string, name: string): string {
+	const match = block.match(new RegExp(`${name}:\\s*(#[0-9a-fA-F]{6})`));
+	if (!match?.[1]) throw new Error(`missing ${name}`);
+	return match[1];
+}
+
+test("the ask box is darker than the chat background in both themes", async () => {
+	serveChat(async () => ({}), threadWith("Abba means father."));
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	const field = ui.getByLabelText("Ask");
+	expect(field.parentElement?.className).toContain("bg-[var(--ask-field)]");
+	expect(field.className).toContain("placeholder:text-[var(--ask-placeholder)]");
+	const css = await Bun.file(
+		new URL("../../../styles/theme.css", import.meta.url),
+	).text();
+	for (const start of [":root {", "&.dark {"]) {
+		const block = themeBlock(css, start);
+		const fieldColor = token(block, "--ask-field");
+		const placeholder = token(block, "--ask-placeholder");
+		const ink = token(block, "--text-primary");
+		expect(luminance(fieldColor)).toBeLessThan(luminance(token(block, "--background")));
+		expect(contrast(ink, fieldColor)).toBeGreaterThan(7);
+		expect(contrast(placeholder, fieldColor)).toBeGreaterThan(4.5);
+	}
+});
+
 test("suggested follow-ups after an answer ask the next question", async () => {
 	serveChat(async () => ({}), threadWith("Abba means father [1].", [source]));
 	await capabilitiesStore.refresh();

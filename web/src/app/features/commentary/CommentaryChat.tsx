@@ -194,7 +194,7 @@ function Composer({
 				</p>
 			) : null}
 			<div
-				className={`flex items-end gap-2 rounded-[26px] bg-[var(--background)] p-1.5 ps-5 ${raised}`}
+				className={`flex items-end gap-2 rounded-[26px] bg-[var(--ask-field)] p-1.5 ps-5 ${raised}`}
 			>
 				<textarea
 					ref={inputRef}
@@ -213,7 +213,7 @@ function Composer({
 						event.preventDefault();
 						if (canSend) onSend();
 					}}
-					className="max-h-[200px] min-h-10 flex-1 resize-none bg-transparent py-2 text-[15px] leading-6 text-[var(--text-primary)] outline-none placeholder:text-[var(--text-secondary)]"
+					className="max-h-[200px] min-h-10 flex-1 resize-none bg-transparent py-2 text-[15px] leading-6 text-[var(--text-primary)] outline-none placeholder:text-[var(--ask-placeholder)]"
 				/>
 				<button
 					type="button"
