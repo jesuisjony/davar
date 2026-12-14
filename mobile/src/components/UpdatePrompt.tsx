@@ -39,13 +39,15 @@ export function UpdatePrompt() {
     <View style={styles.overlay}>
       <SafeAreaView style={styles.safe} edges={["top", "bottom"]}>
         <View style={styles.content}>
-          <Image
-            source={require("../../assets/images/davar_nobackground.png")}
-            resizeMode="contain"
-            accessibilityRole="image"
-            accessibilityLabel={t("settings.updates.prompt.logo")}
-            style={[styles.logo, themeMode === "dark" && styles.logoOnDark]}
-          />
+          <View style={styles.header}>
+            <Image
+              source={require("../../assets/images/davar_nobackground.png")}
+              resizeMode="contain"
+              accessibilityRole="image"
+              accessibilityLabel={t("settings.updates.prompt.logo")}
+              style={styles.logo}
+            />
+          </View>
           <Text accessibilityLiveRegion="polite" style={styles.message}>
             {t(
               updating
@@ -53,34 +55,36 @@ export function UpdatePrompt() {
                 : "settings.updates.prompt.message",
             )}
           </Text>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityState={{ disabled: updating, busy: updating }}
-            disabled={updating}
-            onPress={() => void apply()}
-            style={({ pressed }) => [
-              styles.update,
-              (pressed || updating) && styles.pressed,
-            ]}
-          >
-            <Text style={styles.updateLabel}>
-              {t("settings.updates.prompt.update")}
-            </Text>
-          </Pressable>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityState={{ disabled: updating }}
-            disabled={updating}
-            onPress={skip}
-            style={({ pressed }) => [
-              styles.skip,
-              (pressed || updating) && styles.pressed,
-            ]}
-          >
-            <Text style={styles.skipLabel}>
-              {t("settings.updates.prompt.skip")}
-            </Text>
-          </Pressable>
+          <View style={styles.actions}>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={{ disabled: updating, busy: updating }}
+              disabled={updating}
+              onPress={() => void apply()}
+              style={({ pressed }) => [
+                styles.update,
+                (pressed || updating) && styles.pressed,
+              ]}
+            >
+              <Text style={styles.updateLabel}>
+                {t("settings.updates.prompt.update")}
+              </Text>
+            </Pressable>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={{ disabled: updating }}
+              disabled={updating}
+              onPress={skip}
+              style={({ pressed }) => [
+                styles.skip,
+                (pressed || updating) && styles.pressed,
+              ]}
+            >
+              <Text style={styles.skipLabel}>
+                {t("settings.updates.prompt.skip")}
+              </Text>
+            </Pressable>
+          </View>
         </View>
       </SafeAreaView>
     </View>
@@ -110,12 +114,16 @@ function createStyles(colors: ReturnType<typeof getColors>, isRTL: boolean) {
       paddingHorizontal: spacing[6],
       gap: spacing[4],
     },
+    header: {
+      alignSelf: "stretch",
+      alignItems: "center",
+      backgroundColor: colors.primaryDeep,
+      borderRadius: radii.lg,
+    },
     logo: {
       width: 160,
       height: 160,
-    },
-    logoOnDark: {
-      tintColor: colors.textPrimary,
+      tintColor: colors.background,
     },
     message: {
       writingDirection,
@@ -125,8 +133,13 @@ function createStyles(colors: ReturnType<typeof getColors>, isRTL: boolean) {
       lineHeight: typography.sizes.body * typography.lineHeights.body,
       color: colors.textPrimary,
     },
+    actions: {
+      flexDirection: isRTL ? "row-reverse" : "row",
+      alignItems: "center",
+      gap: spacing[3],
+    },
     update: {
-      alignSelf: "stretch",
+      flexShrink: 1,
       minHeight: 48,
       alignItems: "center",
       justifyContent: "center",
@@ -140,10 +153,11 @@ function createStyles(colors: ReturnType<typeof getColors>, isRTL: boolean) {
         ? typography.families.hebrewUI
         : typography.families.latinUISemiBold,
       fontSize: typography.sizes.body,
-      color: "#FFFFFF",
+      color: colors.background,
     },
     skip: {
-      alignSelf: "stretch",
+      flexShrink: 1,
+      paddingHorizontal: spacing[4],
       minHeight: 44,
       alignItems: "center",
       justifyContent: "center",
