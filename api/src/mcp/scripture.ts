@@ -1,9 +1,9 @@
-import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import type { ToolRegistry } from "./tools.js";
 import { z } from "zod";
 import { type LoadBook, scripture, scriptureRequest } from "../services/scripture.js";
 import { result, safe } from "./result.js";
 
-export function registerScripture(server: McpServer, loadBook?: LoadBook) {
+export function registerScripture(server: ToolRegistry, loadBook?: LoadBook) {
 	server.registerTool(
 		"get_scripture",
 		{

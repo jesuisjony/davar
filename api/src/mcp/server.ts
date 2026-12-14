@@ -3,18 +3,13 @@ import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/
 import { z } from "zod";
 import type { AppDeps } from "../http/deps.js";
 import { answerSystem, ANSWER_LOCALES, classifyQuestion, COMMENTARY_INSTRUCTIONS } from "../services/commentaryText.js";
-import { knowledgeIndex } from "../services/knowledge/index.js";
-import { registerCalendar } from "./calendar.js";
-import { registerKnowledge } from "./knowledge.js";
-import { registerScripture } from "./scripture.js";
-import { registerVerseSearch } from "./verses.js";
+import { registerTools } from "./tools.js";
 
 export async function handleMcp(request: Request, deps: AppDeps, parsedBody: unknown) {
 	const server = new McpServer({ name: "davar", version: "1.0.0" }, { instructions: COMMENTARY_INSTRUCTIONS });
-	registerKnowledge(server, () => knowledgeIndex(deps.db, deps.config.knowledgeIndexDir));
-	registerCalendar(server, deps);
-	registerScripture(server, deps.loadBook);
-	registerVerseSearch(server);
+	registerTools({ registerTool(name, config, run) {
+		server.registerTool<z.ZodRawShape, z.ZodRawShape>(name, config, (args: unknown) => run(z.object(config.inputSchema).parse(args)));
+	} }, deps);
 	server.registerPrompt("davar_commentary", {
 		title: "Davar commentary",
 		argsSchema: { question: z.string().min(1), locale: z.enum(ANSWER_LOCALES), reference: z.string().optional() },

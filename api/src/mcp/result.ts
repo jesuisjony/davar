@@ -11,6 +11,7 @@ export async function safe<T>(run: () => Promise<T>) {
 	try {
 		return await run();
 	} catch (error) {
-		throw new Error(error instanceof DomainError ? error.code : "tool_unavailable");
+		if (error instanceof DomainError) throw error;
+		throw new Error("tool_unavailable");
 	}
 }

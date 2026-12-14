@@ -1,8 +1,9 @@
+import { mountTools } from "./tools.js";
 import { bodyLimit } from "hono/body-limit";
 import { checkRateLimit } from "../services/rateLimit.js";
 import { clientIp } from "./auth.js";
 import { handleMcp } from "../mcp/server.js";
-import { Hono } from "hono";
+import { Hono, type MiddlewareHandler } from "hono";
 import { cors } from "hono/cors";
 import { hostAllowlist } from "./hostAllowlist.js";
 import { httpsSecurity } from "./https.js";
@@ -52,10 +53,16 @@ export function createApp(deps: AppDeps): Hono<{ Variables: AppVariables }> {
 
 	app.get("/up", (c) => c.json({ status: "ok" }));
 
-	app.post("/mcp", bodyLimit({ maxSize: 64 * 1024 }), async (c) => {
+	const toolLimit = bodyLimit({ maxSize: 64 * 1024 });
+	const toolAccess: MiddlewareHandler<{ Variables: AppVariables }> = async (c, next) => {
 		const origin = c.req.header("origin");
 		if (origin && !originAllowed(origin, deps.config.webOrigins)) return c.body(null, 403);
 		await checkRateLimit(deps.db, `mcp/${clientIp(c)}`, 30);
+		await next();
+	};
+	app.use("/api/v1/tools/*", toolLimit, toolAccess);
+	mountTools(app, deps);
+	app.post("/mcp", toolLimit, toolAccess, async (c) => {
 		const body = await c.req.json().catch(() => null);
 		if (!body || Array.isArray(body)) {
 			return c.json({ jsonrpc: "2.0", id: null, error: { code: -32600, message: "Expected one MCP request" } }, 400);

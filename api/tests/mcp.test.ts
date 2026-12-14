@@ -1,3 +1,4 @@
+import SwaggerParser from "@apidevtools/swagger-parser";
 import { afterEach, beforeEach, expect, test } from "bun:test";
 import { join } from "node:path";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
@@ -6,19 +7,20 @@ import { coverageResponse } from "../src/services/commentaryText.js";
 import { importKnowledge, readShaulCheckout } from "../src/services/knowledge/corpus.js";
 import { makeTestContext, seedFeedState, testDb, testEnv, truncateAll } from "./helper.js";
 
+let app: ReturnType<typeof makeTestContext>["app"];
 let client: Client;
 
 beforeEach(async () => {
 	await truncateAll();
 	const verses = Array.from({ length: 176 }, (_, i) => i + 1);
-	const { app } = makeTestContext({
+	app = makeTestContext({
 		env: testEnv({ NODE_ENV: "development", DAVAR_DEV_SANDBOX: "1" }),
 		loadBook: async (url) => ({
 			chapters: [url.includes("/ts2009/")
 				? { number: 119, verses: verses.map((number) => ({ number, translation: "mock" })) }
 				: { chapter: 119, verses: verses.map((verse) => ({ verse, tth: "mock" })) }],
 		}),
-	});
+	}).app;
 	client = new Client({ name: "test", version: "1" });
 	const transport = new StreamableHTTPClientTransport(new URL("http://localhost/mcp"), {
 		fetch: async (url, init) => app.request(new Request(String(url), init)),
@@ -30,10 +32,19 @@ beforeEach(async () => {
 afterEach(async () => client.close());
 
 async function call(name: string, args: Record<string, unknown>) {
-	const response = await client.callTool({ name, arguments: args });
+	const [response, rest] = await Promise.all([
+		client.callTool({ name, arguments: args }),
+		app.request(`/api/v1/tools/${name}`, {
+			method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(args),
+		}),
+	]);
 	expect(response.isError).toBeFalsy();
 	expect(response.structuredContent).toBeDefined();
 	expect(response.content).toEqual([{ type: "text", text: JSON.stringify(response.structuredContent) }]);
+	expect(rest.status).toBe(200);
+	const expected = { ...response.structuredContent as Record<string, unknown> };
+	if (name === "get_calendar") expected.generated_at = expect.stringMatching(/^\d{4}-\d{2}-\d{2}T/);
+	expect(await rest.json()).toEqual(expected);
 	return response.structuredContent as Record<string, unknown>;
 }
 
@@ -135,4 +146,25 @@ test("MCP rejects batches and rate limits by IP", async () => {
 	expect((await post()).status).toBe(400);
 	const responses = await Promise.all(Array.from({ length: 61 }, post));
 	expect(responses.some(({ status }) => status === 429)).toBe(true);
+});
+
+test("public docs link to a valid OpenAPI operation for each MCP tool", async () => {
+	const docs = await app.request("/api/docs");
+	expect(docs.status).toBe(200);
+	expect(await docs.text()).toContain('href="/openapi.json"');
+	const response = await app.request("/openapi.json");
+	expect(response.status).toBe(200);
+	const spec = await response.json() as import("openapi-types").OpenAPIV3_1.Document;
+	expect(spec.openapi).toBe("3.1.0");
+	await SwaggerParser.validate(spec);
+	const { tools } = await client.listTools();
+	expect(Object.keys(spec.paths ?? {})).toHaveLength(tools.length);
+	for (const { name, title, description } of tools) {
+		expect(spec.paths?.[`/api/v1/tools/${name}`]?.post).toMatchObject({ operationId: name, summary: title, description });
+	}
+});
+
+test("REST rejects invalid location arguments", async () => {
+	const response = await app.request("/api/v1/tools/search_locations", { method: "POST", body: '{"q":"x"}' });
+	expect(response.status).toBe(400);
 });
