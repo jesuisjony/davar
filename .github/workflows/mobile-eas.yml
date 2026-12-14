@@ -1,5 +1,4 @@
 # Publish mobile from main only.
-# Push to main under mobile/** or shared/**, and workflow_dispatch.
 # The publish job does not run on pull_request.
 # A pull_request job self-checks the classifier and the Play JSON gate.
 # JS-only diffs run eas update. Native config runs eas build and eas submit for Android.
@@ -13,6 +12,8 @@ on:
     paths:
       - "mobile/**"
       - "shared/**"
+      - "version.txt"
+      - ".release-please-manifest.json"
   workflow_dispatch:
   pull_request:
     paths:
@@ -428,11 +429,14 @@ jobs:
               return CONFIG_NATIVE_RE.search(diff) is not None
 
 
+          VERSION_FILES = ("version.txt", ".release-please-manifest.json")
+
+
           def classify(files, before_app, after_app, before_pkg, after_pkg, config_diff):
               native = False
               js = False
               for file in files:
-                  if file.startswith("shared/"):
+                  if file in VERSION_FILES or file.startswith("shared/"):
                       if not file.endswith(".md"):
                           js = True
                       continue
@@ -514,7 +518,7 @@ jobs:
 
           def decide(before, after, cwd):
               listed = subprocess.check_output(
-                  ["git", "diff", "--name-only", before, after, "--", "mobile", "shared"],
+                  ["git", "diff", "--name-only", before, after, "--", "mobile", "shared", *VERSION_FILES],
                   cwd=cwd,
                   text=True,
               )
@@ -792,6 +796,12 @@ jobs:
                   with open(os.path.join(shared, "books.ts"), "w", encoding="utf-8") as handle:
                       handle.write("export {}\n")
                   base = git_commit(td, "base")
+                  for filename in VERSION_FILES:
+                      with open(os.path.join(td, filename), "w", encoding="utf-8") as handle:
+                          handle.write("1.2.3")
+                      version_head = git_commit(td, filename)
+                      expect(decide(base, version_head, td), "update", filename)
+                      base = version_head
                   with open(os.path.join(shared, "books.ts"), "w", encoding="utf-8") as handle:
                       handle.write("export const n = 1\n")
                   shared_head = git_commit(td, "shared")

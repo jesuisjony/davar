@@ -9,7 +9,7 @@ PATTERN = re.compile(r"^(feat|fix|hotfix|chore|docs|refactor|test|release)/[a-z0
 
 
 def allowed(name: str) -> bool:
-    return PATTERN.fullmatch(name) is not None
+    return name == "release-please--branches--main" or PATTERN.fullmatch(name) is not None
 
 
 def main(argv: list[str]) -> int:
