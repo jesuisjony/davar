@@ -12,6 +12,7 @@ import { ValidationError } from "./validation.js";
 import type { AppDeps, AppVariables } from "./deps.js";
 import { originAllowed } from "../services/webOrigins.js";
 import { accountRoutes } from "./routes/account.js";
+import { answerFeedbackRoutes } from "./routes/answerFeedback.js";
 import { articleRoutes } from "./routes/articles.js";
 import { assemblyRoutes } from "./routes/assemblies.js";
 import { authRoutes } from "./routes/auth.js";
@@ -73,6 +74,7 @@ export function createApp(deps: AppDeps): Hono<{ Variables: AppVariables }> {
 	v1.route("/auth", authRoutes);
 	v1.route("/", capabilitiesRoutes);
 	v1.route("/", accountRoutes);
+	v1.route("/", answerFeedbackRoutes);
 	v1.route("/", assemblyRoutes);
 	v1.route("/", endorsementRoutes);
 	v1.route("/", articleRoutes);

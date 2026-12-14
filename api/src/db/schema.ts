@@ -8,6 +8,7 @@ import {
 	jsonb,
 	numeric,
 	pgTable,
+	serial,
 	smallint,
 	text,
 	timestamp,
@@ -242,6 +243,24 @@ export const messages = pgTable(
 			.where(sql`request_id IS NOT NULL`),
 	],
 );
+
+export const answerFeedback = pgTable("answer_feedback", {
+	id: serial("id").primaryKey(),
+	userId: uuid("user_id")
+		.notNull()
+		.references(() => users.id, { onDelete: "cascade" }),
+	messageId: uuid("message_id").notNull(),
+	rating: text("rating").$type<"up" | "down">(),
+	text: text("text").notNull(),
+	locale: text("locale").notNull(),
+	platform: text("platform").notNull(),
+	appVersion: text("app_version").notNull(),
+	promptVersion: text("prompt_version"),
+	question: text("question").notNull(),
+	answer: text("answer").notNull(),
+	sources: text("sources"),
+	createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
 
 export const providerConnections = pgTable(
 	"provider_connections",

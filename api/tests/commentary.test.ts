@@ -752,3 +752,99 @@ describe("streamed answers", () => {
 		expect(lines.join("\n")).not.toContain("leaky_request_001");
 	});
 });
+
+describe("answer feedback", () => {
+	const path = "/api/v1/answer-feedback";
+	const exportPath = `${path}/export`;
+	const token = "test-only-feedback-export";
+	const agent = { Authorization: `Bearer ${token}` };
+
+	test("export denies missing, wrong, or unconfigured credentials before parsing the cursor", async () => {
+		for (const [expected, supplied] of [
+			[undefined, token], ["", token], [token, undefined], [token, "wrong"],
+		]) {
+			const { app } = makeTestContext({ env: { NODE_ENV: "test", FEEDBACK_EXPORT_TOKEN: expected } });
+			const headers = supplied ? { Authorization: `Bearer ${supplied}` } : undefined;
+			expect((await app.request(`${exportPath}?since=invalid`, { headers })).status).toBe(401);
+		}
+	});
+
+	test("mobile and web each store one snapshot and export only rows after the cursor", async () => {
+		await knowledgeCorpus();
+		const scripted = generatorFor(GRACE_ANSWER);
+		const { app } = makeTestContext({
+			...scripted,
+			env: { ...scripted.env, FEEDBACK_EXPORT_TOKEN: token },
+		});
+		const { headers, id } = await identified();
+		const question = "Are believers under grace instead of under the law?";
+		const first = await ask(app, headers, { content: question, request_id: "feedback_001", locale: "en" });
+		const answer = first.json as AnswerBody;
+		expect(answer.citations.length).toBeGreaterThan(0);
+		const feedback = {
+			message_id: answer.id,
+			rating: "down",
+			text: "Please explain the second citation",
+			locale: "en",
+			app_version: "1.0",
+			prompt_version: answer.generation.prompt_version,
+		};
+		for (const platform of ["ios", "web"]) {
+			const response = await app.request(path, {
+				method: "POST", headers, body: JSON.stringify({ ...feedback, platform }),
+			});
+			expect(response.status).toBe(201);
+		}
+		const deleted = await app.request(`/api/v1/conversations/${first.conversation}`, { method: "DELETE", headers });
+		expect(deleted.status).toBe(204);
+		const read = async (since: number) => {
+			const res = await app.request(`${exportPath}?since=${since}`, { headers: agent });
+			expect(res.status).toBe(200);
+			return await res.json() as { feedback: Array<{ id: number }>; next_cursor: number };
+		};
+		const rows = (await read(0)).feedback;
+		expect(rows).toEqual(["ios", "web"].map((platform) => ({
+			...feedback,
+			id: expect.any(Number),
+			created_at: expect.any(String),
+			platform,
+			user_id: id,
+			question,
+			answer: answer.content,
+			sources: answer.citations,
+		})));
+		const page = await read(rows[0]!.id);
+		expect(page.feedback).toEqual(rows.slice(1));
+		expect((await read(page.next_cursor)).feedback).toEqual([]);
+	});
+
+	test("only owners can rate answers, with text or a thumb and a per-user limit", async () => {
+		const { app } = makeTestContext(generatorFor(GRACE_ANSWER));
+		const { headers } = await identified();
+		const other = await identified();
+		const first = await ask(app, headers, { content: "Under grace?", request_id: "feedback_002", locale: "en" });
+		const submit = async (input: Record<string, unknown>, auth = headers) => {
+			const response = await app.request(path, {
+				method: "POST",
+				headers: auth,
+				body: JSON.stringify({
+					message_id: (first.json as AnswerBody).id,
+					locale: "he", platform: "android", app_version: "1.0", ...input,
+				}),
+			});
+			return response.status;
+		};
+		expect(await submit({ rating: "up" }, {})).toBe(401);
+		expect(await submit({ rating: "up" }, other.headers)).toBe(404);
+		expect(await submit({ text: "   " })).toBe(422);
+		expect(await submit({ text: "a".repeat(2001) })).toBe(422);
+		expect(await submit({ text: "More detail", rating: null })).toBe(201);
+		expect(await submit({ rating: "up" })).toBe(201);
+		let status = 201;
+		for (let i = 0; i < 20 && status === 201; i++) {
+			status = await submit({ rating: "up" });
+		}
+		expect(status).toBe(429);
+		expect(await submit({ rating: "up" }, other.headers)).toBe(404);
+	});
+});
