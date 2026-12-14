@@ -42,6 +42,7 @@ import {
 	conversationSummaries,
 	draftMarkdown,
 	draftText,
+	chipLocale,
 	followUpQuestions,
 	historyWith,
 	lastQuestion,
@@ -609,7 +610,12 @@ function CommentaryScreen() {
 							{settled && lastAnswer?.role === "assistant" && lastAnswer.state === "complete" ? (
 								<Suggestions
 									label={t("commentaryChat.followUpsLabel")}
-									items={followUpQuestions(lastAnswer, context, language)}
+									language={chipLocale(lastAnswer.generation, language)}
+									items={followUpQuestions(
+										lastAnswer,
+										context,
+										chipLocale(lastAnswer.generation, language),
+									)}
 									onPick={(question) => void send(question)}
 								/>
 							) : null}

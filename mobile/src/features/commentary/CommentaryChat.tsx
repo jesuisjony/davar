@@ -42,7 +42,8 @@ import {
 } from "@davar/shared/commentaryChat";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
 import type { ChatMessage, Citation } from "@davar/shared/productContracts";
-import { useTranslation } from "@/src/i18n/useTranslation";
+import { translate, useTranslation } from "@/src/i18n/useTranslation";
+import type { AppLanguage } from "@/src/services/storage";
 import { useProductStyle } from "../product/ui";
 
 type Icon = typeof BookOpen;
@@ -535,12 +536,17 @@ export function Suggestions({
 	label,
 	items,
 	onPick,
+	language,
 }: {
 	label: string;
 	items: Starter[];
 	onPick: (question: string) => void;
+	language?: AppLanguage;
 }) {
 	const { t } = useTranslation();
+	const write = language
+		? (key: string, params?: Record<string, string | number>) => translate(language, key, params)
+		: t;
 	const { colors, rtl, start } = useChatColors();
 	return (
 		<View
@@ -548,7 +554,7 @@ export function Suggestions({
 			style={{ flexDirection: "column", alignItems: rtl ? "flex-start" : "flex-end", gap: 8 }}
 		>
 			{items.map(({ key, params }) => {
-				const question = t(key, params);
+				const question = write(key, params);
 				return (
 					<Pressable
 						key={key}

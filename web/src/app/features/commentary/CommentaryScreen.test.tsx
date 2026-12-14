@@ -849,6 +849,23 @@ test("the ask box is darker than the chat background in both themes", async () =
 	}
 });
 
+test("follow-up chips use the Spanish answer under an English interface", async () => {
+	const conversation = threadWith("Abá es el Padre [1].", [source]);
+	conversation.messages[1]!.generation = { locale: "es" };
+	serveChat(async () => ({}), conversation);
+	await capabilitiesStore.refresh();
+	const ui = render(<ChatHost />);
+	ask(ui, "What is Abba?");
+	const followUps = await waitFor(() =>
+		ui.getByRole("list", { name: "Suggested follow-ups" }),
+	);
+	expect(
+		within(followUps).getByRole("button", {
+			name: "¿Qué más enseña «Reviewed source»?",
+		}),
+	).toBeTruthy();
+});
+
 test("suggested follow-ups after an answer ask the next question", async () => {
 	serveChat(async () => ({}), threadWith("Abba means father [1].", [source]));
 	await capabilitiesStore.refresh();

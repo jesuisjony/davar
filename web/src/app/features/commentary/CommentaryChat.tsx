@@ -7,6 +7,7 @@ import {
 	conversationSummaries,
 	draftMarkdown,
 	draftText,
+	chipLocale,
 	followUpQuestions,
 	historyWith,
 	idleChat,
@@ -58,7 +59,7 @@ import {
 } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
+import { type AppLanguage, translate, useTranslation } from "../../hooks/useTranslation";
 import { productApi } from "../../services/productApi";
 import {
 	focusRing,
@@ -918,8 +919,14 @@ export function ChatPanel({
 								lastAnswer.state === "complete" ? (
 									<Suggestions
 										label={t("commentaryChat.followUpsLabel")}
-										items={followUpQuestions(lastAnswer, context, language)}
-										t={t}
+										items={followUpQuestions(
+											lastAnswer,
+											context,
+											chipLocale(lastAnswer.generation, language),
+										)}
+										t={(key, params) =>
+											translate(chipLocale(lastAnswer.generation, language), key, params)
+										}
 										onPick={(question) => send(question)}
 									/>
 								) : null}

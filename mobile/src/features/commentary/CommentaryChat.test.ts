@@ -8,7 +8,8 @@ mock.module("../product/ui", () => ({
   useProductStyle: () => ({ colors: {}, rtl }),
 }));
 mock.module("@/src/i18n/useTranslation", () => ({
-  useTranslation: () => ({ t: (key: string) => key }),
+  useTranslation: () => ({ t: (key: string) => key, language: "en" }),
+  translate: (language: string, key: string) => `${language}:${key}`,
 }));
 mock.module("react-native", () => ({
   Platform: { select: ({ ios }: { ios: unknown }) => ios },
@@ -73,6 +74,18 @@ for (const direction of ["ltr", "rtl"]) {
     });
   });
 }
+
+test("follow-up chips use the answer language under an English UI", () => {
+  const suggestions = Suggestions({
+    label: "Suggested follow-ups",
+    language: "es",
+    items: [{ key: "commentaryChat.followUps.simpler" }],
+    onPick: mock(),
+  });
+  expect(suggestions.props.children[0].props.accessibilityLabel).toBe(
+    "es:commentaryChat.followUps.simpler",
+  );
+});
 
 test("source sheets render mixed Hebrew emphasis in selectable text", () => {
   const sheet = SourceSheet({

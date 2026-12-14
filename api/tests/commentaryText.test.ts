@@ -1,14 +1,18 @@
 import { expect, test } from "bun:test";
 import { checkAnswer } from "../src/services/commentaryAnswer.js";
 import {
+	answerEvidenceText,
 	answerLocale,
 	answerSystem,
 	classifyQuestion,
 	COMMENTARY_PROMPT_VERSION,
+	dropEditorial,
+	isEditorial,
 	parseRewrite,
 	REWRITE_SYSTEM,
 	termVariants,
 	TERMS,
+	wordLimit,
 } from "../src/services/commentaryText.js";
 
 test("answer prompts carry every preferred spelling from the terms table", () => {
@@ -30,9 +34,14 @@ test("non-preferred spellings, doubled consonants and missing accents are flagge
 test("a question about what a verse means is not answered as an objection", () => {
 	expect(classifyQuestion("¿Qué significa Juan 3:16?")).toBe("definition");
 	expect(classifyQuestion("What does Genesis 1:1 mean?")).toBe("definition");
+	expect(classifyQuestion("Que sginifica ben ha elohim?")).toBe("definition");
+	expect(classifyQuestion("מה פירוש בן האלהים?")).toBe("definition");
 	expect(classifyQuestion("¿Qué dice Romanos 14 sobre la comida?")).toBe("general");
 	expect(classifyQuestion("Romans 6:14 says we are not under law but under grace.")).toBe("objection");
 	expect(classifyQuestion("¿Jesús abolió la Torá en la cruz?")).toBe("objection");
+	expect(classifyQuestion("Pablo dice que la ley ya no aplica")).toBe("objection");
+	expect(classifyQuestion("Romanos dice que la Torá fue abolida")).toBe("objection");
+	expect(classifyQuestion("¿Por qué la ley ya no aplica?")).toBe("general");
 });
 
 test("the question's own language wins over the app language", () => {
@@ -41,6 +50,7 @@ test("the question's own language wins over the app language", () => {
 	expect(answerLocale("es", "שבת?")).toBe("he");
 	expect(answerLocale("es", "Abá?")).toBe("es");
 	expect(answerLocale("he", "Shabat?")).toBe("he");
+	expect(answerLocale("en", "Que sginifica ben ha elohim?")).toBe("es");
 });
 
 test("a citation range becomes one marker per passage", () => {
@@ -84,19 +94,45 @@ test("missing evidence overrides the usual answer outline", () => {
 	}
 });
 
-test("v3 answers explain component meanings only from cited teachings", () => {
-	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v3");
-	for (const kind of ["definition", "general"] as const) {
-		const system = answerSystem(kind, "en");
-		expect(system).toContain("theological meaning of each key word or root only when a numbered article [A] or transcript [T] states it");
-		expect(system).toContain("Prefer articles [A] over transcripts [T] when both say the same thing");
-		expect(system).toContain("Every sentence ends with at least one [n]");
-		expect(system).toContain("At most 150 words");
-	}
+test("v4 definition answers include a cited breakdown, usage and the teacher's reading", () => {
+	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v4");
+	const definition = answerSystem("definition", "es");
+	expect(definition).toContain("Word breakdown");
+	expect(definition).toContain("Tanaj or Besorah");
+	expect(definition).toContain("Teacher's reading");
+	expect(definition).toContain("At most 220 words");
+	expect(definition).toContain("Never write Abba, Aba");
+	expect(definition).not.toContain("dictionary gloss alone does not explain");
+	expect(definition).toContain("misspelled");
+	const general = answerSystem("general", "en");
+	expect(general).toContain("At most 150 words");
+	expect(general).toContain("Every sentence ends with at least one [n]");
+	expect(general).toContain("Omit study to-dos");
 });
 
 test("only answers beyond 175 words trigger a length retry", () => {
 	const answer = "The teaching explains the passage [1]. ".repeat(35);
 	expect(checkAnswer(answer, 1, "en").defects).toEqual([]);
 	expect(checkAnswer("Here " + answer, 1, "en").defects).toEqual(["too_long"]);
+	expect(wordLimit("definition")).toBe(220);
+	expect(checkAnswer("Here " + answer, 1, "en", wordLimit("definition")).defects).toEqual([]);
+});
+
+test("answers use Abá and drop class verification notes", () => {
+	const note = "La clase aún debe verificar la exactitud de los términos griegos y arameos relacionados con Abba [1].";
+	const check = checkAnswer(`Abá es la fuente del amor [1]. ${note}`, 1, "es");
+	expect(check.text).toBe("Abá es la fuente del amor [1].");
+	expect(check.defects).toEqual([]);
+	expect(checkAnswer("Abba es el Padre [1].", 1, "es").defects).toContain("term_spelling");
+	expect(dropEditorial(note)).toBe("");
+	expect(answerEvidenceText("Tesis: Abá es la fuente.\nPendiente de verificar: cotejar Aba.")).toBe(
+		"Tesis: Abá es la fuente.",
+	);
+	expect(
+		answerEvidenceText("Uso devocional y familiar de Aba. Pendiente de verificar. Jastrow apoyo léxico."),
+	).toBe("Uso devocional y familiar de Aba. Jastrow apoyo léxico.");
+	const teaching =
+		"Las categorías se conservan como esquema pedagógico de la clase. El uso real de cada término es más amplio y debe verificarse pasaje por pasaje. Elohim es amor manifiesto.";
+	expect(isEditorial(teaching)).toBe(false);
+	expect(answerEvidenceText(teaching)).toBe(teaching);
 });

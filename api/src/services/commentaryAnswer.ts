@@ -4,14 +4,17 @@ import { CHANNELS } from "./knowledge/corpus.js";
 import type { EvidenceItem, KnowledgeIndex } from "./knowledge/index.js";
 import {
 	ANSWER_LIMIT_WORDS,
+	answerEvidenceText,
 	answerSystem,
 	classifyQuestion,
 	correctionTurn,
 	detectLanguage,
+	dropEditorial,
 	parseRewrite,
 	REWRITE_SYSTEM,
 	stripMarkers,
 	termVariants,
+	wordLimit,
 	type AnswerDefect,
 	type AnswerLocale,
 	type QuestionKind,
@@ -105,8 +108,13 @@ function normalizeMarkers(raw: string): string {
 		.trim();
 }
 
-export function checkAnswer(raw: string, evidenceCount: number, locale: AnswerLocale): AnswerCheck {
-	const text = normalizeMarkers(raw);
+export function checkAnswer(
+	raw: string,
+	evidenceCount: number,
+	locale: AnswerLocale,
+	limit = ANSWER_LIMIT_WORDS,
+): AnswerCheck {
+	const text = dropEditorial(normalizeMarkers(raw));
 	const markers = [...text.matchAll(/\[(\d+)\]/g)].map((match) => Number(match[1]));
 	const badMarkers = markers.filter((n) => n < 1 || n > evidenceCount).length;
 	const words = stripMarkers(text).split(/\s+/).filter(Boolean).length;
@@ -120,7 +128,8 @@ export function checkAnswer(raw: string, evidenceCount: number, locale: AnswerLo
 	if (markers.length === 0) defects.push("no_citations");
 	if (badMarkers > 0) defects.push("bad_marker");
 	if (language !== "unknown" && language !== locale) defects.push("wrong_language");
-	if (words > ANSWER_LIMIT_WORDS) defects.push("too_long");
+	if (words > limit) defects.push("too_long");
+	if (termVariants(text).length > 0) defects.push("term_spelling");
 	return {
 		text,
 		defects,
@@ -236,9 +245,14 @@ export async function answer(
 			json: true,
 		}),
 	);
-	const items = io.index.evidence({ question: request.question, queries, reference: request.reference });
+	const found = io.index.evidence({ question: request.question, queries, reference: request.reference });
+	const items = found
+		.map((item) => ({ ...item, text: answerEvidenceText(item.text) }))
+		.filter((item) => item.text.length > 0)
+		.map((item, index) => ({ ...item, n: index + 1 }));
 	if (items.length === 0) return { kind: "no_evidence" };
 	const questionKind = classifyQuestion(request.question);
+	const limit = wordLimit(questionKind);
 	const system = answerSystem(questionKind, request.locale);
 	const messages: ChatTurn[] = [
 		...request.history.slice(-4).map((turn) => ({ role: turn.role, content: stripMarkers(turn.content) })),
@@ -248,16 +262,23 @@ export async function answer(
 		},
 	];
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });
-	const attempts = [checkAnswer(first, items.length, request.locale)];
+	const attempts = [checkAnswer(first, items.length, request.locale, limit)];
 	let prompt = { system, messages };
 	if (attempts[0]!.defects.length > 0) {
 		const retry: ChatTurn[] = [
 			...messages,
 			{ role: "assistant", content: first },
-			{ role: "user", content: correctionTurn(attempts[0]!.defects, request.locale, items.length) },
+			{ role: "user", content: correctionTurn(attempts[0]!.defects, request.locale, items.length, limit) },
 		];
 		prompt = { system, messages: retry };
-		attempts.push(checkAnswer(await io.complete({ purpose: "answer", system, messages: retry, json: false }), items.length, request.locale));
+		attempts.push(
+			checkAnswer(
+				await io.complete({ purpose: "answer", system, messages: retry, json: false }),
+				items.length,
+				request.locale,
+				limit,
+			),
+		);
 	}
 	const prompts = [{ system, messages }, prompt];
 	const chosenIndex = attempts.findLastIndex((check) => !hardFailure(check));

@@ -192,7 +192,7 @@ describe("conversations", () => {
 				attribution: "Shaul — original public study note",
 				section_labels: ["Tesis", "Conclusión"],
 				excerpt:
-					"Tesis: Estar bajo la gracia no anula la Torá; describe a quien ya no vive dominado por el pecado. Conclusión: La gracia libra del dominio del pecado y conduce a obedecer la Torá desde el corazón. Pendiente de verificar: Cotejar la traducción de la palabra dominio en el texto hebreo.",
+					"Tesis: Estar bajo la gracia no anula la Torá; describe a quien ya no vive dominado por el pecado. Conclusión: La gracia libra del dominio del pecado y conduce a obedecer la Torá desde el corazón.",
 			},
 		]);
 		expect(answer.generation).toMatchObject({
