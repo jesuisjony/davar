@@ -1,16 +1,18 @@
-import { type ReactNode, useEffect, useState } from "react";
+import { type ReactNode, useEffect, useReducer, useState } from "react";
 import {
 	AccessibilityInfo,
 	Animated,
 	Easing,
 	Linking,
 	Modal,
+	Platform,
 	Pressable,
 	ScrollView,
 	Text,
 	TextInput,
 	View,
 } from "react-native";
+import Constants from "expo-constants";
 import Markdown, { MarkdownIt } from "react-native-markdown-display";
 import MaskedView from "@react-native-masked-view/masked-view";
 import { LinearGradient } from "expo-linear-gradient";
@@ -22,9 +24,12 @@ import {
 	Copy as CopyIcon,
 	ExternalLink,
 	Lock,
+	MessageSquare,
 	Pencil,
 	RefreshCw,
 	Square,
+	ThumbsDown,
+	ThumbsUp,
 	X,
 } from "lucide-react-native";
 import {
@@ -40,10 +45,17 @@ import {
 	thinkingPhrases,
 	visibleContent,
 } from "@davar/shared/commentaryChat";
+import {
+	canSendFeedback,
+	feedbackReducer,
+	initialFeedback,
+	sendAnswerFeedback,
+} from "@davar/shared/answerFeedback";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
 import type { ChatMessage, Citation } from "@davar/shared/productContracts";
 import { translate, useTranslation } from "@/src/i18n/useTranslation";
 import type { AppLanguage } from "@/src/services/storage";
+import { productApi } from "../account/session";
 import { useProductStyle } from "../product/ui";
 
 type Icon = typeof BookOpen;
@@ -79,20 +91,22 @@ export function IconButton({
 	icon: Glyph,
 	onPress,
 	disabled,
+	selected,
 	size = 40,
 }: {
 	label: string;
 	icon: Icon;
 	onPress: () => void;
 	disabled?: boolean;
+	selected?: boolean;
 	size?: number;
 }) {
-	const { colors } = useChatColors();
+	const { colors, accent } = useChatColors();
 	return (
 		<Pressable
 			accessibilityRole="button"
 			accessibilityLabel={label}
-			accessibilityState={{ disabled: !!disabled }}
+			accessibilityState={{ disabled: !!disabled, selected }}
 			hitSlop={4}
 			disabled={disabled}
 			onPress={onPress}
@@ -104,12 +118,13 @@ export function IconButton({
 				opacity: disabled ? 0.4 : 1,
 			}}
 		>
-			<Glyph size={18} color={colors.textSecondary} strokeWidth={1.75} />
+			<Glyph size={18} color={selected ? accent : colors.textSecondary} strokeWidth={selected ? 2.5 : 1.75} />
 		</Pressable>
 	);
 }
 
 export function Pill({
+	testID,
 	label,
 	icon: Glyph,
 	onPress,
@@ -117,12 +132,14 @@ export function Pill({
 }: {
 	label: string;
 	icon?: Icon;
+	testID?: string;
 	onPress: () => void;
 	disabled?: boolean;
 }) {
 	const { row, accent } = useChatColors();
 	return (
 		<Pressable
+			testID={testID}
 			accessibilityRole="button"
 			accessibilityLabel={label}
 			disabled={disabled}
@@ -477,6 +494,108 @@ function Sources({
 	);
 }
 
+const feedbackOptions = [
+	{ rating: "up", label: "commentaryChat.feedbackUp", icon: ThumbsUp },
+	{ rating: "down", label: "commentaryChat.feedbackDown", icon: ThumbsDown },
+	{ rating: null, label: "commentaryChat.feedbackNote", icon: MessageSquare },
+] as const;
+
+function AnswerActions({
+	message,
+	onRegenerate,
+}: {
+	message: ChatMessage;
+	onRegenerate?: () => void;
+}) {
+	const { t, language } = useTranslation();
+	const { colors, row, rtl, start, accent } = useChatColors();
+	const [feedback, dispatch] = useReducer(feedbackReducer, initialFeedback);
+	const sending = feedback.status === "sending";
+
+	function send() {
+		return sendAnswerFeedback(productApi, message, feedback, dispatch, {
+			locale: language,
+			platform: Platform.OS === "ios" || Platform.OS === "android" ? Platform.OS : "web",
+			app_version: Constants.expoConfig?.version ?? Constants.nativeAppVersion ?? "unknown",
+		});
+	}
+
+	return (
+		<>
+			<View style={{ flexDirection: row, marginHorizontal: -10 }}>
+				{message.state === "complete" ? <CopyAnswer text={message.content} /> : null}
+				{onRegenerate ? (
+					<IconButton
+						label={t("commentaryChat.regenerate")}
+						icon={RefreshCw}
+						onPress={onRegenerate}
+					/>
+				) : null}
+				{message.state === "complete" && feedback.status !== "sent"
+					? feedbackOptions.map(({ rating, label, icon }) => (
+							<IconButton
+								key={label}
+								label={t(label)}
+								icon={icon}
+								selected={feedback.status !== "closed" && feedback.rating === rating}
+								disabled={sending}
+								onPress={() => dispatch({ type: "open", rating })}
+							/>
+						))
+					: null}
+			</View>
+			{feedback.status === "sent" ? (
+				<Text accessibilityLiveRegion="polite" style={{ color: accent, textAlign: start }}>
+					{t("commentaryChat.feedbackSent")}
+				</Text>
+			) : feedback.status !== "closed" ? (
+				<>
+					<TextInput
+						testID="feedback-input"
+						accessibilityLabel={t("commentaryChat.feedbackPrompt")}
+						placeholder={t("commentaryChat.feedbackPrompt")}
+						placeholderTextColor={colors.askPlaceholder}
+						value={feedback.text}
+						onChangeText={(text) => dispatch({ type: "text", text })}
+						editable={!sending}
+						multiline
+						maxLength={2000}
+						style={{
+							backgroundColor: colors.askField,
+							color: colors.textPrimary,
+							borderRadius: 16,
+							padding: 12,
+							maxHeight: 140,
+							fontFamily: "Inter_400Regular",
+							fontSize: 15,
+							textAlign: start,
+							writingDirection: rtl ? "rtl" : "ltr",
+						}}
+					/>
+					{feedback.status === "failed" ? (
+						<Text accessibilityRole="alert" style={{ color: colors.textPrimary, textAlign: start }}>
+							{t("commentaryChat.feedbackError")}
+						</Text>
+					) : null}
+					<View style={{ flexDirection: row, justifyContent: "flex-end" }}>
+						<Pill
+							label={t("commentaryChat.feedbackCancel")}
+							disabled={sending}
+							onPress={() => dispatch({ type: "cancel" })}
+						/>
+						<Pill
+							testID="feedback-send"
+							label={t("commentaryChat.feedbackSend")}
+							disabled={!canSendFeedback(feedback)}
+							onPress={send}
+						/>
+					</View>
+				</>
+			) : null}
+		</>
+	);
+}
+
 export function Answer({
 	message,
 	reply,
@@ -489,7 +608,7 @@ export function Answer({
 	onRegenerate?: () => void;
 }) {
 	const { t } = useTranslation();
-	const { colors, row, start } = useChatColors();
+	const { colors, start } = useChatColors();
 	if (message.state === "pending") return <Thinking />;
 	const citations = message.citations ?? [];
 	const revealing = reply.kind === "revealing" && reply.messageId === message.id;
@@ -516,16 +635,7 @@ export function Answer({
 			{revealing ? null : (
 				<>
 					{citations.length ? <Sources citations={citations} onCite={onCite} /> : null}
-					<View style={{ flexDirection: row, marginHorizontal: -10 }}>
-						{message.state === "complete" ? <CopyAnswer text={message.content} /> : null}
-						{onRegenerate ? (
-							<IconButton
-								label={t("commentaryChat.regenerate")}
-								icon={RefreshCw}
-								onPress={onRegenerate}
-							/>
-						) : null}
-					</View>
+					<AnswerActions message={message} onRegenerate={onRegenerate} />
 				</>
 			)}
 		</View>

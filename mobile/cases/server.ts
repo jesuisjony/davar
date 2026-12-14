@@ -1,5 +1,5 @@
 import { join } from "node:path";
-import type { Assembly, CalendarResponse, MembershipRequest } from "@davar/shared/productContracts";
+import type { AnswerFeedback, Assembly, CalendarResponse, MembershipRequest } from "@davar/shared/productContracts";
 
 const dataRoot = join(import.meta.dir, "..", "..", "web", "public", "data");
 const capabilities = {
@@ -154,6 +154,19 @@ const server = Bun.serve({
 					: { id: "case-guest", providers: [] },
 			);
 		}
+		if (pathname.endsWith("/answer-feedback") && request.method === "POST") {
+			const feedback = (await request.json()) as AnswerFeedback;
+			if (
+				feedback.message_id !== "a1" ||
+				feedback.rating !== "down" ||
+				feedback.text !== "Explain the source." ||
+				feedback.locale !== "en" ||
+				feedback.prompt_version !== "case-v1" ||
+				!feedback.app_version ||
+				!["ios", "android"].includes(feedback.platform)
+			) return new Response(null, { status: 400 });
+			return Response.json({ ok: true });
+		}
 		if (pathname.endsWith("/conversations") && request.method === "POST")
 			return Response.json({ id: "case-1" });
 		if (pathname.endsWith("/conversations") && request.method === "GET")
@@ -178,6 +191,7 @@ const server = Bun.serve({
 					},
 					{
 						id: "a1",
+						generation: { prompt_version: "case-v1" },
 						role: "assistant",
 						content: "Grounded mock commentary answer [1].",
 						state: "complete",

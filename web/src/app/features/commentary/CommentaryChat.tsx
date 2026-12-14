@@ -1,4 +1,10 @@
 import {
+	canSendFeedback,
+	feedbackReducer,
+	initialFeedback,
+	sendAnswerFeedback,
+} from "@davar/shared/answerFeedback";
+import {
 	type ChatState,
 	type ChatStore,
 	type ConversationSummary,
@@ -40,11 +46,14 @@ import {
 	ExternalLink,
 	History,
 	Lock,
+	MessageSquarePlus,
 	MoreHorizontal,
 	Pencil,
 	Plus,
 	RefreshCw,
 	Square,
+	ThumbsDown,
+	ThumbsUp,
 	Trash2,
 } from "lucide-react";
 import {
@@ -54,12 +63,14 @@ import {
 	useEffect,
 	useLayoutEffect,
 	useMemo,
+	useReducer,
 	useRef,
 	useState,
 } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { type AppLanguage, translate, useTranslation } from "../../hooks/useTranslation";
+import { version } from "../../../../package.json";
 import { productApi } from "../../services/productApi";
 import {
 	focusRing,
@@ -425,19 +436,121 @@ function Sources({
 	);
 }
 
+function Feedback({
+	message,
+	language,
+}: {
+	message: ChatMessage;
+	language: AppLanguage;
+}) {
+	const { t } = useTranslation(language);
+	const [state, dispatch] = useReducer(feedbackReducer, initialFeedback);
+	const sending = state.status === "sending";
+	const field = useRef<HTMLTextAreaElement>(null);
+	const open = state.status !== "closed" && state.status !== "sent";
+	useEffect(() => {
+		if (open) field.current?.focus();
+	}, [open]);
+	if (state.status === "sent")
+		return (
+			<p
+				role="status"
+				className="self-center px-2 text-sm text-[var(--text-secondary)]"
+			>
+				{t("commentaryChat.feedbackSent")}
+			</p>
+		);
+	return (
+		<>
+			{(["up", "down"] as const).map((rating) => (
+				<IconButton
+					key={rating}
+					icon={rating === "up" ? ThumbsUp : ThumbsDown}
+					label={t(
+						rating === "up"
+							? "commentaryChat.feedbackUp"
+							: "commentaryChat.feedbackDown",
+					)}
+					pressed={state.rating === rating}
+					className="aria-pressed:bg-[var(--accent-glow)] aria-pressed:text-[var(--accent-deep)] dark:aria-pressed:text-[var(--accent)]"
+					disabled={sending}
+					onClick={() => dispatch({ type: "open", rating })}
+				/>
+			))}
+			{!open ? (
+				<IconButton
+					icon={MessageSquarePlus}
+					label={t("commentaryChat.feedbackNote")}
+					onClick={() => dispatch({ type: "open", rating: null })}
+				/>
+			) : (
+				<form
+					className="mt-2 basis-full ps-2.5"
+					onSubmit={(event) => {
+						event.preventDefault();
+						void sendAnswerFeedback(productApi, message, state, dispatch, {
+							locale: language,
+							platform: "web",
+							app_version: version,
+						});
+					}}
+				>
+					<textarea
+						ref={field}
+						dir="auto"
+						aria-label={t("commentaryChat.feedbackPrompt")}
+						placeholder={t("commentaryChat.feedbackPrompt")}
+						maxLength={2000}
+						rows={2}
+						value={state.text}
+						disabled={sending}
+						onChange={(event) =>
+							dispatch({ type: "text", text: event.target.value })
+						}
+						className={`w-full rounded-2xl bg-[var(--ask-field)] px-4 py-3 text-sm placeholder:text-[var(--ask-placeholder)] ${focusRing} ${raised}`}
+					/>
+					{state.status === "failed" ? (
+						<p role="alert" className="text-sm text-[var(--text-secondary)]">
+							{t("commentaryChat.feedbackError")}
+						</p>
+					) : null}
+					<div className="flex justify-end">
+						<button
+							type="button"
+							className={pill}
+							disabled={sending}
+							onClick={() => dispatch({ type: "cancel" })}
+						>
+							{t("commentaryChat.feedbackCancel")}
+						</button>
+						<button
+							type="submit"
+							className={pill}
+							disabled={!canSendFeedback(state)}
+						>
+							{t("commentaryChat.feedbackSend")}
+						</button>
+					</div>
+				</form>
+			)}
+		</>
+	);
+}
+
 function Answer({
 	message,
 	reply,
-	t,
+	language,
 	onCite,
 	onRegenerate,
 }: {
 	message: ChatMessage;
 	reply: Reply;
-	t: Translate;
+	language: AppLanguage;
 	onCite: (citation: Citation) => void;
 	onRegenerate?: () => void;
 }) {
+	const { t } = useTranslation(language);
 	const revealing =
 		reply.kind === "revealing" && reply.messageId === message.id;
 	const citations = message.citations ?? noCitations;
@@ -461,7 +574,7 @@ function Answer({
 					{citations.length ? (
 						<Sources citations={citations} t={t} onCite={onCite} />
 					) : null}
-					<div className="-ms-2.5 flex">
+					<div className="-ms-2.5 flex flex-wrap">
 						{message.state === "complete" ? (
 							<CopyButton text={message.content} t={t} />
 						) : null}
@@ -471,6 +584,9 @@ function Answer({
 								icon={RefreshCw}
 								onClick={onRegenerate}
 							/>
+						) : null}
+						{message.state === "complete" ? (
+							<Feedback message={message} language={language} />
 						) : null}
 					</div>
 				</>
@@ -904,7 +1020,7 @@ export function ChatPanel({
 											key={message.id}
 											message={message}
 											reply={reply}
-											t={t}
+											language={language}
 											onCite={setCitation}
 											onRegenerate={
 												message === lastAnswer && settled && previous !== null

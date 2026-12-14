@@ -828,6 +828,14 @@
     "aiProvider": "ספק בינה מלאכותית"
   },
   "commentaryChat": {
+    "feedbackUp": "מועיל",
+    "feedbackDown": "לא מועיל",
+    "feedbackNote": "כתיבת משוב",
+    "feedbackPrompt": "מה אפשר לשפר?",
+    "feedbackSend": "שליחה",
+    "feedbackCancel": "ביטול",
+    "feedbackSent": "תודה, המשוב נשלח",
+    "feedbackError": "שליחת המשוב נכשלה. אפשר לנסות שוב.",
     "title": "מה תרצו להבין היום?",
     "composerLabel": "שאלו",
     "placeholder": "שאלו…",

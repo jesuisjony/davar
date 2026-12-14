@@ -20,6 +20,7 @@ export function IconButton({
 	disabled,
 	className = "",
 	expanded,
+	pressed,
 	popup,
 }: {
 	label: string;
@@ -28,6 +29,7 @@ export function IconButton({
 	disabled?: boolean;
 	className?: string;
 	expanded?: boolean;
+	pressed?: boolean;
 	popup?: "menu" | "dialog";
 }) {
 	return (
@@ -36,6 +38,7 @@ export function IconButton({
 			aria-label={label}
 			title={label}
 			aria-expanded={expanded}
+			aria-pressed={pressed}
 			aria-haspopup={popup}
 			disabled={disabled}
 			onClick={onClick}

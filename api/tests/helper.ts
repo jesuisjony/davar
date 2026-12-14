@@ -39,6 +39,7 @@ const TABLES = [
 	"auth_attempts",
 	"sessions",
 	"identities",
+	"answer_feedback",
 	"messages",
 	"conversations",
 	"provider_connections",
