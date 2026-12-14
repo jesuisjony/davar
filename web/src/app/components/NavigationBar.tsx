@@ -643,7 +643,7 @@ export function NavigationBar({
 
 	return (
 		<div
-			className="app-navigation relative w-full max-w-[620px]"
+			className="app-navigation relative mx-auto w-full max-w-[620px] sm:w-fit"
 			ref={dropdownRef}
 			dir={isRTL ? "rtl" : "ltr"}
 		>
