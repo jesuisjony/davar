@@ -158,11 +158,16 @@ function nearWord(word: string, targets: readonly string[]): boolean {
 	});
 }
 
+function opensQuestion(words: readonly string[]): boolean {
+	if (words.length === 0) return false;
+	if (nearWord(words[0] ?? "", OPENERS)) return true;
+	return words[0] === "por" && nearWord(words[1] ?? "", OPENERS);
+}
+
 export function classifyQuestion(question: string): QuestionKind {
 	if (/[\u0590-\u05ff]/.test(question) && /פירוש|משמעות|מהו|מהי/.test(question)) return "definition";
 	const words = normalizeText(question).split(" ").filter(Boolean);
-	const open = words.some((word) => nearWord(word, OPENERS));
-	if (open) return words.some((word) => nearWord(word, DEFINITION_WORDS)) ? "definition" : "general";
+	if (opensQuestion(words)) return words.some((word) => nearWord(word, DEFINITION_WORDS)) ? "definition" : "general";
 	return OBJECTION.test(question.toLowerCase()) ? "objection" : "general";
 }
 
@@ -170,8 +175,8 @@ const EDITORIAL = [
 	/pendiente de verificar/i,
 	/exactitud de los términos/i,
 	/accuracy of the\s+(greek|aramaic|hebrew|terms)/i,
-	/\b(la clase|the class|השיעור)\b.{0,80}\b(verificar|verificación|verify|check|לבדוק)/i,
-	/\b(aún|todavía|todavia|still|yet to)\b.{0,60}\b(verificar|verificación|verify|check|cotejar)/i,
+	/\b(la clase|the class|השיעור)\b.{0,80}\b(verificar\b|verificación|verify\b|check\b|לבדוק)/i,
+	/\b(aún|todavía|todavia|still|yet to)\b.{0,60}\b(verificar\b|verificación|verify\b|check\b|cotejar\b)/i,
 	/^\s*[-*]\s+\[[ xX]\]/,
 ];
 
@@ -180,11 +185,7 @@ export function isEditorial(text: string): boolean {
 }
 
 export function answerEvidenceText(text: string): string {
-	return text
-		.split("\n")
-		.filter((line) => line.trim() && !isEditorial(line))
-		.join("\n")
-		.trim();
+	return dropEditorial(text);
 }
 
 export function dropEditorial(text: string): string {

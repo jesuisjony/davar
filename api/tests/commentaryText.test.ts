@@ -7,6 +7,7 @@ import {
 	classifyQuestion,
 	COMMENTARY_PROMPT_VERSION,
 	dropEditorial,
+	isEditorial,
 	parseRewrite,
 	REWRITE_SYSTEM,
 	termVariants,
@@ -38,6 +39,9 @@ test("a question about what a verse means is not answered as an objection", () =
 	expect(classifyQuestion("¿Qué dice Romanos 14 sobre la comida?")).toBe("general");
 	expect(classifyQuestion("Romans 6:14 says we are not under law but under grace.")).toBe("objection");
 	expect(classifyQuestion("¿Jesús abolió la Torá en la cruz?")).toBe("objection");
+	expect(classifyQuestion("Pablo dice que la ley ya no aplica")).toBe("objection");
+	expect(classifyQuestion("Romanos dice que la Torá fue abolida")).toBe("objection");
+	expect(classifyQuestion("¿Por qué la ley ya no aplica?")).toBe("general");
 });
 
 test("the question's own language wins over the app language", () => {
@@ -124,4 +128,11 @@ test("answers use Abá and drop class verification notes", () => {
 	expect(answerEvidenceText("Tesis: Abá es la fuente.\nPendiente de verificar: cotejar Aba.")).toBe(
 		"Tesis: Abá es la fuente.",
 	);
+	expect(
+		answerEvidenceText("Uso devocional y familiar de Aba. Pendiente de verificar. Jastrow apoyo léxico."),
+	).toBe("Uso devocional y familiar de Aba. Jastrow apoyo léxico.");
+	const teaching =
+		"Las categorías se conservan como esquema pedagógico de la clase. El uso real de cada término es más amplio y debe verificarse pasaje por pasaje. Elohim es amor manifiesto.";
+	expect(isEditorial(teaching)).toBe(false);
+	expect(answerEvidenceText(teaching)).toBe(teaching);
 });
