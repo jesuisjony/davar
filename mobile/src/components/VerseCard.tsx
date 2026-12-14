@@ -1,5 +1,5 @@
 import { router } from "expo-router";
-import { Alert } from "react-native";
+import { Sparkles } from "lucide-react-native";
 import { destinationOpen } from "@davar/shared/destinations";
 import { scriptureContext } from "@davar/shared/productContracts";
 import { useProductCapabilities } from "@/src/features/product/useProductCapabilities";
@@ -471,22 +471,14 @@ export const VerseCard = ({
   translationPending = false,
 }: VerseCardProps) => {
   const besorahTextVersion = useAppStore(s => s.besorahTextVersion);
-  const askCommentary = (word?: DisplayVerse["words"][number]) => {
-    Alert.alert(
-      t("tabs.commentary"),
-      t(word ? "commentaryChat.askWordPrompt" : "commentaryChat.askVersePrompt"),
-      [
-        {text: t("commentaryChat.cancelEdit"), style: "cancel"},
-        {text: t("commentaryChat.askAction"), onPress: () => {
-          useCommentaryContext.getState().setContext(scriptureContext({
-            bookId: verse.bookId, chapter: verse.sourceChapter, verse: verse.sourceVerse,
-            edition: verse.edition || (isBesorah ? besorahTextVersion : "oe"),
-            ...(word ? {word: {index: verse.words.indexOf(word), text: word.text}} : {}),
-          }));
-          router.push("/commentary" as never);
-        }},
-      ],
-    );
+  const askCommentary = () => {
+    useCommentaryContext.getState().setContext(scriptureContext({
+      bookId: verse.bookId,
+      chapter: verse.sourceChapter,
+      verse: verse.sourceVerse,
+      edition: verse.edition || (isBesorah ? besorahTextVersion : "oe"),
+    }));
+    router.push("/commentary" as never);
   };
   const themeMode = useAppStore((state: AppState) => state.themeMode);
   const hebrewFontScale = useAppStore(
@@ -559,6 +551,16 @@ export const VerseCard = ({
 
   const content = (
     <View style={variant === "detail" ? styles.containerDetail : undefined}>
+      {commentaryOpen && capabilities.ai.available ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t("commentaryChat.attachVerse")}
+          onPress={askCommentary}
+          style={{ alignSelf: "flex-end", padding: 12 }}
+        >
+          <Sparkles size={17} color={colors.textSecondary} />
+        </Pressable>
+      ) : null}
       {showHebrewText ? (
         <View
           style={[
@@ -666,7 +668,6 @@ export const VerseCard = ({
                   <Pressable
                     onPressIn={onHebrewPressIn}
                     onPress={onVersePress}
-                    onLongPress={commentaryOpen ? () => askCommentary() : undefined}
                     style={styles.verseNumberPressable}
                   >
                     <Text style={styles.verseNumber}>[{verse.verse}]</Text>
@@ -675,9 +676,6 @@ export const VerseCard = ({
                     testID="verse-word"
                     onPressIn={onHebrewPressIn}
                     onPress={() => onWordPress?.(word)}
-                    onLongPress={
-                      commentaryOpen ? () => askCommentary(word) : undefined
-                    }
                     hitSlop={8}
                     style={({ pressed }) => [
                       ...wordStyles,
@@ -699,9 +697,6 @@ export const VerseCard = ({
                 testID="verse-word"
                 onPressIn={onHebrewPressIn}
                 onPress={() => onWordPress?.(word)}
-                onLongPress={
-                  commentaryOpen ? () => askCommentary(word) : undefined
-                }
                 hitSlop={8}
                 style={({ pressed }) => [
                   ...wordStyles,

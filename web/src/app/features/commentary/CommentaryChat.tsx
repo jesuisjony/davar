@@ -677,6 +677,7 @@ export function ChatPanel({
 	run,
 	accountId,
 	context,
+	clearContext,
 	contextLabel,
 	prompt,
 	setPrompt,
@@ -694,6 +695,7 @@ export function ChatPanel({
 	run: (action: () => Promise<void>) => Promise<void>;
 	accountId?: string;
 	context?: CommentaryContext | null;
+	clearContext: () => void;
 	contextLabel: string | null;
 	prompt: string;
 	setPrompt: (prompt: string) => void;
@@ -745,6 +747,8 @@ export function ChatPanel({
 		input.current?.focus();
 	};
 	const open = (id: string) => {
+		clearContext();
+		setPrompt("");
 		setDrawer(false);
 		setAtBottom(true);
 		setEditing(false);
@@ -752,6 +756,8 @@ export function ChatPanel({
 		void run(() => openConversation(productApi, dispatch, id));
 	};
 	const startNew = (keep = true) => {
+		clearContext();
+		setPrompt("");
 		if (keep && conversation)
 			setHistory((saved) => historyWith(saved ?? [], conversation));
 		setDrawer(false);

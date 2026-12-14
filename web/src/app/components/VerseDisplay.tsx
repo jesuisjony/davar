@@ -1,4 +1,6 @@
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { destinationOpen } from "@davar/shared/destinations";
+import { ChevronDown, ChevronUp, Sparkles } from "lucide-react";
+import { useProductCapabilities } from "../hooks/useProductCapabilities";
 import { useTranslation } from "../hooks/useTranslation";
 import type {
 	DssVariant,
@@ -33,6 +35,7 @@ interface VerseDisplayProps {
 	translation: string;
 	translationPending?: boolean;
 	verseRef: string;
+	onCommentary?: () => void;
 	verseNumber: number;
 	bookName: string;
 	bookNameHebrew: string;
@@ -75,6 +78,7 @@ export function VerseDisplay({
 	sourceAvailable = true,
 	translation,
 	translationPending = false,
+	onCommentary,
 	verseNumber,
 	bookName,
 	bookNameHebrew,
@@ -105,6 +109,7 @@ export function VerseDisplay({
 	isBesorah = false,
 }: VerseDisplayProps) {
 	const { t } = useTranslation(language);
+	const { capabilities } = useProductCapabilities();
 	const spanishMissingTranslation = t("verse.missingSpanishTranslation");
 	const hideSuperscripts = shouldHideSuperscripts(
 		getTranslationKey(translationOnly && language === "he" ? "en" : language),
@@ -349,6 +354,18 @@ export function VerseDisplay({
 	return (
 		<div className="space-y-10 relative pt-12 sm:pt-14">
 			{calendarDayPill}
+			{onCommentary &&
+				capabilities.ai.available &&
+				destinationOpen(capabilities, "commentary") && (
+					<button
+						type="button"
+						className="absolute end-0 top-0 rounded-full p-3 text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+						aria-label={t("commentaryChat.attachVerse")}
+						onClick={onCommentary}
+					>
+						<Sparkles size={17} aria-hidden="true" />
+					</button>
+				)}
 			{/* Hebrew Text with Verse Number and Onboarding Hint - Large and Centered */}
 			{showSourceText && (
 				<div
