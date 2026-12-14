@@ -1,4 +1,4 @@
-import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import type { ToolRegistry } from "./tools.js";
 import { z } from "zod";
 import type { AppDeps } from "../http/deps.js";
 import { biblicalCalendar } from "../services/calendar.js";
@@ -37,7 +37,7 @@ const day = z.object({
 	observation: z.unknown(),
 });
 
-export function registerCalendar(server: McpServer, { db, config, env, http }: AppDeps) {
+export function registerCalendar(server: ToolRegistry, { db, config, env, http }: AppDeps) {
 	server.registerTool(
 		"get_calendar",
 		{

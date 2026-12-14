@@ -1,4 +1,4 @@
-import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import type { ToolRegistry } from "./tools.js";
 import { z } from "zod";
 import { ANSWER_LOCALES, coverageResponse } from "../services/commentaryText.js";
 import { SCRIPTURE_ATTRIBUTION } from "../services/scripture.js";
@@ -15,7 +15,7 @@ const verse = z.object({
 	url: z.string(),
 });
 
-export function registerVerseSearch(server: McpServer) {
+export function registerVerseSearch(server: ToolRegistry) {
 	server.registerTool(
 		"search_verses",
 		{

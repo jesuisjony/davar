@@ -1,4 +1,4 @@
-import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import type { ToolRegistry } from "./tools.js";
 import { z } from "zod";
 import { DomainError } from "../lib/errors.js";
 import { BOOK_IDS } from "../services/books.js";
@@ -61,7 +61,7 @@ function search(index: KnowledgeIndex, request: EvidenceRequest, limit: number) 
 	return evidence;
 }
 
-export function registerKnowledge(server: McpServer, loadIndex: () => Promise<KnowledgeIndex | null>) {
+export function registerKnowledge(server: ToolRegistry, loadIndex: () => Promise<KnowledgeIndex | null>) {
 	server.registerTool(
 		"search_knowledge",
 		{
