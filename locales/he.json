@@ -880,9 +880,7 @@
     "more": "אפשרויות נוספות",
     "signInTitle": "התחברו כדי להמשיך לשאול",
     "unavailable": "לא זמין",
-    "askVersePrompt": "לשאול על הפסוק הזה?",
-    "askWordPrompt": "לשאול על המילה הזו?",
-    "askAction": "לשאול בפרשנות",
+    "attachVerse": "פתיחת הפרשנות עם הפסוק הזה",
     "followUpsLabel": "שאלות המשך מוצעות",
     "followUps": {
       "source": "מה עוד מלמד „{title}”?",

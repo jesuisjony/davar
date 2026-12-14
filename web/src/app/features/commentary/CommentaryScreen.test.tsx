@@ -1,17 +1,20 @@
 import { afterEach, expect, jest, spyOn, test } from "bun:test";
 import { thinkingInterval } from "@davar/shared/commentaryChat";
-import { ProductApiError } from "@davar/shared/productClient";
 import { CLOSED_CAPABILITIES } from "@davar/shared/productCapabilities";
+import { ProductApiError } from "@davar/shared/productClient";
 import type {
 	Account,
 	ChatMessage,
 	Citation,
 	Conversation,
 } from "@davar/shared/productContracts";
+import { scriptureContext } from "@davar/shared/productContracts";
 import type { ComponentProps } from "react";
+import { VerseDisplay } from "../../components/VerseDisplay";
 import { capabilitiesStore } from "../../hooks/useProductCapabilities";
 import { productApi } from "../../services/productApi";
 import { installTestDom } from "../../testDom";
+import { useScreenNavigation } from "../reader/useScreenNavigation";
 import { Commentary } from "./CommentaryScreen";
 
 installTestDom("http://localhost:5300/commentary");
@@ -967,3 +970,71 @@ test("provider sheet requires api key and model id before enabling submit", asyn
 	expect(submit.disabled).toBe(false);
 });
 
+test("only the verse icon attaches a verse, until new chat or navigation", async () => {
+	await serveRoutes({
+		"/capabilities": enabled,
+		"/conversations": { conversations: [] },
+	});
+	stream = spyOn(productApi, "stream");
+	function Reader() {
+		const nav = useScreenNavigation();
+		return (
+			<>
+				<button type="button" onClick={() => nav.handleOpenScreen("verse")}>Verse</button>
+				<button type="button" onClick={() => nav.handleOpenScreen("commentary")}>
+					Commentary
+				</button>
+				{nav.currentScreen === "commentary" ? (
+					<ChatHost context={nav.commentaryContext} />
+				) : (
+					<VerseDisplay
+						language="en"
+						book="Genesis"
+						chapter={2}
+						verseNumber={1}
+						verseRef="Genesis 2:1"
+						bookName="Genesis"
+						bookNameHebrew="בראשית"
+						words={[]}
+						hebrewText=""
+						translation=""
+						onWordClick={() => {}}
+						onCommentary={() =>
+							nav.openVerseCommentary(
+								scriptureContext({
+									bookId: "Genesis",
+									chapter: 2,
+									verse: 1,
+									edition: "oe",
+								}),
+							)
+						}
+					/>
+				)}
+			</>
+		);
+	}
+	const ui = render(<Reader />);
+	const press = (name: string) =>
+		fireEvent.click(ui.getAllByRole("button", { name })[0]);
+	const home = () => {
+		expect(ui.queryByText("Genesis 2:1")).toBeNull();
+		expect(ui.getByText("What is the Son of Man?")).toBeTruthy();
+		expect((ui.getByLabelText("Ask") as HTMLTextAreaElement).value).toBe("");
+	};
+	press("Commentary");
+	home();
+	press("Verse");
+	press("Open Commentary with this verse");
+	expect(ui.getByText("Genesis 2:1")).toBeTruthy();
+	expect((ui.getByLabelText("Ask") as HTMLTextAreaElement).value).toBe("");
+	press("What does Genesis 2:1 mean?");
+	press("New conversation");
+	home();
+	press("Verse");
+	press("Open Commentary with this verse");
+	press("Verse");
+	press("Commentary");
+	home();
+	expect(stream).not.toHaveBeenCalled();
+});

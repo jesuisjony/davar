@@ -71,7 +71,7 @@ export function CommentaryScreen(props: Omit<CommentaryProps, "account">) {
 export function Commentary({
 	language = "en",
 	account,
-	context,
+	context: initialContext,
 }: CommentaryProps) {
 	const { capabilities, ready } = useSettledCapabilities();
 	const { t } = useTranslation(language);
@@ -101,6 +101,7 @@ export function Commentary({
 			owner,
 			epoch: session.owner === null ? session.epoch : session.epoch + 1,
 		});
+	const [context, setContext] = useState(initialContext);
 	const [chosenMode, setMode] = useState<"chat" | "articles">("chat");
 	const mode = capabilities.ai.available ? chosenMode : "articles";
 	const library = useArticleShelf(run, ready && mode === "articles");
@@ -126,6 +127,7 @@ export function Commentary({
 				language={language}
 				account={account}
 				context={context}
+				clearContext={() => setContext(null)}
 				capabilities={capabilities}
 				busy={activity.busy}
 				run={run}
@@ -259,6 +261,7 @@ function Workspace({
 	language,
 	account,
 	context,
+	clearContext,
 	capabilities,
 	busy,
 	run,
@@ -270,6 +273,7 @@ function Workspace({
 	language: AppLanguage;
 	account: Account | null;
 	context?: CommentaryContext | null;
+	clearContext: () => void;
 	capabilities: ProductCapabilities;
 	busy: boolean;
 	run: Run;
@@ -429,6 +433,7 @@ function Workspace({
 				run={run}
 				accountId={accountId}
 				context={context}
+				clearContext={clearContext}
 				contextLabel={contextLabel(context, language)}
 				prompt={prompt}
 				setPrompt={setPrompt}

@@ -1,9 +1,6 @@
 import { verseRef } from "@davar/shared/contextualRelationships";
 import { parseSourceStrong } from "@davar/shared/greekBesorah";
-import {
-	type CommentaryContext,
-	scriptureContext,
-} from "@davar/shared/productContracts";
+import { scriptureContext } from "@davar/shared/productContracts";
 import { useState } from "react";
 import { BottomSheet } from "./components/BottomSheet";
 import { DesignSystemExport } from "./components/DesignSystemExport";
@@ -41,6 +38,8 @@ export default function App() {
 		settingsOpen,
 		setSettingsOpen,
 		handleOpenScreen,
+		commentaryContext,
+		openVerseCommentary,
 	} = useScreenNavigation();
 	const {
 		theme,
@@ -203,35 +202,20 @@ export default function App() {
 		setCurrentVerse,
 	});
 	const [selectionMenuOpen, setSelectionMenuOpen] = useState(false);
-	const [commentaryContext, setCommentaryContext] =
-		useState<CommentaryContext | null>(null);
-	const handleDestinationClick = (
-		screen: Parameters<typeof handleOpenScreen>[0],
-	) => {
-		if (screen === "commentary" && currentScreen === "verse" && currentVerseData) {
-			const wordIndex = selectedWord
-				? currentVerseData.words.findIndex(
-						(w) => w.position === selectedWord.position,
-					)
-				: -1;
-			setCommentaryContext(
-				scriptureContext({
-					bookId: currentBook,
-					chapter: currentChapter,
-					verse: currentVerse,
-					edition:
-						currentVerseData.source_language === "greek"
-							? "sblgnt"
-							: isBesorah
-								? besorahTextVersion
-								: "oe",
-					...(selectedWord && wordIndex >= 0
-						? { word: { index: wordIndex, text: selectedWord.text } }
-						: {}),
-				}),
-			);
-		}
-		handleOpenScreen(screen);
+	const askAboutVerse = () => {
+		openVerseCommentary(
+			scriptureContext({
+				bookId: currentBook,
+				chapter: currentChapter,
+				verse: currentVerse,
+				edition:
+					currentVerseData?.source_language === "greek"
+						? "sblgnt"
+						: isBesorah
+							? besorahTextVersion
+							: "oe",
+			}),
+		);
 	};
 	const {
 		navPresence,
@@ -278,7 +262,7 @@ export default function App() {
 					<div className="mx-auto flex justify-center">
 						<NavigationBar
 							activeDestination={currentScreen}
-							onDestinationClick={handleDestinationClick}
+							onDestinationClick={handleOpenScreen}
 							settingsOpen={settingsOpen}
 							onSettingsOpenChange={setSettingsOpen}
 							onSelectionMenuOpenChange={setSelectionMenuOpen}
@@ -404,6 +388,7 @@ export default function App() {
 								<div className="verse-panel-inner relative">
 									{currentVerseData ? (
 										<VerseDisplay
+											onCommentary={askAboutVerse}
 											hebrewText={
 												currentVerseData.source_language === "greek"
 													? (currentVerseData.text ?? "")

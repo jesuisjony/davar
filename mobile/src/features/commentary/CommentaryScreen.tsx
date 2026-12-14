@@ -1,3 +1,4 @@
+import { useIsFocused } from "expo-router";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Markdown from "react-native-markdown-display";
 import {
@@ -100,6 +101,7 @@ function useCommentaryCapabilities() {
 export default function CommentaryRoute() {
 	const { capabilities } = useCommentaryCapabilities();
 	const { t } = useTranslation();
+	if (!useIsFocused()) return null;
 	if (!destinationOpen(capabilities, "commentary")) {
 		return (
 			<Page title={t("tabs.commentary")}>
@@ -121,7 +123,10 @@ function CommentaryScreen() {
 		capabilities.ai.providers.length > 0;
 	const account = useSession((s) => s.account);
 	const accountId = account?.id;
-	const context = useCommentaryContext((s) => s.context);
+	const [context, setContext] = useState(() => useCommentaryContext.getState().context);
+	useEffect(() => {
+		useCommentaryContext.getState().setContext(null);
+	}, []);
 	const { colors, rtl, row, start, accent, glow } = useChatColors();
 	const insets = useSafeAreaInsets();
 	const [selectedMode, setMode] = useState<"chat" | "articles">("chat");
@@ -216,6 +221,8 @@ function CommentaryScreen() {
 		setArticle(null);
 	}
 	function startNew(keep = true) {
+		setContext(null);
+		setPrompt("");
 		if (keep && conversation)
 			setHistory((saved) => historyWith(saved, conversation));
 		setSheet(null);
@@ -223,6 +230,8 @@ function CommentaryScreen() {
 		dispatch({ type: "cleared" });
 	}
 	function open(id: string) {
+		setContext(null);
+		setPrompt("");
 		setSheet(null);
 		setAtBottom(true);
 		setEditing(false);
@@ -265,7 +274,7 @@ function CommentaryScreen() {
 			if (!awaiting(chat.latest(), requestId)) return;
 			dispatch({ type: "answered", requestId, conversation: answered });
 			AccessibilityInfo.announceForAccessibility(t("commentaryChat.replied"));
-			useCommentaryContext.getState().setContext(null);
+			setContext(null);
 			await useSession.getState().refresh();
 		} catch (e) {
 			if (!awaiting(chat.latest(), requestId)) return;
