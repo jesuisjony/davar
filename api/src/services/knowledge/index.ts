@@ -23,13 +23,15 @@ export const INDEX_FORMAT = 2;
 export const RETRIEVAL = {
 	columnWeights: { title: 6, heading: 3, tags: 4, text: 1 },
 	articleWindow: { words: 350, overlap: 60 },
+	minArticleWords: 60,
 	transcriptWindow: { words: 300, overlap: 50 },
 	articleBoost: 1.6,
 	repeatHitBonus: 0.3,
 	perQueryLimit: 60,
 	perSource: 2,
 	passages: 8,
-	cardArticles: 3,
+	cardRanks: 3,
+	leadingArticleLimit: 3,
 	passagesAfterCards: 6,
 	card: { thesisWords: 140, conclusionWords: 110, pendingWords: 60 },
 } as const;
@@ -71,6 +73,7 @@ export interface Passage {
 export interface EvidenceItem extends Passage {
 	n: number;
 	role: "card" | "passage";
+	thesisMatched?: boolean;
 }
 
 export interface EvidenceRequest {
@@ -129,20 +132,25 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 	const ordered = [...documents].sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
 	for (const document of ordered) {
 		if (document.kind === "article") {
-			const { card } = RETRIEVAL;
+			const { card, minArticleWords } = RETRIEVAL;
+			if (document.body.trim().split(/\s+/, minArticleWords).length < minArticleWords) continue;
+			const thesis = markdownSection(document.body, /^# Tesis/);
+			const conclusion = markdownSection(document.body, /^## Conclusión/);
+			if (!thesis || !conclusion) continue;
 			source.run(
 				document.sourceId,
 				"article",
 				document.title,
 				document.url,
 				null,
-				clip(markdownSection(document.body, /^# Tesis/), card.thesisWords),
-				clip(markdownSection(document.body, /^## Conclusión/), card.conclusionWords),
+				clip(thesis, card.thesisWords),
+				clip(conclusion, card.conclusionWords),
 				clip(markdownSection(document.body, /^## Pendiente de verificar/), card.pendingWords),
 			);
 			const tags = document.tags.join(" ");
 			for (const section of document.body.split(/\n(?=## )/)) {
 				const heading = section.match(/^##\s+(.*)/)?.[1] ?? "";
+				if (/^(Ver también|Créditos|Conexiones principales|Mapa de la enseñanza|Mapa de relación)(?:\s|$)/i.test(heading)) continue;
 				const { words, overlap } = RETRIEVAL.articleWindow;
 				for (const [, text] of windows(section.split(/\s+/).filter(Boolean), words, overlap)) {
 					chunk.run(document.sourceId, "article", document.title, heading, tags, text, heading || null, null, null);
@@ -245,7 +253,7 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 	);
 
 	function passages(queries: readonly string[]): Passage[] {
-		const best = new Map<number, { id: number; sourceId: string; score: number }>();
+		const best = new Map<number, { id: number; sourceId: string; kind: string; score: number }>();
 		for (const query of queries) {
 			const match = ftsQuery(query);
 			if (!match) continue;
@@ -255,15 +263,23 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 				best.set(row.id, {
 					id: row.id,
 					sourceId: row.source_id,
+					kind: row.kind,
 					score: Math.min(previous?.score ?? 0, score) + (previous ? score * RETRIEVAL.repeatHitBonus : 0),
 				});
 			}
 		}
 		const perSource = new Map<string, number>();
 		const out: Passage[] = [];
-		for (const hit of [...best.values()].sort((a, b) => a.score - b.score)) {
+		const ranked = [...best.values()].sort((a, b) => a.score - b.score);
+		const [first, second] = ranked;
+		const leader = first?.kind === "article" && first.sourceId === second?.sourceId ? first.sourceId : null;
+		if (first && leader) {
+			const neighbor = ranked.findIndex((hit) => hit.sourceId === leader && hit.id === first.id + 1);
+			if (neighbor > 2) ranked.splice(2, 0, ...ranked.splice(neighbor, 1));
+		}
+		for (const hit of ranked) {
 			const taken = perSource.get(hit.sourceId) ?? 0;
-			if (taken >= RETRIEVAL.perSource) continue;
+			if (taken >= (hit.sourceId === leader ? RETRIEVAL.leadingArticleLimit : RETRIEVAL.perSource)) continue;
 			perSource.set(hit.sourceId, taken + 1);
 			const row = chunk.get(hit.id)!;
 			out.push({ source: sourceRef(row), text: row.text });
@@ -320,18 +336,34 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 	function evidence({ question, queries, reference }: EvidenceRequest): EvidenceItem[] {
 		const extra = referenceQuery(reference);
 		const ranked = passages([question, ...queries, ...(extra ? [extra] : [])]);
-		const articles = [
-			...new Set(ranked.flatMap((passage) => (passage.source.kind === "article" ? [passage.source.sourceId] : []))),
-		].slice(0, RETRIEVAL.cardArticles);
-		const cards = articles.map((sourceId) => articleCard(sourceId)!);
-		return [
-			...cards.map((passage, i) => ({ ...passage, n: i + 1, role: "card" as const })),
-			...ranked.slice(0, RETRIEVAL.passagesAfterCards).map((passage, i) => ({
-				...passage,
-				n: cards.length + i + 1,
-				role: "passage" as const,
-			})),
-		];
+		const cards = new Map<string, Passage>();
+		for (const { source } of ranked.slice(0, RETRIEVAL.cardRanks)) {
+			if (source.kind === "article" && !cards.has(source.sourceId)) {
+				cards.set(source.sourceId, articleCard(source.sourceId)!);
+			}
+		}
+		const sections = ranked.filter(({ source, text }) => {
+			const card = cards.get(source.sourceId);
+			if (!card) return true;
+			if (text.startsWith("# Tesis ")) return false;
+			return !text.startsWith("## Conclusión ") || !card.text.split("\n").includes(text.replace(/^## Conclusión /, "Conclusión: "));
+		});
+		const items: EvidenceItem[] = [];
+		for (const passage of sections.slice(0, RETRIEVAL.passagesAfterCards)) {
+			const id = passage.source.sourceId;
+			const card = cards.get(id);
+			if (card) {
+				const thesis = card.text.split("\n", 1)[0]!.replace(/^Tesis: /, "# Tesis ");
+				const thesisMatched = ranked.some((hit) => hit.source.sourceId === id && hit.text === thesis);
+				items.push({ ...card, n: items.length + 1, role: "card", thesisMatched });
+				cards.delete(id);
+			}
+			items.push({ ...passage, n: items.length + 1, role: "passage" });
+		}
+		for (const card of cards.values()) {
+			items.push({ ...card, n: items.length + 1, role: "card" });
+		}
+		return items;
 	}
 
 	return { digest, revision, passages, evidence, source };
