@@ -1,0 +1,14 @@
+{
+	"writings": {
+		"collection.txt": {
+			"title": "Two studies",
+			"url": "https://example.org/collection",
+			"attribution": "Fixture author"
+		},
+		"paper.txt": {
+			"title": "A standalone paper",
+			"url": "https://example.org/paper",
+			"attribution": "Fixture editor"
+		}
+	}
+}

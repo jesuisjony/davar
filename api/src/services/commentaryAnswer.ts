@@ -232,7 +232,7 @@ function evidenceBlock(items: readonly EvidenceItem[]): string {
 	return items
 		.map((item) => {
 			const { source } = item;
-			const tag = item.role === "card" ? "[CARD]" : source.kind === "article" ? "[A]" : source.kind === "scripture" ? "[V]" : "[T]";
+			const tag = item.role === "card" ? "[CARD]" : source.kind === "transcript" ? "[T]" : source.kind === "scripture" ? "[V]" : "[A]";
 			const heading = source.kind === "article" && source.section ? ` :: ${source.section}` : "";
 			return `[${item.n}] ${tag} ${source.title}${heading}\n${item.text}`;
 		})

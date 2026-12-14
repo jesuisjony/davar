@@ -8,7 +8,7 @@ import { result, safe } from "./result.js";
 
 const passage = {
 	source_id: z.string(),
-	kind: z.enum(["article", "transcript"]),
+	kind: z.enum(["article", "transcript", "writing"]),
 	title: z.string(),
 	section: z.string().nullable(),
 	text: z.string(),
@@ -37,7 +37,7 @@ function citation({ source, text }: Passage) {
 		text,
 		url: source.url,
 		attribution: source.attribution,
-		...(source.kind === "article"
+		...(source.kind !== "transcript"
 			? { section: source.section }
 			: { section: null, channel: source.channel, start_seconds: source.startSeconds }),
 	};
@@ -114,7 +114,7 @@ export function registerKnowledge(server: ToolRegistry, loadIndex: () => Promise
 		"get_source",
 		{
 			title: "Read a cited source",
-			description: "Use a source_id from search_knowledge. For an article, omit section for the card or give the exact section heading. For a video, supply start_seconds for a timestamped excerpt.",
+			description: "Use a source_id from search_knowledge. For an article, omit section for the card or give the exact section heading. For a writing, give the returned section or omit it for the first passage. For a video, supply start_seconds for a timestamped excerpt.",
 			annotations: { readOnlyHint: true },
 			inputSchema: {
 				source_id: z.string().min(1).max(512),

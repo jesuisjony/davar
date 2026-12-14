@@ -15,17 +15,18 @@ import {
 	type CorpusSnapshot,
 	type KnowledgeDocument,
 	type TranscriptSourceId,
+	type WritingSourceId,
 } from "./corpus.js";
 import { ftsQuery } from "./query.js";
 
-export const INDEX_FORMAT = 2;
+export const INDEX_FORMAT = 3;
 
 export const RETRIEVAL = {
 	columnWeights: { title: 6, heading: 3, tags: 4, text: 1 },
 	articleWindow: { words: 350, overlap: 60 },
 	minArticleWords: 60,
 	transcriptWindow: { words: 300, overlap: 50 },
-	articleBoost: 1.6,
+	boost: { article: 1.6, writing: 1.3, transcript: 1 },
 	repeatHitBonus: 0.3,
 	perQueryLimit: 60,
 	perSource: 2,
@@ -44,6 +45,14 @@ export type SourceRef =
 			url: string;
 			attribution: string;
 			section: string | null;
+	  }
+	| {
+			kind: "writing";
+			sourceId: WritingSourceId;
+			title: string;
+			url: string;
+			attribution: string;
+			section: string;
 	  }
 	| {
 			kind: "transcript";
@@ -91,19 +100,24 @@ export interface KnowledgeIndex {
 }
 
 const SCHEMA = `
-CREATE TABLE sources(source_id TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT NOT NULL, url TEXT NOT NULL, channel TEXT, thesis TEXT, conclusion TEXT, pending TEXT);
+CREATE TABLE sources(source_id TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT NOT NULL, url TEXT NOT NULL, attribution TEXT NOT NULL, channel TEXT, thesis TEXT, conclusion TEXT, pending TEXT);
 CREATE TABLE chunks(id INTEGER PRIMARY KEY, source_id TEXT NOT NULL, kind TEXT NOT NULL, title TEXT NOT NULL, heading TEXT NOT NULL, tags TEXT NOT NULL, text TEXT NOT NULL, section TEXT, start_seconds INTEGER, midpoint_seconds INTEGER);
 CREATE INDEX chunks_source ON chunks(source_id, start_seconds);
 CREATE VIRTUAL TABLE fts USING fts5(title, heading, tags, text, content='chunks', content_rowid='id', tokenize="unicode61 remove_diacritics 2");
 `;
 
-function windows(words: readonly string[], size: number, overlap: number): Array<[number, string]> {
-	const out: Array<[number, string]> = [];
-	for (let i = 0; i < words.length; i += size - overlap) {
-		out.push([i, words.slice(i, i + size).join(" ")]);
-		if (i + size >= words.length) break;
+function* windows(words: Iterable<string>, size: number, overlap: number): Generator<[number, string]> {
+	let start = 0;
+	let buffer: string[] = [];
+	for (const word of words) {
+		if (buffer.length === size) {
+			yield [start, buffer.join(" ")];
+			start += size - overlap;
+			buffer = buffer.slice(size - overlap);
+		}
+		buffer.push(word);
 	}
-	return out;
+	if (buffer.length) yield [start, buffer.join(" ")];
 }
 
 function markdownSection(body: string, heading: RegExp): string {
@@ -124,13 +138,24 @@ function clip(text: string, words: number): string {
 
 function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void {
 	const source = db.prepare(
-		"INSERT INTO sources(source_id, kind, title, url, channel, thesis, conclusion, pending) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+		"INSERT INTO sources(source_id, kind, title, url, attribution, channel, thesis, conclusion, pending) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
 	);
 	const chunk = db.prepare(
 		"INSERT INTO chunks(source_id, kind, title, heading, tags, text, section, start_seconds, midpoint_seconds) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
 	);
 	const ordered = [...documents].sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
 	for (const document of ordered) {
+		if (document.kind === "writing") {
+			const { sourceId, kind, title, url, attribution, body } = document;
+			source.run(sourceId, kind, title, url, attribution, null, null, null, null);
+			const { words, overlap } = RETRIEVAL.articleWindow;
+			const tokens = body.matchAll(/\S+/g).map((match) => match[0]);
+			let section = 0;
+			for (const [, text] of windows(tokens, words, overlap)) {
+				chunk.run(sourceId, kind, title, title, "", text, `§ ${++section}`, null, null);
+			}
+			continue;
+		}
 		if (document.kind === "article") {
 			const { card, minArticleWords } = RETRIEVAL;
 			if (document.body.trim().split(/\s+/, minArticleWords).length < minArticleWords) continue;
@@ -142,6 +167,7 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 				"article",
 				document.title,
 				document.url,
+				ARTICLE_ATTRIBUTION,
 				null,
 				clip(thesis, card.thesisWords),
 				clip(conclusion, card.conclusionWords),
@@ -158,7 +184,7 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 			}
 			continue;
 		}
-		source.run(document.sourceId, "transcript", document.title, document.url, document.channel, null, null, null);
+		source.run(document.sourceId, "transcript", document.title, document.url, CHANNELS[document.channel].attribution, document.channel, null, null, null);
 		const words: string[] = [];
 		const seconds: number[] = [];
 		for (const line of document.body.split("\n")) {
@@ -204,7 +230,8 @@ function referenceQuery(reference: CommentaryReference | null): string | null {
 
 interface ChunkRow {
 	source_id: string;
-	kind: "article" | "transcript";
+	kind: KnowledgeDocument["kind"];
+	attribution: string;
 	title: string;
 	url: string;
 	channel: Channel | null;
@@ -214,13 +241,23 @@ interface ChunkRow {
 }
 
 function sourceRef(row: ChunkRow): SourceRef {
+	if (row.kind === "writing") {
+		return {
+			kind: "writing",
+			sourceId: row.source_id as WritingSourceId,
+			title: row.title,
+			url: row.url,
+			attribution: row.attribution,
+			section: row.section!,
+		};
+	}
 	if (row.kind === "article") {
 		return {
 			kind: "article",
 			sourceId: row.source_id as ArticleSourceId,
 			title: row.title,
 			url: row.url,
-			attribution: ARTICLE_ATTRIBUTION,
+			attribution: row.attribution,
 			section: row.section,
 		};
 	}
@@ -231,7 +268,7 @@ function sourceRef(row: ChunkRow): SourceRef {
 		sourceId: row.source_id as TranscriptSourceId,
 		title: row.title,
 		url: `${row.url}&t=${startSeconds}s`,
-		attribution: CHANNELS[channel].attribution,
+		attribution: row.attribution,
 		channel,
 		startSeconds,
 	};
@@ -240,12 +277,12 @@ function sourceRef(row: ChunkRow): SourceRef {
 function openIndex(file: string, digest: CorpusDigest, revision: string): KnowledgeIndex {
 	const db = new Database(file, { readonly: true });
 	const { title, heading, tags, text } = RETRIEVAL.columnWeights;
-	const search = db.query<{ id: number; source_id: string; kind: string; score: number }, [string]>(
+	const search = db.query<{ id: number; source_id: string; kind: KnowledgeDocument["kind"]; score: number }, [string]>(
 		`SELECT c.id, c.source_id, c.kind, bm25(fts, ${title}, ${heading}, ${tags}, ${text}) AS score
 		 FROM fts JOIN chunks c ON c.id = fts.rowid WHERE fts MATCH ? ORDER BY score LIMIT ${RETRIEVAL.perQueryLimit}`,
 	);
 	const chunk = db.query<ChunkRow, [number]>(
-		`SELECT c.source_id, c.kind, s.title, s.url, s.channel, c.text, c.section, c.start_seconds
+		`SELECT c.source_id, c.kind, s.title, s.url, s.attribution, s.channel, c.text, c.section, c.start_seconds
 		 FROM chunks c JOIN sources s ON s.source_id = c.source_id WHERE c.id = ?`,
 	);
 	const card = db.query<{ source_id: ArticleSourceId; title: string; url: string; thesis: string; conclusion: string; pending: string }, [string]>(
@@ -253,12 +290,12 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 	);
 
 	function passages(queries: readonly string[]): Passage[] {
-		const best = new Map<number, { id: number; sourceId: string; kind: string; score: number }>();
+		const best = new Map<number, { id: number; sourceId: string; kind: KnowledgeDocument["kind"]; score: number }>();
 		for (const query of queries) {
 			const match = ftsQuery(query);
 			if (!match) continue;
 			for (const row of search.all(match)) {
-				const score = row.kind === "article" ? row.score * RETRIEVAL.articleBoost : row.score;
+				const score = row.score * RETRIEVAL.boost[row.kind];
 				const previous = best.get(row.id);
 				best.set(row.id, {
 					id: row.id,
@@ -302,17 +339,18 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 	}
 
 	const sectionChunks = db.query<ChunkRow, [string, string]>(
-		`SELECT c.source_id, c.kind, s.title, s.url, s.channel, c.text, c.section, c.start_seconds
+		`SELECT c.source_id, c.kind, s.title, s.url, s.attribution, s.channel, c.text, c.section, c.start_seconds
 		 FROM chunks c JOIN sources s ON s.source_id = c.source_id
 		 WHERE c.source_id = ? AND c.section = ? ORDER BY c.id`,
 	);
 	const moment = db.query<ChunkRow & { midpoint_seconds: number | null }, [string, number]>(
-		`SELECT c.source_id, c.kind, s.title, s.url, s.channel, c.text, c.section, c.start_seconds, c.midpoint_seconds
+		`SELECT c.source_id, c.kind, s.title, s.url, s.attribution, s.channel, c.text, c.section, c.start_seconds, c.midpoint_seconds
 		 FROM chunks c JOIN sources s ON s.source_id = c.source_id
 		 WHERE c.source_id = ? AND c.start_seconds <= ? ORDER BY c.start_seconds DESC LIMIT 1`,
 	);
 
 	function source(sourceId: string, section?: string, startSeconds?: number): Passage | null {
+		if (sourceId.startsWith("writing:") && section === undefined) section = "§ 1";
 		if (section !== undefined) {
 			if (startSeconds !== undefined) return null;
 			const [first, ...rest] = sectionChunks.all(sourceId, section);

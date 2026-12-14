@@ -12,7 +12,7 @@ import { resolveAccount } from "../src/services/accounts.js";
 import { providerConnections } from "../src/db/schema.js";
 import { eq, sql } from "drizzle-orm";
 import { join } from "node:path";
-import { importKnowledge, readShaulCheckout } from "../src/services/knowledge/corpus.js";
+import { importKnowledge, importWritings, readShaulCheckout, readWritings } from "../src/services/knowledge/corpus.js";
 
 beforeEach(truncateAll);
 
@@ -253,6 +253,26 @@ describe("conversations", () => {
 			"No, being under grace does not cancel the Torah for the believer [1]. Grace frees the believer from the rule of sin [1][2]. It leads to obeying the Torah from the heart [2] and frees the will [2].",
 		);
 		expect(answer.citations).toHaveLength(2);
+	});
+
+	test("chat grounds a writing answer and returns an article citation for existing readers", async () => {
+		const writings = await readWritings(join(import.meta.dir, "fixtures", "writings"));
+		await importWritings(testDb().db, writings, { apply: true });
+		const scripted = generatorFor("The workers gathered fruit in baskets [1].", JSON.stringify({ queries: ["pomegranates"] }));
+		const { app } = makeTestContext(scripted);
+		const { headers } = await identified();
+		const { json } = await ask(app, headers, { content: "Who gathered pomegranates?", request_id: "writing_001", locale: "en" });
+		expect(JSON.stringify(scripted.answerCalls())).toContain("The workers gathered ripe pomegranates in baskets.");
+		expect((json as AnswerBody).citations).toEqual([
+			expect.objectContaining({
+				kind: "article",
+				source_id: expect.stringMatching(/^writing:.+/),
+				source_url: "https://example.org/collection",
+				title: "The harvest",
+				attribution: "Fixture author",
+				excerpt: "The workers gathered ripe pomegranates in baskets.",
+			}),
+		]);
 	});
 
 	test("a transcript citation links to the moment in the video", async () => {
