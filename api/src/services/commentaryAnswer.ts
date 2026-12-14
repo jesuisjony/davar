@@ -19,6 +19,7 @@ import {
 	type AnswerLocale,
 	type QuestionKind,
 } from "./commentaryText.js";
+import { inventedReferences, versesForQuestion } from "./verseSearch.js";
 
 export interface ChatTurn {
 	role: "user" | "assistant";
@@ -42,7 +43,7 @@ export interface AnswerRequest {
 }
 
 export interface Citation {
-	kind: "article" | "transcript";
+	kind: "article" | "transcript" | "scripture";
 	source_id: string;
 	source_url: string;
 	title: string;
@@ -54,7 +55,7 @@ export interface Citation {
 	excerpt: string;
 }
 
-const HARD_DEFECTS: ReadonlySet<AnswerDefect> = new Set(["no_citations", "bad_marker"]);
+const HARD_DEFECTS: ReadonlySet<AnswerDefect> = new Set(["no_citations", "bad_marker", "invented_reference"]);
 
 export interface AnswerCheck {
 	text: string;
@@ -113,6 +114,7 @@ export function checkAnswer(
 	evidenceCount: number,
 	locale: AnswerLocale,
 	limit = ANSWER_LIMIT_WORDS,
+	evidence = "",
 ): AnswerCheck {
 	const text = dropEditorial(normalizeMarkers(raw));
 	const markers = [...text.matchAll(/\[(\d+)\]/g)].map((match) => Number(match[1]));
@@ -130,6 +132,7 @@ export function checkAnswer(
 	if (language !== "unknown" && language !== locale) defects.push("wrong_language");
 	if (words > limit) defects.push("too_long");
 	if (termVariants(text).length > 0) defects.push("term_spelling");
+	if (evidence && inventedReferences(text, evidence).length > 0) defects.push("invented_reference");
 	return {
 		text,
 		defects,
@@ -143,6 +146,7 @@ export function checkAnswer(
 
 function anchor(item: EvidenceItem): string {
 	if (item.source.kind === "transcript") return `moment:${item.source.startSeconds}`;
+	if (item.source.kind === "scripture") return `verse:${item.source.chapter}:${item.source.verse}`;
 	return item.role === "card" ? "card" : `section:${item.source.section ?? ""}`;
 }
 
@@ -168,6 +172,17 @@ function citationFor(item: EvidenceItem, revision: string): Citation {
 			attribution: source.attribution,
 			channel: CHANNELS[source.channel].name,
 			start_seconds: source.startSeconds,
+			excerpt,
+		};
+	}
+	if (source.kind === "scripture") {
+		return {
+			kind: "scripture",
+			source_id: source.sourceId,
+			source_url: source.url,
+			title: source.title,
+			revision,
+			attribution: source.attribution,
 			excerpt,
 		};
 	}
@@ -215,7 +230,7 @@ function evidenceBlock(items: readonly EvidenceItem[]): string {
 	return items
 		.map((item) => {
 			const { source } = item;
-			const tag = item.role === "card" ? "[CARD]" : source.kind === "article" ? "[A]" : "[T]";
+			const tag = item.role === "card" ? "[CARD]" : source.kind === "article" ? "[A]" : source.kind === "scripture" ? "[V]" : "[T]";
 			const heading = source.kind === "article" && source.section ? ` :: ${source.section}` : "";
 			return `[${item.n}] ${tag} ${source.title}${heading}\n${item.text}`;
 		})
@@ -232,28 +247,50 @@ function rewriteTurn(request: AnswerRequest): string {
 	return previous ? `Previous question: ${previous.content}\nQuestion: ${request.question}` : request.question;
 }
 
+function prepare(items: readonly EvidenceItem[]): EvidenceItem[] {
+	return items
+		.map((item) => ({ ...item, text: answerEvidenceText(item.text) }))
+		.filter((item) => item.text.length > 0);
+}
+
+function combineEvidence(kind: QuestionKind, notes: readonly EvidenceItem[], verses: readonly EvidenceItem[]): EvidenceItem[] {
+	const verseItems = verses.slice(0, 6);
+	const noteItems = notes.slice(0, kind === "narrative" ? 3 : 9);
+	const ordered = kind === "narrative" ? [...verseItems, ...noteItems] : [...noteItems, ...verseItems];
+	return ordered.slice(0, 9).map((item, index) => ({ ...item, n: index + 1 }));
+}
+
+function evidenceBlob(items: readonly EvidenceItem[]): string {
+	return items.map((item) => `${item.source.title}\n${item.text}`).join("\n");
+}
+
 export async function answer(
 	request: AnswerRequest,
 	io: { index: KnowledgeIndex | null; complete: Complete },
 ): Promise<AnswerOutcome> {
-	if (!io.index) return { kind: "no_evidence" };
-	const queries = parseRewrite(
-		await io.complete({
-			purpose: "rewrite",
-			system: REWRITE_SYSTEM,
-			messages: [{ role: "user", content: rewriteTurn(request) }],
-			json: true,
-		}),
-	);
-	const found = io.index.evidence({ question: request.question, queries, reference: request.reference });
-	const items = found
-		.map((item) => ({ ...item, text: answerEvidenceText(item.text) }))
-		.filter((item) => item.text.length > 0)
-		.map((item, index) => ({ ...item, n: index + 1 }));
-	if (items.length === 0) return { kind: "no_evidence" };
 	const questionKind = classifyQuestion(request.question);
+	const notes = io.index
+		? prepare(
+			io.index.evidence({
+				question: request.question,
+				queries: parseRewrite(
+					await io.complete({
+						purpose: "rewrite",
+						system: REWRITE_SYSTEM,
+						messages: [{ role: "user", content: rewriteTurn(request) }],
+						json: true,
+					}),
+				),
+				reference: request.reference,
+			}),
+		)
+		: [];
+	const verses = prepare(versesForQuestion(request.question, request.locale, questionKind, notes.length === 0));
+	const items = combineEvidence(questionKind, notes, verses);
+	if (items.length === 0) return { kind: "no_evidence" };
 	const limit = wordLimit(questionKind);
 	const system = answerSystem(questionKind, request.locale);
+	const grounded = questionKind === "narrative" ? evidenceBlob(items) : "";
 	const messages: ChatTurn[] = [
 		...request.history.slice(-4).map((turn) => ({ role: turn.role, content: stripMarkers(turn.content) })),
 		{
@@ -262,7 +299,7 @@ export async function answer(
 		},
 	];
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });
-	const attempts = [checkAnswer(first, items.length, request.locale, limit)];
+	const attempts = [checkAnswer(first, items.length, request.locale, limit, grounded)];
 	let prompt = { system, messages };
 	if (attempts[0]!.defects.length > 0) {
 		const retry: ChatTurn[] = [
@@ -277,6 +314,7 @@ export async function answer(
 				items.length,
 				request.locale,
 				limit,
+				grounded,
 			),
 		);
 	}
@@ -291,7 +329,7 @@ export async function answer(
 		prompt: prompts[chosenIndex === -1 ? attempts.length - 1 : chosenIndex]!,
 	};
 	if (!chosen) return { kind: "rejected", trace };
-	return { kind: "answered", ...citeAnswer(chosen.text, items, io.index.revision), trace };
+	return { kind: "answered", ...citeAnswer(chosen.text, items, io.index?.revision ?? "tth"), trace };
 }
 
 export async function simulatedAnswer(
@@ -299,13 +337,16 @@ export async function simulatedAnswer(
 	index: KnowledgeIndex | null,
 	fixture: string,
 ): Promise<AnswerOutcome> {
-	const items = index?.evidence({ question: request.question, queries: [], reference: request.reference }) ?? [];
+	const questionKind = classifyQuestion(request.question);
+	const notes = index?.evidence({ question: request.question, queries: [], reference: request.reference }) ?? [];
+	const verses = versesForQuestion(request.question, request.locale, questionKind, notes.length === 0);
+	const items = combineEvidence(questionKind, notes, verses);
 	const text = [fixture, ...items.map((item) => `[${item.n}]`)].join(" ");
 	return {
 		kind: "answered",
 		...citeAnswer(text, items, index?.revision ?? ""),
 		trace: {
-			questionKind: classifyQuestion(request.question),
+			questionKind,
 			evidence: await evidenceTrace(items),
 			attempts: [],
 			chosen: null,

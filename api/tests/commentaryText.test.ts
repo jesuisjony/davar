@@ -42,6 +42,15 @@ test("a question about what a verse means is not answered as an objection", () =
 	expect(classifyQuestion("Pablo dice que la ley ya no aplica")).toBe("objection");
 	expect(classifyQuestion("Romanos dice que la Torá fue abolida")).toBe("objection");
 	expect(classifyQuestion("¿Por qué la ley ya no aplica?")).toBe("general");
+	expect(classifyQuestion("El que dijo que mató a Shaul rey de Israel, ¿de dónde era?")).toBe("narrative");
+	expect(classifyQuestion("The man who said he killed Saul king of Israel, where was he from?")).toBe("narrative");
+	expect(classifyQuestion("¿Quién mató a Goliat?")).toBe("narrative");
+	expect(classifyQuestion("Who killed Goliath?")).toBe("narrative");
+	expect(classifyQuestion("¿Quién sumergió a Yeshúa?")).toBe("narrative");
+	expect(classifyQuestion("Who immersed Yeshua?")).toBe("narrative");
+	expect(classifyQuestion("¿A qué ciudad envió YHWH a Ionah?")).toBe("narrative");
+	expect(classifyQuestion("What city was Jonah sent to?")).toBe("narrative");
+	expect(classifyQuestion("¿Quién es Yehoshua?")).toBe("definition");
 });
 
 test("the question's own language wins over the app language", () => {
@@ -87,15 +96,15 @@ test("rewrites search the whole expression and its components and retain seven q
 });
 
 test("missing evidence overrides the usual answer outline", () => {
-	for (const kind of ["definition", "objection", "general"] as const) {
+	for (const kind of ["definition", "objection", "general", "narrative"] as const) {
 		const system = answerSystem(kind, "es");
 		expect(system).toContain("only one sentence stating what is missing, with no bullet list");
 		expect(system).toContain("Never emit empty bullets");
 	}
 });
 
-test("v4 definition answers include a cited breakdown, usage and the teacher's reading", () => {
-	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v4");
+test("definition answers include a cited breakdown, usage and the teacher's reading", () => {
+	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v5");
 	const definition = answerSystem("definition", "es");
 	expect(definition).toContain("Word breakdown");
 	expect(definition).toContain("Tanaj or Besorah");

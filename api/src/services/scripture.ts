@@ -2,7 +2,7 @@ import { z } from "zod";
 import { DomainError } from "../lib/errors.js";
 import books from "./books.json";
 
-const attribution = {
+export const SCRIPTURE_ATTRIBUTION = {
 	TS2009: "Scripture taken from The Scriptures, Copyright by Institute for Scripture Research. Used by permission.",
 	TTH: "Texto tomado de la Traducción Textual del Hebreo, Copyright por Natanael Doldan. Usado con permiso.",
 };
@@ -74,7 +74,7 @@ export async function scripture(
 	const limit = translation === "TS2009" ? 100 : verses.length;
 	return {
 		...request,
-		attribution: attribution[translation],
+		attribution: SCRIPTURE_ATTRIBUTION[translation],
 		verses: verses.slice(0, limit),
 		truncated: verses.length > limit,
 	};

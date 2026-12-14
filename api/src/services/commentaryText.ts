@@ -1,11 +1,11 @@
 import { sha256Hex } from "../lib/crypto.js";
 
-export const COMMENTARY_PROMPT_VERSION = "grounded-knowledge-v4";
+export const COMMENTARY_PROMPT_VERSION = "grounded-knowledge-v5";
 
 export const ANSWER_LOCALES = ["en", "es", "he"] as const;
 export type AnswerLocale = (typeof ANSWER_LOCALES)[number];
-export type QuestionKind = "definition" | "objection" | "general";
-export type AnswerDefect = "no_citations" | "bad_marker" | "wrong_language" | "too_long" | "term_spelling";
+export type QuestionKind = "definition" | "objection" | "general" | "narrative";
+export type AnswerDefect = "no_citations" | "bad_marker" | "wrong_language" | "too_long" | "term_spelling" | "invented_reference";
 
 export const ANSWER_LIMIT_WORDS = 175;
 export const DEFINITION_WORD_LIMIT = 220;
@@ -50,11 +50,11 @@ In Spanish and English, use these spellings. Do not substitute an English or Gre
 Never double a consonant in a transliterated Hebrew term: ${[TERMS.aba, TERMS.shabat, TERMS.kipur, TERMS.sukot].map((term) => term.use).join(", ")}.
 In Hebrew answers, write these terms in Hebrew script, not in Latin letters.`;
 
-const ANSWER_SYSTEM = `You answer questions about Adonai, ${TERMS.yehoshua.use}, the ${TERMS.torah.use}, the ${TERMS.tanaj.use} and the ${TERMS.besorah.use} using ONLY the numbered evidence passages: the teacher's article cards [CARD], articles [A] and lesson transcripts [T].
+const ANSWER_SYSTEM = `You answer questions about Adonai, ${TERMS.yehoshua.use}, the ${TERMS.torah.use}, the ${TERMS.tanaj.use} and the ${TERMS.besorah.use} using ONLY the numbered evidence passages: the teacher's article cards [CARD], articles [A], lesson transcripts [T], and Bible verses [V].
 Rules:
 - Start with the direct answer in the first sentence. No preamble.
 - Short paragraphs or up to 4 bullets. Never emit empty bullets or bullets containing only citations.
-- Every claim must come from the evidence; cite passages inline like [2]. Prefer articles [A] over transcripts [T] when both say the same thing. When several passages add a distinct gloss or verse, cite those passages instead of repeating one source.
+- Every claim must come from the evidence; cite passages inline like [2]. Prefer articles [A] over transcripts [T] when both say the same thing. When a verse [V] states a fact, cite that verse and name its book, chapter, and verse. Do not name a verse that is not in the evidence. When several passages add a distinct gloss or verse, cite those passages instead of repeating one source.
 - For a concept, title or loaded term, state the meaning the evidence gives. When a numbered passage gives the Hebrew, Aramaic or Greek form, or a lexical-sheet row, include that breakdown and cite the passage. Do not add a gloss the evidence does not state. Use transcripts [T] for a meaning that no article states.
 - Write the whole answer in the question's language. A misspelling does not change the language.
 - When the question is a common Christian objection (a verse used to say the ${TERMS.torah.use} is abolished), state what the verse says in context according to the evidence, then the teaching's conclusion.
@@ -69,12 +69,12 @@ const CITATION_DISCIPLINE = `Citation discipline (most important rule):
 - Omit study to-dos. Do not write that the class, the editor, or the notes still need to verify a term, a Greek form, or an Aramaic form. A pending checklist is not the teaching.`;
 
 export const COMMENTARY_INSTRUCTIONS = [
-	"For Bible commentary, call search_knowledge first. Use the reader's language. If coverage is none, return the supplied response without answering from memory.",
+	"For Bible commentary, call search_knowledge for the teacher's notes. For who-did-what or where-from questions in the biblical text, call search_verses and cite only verses it returns. Use the reader's language. If coverage is none, return the supplied response without answering from memory.",
 	ANSWER_SYSTEM,
 	TERM_RULES,
 	CITATION_DISCIPLINE,
 	"Always display the attribution with Scripture. Link transcript excerpts to their timestamps.",
-	"Definition questions, including misspelled ones: the first sentence states the meaning. Then give a cited word breakdown when the evidence has the Hebrew, Aramaic or Greek form or a lexical sheet, cited Tanaj and Besorah verses when the evidence names them, and the teacher's reading. Definition answers may use 220 words. Other answers stay within 150 words.",
+	"Narrative questions (who did what, or where someone was from): the first sentence states the fact from the verse passages and names the book, chapter, and verse. Do not name a verse the evidence does not contain. Definition questions, including misspelled ones: the first sentence states the meaning. Then give a cited word breakdown when the evidence has the Hebrew, Aramaic or Greek form or a lexical sheet, cited Tanaj and Besorah verses when the evidence names them, and the teacher's reading. Definition answers may use 220 words. Other answers stay within 150 words.",
 ].join("\n\n");
 
 const ANSWER_SKILLS: Record<QuestionKind, string> = {
@@ -91,6 +91,10 @@ Do not add a sentence about a pending checklist or about terms the class still n
 	general: `Skill: GENERAL question.
 1. First sentence: the direct answer from the CARD passages when they cover it.
 2. Then up to 3 short bullets of support, including any meanings the evidence teaches for key words.`,
+	narrative: `Skill: NARRATIVE question (who did what, or where someone was from, in the biblical text).
+1. First sentence: the fact, from the verse passages [V], naming the book, chapter, and verse in the passage title.
+2. Cite each verse you use with its [n]. Do not name a book, chapter, or verse that is not in the evidence.
+3. If the verses do not state the fact, say that in one sentence and do not guess.`,
 };
 
 function lengthRule(kind: QuestionKind): string {
@@ -121,6 +125,7 @@ export function correctionTurn(
 		wrong_language: `Write the whole answer in ${LANGUAGE_NAMES[locale]}. A typo in the question does not change the language.`,
 		too_long: `Keep the answer to at most ${limit} words.`,
 		term_spelling: "Use the preferred spellings from the system rules. Write Abá, not Abba or Aba. Write Tanaj, Elohim and Besorah in those spellings.",
+		invented_reference: "Name only book, chapter, and verse references that appear in the evidence. Delete any other reference.",
 	};
 	return `Your answer broke these rules. Rewrite it and return only the corrected answer.\n${defects.map((defect) => `- ${fixes[defect]}`).join("\n")}`;
 }
@@ -164,10 +169,22 @@ function opensQuestion(words: readonly string[]): boolean {
 	return words[0] === "por" && nearWord(words[1] ?? "", OPENERS);
 }
 
+function isNarrative(question: string): boolean {
+	const plain = normalizeText(question);
+	if (/\b(de donde|donde era|where was|where were|where did|from where|a que ciudad|a que lugar|what city|which city)\b/.test(plain)) {
+		return true;
+	}
+	const who = /\b(quien|who)\b/.test(plain);
+	const act = /\b(?:mato|mate|matar\w*|killed|kill\w*|slew|slain|hirio\w*|golpeo\w*|sumerj\w*|sumerg\w*|bautiz\w*|immers\w*|baptiz\w*)\b/.test(plain);
+	return who && act;
+}
+
 export function classifyQuestion(question: string): QuestionKind {
 	if (/[\u0590-\u05ff]/.test(question) && /פירוש|משמעות|מהו|מהי/.test(question)) return "definition";
 	const words = normalizeText(question).split(" ").filter(Boolean);
-	if (opensQuestion(words)) return words.some((word) => nearWord(word, DEFINITION_WORDS)) ? "definition" : "general";
+	if (opensQuestion(words) && words.some((word) => nearWord(word, DEFINITION_WORDS))) return "definition";
+	if (isNarrative(question)) return "narrative";
+	if (opensQuestion(words)) return "general";
 	return OBJECTION.test(question.toLowerCase()) ? "objection" : "general";
 }
 

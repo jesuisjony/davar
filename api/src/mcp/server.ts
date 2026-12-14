@@ -7,12 +7,14 @@ import { knowledgeIndex } from "../services/knowledge/index.js";
 import { registerCalendar } from "./calendar.js";
 import { registerKnowledge } from "./knowledge.js";
 import { registerScripture } from "./scripture.js";
+import { registerVerseSearch } from "./verses.js";
 
 export async function handleMcp(request: Request, deps: AppDeps, parsedBody: unknown) {
 	const server = new McpServer({ name: "davar", version: "1.0.0" }, { instructions: COMMENTARY_INSTRUCTIONS });
 	registerKnowledge(server, () => knowledgeIndex(deps.db, deps.config.knowledgeIndexDir));
 	registerCalendar(server, deps);
 	registerScripture(server, deps.loadBook);
+	registerVerseSearch(server);
 	server.registerPrompt("davar_commentary", {
 		title: "Davar commentary",
 		argsSchema: { question: z.string().min(1), locale: z.enum(ANSWER_LOCALES), reference: z.string().optional() },

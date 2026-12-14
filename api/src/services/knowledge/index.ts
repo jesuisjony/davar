@@ -50,6 +50,16 @@ export type SourceRef =
 			attribution: string;
 			channel: Channel;
 			startSeconds: number;
+	  }
+	| {
+			kind: "scripture";
+			sourceId: string;
+			title: string;
+			url: string;
+			attribution: string;
+			bookId: string;
+			chapter: number;
+			verse: number;
 	  };
 
 export interface Passage {
