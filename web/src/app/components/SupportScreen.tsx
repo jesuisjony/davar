@@ -4,7 +4,7 @@ import {
 	SUPPORT_EMAIL,
 } from "@davar/shared/settingsResources";
 import { Send } from "lucide-react";
-import { useState } from "react";
+import { useCopyText } from "../hooks/useCopyText";
 import { type AppLanguage, useTranslation } from "../hooks/useTranslation";
 import { ResourcePage } from "./ResourcePage";
 
@@ -22,37 +22,7 @@ export function SupportScreen({
 	onBack: () => void;
 }) {
 	const { t } = useTranslation(language);
-	const [copied, setCopied] = useState(false);
-	const markCopied = () => {
-		setCopied(true);
-		window.setTimeout(() => setCopied(false), 2000);
-	};
-	const copyWithCommand = () => {
-		try {
-			const field = document.createElement("textarea");
-			field.value = SUPPORT_EMAIL;
-			field.setAttribute("readonly", "");
-			field.style.position = "fixed";
-			field.style.left = "-9999px";
-			document.body.appendChild(field);
-			field.select();
-			const copiedAddress = document.execCommand("copy");
-			field.remove();
-			return copiedAddress;
-		} catch {
-			return false;
-		}
-	};
-	const copyAddress = () => {
-		const write = navigator.clipboard?.writeText(SUPPORT_EMAIL);
-		if (!write) {
-			if (copyWithCommand()) markCopied();
-			return;
-		}
-		void write.then(markCopied, () => {
-			if (copyWithCommand()) markCopied();
-		});
-	};
+	const { copied, copy } = useCopyText(SUPPORT_EMAIL);
 	return (
 		<ResourcePage
 			flat
@@ -75,11 +45,7 @@ export function SupportScreen({
 					<a className={primaryActionClass} href={`mailto:${SUPPORT_EMAIL}`}>
 						{t("support.emailAction")}
 					</a>
-					<button
-						type="button"
-						className={quietActionClass}
-						onClick={copyAddress}
-					>
+					<button type="button" className={quietActionClass} onClick={copy}>
 						{copied ? t("support.copied") : t("support.copyAddress")}
 					</button>
 				</div>

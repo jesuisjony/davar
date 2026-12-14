@@ -1,21 +1,37 @@
 import { afterEach, expect, type Mock, spyOn, test } from "bun:test";
 import type { Article } from "@davar/shared/productContracts";
 import { translate } from "../hooks/useTranslation";
-import { productApi } from "../services/productApi";
+import { productApi, mcpServerUrl } from "../services/productApi";
 import { installTestDom } from "../testDom";
 import { CommentarySourcesScreen } from "./CommentarySourcesScreen";
+import { ConnectScreen } from "./ConnectScreen";
 import { DonationPage } from "./DonationPage";
 import { SupportScreen } from "./SupportScreen";
 
 installTestDom("http://localhost:5300/donate");
 const { cleanup, render } = await import("@testing-library/react");
 
+const originalClipboard = Object.getOwnPropertyDescriptor(
+	navigator,
+	"clipboard",
+);
+const originalExecCommand = document.execCommand;
+const originalPublicApiUrl = process.env.PUBLIC_API_URL;
 let request: Mock<typeof productApi.request> | null = null;
 
 afterEach(() => {
 	cleanup();
 	request?.mockRestore();
 	request = null;
+	if (originalClipboard) {
+		Object.defineProperty(navigator, "clipboard", originalClipboard);
+	}
+	document.execCommand = originalExecCommand;
+	if (originalPublicApiUrl === undefined) {
+		delete process.env.PUBLIC_API_URL;
+	} else {
+		process.env.PUBLIC_API_URL = originalPublicApiUrl;
+	}
 });
 
 const article: Article = {
@@ -65,6 +81,22 @@ test("resource copy is translated in Spanish and Hebrew", () => {
 			"commentarySources.read",
 		]) {
 			expect(translate(language, key)).not.toBe(key);
+		}
+		for (const key of [
+			"connect.title",
+			"connect.intro",
+			"connect.copy",
+			"connect.copied",
+			"connect.manual",
+			"connect.claude",
+			"connect.grok",
+			"connect.save",
+			"connect.try",
+			"connect.question",
+			"connect.notice",
+		]) {
+			expect(translate(language, key)).not.toBe(key);
+			expect(translate(language, key)).not.toBe(translate("en", key));
 		}
 	}
 });
@@ -131,5 +163,74 @@ test("commentary offers retry when the catalog fails", async () => {
 		ui.getByText(
 			"The article catalog is unavailable. You can still visit the source above.",
 		),
+	).toBeTruthy();
+});
+
+test("mcpServerUrl uses PUBLIC_API_URL and strips trailing slashes", () => {
+	delete process.env.PUBLIC_API_URL;
+	expect(mcpServerUrl()).toBe("http://127.0.0.1:3000/mcp");
+	process.env.PUBLIC_API_URL = "https://api.davar.bible";
+	expect(mcpServerUrl()).toBe("https://api.davar.bible/mcp");
+	process.env.PUBLIC_API_URL = "https://api.davar.bible///";
+	expect(mcpServerUrl()).toBe("https://api.davar.bible/mcp");
+});
+
+test("connect renders setup instructions and copies the MCP URL", async () => {
+	delete process.env.PUBLIC_API_URL;
+	let copiedUrl = "";
+	Object.defineProperty(navigator, "clipboard", {
+		configurable: true,
+		value: {
+			writeText: async (text: string) => {
+				copiedUrl = text;
+			},
+		},
+	});
+	document.execCommand = () => false;
+
+	let backed = 0;
+	const ui = render(
+		<ConnectScreen
+			language="en"
+			onBack={() => {
+				backed += 1;
+			}}
+		/>,
+	);
+	expect(ui.getByRole("heading", { name: "Connect Davar" })).toBeTruthy();
+	expect(ui.getByRole("heading", { name: "Try asking" })).toBeTruthy();
+	const urlNode = ui.getByText("http://127.0.0.1:3000/mcp");
+	expect(urlNode.textContent?.endsWith("/mcp")).toBe(true);
+	expect(urlNode.getAttribute("dir")).toBe("ltr");
+	for (const text of [
+		"Look up Scripture, study notes and biblical dates in your chat. No Davar account is needed.",
+		"Select and copy the URL above.",
+		"Claude",
+		"Open Settings → Connectors → Add custom connector.",
+		"Grok",
+		"Open Connectors → New Connector → Custom.",
+		"Name the connector Davar, paste the server URL and save. Enable Davar in your chat.",
+		"What do Davar’s sources say about Shabat? Show me the citations.",
+		"Your chat sends search terms to Davar. Davar provides sources. Check the answer against them.",
+	]) {
+		expect(ui.getByText(text)).toBeTruthy();
+	}
+
+	ui.getByRole("button", { name: "Copy URL" }).click();
+	expect(await ui.findByRole("button", { name: "Copied" })).toBeTruthy();
+	expect(copiedUrl).toBe("http://127.0.0.1:3000/mcp");
+	ui.getByRole("button", { name: "Settings" }).click();
+	expect(backed).toBe(1);
+});
+
+test("connect keeps the MCP URL left-to-right in Hebrew", () => {
+	delete process.env.PUBLIC_API_URL;
+	const ui = render(<ConnectScreen language="he" onBack={() => {}} />);
+	expect(ui.container.querySelector("main")?.getAttribute("dir")).toBe("rtl");
+	expect(ui.getByText("http://127.0.0.1:3000/mcp").getAttribute("dir")).toBe(
+		"ltr",
+	);
+	expect(
+		ui.getByRole("heading", { name: translate("he", "connect.title") }),
 	).toBeTruthy();
 });

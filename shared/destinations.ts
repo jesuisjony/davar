@@ -10,6 +10,7 @@ export const DESTINATIONS = [
   { id: "account", path: "/account" },
   { id: "sources", path: "/sources" },
   { id: "commentarySources", path: "/commentary-sources" },
+  { id: "connect", path: "/connect" },
   { id: "support", path: "/support" },
   { id: "donate", path: "/donate" },
   { id: "features", path: "/features" },

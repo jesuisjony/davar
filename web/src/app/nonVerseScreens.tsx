@@ -1,3 +1,4 @@
+import { ConnectScreen } from "./components/ConnectScreen";
 import { AccountScreen } from "./components/AccountScreen";
 import { SourcesScreen } from "./components/SourcesScreen";
 import { CommentarySourcesScreen } from "./components/CommentarySourcesScreen";
@@ -152,6 +153,13 @@ export function renderNonVerseScreen({
 		case "sources":
 			return (
 				<SourcesScreen
+					language={language}
+					onBack={() => onOpenScreen("settings")}
+				/>
+			);
+		case "connect":
+			return (
+				<ConnectScreen
 					language={language}
 					onBack={() => onOpenScreen("settings")}
 				/>
