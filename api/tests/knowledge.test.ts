@@ -4,10 +4,19 @@ import { cpSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { testDb, truncateAll } from "./helper.js";
-import { activeCorpus, importKnowledge, readShaulCheckout } from "../src/services/knowledge/corpus.js";
+import { knowledgeCorpora } from "../src/db/schema.js";
+import {
+	activeCorpus,
+	corpusDocuments,
+	importKnowledge,
+	importWritings,
+	readShaulCheckout,
+	readWritings,
+} from "../src/services/knowledge/corpus.js";
 import { indexFromDocuments, knowledgeIndex } from "../src/services/knowledge/index.js";
 
 const FIXTURE = join(import.meta.dir, "fixtures", "shaul");
+const WRITINGS = join(import.meta.dir, "fixtures", "writings");
 
 function scratch(): string {
 	return mkdtempSync(join(tmpdir(), "davar-knowledge-"));
@@ -123,6 +132,59 @@ describe("knowledge corpus import", () => {
 		const index = await knowledgeIndex(db, scratch());
 		expect(index?.digest).toBe(snapshot.digest);
 		expect(index?.passages(["Bar Enash"])[0]?.source.url).toBe("https://www.youtube.com/watch?v=fixtureVid01&t=125s");
+	});
+
+	test("writing imports split studies, reuse unchanged snapshots and keep source IDs after edits", async () => {
+		const { db } = testDb();
+		const root = scratch();
+		cpSync(WRITINGS, root, { recursive: true });
+		const load = async (apply: boolean) => importWritings(db, await readWritings(root), { apply });
+		expect(await load(false)).toMatchObject({ status: "dry_run", writings: 3, articles: 0, transcripts: 0 });
+		expect(await activeCorpus(db)).toBeNull();
+		expect(await load(true)).toMatchObject({ status: "activated", writings: 3 });
+		expect(await load(true)).toMatchObject({ status: "already_active" });
+		expect(await db.select().from(knowledgeCorpora)).toHaveLength(1);
+		const before = await corpusDocuments(db, (await activeCorpus(db))!);
+		expect(before.map(({ title }) => title).sort()).toEqual(["A standalone paper", "The harvest", "The journey"]);
+		expect(before.find(({ title }) => title === "The harvest")?.body.trim()).toBe("The workers gathered ripe pomegranates in baskets.");
+
+		const revised = `${"word ".repeat(360)}A lantern lit the doorway.`;
+		writeFileSync(join(root, "paper.txt"), revised);
+		expect(await load(true)).toMatchObject({ status: "activated", writings: 3 });
+		const after = await corpusDocuments(db, (await activeCorpus(db))!);
+		expect(after).toHaveLength(3);
+		for (const document of before) {
+			const updated = after.find(({ sourceId }) => sourceId === document.sourceId);
+			if (document.title === "A standalone paper") expect(updated?.body.trim()).toBe(revised);
+			else expect(updated).toEqual(document);
+		}
+		const index = await knowledgeIndex(db, scratch());
+		const passage = index?.passages(["lantern"])[0];
+		if (passage?.source.kind !== "writing") throw new Error("Expected a writing passage");
+		expect(passage.text).toContain("A lantern lit the doorway.");
+		expect(passage.text.split(" ").length).toBeLessThanOrEqual(350);
+		expect(index?.source(passage.source.sourceId, passage.source.section)).toEqual(passage);
+	});
+
+	test("alternating Shaul and writing imports preserves the other sources", async () => {
+		const { db } = testDb();
+		const snapshot = await readShaulCheckout(FIXTURE);
+		await importKnowledge(db, snapshot, { apply: true, revision: "a" });
+		const writings = await readWritings(WRITINGS);
+		expect(await importWritings(db, writings, { apply: true })).toMatchObject({ articles: 2, transcripts: 2, writings: 3 });
+		const newer = await readShaulCheckout(checkoutCopy((root) => editedArticle(root, "Another note.")));
+		expect(await importKnowledge(db, newer, { apply: true, revision: "b" })).toMatchObject({
+			status: "activated", articles: 3, transcripts: 2, writings: 3,
+		});
+		const index = await knowledgeIndex(db, scratch());
+		expect(index?.passages(["pomegranates"])[0]?.source.kind).toBe("writing");
+		expect(index?.passages(["Bar Enash"])[0]?.source.kind).toBe("transcript");
+		expect(index?.passages(["bajo la gracia"])[0]?.source.kind).toBe("article");
+		const replacement = writings.filter(({ title }) => title === "The journey");
+		expect(await importKnowledge(db, newer, { apply: true, revision: "b", writings: replacement })).toMatchObject({
+			status: "activated", articles: 3, transcripts: 2, writings: 1,
+		});
+		expect((await knowledgeIndex(db, scratch()))?.passages(["pomegranates"])).toEqual([]);
 	});
 
 	test("re-importing the previous checkout reactivates it, and older corpora are pruned", async () => {

@@ -359,6 +359,7 @@ export const knowledgeCorpora = pgTable(
 		state: text("state").$type<"staged" | "active" | "retired">().notNull(),
 		articles: integer("articles").notNull(),
 		transcripts: integer("transcripts").notNull(),
+		writings: integer("writings").notNull().default(0),
 		createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 		activatedAt: timestamp("activated_at", { withTimezone: true }),
 	},
@@ -375,11 +376,12 @@ export const knowledgeDocuments = pgTable(
 			.notNull()
 			.references(() => knowledgeCorpora.id, { onDelete: "cascade" }),
 		sourceId: text("source_id").notNull(),
-		kind: text("kind").$type<"article" | "transcript">().notNull(),
+		kind: text("kind").$type<"article" | "transcript" | "writing">().notNull(),
 		path: text("path").notNull(),
 		title: text("title").notNull(),
 		url: text("url").notNull(),
 		channel: text("channel"),
+		attribution: text("attribution"),
 		tags: jsonb("tags").$type<string[]>().notNull().default([]),
 		references: jsonb("references").$type<string[]>().notNull().default([]),
 		body: text("body").notNull(),
@@ -387,7 +389,8 @@ export const knowledgeDocuments = pgTable(
 	},
 	(table) => [
 		uniqueIndex("knowledge_documents_corpus_source_idx").on(table.corpusId, table.sourceId),
-		check("knowledge_documents_kind_check", sql`${table.kind} IN ('article', 'transcript')`),
+		check("knowledge_documents_kind_check", sql`${table.kind} IN ('article', 'transcript', 'writing')`),
 		check("knowledge_documents_channel_check", sql`(${table.kind} = 'transcript') = (${table.channel} IS NOT NULL)`),
+		check("knowledge_documents_attribution_check", sql`(${table.kind} = 'writing') = (${table.attribution} IS NOT NULL)`),
 	],
 );

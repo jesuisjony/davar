@@ -154,7 +154,8 @@ bun run jobs:recover    # release interrupted sponsored consultations
 bun run jobs:calendar   # reviewed-file sync; no-op without an explicit payload
 bun run jobs:notify     # Telegram outbox delivery
 bun run import:qahal / import:articles / import:observations  # IMPORT_FILE=... [APPLY=1]
-bun run import:knowledge  # SHAUL_DIR=<clean Shaul checkout> [APPLY=1]; re-importing the previous checkout rolls back
+bun run import:knowledge  # SHAUL_DIR=<clean Shaul checkout> [WRITINGS_DIR=<directory>] [APPLY=1]
+bun run import:writings  # WRITINGS_DIR=<directory> [APPLY=1]
 bun run build:articles  # SHAUL_DIR=<clean Shaul checkout> [OUTPUT=articles.json]; writes the import:articles payload
 bun run operator:issue-invitation   # print an 8-digit code, 30 days, 100 uses
 bun run operator:verify-leader      # USER_ID=... sets leader_verified for an eligible leader
@@ -167,6 +168,26 @@ bun scripts/control/index.ts job tick
 bun scripts/control/index.ts import inms
 bun scripts/control/index.ts import inms --fixture path/to/feed.xml
 ```
+
+Both knowledge imports preview changes by default. Set `APPLY=1` to activate the new snapshot.
+`import:writings` replaces all writings and keeps the active articles and transcripts.
+`import:knowledge` refreshes articles and transcripts and keeps the active writings unless you supply `WRITINGS_DIR`.
+
+Keep the directory outside the checkout. List only texts approved for public display and AI grounding in its `manifest.json`.
+
+```json
+{
+  "writings": {
+    "paper.txt": {
+      "title": "Sample study",
+      "url": "https://example.org/paper",
+      "attribution": "Sample author"
+    }
+  }
+}
+```
+
+Each listed file becomes one writing. In collections, each `=== ESTUDIO 1: Title ===` marker followed by `Archivo original:` starts a separate writing with its own title.
 
 ## Tests
 

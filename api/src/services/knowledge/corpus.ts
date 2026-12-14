@@ -1,17 +1,20 @@
 import { readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { Glob } from "bun";
-import { eq, inArray, not, sql } from "drizzle-orm";
+import { and, eq, inArray, not, sql } from "drizzle-orm";
 import type { DatabaseOrTx } from "../../db/client.js";
 import { knowledgeCorpora, knowledgeDocuments } from "../../db/schema.js";
 import type { CommentaryReference } from "../context.js";
 import referenceMappings from "./reference-mappings.json";
 
+export { readWritings } from "./writings.js";
+
 type Brand<T, B extends string> = T & { readonly __brand: B };
 
 export type ArticleSourceId = Brand<string, "ArticleSourceId">;
 export type TranscriptSourceId = Brand<string, "TranscriptSourceId">;
-export type SourceId = ArticleSourceId | TranscriptSourceId;
+export type WritingSourceId = Brand<string, "WritingSourceId">;
+export type SourceId = ArticleSourceId | TranscriptSourceId | WritingSourceId;
 export type CorpusDigest = Brand<string, "CorpusDigest">;
 
 export const CHANNELS = {
@@ -34,7 +37,19 @@ const YOUTUBE_WATCH = "https://www.youtube.com/watch?v=";
 const CORPUS_FORMAT = 1;
 const INSERT_BATCH = 500;
 
+export interface Writing {
+	kind: "writing";
+	sourceId: WritingSourceId;
+	path: string;
+	title: string;
+	url: string;
+	attribution: string;
+	body: string;
+	sha256: string;
+}
+
 export type KnowledgeDocument =
+	| Writing
 	| {
 			kind: "article";
 			sourceId: ArticleSourceId;
@@ -70,10 +85,16 @@ export interface CorpusIdentity {
 	revision: string;
 }
 
+interface CorpusCounts {
+	articles: number;
+	transcripts: number;
+	writings: number;
+}
+
 export type ImportOutcome =
-	| { status: "dry_run"; digest: CorpusDigest; articles: number; transcripts: number; existing: CorpusState | null }
+	| (CorpusCounts & { status: "dry_run"; digest: CorpusDigest; existing: CorpusState | null })
 	| { status: "already_active"; corpus: CorpusIdentity }
-	| { status: "activated" | "reactivated"; corpus: CorpusIdentity; articles: number; transcripts: number; pruned: number };
+	| (CorpusCounts & { status: "activated" | "reactivated"; corpus: CorpusIdentity; pruned: number });
 
 function sha256(text: string): string {
 	return new Bun.CryptoHasher("sha256").update(text).digest("hex");
@@ -180,6 +201,10 @@ export async function readShaulCheckout(root: string): Promise<CorpusSnapshot> {
 			documents.push(readTranscript(path, channel, await Bun.file(join(root, path)).text()));
 		}
 	}
+	return snapshotOf(documents);
+}
+
+function snapshotOf(documents: readonly KnowledgeDocument[]): CorpusSnapshot {
 	const seen = new Set<string>();
 	for (const document of documents) {
 		if (seen.has(document.sourceId)) throw new Error(`${document.path}: duplicate source id ${document.sourceId}`);
@@ -251,35 +276,54 @@ export async function buildShaulArticles(root: string, revision: string): Promis
 	return { schema_version: 1, source_revision: revision, articles };
 }
 
-function counts(documents: readonly KnowledgeDocument[]): { articles: number; transcripts: number } {
+function counts(documents: readonly KnowledgeDocument[]): CorpusCounts {
 	const articles = documents.filter((document) => document.kind === "article").length;
-	return { articles, transcripts: documents.length - articles };
+	const transcripts = documents.filter((document) => document.kind === "transcript").length;
+	return { articles, transcripts, writings: documents.length - articles - transcripts };
 }
 
 function identity(row: { id: string; digest: string; revision: string }): CorpusIdentity {
 	return { id: row.id, digest: row.digest as CorpusDigest, revision: row.revision };
 }
 
-export async function importKnowledge(
+export function importKnowledge(
 	db: DatabaseOrTx,
 	snapshot: CorpusSnapshot,
-	options: { apply: boolean; revision: string },
+	options: { apply: boolean; revision: string; writings?: readonly Writing[] },
 ): Promise<ImportOutcome> {
-	const { articles, transcripts } = counts(snapshot.documents);
-	if (!options.apply) {
-		const [stored] = await db.select().from(knowledgeCorpora).where(eq(knowledgeCorpora.digest, snapshot.digest));
-		return { status: "dry_run", digest: snapshot.digest, articles, transcripts, existing: stored?.state ?? null };
-	}
+	return importCorpus(db, { ...options, shaul: snapshot });
+}
+
+export function importWritings(
+	db: DatabaseOrTx,
+	writings: readonly Writing[],
+	options: { apply: boolean },
+): Promise<ImportOutcome> {
+	return importCorpus(db, { ...options, writings });
+}
+
+type CorpusUpdate =
+	| { shaul: CorpusSnapshot; revision: string; writings?: readonly Writing[]; apply: boolean }
+	| { shaul?: never; writings: readonly Writing[]; apply: boolean };
+
+function importCorpus(db: DatabaseOrTx, update: CorpusUpdate): Promise<ImportOutcome> {
 	return db.transaction(async (tx) => {
-		await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext('knowledge-import'))`);
+		if (update.apply) await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext('knowledge-import'))`);
+		const active = await activeCorpus(tx);
+		const revision = update.shaul ? update.revision : active?.revision ?? "writings";
+		const shaul = update.shaul?.documents ?? (active ? await corpusDocuments(tx, active, "shaul") : []);
+		const writings = update.writings ?? (active ? await corpusDocuments(tx, active, "writings") : []);
+		const snapshot = snapshotOf([...shaul, ...writings]);
+		const totals = counts(snapshot.documents);
 		const [existing] = await tx.select().from(knowledgeCorpora).where(eq(knowledgeCorpora.digest, snapshot.digest));
+		if (!update.apply) return { status: "dry_run", digest: snapshot.digest, ...totals, existing: existing?.state ?? null };
 		if (existing?.state === "active") return { status: "already_active", corpus: identity(existing) };
 		const target =
 			existing ??
 			(
 				await tx
 					.insert(knowledgeCorpora)
-					.values({ digest: snapshot.digest, revision: options.revision, state: "staged", articles, transcripts })
+					.values({ digest: snapshot.digest, revision, state: "staged", ...totals })
 					.returning()
 			)[0]!;
 		if (!existing) {
@@ -292,6 +336,7 @@ export async function importKnowledge(
 						path: document.path,
 						title: document.title,
 						url: document.url,
+						attribution: document.kind === "writing" ? document.attribution : null,
 						channel: document.kind === "transcript" ? document.channel : null,
 						tags: document.kind === "article" ? [...document.tags] : [],
 						references: document.kind === "article" ? [...document.references] : [],
@@ -320,8 +365,7 @@ export async function importKnowledge(
 		return {
 			status: existing ? "reactivated" : "activated",
 			corpus: identity(target),
-			articles,
-			transcripts,
+			...totals,
 			pruned: pruned.length,
 		};
 	});
@@ -335,12 +379,29 @@ export async function activeCorpus(db: DatabaseOrTx): Promise<CorpusIdentity | n
 	return row ? identity(row) : null;
 }
 
-export async function corpusDocuments(db: DatabaseOrTx, corpus: CorpusIdentity): Promise<KnowledgeDocument[]> {
+export async function corpusDocuments(
+	db: DatabaseOrTx,
+	corpus: CorpusIdentity,
+	subset?: "shaul" | "writings",
+): Promise<KnowledgeDocument[]> {
+	const writing = eq(knowledgeDocuments.kind, "writing");
 	const rows = await db
 		.select()
 		.from(knowledgeDocuments)
-		.where(eq(knowledgeDocuments.corpusId, corpus.id));
+		.where(and(eq(knowledgeDocuments.corpusId, corpus.id), subset === "shaul" ? not(writing) : subset ? writing : undefined));
 	return rows.map((row): KnowledgeDocument => {
+		if (row.kind === "writing") {
+			return {
+				kind: "writing",
+				sourceId: row.sourceId as WritingSourceId,
+				path: row.path,
+				title: row.title,
+				url: row.url,
+				attribution: row.attribution!,
+				body: row.body,
+				sha256: row.sha256,
+			};
+		}
 		if (row.kind === "article") {
 			return {
 				kind: "article",

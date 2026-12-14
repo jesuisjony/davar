@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
 import { coverageResponse } from "../src/services/commentaryText.js";
-import { importKnowledge, readShaulCheckout } from "../src/services/knowledge/corpus.js";
+import { importKnowledge, importWritings, readShaulCheckout, readWritings } from "../src/services/knowledge/corpus.js";
 import { makeTestContext, seedFeedState, testDb, testEnv, truncateAll } from "./helper.js";
 
 let app: ReturnType<typeof makeTestContext>["app"];
@@ -75,6 +75,27 @@ async function loadFixture() {
 	const snapshot = await readShaulCheckout(join(import.meta.dir, "fixtures", "shaul"));
 	await importKnowledge(testDb().db, snapshot, { apply: true, revision: "fixture" });
 }
+
+test("REST and MCP return the cited study with its attribution", async () => {
+	const writings = await readWritings(join(import.meta.dir, "fixtures", "writings"));
+	await importWritings(testDb().db, writings, { apply: true });
+	const search = await call("search_knowledge", { query: "pomegranates" });
+	expect(search.coverage).toBe("ok");
+	expect(search.evidence).toHaveLength(1);
+	const [item] = search.evidence as Record<string, unknown>[];
+	expect(item).toMatchObject({
+		role: "passage",
+		kind: "writing",
+		title: "The harvest",
+		url: "https://example.org/collection",
+		attribution: "Fixture author",
+		text: "The workers gathered ripe pomegranates in baskets.",
+	});
+	const { source_id, section } = item!;
+	expect(source_id).toMatch(/^writing:.+/);
+	const source = await call("get_source", { source_id, section });
+	expect(item).toMatchObject(source);
+});
 
 test("search and source lookup return only timestamped transcript excerpts", async () => {
 	await loadFixture();
