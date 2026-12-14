@@ -821,6 +821,14 @@
     "aiProvider": "Proveedor de IA"
   },
   "commentaryChat": {
+    "feedbackUp": "Útil",
+    "feedbackDown": "No es útil",
+    "feedbackNote": "Escribir un comentario",
+    "feedbackPrompt": "¿Qué se podría mejorar?",
+    "feedbackSend": "Enviar",
+    "feedbackCancel": "Cancelar",
+    "feedbackSent": "Gracias, se envió tu comentario",
+    "feedbackError": "No se pudo enviar tu comentario. Inténtalo de nuevo.",
     "title": "¿Qué quieres entender hoy?",
     "composerLabel": "Preguntar",
     "placeholder": "Preguntar…",

@@ -821,6 +821,14 @@
     "aiProvider": "AI provider"
   },
   "commentaryChat": {
+    "feedbackUp": "Helpful",
+    "feedbackDown": "Not helpful",
+    "feedbackNote": "Write feedback",
+    "feedbackPrompt": "What should be better?",
+    "feedbackSend": "Send",
+    "feedbackCancel": "Cancel",
+    "feedbackSent": "Thanks, feedback sent",
+    "feedbackError": "Couldn’t send feedback. Try again.",
     "title": "What do you want to understand today?",
     "composerLabel": "Ask",
     "placeholder": "Ask…",

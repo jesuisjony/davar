@@ -118,6 +118,15 @@ export type Citation = {
 	revision: string;
 	attribution: string;
 };
+export type AnswerFeedback = {
+	message_id: string;
+	rating: "up" | "down" | null;
+	text: string;
+	locale: string;
+	platform: "web" | "ios" | "android";
+	app_version: string;
+	prompt_version: string | null;
+};
 export type ChatMessage = {
 	id: string;
 	role: "user" | "assistant";
