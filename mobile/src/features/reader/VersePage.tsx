@@ -1,5 +1,5 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Animated, View, useWindowDimensions } from "react-native";
+import { Animated, Pressable, useWindowDimensions } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Reanimated, {
   cancelAnimation,
@@ -229,7 +229,10 @@ const VersePageComponent = ({
   );
 
   const verseContent = (
-    <View
+    <Pressable
+      accessible={false}
+      testID={isActive ? (pillVisible ? "verse-hide-location" : "verse-show-location") : undefined}
+      onPressIn={handleTouchStart}
       style={{
         minHeight: pageHeight,
         width: "100%",
@@ -241,7 +244,7 @@ const VersePageComponent = ({
         paddingBottom: bottomPadding,
         gap: spacing[5],
       }}
-      onTouchEnd={handleNonHebrewAreaPress}
+      onPress={handleNonHebrewAreaPress}
     >
       <Animated.View
         pointerEvents={pillVisible ? "auto" : "none"}
@@ -265,7 +268,7 @@ const VersePageComponent = ({
         onWordPress={handleWordPress}
         onHebrewPressIn={markHebrewPressIn}
       />
-    </View>
+    </Pressable>
   );
 
   return (

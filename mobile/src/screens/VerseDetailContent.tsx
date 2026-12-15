@@ -898,6 +898,12 @@ export const VerseDetailContent = () => {
           {showFullChapter
             ? !isLoading &&
               orderedVerses[0]?.id.startsWith(`${bookId}-${chapter}-`) && (
+                <Pressable
+                  accessible={false}
+                  style={{ flex: 1 }}
+                  testID={pillVisible ? "chapter-hide-location" : "chapter-show-location"}
+                  onPress={handleTogglePills}
+                >
                 <FullChapterView
                   verses={orderedVerses}
                   locationKey={`${bookId}-${chapter}:${screenWidth}:${hebrewFontScale}:${hebrewOnly}:${translationOnly}:${language}:${besorahLanguage}:${besorahTextVersion}:${showNikud}:${showCantillation}`}
@@ -950,6 +956,7 @@ export const VerseDetailContent = () => {
                       : undefined
                   }
                 />
+                </Pressable>
               )
             : isVersePagerReady && (
                 <FlatList
