@@ -228,7 +228,7 @@ export function AssembliesWorkspace({
 	const profile = account.profile;
 	const city = (
 		<CityChooser
-			authenticated
+			language={language}
 			onChoose={async (chosen) => {
 				await productApi.request("/account/city", {
 					method: "PATCH",

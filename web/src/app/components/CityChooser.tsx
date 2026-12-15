@@ -1,74 +1,49 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import {
+	searchAssemblyCities,
+	type CitySearch,
+	type CityChoice,
+} from "@davar/shared/assemblyCitySearch";
+import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
+import { type AppLanguage, useTranslation } from "../hooks/useTranslation";
 import { productApi } from "../services/productApi";
-export type CityChoice = {
-	city: string;
-	country: string;
-	latitude: number;
-	longitude: number;
-	selection?: string;
-};
+
 export function CityChooser({
-	authenticated = false,
+	language,
 	onChoose,
 }: {
-	authenticated?: boolean;
+	language: AppLanguage;
 	onChoose: (city: CityChoice) => Promise<void>;
 }) {
+	const { t } = useTranslation(language);
 	const [query, setQuery] = useState("");
-	const [results, setResults] = useState<CityChoice[]>([]);
-	const [error, setError] = useState("");
+	const [{ cities, error }, setSearch] = useState<CitySearch>({ cities: [] });
 	const [busy, setBusy] = useState(false);
-	async function search() {
-		setBusy(true);
-		setError("");
-		try {
-			setResults(
-				(
-					await productApi.request<{ cities: CityChoice[] }>(
-						`${authenticated ? "/cities" : "/calendar/locations"}?q=${encodeURIComponent(query)}`,
-						{ public: !authenticated },
-					)
-				).cities,
-			);
-		} catch (e) {
-			setError(e instanceof Error ? e.message : "Unavailable");
-		} finally {
-			setBusy(false);
-		}
-	}
+	useEffect(() => searchAssemblyCities(productApi, query, setSearch), [query]);
 	return (
 		<div className="space-y-3">
 			<label className="flex flex-col gap-2">
-				Your city
+				{t("assemblies.city.search")}
 				<input
+					disabled={busy}
 					value={query}
 					onChange={(e) => setQuery(e.target.value)}
 					className="rounded-xl p-3 border border-[var(--neomorph-border)] bg-[var(--neomorph-bg)]"
 				/>
 			</label>
-			<button
-				type="button"
-				disabled={busy || query.length < 2}
-				onClick={() => void search()}
-				className="rounded-full px-5 py-3 border border-[var(--neomorph-border)]"
-			>
-				Find city
-			</button>
-			{error ? <p role="status">{error}</p> : null}
-			{results.map((city) => (
+			{error ? <p role="status">{t(error)}</p> : null}
+			{cities.map((city) => (
 				<button
 					type="button"
-					key={
-						city.selection || `${city.city}/${city.latitude}/${city.longitude}`
-					}
+					key={city.selection}
 					disabled={busy}
 					className="block w-full text-start p-3 rounded-xl bg-[var(--neomorph-bg)]"
 					onClick={() => {
 						setBusy(true);
 						void onChoose(city)
-							.then(() => setResults([]))
+							.then(() => setSearch({ cities: [] }))
 							.catch((e) =>
-								setError(e instanceof Error ? e.message : "Unavailable"),
+								setSearch({ cities, error: assembliesErrorMessage(e) }),
 							)
 							.finally(() => setBusy(false));
 					}}

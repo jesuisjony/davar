@@ -81,8 +81,7 @@
       }
     },
     "city": {
-      "search": "Busca tu ciudad",
-      "find": "Buscar ciudad"
+      "search": "Busca tu ciudad"
     },
     "discovery": {
       "back": "Volver a la búsqueda",

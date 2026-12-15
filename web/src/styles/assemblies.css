@@ -199,6 +199,12 @@
 	to { transform: rotate(360deg); }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+	.qahal-question {
+		animation: assemblies-fade-in 180ms ease-out;
+	}
+}
+
 @keyframes assemblies-fade-in {
 	from { opacity: 0; }
 	to { opacity: 1; }
