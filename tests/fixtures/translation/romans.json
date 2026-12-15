@@ -1,0 +1,132 @@
+{
+  "passage": "Rom.6.14",
+  "records": [
+    {
+      "context": "Rom.6.14",
+      "kind": "SOURCE_TEXT",
+      "locator": "Rom.6.14",
+      "origin": "imported",
+      "source": "sblgnt",
+      "tokens": [
+        {
+          "lemma": "ὑπό",
+          "morph": "PREP",
+          "ref": "Rom.6.14#12=NKO",
+          "strong": "G5259H"
+        },
+        {
+          "lemma": "χάρις",
+          "morph": "N-ASF",
+          "ref": "Rom.6.14#13=NKO",
+          "strong": "G5485"
+        }
+      ],
+      "units": [
+        "verse",
+        "phrase",
+        "token"
+      ]
+    },
+    {
+      "context": "Rom.6.14",
+      "kind": "LEXICAL_DATA",
+      "locales": [
+        "en",
+        "es",
+        "he"
+      ],
+      "locator": "G5485.definitions",
+      "origin": "imported",
+      "role": "canonical",
+      "source": "lexicon",
+      "units": [
+        "token",
+        "concept"
+      ]
+    },
+    {
+      "context": "Rom.6.14",
+      "kind": "EXISTING_TRANSLATION",
+      "locale": "es",
+      "locator": "romanos/6/14/tth",
+      "origin": "imported",
+      "role": "baseline",
+      "source": "tth",
+      "units": [
+        "verse"
+      ]
+    },
+    {
+      "anchor": "#romanos_6_14",
+      "context": "Rom.6.14",
+      "kind": "COMMENTARY_TEACHING",
+      "locator": "L75",
+      "origin": "imported",
+      "role": "study",
+      "source": "shaul",
+      "units": [
+        "verse"
+      ]
+    }
+  ],
+  "schema": "translation-evidence/v1",
+  "sources": {
+    "lexicon": {
+      "path": "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/lexicon.json",
+      "sha256": "05f541841c245761e8f8c45f9598675bef745b5d5574b02404e300486e2293ef"
+    },
+    "sblgnt": {
+      "path": "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/books/romans/6.json",
+      "sha256": "27c46373a9c55f345443d92d74019f09d95225346f440c4d961f7f6c6d17c797"
+    },
+    "shaul": {
+      "path": "content/besorah/romanos_6_union_con_el_Mesias_muerte_al_pecado_vida_nueva.md",
+      "repository": "jesuisjony/shaul",
+      "revision": "8a570a23414ff3bea0d566f291e6c9dbb8f415c9",
+      "sha256": "68c9e6e73c135e30f39421714bf98c091beb9f4b2bd67295fe7d33f0712db75c"
+    },
+    "tth": {
+      "path": "data/tth/json/romanos.json",
+      "sha256": "8aa2a94c383f0d37fd546bbca221179b642da8f0eeaf8ba4476f0ea2472844db"
+    }
+  },
+  "unavailable": [
+    "TS2009",
+    "LXX",
+    "Eric segment",
+    "Natanael segment",
+    "Shaul transcript segment",
+    "custom definition"
+  ],
+  "units": [
+    {
+      "id": "verse",
+      "kind": "verse",
+      "members": [
+        "Rom.6.14"
+      ]
+    },
+    {
+      "id": "phrase",
+      "kind": "phrase",
+      "members": [
+        "Rom.6.14#12=NKO",
+        "Rom.6.14#13=NKO"
+      ]
+    },
+    {
+      "id": "token",
+      "kind": "token",
+      "members": [
+        "Rom.6.14#13=NKO"
+      ]
+    },
+    {
+      "id": "concept",
+      "kind": "lexical_concept",
+      "members": [
+        "G5485"
+      ]
+    }
+  ]
+}
