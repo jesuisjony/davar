@@ -56,10 +56,15 @@ def build(root=ROOT):
                           dict(id=identity, kind="lexical_concept", members=[identity])])
             add("SOURCE_TEXT", "sblgnt", ref, ["verse", token],
                 tokens=[{k: word[k] for k in ("ref", "lemma", "morph", "strong")}])
-            add("LEXICAL_DATA", "lexicon", f"{identity}.definitions", [token, identity],
-                role="canonical", locales=sorted(entry["definitions"]))
+            add("LEXICAL_DATA", "lexicon", f"{identity}.lemma", [token, identity],
+                role="identity", lemma=entry["lemma"])
         packets.append(dict(schema="translation-evidence/v1", passage=ref, sources=sources,
-                            units=units, records=records, unavailable=[
+                            units=units, records=records,
+                            excludedSpanishDefinitions=[
+                                dict(identity=key, source=lexicon[key]["definitions"]["es"]["source"],
+                                     status=lexicon[key]["definitions"]["es"]["review_status"])
+                                for key in targets.values()],
+                            unavailable=[
                                 "TS2009", "LXX", "aligned commentary", "custom definition"]))
     return packets
 
