@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.77.1](https://github.com/jesuisjony/davar/compare/v1.77.0...v1.77.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* keep one book picker for French readers ([#586](https://github.com/jesuisjony/davar/issues/586)) ([a1b82bb](https://github.com/jesuisjony/davar/commit/a1b82bb83f88d37e7cec5ed2feddee2037d0cc2c))
+* restore reader location controls with background taps ([#583](https://github.com/jesuisjony/davar/issues/583)) ([a707b3b](https://github.com/jesuisjony/davar/commit/a707b3b7f3b732c2def4b42e3098a26e87074119))
+* show French BYM in the reader and format book names ([#581](https://github.com/jesuisjony/davar/issues/581)) ([945e6b9](https://github.com/jesuisjony/davar/commit/945e6b9637c2db586ee32a9ad2b30f64dadabc51))
+* stabilize Expo CLI resolution during mobile CI setup ([#588](https://github.com/jesuisjony/davar/issues/588)) ([1d53660](https://github.com/jesuisjony/davar/commit/1d53660c65a8cdbb5c344f14da07a1cb61d0d8e1))
+
 ## [1.77.0](https://github.com/jesuisjony/davar/compare/v1.76.0...v1.77.0) (2026-12-15)
 
 
