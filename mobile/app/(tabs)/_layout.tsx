@@ -59,7 +59,7 @@ function NavigationDock({ state, navigation }: BottomTabBarProps) {
   const dark = useAppStore((s) => s.themeMode === "dark");
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
-  const dockWidth = Math.min(374, width - 16);
+  const dockWidth = Math.min(348, width - 32);
   const [itemLayouts, setItemLayouts] = useState<
     Partial<Record<string, LayoutRectangle>>
   >({});
@@ -155,8 +155,8 @@ function NavigationDock({ state, navigation }: BottomTabBarProps) {
                 start: 0,
                 direction: "ltr",
                 top: selectedLayout?.y ?? 0,
-                height: 56,
-                borderRadius: 20,
+                height: 48,
+                borderRadius: 24,
                 backgroundColor: dark ? "#92B5E81A" : "#7AA0D61F",
               },
               indicatorStyle,
@@ -196,11 +196,11 @@ function NavigationDock({ state, navigation }: BottomTabBarProps) {
                 }}
                 style={{
                   flex: 1,
-                  height: 56,
-                  borderRadius: 20,
+                  height: 48,
+                  borderRadius: 24,
                   alignItems: "center",
                   justifyContent: "center",
-                  gap: 3,
+                  gap: 2,
                 }}
                 onPress={() => {
                   const event = navigation.emit({
@@ -213,7 +213,7 @@ function NavigationDock({ state, navigation }: BottomTabBarProps) {
                 }}
               >
                 <Icon
-                  size={selected ? 22 : 20}
+                  size={selected ? 20 : 18}
                   color={color}
                   strokeWidth={1.7}
                 />
@@ -222,7 +222,7 @@ function NavigationDock({ state, navigation }: BottomTabBarProps) {
                     fontFamily: selected
                       ? "Inter_600SemiBold"
                       : "Inter_400Regular",
-                    fontSize: 9,
+                    fontSize: 8.5,
                     color,
                   }}
                 >
