@@ -1,5 +1,4 @@
-import { BymReader } from "./BymReader";
-import { bymCredit, bymUrl } from "@davar/shared/bym";
+import { BymAttribution } from "./BymReader";
 import { frenchTitle } from "@davar/shared/frenchReader";
 import { NAVIGATION_DOCK_HEIGHT, getNavigationDockBottomInset } from "@/src/constants/navigationDock";
 import React, {
@@ -11,7 +10,6 @@ import React, {
   useState,
 } from "react";
 import {
-  Linking,
   BackHandler,
   Pressable,
   ScrollView,
@@ -463,12 +461,7 @@ const NavigationSheetComponent = (
             </Pressable>
           </View>
         </View>
-        {language === "fr" && (
-          <Text accessibilityRole="link" style={styles.hint} onPress={() => void Linking.openURL(bymUrl)}>
-            {bymCredit}
-          </Text>
-        )}
-        {language === "fr" && <BymReader color={colors.textPrimary} />}
+        {language === "fr" && <BymAttribution style={styles.hint} />}
         {searchVisible && (
           <TextInput
             autoFocus
