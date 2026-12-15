@@ -20,6 +20,8 @@ import type {
 import {
 	assembliesErrorMessage,
 	assemblyMembershipLabel,
+	type AssemblySection,
+	assemblySections,
 	canCreateAssembly,
 	canRequestAssembly,
 	canSeeEndorsements,
@@ -52,12 +54,17 @@ export function AssembliesWorkspace({
 	account,
 	onAccount,
 	language,
+	signIn,
+	signOut,
 }: {
 	account: Account;
 	onAccount: (a: Account) => void;
 	language: AppLanguage;
+	signIn?: ReactNode;
+	signOut?: ReactNode;
 }) {
 	const { t, isRTL } = useTranslation(language);
+	const [section, setSection] = useState<AssemblySection>("mine");
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searched, setSearched] = useState(false);
@@ -165,23 +172,20 @@ export function AssembliesWorkspace({
 		);
 	}, [account, assemblies, query]);
 
-	const pinnedList = pinned.status === "ready" ? pinned.assemblies : [];
-	const allVisible = useMemo(
-		() => [...pinnedList, ...discovered],
-		[pinnedList, discovered],
-	);
-	const selectedAssembly = useMemo(() => {
-		if (!allVisible.length) return null;
-		return allVisible.find((a) => a.id === selectedId) ?? allVisible[0] ?? null;
-	}, [allVisible, selectedId]);
-
 	useEffect(() => {
-		if (account.onboarding_complete && (kind === "online" || hasLocation))
-			void search();
+		if (section !== "discover" || !account.onboarding_complete) return;
+		if (kind === "in_person" && !hasLocation) {
+			setAssemblies([]);
+			setPeople([]);
+			setSearched(false);
+			return;
+		}
+		void search();
 		return () => {
 			searchVersion.current++;
+			setSearching(false);
 		};
-	}, [account.onboarding_complete, kind, hasLocation, search]);
+	}, [section, account.onboarding_complete, kind, hasLocation, search]);
 
 	useEffect(() => {
 		void assembliesApi.pinned(account, setPinned);
@@ -191,8 +195,9 @@ export function AssembliesWorkspace({
 		await productApi.request(`/assemblies/${assembly.id}/join`, {
 			method: "POST",
 		});
-		await search();
 		onAccount(await productApi.request<Account>("/account"));
+		setSelectedId(assembly.id);
+		setSection("mine");
 	}
 
 	async function leave(assembly: Assembly) {
@@ -200,7 +205,6 @@ export function AssembliesWorkspace({
 			method: "DELETE",
 		});
 		setWithdrawTarget(null);
-		await search();
 		onAccount(await productApi.request<Account>("/account"));
 	}
 
@@ -221,7 +225,7 @@ export function AssembliesWorkspace({
 			await navigator.clipboard.writeText(assembly.meeting_url);
 			setCopiedId(assembly.id);
 		} catch {
-			// Fallback: link remains clickable directly
+			return;
 		}
 	}
 
@@ -284,7 +288,6 @@ export function AssembliesWorkspace({
 							updated.established_year ? String(updated.established_year) : "",
 						);
 						setMeeting(updated.meeting_url || "");
-						await search();
 						await assembliesApi.pinned(account, setPinned);
 					});
 				}}
@@ -295,7 +298,6 @@ export function AssembliesWorkspace({
 							{ method: "POST", body: { decision } },
 						);
 						await manage(managed);
-						await search();
 						await assembliesApi.pinned(account, setPinned);
 					});
 				}}
@@ -303,247 +305,332 @@ export function AssembliesWorkspace({
 					await run(async () => {
 						await assembliesApi.addMember(managed.id, username);
 						await manage(managed);
-						await search();
 						await assembliesApi.pinned(account, setPinned);
 					});
 				}}
 			/>
 		);
-	} else {
+	} else if (section === "settings") {
 		body = (
-			<>
-				<div className="qahal-desk">
-					<aside className="qahal-rail">
-						<div className="space-y-1.5">
-							<h1 className="qahal-title">{t("tabs.assemblies")}</h1>
-							<p className="qahal-subtitle">{t("assemblies.v2.subtitle")}</p>
-						</div>
-
-						<label className="qahal-input-wrap">
-							<Search size={16} aria-hidden="true" />
-							<input
-								type="search"
-								aria-label={t("assemblies.v2.searchPlaceholder")}
-								placeholder={t("assemblies.v2.searchPlaceholder")}
-								value={query}
-								onChange={(e) => setQuery(e.target.value)}
-								className="qahal-input"
-							/>
-						</label>
-
-						<div className="space-y-3">
-							<div className="qahal-tabs" role="tablist">
-								<button
-									type="button"
-									aria-pressed={kind === "in_person"}
-									disabled={busy}
-									onClick={() => {
-										setKind("in_person");
-										setManaged(null);
-									}}
-									className={`qahal-tab ${kind === "in_person" ? "qahal-tab--active" : ""}`}
-								>
-									{t("assemblies.kind.in_person")}
-								</button>
-								<button
-									type="button"
-									aria-pressed={kind === "online"}
-									disabled={busy}
-									onClick={() => {
-										setKind("online");
-										setManaged(null);
-									}}
-									className={`qahal-tab ${kind === "online" ? "qahal-tab--active" : ""}`}
-								>
-									{t("assemblies.kind.online")}
-								</button>
-							</div>
-
-							{kind === "in_person" ? (
-								<div className="space-y-3">
-									<button
-										type="button"
-										onClick={() => setAreaOpen((prev) => !prev)}
-										className="inline-flex items-center gap-1.5 text-[13px] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-									>
-										<MapPin size={14} aria-hidden="true" />
-										<span>
-											{profile.city || t("assemblies.discovery.selectCity")} ·{" "}
-											{t("assemblies.discovery.distance", { distance: radius })}
-										</span>
-									</button>
-
-									{areaOpen || !hasLocation ? (
-										<div className="space-y-4 py-3 border-y border-[var(--border)]">
-											<div className="space-y-2">
-												<div className="flex items-center justify-between gap-2">
-													<label
-														htmlFor="qahal-radius-slider"
-														className="text-[13px] text-[var(--text-secondary)]"
-													>
-														{t("assemblies.v2.searchRadius")}
-													</label>
-													<span className="text-[16px] font-semibold text-[var(--text-primary)]">
-														{t("assemblies.discovery.distance", {
-															distance: radius,
-														})}
-													</span>
-												</div>
-												<input
-													id="qahal-radius-slider"
-													type="range"
-													min={1}
-													max={100}
-													step={1}
-													aria-label={t("assemblies.discovery.radius")}
-													value={radius}
-													onChange={(e) => setRadius(e.target.value)}
-													className="qahal-slider"
-												/>
-											</div>
-											<details>
-												<summary className="text-[13px] text-[var(--accent-deep)] cursor-pointer">
-													{t("assemblies.discovery.changeCity")}
-												</summary>
-												<div className="mt-2">{city}</div>
-											</details>
-											<button
-												type="button"
-												disabled={busy || searching || !hasLocation}
-												onClick={() => {
-													setAreaOpen(false);
-													void run(search);
-												}}
-												className="qahal-primary w-full"
-											>
-												{t("assemblies.discovery.find")}
-											</button>
-										</div>
-									) : null}
-								</div>
-							) : null}
-						</div>
-
-						{pinned.status === "loading" ? (
-							<p role="status" className="text-[13px] text-[var(--text-secondary)]">
-								{t("assemblies.mine.loading")}
-							</p>
-						) : null}
-
-						{pinned.status === "error" ? (
-							<div className="space-y-2">
-								<p role="alert" className="text-[13px]">
-									{t(pinned.message)}
-								</p>
-								<button
-									type="button"
-									disabled={busy}
-									onClick={() =>
-										void run(() => assembliesApi.pinned(account, setPinned))
+			<section className="space-y-6 max-w-xl">
+				<div>
+					<p className="qahal-section-label mb-1">
+						{t("assemblies.v2.profile.title")}
+					</p>
+					<label className="qahal-toggle-row cursor-pointer">
+						<span className="text-[15px]">
+							{t("assemblies.workspace.visibleNearby")}
+						</span>
+						<input
+							type="checkbox"
+							disabled={busy}
+							checked={account.discoverable}
+							onChange={(e) =>
+								void run(() => save({ discoverable: e.target.checked }))
+							}
+						/>
+					</label>
+					<label className="qahal-toggle-row cursor-pointer">
+						<span className="text-[15px]">
+							{t("assemblies.workspace.shareContact")}
+						</span>
+						<input
+							type="checkbox"
+							checked={account.contact_visible}
+							disabled={busy || !account.providers.includes("telegram")}
+							onChange={(e) =>
+								void run(() => save({ contact_visible: e.target.checked }))
+							}
+						/>
+					</label>
+					<label className="qahal-toggle-row cursor-pointer">
+						<span className="text-[15px]">
+							{t("assemblies.workspace.telegramNotifications")}
+						</span>
+						<input
+							type="checkbox"
+							disabled={busy}
+							checked={account.settings.telegram_notifications === true}
+							onChange={(e) => {
+								const enabled = e.target.checked;
+								void run(async () => {
+									if (!enabled) {
+										onAccount(
+											await productApi.request<Account>(
+												"/account/notification_preferences",
+												{ method: "PATCH", body: { enabled: false } },
+											),
+										);
+										return;
 									}
-									className="qahal-quiet"
-								>
-									{t("common.retry")}
-								</button>
-							</div>
-						) : null}
+									const result = await productApi.request<{
+										authorization_url: string;
+									}>("/auth/telegram/start", {
+										method: "POST",
+										body: {
+											return_uri:
+												window.location.origin + window.location.pathname,
+											link: true,
+											notification_consent: true,
+										},
+									});
+									window.location.assign(result.authorization_url);
+								});
+							}}
+						/>
+					</label>
+				</div>
 
-						{pinned.status === "ready" && pinned.assemblies.length > 0 ? (
-							<div className="space-y-1">
-								<p className="qahal-section-label">
-									{t("assemblies.mine.title")}
-								</p>
-								<DiscoveryResults
-									assemblies={pinned.assemblies}
-									people={[]}
-									selectedId={selectedAssembly?.id ?? null}
-									language={language}
-									onSelect={(assembly) => setSelectedId(assembly.id)}
-								/>
-							</div>
-						) : pinned.status === "ready" && !pinned.assemblies.length ? (
-							<p className="text-[13px] text-[var(--text-secondary)]">
-								{t("assemblies.mine.empty")}
+				<details className="space-y-3">
+					<summary className="qahal-section-label cursor-pointer">
+						{t("assemblies.workspace.linkedIdentities")}
+					</summary>
+					<p>
+						{account.providers.join(", ") || t("assemblies.workspace.guest")}
+					</p>
+					{signIn}
+				</details>
+				{signOut}
+			</section>
+		);
+	} else {
+		const pinnedList = pinned.status === "ready" ? pinned.assemblies : [];
+
+		const visible = section === "mine" ? pinnedList : discovered;
+		const selectedAssembly =
+			visible.find((a) => a.id === selectedId) ?? visible[0];
+		const rail =
+			section === "mine" ? (
+				<>
+					{pinned.status === "loading" ? (
+						<p
+							role="status"
+							className="text-[13px] text-[var(--text-secondary)]"
+						>
+							{t("assemblies.mine.loading")}
+						</p>
+					) : null}
+
+					{pinned.status === "error" ? (
+						<div className="space-y-2">
+							<p role="alert" className="text-[13px]">
+								{t(pinned.message)}
 							</p>
-						) : null}
+							<button
+								type="button"
+								disabled={busy}
+								onClick={() =>
+									void run(() => assembliesApi.pinned(account, setPinned))
+								}
+								className="qahal-quiet"
+							>
+								{t("common.retry")}
+							</button>
+						</div>
+					) : null}
 
-						{kind === "in_person" && !hasLocation ? (
-							<p className="text-[14px] text-[var(--text-secondary)]">
-								{t("assemblies.discovery.cityRequired")}
-							</p>
-						) : null}
-
-						{profile.experience === "starting" ? (
-							<div className="space-y-1 py-2">
-								<p className="qahal-section-label">
-									{t("assemblies.v2.starting.eyebrow")}
-								</p>
-								<p className="text-[14px] text-[var(--text-secondary)]">
-									{t("assemblies.discovery.startingNotice")}
-								</p>
-							</div>
-						) : null}
-
-						{searching ? (
-							<div role="status" aria-label={t("assemblies.discovery.loading")}>
-								<span className="sr-only">
-									{t("assemblies.discovery.loading")}
-								</span>
-								{[0, 1, 2].map((i) => (
-									<div key={i} className="qahal-skeleton-row">
-										<div className="qahal-skeleton-dot" />
-										<div className="flex-1 space-y-2">
-											<div className="qahal-skeleton-line w-40" />
-											<div className="qahal-skeleton-line w-24 !h-2.5" />
-										</div>
-									</div>
-								))}
-							</div>
-						) : null}
-
-						{searched && !discovered.length ? (
-							<div role="status" className="space-y-1.5 py-2">
-								<p className="text-[15px] font-semibold">
-									{kind === "online"
-										? t("assemblies.v2.noOnlineTitle")
-										: t("assemblies.v2.tryWiderArea")}
-								</p>
-								<p className="text-[14px] text-[var(--text-secondary)]">
-									{t("assemblies.discovery.empty")}
-								</p>
-								<button
-									type="button"
-									onClick={() =>
-										kind === "online" ? void run(search) : setAreaOpen(true)
-									}
-									className="qahal-quiet"
-								>
-									{kind === "online"
-										? t("assemblies.discovery.refresh")
-										: t("assemblies.v2.changeArea")}
-								</button>
-							</div>
-						) : null}
-
+					{pinned.status === "ready" && pinned.assemblies.length > 0 ? (
 						<DiscoveryResults
-							assemblies={discovered}
-							people={people}
+							assemblies={pinned.assemblies}
+							people={[]}
 							selectedId={selectedAssembly?.id ?? null}
 							language={language}
 							onSelect={(assembly) => setSelectedId(assembly.id)}
 						/>
+					) : pinned.status === "ready" ? (
+						<p className="text-[13px] text-[var(--text-secondary)]">
+							{t("assemblies.mine.empty")}
+						</p>
+					) : null}
+				</>
+			) : (
+				<>
+					<label className="qahal-input-wrap">
+						<Search size={16} aria-hidden="true" />
+						<input
+							type="search"
+							aria-label={t("assemblies.v2.searchPlaceholder")}
+							placeholder={t("assemblies.v2.searchPlaceholder")}
+							value={query}
+							onChange={(e) => setQuery(e.target.value)}
+							className="qahal-input"
+						/>
+					</label>
 
-						{!areaOpen && hasLocation && kind === "in_person" ? (
+					<div className="space-y-3">
+						<div className="qahal-tabs">
 							<button
 								type="button"
-								disabled={busy || searching}
-								onClick={() => void run(search)}
+								aria-pressed={kind === "in_person"}
+								disabled={busy}
+								onClick={() => {
+									setKind("in_person");
+									setManaged(null);
+								}}
+								className={`qahal-tab ${kind === "in_person" ? "qahal-tab--active" : ""}`}
+							>
+								{t("assemblies.kind.in_person")}
+							</button>
+							<button
+								type="button"
+								aria-pressed={kind === "online"}
+								disabled={busy}
+								onClick={() => {
+									setKind("online");
+									setManaged(null);
+								}}
+								className={`qahal-tab ${kind === "online" ? "qahal-tab--active" : ""}`}
+							>
+								{t("assemblies.kind.online")}
+							</button>
+						</div>
+
+						{kind === "in_person" ? (
+							<div className="space-y-3">
+								<button
+									type="button"
+									onClick={() => setAreaOpen((prev) => !prev)}
+									className="inline-flex items-center gap-1.5 text-[13px] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+								>
+									<MapPin size={14} aria-hidden="true" />
+									<span>
+										{profile.city || t("assemblies.discovery.selectCity")} ·{" "}
+										{t("assemblies.discovery.distance", {
+											distance: radius,
+										})}
+									</span>
+								</button>
+
+								{areaOpen || !hasLocation ? (
+									<div className="space-y-4 py-3 border-y border-[var(--border)]">
+										<div className="space-y-2">
+											<div className="flex items-center justify-between gap-2">
+												<label
+													htmlFor="qahal-radius-slider"
+													className="text-[13px] text-[var(--text-secondary)]"
+												>
+													{t("assemblies.v2.searchRadius")}
+												</label>
+												<span className="text-[16px] font-semibold text-[var(--text-primary)]">
+													{t("assemblies.discovery.distance", {
+														distance: radius,
+													})}
+												</span>
+											</div>
+											<input
+												id="qahal-radius-slider"
+												type="range"
+												min={1}
+												max={100}
+												step={1}
+												aria-label={t("assemblies.discovery.radius")}
+												value={radius}
+												onChange={(e) => setRadius(e.target.value)}
+												className="qahal-slider"
+											/>
+										</div>
+										<details>
+											<summary className="text-[13px] text-[var(--accent-deep)] cursor-pointer">
+												{t("assemblies.discovery.changeCity")}
+											</summary>
+											<div className="mt-2">{city}</div>
+										</details>
+										<button
+											type="button"
+											disabled={busy || searching || !hasLocation}
+											onClick={() => {
+												setAreaOpen(false);
+												void run(search);
+											}}
+											className="qahal-primary w-full"
+										>
+											{t("assemblies.discovery.find")}
+										</button>
+									</div>
+								) : null}
+							</div>
+						) : null}
+					</div>
+
+					{kind === "in_person" && !hasLocation ? (
+						<p className="text-[14px] text-[var(--text-secondary)]">
+							{t("assemblies.discovery.cityRequired")}
+						</p>
+					) : null}
+
+					{profile.experience === "starting" ? (
+						<p className="text-[14px] text-[var(--text-secondary)]">
+							{t("assemblies.discovery.startingNotice")}
+						</p>
+					) : null}
+
+					{searching ? (
+						<div role="status" aria-label={t("assemblies.discovery.loading")}>
+							<span className="sr-only">
+								{t("assemblies.discovery.loading")}
+							</span>
+							{[0, 1, 2].map((i) => (
+								<div key={i} className="qahal-skeleton-row">
+									<div className="qahal-skeleton-dot" />
+									<div className="flex-1 space-y-2">
+										<div className="qahal-skeleton-line w-40" />
+										<div className="qahal-skeleton-line w-24 !h-2.5" />
+									</div>
+								</div>
+							))}
+						</div>
+					) : null}
+
+					{searched && !discovered.length ? (
+						<div role="status" className="space-y-1.5 py-2">
+							<p className="text-[15px] font-semibold">
+								{kind === "online"
+									? t("assemblies.v2.noOnlineTitle")
+									: t("assemblies.v2.tryWiderArea")}
+							</p>
+							<p className="text-[14px] text-[var(--text-secondary)]">
+								{t("assemblies.discovery.empty")}
+							</p>
+							<button
+								type="button"
+								onClick={() =>
+									kind === "online" ? void run(search) : setAreaOpen(true)
+								}
 								className="qahal-quiet"
 							>
-								{t("assemblies.discovery.find")}
+								{kind === "online"
+									? t("assemblies.discovery.refresh")
+									: t("assemblies.v2.changeArea")}
 							</button>
-						) : null}
+						</div>
+					) : null}
 
+					<DiscoveryResults
+						assemblies={discovered}
+						people={people}
+						selectedId={selectedAssembly?.id ?? null}
+						language={language}
+						onSelect={(assembly) => setSelectedId(assembly.id)}
+					/>
+
+					{!areaOpen && hasLocation && kind === "in_person" ? (
+						<button
+							type="button"
+							disabled={busy || searching}
+							onClick={() => void run(search)}
+							className="qahal-quiet"
+						>
+							{t("assemblies.discovery.find")}
+						</button>
+					) : null}
+				</>
+			);
+
+		body = (
+			<>
+				<div className="qahal-desk">
+					<aside className="qahal-rail">
+						{rail}
 						{canCreateAssembly(account) ? (
 							<button
 								type="button"
@@ -556,8 +643,9 @@ export function AssembliesWorkspace({
 						) : null}
 					</aside>
 
-					<div className="qahal-divider" aria-hidden="true" />
-
+					{selectedAssembly ? (
+						<div className="qahal-divider" aria-hidden="true" />
+					) : null}
 					<section className="qahal-main">
 						{selectedAssembly ? (
 							<>
@@ -657,19 +745,14 @@ export function AssembliesWorkspace({
 
 									<div className="space-y-4">
 										{selectedAssembly.member_state === "requested" ? (
-											<>
-												<p className="text-[14px] text-[var(--text-secondary)] leading-relaxed">
-													{t("assemblies.v2.detail.pendingSubtitle")}
-												</p>
-												<button
-													type="button"
-													disabled={busy}
-													onClick={() => setWithdrawTarget(selectedAssembly)}
-													className="qahal-quiet"
-												>
-													{t("assemblies.v2.withdraw.action")}
-												</button>
-											</>
+											<button
+												type="button"
+												disabled={busy}
+												onClick={() => setWithdrawTarget(selectedAssembly)}
+												className="qahal-quiet"
+											>
+												{t("assemblies.v2.withdraw.action")}
+											</button>
 										) : selectedAssembly.member_state === "member" ? (
 											<>
 												{selectedAssembly.meeting_url ? (
@@ -712,9 +795,6 @@ export function AssembliesWorkspace({
 											</>
 										) : (
 											<>
-												<p className="text-[14px] text-[var(--text-secondary)] leading-relaxed">
-													{t("assemblies.v2.detail.meetingRevealedNote")}
-												</p>
 												{canRequestAssembly(account, selectedAssembly) ? (
 													<button
 														type="button"
@@ -728,7 +808,10 @@ export function AssembliesWorkspace({
 													</button>
 												) : null}
 												<div className="flex justify-center">
-													<a href="/privacy" className="qahal-quiet !text-[14px]">
+													<a
+														href="/privacy"
+														className="qahal-quiet !text-[14px]"
+													>
 														{t("assemblies.v2.detail.viewPrivacyPolicy")}
 													</a>
 												</div>
@@ -736,7 +819,6 @@ export function AssembliesWorkspace({
 										)}
 									</div>
 								</div>
-
 								<p className="qahal-caption">
 									<LockKeyhole
 										size={14}
@@ -752,241 +834,173 @@ export function AssembliesWorkspace({
 									</span>
 								</p>
 							</>
-						) : (
-							<div className="py-12 space-y-2">
-								<h2 className="qahal-h2">{t("tabs.assemblies")}</h2>
-								<p className="qahal-subtitle">{t("assemblies.v2.subtitle")}</p>
-							</div>
-						)}
+						) : null}
 					</section>
 				</div>
 
-				{/* Quiet secondary panels: endorsements, profile preferences, notifications */}
-				<div className="pt-8 mt-6 border-t border-[var(--border)] space-y-6">
-					{profile.experience === "leader" && !account.leader_verified ? (
-						<details className="space-y-3">
-							<summary className="qahal-section-label cursor-pointer">
-								{t("assemblies.endorsements.title")}
-							</summary>
-							<p className="text-[14px] text-[var(--text-secondary)] mt-2">
-								{t("assemblies.endorsements.intro")}
-							</p>
-							<div className="flex flex-wrap items-end gap-3 mt-2">
-								<label className="block space-y-1">
-									<span className="text-[13px] text-[var(--text-secondary)]">
-										{t("assemblies.endorsements.findLabel")}
-									</span>
-									<span className="qahal-input-wrap">
-										<Search size={16} aria-hidden="true" />
-										<input
-											aria-label={t("assemblies.endorsements.findLabel")}
-											value={endorser}
-											onChange={(e) => setEndorser(e.target.value)}
-											className="qahal-input"
-										/>
-									</span>
-								</label>
-								<button
-									type="button"
-									disabled={busy}
-									onClick={() =>
-										void run(async () =>
-											setLeaders(await assembliesApi.leaders(endorser)),
-										)
-									}
-									className="qahal-primary"
-								>
-									{t("assemblies.endorsements.find")}
-								</button>
-							</div>
-							{leaders.map((leader) => (
-								<div key={leader.id} className="mt-2">
+				{section === "mine" ? (
+					<div className="pt-8 mt-6 border-t border-[var(--border)] space-y-6">
+						{profile.experience === "leader" && !account.leader_verified ? (
+							<details className="space-y-3">
+								<summary className="qahal-section-label cursor-pointer">
+									{t("assemblies.endorsements.title")}
+								</summary>
+								<p className="text-[14px] text-[var(--text-secondary)] mt-2">
+									{t("assemblies.endorsements.intro")}
+								</p>
+								<div className="flex flex-wrap items-end gap-3 mt-2">
+									<label className="block space-y-1">
+										<span className="text-[13px] text-[var(--text-secondary)]">
+											{t("assemblies.endorsements.findLabel")}
+										</span>
+										<span className="qahal-input-wrap">
+											<Search size={16} aria-hidden="true" />
+											<input
+												aria-label={t("assemblies.endorsements.findLabel")}
+												value={endorser}
+												onChange={(e) => setEndorser(e.target.value)}
+												className="qahal-input"
+											/>
+										</span>
+									</label>
 									<button
 										type="button"
 										disabled={busy}
 										onClick={() =>
-											void run(async () => {
-												await productApi.request("/endorsements", {
-													method: "POST",
-													body: { leader_id: leader.id },
-												});
-												setLeaders((rows) =>
-													rows.filter((row) => row.id !== leader.id),
-												);
-											})
+											void run(async () =>
+												setLeaders(await assembliesApi.leaders(endorser)),
+											)
 										}
-										className="qahal-quiet"
+										className="qahal-primary"
 									>
-										{leader.name} · {leader.city || ""}
+										{t("assemblies.endorsements.find")}
 									</button>
 								</div>
-							))}
-						</details>
-					) : null}
-
-					<div className="flex flex-wrap items-center gap-6">
-						{canSeeEndorsements(account) ? (
-							<button
-								type="button"
-								disabled={busy}
-								onClick={() =>
-									void run(async () =>
-										setEndorsements(
-											(
-												await productApi.request<{
-													endorsements: Endorsement[];
-												}>("/endorsements")
-											).endorsements,
-										),
-									)
-								}
-								className="qahal-quiet"
-							>
-								{t("assemblies.endorsements.requests")}
-							</button>
-						) : null}
-
-						<button
-							type="button"
-							disabled={busy}
-							onClick={() =>
-								void run(async () =>
-									setNotifications(
-										(
-											await productApi.request<{
-												notifications: AccountNotification[];
-											}>("/account/notifications")
-										).notifications,
-									),
-								)
-							}
-							className="qahal-quiet"
-						>
-							{t("assemblies.workspace.notifications")}
-						</button>
-					</div>
-
-					{endorsements.map((item) => (
-						<div key={item.id} className="qahal-fact">
-							<span className="text-[14px]">
-								{item.applicant_name} · {item.leader_name} ·{" "}
-								{t(endorsementStateLabel(item.state))}
-							</span>
-							{item.can_decide ? (
-								<span className="flex items-center gap-4">
-									{(["accepted", "declined"] as const).map((state) => (
+								{leaders.map((leader) => (
+									<div key={leader.id} className="mt-2">
 										<button
-											key={state}
 											type="button"
 											disabled={busy}
 											onClick={() =>
 												void run(async () => {
-													await productApi.request(`/endorsements/${item.id}`, {
-														method: "PATCH",
-														body: { state },
+													await productApi.request("/endorsements", {
+														method: "POST",
+														body: { leader_id: leader.id },
 													});
-													setEndorsements(
-														(
-															await productApi.request<{
-																endorsements: Endorsement[];
-															}>("/endorsements")
-														).endorsements,
-													);
-													onAccount(
-														await productApi.request<Account>("/account"),
+													setLeaders((rows) =>
+														rows.filter((row) => row.id !== leader.id),
 													);
 												})
 											}
 											className="qahal-quiet"
 										>
-											{t(
-												state === "accepted"
-													? "assemblies.endorsements.accept"
-													: "assemblies.endorsements.decline",
-											)}
+											{leader.name} · {leader.city || ""}
 										</button>
-									))}
-								</span>
+									</div>
+								))}
+							</details>
+						) : null}
+
+						<div className="flex flex-wrap items-center gap-6">
+							{canSeeEndorsements(account) ? (
+								<button
+									type="button"
+									disabled={busy}
+									onClick={() =>
+										void run(async () =>
+											setEndorsements(
+												(
+													await productApi.request<{
+														endorsements: Endorsement[];
+													}>("/endorsements")
+												).endorsements,
+											),
+										)
+									}
+									className="qahal-quiet"
+								>
+									{t("assemblies.endorsements.requests")}
+								</button>
 							) : null}
+
+							<button
+								type="button"
+								disabled={busy}
+								onClick={() =>
+									void run(async () =>
+										setNotifications(
+											(
+												await productApi.request<{
+													notifications: AccountNotification[];
+												}>("/account/notifications")
+											).notifications,
+										),
+									)
+								}
+								className="qahal-quiet"
+							>
+								{t("assemblies.workspace.notifications")}
+							</button>
 						</div>
-					))}
 
-					{notifications.map((n) => (
-						<p key={n.id} className="text-[14px] text-[var(--text-secondary)]">
-							{t(notificationText(n.kind))}
-						</p>
-					))}
+						{endorsements.map((item) => (
+							<div key={item.id} className="qahal-fact">
+								<span className="text-[14px]">
+									{item.applicant_name} · {item.leader_name} ·{" "}
+									{t(endorsementStateLabel(item.state))}
+								</span>
+								{item.can_decide ? (
+									<span className="flex items-center gap-4">
+										{(["accepted", "declined"] as const).map((state) => (
+											<button
+												key={state}
+												type="button"
+												disabled={busy}
+												onClick={() =>
+													void run(async () => {
+														await productApi.request(
+															`/endorsements/${item.id}`,
+															{
+																method: "PATCH",
+																body: { state },
+															},
+														);
+														setEndorsements(
+															(
+																await productApi.request<{
+																	endorsements: Endorsement[];
+																}>("/endorsements")
+															).endorsements,
+														);
+														onAccount(
+															await productApi.request<Account>("/account"),
+														);
+													})
+												}
+												className="qahal-quiet"
+											>
+												{t(
+													state === "accepted"
+														? "assemblies.endorsements.accept"
+														: "assemblies.endorsements.decline",
+												)}
+											</button>
+										))}
+									</span>
+								) : null}
+							</div>
+						))}
 
-					<div className="max-w-xl">
-						<p className="qahal-section-label mb-1">
-							{t("assemblies.v2.profile.title")}
-						</p>
-						<label className="qahal-toggle-row cursor-pointer">
-							<span className="text-[15px]">
-								{t("assemblies.workspace.visibleNearby")}
-							</span>
-							<input
-								type="checkbox"
-								disabled={busy}
-								checked={account.discoverable}
-								onChange={(e) =>
-									void run(() => save({ discoverable: e.target.checked }))
-								}
-							/>
-						</label>
-						<label className="qahal-toggle-row cursor-pointer">
-							<span className="text-[15px]">
-								{t("assemblies.workspace.shareContact")}
-							</span>
-							<input
-								type="checkbox"
-								checked={account.contact_visible}
-								disabled={busy || !account.providers.includes("telegram")}
-								onChange={(e) =>
-									void run(() => save({ contact_visible: e.target.checked }))
-								}
-							/>
-						</label>
-						<label className="qahal-toggle-row cursor-pointer">
-							<span className="text-[15px]">
-								{t("assemblies.workspace.telegramNotifications")}
-							</span>
-							<input
-								type="checkbox"
-								disabled={busy}
-								checked={account.settings.telegram_notifications === true}
-								onChange={(e) => {
-									const enabled = e.target.checked;
-									void run(async () => {
-										if (!enabled) {
-											onAccount(
-												await productApi.request<Account>(
-													"/account/notification_preferences",
-													{ method: "PATCH", body: { enabled: false } },
-												),
-											);
-											return;
-										}
-										const result = await productApi.request<{
-											authorization_url: string;
-										}>("/auth/telegram/start", {
-											method: "POST",
-											body: {
-												return_uri:
-													window.location.origin + window.location.pathname,
-												link: true,
-												notification_consent: true,
-											},
-										});
-										window.location.assign(result.authorization_url);
-									});
-								}}
-							/>
-						</label>
+						{notifications.map((n) => (
+							<p
+								key={n.id}
+								className="text-[14px] text-[var(--text-secondary)]"
+							>
+								{t(notificationText(n.kind))}
+							</p>
+						))}
 					</div>
-				</div>
-
-				{/* 18B Withdraw request confirmation dialog */}
+				) : null}
 				{withdrawTarget ? (
 					<div
 						className="qahal-modal-backdrop"
@@ -1035,7 +1049,6 @@ export function AssembliesWorkspace({
 					</div>
 				) : null}
 
-				{/* 19 Create assembly dialog */}
 				{createOpen ? (
 					<div
 						className="qahal-modal-backdrop"
@@ -1143,8 +1156,8 @@ export function AssembliesWorkspace({
 										setCreationYear("");
 										setCreationMeeting("");
 										setCreateOpen(false);
+										setSection("mine");
 										onAccount(await productApi.request<Account>("/account"));
-										await search();
 									})
 								}
 								className="qahal-primary w-full"
@@ -1169,7 +1182,30 @@ export function AssembliesWorkspace({
 					{t(error)}
 				</p>
 			) : null}
+			{!onboardingStep && !managed ? (
+				<>
+					<h1 className="qahal-title">{t("tabs.assemblies")}</h1>
+					<nav className="qahal-tabs" aria-label={t("tabs.assemblies")}>
+						{assemblySections.map((id) => (
+							<button
+								key={id}
+								type="button"
+								aria-pressed={section === id}
+								disabled={busy}
+								onClick={() => {
+									setError("");
+									setSection(id);
+								}}
+								className={`qahal-tab ${section === id ? "qahal-tab--active" : ""}`}
+							>
+								{t(`assemblies.sections.${id}`)}
+							</button>
+						))}
+					</nav>
+				</>
+			) : null}
 			{body}
+			{onboardingStep ? signOut : null}
 		</div>
 	);
 }

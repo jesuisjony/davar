@@ -20,6 +20,11 @@
     "invalidCode": "No se pudo verificar este código. Confírmalo con tu líder e inténtalo de nuevo.",
     "accessUnavailable": "El acceso no está disponible ahora. Inténtalo de nuevo.",
     "clipboardUnavailable": "No se pudo leer el portapapeles. Introduce el código manualmente o inténtalo de nuevo.",
+    "sections": {
+      "mine": "Mis asambleas",
+      "discover": "Descubrir",
+      "settings": "Ajustes"
+    },
     "mine": {
       "title": "Mi asamblea",
       "loading": "Cargando tu asamblea…",
@@ -236,6 +241,8 @@
       }
     },
     "workspace": {
+      "linkedIdentities": "Identidades vinculadas",
+      "guest": "Invitado",
       "visibleNearby": "Visible para personas cercanas: nombre y ciudad",
       "hiddenByDefault": "Oculto por defecto. Permite que las personas cercanas encuentren tu nombre y ciudad.",
       "discoverable": "Visible para personas cercanas",

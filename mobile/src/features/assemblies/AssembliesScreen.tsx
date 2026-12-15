@@ -3,6 +3,8 @@ import { assembliesAccess, destinationById } from "@davar/shared/destinations";
 import { Redirect } from "expo-router";
 import {
 	assembliesErrorMessage,
+	type AssemblySection,
+	assemblySections,
 	assemblyMembershipLabel,
 	canCreateAssembly,
 	canSeeEndorsements,
@@ -35,7 +37,15 @@ import { Linking, Pressable, Text, View } from "react-native";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { productApi, useSession } from "../account/session";
 import { SignIn } from "../account/SignIn";
-import { Action, Busy, Card, Copy, Field, Page, useProductStyle } from "../product/ui";
+import {
+	Action,
+	Busy,
+	Card,
+	Copy,
+	Field,
+	Page,
+	useProductStyle,
+} from "../product/ui";
 import { useProductCapabilities } from "../product/useProductCapabilities";
 import { AssembliesEntry } from "./AssembliesEntry";
 import { AssemblyCard } from "./AssemblyCard";
@@ -72,6 +82,8 @@ export default function AssembliesScreen() {
 }
 
 function AssembliesContent() {
+	const [section, setSection] = useState<AssemblySection>("mine");
+	const [linking, setLinking] = useState(false);
 	const { colors, rtl } = useProductStyle();
 	const { t } = useTranslation();
 	const searchVersion = useRef(0);
@@ -156,6 +168,7 @@ function AssembliesContent() {
 
 	useEffect(() => {
 		if (
+			section === "discover" &&
 			account?.admitted &&
 			account.onboarding_complete &&
 			(kind === "online" || hasAssemblyLocation(account.profile))
@@ -165,6 +178,7 @@ function AssembliesContent() {
 			searchVersion.current++;
 		};
 	}, [
+		section,
 		account?.id,
 		account?.admitted,
 		account?.onboarding_complete,
@@ -184,7 +198,7 @@ function AssembliesContent() {
 		await productApi.request(`/assemblies/${assembly.id}/${action}`, {
 			method: action === "join" ? "POST" : "DELETE",
 		});
-		await load();
+		if (section === "discover") await load();
 		await refresh();
 	}
 
@@ -385,320 +399,328 @@ function AssembliesContent() {
 			) : (
 				<>
 					<QuietTabs
-						active={kind}
+						active={section}
+						onSelect={(next) => {
+							setError("");
+							setSection(next);
+						}}
 						disabled={busy}
-						onSelect={setKind}
-						items={[
-							{
-								key: "in_person",
-								label: t("assemblies.kind.in_person"),
-								testID: "assemblies-tab-local",
-							},
-							{
-								key: "online",
-								label: t("assemblies.kind.online"),
-								testID: "assemblies-tab-online",
-							},
-						]}
+						items={assemblySections.map((key) => ({
+							key,
+							label: t(`assemblies.sections.${key}`),
+							testID: `assemblies-section-${key}`,
+						}))}
 					/>
+					{section === "mine" ? (
+						<>
+							{pinned.status === "loading" ? (
+								<SkeletonRow />
+							) : pinned.status === "error" ? (
+								<View style={{ gap: 8 }}>
+									<Copy>{t(pinned.message)}</Copy>
+									<QuietButton
+										label={t("common.retry")}
+										disabled={busy}
+										onPress={() =>
+											void run(() => assembliesApi.pinned(account, setPinned))
+										}
+									/>
+								</View>
+							) : pinned.assemblies.length > 0 ? (
+								<View style={{ gap: 4 }}>
+									{pinned.assemblies.map((assembly) => (
+										<ListRow
+											key={assembly.id}
+											testID={`pinned-assembly-${assembly.id}`}
+											leading={
+												assembly.kind === "online" ? (
+													<Globe
+														size={22}
+														color={colors.primaryDeep}
+														strokeWidth={1.7}
+													/>
+												) : (
+													<Users
+														size={22}
+														color={colors.primaryDeep}
+														strokeWidth={1.7}
+													/>
+												)
+											}
+											title={assembly.name}
+											meta={`${assembly.city || t("assemblies.kind.online")} · ${t(assemblyMembershipLabel(assembly.member_state))}`}
+											onPress={() =>
+												void run(() => open(assembly, assembly.can_manage))
+											}
+										/>
+									))}
+								</View>
+							) : (
+								<Copy>{t("assemblies.mine.empty")}</Copy>
+							)}
 
-					{kind === "in_person" ? (
-						<Pressable
-							testID="assemblies-area-row"
-							accessibilityRole="button"
-							accessibilityLabel={t("assemblies.discovery.changeCityRadius")}
-							onPress={() => setChangeArea(true)}
-							style={{
-								flexDirection: rtl ? "row-reverse" : "row",
-								alignItems: "center",
-								gap: 6,
-							}}
-						>
-							<MapPin size={14} color={colors.textSecondary} />
-							<Text
-								style={{
-									fontFamily: "Inter_400Regular",
-									fontSize: 13,
-									color: colors.textSecondary,
-								}}
-							>
-								{account.profile.city || t("assemblies.discovery.selectCity")} ·{" "}
-								{t("assemblies.discovery.distance", { distance: radius })}
-							</Text>
-						</Pressable>
-					) : null}
-
-					{pinned.status === "loading" ? (
-						<SkeletonRow />
-					) : pinned.status === "error" ? (
-						<View style={{ gap: 8 }}>
-							<Copy>{t(pinned.message)}</Copy>
-							<QuietButton
-								label={t("common.retry")}
-								disabled={busy}
-								onPress={() =>
-									void run(() => assembliesApi.pinned(account, setPinned))
-								}
-							/>
-						</View>
-					) : pinned.assemblies.length > 0 ? (
-						<View style={{ gap: 4 }}>
-							<Text
-								accessibilityRole="header"
-								style={{
-									fontFamily: "Inter_600SemiBold",
-									fontSize: 13,
-									color: colors.textSecondary,
-									textAlign: rtl ? "right" : "left",
-								}}
-							>
-								{t("assemblies.mine.title")}
-							</Text>
-							{pinned.assemblies.map((assembly) => (
-								<ListRow
-									key={assembly.id}
-									testID={`pinned-assembly-${assembly.id}`}
-									leading={
-										assembly.kind === "online" ? (
-											<Globe
-												size={22}
-												color={colors.primaryDeep}
-												strokeWidth={1.7}
-											/>
-										) : (
-											<Users
-												size={22}
-												color={colors.primaryDeep}
-												strokeWidth={1.7}
-											/>
-										)
-									}
-									title={assembly.name}
-									meta={`${assembly.city || t("assemblies.kind.online")} · ${t(assemblyMembershipLabel(assembly.member_state))}`}
-									onPress={() =>
-										void run(() => open(assembly, assembly.can_manage))
-									}
-								/>
-							))}
-						</View>
-					) : null}
-
-					{account.profile.experience === "starting" ? (
-						<View style={{ gap: 6, paddingVertical: 6 }}>
-							<Text
-								style={{
-									fontFamily: "Inter_600SemiBold",
-									fontSize: 13,
-									color: colors.textSecondary,
-									textAlign: rtl ? "right" : "left",
-								}}
-							>
-								{t("assemblies.v2.starting.eyebrow")}
-							</Text>
-							<Copy>{t("assemblies.discovery.startingNotice")}</Copy>
-						</View>
-					) : null}
-
-					{kind === "in_person" && !hasAssemblyLocation(account.profile) ? (
-						<Copy>{t("assemblies.discovery.cityRequired")}</Copy>
-					) : null}
-
-					{searching ? (
-						<View>
-							<SkeletonRow />
-							<SkeletonRow />
-							<SkeletonRow />
-						</View>
-					) : (
-						<DiscoveryResults
-							assemblies={unpinnedAssemblies(account, assemblies)}
-							people={people}
-							kind={kind}
-							searched={searched}
-							busy={busy}
-							onOpen={(assembly) => void run(() => open(assembly))}
-							onContact={(url) => void run(() => Linking.openURL(url))}
-							onChangeArea={() => setChangeArea(true)}
-							onRefresh={() => void load()}
-						/>
-					)}
-
-					{canCreateAssembly(account) ? (
-						<QuietButton
-							testID="assemblies-create-trigger"
-							label={t("assemblies.v2.create.action")}
-							disabled={busy}
-							onPress={() => setCreateOpen(true)}
-						/>
-					) : account.profile.experience === "leader" &&
-						!account.leader_verified ? (
-						<Card>
-							<Copy>{t("assemblies.endorsements.creationRequirement")}</Copy>
-							<Field
-								label={t("assemblies.endorsements.findLabel")}
-								value={endorser}
-								onChange={setEndorser}
-							/>
-							<Action
-								label={t("assemblies.endorsements.find")}
-								disabled={busy}
-								onPress={() =>
-									void run(async () => {
-										setLeaders(await assembliesApi.leaders(endorser));
-									})
-								}
-							/>
-							{leaders.map((leader) => (
-								<Action
-									key={leader.id}
+							{canCreateAssembly(account) ? (
+								<QuietButton
+									testID="assemblies-create-trigger"
+									label={t("assemblies.v2.create.action")}
 									disabled={busy}
-									label={t("assemblies.endorsements.ask", {
-										name: leader.name,
-									})}
-									onPress={() =>
-										void run(async () => {
-											await productApi.request("/endorsements", {
-												method: "POST",
-												body: { leader_id: leader.id },
-											});
-											setLeaders([]);
-										})
-									}
+									onPress={() => setCreateOpen(true)}
 								/>
-							))}
-						</Card>
-					) : null}
-
-					<View style={{ paddingTop: 12 }}>
-						<ToggleRow
-							title={t("assemblies.onboarding.visibleNearby")}
-							description={t("assemblies.workspace.hiddenByDefault")}
-							disabled={busy}
-							value={account.discoverable}
-							onValueChange={(value) =>
-								void run(async () => {
-									await productApi.request("/account", {
-										method: "PATCH",
-										body: { discoverable: value },
-									});
-									await refresh();
-								})
-							}
-						/>
-						<ToggleRow
-							title={t("assemblies.workspace.shareContact")}
-							description={
-								!account.providers.includes("telegram")
-									? t("assemblies.workspace.linkTelegram")
-									: t("assemblies.workspace.shareContactCopy")
-							}
-							disabled={busy || !account.providers.includes("telegram")}
-							value={account.contact_visible}
-							onValueChange={(contact_visible) =>
-								void run(async () => {
-									await productApi.request("/account", {
-										method: "PATCH",
-										body: { contact_visible },
-									});
-									await refresh();
-								})
-							}
-						/>
-					</View>
-
-					{canSeeEndorsements(account) ? (
-						<QuietButton
-							label={t("assemblies.endorsements.list")}
-							disabled={busy}
-							onPress={() =>
-								void run(async () => {
-									setEndorsements(
-										(
-											await productApi.request<{
-												endorsements: typeof endorsements;
-											}>("/endorsements")
-										).endorsements,
-									);
-								})
-							}
-						/>
-					) : null}
-
-					{endorsements.map((item) => (
-						<Card key={item.id}>
-							<Copy>
-								{item.applicant_name} · {item.leader_name} ·{" "}
-								{t(endorsementStateLabel(item.state))}
-							</Copy>
-							{item.state === "declined" ? (
-								<Copy>{t("assemblies.endorsements.contactSupport")}</Copy>
-							) : null}
-							{item.can_decide
-								? (["accepted", "declined"] as const).map((state) => (
+							) : account.profile.experience === "leader" &&
+								!account.leader_verified ? (
+								<Card>
+									<Copy>
+										{t("assemblies.endorsements.creationRequirement")}
+									</Copy>
+									<Field
+										label={t("assemblies.endorsements.findLabel")}
+										value={endorser}
+										onChange={setEndorser}
+									/>
+									<Action
+										label={t("assemblies.endorsements.find")}
+										disabled={busy}
+										onPress={() =>
+											void run(async () => {
+												setLeaders(await assembliesApi.leaders(endorser));
+											})
+										}
+									/>
+									{leaders.map((leader) => (
 										<Action
-											key={state}
+											key={leader.id}
 											disabled={busy}
-											label={t(
-												state === "accepted"
-													? "assemblies.endorsements.accept"
-													: "assemblies.endorsements.decline",
-											)}
+											label={t("assemblies.endorsements.ask", {
+												name: leader.name,
+											})}
 											onPress={() =>
 												void run(async () => {
-													await productApi.request(`/endorsements/${item.id}`, {
-														method: "PATCH",
-														body: { state },
+													await productApi.request("/endorsements", {
+														method: "POST",
+														body: { leader_id: leader.id },
 													});
-													setEndorsements(
-														(
-															await productApi.request<{
-																endorsements: typeof endorsements;
-															}>("/endorsements")
-														).endorsements,
-													);
-													await refresh();
+													setLeaders([]);
 												})
 											}
 										/>
-									))
-								: null}
-						</Card>
-					))}
+									))}
+								</Card>
+							) : null}
 
-					{account.settings.telegram_notifications === true ? (
-						<QuietButton
-							label={t("assemblies.workspace.disableTelegramNotifications")}
-							disabled={busy}
-							onPress={() =>
-								void run(async () => {
-									await productApi.request(
-										"/account/notification_preferences",
-										{ method: "PATCH", body: { enabled: false } },
-									);
-									await refresh();
-								})
-							}
-						/>
+							{canSeeEndorsements(account) ? (
+								<QuietButton
+									label={t("assemblies.endorsements.list")}
+									disabled={busy}
+									onPress={() =>
+										void run(async () => {
+											setEndorsements(
+												(
+													await productApi.request<{
+														endorsements: typeof endorsements;
+													}>("/endorsements")
+												).endorsements,
+											);
+										})
+									}
+								/>
+							) : null}
+
+							{endorsements.map((item) => (
+								<Card key={item.id}>
+									<Copy>
+										{item.applicant_name} · {item.leader_name} ·{" "}
+										{t(endorsementStateLabel(item.state))}
+									</Copy>
+									{item.state === "declined" ? (
+										<Copy>{t("assemblies.endorsements.contactSupport")}</Copy>
+									) : null}
+									{item.can_decide
+										? (["accepted", "declined"] as const).map((state) => (
+												<Action
+													key={state}
+													disabled={busy}
+													label={t(
+														state === "accepted"
+															? "assemblies.endorsements.accept"
+															: "assemblies.endorsements.decline",
+													)}
+													onPress={() =>
+														void run(async () => {
+															await productApi.request(
+																`/endorsements/${item.id}`,
+																{
+																	method: "PATCH",
+																	body: { state },
+																},
+															);
+															setEndorsements(
+																(
+																	await productApi.request<{
+																		endorsements: typeof endorsements;
+																	}>("/endorsements")
+																).endorsements,
+															);
+															await refresh();
+														})
+													}
+												/>
+											))
+										: null}
+								</Card>
+							))}
+
+							<QuietButton
+								label={t("assemblies.workspace.notifications")}
+								disabled={busy}
+								onPress={() =>
+									void run(async () => {
+										const result = await productApi.request<{
+											notifications: { id: string; kind: string }[];
+										}>("/account/notifications");
+										setNotifications(result.notifications);
+									})
+								}
+							/>
+							{notifications.map((n) => (
+								<Copy key={n.id}>{t(notificationText(n.kind))}</Copy>
+							))}
+						</>
+					) : section === "discover" ? (
+						<>
+							<QuietTabs
+								active={kind}
+								disabled={busy}
+								onSelect={setKind}
+								items={[
+									{
+										key: "in_person",
+										label: t("assemblies.kind.in_person"),
+										testID: "assemblies-tab-local",
+									},
+									{
+										key: "online",
+										label: t("assemblies.kind.online"),
+										testID: "assemblies-tab-online",
+									},
+								]}
+							/>
+							{kind === "in_person" ? (
+								<Pressable
+									testID="assemblies-area-row"
+									accessibilityRole="button"
+									accessibilityLabel={t(
+										"assemblies.discovery.changeCityRadius",
+									)}
+									onPress={() => setChangeArea(true)}
+									style={{
+										flexDirection: rtl ? "row-reverse" : "row",
+										alignItems: "center",
+										gap: 6,
+									}}
+								>
+									<MapPin size={14} color={colors.textSecondary} />
+									<Text
+										style={{
+											fontFamily: "Inter_400Regular",
+											fontSize: 13,
+											color: colors.textSecondary,
+										}}
+									>
+										{account.profile.city ||
+											t("assemblies.discovery.selectCity")}{" "}
+										· {t("assemblies.discovery.distance", { distance: radius })}
+									</Text>
+								</Pressable>
+							) : null}
+							{account.profile.experience === "starting" ? (
+								<Copy>{t("assemblies.discovery.startingNotice")}</Copy>
+							) : null}
+							{kind === "in_person" && !hasAssemblyLocation(account.profile) ? (
+								<Copy>{t("assemblies.discovery.cityRequired")}</Copy>
+							) : searching ? (
+								<View>
+									<SkeletonRow />
+									<SkeletonRow />
+									<SkeletonRow />
+								</View>
+							) : (
+								<DiscoveryResults
+									assemblies={unpinnedAssemblies(account, assemblies)}
+									people={people}
+									kind={kind}
+									searched={searched}
+									busy={busy}
+									onOpen={(assembly) => void run(() => open(assembly))}
+									onContact={(url) => void run(() => Linking.openURL(url))}
+									onChangeArea={() => setChangeArea(true)}
+									onRefresh={() => void load()}
+								/>
+							)}
+						</>
 					) : (
-						<SignIn link telegramNotifications />
+						<>
+							<ListRow
+								leading={<Link2 size={22} color={colors.primaryDeep} />}
+								title={t("assemblies.workspace.linkedIdentities")}
+								meta={account.providers.join(", ")}
+								onPress={() => setLinking(!linking)}
+							/>
+							{linking ? <SignIn link /> : null}
+							<View>
+								<ToggleRow
+									title={t("assemblies.workspace.visibleNearby")}
+									disabled={busy}
+									value={account.discoverable}
+									onValueChange={(value) =>
+										void run(async () => {
+											await productApi.request("/account", {
+												method: "PATCH",
+												body: { discoverable: value },
+											});
+											await refresh();
+										})
+									}
+								/>
+								<ToggleRow
+									title={t("assemblies.workspace.shareContact")}
+									description={
+										!account.providers.includes("telegram")
+											? t("assemblies.workspace.linkTelegram")
+											: t("assemblies.workspace.shareContactCopy")
+									}
+									disabled={busy || !account.providers.includes("telegram")}
+									value={account.contact_visible}
+									onValueChange={(contact_visible) =>
+										void run(async () => {
+											await productApi.request("/account", {
+												method: "PATCH",
+												body: { contact_visible },
+											});
+											await refresh();
+										})
+									}
+								/>
+							</View>
+
+							{account.settings.telegram_notifications === true ? (
+								<QuietButton
+									label={t("assemblies.workspace.disableTelegramNotifications")}
+									disabled={busy}
+									onPress={() =>
+										void run(async () => {
+											await productApi.request(
+												"/account/notification_preferences",
+												{ method: "PATCH", body: { enabled: false } },
+											);
+											await refresh();
+										})
+									}
+								/>
+							) : (
+								<SignIn link telegramNotifications />
+							)}
+						</>
 					)}
-
-					<QuietButton
-						label={t("assemblies.workspace.notifications")}
-						disabled={busy}
-						onPress={() =>
-							void run(async () => {
-								const result = await productApi.request<{
-									notifications: { id: string; kind: string }[];
-								}>("/account/notifications");
-								setNotifications(result.notifications);
-							})
-						}
-					/>
-					{notifications.map((n) => (
-						<Copy key={n.id}>{t(notificationText(n.kind))}</Copy>
-					))}
-
 					<SheetModal
 						testID="create-assembly-sheet"
 						visible={createOpen}
@@ -778,7 +800,6 @@ function AssembliesContent() {
 									setCreationMeeting("");
 									setCreateOpen(false);
 									await refresh();
-									await load();
 									await open(created, true);
 								})
 							}

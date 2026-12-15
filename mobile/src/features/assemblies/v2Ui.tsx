@@ -88,6 +88,7 @@ export function QuietTabs<T extends string>({
 						disabled={disabled}
 						onPress={() => onSelect(item.key)}
 						style={{
+							flexShrink: 1,
 							paddingVertical: 10,
 							borderBottomWidth: 2,
 							borderColor: selected ? colors.primary : "transparent",

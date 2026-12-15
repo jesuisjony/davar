@@ -1,6 +1,6 @@
 ---
 id: assemblies
-title: "Qahal v2 assemblies flows: access, area slider, withdraw confirm, founding year, add person"
+title: "Qahal v2 assemblies flows: sections, access, area slider, withdraw confirm, founding year, add person"
 description: >
   Verifies the guest access screen and authenticated Qahal v2 flows: free radius
   slider in Set area, 18B withdraw request confirmation, 20 founding year edit,
@@ -20,11 +20,24 @@ steps:
   - app.see: { text: "Back" }
   - app.press: Back
   - app.deeplink: "davar://auth/callback?code=qa-leader"
+  - app.see: { testId: pinned-assembly-palermo, timeoutMs: 10000 }
+  - app.see: { text: "Linked identities", absent: true }
+  - app.see: { testId: assemblies-area-row, absent: true }
+  - app.press: "#assemblies-section-settings"
+  - app.see: { text: "Linked identities" }
+  - app.see: { text: "Share my Telegram contact" }
+  - app.see: { text: "Allow Telegram notifications" }
+  - app.press: "Linked identities"
+  - app.see: { testId: sign-in-email }
+  - app.press: "#assemblies-section-discover"
+  - app.see: { text: "Linked identities", absent: true }
   - app.see: { testId: assemblies-area-row, timeoutMs: 10000 }
   - app.press: "#assemblies-area-row"
   - app.see: { testId: radius-slider, timeoutMs: 5000 }
   - app.see: { testId: radius-value-text, timeoutMs: 5000 }
   - app.press: "#save-area-button"
+  - app.see: { testId: assemblies-area-row }
+  - app.press: "#assemblies-section-mine"
   - app.see: { testId: pinned-assembly-pending-1, timeoutMs: 5000 }
   - app.press: "#pinned-assembly-pending-1"
   - app.see: { testId: assembly-withdraw-trigger, timeoutMs: 5000 }
@@ -49,6 +62,6 @@ steps:
   - app.see: { text: "Miriam", timeoutMs: 5000 }
 
 expected: |
-  Guest reaches sign-in with Continue at seven digits and automatically at eight. An authenticated leader can open the free
+  Guest reaches sign-in with Continue at seven digits and automatically at eight. An authenticated leader can link identities only in Settings, open the free
   radius slider, confirm join request withdrawal via 18B, edit the founding year
   on Manage (20), and add a person via the 21B sheet.

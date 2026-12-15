@@ -78,29 +78,15 @@ export function ProductScreen({
 					account={account}
 					onAccount={setAccount}
 					language={language}
+					signIn={signIn}
+					signOut={button(
+						t("settings.account.signOut"),
+						() => void run(() => webSession.logout()),
+					)}
 				/>
 			) : (
 				signIn
 			)}
-
-			{account ? (
-				<div className="pt-6 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-4 text-sm text-[var(--text-secondary)]">
-					<details>
-						<summary className="cursor-pointer">Linked identities</summary>
-						<div className="mt-3 space-y-2">
-							<p>{account.providers.join(", ") || "Guest"}</p>
-							{signIn}
-						</div>
-					</details>
-					{button(
-						"Sign out",
-						() =>
-							void run(async () => {
-								await webSession.logout();
-							}),
-					)}
-				</div>
-			) : null}
 		</main>
 	);
 	return (
