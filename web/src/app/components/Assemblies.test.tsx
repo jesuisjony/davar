@@ -110,10 +110,18 @@ const workspace = (
 );
 
 describe("Assemblies discovery and membership UI", () => {
+	test("the city map changes the local search and disappears online", async () => {
+		const ui = render(workspace(reader));
+		await ui.findByRole("heading", { name: "Local QA" });
+		fireEvent.click(ui.getByRole("button", { name: "Widen area" }));
+		await waitFor(() => expect(request.mock.calls.at(-1)?.[0]).toContain("radius_km=30"));
+		fireEvent.click(ui.getByRole("button", { name: "Online" }));
+		expect(ui.queryByRole("button", { name: "Widen area" })).toBeNull();
+	});
 	test("entering Discover loads local assemblies and translates membership states", async () => {
 		const ui = render(workspace(reader));
-		expect(request).not.toHaveBeenCalled();
-		fireEvent.click(ui.getByRole("button", { name: "Discover" }));
+		expect(ui.getByRole("button", { name: "Discover" }).getAttribute("aria-pressed")).toBe("true");
+		expect(request).toHaveBeenCalledTimes(1);
 		await waitFor(() =>
 			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
 		);
@@ -601,6 +609,7 @@ describe("Assemblies leader path and notifications", () => {
 	});
 	test("endorsement requests appear only on the leader path", async () => {
 		const member = render(workspace(reader));
+		fireEvent.click(member.getByRole("button", { name: "My assemblies" }));
 		await waitFor(() =>
 			expect(
 				member.getByText("You have not joined an assembly yet."),
@@ -612,6 +621,7 @@ describe("Assemblies leader path and notifications", () => {
 		cleanup();
 		for (const account of [applicant, verified]) {
 			const ui = render(workspace(account));
+		fireEvent.click(ui.getByRole("button", { name: "My assemblies" }));
 			await waitFor(() =>
 				expect(
 					ui.getByText("You have not joined an assembly yet."),
@@ -633,6 +643,7 @@ describe("Assemblies leader path and notifications", () => {
 			return { assemblies: [local], people: [] } as never;
 		});
 		const ui = render(workspace(applicant));
+		fireEvent.click(ui.getByRole("button", { name: "My assemblies" }));
 		await waitFor(() =>
 			expect(ui.getByText("You have not joined an assembly yet.")).toBeTruthy(),
 		);
@@ -678,6 +689,7 @@ describe("Assemblies leader path and notifications", () => {
 		});
 		const onAccount = spyOn({ update: accountChanged }, "update");
 		const ui = render(workspace(enabled, onAccount));
+		fireEvent.click(ui.getByRole("button", { name: "My assemblies" }));
 		await waitFor(() =>
 			expect(ui.getByText("You have not joined an assembly yet.")).toBeTruthy(),
 		);
@@ -722,6 +734,7 @@ describe("Assemblies leader path and notifications", () => {
 			return { assemblies: [local], people: [] } as never;
 		});
 		const ui = render(workspace(reader));
+		fireEvent.click(ui.getByRole("button", { name: "My assemblies" }));
 		await waitFor(() =>
 			expect(ui.getByText("You have not joined an assembly yet.")).toBeTruthy(),
 		);
@@ -1012,6 +1025,7 @@ describe("Hebrew assemblies workspace", () => {
 				language="he"
 			/>,
 		);
+		fireEvent.click(ui.getByRole("button", { name: he.assemblies.sections.mine }));
 		expect(await ui.findByText(he.assemblies.mine.empty)).toBeTruthy();
 		fireEvent.click(
 			ui.getByRole("button", { name: he.assemblies.sections.discover }),
@@ -1169,7 +1183,7 @@ test("opening the email in a fresh tab redeems the invitation and opens assembli
 	dom.history.replaceState(null, "", `?code=${crypto.randomUUID()}`);
 	const next = render(screen);
 	expect(
-		(await next.findByRole("button", { name: "My assemblies" })).getAttribute(
+		(await next.findByRole("button", { name: "Discover" })).getAttribute(
 			"aria-pressed",
 		),
 	).toBe("true");

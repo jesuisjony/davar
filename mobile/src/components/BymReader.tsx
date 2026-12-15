@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Linking, Modal, Pressable, ScrollView, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { bymBooks, bymChapter, bymCredit, bymUrl, type BymBook } from "@davar/shared/bym";
+import { bymBooks, loadBymBook, bymChapter, bymCredit, bymUrl, type BymBook } from "@davar/shared/bym";
 import { staticDataRequest } from "@/src/services/api";
 import { getColors } from "@/src/theme";
 import { useAppStore } from "@/src/store/useAppStore";
@@ -16,12 +16,7 @@ export function BymReader({ color }: { color: string }) {
   const selected = bymBooks[index];
   useEffect(() => {
     if (!selected) return;
-    let current = true;
-    staticDataRequest<BymBook>(`bym/${selected.book_id}.json`).then(
-      (data) => { if (current) setBook(data); },
-      () => { if (current) setFailed(true); },
-    );
-    return () => { current = false; };
+    return loadBymBook(staticDataRequest<BymBook>(`bym/${selected.book_id}.json`), setBook, setFailed);
   }, [selected]);
   const back = () => {
     if (number) setNumber(0);
