@@ -135,6 +135,12 @@ def validate(rows, findings, texts, corrections, index):
         elif finding and image["path"] not in {image_key(c["output_image"]) for c in finding["crops"] if c.get("output_image")} | {
                 image_key(p) for p in finding["page_images"]}:
             errors.append(f"{where}: image is not evidence for this verse")
+        if "identical_pages" in row:
+            pages = {image_key(p) for p in finding["page_images"]} if finding else set()
+            if (len(pages) < 2 or sorted(pages) != row["identical_pages"]
+                    or image.get("path") not in pages
+                    or any(index.get(p, {}).get("sha256") != image.get("sha256") for p in pages)):
+                errors.append(f"{where}: duplicate page evidence changed")
         reference = row.get("correction")
         if rule.requires_correction != (reference is not None):
             errors.append(f"{where}: correction reference is required exactly when disposition is corrected")

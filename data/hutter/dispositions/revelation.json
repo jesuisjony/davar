@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "revelation",
+  "dispositions": [
+    {
+      "chapter": 22,
+      "verse": 20,
+      "finding_id": "hutter:95fe4dbbdac044c2",
+      "text_sha256": "51ae8241837a85e619a96a4b172f36d6d0b3038d04264265d4ca492d1807bacf",
+      "error_class": "multi_page_extraction_review",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/revelation/000150.png",
+        "sha256": "d9a00335f22ebbbdf6805b4f6b3500ae82a285bc840fbcc33f80a1c0faebe599"
+      },
+      "identical_pages": [
+        "hebrew/revelation/000150.png",
+        "hebrew/revelation/000152.png"
+      ],
+      "rationale": "The two indexed page files are byte-identical. The single Hebrew column shows verse 20 followed by verse 21 and the closing formula. Both verse blocks are complete on this page. Retain the current segmentation. This does not adjudicate wording or pointing."
+    },
+    {
+      "chapter": 22,
+      "verse": 21,
+      "finding_id": "hutter:a6361aec00c4c123",
+      "text_sha256": "30d93f89946df8e1b987ce0f880510e61f94e4052b57a9b98b2d86eb353c68ea",
+      "error_class": "multi_page_extraction_review",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/revelation/000150.png",
+        "sha256": "d9a00335f22ebbbdf6805b4f6b3500ae82a285bc840fbcc33f80a1c0faebe599"
+      },
+      "identical_pages": [
+        "hebrew/revelation/000150.png",
+        "hebrew/revelation/000152.png"
+      ],
+      "rationale": "The two indexed page files are byte-identical. The single Hebrew column shows verse 20 followed by verse 21 and the closing formula. Both verse blocks are complete on this page. Retain the current segmentation. This does not adjudicate wording or pointing."
+    }
+  ]
+}

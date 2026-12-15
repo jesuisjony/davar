@@ -111,3 +111,29 @@ def test_review_ledger_spans_all_27_books_and_keeps_verifiable_provenance():
     flagged = {(f["book"], f["chapter"], f["verse"]) for f in audit(ROOT)["findings"]
                if f["error_class"] == "pointing_unverified"}
     assert flagged == {key for key, row in governing.items() if row["review_status"] == "letters_confirmed"}
+
+
+def test_review_comparison_preserves_final_forms_and_separates_marks():
+    from scripts.hutter.review_queue import differences
+
+    assert differences("מלך", "מלכ") == ["consonants"]
+    assert differences("אָב", "אב") == ["marks"]
+    assert differences("א ב", "אב") == ["boundaries", "punctuation_or_spacing"]
+    assert differences("אב׃", "אב") == ["punctuation_or_spacing"]
+    assert differences("בָּ", "בָּ") == []
+    assert differences("אב", None) == []
+
+
+def test_duplicate_page_decision_requires_both_hashes():
+    from scripts.hutter import dispositions as disp
+
+    pages = ["hebrew/example/1.png", "hebrew/example/2.png"]
+    finding = dict(finding_id="id", book="example", chapter=1, verse=1, error_class="multi_page_extraction_review",
+                   crops=[], page_images=[disp.local_path(p) for p in pages])
+    row = dict(finding, disposition="verified_current", reviewer="reviewer", rationale="same page",
+               image={"path": pages[0], "sha256": "a"}, identical_pages=pages, text_sha256=disp.sha256_text("v"))
+    index = {p: {"sha256": "a"} for p in pages}
+    args = ([row], [finding], {("example", 1, 1): "v"}, [], index)
+    assert not disp.validate(*args)
+    index[pages[1]]["sha256"] = "b"
+    assert "duplicate page evidence changed" in disp.validate(*args)[0]
