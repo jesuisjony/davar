@@ -1,7 +1,5 @@
-import { productApi } from "../../services/productApi";
-import { checkAssemblyName } from "@davar/shared/assemblyName";
 import { Check, UserRound } from "lucide-react";
-import { type ReactNode, useEffect, useState } from "react";
+import { type ReactNode, useState } from "react";
 import type { Account } from "@davar/shared/productContracts";
 import {
 	qahalQuestionIds,
@@ -9,6 +7,9 @@ import {
 	type qahalOnboardingStep,
 } from "@davar/shared/qahalQuestions";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
+import { productApi } from "../../services/productApi";
+import { checkAssemblyName } from "@davar/shared/assemblyName";
+import { useEffect as useNameEffect } from "react";
 import { NearbyVisibility } from "./NearbyVisibility";
 import type { AssemblyButton } from "./types";
 
@@ -39,7 +40,7 @@ export function AssemblyOnboarding({
 	const next = keys.find((key) => profile.answers?.[key] === undefined);
 	const [hint, setHint] = useState("");
 	const checkingName = step === "name";
-	useEffect(() => {
+	useNameEffect(() => {
 		if (checkingName) return checkAssemblyName(productApi, name, language, setHint);
 	}, [checkingName, name, language]);
 

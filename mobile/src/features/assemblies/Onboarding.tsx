@@ -1,11 +1,12 @@
-import { checkAssemblyName } from "@davar/shared/assemblyName";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Text, View } from "react-native";
 import { UserRound } from "lucide-react-native";
 import {
 	qahalQuestionIds,
 	qahalQuestionKey,
 } from "@davar/shared/qahalQuestions";
+import { checkAssemblyName } from "@davar/shared/assemblyName";
+import { useEffect as useNameEffect } from "react";
 import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { productApi, useSession } from "../account/session";
@@ -56,7 +57,7 @@ export function Onboarding() {
 	const next = questions.find((key) => profile.answers?.[key] === undefined);
 	const [hint, setHint] = useState("");
 	const checkingName = !!profile.experience && !next && !profile.gender;
-	useEffect(() => {
+	useNameEffect(() => {
 		if (checkingName) return checkAssemblyName(productApi, name, language, setHint);
 	}, [checkingName, name, language]);
 
