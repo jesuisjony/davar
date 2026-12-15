@@ -1,5 +1,5 @@
 import { assembliesAccess } from "@davar/shared/destinations";
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { ProductSignIn } from "../features/account/ProductSignIn";
 import { useWebSession } from "../features/account/useWebSession";
 import { AssembliesWorkspace } from "../features/assemblies/AssembliesWorkspace";
@@ -7,6 +7,10 @@ import { productControls } from "../features/product/controls";
 import { useProductCapabilities } from "../hooks/useProductCapabilities";
 import { useTranslation } from "../hooks/useTranslation";
 import { webSession } from "../services/productApi";
+import {
+	rememberEmailInvitation,
+	restoreEmailInvitation,
+} from "../utils/assembliesEntryStorage";
 import { AssembliesEntry } from "./AssembliesEntry";
 export function ProductScreen({
 	language,
@@ -16,7 +20,20 @@ export function ProductScreen({
 }) {
 	const { capabilities, ready } = useProductCapabilities();
 	const { t } = useTranslation(language);
-	const { account, ready: sessionReady, error: sessionError } = useWebSession();
+	const {
+		account,
+		ready: sessionReady,
+		error: sessionError,
+		callback,
+		expiredLink,
+	} = useWebSession();
+	const [restored, setRestored] = useState(!callback);
+	useEffect(() => {
+		if (callback) {
+			restoreEmailInvitation();
+			setRestored(true);
+		}
+	}, [callback]);
 	const setAccount = webSession.setAccount;
 	const [error, setError] = useState("");
 	const [busy, setBusy] = useState(false);
@@ -39,8 +56,10 @@ export function ProductScreen({
 			busy={busy}
 			run={run}
 			onStatus={setError}
+			onEmailSent={rememberEmailInvitation}
 		/>
 	);
+	if (!restored || (callback && !sessionReady)) return null;
 	if (assembliesAccess(capabilities, ready) !== "open") return null;
 	const content = (
 		<main
@@ -90,7 +109,12 @@ export function ProductScreen({
 			account={account}
 			onAccount={setAccount}
 			sessionReady={sessionReady}
-			sessionError={error || sessionError || ""}
+			expiredLink={expiredLink}
+			sessionError={
+				error ||
+				(expiredLink ? t("settings.account.expiredLink") : sessionError) ||
+				""
+			}
 			signIn={signIn}
 		>
 			{content}

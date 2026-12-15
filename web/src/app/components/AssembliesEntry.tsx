@@ -35,6 +35,7 @@ export function AssembliesEntry({
 	onAccount,
 	sessionReady,
 	sessionError,
+	expiredLink,
 	signIn,
 	children,
 }: {
@@ -43,17 +44,20 @@ export function AssembliesEntry({
 	onAccount: (account: Account) => void;
 	sessionReady: boolean;
 	sessionError: string;
+	expiredLink?: boolean;
 	signIn: ReactNode;
 	children: ReactNode;
 }) {
 	const { t, isRTL } = useTranslation(language);
 	const [code, setCode] = useState(() => loadPendingAssemblyCode() || "");
 	const [stage, setStage] = useState<EntryStage>(() =>
-		hasSeenAssembliesSplash()
-			? loadPendingAssemblyCode()
-				? "signIn"
-				: "home"
-			: "splash",
+		expiredLink
+			? "signIn"
+			: hasSeenAssembliesSplash()
+				? loadPendingAssemblyCode()
+					? "signIn"
+					: "home"
+				: "splash",
 	);
 	const [busy, setBusy] = useState(false);
 	const [pasting, setPasting] = useState(false);

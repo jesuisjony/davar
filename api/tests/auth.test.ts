@@ -1,3 +1,4 @@
+import { authAttempts } from "../src/db/schema.js";
 import { beforeEach, describe, expect, test } from "bun:test";
 import {
 	authHeaders,
@@ -131,6 +132,33 @@ describe("email magic link state machine", () => {
 		);
 		expect(replay.status).toBe(401);
 		expect(await replay.json()).toEqual({ error: { code: "expired_or_used_link" } });
+	});
+
+	test.each(["expired", "used"])("browser returns to assemblies when the email link is %s", async (status) => {
+		const { app, deps, outbox } = makeTestContext();
+		const returnUri = "https://app.example.test/assemblies";
+		deps.config.authReturnUris.push(returnUri);
+		const start = await app.request("/api/v1/auth/email/start", {
+			method: "POST",
+			headers: { "Content-Type": "application/json" },
+			body: JSON.stringify({ return_uri: returnUri, email: "reader@example.test" }),
+		});
+		expect(start.status).toBe(200);
+		const link = outbox[0]?.body.split(/\s/).find((word) => word.startsWith("http")) ?? "";
+		const open = () => app.request(link, { headers: { Accept: "text/html" }, redirect: "manual" });
+		if (status === "expired") {
+			await deps.db.update(authAttempts).set({ expiresAt: new Date(0) });
+		} else {
+			const fresh = await open();
+			expect(fresh.status).toBe(302);
+			const location = new URL(fresh.headers.get("Location") ?? "");
+			expect(location.origin + location.pathname).toBe(returnUri);
+			expect(location.searchParams.has("code")).toBe(true);
+		}
+
+		const retry = await open();
+		expect(retry.status).toBe(302);
+		expect(retry.headers.get("Location")).toBe(returnUri + "?error=expired_or_used_link");
 	});
 
 	test("form_post callbacks resolve like query callbacks", async () => {

@@ -13,7 +13,8 @@ export function AccountScreen({
 }: SettingsScreenProps & { onBack: () => void }) {
 	const { t } = useTranslation(props.language);
 	const unavailable = t("settings.account.unavailable");
-	const { account, error: sessionError } = useWebSession();
+	const expiredMessage = t("settings.account.expiredLink");
+	const { account, expiredLink, error: sessionError } = useWebSession();
 	const [busy, setBusy] = useState(false);
 	const [status, setStatus] = useState("");
 	const run = useCallback(
@@ -31,8 +32,9 @@ export function AccountScreen({
 		[unavailable],
 	);
 	useEffect(() => {
-		if (sessionError) setStatus(unavailable);
-	}, [sessionError, unavailable]);
+		if (expiredLink) setStatus(expiredMessage);
+		else if (sessionError) setStatus(unavailable);
+	}, [expiredLink, sessionError, unavailable, expiredMessage]);
 	const actionClass =
 		"min-h-11 rounded-full border border-[var(--primary)] px-5 py-3 disabled:opacity-50";
 	return (

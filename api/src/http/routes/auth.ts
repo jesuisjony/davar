@@ -140,6 +140,7 @@ authRoutes.post("/:provider/start", async (c) => {
 async function callbackHandler(c: {
 	req: {
 		param(key: string): string;
+		header(key: string): string | undefined;
 		query(): Record<string, string>;
 		method: string;
 		parseBody(): Promise<Record<string, string | File>>;
@@ -164,6 +165,9 @@ async function callbackHandler(c: {
 			provider: c.req.param("provider"),
 			state: params.state,
 			code: params.code,
+			expiredLinkReturnUris: c.req.header("Accept")?.includes("text/html")
+				? config.authReturnUris
+				: undefined,
 			apiPublicUrl: config.apiPublicUrl,
 			primaryKey: config.encryptionPrimaryKey,
 			previousKeys: config.encryptionPreviousKeys,

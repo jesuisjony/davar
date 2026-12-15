@@ -357,6 +357,7 @@
       "linkDescription": "Link another sign-in method",
       "emailLabel": "Email",
       "emailAction": "Send magic link",
+      "expiredLink": "This sign-in link has expired or was already used. Enter your email to request a new link.",
       "emailSent": "Check your email for a sign-in link.",
       "unavailable": "Unable to sign in. Please try again.",
       "signOut": "Sign out",
