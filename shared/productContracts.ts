@@ -140,7 +140,7 @@ export type ChatMessage = {
 		prompt_version?: string;
 		input_hash?: string;
 		material_state?: "generated";
-		locale?: "en" | "es" | "he";
+		locale?: "en" | "es" | "he" | "fr";
 	};
 };
 export type Conversation = {

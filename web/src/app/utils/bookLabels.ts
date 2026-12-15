@@ -96,7 +96,7 @@ export function hebrewBookName(
 export function displayBookName(
 	book: string,
 	books: LoadedBook[],
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): string {
 	if (language !== "es") return formatBookDisplayName(book);
 	const spanish =

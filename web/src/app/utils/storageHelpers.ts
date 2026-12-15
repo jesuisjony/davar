@@ -10,7 +10,7 @@ export interface ReadingStateV2 {
 	book: string;
 	chapter: number;
 	verse: number;
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	besorahLanguage: BesorahLanguage;
 	besorahTextVersion: BesorahTextVersion;
 	theme: "light" | "dark";
@@ -31,14 +31,14 @@ export interface ReadingStateV1 {
 	book?: string;
 	chapter?: number;
 	verse?: number;
-	language?: "en" | "es" | "he";
+	language?: "en" | "es" | "he" | "fr";
 	scrollNavHintCount?: number;
 	desktopScrollHintCount?: number;
 }
 
 const STORAGE_KEY = "davar.readingState";
 
-function resolveDefaultLanguage(): "en" | "es" | "he" {
+function resolveDefaultLanguage(): "en" | "es" | "he" | "fr" {
 	if (typeof window === "undefined" || typeof navigator === "undefined") {
 		return "en";
 	}
@@ -51,6 +51,7 @@ function resolveDefaultLanguage(): "en" | "es" | "he" {
 
 	for (const locale of preferred) {
 		const primaryLanguage = locale.split("-")[0];
+		if (primaryLanguage === "fr") return "fr";
 		if (primaryLanguage === "es") return "es";
 		if (primaryLanguage === "he") return "he";
 		if (primaryLanguage === "en") return "en";

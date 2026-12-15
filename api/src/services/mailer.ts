@@ -19,6 +19,12 @@ export function magicLink(state: string, apiPublicUrl: string): string {
 }
 
 const signInCopy = {
+	fr: {
+		subject: "Connexion à Davar",
+		action: "Se connecter",
+		expiry: "Ce lien expire dans 10 minutes et ne peut servir qu’une fois.",
+		notice: "Si vous n’avez pas demandé ce message, vous pouvez l’ignorer.",
+	},
 	en: {
 		subject: "Sign in to Davar",
 		action: "Sign in",
@@ -40,7 +46,7 @@ const signInCopy = {
 };
 
 function signInMessage(url: string, language?: string) {
-	const lang = language === "es" || language === "he" ? language : "en";
+	const lang = language === "fr" || language === "es" || language === "he" ? language : "en";
 	const dir = lang === "he" ? "rtl" : "ltr";
 	const { subject, action, expiry, notice } = signInCopy[lang];
 	const body = [subject, action, url, expiry, notice].join("\n\n");

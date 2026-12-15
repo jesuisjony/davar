@@ -91,7 +91,7 @@ export function LegalScreen({ kind }: LegalScreenProps) {
   const language = useAppStore((state: AppState) => state.language);
   const colors = getColors(themeMode);
   const styles = useMemo(() => createStyles(colors), [colors]);
-  const doc = useMemo(() => getLegalDoc(kind, language), [kind, language]);
+  const doc = useMemo(() => getLegalDoc(kind, language === "fr" ? "en" : language), [kind, language]);
   const { t } = useTranslation();
   const markdownStyles = useMemo(
     () => ({

@@ -32,6 +32,7 @@ class Locale(str, Enum):
     ES = "es"
     EN = "en"
     HE = "he"
+    FR = "fr"
     PT = "pt"
     AR = "ar"
     FA = "fa"

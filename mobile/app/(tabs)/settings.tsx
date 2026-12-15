@@ -207,6 +207,7 @@ export default function SettingsScreen() {
                 { label: t("languages.en"), value: "en" },
                 { label: t("languages.es"), value: "es" },
                 { label: t("languages.he"), value: "he" },
+                { label: t("languages.fr"), value: "fr" },
               ]}
             />
           </View>

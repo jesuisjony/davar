@@ -16,7 +16,7 @@ export function ProductScreen({
 	language,
 }: {
 	screen: "assemblies";
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 }) {
 	const { capabilities, ready } = useProductCapabilities();
 	const { t } = useTranslation(language);

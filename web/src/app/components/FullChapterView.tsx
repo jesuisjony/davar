@@ -21,7 +21,7 @@ interface FullChapterViewProps {
 	bookName: string;
 	bookNameHebrew: string;
 	chapter: number;
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	hebrewOnly: boolean;
 	translationOnly?: boolean;
 	seferMode?: boolean;
