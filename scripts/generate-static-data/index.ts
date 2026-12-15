@@ -1003,11 +1003,6 @@ const main = async (): Promise<void> => {
   );
   const hutter = await generateHutterChapters();
 
-  await copyFolderJsonFiles(
-    join(DATA_ROOT, "bym", "json"),
-    join(WEB_PUBLIC_DATA_ROOT, "bym"),
-  );
-
   const tthBundle = await copyFolderJsonFiles(
     join(DATA_ROOT, "tth", "json"),
     join(WEB_PUBLIC_DATA_ROOT, "tth"),
