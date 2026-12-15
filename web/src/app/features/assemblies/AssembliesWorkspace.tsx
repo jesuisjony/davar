@@ -327,18 +327,20 @@ export function AssembliesWorkspace({
 						disabled={busy}
 						onChange={(discoverable) => void run(() => save({ discoverable }))}
 					/>
-					<label className="qahal-toggle-row gap-4 has-disabled:opacity-60">
+					<label htmlFor="assembly-shareContact" className="qahal-toggle-row gap-4 has-disabled:opacity-60">
 						<span className="text-[15px] font-medium">{t("assemblies.workspace.shareContact")}</span>
 						<PillToggle
+							id="assembly-shareContact"
 							label={t("assemblies.workspace.shareContact")}
 							value={account.contact_visible}
 							disabled={busy || !account.providers.includes("telegram")}
 							onChange={(contact_visible) => void run(() => save({ contact_visible }))}
 						/>
 					</label>
-					<label className="qahal-toggle-row gap-4 !border-0">
+					<label htmlFor="assembly-telegramNotifications" className="qahal-toggle-row gap-4 !border-0">
 						<span className="text-[15px] font-medium">{t("assemblies.workspace.telegramNotifications")}</span>
 						<PillToggle
+							id="assembly-telegramNotifications"
 							label={t("assemblies.workspace.telegramNotifications")}
 							disabled={busy}
 							value={account.settings.telegram_notifications === true}
