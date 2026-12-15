@@ -8,7 +8,7 @@ import {
 
 export { TTH_BOOK_MAPPING };
 
-export type AppLanguage = "en" | "es" | "he";
+export type AppLanguage = "en" | "es" | "he" | "fr";
 export type BesorahTextVersion = "delitzsch" | "hutter";
 export type TranslationKey = "ts2009" | "tth" | "delitzsch";
 export type TranslationSource = "ts2009" | "tth" | "bes";
@@ -196,12 +196,14 @@ export const shouldHideSuperscripts = (
 };
 
 const MISSING_SPANISH_TRANSLATION_NOTICE: Record<AppLanguage, string> = {
+  fr: "La traduction espagnole de ce texte est en préparation…",
   en: "At the moment we do not have a Spanish translation for this text, we are working on it...",
   es: "Por el momento no contamos con traducción al español de este texto, estamos trabajando en ello...",
   he: "At the moment we do not have a Spanish translation for this text, we are working on it...",
 };
 
 const PSALMS_SUPERSCRIPTION_NOTICE: Record<AppLanguage, string> = {
+  fr: "La traduction présente probablement ce verset comme un titre. Passez au verset suivant.",
   en: "This is probably a title in the translation, go to the next verse...",
   es: "Probablemente este es un título en la traducción, ve al siguiente versículo...",
   he: "This is probably a title in the translation, go to the next verse...",

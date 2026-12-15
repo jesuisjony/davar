@@ -1,6 +1,7 @@
 import en from "../../../locales/en.json";
 import es from "../../../locales/es.json";
 import he from "../../../locales/he.json";
+import fr from "../../../locales/fr.json";
 import { useAppStore, type AppState } from "@/src/store/useAppStore";
 import type { AppLanguage } from "@/src/services/storage";
 import { useCallback } from "react";
@@ -19,6 +20,7 @@ const translations = {
   en,
   es,
   he,
+  fr,
 } as const;
 
 const resolvePath = (

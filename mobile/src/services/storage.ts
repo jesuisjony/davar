@@ -61,7 +61,7 @@ export const saveBookmarks = async (bookmarks: string[]) => {
   await AsyncStorage.setItem(STORAGE_KEYS.bookmarks, JSON.stringify(bookmarks));
 };
 
-export type AppLanguage = "en" | "es" | "he";
+export type AppLanguage = "en" | "es" | "he" | "fr";
 
 const normalizeLanguage = (
   value: string | null | undefined,
@@ -71,6 +71,7 @@ const normalizeLanguage = (
   }
 
   const normalized = value.toLowerCase();
+  if (normalized === "fr" || normalized.startsWith("fr-")) return "fr";
   if (normalized === "es" || normalized.startsWith("es-")) {
     return "es";
   }

@@ -2,7 +2,7 @@ import { BOOKS } from "./books";
 import raw from "./contextualRelationships.json";
 import { parseSourceStrong } from "./greekBesorah";
 
-export type Language = "en" | "es" | "he";
+export type Language = "en" | "es" | "he" | "fr";
 export type VerseRef = { book_id: string; chapter: number; verse: number };
 
 type LexicalSide = {

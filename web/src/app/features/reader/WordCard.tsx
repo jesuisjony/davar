@@ -53,7 +53,7 @@ interface WordCardProps {
 	rootMeaning?: string;
 	rootStrongNumber?: string;
 	prefixes?: string[];
-	language?: "en" | "es" | "he";
+	language?: "en" | "es" | "he" | "fr";
 	instances: WordInstance[];
 	onInstanceClick: (verse: string) => void;
 	isLoading?: boolean;

@@ -41,7 +41,7 @@ interface VerseDisplayProps {
 	bookNameHebrew: string;
 	book: string;
 	chapter: number;
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	onWordClick: (
 		word: WordResponse,
 		context?: { chapter: number; verse: number },

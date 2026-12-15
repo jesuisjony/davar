@@ -112,7 +112,7 @@ export function useWordSelection({
 	currentScreen: string;
 	currentVerseData: VerseResponse | null;
 	chapterVerses: VerseResponse[];
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	besorahTextVersion: "delitzsch" | "hutter";
 	setCurrentBook: (book: string) => void;
 	setCurrentChapter: (chapter: number) => void;
@@ -462,7 +462,7 @@ export function useWordSelection({
 						? await loadGreekLexiconEntry(strongPart, language)
 						: await loadLexiconEntry(
 								strongPart,
-								language === "he" ? "en" : language,
+								language === "es" ? "es" : "en",
 							);
 				if (!isCurrentRequest()) {
 					return;
@@ -545,7 +545,7 @@ export function useWordSelection({
 			try {
 				const analysis = await loadLexiconEntry(
 					strongPart,
-					language === "he" ? "en" : language,
+					language === "es" ? "es" : "en",
 				);
 				if (!isCurrentRequest()) {
 					return;

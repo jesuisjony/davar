@@ -183,7 +183,7 @@ const getRootEntry = (
 
 export const mapLexiconDefinitions = (
 	definitions: RawDefinition[] | undefined,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): DefinitionItem[] => {
 	if (!definitions?.length) return [];
 
@@ -214,7 +214,7 @@ export const mapLexiconDefinitions = (
 /** Map lexicon assets then split into primary glosses vs secondary/study. */
 export const mapPartitionedLexiconDefinitions = (
 	definitions: RawDefinition[] | undefined,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): { primary: DefinitionItem[]; secondary: DefinitionItem[] } => {
 	const mapped = mapLexiconDefinitions(definitions, language);
 	const partitioned = partitionDefinitionMeanings(mapped);
@@ -227,7 +227,7 @@ export const mapPartitionedLexiconDefinitions = (
 /** Map lexicon assets into gloss / senses / fuller / study. */
 export const mapStructuredLexiconDefinitions = (
 	definitions: RawDefinition[] | undefined,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): StructuredDefinitionMeanings<DefinitionItem> =>
 	structureDefinitionMeanings(mapLexiconDefinitions(definitions, language));
 

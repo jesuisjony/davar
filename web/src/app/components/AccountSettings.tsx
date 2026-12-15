@@ -16,7 +16,7 @@ export function AccountSettings(props: SettingsScreenProps) {
 				const s = account.settings;
 				if (s.themeMode === "light" || s.themeMode === "dark")
 					props.onThemeChange(s.themeMode);
-				if (s.language === "en" || s.language === "es" || s.language === "he")
+				if (s.language === "en" || s.language === "es" || s.language === "he" || s.language === "fr")
 					props.onLanguageChange(s.language);
 				if (
 					s.besorahTextVersion === "hutter" ||
