@@ -66,3 +66,7 @@ export function watchResend(deadline: number, update: (seconds: number) => void)
 	tick();
 	return () => clearInterval(timer);
 }
+
+export function resendDeadline() {
+	return Date.now() + 60_000;
+}

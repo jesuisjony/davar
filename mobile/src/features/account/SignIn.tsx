@@ -3,7 +3,7 @@ import { authReturnUri } from "@davar/shared/authReturnUri";
 import { Platform, View } from "react-native";
 import { useEffect, useState } from "react";
 import Svg, { Path } from "react-native-svg";
-import { brands, loadProviders, validEmail, resendLabel, watchResend } from "@davar/shared/signIn";
+import { brands, loadProviders, validEmail, resendLabel, watchResend, resendDeadline } from "@davar/shared/signIn";
 import * as WebBrowser from "expo-web-browser";
 import {
 	SIGN_IN_PROVIDERS,
@@ -77,7 +77,7 @@ export function SignIn({
 			});
 			if (result.email_sent) {
 				setSeconds(60);
-				setDeadline(Date.now() + 60_000);
+				setDeadline(resendDeadline());
 				return;
 			}
 			if (provider === "email") throw new Error(t("settings.account.unavailable"));

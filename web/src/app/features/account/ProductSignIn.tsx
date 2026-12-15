@@ -4,7 +4,7 @@ import {
 	SIGN_IN_PROVIDERS,
 	type SignInProvider,
 } from "@davar/shared/productContracts";
-import { brands, loadProviders, validEmail, resendLabel, watchResend } from "@davar/shared/signIn";
+import { brands, loadProviders, validEmail, resendLabel, watchResend, resendDeadline } from "@davar/shared/signIn";
 import { useEffect, useId, useState } from "react";
 import { NeumorphCard } from "../../components/NeumorphCard";
 import { useProductCapabilities } from "../../hooks/useProductCapabilities";
@@ -86,7 +86,7 @@ export function ProductSignIn({
 			if (provider === "email") {
 				if (!result.email_sent) throw new Error(t("settings.account.unavailable"));
 				setSeconds(60);
-				setDeadline(Date.now() + 60_000);
+				setDeadline(resendDeadline());
 				onEmailSent?.();
 			} else window.location.assign(result.authorization_url);
 		});
