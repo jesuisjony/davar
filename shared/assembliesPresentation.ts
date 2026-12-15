@@ -1,6 +1,9 @@
 import type { Account, Assembly } from "./productContracts";
 import { ProductApiError } from "./productClient";
 
+export const assemblySections = ["mine", "discover", "settings"] as const;
+export type AssemblySection = (typeof assemblySections)[number];
+
 export function hasAssemblyLocation(profile: Account["profile"]) {
   return typeof profile.latitude === "number" && Number.isFinite(profile.latitude) &&
     typeof profile.longitude === "number" && Number.isFinite(profile.longitude);

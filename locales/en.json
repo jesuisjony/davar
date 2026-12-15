@@ -20,6 +20,11 @@
     "invalidCode": "This code could not be verified. Confirm it with your leader and try again.",
     "accessUnavailable": "Access is unavailable right now. Please try again.",
     "clipboardUnavailable": "Could not read your clipboard. Enter the code manually or try again.",
+    "sections": {
+      "mine": "My assemblies",
+      "discover": "Discover",
+      "settings": "Settings"
+    },
     "mine": {
       "title": "My assembly",
       "loading": "Loading your assembly…",
@@ -236,6 +241,8 @@
       }
     },
     "workspace": {
+      "linkedIdentities": "Linked identities",
+      "guest": "Guest",
       "visibleNearby": "Visible nearby: name and city",
       "hiddenByDefault": "Hidden by default. Allow nearby people to find your name and city.",
       "discoverable": "Discoverable",

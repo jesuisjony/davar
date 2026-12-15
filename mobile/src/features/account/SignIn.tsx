@@ -96,13 +96,15 @@ export function SignIn({
 	}
 	return (
 		<Card>
-			<Copy>
-				{t(
-					link
-						? "settings.account.linkDescription"
-						: "settings.account.description",
-				)}
-			</Copy>
+			{!telegramNotifications ? (
+				<Copy>
+					{t(
+						link
+							? "settings.account.linkDescription"
+							: "settings.account.description",
+					)}
+				</Copy>
+			) : null}
 			{SIGN_IN_PROVIDERS.map((provider) => {
 				if (
 					provider === "email" ||
