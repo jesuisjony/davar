@@ -1,3 +1,4 @@
+import { PillToggle } from "../../components/PillToggle";
 import {
 	Calendar,
 	Link2,
@@ -313,11 +314,12 @@ export function AssembliesWorkspace({
 		);
 	} else if (section === "settings") {
 		body = (
-			<section className="space-y-6 max-w-xl">
+			<section className="space-y-6 max-w-xl pt-4">
 				<div>
-					<p className="qahal-section-label mb-1">
+					<h2 className="mb-3 text-base font-semibold">
 						{t("assemblies.v2.profile.title")}
-					</p>
+					</h2>
+					<div className="rounded-2xl border border-[var(--border)] px-5 [&_.qahal-card]:shadow-none [&_.qahal-card]:rounded-none [&_.qahal-card]:px-0 [&_.qahal-card]:bg-transparent">
 					<NearbyVisibility
 						label={t("assemblies.workspace.visibleNearby")}
 						description={t("assemblies.onboarding.shareYourNameCity")}
@@ -325,29 +327,22 @@ export function AssembliesWorkspace({
 						disabled={busy}
 						onChange={(discoverable) => void run(() => save({ discoverable }))}
 					/>
-					<label className="qahal-toggle-row cursor-pointer">
-						<span className="text-[15px]">
-							{t("assemblies.workspace.shareContact")}
-						</span>
-						<input
-							type="checkbox"
-							checked={account.contact_visible}
+					<label className="qahal-toggle-row gap-4 has-disabled:opacity-60">
+						<span className="text-[15px] font-medium">{t("assemblies.workspace.shareContact")}</span>
+						<PillToggle
+							label={t("assemblies.workspace.shareContact")}
+							value={account.contact_visible}
 							disabled={busy || !account.providers.includes("telegram")}
-							onChange={(e) =>
-								void run(() => save({ contact_visible: e.target.checked }))
-							}
+							onChange={(contact_visible) => void run(() => save({ contact_visible }))}
 						/>
 					</label>
-					<label className="qahal-toggle-row cursor-pointer">
-						<span className="text-[15px]">
-							{t("assemblies.workspace.telegramNotifications")}
-						</span>
-						<input
-							type="checkbox"
+					<label className="qahal-toggle-row gap-4 !border-0">
+						<span className="text-[15px] font-medium">{t("assemblies.workspace.telegramNotifications")}</span>
+						<PillToggle
+							label={t("assemblies.workspace.telegramNotifications")}
 							disabled={busy}
-							checked={account.settings.telegram_notifications === true}
-							onChange={(e) => {
-								const enabled = e.target.checked;
+							value={account.settings.telegram_notifications === true}
+							onChange={(enabled) => {
 								void run(async () => {
 									if (!enabled) {
 										onAccount(
@@ -374,10 +369,11 @@ export function AssembliesWorkspace({
 							}}
 						/>
 					</label>
+					</div>
 				</div>
 
-				<details className="space-y-3">
-					<summary className="qahal-section-label cursor-pointer">
+				<details className="space-y-3 border-b border-[var(--border)] pb-4">
+					<summary className="cursor-pointer py-2 text-[15px] font-medium marker:text-[var(--accent)]">
 						{t("assemblies.workspace.linkedIdentities")}
 					</summary>
 					<p>
@@ -844,7 +840,7 @@ export function AssembliesWorkspace({
 					<div className="pt-8 mt-6 border-t border-[var(--border)] space-y-6">
 						{profile.experience === "leader" && !account.leader_verified ? (
 							<details className="space-y-3">
-								<summary className="qahal-section-label cursor-pointer">
+								<summary className="cursor-pointer py-2 text-[15px] font-medium marker:text-[var(--accent)]">
 									{t("assemblies.endorsements.title")}
 								</summary>
 								<p className="text-[14px] text-[var(--text-secondary)] mt-2">

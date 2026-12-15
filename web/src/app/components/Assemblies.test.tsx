@@ -679,10 +679,8 @@ describe("Assemblies leader path and notifications", () => {
 			expect(ui.getByText("You have not joined an assembly yet.")).toBeTruthy(),
 		);
 		fireEvent.click(ui.getByRole("button", { name: "Settings" }));
-		const toggle = ui.getByLabelText(
-			"Telegram notifications",
-		) as HTMLInputElement;
-		expect(toggle.checked).toBe(true);
+		const toggle = ui.getByRole("switch", { name: "Telegram notifications" });
+		expect(toggle.getAttribute("aria-checked")).toBe("true");
 		fireEvent.click(toggle);
 		await waitFor(() => expect(onAccount).toHaveBeenCalledWith(disabled));
 		expect(
@@ -692,8 +690,8 @@ describe("Assemblies leader path and notifications", () => {
 		).toEqual({ method: "PATCH", body: { enabled: false } });
 		ui.rerender(workspace(disabled, onAccount));
 		expect(
-			(ui.getByLabelText("Telegram notifications") as HTMLInputElement).checked,
-		).toBe(false);
+			ui.getByRole("switch", { name: "Telegram notifications" }).getAttribute("aria-checked"),
+		).toBe("false");
 		fireEvent.click(ui.getByLabelText("Telegram notifications"));
 		await waitFor(() =>
 			expect(assign).toHaveBeenCalledWith("https://telegram.example/auth"),
