@@ -14,3 +14,7 @@ Greek word tags and English lexical data are from Tyndale House, Cambridge, and 
 The displayed Greek reading is the SBL Greek New Testament, edited by Michael W. Holmes. Copyright © 2010 Society of Biblical Literature and Logos Bible Software. Licensed under CC BY 4.0. https://sblgnt.com/license/
 
 Spanish lexical entries adapted from the UBS Dictionary of the Greek New Testament © United Bible Societies, licensed under CC BY-SA 4.0. https://github.com/ubsicap/ubs-open-license. Adaptations of this material must remain CC BY-SA 4.0.
+
+## Opening reader typefaces
+
+The reader serves unmodified WOFF2 subsets from Fontsource. Cardo and Suez One use version 5.3.1 and Inter Variable uses version 5.3.2. See the respective SIL Open Font Licenses in [Cardo](public/fonts/reader/cardo-LICENSE.txt), [Suez One](public/fonts/reader/suez-one-LICENSE.txt) and [Inter](public/fonts/reader/inter-LICENSE.txt).
