@@ -1,0 +1,653 @@
+{
+  "book_info": {
+    "book_id": "lamentations",
+    "bym_name": "Eikha (Lamentations)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 5,
+    "total_verses": 154
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "[Aleph.] Comment ! Elle habite à l'écart ! La ville au grand peuple ! Elle est devenue comme une veuve, celle qui était grande parmi les nations. Celle qui était princesse parmi les provinces a été rendue tributaire."
+        },
+        {
+          "verse": 2,
+          "bym": "[Beth.] Pleurer, elle pleure pendant la nuit et ses larmes sont sur ses joues. Il n'y a pas un de tous ses amis qui la console. Tous ses amis ont agi en traître envers elle, ils sont devenus ses ennemis."
+        },
+        {
+          "verse": 3,
+          "bym": "[Guimel.] Yéhouda a été emmenée en captivité, elle est dans l'affliction et dans une grande servitude. Elle demeure maintenant parmi les nations, et ne trouve pas de repos. Tous ses persécuteurs l'ont atteinte dans sa détresse."
+        },
+        {
+          "verse": 4,
+          "bym": "[Daleth.] Les chemins de Sion sont dans le deuil parce que personne ne vient plus aux fêtes solennelles. Toutes ses portes sont désolées, ses prêtres sanglotent, ses vierges sont accablées de tristesse, elle est remplie d'amertume."
+        },
+        {
+          "verse": 5,
+          "bym": "[He.] Ses adversaires sont devenus la tête, ses ennemis sont tranquilles, car YHWH l'a humiliée à cause de la multitude de ses transgressions. Ses petits enfants ont marché captifs devant l'adversaire."
+        },
+        {
+          "verse": 6,
+          "bym": "[Vav.] Toute la splendeur de la fille de Sion est sortie d'elle ; ses chefs sont devenus semblables à des cerfs qui ne trouvent pas de pâture et qui fuient sans force devant celui qui les poursuit."
+        },
+        {
+          "verse": 7,
+          "bym": "[Zayin.] Yeroushalaim, dans les jours de son affliction et de son inquiétude, s'est souvenue de toutes ses choses précieuses qu'elle avait dès les jours anciens. Lorsque son peuple est tombé par la main de l'ennemi, sans aucun secours, les ennemis l'ont vue et se sont moqués de ses shabbats."
+        },
+        {
+          "verse": 8,
+          "bym": "[Heth.] Yeroushalaim a péché, elle a péché, c'est pourquoi elle est devenue immonde. Tous ceux qui l'honoraient l'ont méprisée, parce qu'ils ont vu son ignominie. Elle-même gémit et retourne en arrière."
+        },
+        {
+          "verse": 9,
+          "bym": "[Teth.] Sa souillure était dans les pans de sa robe, et elle ne s'est pas souvenue de sa fin. Elle a été extraordinairement abaissée, et elle n'a pas de consolateur. Vois ma misère, YHWH, car l'ennemi s'est élevé avec orgueil !"
+        },
+        {
+          "verse": 10,
+          "bym": "[Yod.] L'ennemi a étendu sa main sur toutes ses choses désirables. Car elle a vu entrer dans son sanctuaire les nations au sujet desquelles tu avais donné cet ordre : elles n'entreront pas dans ton assemblée."
+        },
+        {
+          "verse": 11,
+          "bym": "[Kaf.] Tout son peuple gémit, cherchant du pain. Ils ont donné leurs choses désirables pour des aliments, afin de ranimer leur âme. Vois, YHWH ! Regarde combien je suis méprisée."
+        },
+        {
+          "verse": 12,
+          "bym": "[Lamed.] Cela ne vous touche-t-il pas vous tous passants ? Contemplez et voyez s'il est une douleur comme ma douleur, celle dont j'ai été frappée, moi que YHWH a accablée de douleur au jour de la chaleur de ses narines !"
+        },
+        {
+          "verse": 13,
+          "bym": "[Mem.] D'en haut il a envoyé un feu dans mes os qui les domine, il a tendu un filet sous mes pieds et m'a fait revenir en arrière. Il m'a mise dans la désolation, dans une souffrance de l'âme de tous les jours."
+        },
+        {
+          "verse": 14,
+          "bym": "[Noun.] Le joug de mes transgressions est lié par sa main, elles sont entrelacées et appliquées sur mon cou. Il a renversé ma force. Adonaï m'a livrée entre les mains de ceux contre qui je ne pourrai pas me lever."
+        },
+        {
+          "verse": 15,
+          "bym": "[Samech.] Adonaï a abattu tous les hommes vaillants que j'avais au milieu de moi. Il a appelé contre moi, au temps fixé, une armée pour détruire mes jeunes hommes. Adonaï a foulé au pressoir la vierge, fille de Yéhouda."
+        },
+        {
+          "verse": 16,
+          "bym": "[Ayin.] À cause de ces choses, je pleure. Mon œil, mon œil se fond en larmes, car le consolateur qui restaurait mon âme est loin de moi. Mes fils sont dans la désolation parce que l'ennemi a été plus fort."
+        },
+        {
+          "verse": 17,
+          "bym": "[Pe.] Sion a étendu les mains et personne ne l'a consolée. YHWH a ordonné aux ennemis de Yaacov de l'entourer de toutes parts. Yeroushalaim a été comme une impureté au milieu d'eux."
+        },
+        {
+          "verse": 18,
+          "bym": "[Tsade.] YHWH est juste car j'ai été rebelle à ses ordres. Écoutez, s'il vous plaît, vous tous, peuples, et voyez ma douleur ! Mes vierges et mes jeunes hommes sont allés en captivité."
+        },
+        {
+          "verse": 19,
+          "bym": "[Qof.] J'ai appelé mes amis, mais ils m'ont trompée. Mes prêtres et mes anciens sont morts dans la ville : ils cherchaient de la nourriture afin de restaurer leur âme."
+        },
+        {
+          "verse": 20,
+          "bym": "[Resh.] Regarde YHWH car je suis dans la détresse ! Mes entrailles bouillonnent, mon cœur palpite au-dedans de moi, car se rebeller, je me suis rebellée. Au-dehors l'épée m'a privée d'enfants, à la maison, c'est la mort."
+        },
+        {
+          "verse": 21,
+          "bym": "[Shin.] On m’entend gémir... Personne qui me console ! Tous mes ennemis entendent mon malheur, ils se réjouissent de ce que tu l'as fait. Tu feras venir le jour que tu as proclamé, et ils seront comme moi."
+        },
+        {
+          "verse": 22,
+          "bym": "[Tav.] Que toute leur méchanceté vienne devant toi. Et traite-les comme tu m'as traitée à cause de toutes mes transgressions, car mes sanglots sont en grand nombre et mon cœur est languissant."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "[Aleph.] Comment est-il arrivé qu'Adonaï a couvert de sa colère la fille de Sion tout à l'entour, comme d'une nuée, et qu'il a précipité des cieux sur la Terre la splendeur d'Israël, et ne s'est pas souvenu du marchepied de ses pieds au jour de sa colère ?"
+        },
+        {
+          "verse": 2,
+          "bym": "[Beth.] Adonaï a englouti sans épargner tous les pâturages de Yaacov. Il a dans sa fureur renversé les forteresses de la fille de Yéhouda, il les a jetées par terre. Il a profané le royaume et ses chefs."
+        },
+        {
+          "verse": 3,
+          "bym": "[Guimel.] Il a brisé dans la chaleur de ses narines toute la corne d'Israël. Il a ramené sa droite en arrière devant l'ennemi. Il s'est allumé dans Yaacov comme un feu flamboyant qui le consume de toutes parts."
+        },
+        {
+          "verse": 4,
+          "bym": "[Daleth.] Il a tendu son arc comme un ennemi, sa droite s'est dressée comme celle d'un adversaire. Il a tué tout ce qui était agréable à l'œil dans la tente de la fille de Sion. Il a répandu sa fureur comme un feu."
+        },
+        {
+          "verse": 5,
+          "bym": "[He.] Adonaï était devenu un ennemi. Il a englouti Israël, il a englouti tous ses palais, il a détruit toutes ses forteresses. Il a multiplié chez la fille de Yéhouda le deuil et l'affliction."
+        },
+        {
+          "verse": 6,
+          "bym": "[Vav.] Il a mis en pièces avec violence sa tente comme un jardin ; il a détruit le lieu de son assemblée. YHWH a fait oublier dans Sion la fête solennelle et le shabbat, et dans sa violente colère, il a rejeté le roi et le prêtre."
+        },
+        {
+          "verse": 7,
+          "bym": "[Zayin.] Adonaï a rejeté au loin son autel, il a abhorré son sanctuaire. Il a livré entre les mains de l'ennemi les murailles de ses palais. Ils ont poussé des cris dans la maison de YHWH, comme aux jours des fêtes solennelles."
+        },
+        {
+          "verse": 8,
+          "bym": "[Heth.] YHWH avait projeté de détruire les murailles de la fille de Sion. Il a étendu le cordeau, il n'a pas fait revenir sa main sans les avoir engloutis. Il a plongé dans le deuil remparts et murailles, ils ont été ruinés tous ensemble."
+        },
+        {
+          "verse": 9,
+          "bym": "[Teth.] Ses portes sont enfoncées dans la terre, il en a détruit et brisé les barres. Son roi et ses chefs sont parmi les nations. Il n'y a plus de torah. Même les prophètes ne reçoivent plus aucune vision de YHWH."
+        },
+        {
+          "verse": 10,
+          "bym": "[Yod.] Les anciens de la fille de Sion sont assis à terre, ils sont muets. Ils ont couvert leur tête de poussière, ils se sont ceints de sacs. Les vierges de Yeroushalaim baissent leurs têtes vers la terre."
+        },
+        {
+          "verse": 11,
+          "bym": "[Kaf.] Mes yeux se consument dans les larmes, mes entrailles bouillonnent, mon foie se répand sur la terre à cause des ruines de la fille de mon peuple, des enfants et des nourrissons qui s'évanouissent dans les rues de la ville."
+        },
+        {
+          "verse": 12,
+          "bym": "[Lamed.] À leurs mères, ils disaient : « Où sont le blé et le vin ? » Pendant qu’ils s'évanouissaient comme des blessés mortellement dans les rues de la ville, pendant qu'ils rendaient l'âme sur le sein de leur mère."
+        },
+        {
+          "verse": 13,
+          "bym": "[Mem] Que témoignerai-je pour toi ? À qui te comparerai-je, fille de Yeroushalaim ? À qui t’égalerai-je pour te consoler, vierge, fille de Sion ? Oui, ta ruine est grande comme une mer ! Qui te guérira ?"
+        },
+        {
+          "verse": 14,
+          "bym": "[Noun.] Tes prophètes ont eu pour toi des visions vaines et insensées. Ils n'ont pas dévoilé ton iniquité afin de détourner ta captivité. Ils t'ont prophétisé des oracles mensongers et trompeurs."
+        },
+        {
+          "verse": 15,
+          "bym": "[Samech.] Tous les passants claquent des paumes contre toi, ils sifflent, ils secouent leur tête contre la fille de Yeroushalaim, en disant : Est-ce ici la ville de laquelle on disait : La parfaite en beauté, la joie de toute la Terre ?"
+        },
+        {
+          "verse": 16,
+          "bym": "[Pe.] Tous tes ennemis ouvrent la bouche contre toi, ils sifflent, ils grincent des dents, ils disent : Nous l'avons engloutie ! C'est ici le jour que nous attendions, nous l'avons atteint, nous le voyons !"
+        },
+        {
+          "verse": 17,
+          "bym": "[Ayin.] YHWH a fait ce qu'il avait projeté, il a accompli sa parole qu'il avait ordonnée depuis les jours anciens. Il a détruit sans épargner, il a fait de toi la joie de l'ennemi, il a donné de la force à tes adversaires."
+        },
+        {
+          "verse": 18,
+          "bym": "[Tsade.] Leur cœur crie à Adonaï. Muraille de la fille de Sion, fais couler des larmes jour et nuit, comme un torrent ! Ne te donne pas de repos et que la fille de tes yeux ne se repose pas !"
+        },
+        {
+          "verse": 19,
+          "bym": "[Qof.] Lève-toi, pousse des cris dès le commencement des veilles de la nuit ! Répands ton cœur comme de l'eau devant les faces d'Adonaï ! Lève tes paumes vers lui pour l'âme de tes enfants qui s'évanouissent de faim à tous les coins des rues !"
+        },
+        {
+          "verse": 20,
+          "bym": "[Resh.] Vois, YHWH ! Regarde qui tu as ainsi traité ! Les femmes n'ont-elles pas mangé leur fruit : leurs petits enfants objets de leur tendresse ? Le prêtre et le prophète n'ont-ils pas été tués dans le sanctuaire d'Adonaï ?"
+        },
+        {
+          "verse": 21,
+          "bym": "[Shin.] Les jeunes hommes et les vieillards sont couchés par terre dans les rues, mes vierges et mes jeunes hommes sont tombés par l'épée. Tu as tué au jour de ta colère, tu as massacré sans épargner."
+        },
+        {
+          "verse": 22,
+          "bym": "[Tav.] Tu as convié comme pour un jour solennel mes frayeurs de toutes parts. Au jour de la colère de YHWH, il n'y a eu ni rescapé ni survivant. Ceux que j'avais langés et élevés, mon ennemi les a consumés."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "[Aleph.] Moi, l'homme fort, j'ai vu l'affliction par la verge de sa fureur."
+        },
+        {
+          "verse": 2,
+          "bym": "Il m'a conduit et fait marcher dans les ténèbres et non dans la lumière."
+        },
+        {
+          "verse": 3,
+          "bym": "En effet, contre moi il revient et tourne sa main tout le jour."
+        },
+        {
+          "verse": 4,
+          "bym": "[Beth.] Il a fait vieillir ma chair et ma peau, il a brisé mes os."
+        },
+        {
+          "verse": 5,
+          "bym": "Il a bâti contre moi, il m'a environné de venin et de détresse."
+        },
+        {
+          "verse": 6,
+          "bym": "Il me fait habiter dans les lieux ténébreux, comme ceux qui sont morts depuis longtemps."
+        },
+        {
+          "verse": 7,
+          "bym": "[Guimel.] Il a fait une cloison autour de moi afin que je ne sorte pas ; il a appesanti mes chaînes."
+        },
+        {
+          "verse": 8,
+          "bym": "Même quand je crie et que j'élève ma voix, il arrête ma prière."
+        },
+        {
+          "verse": 9,
+          "bym": "Il a muré mon chemin avec des pierres de taille, il a déformé mes sentiers."
+        },
+        {
+          "verse": 10,
+          "bym": "[Daleth.] Il a été pour moi un ours en embuscade, un lion dans un lieu caché."
+        },
+        {
+          "verse": 11,
+          "bym": "Il a détourné mes chemins, il m'a mis en pièces, il m'a mis dans la désolation."
+        },
+        {
+          "verse": 12,
+          "bym": "Il a tendu son arc et il m'a placé comme une cible pour sa flèche."
+        },
+        {
+          "verse": 13,
+          "bym": "[He.] Il a fait entrer dans mes reins les fils de son carquois."
+        },
+        {
+          "verse": 14,
+          "bym": "Je suis devenu un objet de dérision pour tout mon peuple, leur chant tout le jour."
+        },
+        {
+          "verse": 15,
+          "bym": "Il m'a rassasié d'amertume, il m'a enivré d'absinthe."
+        },
+        {
+          "verse": 16,
+          "bym": "[Vav.] Il a brisé mes dents avec du gravier, il m'a couvert de cendres."
+        },
+        {
+          "verse": 17,
+          "bym": "Tu as rejeté mon âme loin de la paix, j’ai oublié le bonheur !"
+        },
+        {
+          "verse": 18,
+          "bym": "Et j'ai dit : Ma force est perdue, et mon espérance aussi que j'avais en YHWH."
+        },
+        {
+          "verse": 19,
+          "bym": "[Zayin.] Souviens-toi de mon affliction et de mon inquiétude : absinthe et fiel !"
+        },
+        {
+          "verse": 20,
+          "bym": "Se rappeler, mon âme se rappellera, elle sera abattue en moi."
+        },
+        {
+          "verse": 21,
+          "bym": "Je rappellerai ces choses à mon cœur, c'est pourquoi j'aurai de l'espérance :"
+        },
+        {
+          "verse": 22,
+          "bym": "[Heth.] non, les bontés de YHWH ne sont pas finies, non, ses matrices ne sont pas épuisées."
+        },
+        {
+          "verse": 23,
+          "bym": "Elles sont nouvelles chaque matin. Grande est ta fidélité !"
+        },
+        {
+          "verse": 24,
+          "bym": "YHWH est ma portion, dit mon âme, c'est pourquoi j'espère en lui."
+        },
+        {
+          "verse": 25,
+          "bym": "[Teth.] YHWH est bon pour ceux qui espèrent en lui, pour l'âme qui le cherche."
+        },
+        {
+          "verse": 26,
+          "bym": "Il est bon d’attendre en silence la délivrance de YHWH."
+        },
+        {
+          "verse": 27,
+          "bym": "Il est bon pour l'homme fort de porter le joug dans sa jeunesse."
+        },
+        {
+          "verse": 28,
+          "bym": "[Yod.] Il s'assiéra solitaire et silencieux, car c’est ce qui lui est imposé."
+        },
+        {
+          "verse": 29,
+          "bym": "Il mettra sa bouche dans la poussière. Peut-être y aura-t-il de l’espoir."
+        },
+        {
+          "verse": 30,
+          "bym": "Il donnera sa joue à celui qui le frappe, qu’il soit rassasié d’insultes !"
+        },
+        {
+          "verse": 31,
+          "bym": "[Kaf.] Car Adonaï ne rejette pas pour toujours."
+        },
+        {
+          "verse": 32,
+          "bym": "Mais s'il afflige, il a aussi compassion selon la grandeur de sa miséricorde."
+        },
+        {
+          "verse": 33,
+          "bym": "Car ce n'est pas sa volonté d'affliger et d'humilier les fils d'humains."
+        },
+        {
+          "verse": 34,
+          "bym": "[Lamed.] Lorsqu'on foule aux pieds tous les prisonniers de la Terre,"
+        },
+        {
+          "verse": 35,
+          "bym": "lorsqu'on pervertit le droit d'un homme devant Élyon,"
+        },
+        {
+          "verse": 36,
+          "bym": "lorsqu'on fait tort à un être humain dans son procès, Adonaï ne le voit-il pas ?"
+        },
+        {
+          "verse": 37,
+          "bym": "[Mem.] Qui a parlé, et la chose est arrivée, sans qu'Adonaï l'ait ordonnée ?"
+        },
+        {
+          "verse": 38,
+          "bym": "De la bouche d'Élyon ne sortent pas malheur et bonheur ?"
+        },
+        {
+          "verse": 39,
+          "bym": "Pourquoi l'être humain vivant se plaindrait-il, l'homme fort, à cause du châtiment de ses péchés ?"
+        },
+        {
+          "verse": 40,
+          "bym": "[Noun.] Recherchons nos voies, sondons-les et retournons à YHWH !"
+        },
+        {
+          "verse": 41,
+          "bym": "Élevons nos cœurs et nos paumes vers El qui est aux cieux :"
+        },
+        {
+          "verse": 42,
+          "bym": "Nous avons péché, nous avons été rebelles ! Tu n'as pas pardonné !"
+        },
+        {
+          "verse": 43,
+          "bym": "[Samech.] Tu nous as couverts de colère et tu nous as poursuivis, tu as tué sans épargner."
+        },
+        {
+          "verse": 44,
+          "bym": "Tu t'es couvert d'une nuée pour que la prière ne passe pas."
+        },
+        {
+          "verse": 45,
+          "bym": "Tu as fait de nous la raclure et le rebut au milieu des peuples."
+        },
+        {
+          "verse": 46,
+          "bym": "[Pe.] Tous nos ennemis ouvrent leur bouche contre nous."
+        },
+        {
+          "verse": 47,
+          "bym": "La terreur et la fosse, le dégât et la calamité nous sont arrivés."
+        },
+        {
+          "verse": 48,
+          "bym": "Des ruisseaux d’eaux descendent de mon œil à cause de la ruine de la fille de mon peuple."
+        },
+        {
+          "verse": 49,
+          "bym": "[Ayin.] Mon œil verse des larmes sans cesse, sans arrêt,"
+        },
+        {
+          "verse": 50,
+          "bym": "jusqu'à ce que YHWH regarde et voie des cieux."
+        },
+        {
+          "verse": 51,
+          "bym": "Mon œil traite avec sévérité mon âme à cause de toutes les filles de ma ville."
+        },
+        {
+          "verse": 52,
+          "bym": "[Tsade.] Chasser, ils m'ont chassé comme un oiseau, ceux qui sont mes ennemis sans cause."
+        },
+        {
+          "verse": 53,
+          "bym": "Ils ont anéanti ma vie dans une fosse et ont jeté des pierres sur moi."
+        },
+        {
+          "verse": 54,
+          "bym": "Les eaux ont coulé par-dessus ma tête. Je disais : Je suis retranché !"
+        },
+        {
+          "verse": 55,
+          "bym": "[Qof.] J'ai fait appel à ton nom, YHWH, du fond de la fosse."
+        },
+        {
+          "verse": 56,
+          "bym": "Tu as entendu ma voix : ne ferme pas tes oreilles pour mon répit, à mon appel au secours !"
+        },
+        {
+          "verse": 57,
+          "bym": "Le jour où j'ai fait appel à toi, tu t'es approché, et tu as dit : Ne crains rien !"
+        },
+        {
+          "verse": 58,
+          "bym": "[Resh.] Adonaï, tu as plaidé la cause de mon âme, tu as racheté ma vie."
+        },
+        {
+          "verse": 59,
+          "bym": "Tu as vu, YHWH, comme on me fait plier : juge à mon jugement !"
+        },
+        {
+          "verse": 60,
+          "bym": "Tu as vu toutes leurs vengeances, tous leurs projets contre moi."
+        },
+        {
+          "verse": 61,
+          "bym": "[Shin.] YHWH, tu as entendu leurs insultes, tous leurs projets contre moi,"
+        },
+        {
+          "verse": 62,
+          "bym": "les lèvres de ceux qui s’élèvent contre moi, et leur conspiration contre moi tout le jour."
+        },
+        {
+          "verse": 63,
+          "bym": "Qu'ils s'asseyent ou se lèvent, regarde : moi, je suis leur chant de moquerie."
+        },
+        {
+          "verse": 64,
+          "bym": "[Tav.] Tu leur rendras leur récompense, YHWH, selon l'œuvre de leurs mains."
+        },
+        {
+          "verse": 65,
+          "bym": "Tu les livreras à l'aveuglement de leur cœur, à ta malédiction."
+        },
+        {
+          "verse": 66,
+          "bym": "Tu les poursuivras dans ta colère et tu les extermineras de dessous les cieux, YHWH !"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "[Aleph.] Comment l'or s'est-il obscurci, l'or pur, bon s'est-il altéré ? Comment les pierres du sanctuaire sont-elles répandues aux coins de toutes les rues ?"
+        },
+        {
+          "verse": 2,
+          "bym": "[Beth.] Les fils de Sion, si précieux, comparés à l’or affiné, comment sont-ils considérés comme des vases de terre, ouvrage des mains du potier ?"
+        },
+        {
+          "verse": 3,
+          "bym": "[Guimel.] Même les monstres marins présentent leurs mamelles et allaitent leurs petits. Mais la fille de mon peuple est devenue cruelle comme les autruches du désert."
+        },
+        {
+          "verse": 4,
+          "bym": "[Daleth.] La langue de celui qui tétait s'est attachée à son palais dans sa soif, les enfants demandent du pain et personne ne leur en donne."
+        },
+        {
+          "verse": 5,
+          "bym": "[He.] Ceux qui mangeaient des délices sont ruinés dans les rues. Ceux qui se nourrissaient sur la cochenille embrassent le fumier."
+        },
+        {
+          "verse": 6,
+          "bym": "[Vav.] L'iniquité de la fille de mon peuple est plus grande que le péché de Sodome, renversée en un instant, sans que des mains se tournèrent contre elle."
+        },
+        {
+          "verse": 7,
+          "bym": "[Zayin.] Ses naziréens étaient plus purs que la neige, plus blancs que le lait. Leur corps était plus rouge que les objets précieux, ils étaient polis comme un saphir."
+        },
+        {
+          "verse": 8,
+          "bym": "[Heth.] Leur apparence est devenue plus sombre que la noirceur, on ne les reconnaît plus dans les rues. Ils ont la peau collée sur les os, elle est devenue sèche comme du bois."
+        },
+        {
+          "verse": 9,
+          "bym": "[Teth.] Ceux qui sont tués par l'épée sont plus heureux que ceux qui sont tués par la famine, car ceux-ci dépérissent peu à peu, transpercés par le manque des produits des champs."
+        },
+        {
+          "verse": 10,
+          "bym": "[Yod.] Les mains des femmes compatissantes font cuire leurs enfants. Ils sont devenus leur nourriture dans la ruine de la fille de mon peuple."
+        },
+        {
+          "verse": 11,
+          "bym": "[Kaf.] YHWH a accompli sa fureur, il a répandu la chaleur de ses narines. Il a allumé dans Sion un feu qui en dévore les fondements."
+        },
+        {
+          "verse": 12,
+          "bym": "[Lamed.] Les rois de la Terre et tous les habitants du monde n'auraient jamais cru que l'adversaire, l'ennemi, entrerait dans les portes de Yeroushalaim."
+        },
+        {
+          "verse": 13,
+          "bym": "[Mem.] C’est à cause des péchés de ses prophètes, des iniquités de ses prêtres qui répandaient le sang des justes au milieu d'elle."
+        },
+        {
+          "verse": 14,
+          "bym": "[Noun.] Ils erraient comme des aveugles dans les rues, souillés de sang, au point qu'on ne pouvait pas toucher leurs vêtements."
+        },
+        {
+          "verse": 15,
+          "bym": "[Samech.] On leur criait : Retirez-vous, impurs ! Retirez-vous ! Retirez-vous ! Vous ne nous toucherez pas. Quand ils se sont enfuis, ils ont erré çà et là. On a dit parmi les nations : Ils n'auront plus leur demeure !"
+        },
+        {
+          "verse": 16,
+          "bym": "[Pe.] Les faces de YHWH les ont dispersés, il ne veut plus les regarder. Ils n'ont pas eu de respect pour les prêtres et n'ont pas été miséricordieux envers les vieillards."
+        },
+        {
+          "verse": 17,
+          "bym": "[Ayin.] Nos yeux se consumaient encore après le secours... Vanité ! À nos postes de garde, nous regardions vers une nation qui ne nous sauvait pas."
+        },
+        {
+          "verse": 18,
+          "bym": "[Tsade.] Ils ont épié nos pas afin de nous empêcher d'aller sur nos places. Notre fin s'approchait, nos jours étaient accomplis... Notre fin est arrivée !"
+        },
+        {
+          "verse": 19,
+          "bym": "[Qof.] Nos persécuteurs étaient plus légers que les aigles des cieux. Ils nous ont poursuivis sur les montagnes, ils nous ont tendu une embuscade dans le désert."
+        },
+        {
+          "verse": 20,
+          "bym": "[Resh.] Le souffle de nos narines, le mashiah de YHWH, a été pris dans leurs fosses, celui de qui nous disions : Nous vivrons sous son ombre parmi les nations."
+        },
+        {
+          "verse": 21,
+          "bym": "[Shin.] Réjouis-toi, sois dans l'allégresse, fille d'Édom, habitante de la terre d'Outs ! La coupe passera aussi vers toi ; tu en seras enivrée et tu seras mise à nu."
+        },
+        {
+          "verse": 22,
+          "bym": "[Tav.] Fille de Sion, la peine de ton iniquité a pris fin : il ne t'enverra plus en exil. Fille d'Édom, il châtiera ton iniquité, il dévoilera tes péchés."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Souviens-toi, YHWH, de ce qui nous est arrivé ! Regarde et vois notre insulte !"
+        },
+        {
+          "verse": 2,
+          "bym": "Notre héritage a été renversé par des étrangers, nos maisons par des inconnus."
+        },
+        {
+          "verse": 3,
+          "bym": "Nous sommes devenus des orphelins sans pères et nos mères sont des veuves."
+        },
+        {
+          "verse": 4,
+          "bym": "Nous buvons notre eau à prix d'argent, et nous rentrons notre bois à prix d'argent."
+        },
+        {
+          "verse": 5,
+          "bym": "Ceux qui nous poursuivent sont sur notre cou. Nous sommes épuisés, nous n'avons pas de repos."
+        },
+        {
+          "verse": 6,
+          "bym": "Nous avons tendu la main vers l'Égypte, vers l'Assyrie pour nous rassasier de pain."
+        },
+        {
+          "verse": 7,
+          "bym": "Nos pères ont péché, ils ne sont plus, et c'est nous qui portons leurs iniquités."
+        },
+        {
+          "verse": 8,
+          "bym": "Les esclaves dominent sur nous, personne ne nous délivre de leurs mains."
+        },
+        {
+          "verse": 9,
+          "bym": "Nous faisons venir notre pain au péril de notre âme face à l'épée du désert."
+        },
+        {
+          "verse": 10,
+          "bym": "Notre peau est brûlante comme un four face à la chaleur brûlante de la faim."
+        },
+        {
+          "verse": 11,
+          "bym": "Ils ont humilié les femmes dans Sion, les vierges dans les villes de Yéhouda."
+        },
+        {
+          "verse": 12,
+          "bym": "Des chefs ont été pendus par leurs mains, et ils n'ont pas honoré les faces des vieillards."
+        },
+        {
+          "verse": 13,
+          "bym": "Ils ont pris les jeunes hommes pour moudre, et les enfants sont tombés sous le bois."
+        },
+        {
+          "verse": 14,
+          "bym": "Les vieillards ont délaissé la porte, et les jeunes hommes leur chant."
+        },
+        {
+          "verse": 15,
+          "bym": "La joie a disparu de notre cœur, et notre danse est changée en deuil."
+        },
+        {
+          "verse": 16,
+          "bym": "La couronne de notre tête est tombée ! Malheur maintenant à nous, parce que nous avons péché !"
+        },
+        {
+          "verse": 17,
+          "bym": "C'est pourquoi notre cœur est devenu souffrant. À cause de ces choses nos yeux sont obscurcis."
+        },
+        {
+          "verse": 18,
+          "bym": "À cause de la montagne de Sion qui est dévastée, les renards s'y promènent."
+        },
+        {
+          "verse": 19,
+          "bym": "Toi, YHWH, tu demeures à jamais, et ton trône est d’âge en âge."
+        },
+        {
+          "verse": 20,
+          "bym": "Pourquoi nous oublierais-tu à jamais ? Pourquoi nous délaisserais-tu si longtemps ?"
+        },
+        {
+          "verse": 21,
+          "bym": "Fais-nous revenir à toi, YHWH, et nous reviendrons ! Renouvelle nos jours comme ils étaient autrefois."
+        },
+        {
+          "verse": 22,
+          "bym": "Ou bien, nous aurais-tu entièrement rejetés ? Serais-tu extrêmement fâché contre nous ?"
+        }
+      ]
+    }
+  ]
+}
