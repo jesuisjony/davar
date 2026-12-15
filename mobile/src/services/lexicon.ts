@@ -101,13 +101,13 @@ const resolveStrongKey = <T,>(
 
 const mapStaticDefinitions = (
   definitions: StaticDictionaryDefinition[] | undefined,
-  language: "en" | "es" | "he",
+  language: "en" | "es" | "he" | "fr",
 ): LexiconResponse["definitions"] =>
   mapLexiconDefinitions(definitions, language);
 
 const toResponseFromAsset = (
   entry: LexiconEntryAsset,
-  language: "en" | "es" | "he",
+  language: "en" | "es" | "he" | "fr",
 ): LexiconResponse => {
   const structured = mapStructuredLexiconDefinitions(
     entry.definitions,
@@ -180,7 +180,7 @@ export const loadLexiconInstances = async (
 
 const loadLexiconEntryFromFullDictionaries = async (
   strong: string,
-  language: "en" | "es" | "he",
+  language: "en" | "es" | "he" | "fr",
 ): Promise<LexiconResponse | null> => {
   const [words, roots, custom] = await Promise.all([
     staticDataRequest<Record<string, StaticDictionaryEntry>>("dict/words.json"),
@@ -264,7 +264,7 @@ const loadLexiconEntryFromFullDictionaries = async (
 
 export const loadLexiconEntryFromStatic = async (
   strong: string,
-  language: "en" | "es" | "he",
+  language: "en" | "es" | "he" | "fr",
 ): Promise<LexiconResponse | null> => {
   const asset = await loadLexiconEntryAsset(strong);
   if (asset) {

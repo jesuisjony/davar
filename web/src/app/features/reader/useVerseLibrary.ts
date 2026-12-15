@@ -53,7 +53,7 @@ export function useVerseLibrary({
 	setCurrentChapter: (chapter: number) => void;
 	setCurrentVerse: Dispatch<SetStateAction<number>>;
 	setCurrentScreen: (screen: RouteScreen) => void;
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	besorahLanguage: BesorahLanguage;
 	besorahTextVersion: "delitzsch" | "hutter";
 	showQumran: boolean;

@@ -337,7 +337,7 @@ export function conversationSummaries(payload: unknown): ConversationSummary[] {
 
 function passageReference(
 	context: CommentaryContext,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): string {
 	const { book_id, chapter, verse } = context.reference;
 	const book = BOOKS.find((record) => record.id === book_id);
@@ -355,7 +355,7 @@ const generalStarters: Starter[] = ["sonOfMan", "sonOfGod", "father", "faith"].m
 	(id) => ({ key: `commentaryChat.starters.${id}` }),
 );
 
-const CHIP_LOCALES = ["en", "es", "he"] as const;
+const CHIP_LOCALES = ["en", "es", "he", "fr"] as const;
 export type ChipLocale = (typeof CHIP_LOCALES)[number];
 
 export function chipLocale(
@@ -363,13 +363,13 @@ export function chipLocale(
 	ui: ChipLocale,
 ): ChipLocale {
 	const locale = generation?.locale;
-	return locale === "en" || locale === "es" || locale === "he" ? locale : ui;
+	return locale === "en" || locale === "es" || locale === "he" || locale === "fr" ? locale : ui;
 }
 
 export function followUpQuestions(
 	message: Pick<ChatMessage, "citations">,
 	context: CommentaryContext | null | undefined,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): Starter[] {
 	const title = message.citations?.find((citation) => citation.title)?.title;
 	return [
@@ -388,7 +388,7 @@ export function followUpQuestions(
 
 export function contextLabel(
 	context: CommentaryContext | null | undefined,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): string | null {
 	if (!context) return null;
 	const word = context.kind === "word" ? context.selected_text?.trim() : "";
@@ -398,7 +398,7 @@ export function contextLabel(
 
 export function starterQuestions(
 	context: CommentaryContext | null | undefined,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): Starter[] {
 	if (!context) return generalStarters;
 	const reference = passageReference(context, language);

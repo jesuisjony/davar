@@ -1,6 +1,6 @@
 import { BOOKS, type BookRecord } from "./books";
 
-type Language = "en" | "es" | "he";
+type Language = "en" | "es" | "he" | "fr";
 
 const DISPLAY_ABBREV: Record<string, { en: string; es: string }> = {
   genesis: { en: "Gen", es: "Gén" },
@@ -111,6 +111,6 @@ export const formatVerseRef = (raw: string, lang: Language = "en"): string => {
   const ref = readReference(raw);
   if (!ref) return raw;
   const { source, book, chapter, verse, suffix } = ref;
-  const label = lang === "he" ? book.hebrew_name : DISPLAY_ABBREV[book.id][lang];
+  const label = lang === "he" ? book.hebrew_name : DISPLAY_ABBREV[book.id][lang === "fr" ? "en" : lang];
   return `${source ?? ""}${label} ${chapter}:${verse}${suffix}`;
 };

@@ -1,8 +1,9 @@
+import { CircleCheck } from "lucide-react-native";
 import { authReturnUri } from "@davar/shared/authReturnUri";
 import { Platform, View } from "react-native";
 import { useEffect, useState } from "react";
 import Svg, { Path } from "react-native-svg";
-import { brands, loadProviders, validEmail } from "@davar/shared/signIn";
+import { brands, loadProviders, validEmail, resendLabel, watchResend, resendDeadline } from "@davar/shared/signIn";
 import * as WebBrowser from "expo-web-browser";
 import {
 	SIGN_IN_PROVIDERS,
@@ -19,6 +20,9 @@ export function SignIn({
 	link?: boolean;
 	telegramNotifications?: boolean;
 }) {
+	const [deadline, setDeadline] = useState(0);
+	const [seconds, setSeconds] = useState(0);
+	useEffect(() => watchResend(deadline, setSeconds), [deadline]);
 	const [email, setEmail] = useState("");
 	const [status, setStatus] = useState("");
 	const [busy, setBusy] = useState(false);
@@ -49,6 +53,8 @@ export function SignIn({
 			setStatus(t("settings.account.invalidEmail"));
 			return;
 		}
+		if (busy || (provider === "email" && seconds > 0)) return;
+		if (provider === "email") setDeadline(0);
 		setBusy(true);
 		setStatus("");
 		try {
@@ -70,9 +76,11 @@ export function SignIn({
 				},
 			});
 			if (result.email_sent) {
-				setStatus(t("settings.account.emailSent"));
+				setSeconds(60);
+				setDeadline(resendDeadline());
 				return;
 			}
+			if (provider === "email") throw new Error(t("settings.account.unavailable"));
 			if (result.authorization_url) {
 				const auth = await WebBrowser.openAuthSessionAsync(
 					result.authorization_url,
@@ -157,13 +165,21 @@ export function SignIn({
 						value={email}
 						onChange={(value) => {
 							setEmail(value);
+							setDeadline(0);
+							setSeconds(0);
 							setStatus("");
 						}}
 					/>
+					{deadline > 0 && (
+						<View accessibilityLiveRegion="polite" style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
+							<CircleCheck size={22} color="#26986c" />
+							<View style={{ flex: 1 }}><Copy>{t("settings.account.emailSent")}</Copy></View>
+						</View>
+					)}
 					<Action
-						label={t("settings.account.emailAction")}
+						label={deadline ? resendLabel(language, seconds) : t("settings.account.emailAction")}
 						variant="primary"
-						disabled={busy || available?.has("email") === false}
+						disabled={busy || seconds > 0 || available?.has("email") === false}
 						onPress={() => void start("email")}
 					/>
 				</>

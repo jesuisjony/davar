@@ -1,13 +1,15 @@
 import en from "../../../../locales/en.json";
 import es from "../../../../locales/es.json";
 import he from "../../../../locales/he.json";
+import fr from "../../../../locales/fr.json";
 
-export type AppLanguage = "en" | "es" | "he";
+export type AppLanguage = "en" | "es" | "he" | "fr";
 
 const translations = {
 	en,
 	es,
 	he,
+	fr,
 } as const;
 
 type TranslationValue =

@@ -1,0 +1,917 @@
+{
+  "common": {
+    "on": "Activé",
+    "off": "Désactivé",
+    "loading": "Chargement…",
+    "appName": "Davar",
+    "downloadOnAppStore": "Télécharger dans l’App Store",
+    "getOnGooglePlay": "Disponible sur Google Play",
+    "serverWaking": "Démarrage du serveur, la première requête peut prendre un instant.",
+    "retry": "Réessayer"
+  },
+  "assemblies": {
+    "splashLabel": "ASSEMBLÉES",
+    "welcome": "Bienvenue",
+    "invitationCopy": "Cette rubrique est en version bêta. Saisissez un code pour y accéder.",
+    "accessCode": "Code d’accès",
+    "continue": "Continuer",
+    "paste": "Coller",
+    "back": "Retour",
+    "invalidCode": "Impossible de vérifier ce code. Vérifiez-le auprès de votre responsable et réessayez.",
+    "accessUnavailable": "Accès momentanément indisponible. Veuillez réessayer.",
+    "clipboardUnavailable": "Impossible de lire le presse-papiers. Saisissez le code ou réessayez.",
+    "sections": {
+      "mine": "Mes assemblées",
+      "discover": "Découvrir",
+      "settings": "Paramètres"
+    },
+    "mine": {
+      "title": "Mon assemblée",
+      "loading": "Chargement de votre assemblée…",
+      "empty": "Vous n’avez encore rejoint aucune assemblée.",
+      "manage": "Gérer"
+    },
+    "kind": {
+      "in_person": "Sur place",
+      "online": "En ligne"
+    },
+    "gender": {
+      "male": "Homme",
+      "female": "Femme"
+    },
+    "membership": {
+      "not_member": "Non membre",
+      "requested": "Demande en attente",
+      "member": "Membre"
+    },
+    "onboarding": {
+      "pathTitle": "Votre parcours",
+      "pathIntro": "Choisissez le parcours qui correspond à votre situation actuelle.",
+      "experience": {
+        "starting": "Débutant",
+        "experienced": "Expérimenté",
+        "leader": "Responsable"
+      },
+      "hints": {
+        "starting": "Je commence à apprendre",
+        "confess": "Je professe cette foi",
+        "leader": "Je dirige une assemblée",
+        "notReady": "Je ne peux pas encore l’affirmer"
+      },
+      "progress": "Question {current} sur {total} · Progression enregistrée",
+      "yes": "Oui",
+      "no": "Non",
+      "nameTitle": "Votre nom",
+      "genderNote": "Le sexe n’est pris en compte que si l’assemblée réserve un rôle de direction aux hommes ou aux femmes.",
+      "cityTitle": "Votre ville",
+      "cityIntro": "Choisissez votre ville. La recherche utilise une zone approximative.",
+      "cityPrivacy": "Choisissez votre ville. Seule une zone approximative sert à la recherche.",
+      "visibilityTitle": "Masqué par défaut",
+      "visibilityIntro": "Choisissez quand les personnes à proximité peuvent vous trouver.",
+      "visibleNearby": "Visible à proximité",
+      "shareYourNameCity": "Afficher mon nom et ma ville aux personnes à proximité.",
+      "contactHidden": "Vos coordonnées restent masquées sauf accord distinct de votre part.",
+      "continueToAssemblies": "Accéder aux assemblées"
+    },
+    "qahal": {
+      "questions": {
+        "1": "Croyez-vous que Yéhoshoua est le Mashiah d’Israël ?",
+        "2": "Croyez-vous que nous sommes appelés à garder la Torah et le témoignage de Yéhoshoua ?",
+        "3": "Croyez-vous que Yéhoshoua est le Prophète ?",
+        "4": "Croyez-vous qu’Elohîm est un ?",
+        "5": "Croyez-vous que Yéhoshoua est YHWH ?",
+        "6": "Croyez-vous qu’Adonaï a fait des Juifs et des nations un seul peuple ?",
+        "7": "Désormais, vous abstiendrez-vous des viandes sacrifiées aux idoles, du sang, des animaux étouffés et de l’immoralité sexuelle ?"
+      }
+    },
+    "city": {
+      "search": "Recherchez votre ville"
+    },
+    "discovery": {
+      "back": "Retour à la découverte",
+      "approximateArea": "{city} · zone approximative",
+      "changeCity": "Changer de ville",
+      "changeCityRadius": "Modifier la ville et le rayon",
+      "selectCity": "Sélectionner une ville",
+      "radius": "Rayon",
+      "distance": "{distance} km",
+      "underOneKm": "Moins de 1 km",
+      "oneToFiveKm": "1 à 5 km",
+      "fiveToTwentyFiveKm": "5 à 25 km",
+      "twentyFiveKmPlus": "25 km et plus",
+      "find": "Trouver des assemblées",
+      "searchLocal": "Rechercher des assemblées locales",
+      "refresh": "Actualiser les assemblées",
+      "loading": "Chargement des assemblées…",
+      "empty": "Aucune assemblée trouvée pour cette recherche.",
+      "cityRequired": "Choisissez votre ville pour trouver des assemblées à proximité.",
+      "startingNotice": "Vous pouvez découvrir les assemblées. Pour en rejoindre une, choisissez le parcours Expérimenté.",
+      "yourQahal": "Votre Qahal",
+      "contact": "Contacter",
+      "contactTelegram": "Contacter sur Telegram"
+    },
+    "card": {
+      "meetingLink": "Lien de réunion",
+      "openMeeting": "Ouvrir le lien de réunion",
+      "join": "Demander à rejoindre",
+      "cancelRequest": "Annuler la demande",
+      "leave": "Quitter l’assemblée"
+    },
+    "creation": {
+      "title": "Créer une assemblée",
+      "qahalTitle": "Créer votre Qahal",
+      "name": "Nom",
+      "cityInOnboarding": "Choisissez votre ville lors de l’inscription.",
+      "local": "Créer une assemblée locale",
+      "online": "Créer une assemblée en ligne"
+    },
+    "management": {
+      "title": "Gérer {name}",
+      "name": "Nom de l’assemblée",
+      "meetingHttps": "Lien de réunion (HTTPS)",
+      "save": "Enregistrer",
+      "saveAssembly": "Enregistrer l’assemblée",
+      "age": "{age} ans",
+      "contactForAdmission": "Contact pour l’admission",
+      "accept": "Accepter",
+      "decline": "Refuser",
+      "tabs": {
+        "qahal": "Qahal",
+        "people": "Personnes",
+        "requests": "Demandes ({count})"
+      }
+    },
+    "v2": {
+      "close": "Fermer",
+      "subtitle": "Trouver une rencontre sur place ou en ligne.",
+      "searchPlaceholder": "Rechercher par nom ou par ville",
+      "localAssembly": "Assemblée locale",
+      "onlineAssembly": "Assemblée en ligne",
+      "setAreaTitle": "Définir votre zone",
+      "setAreaSubtitle": "La recherche locale utilise une ville et un rayon. Votre position exacte n’est jamais affichée.",
+      "searchRadius": "Rayon de recherche",
+      "saveArea": "Enregistrer la zone",
+      "changeArea": "Modifier la zone",
+      "tryWiderArea": "Élargir la zone",
+      "noneInRadius": "Aucune assemblée dans le rayon choisi.",
+      "peopleNearby": "Personnes à proximité",
+      "noOnlineTitle": "Pas encore d’assemblées en ligne",
+      "noOnlineSubtitle": "Créez-en une ou réessayez plus tard.",
+      "facts": {
+        "leader": "Responsable",
+        "verified": "vérifié",
+        "established": "Année de création",
+        "place": "Lieu",
+        "members": "Membres",
+        "peopleCount": "{count} personnes",
+        "acceptedMembers": "Membres admis",
+        "assembly": "Assemblée",
+        "status": "Statut",
+        "underReview": "En cours d’examen",
+        "membersOnly": "Membres uniquement",
+        "sex": "Sexe",
+        "age": "Âge",
+        "location": "Lieu",
+        "contact": "Contacter"
+      },
+      "detail": {
+        "privateMeetingNote": "Le lien de réunion est privé. Les membres admis voient les détails de la semaine.",
+        "meetingRevealedNote": "Le lien de réunion s’affiche une fois la demande d’adhésion acceptée.",
+        "memberLinkNote": "Seuls les membres admis voient ce lien.",
+        "privateReviewNote": "Les responsables examinent les demandes en privé. Vous ne pouvez appartenir qu’à une assemblée à la fois.",
+        "oneAssemblyNote": "Vous ne pouvez appartenir qu’à une assemblée à la fois.",
+        "pendingSubtitle": "Nous vous préviendrons dès que les responsables auront répondu.",
+        "copyMeetingLink": "Copier le lien de réunion",
+        "copiedMeetingLink": "Lien de réunion copié",
+        "viewPrivacyPolicy": "Voir la politique de confidentialité"
+      },
+      "withdraw": {
+        "action": "Retirer la demande",
+        "title": "Retirer la demande ?",
+        "body": "Les responsables de {name} ne verront plus votre demande. Vous pourrez en faire une nouvelle plus tard.",
+        "confirm": "Retirer",
+        "cancel": "Annuler"
+      },
+      "manage": {
+        "heading": "Gérer",
+        "identity": "Identité",
+        "membership": "Adhésion",
+        "gathering": "Rencontre",
+        "visibility": "Visibilité",
+        "saveChanges": "Enregistrer les modifications",
+        "managePeople": "Gérer les participants",
+        "assemblyTab": "Assemblée",
+        "qahalTab": "Qahal",
+        "peopleTab": "Personnes",
+        "requestsTab": "Demandes",
+        "requestsCountTab": "Demandes · {count}",
+        "establishedYear": "Année de création",
+        "requestedToJoin": "Demande envoyée à {name}.",
+        "noRequests": "Aucune demande en attente.",
+        "addPerson": "Ajouter une personne",
+        "username": "Nom d’utilisateur",
+        "addPersonHint": "Cette personne rejoindra {name} comme membre.",
+        "personAdded": "Personne ajoutée à l’assemblée."
+      },
+      "create": {
+        "action": "Créer l’assemblée",
+        "privateLinksNote": "Les liens de réunion restent privés."
+      },
+      "starting": {
+        "eyebrow": "Parcours · Débutant",
+        "title": "Continuez à apprendre avant de rejoindre une assemblée"
+      },
+      "profile": {
+        "title": "Profil et préférences"
+      }
+    },
+    "endorsements": {
+      "title": "Vérification des responsables",
+      "intro": "Deux responsables vérifiés doivent vous recommander séparément. En cas de refus, contactez l’assistance.",
+      "creationRequirement": "Pour créer une assemblée, il faut une recommandation ou une vérification par l’équipe.",
+      "findLabel": "Trouver un responsable vérifié",
+      "find": "Rechercher un responsable",
+      "ask": "Demander une recommandation à {name}",
+      "requests": "Demandes de recommandation",
+      "list": "Recommandations",
+      "accept": "Accepter la demande",
+      "decline": "Refuser la demande",
+      "contactSupport": "Contactez l’assistance avant de poursuivre la vérification.",
+      "states": {
+        "requested": "Demande envoyée",
+        "accepted": "Acceptée",
+        "declined": "Refusée"
+      }
+    },
+    "workspace": {
+      "linkedIdentities": "Identités associées",
+      "guest": "Invité",
+      "visibleNearby": "Visible à proximité",
+      "hiddenByDefault": "Masqué par défaut. Autorisez les personnes à proximité à voir votre nom et votre ville.",
+      "discoverable": "Visible dans la recherche",
+      "shareContact": "Partager mon contact Telegram",
+      "shareContactCopy": "Partagez votre contact Telegram avec les personnes à proximité et le responsable de votre assemblée.",
+      "linkTelegram": "Associez Telegram à votre compte avant de partager votre contact.",
+      "telegramNotifications": "Notifications Telegram",
+      "disableTelegramNotifications": "Désactiver les notifications Telegram",
+      "notifications": "Notifications"
+    },
+    "notifications": {
+      "join_requested": "Une demande d’adhésion a été envoyée.",
+      "join_accepted": "Une demande d’adhésion a été acceptée.",
+      "join_declined": "Une demande d’adhésion a été refusée.",
+      "endorsement_requested": "Une recommandation a été demandée à un responsable.",
+      "endorsement_accepted": "Un responsable a accepté une demande de recommandation.",
+      "endorsement_declined": "Un responsable a refusé une demande de recommandation.",
+      "update": "Du nouveau dans vos assemblées."
+    },
+    "errors": {
+      "authentication_required": "Veuillez vous reconnecter.",
+      "admission_required": "Saisissez un code d’invitation valide pour continuer.",
+      "onboarding_required": "Complétez votre profil pour continuer.",
+      "invalid_area": "Choisissez une ville et un rayon de recherche proposé.",
+      "city_selection_required": "Choisissez votre ville avant de créer une assemblée locale.",
+      "starting_cannot_join": "Le parcours Débutant permet de découvrir les assemblées. Pour adhérer, choisissez le parcours Expérimenté.",
+      "already_member_elsewhere": "Vous faites déjà partie d’une assemblée. Quittez-la avant d’en rejoindre ou d’en créer une autre.",
+      "leader_verification_required": "Faites vérifier votre statut de responsable avant de créer une assemblée.",
+      "leader_cannot_leave": "Un responsable ne peut pas quitter sa propre assemblée.",
+      "request_not_pending": "Cette demande a déjà été traitée. Actualisez pour voir son statut.",
+      "conflict": "Cette demande existe déjà. Actualisez pour voir son statut.",
+      "contact_support": "Une demande de recommandation a été refusée. Contactez l’assistance avant de poursuivre la vérification.",
+      "two_endorsers_maximum": "Vous pouvez solliciter deux responsables différents.",
+      "telegram_contact_required": "Associez Telegram avant de partager votre contact.",
+      "invalid_city_selection": "Votre sélection a expiré. Recherchez de nouveau votre ville.",
+      "validation_failed": "Vérifiez le nom et saisissez un lien de réunion HTTPS complet.",
+      "rate_limited": "Trop de demandes. Attendez une minute et réessayez.",
+      "not_found": "Cette assemblée ou cette demande n’est plus disponible. Actualisez et réessayez.",
+      "forbidden": "Seul le responsable de l’assemblée peut effectuer cette action.",
+      "connection": "Connexion impossible. Veuillez réessayer.",
+      "unavailable": "Action indisponible. Veuillez réessayer."
+    }
+  },
+  "navigation": {
+    "goHome": "Accéder à l’accueil",
+    "selectBook": "Livre",
+    "selectChapter": "Chapitre",
+    "selectVerse": "Verset",
+    "find": "Rechercher",
+    "findChapter": "Rechercher un chapitre",
+    "findVerse": "Rechercher un verset",
+    "findBook": "Rechercher un livre",
+    "selectLocation": "Livre · chapitre · verset",
+    "closePicker": "Fermer le sélecteur de passages",
+    "previousVerse": "Verset précédent",
+    "nextVerse": "Verset suivant",
+    "openFeatures": "Voir les fonctionnalités",
+    "features": "Fonctionnalités",
+    "donate": "Faire un don",
+    "openSettings": "Ouvrir les paramètres",
+    "chapterShort": "Ch.",
+    "verseShort": "V.",
+    "languageLabel": "Langue",
+    "toggleDarkTheme": "Changer de thème",
+    "toggleQumran": "Afficher ou masquer les variantes de Qumrân",
+    "toggleHebrewOnly": "Activer ou désactiver l’hébreu seul",
+    "toggleNikud": "Afficher ou masquer le niqqud",
+    "toggleCantillation": "Afficher ou masquer la cantillation",
+    "toggleTranslationOnly": "Activer ou désactiver la traduction seule",
+    "toggleFullChapter": "Afficher ou masquer le chapitre entier",
+    "toggleSeferStyle": "Activer ou désactiver le style Séfer",
+    "swipeToNavigate": "Balayez pour naviguer",
+    "backToApp": "← Retour à l’application",
+    "search": "Rechercher…",
+    "searchBooks": "Rechercher des livres…",
+    "loadingBooks": "Chargement des livres…",
+    "noBooksFound": "Aucun livre trouvé",
+    "noResults": "Aucun résultat",
+    "noChapters": "Aucun chapitre disponible",
+    "noVerses": "Aucun verset disponible",
+    "book": "Livre",
+    "instances": "Occurrences",
+    "verse": "Verset",
+    "modal": "Fenêtre de dialogue"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "updates": {
+      "title": "Mises à jour",
+      "metadata": "Environnement {runtime} · Canal {channel} · {build}",
+      "runtime": "environnement",
+      "embedded": "Version intégrée",
+      "check": "Rechercher des mises à jour",
+      "checking": "Vérification…",
+      "downloading": "Téléchargement…",
+      "ready": "Mise à jour prête · Redémarrer",
+      "upToDate": "À jour",
+      "error": "Échec de la mise à jour. Veuillez réessayer.",
+      "banner": "Mise à jour prête · Redémarrer",
+      "dismiss": "Masquer la bannière de mise à jour",
+      "prompt": {
+        "logo": "Logo Davar",
+        "message": "Une mise à jour est prête. Elle ne prendra que quelques secondes.",
+        "update": "Mettre à jour",
+        "skip": "Passer",
+        "updating": "Mise à jour…"
+      }
+    },
+    "sections": {
+      "general": "Général",
+      "offline": "Hors ligne"
+    },
+    "account": {
+      "title": "Compte",
+      "signIn": "Se connecter",
+      "manage": "Gérer mon compte",
+      "description": "Connectez-vous pour continuer. Les Écritures restent accessibles sans compte.",
+      "linkDescription": "Ajouter un mode de connexion",
+      "emailLabel": "E-mail",
+      "emailAction": "Envoyer un lien de connexion",
+      "expiredLink": "Ce lien a expiré ou a déjà servi. Saisissez votre adresse e-mail pour en recevoir un nouveau.",
+      "emailSent": "Consultez votre messagerie pour trouver le lien de connexion.",
+      "unavailable": "Connexion impossible. Réessayez.",
+      "signOut": "Se déconnecter",
+      "save": "Enregistrer les préférences de lecture",
+      "load": "Charger les paramètres du compte",
+      "saved": "Préférences de lecture enregistrées.",
+      "loaded": "Paramètres du compte chargés.",
+      "emailPlaceholder": "nom@exemple.com",
+      "invalidEmail": "Saisissez une adresse e-mail valide, par exemple nom@exemple.com.",
+      "allowTelegram": "Autoriser les notifications Telegram",
+      "missingCode": "Le code de connexion est manquant."
+    },
+    "theme": {
+      "title": "Thème sombre",
+      "subtitle": "Mode sombre"
+    },
+    "language": {
+      "title": "Langue"
+    },
+    "besorahLanguage": {
+      "title": "Langue de l’Évangile",
+      "hebrew": "Hébreu",
+      "greek": "Grec",
+      "new": "Nouveau"
+    },
+    "besorahTextVersion": {
+      "title": "Texte de l’Évangile",
+      "delitzsch": "Delitzsch",
+      "hutter": "Hutter",
+      "new": "Nouveau"
+    },
+    "qumran": {
+      "title": "Qumrân",
+      "subtitle": "Afficher le texte des manuscrits de la mer Morte"
+    },
+    "fullChapter": {
+      "title": "Chapitre entier",
+      "subtitle": "Afficher le chapitre en entier"
+    },
+    "seferStyle": {
+      "title": "Style Séfer",
+      "subtitle": "Texte hébreu continu en rouleau",
+      "warningTitle": "Le mode Livre nécessite l’hébreu seul",
+      "warningMessage": "Activez Hébreu seul ou Traduction seule pour utiliser le style Livre."
+    },
+    "hebrewOnly": {
+      "title": "Hébreu seul",
+      "subtitle": "Afficher seulement le texte hébreu"
+    },
+    "translationOnly": {
+      "title": "Traduction seule",
+      "subtitle": "Afficher la traduction sans l’hébreu",
+      "disablesHebrewFeatures": "Désactivez Traduction seule pour modifier l’affichage de l’hébreu."
+    },
+    "cantillation": {
+      "title": "Cantillation",
+      "subtitle": "Afficher les signes de cantillation"
+    },
+    "nikud": {
+      "title": "Niqqud",
+      "subtitle": "Afficher les points-voyelles"
+    },
+    "clearStorage": {
+      "title": "Effacer les données",
+      "subtitle": "Réinitialiser les paramètres et les données",
+      "alertTitle": "Effacer le stockage",
+      "alertMessage": "Tous les paramètres et toutes les données seront réinitialisés. L’application se rechargera.",
+      "cancel": "Annuler",
+      "confirm": "Effacer"
+    },
+    "designSystemTitle": "Système de design",
+    "designSystemDescription": "Voir les composants graphiques",
+    "mobileDesignGuideTitle": "Guide de conception mobile",
+    "mobileDesignGuideDescription": "Voir les composants mobiles",
+    "calendarDayPill": {
+      "title": "Calendrier sur le verset",
+      "cityRequired": "Choisissez une ville pour l’afficher"
+    },
+    "links": {
+      "title": "À propos de Davar",
+      "textSources": "Sources des textes",
+      "commentarySources": "Sources des commentaires",
+      "donate": "Faire un don",
+      "terms": "Conditions d’utilisation",
+      "privacy": "Confidentialité",
+      "support": "Assistance",
+      "github": "GitHub"
+    }
+  },
+  "home": {
+    "todayIs": "Nous sommes le",
+    "calendar": {
+      "todayIs": "Nous sommes le",
+      "dateLabel": "10 Aviv",
+      "dayNames": [
+        "Dim.",
+        "Lun.",
+        "Mar.",
+        "Mer.",
+        "Jeu.",
+        "Ven.",
+        "Sam."
+      ],
+      "pesachLabel": "Pessa’h",
+      "pesachHebrew": "פֶּסַח"
+    },
+    "download": {
+      "title": "Télécharger pour une lecture hors ligne",
+      "downloading": "Téléchargement de {stage} ({current}/{total})…",
+      "idle": "Touchez pour télécharger toutes les données et les consulter hors ligne",
+      "ready": "Toutes les données sont téléchargées",
+      "updateAvailable": "Mise à jour disponible",
+      "delete": "Supprimer les données hors ligne",
+      "deleteConfirmTitle": "Supprimer les données hors ligne",
+      "deleteConfirmMessage": "Toutes les données téléchargées seront supprimées. Une connexion Internet sera nécessaire pour utiliser l’application.",
+      "deleteConfirmCancel": "Annuler",
+      "deleteConfirmOk": "Supprimer",
+      "stages": {
+        "hebrew": "Texte hébreu",
+        "translation": "Traduction",
+        "dictionary": "Dictionnaire",
+        "dss": "Manuscrits de la mer Morte"
+      }
+    },
+    "donate": {
+      "title": "Faire un don",
+      "subtitle": "Soutenir le développement de Davar"
+    },
+    "sourcesTitle": "Sources",
+    "sources": {
+      "hebrewTextLabel": "Texte hébreu",
+      "hebrewTextValue": "Texte massorétique et Qumrân",
+      "dictionaryLabel": "Dictionnaire",
+      "dictionaryValue": "Strong, BDB et définitions personnalisées",
+      "dictionaryNote": " (certains mots)",
+      "englishTranslationLabel": "Traduction anglaise",
+      "englishTranslationValue": "TS2009",
+      "spanishTranslationLabel": "Traduction espagnole",
+      "spanishTranslationValue": "TTH en priorité, BES à défaut",
+      "besorahLabel": "Besorah",
+      "besorahValue": "Delitzsch (1877), Hutter (1599–1602)",
+      "greekTextLabel": "Texte grec",
+      "greekTextValue": "SBLGNT (Holmes 2010)",
+      "greekTagsLabel": "Annotation du grec",
+      "greekTagsValue": "STEPBible TAGNT",
+      "greekLexiconLabel": "Lexique grec",
+      "greekLexiconValue": "TBESG (anglais), UBS (espagnol)"
+    },
+    "attributionTitle": "Crédits",
+    "attribution": {
+      "stepbible": "Les annotations des mots grecs et les données lexicales anglaises proviennent de Tyndale House, Cambridge, et de STEPBible.org, sous licence CC BY 4.0. Source https://STEPBible.github.io/STEPBible-Data. Les modifications éventuelles sont consignées avec la révision des données.",
+      "sblgnt": "Le texte grec affiché est le SBL Greek New Testament, édité par Michael W. Holmes. Copyright © 2010 Society of Biblical Literature et Logos Bible Software. Sous licence CC BY 4.0. https://sblgnt.com/license/",
+      "ubs": "Entrées lexicales espagnoles adaptées de l’UBS Dictionary of the Greek New Testament © United Bible Societies, sous licence CC BY-SA 4.0. https://github.com/ubsicap/ubs-open-license. Toute adaptation de ce contenu doit conserver la licence CC BY-SA 4.0."
+    },
+    "aboutTitle": "À propos",
+    "aboutItems": {
+      "legal": "Mentions légales",
+      "terms": "Conditions d’utilisation",
+      "privacy": "Confidentialité",
+      "support": "Assistance",
+      "bug": "Anomalie",
+      "github": "GitHub",
+      "feedback": "Avis"
+    },
+    "about": {
+      "title": "À propos",
+      "items": {
+        "legal": "Mentions légales",
+        "terms": "Conditions d’utilisation",
+        "privacy": "Confidentialité",
+        "support": "Assistance",
+        "bug": "Anomalie",
+        "github": "GitHub",
+        "feedback": "Avis",
+        "sources": "Sources"
+      }
+    }
+  },
+  "donate": {
+    "intro": "Davar est gratuit et sans publicité. Si cette application vous aide dans votre étude, vous pouvez contribuer à la faire vivre.",
+    "kofi": "Me soutenir sur Ko-fi",
+    "kofiName": "Ko-fi",
+    "kofiDetail": "Don ponctuel ou mensuel",
+    "give": "Donner",
+    "monthly": "Chaque mois",
+    "sponsor": "Parrainer",
+    "otherWays": "Autres moyens de donner",
+    "ask": "Demander",
+    "alsoOnAndroid": "Aussi sur Android",
+    "githubSponsor": "GitHub Sponsors",
+    "contactPrefix": "Pour connaître les autres moyens de faire un don, contactez-moi sur",
+    "telegramLabel": "Telegram"
+  },
+  "features": {
+    "title": "Idées",
+    "items": [
+      "Application Telegram",
+      "Application blockchain",
+      "Arabe",
+      "Persan",
+      "Japonais",
+      "Portugais",
+      "Recherche libre en caractères latins ou hébreux",
+      "Septante",
+      "Grec εὐαγγέλιον"
+    ],
+    "openSourceNote": "Ce projet est open source. Partagez vos compétences ou vos idées pour y contribuer.",
+    "repositoryLabel": "Davar"
+  },
+  "errors": {
+    "uiFallbackTitle": "Une erreur est survenue",
+    "uiFallbackMessage": "Actualisez la page ou réessayez plus tard.",
+    "uiFallbackMessageMobile": "Veuillez redémarrer l’application.",
+    "loadBooks": "Impossible de charger les livres.",
+    "loadVerses": "Impossible de charger les versets.",
+    "notFound": {
+      "title": "Page introuvable",
+      "message": "La page demandée n’existe pas.",
+      "goHome": "Retour à l’accueil",
+      "goToVerse": "Accéder au verset"
+    },
+    "connection": {
+      "title": "Erreur de connexion",
+      "message": "Impossible de joindre le serveur. Vérifiez votre connexion Internet.",
+      "retry": "Réessayer",
+      "goHome": "Retour à l’accueil",
+      "goToVerse": "Accéder au verset"
+    }
+  },
+  "verse": {
+    "previousSnippet": "Verset précédent…",
+    "nextSnippet": "Verset suivant…",
+    "previousVerse": "Verset précédent",
+    "nextVerse": "Verset suivant",
+    "scrollNextHint": "Faites défiler vers le haut pour passer au verset suivant",
+    "scrollPreviousHint": "Faites défiler vers le bas pour revenir au verset précédent",
+    "swipeUpNextVerseHint": "Balayez vers le haut pour passer au verset suivant",
+    "firstVerseToast": "Vous êtes au premier verset",
+    "lastVerseToast": "Vous êtes au dernier verset",
+    "selectBookPrompt": "Choisissez un livre pour commencer.",
+    "loading": "Chargement des versets…",
+    "prefixLabel": "Préfixe {prefix}",
+    "translationUnavailable": "La traduction est momentanément indisponible. Réessayez plus tard.",
+    "missingSpanishTranslation": "La traduction espagnole de ce texte est en préparation…",
+    "greekUnavailable": "Absent du texte SBLGNT 2011 affiché.",
+    "besorahDisclaimer": {
+      "short": "À titre indicatif uniquement. Certaines correspondances Strong de la Besorah peuvent manquer ou rester à vérifier.",
+      "modalTitle": "À propos des correspondances de la Besorah",
+      "modalMessage": "Les correspondances Strong de la Besorah sont données à titre indicatif. Certaines restent à vérifier, à compléter ou à établir.",
+      "modalConfirm": "Compris"
+    }
+  },
+  "legal": {
+    "lastUpdated": "Dernière mise à jour"
+  },
+  "wordCard": {
+    "selectWord": "Choisissez un mot",
+    "selectWordPrompt": "Choisissez un mot pour consulter son analyse",
+    "close": "Fermer la définition",
+    "meanings": "Sens",
+    "masoretic": "Massorétique",
+    "qumran": "Qumrân",
+    "instances": "Occurrences",
+    "root": "Racine",
+    "commentary": "Commentaire",
+    "preposition": "Préposition",
+    "tapToNavigate": "Touchez pour naviguer",
+    "noMeanings": "Aucun sens disponible pour le moment.",
+    "instanceCounts": "Total {total} · Tanakh {tanakh} · Besorah {besorah}",
+    "noInstances": "Aucune occurrence disponible pour le moment.",
+    "loadingDefinitions": "Chargement des définitions…",
+    "contextualRelation": "Lien contextuel entre les langues",
+    "contextualRelationScope": "Dans {reference} uniquement",
+    "contextualRelationNote": "Ni traduction ni synonyme",
+    "contextualRelationGreek": "Grec",
+    "contextualRelationHebrew": "Hébreu",
+    "contextualRelationWhy": "Pourquoi ce lien ?",
+    "contextualRelationReviewedBy": "Vérifié par {reviewer}",
+    "alreadyRoot": "DÉJÀ À LA RACINE",
+    "appearsCount": "Apparaît {count} fois",
+    "appearsIn": "Apparaît dans",
+    "showMore": "Afficher {count} de plus",
+    "moreStudy": "Plus",
+    "hideStudy": "Réduire",
+    "senses": "Sens",
+    "fullerMeaning": "Sens détaillé",
+    "studyNotes": "Notes d’étude",
+    "properName": "Nom propre",
+    "definitionNotAvailable": "Définition indisponible",
+    "copiedToClipboard": "Copié dans le presse-papiers"
+  },
+  "languages": {
+    "fr": "Français",
+    "en": "English",
+    "es": "Español",
+    "he": "עברית"
+  },
+  "offline": {
+    "dictionary": "Dictionnaire",
+    "englishTranslation": "Traduction anglaise",
+    "spanishTranslation": "Traduction espagnole",
+    "downloaded": "Téléchargé",
+    "notDownloaded": "Non téléchargé"
+  },
+  "search": {
+    "title": "Recherche",
+    "subtitle": "Accédez au livre, au chapitre et au verset de votre choix",
+    "tapPrompt": "Touchez pour choisir un livre, un chapitre et un verset",
+    "goToVerse": "Accéder au verset"
+  },
+  "bookmarks": {
+    "title": "Favoris",
+    "emptyState": "Enregistrez des versets pour les retrouver ici."
+  },
+  "feedback": {
+    "telegramReminder": "Pour vos commentaires et suggestions, écrivez-moi sur Telegram.",
+    "telegramLink": "Me contacter sur Telegram"
+  },
+  "tabs": {
+    "home": "Accueil",
+    "verse": "Verset",
+    "scripture": "Écritures",
+    "assemblies": "Assemblées",
+    "commentary": "Commentaire",
+    "settings": "Paramètres"
+  },
+  "calendar": {
+    "title": "Calendrier biblique",
+    "nav": "Calendrier",
+    "chooseCity": "Choisissez votre\nville",
+    "chooseCityPill": "Choisir une ville",
+    "dayUnavailable": "Calendrier indisponible",
+    "cityExplanation": "Elle sert à calculer l’heure du coucher du soleil chez vous.",
+    "searchCity": "Rechercher une ville",
+    "noCities": "Aucune ville trouvée. Essayez un autre nom.",
+    "searchUnavailable": "Recherche de ville indisponible. Réessayez.",
+    "back": "Retour au calendrier",
+    "today": "Aujourd’hui",
+    "previousDay": "Jour précédent",
+    "nextDay": "Jour suivant",
+    "monthNumber": "Mois {number}",
+    "dayOfMonth": "Jour du mois en cours",
+    "awaitingMoon": "En attente de la nouvelle lune",
+    "localSunset": "Coucher du soleil local",
+    "moonConfirmed": "Nouvelle lune confirmée",
+    "sightedIsrael": "Observée en Israël",
+    "moonPending": "En attente de confirmation",
+    "waitingIsrael": "En attente d’un rapport d’observation en Israël",
+    "source": "Source",
+    "sourceSubtitle": "Observations et références",
+    "sources": "Sources",
+    "sourceDescription": "Observations de la nouvelle lune en Israël.",
+    "observationReport": "Rapport d’observation",
+    "noSources": "Les sources apparaîtront à la prochaine mise à jour des observations.",
+    "appointedTimes": "Temps fixés",
+    "moadim": "Moédim",
+    "sunsetBoundary": "Chaque jour commence au coucher du soleil local.",
+    "awaitingYear": "En attente de confirmation de l’année.",
+    "awaitingDates": "En attente des dates",
+    "awaitingConfirmation": "En attente de confirmation",
+    "noAppointment": "Aucun temps fixé aujourd’hui.",
+    "unavailable": "Calendrier indisponible. Réessayez.",
+    "loading": "Chargement…",
+    "cached": "Calendrier enregistré sur cet appareil. Reconnectez-vous pour actualiser le jour.",
+    "stale": "Mise à jour des observations indisponible. Affichage des dernières données importées.",
+    "fixture": "Scénario de développement avec observations simulées.",
+    "checked": "Dernière synchronisation le {date}",
+    "review": "Certains rapports anciens restent à vérifier. Seules les observations confirmées sont utilisées.",
+    "observed": "Observation du {date}",
+    "day": "Jour {day}",
+    "dayWithMonth": "{day} {month}",
+    "yearUnavailable": "Liste annuelle indisponible. Réessayez.",
+    "monthRange": "Du {first} au {last} {month}",
+    "events": {
+      "pesach": "Pessa’h",
+      "hag_hamatzot": "Hag HaMatsot",
+      "bikurim": "Yom HaBikourim",
+      "shavuot": "Chavouot",
+      "yom_teruah": "Yom Terouah",
+      "yom_hakipurim": "Yom HaKippourim",
+      "sukkot": "Soukkot",
+      "shemini_atzeret": "Chemini Atséret"
+    },
+    "months": {
+      "aviv": "Aviv",
+      "ziv": "Ziv",
+      "third_month": "Troisième mois",
+      "fourth_month": "Quatrième mois",
+      "fifth_month": "Cinquième mois",
+      "sixth_month": "Sixième mois",
+      "etanim": "Étanim",
+      "bul": "Boul",
+      "ninth_month": "Neuvième mois",
+      "tenth_month": "Dixième mois",
+      "eleventh_month": "Onzième mois",
+      "twelfth_month": "Douzième mois",
+      "thirteenth_month": "Treizième mois"
+    },
+    "rabbinicDate": "{day} {month} {year}",
+    "gregorianDate": "{date}",
+    "rabbinicMonths": {
+      "nisan": "Nissan",
+      "iyar": "Iyar",
+      "sivan": "Sivan",
+      "tammuz": "Tamouz",
+      "av": "Av",
+      "elul": "Éloul",
+      "tishrei": "Tichri",
+      "cheshvan": "Hechvan",
+      "kislev": "Kislev",
+      "tevet": "Tévèt",
+      "shevat": "Chevat",
+      "adar": "Adar",
+      "adar_ii": "Adar II"
+    },
+    "moadimYear": "Dates des moédim de cette année"
+  },
+  "support": {
+    "description": "Besoin d’aide ou envie de donner votre avis ? Contactez-nous.",
+    "emailLabel": "E-mail",
+    "emailAction": "Contacter l’assistance par e-mail",
+    "creator": "Contacter le développeur",
+    "telegramAction": "Ouvrir Telegram",
+    "copyAddress": "Copier l’adresse",
+    "copied": "Copié",
+    "telegramLead": "Vous préférez discuter ? Écrivez au développeur sur Telegram"
+  },
+  "connect": {
+    "title": "Connecter Davar",
+    "intro": "Consultez les Écritures, les notes d’étude et les dates bibliques dans votre conversation, sans compte Davar.",
+    "copy": "Copier l’URL",
+    "copied": "Copié",
+    "manual": "Sélectionnez et copiez l’URL ci-dessus.",
+    "claude": "Ouvrez Paramètres → Connecteurs → Ajouter un connecteur personnalisé.",
+    "grok": "Ouvrez Connecteurs → Nouveau connecteur → Personnalisé.",
+    "save": "Nommez le connecteur Davar, collez l’URL du serveur et enregistrez. Activez Davar dans votre conversation.",
+    "try": "Essayez cette question",
+    "question": "Que disent les sources de Davar sur le Shabbat ? Montre-moi les citations.",
+    "notice": "Votre conversation transmet les termes de recherche à Davar. Vérifiez la réponse à l’aide des sources fournies."
+  },
+  "commentarySources": {
+    "description": "Commentaires publiés et liens vers les sources originales.",
+    "sourceLabel": "Source",
+    "publishedLabel": "Articles publiés",
+    "open": "Ouvrir",
+    "read": "Lire",
+    "openSource": "Ouvrir la source",
+    "empty": "Aucune source de commentaire publiée pour le moment.",
+    "unavailable": "Catalogue d’articles indisponible. Vous pouvez toujours consulter la source ci-dessus."
+  },
+  "featureAvailability": {
+    "moreArticles": "Autres articles",
+    "assembliesUnavailable": "Les assemblées seront bientôt disponibles.",
+    "commentaryUnavailable": "Les commentaires seront bientôt disponibles.",
+    "signInUnavailable": "La connexion sera bientôt disponible.",
+    "articles": "Articles de Shaul",
+    "articleIntro": "Découvrez les articles de Shaul et étudiez leurs sources.",
+    "aiUnavailable": "L’IA est momentanément indisponible. Vous pouvez continuer à lire les articles de Shaul.",
+    "providerAi": "Via votre connexion à l’API de {provider}",
+    "readSource": "Lire la source",
+    "read": "Lire",
+    "back": "Retour",
+    "noArticles": "Aucun article publié pour le moment.",
+    "connectProvider": "Connecter un fournisseur d’IA",
+    "disconnect": "Déconnecter",
+    "providerApiNotice": "Utilisez la clé API de votre fournisseur. Un abonnement grand public ne donne pas forcément accès à l’API.",
+    "apiKey": "Clé API",
+    "modelId": "Identifiant du modèle",
+    "aiProvider": "Fournisseur d’IA"
+  },
+  "commentaryChat": {
+    "feedbackUp": "Utile",
+    "feedbackDown": "Inutile",
+    "feedbackNote": "Donner mon avis",
+    "feedbackPrompt": "Que pourrait-on améliorer ?",
+    "feedbackSend": "Envoyer",
+    "feedbackCancel": "Annuler",
+    "feedbackSent": "Merci, votre avis a été envoyé",
+    "feedbackError": "Envoi impossible. Réessayez.",
+    "title": "Que souhaitez-vous comprendre aujourd’hui ?",
+    "composerLabel": "Demander",
+    "placeholder": "Posez votre question…",
+    "followUp": "Posez une autre question…",
+    "send": "Envoyer",
+    "stop": "Arrêter",
+    "history": "Historique",
+    "historyLabel": "Historique des conversations",
+    "newConversation": "Nouvelle conversation",
+    "untitled": "Conversation",
+    "noConversations": "Aucune conversation pour le moment.",
+    "resetMemory": "Réinitialiser la mémoire",
+    "deleteConversation": "Supprimer la conversation",
+    "backToChat": "Retour à la discussion",
+    "you": "Vous",
+    "davar": "Davar",
+    "thinking": {
+      "shaul": "Recherche dans Shaul…",
+      "dots": "Mise en relation des idées…",
+      "texts": "Consultation des textes…",
+      "midrash": "Un peu de midrash ici et là…",
+      "roots": "Étude des racines hébraïques…",
+      "context": "Examen du contexte…"
+    },
+    "replied": "Davar a répondu.",
+    "opening": "Ouverture de la conversation…",
+    "jumpToLatest": "Aller au dernier message",
+    "copy": "Copier la réponse",
+    "copied": "Copié",
+    "sources": "Sources",
+    "citation": "Source {number} · {label}",
+    "answerFailed": "Impossible de rédiger cette réponse. Réessayez.",
+    "rateLimited": "Davar est occupé. Patientez un instant et réessayez.",
+    "quotaTitle": "Vous avez utilisé votre consultation gratuite",
+    "quotaArticles": "Poursuivez votre étude avec les articles de Shaul.",
+    "quotaConnect": "Connectez votre IA pour continuer à poser des questions.",
+    "readArticles": "Lire les articles de Shaul",
+    "connectAi": "Connecter votre IA",
+    "starters": {
+      "sonOfMan": "Qu’est-ce que le Fils de l’homme ?",
+      "sonOfGod": "Qu’est-ce que le Fils d’Elohîm ?",
+      "father": "Qu’est-ce que le Père ?",
+      "faith": "Que signifie la foi ?",
+      "passage": "Que signifie {reference} ?",
+      "passageShaul": "Comment Shaul explique-t-il {reference} ?",
+      "passageContext": "Quel est le contexte de {reference} ?",
+      "word": "Que signifie « {word} » dans {reference} ?"
+    },
+    "startersLabel": "Questions suggérées",
+    "edit": "Modifier la question",
+    "editing": "Modification de votre dernière question",
+    "cancelEdit": "Annuler",
+    "regenerate": "Régénérer la réponse",
+    "sourcesCount": "Sources ({count})",
+    "openSource": "Ouvrir la source",
+    "close": "Fermer",
+    "more": "Autres options",
+    "signInTitle": "Connectez-vous pour continuer à poser des questions",
+    "unavailable": "Indisponible",
+    "attachVerse": "Ouvrir le commentaire de ce verset",
+    "followUpsLabel": "Pour approfondir",
+    "followUps": {
+      "source": "Que nous enseigne encore « {title} » ?",
+      "simpler": "Pouvez-vous l’expliquer plus simplement ?",
+      "passage": "Quel est le lien avec {reference} ?",
+      "scripture": "Quels passages appuient cette idée ?"
+    }
+  }
+}

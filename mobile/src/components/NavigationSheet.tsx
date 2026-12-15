@@ -1,3 +1,4 @@
+import { NAVIGATION_DOCK_HEIGHT, getNavigationDockBottomInset } from "@/src/constants/navigationDock";
 import React, {
   useCallback,
   useEffect,
@@ -425,7 +426,7 @@ const NavigationSheetComponent = (
           {
             maxWidth: layout.navigationWidth,
             paddingBottom: hasNavigationDock
-              ? 72 + Math.max(insets.bottom, 8) + spacing[4]
+              ? NAVIGATION_DOCK_HEIGHT + getNavigationDockBottomInset(insets.bottom) + spacing[4]
               : insets.bottom + spacing[4],
           },
         ]}

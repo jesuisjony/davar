@@ -1,3 +1,4 @@
+import { BymReader } from "@/src/components/BymReader";
 import { Fragment, useMemo, type ReactNode } from "react";
 import { APP_VERSION } from "@davar/shared/appVersion";
 import { router } from "expo-router";
@@ -207,6 +208,7 @@ export default function SettingsScreen() {
                 { label: t("languages.en"), value: "en" },
                 { label: t("languages.es"), value: "es" },
                 { label: t("languages.he"), value: "he" },
+                { label: t("languages.fr"), value: "fr" },
               ]}
             />
           </View>
@@ -420,7 +422,10 @@ export default function SettingsScreen() {
           </Pressable>
         ) : null}
         {SHARED_SETTINGS_ORDER.map((id) => (
-          <Fragment key={id}>{renderSharedSetting(id)}</Fragment>
+          <Fragment key={id}>
+            {renderSharedSetting(id)}
+            {id === "language" ? <BymReader color={colors.textPrimary} /> : null}
+          </Fragment>
         ))}
         {toggleRow(
           t("settings.nikud.title"),

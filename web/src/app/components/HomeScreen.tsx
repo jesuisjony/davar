@@ -11,7 +11,7 @@ import { getSupportTelegramUrl, useTranslation } from "../hooks/useTranslation";
 import { PlayStoreBadge } from "./PlayStoreBadge";
 
 interface HomeScreenProps {
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	onFeaturesClick: () => void;
 	onDonateClick: () => void;
 }

@@ -50,7 +50,7 @@ export type DisplayVerse = {
   revision?: string;
   available?: boolean;
   translation: string;
-  translation_language?: "en" | "es" | "he";
+  translation_language?: "en" | "es" | "he" | "fr";
   words: DisplayWord[];
   qumranVariants?: { position: number; dssWord: string }[];
   translation_footnotes?: TranslationFootnote[];

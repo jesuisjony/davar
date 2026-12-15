@@ -1,3 +1,4 @@
+import fr from "../../../locales/fr.json";
 import en from "../../../locales/en.json";
 import es from "../../../locales/es.json";
 import he from "../../../locales/he.json";
@@ -5,7 +6,7 @@ const { chipLocale, followUpQuestions } = require("../../../shared/commentaryCha
 import type { AnswerOutcome } from "../../src/services/commentaryAnswer";
 import { detectLanguage, isEditorial, type AnswerLocale } from "../../src/services/commentaryText";
 
-const translations = { en, es, he };
+const translations = { en, es, he, fr };
 
 export function hasBreakdown(id: string, text: string) {
 	const plain = text

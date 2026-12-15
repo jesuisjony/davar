@@ -2,7 +2,7 @@ import { sha256Hex } from "../lib/crypto.js";
 
 export const COMMENTARY_PROMPT_VERSION = "grounded-knowledge-v5";
 
-export const ANSWER_LOCALES = ["en", "es", "he"] as const;
+export const ANSWER_LOCALES = ["en", "es", "he", "fr"] as const;
 export type AnswerLocale = (typeof ANSWER_LOCALES)[number];
 export type QuestionKind = "definition" | "objection" | "general" | "narrative";
 export type AnswerDefect = "no_citations" | "bad_marker" | "wrong_language" | "too_long" | "term_spelling" | "invented_reference";
@@ -31,7 +31,7 @@ export const TERMS = {
 	sukot: { use: "Sukot", gloss: "the feast of booths", never: [] },
 } as const satisfies Record<string, { use: string; gloss: string; never: readonly string[] }>;
 
-const LANGUAGE_NAMES: Record<AnswerLocale, string> = { en: "English", es: "Spanish", he: "Hebrew" };
+const LANGUAGE_NAMES: Record<AnswerLocale, string> = { en: "English", es: "Spanish", he: "Hebrew", fr: "French" };
 
 export const REWRITE_GUIDANCE = `The corpus vocabulary: Yehoshua/Yeshua/Mashiaj (not "Jesús" only), Torá, Tanaj, Besorah, Elohim, YHWH/Adonai/HaShem, Abba/Aba/Abá, Ruaj HaKodesh, Shabat, mitzvot, kashrut, brit (pacto), emunah (fe), jesed (gracia), teshuvá, Shaul (Pablo), Kefa (Pedro), goyim/naciones, Bar Enash / Ben Adam (Hijo del Hombre). Book names in Spanish and Hebrew (Bereshit, Shemot, Vayikrá, Devarim, Mateo, Juan, Romanos, Gálatas, Colosenses, Hechos, Hebreos, Efesios).
 Translate Christian theological framing into the corpus vocabulary and relevant verses. For "¿El Padre y Jesús son dos personas diferentes?" or "Trinidad", try "Abba y Yehoshua", "Abá y Yehoshua", "unidad de Elohim", "ejad", "Trinidad", "Juan 10" and "Yo y mi Padre uno somos". For "¿Jesús es Dios?", include "divinidad de Yehoshua" and "naturaleza de Yehoshua".
@@ -239,6 +239,8 @@ const SPANISH_WORDS = new Set("el la los las que de del y en es por para una un 
 const ENGLISH_WORDS = new Set("the and of to is that in it for with as on are this be was not by from what which".split(" "));
 const SPANISH_HINT = /\b(que|hijo|padre|fe|explica|como|por)\b/;
 
+const FRENCH_WORDS = new Set("le les des dans pour avec nous vous cette ses une est sont sur pas aux du qui comme mais aussi ce il elle selon par plus au dont fait".split(" "));
+
 export function detectLanguage(text: string): AnswerLocale | "unknown" {
 	const plain = stripMarkers(text);
 	const hebrew = plain.match(/[\u0590-\u05ff]/g)?.length ?? 0;
@@ -247,6 +249,8 @@ export function detectLanguage(text: string): AnswerLocale | "unknown" {
 	const words = plain.toLowerCase().match(/\p{L}+/gu) ?? [];
 	const es = words.filter((word) => SPANISH_WORDS.has(word)).length;
 	const en = words.filter((word) => ENGLISH_WORDS.has(word)).length;
+	const fr = words.filter((word) => FRENCH_WORDS.has(word)).length;
+	if (fr >= 3 && fr > Math.max(es, en)) return "fr";
 	if (Math.max(es, en) < 3) return "unknown";
 	return es > en ? "es" : "en";
 }
@@ -257,6 +261,8 @@ export function answerLocale(declared: AnswerLocale | null | undefined, question
 	if (/[\u0590-\u05ff]/.test(question)) return "he";
 	const detected = detectLanguage(question);
 	if (detected !== "unknown") return detected;
+	if (/\b(pourquoi|quel(?:le)?s?|comment|signifie|est-ce|qui est|que dit)\b/i.test(question)) return "fr";
+	if (declared === "fr" && !ENGLISH_HINT.test(question.toLowerCase()) && !/[¿¡ñ]/i.test(question)) return "fr";
 	if (SPANISH_HINT.test(normalizeText(question)) || /[¿¡ñáéíóú]/i.test(question)) return "es";
 	if (ENGLISH_HINT.test(question.toLowerCase())) return "en";
 	return declared ?? "en";
@@ -293,6 +299,7 @@ export function termVariants(text: string): string[] {
 }
 
 const COVERAGE: Record<AnswerLocale, string> = {
+	fr: "Aucun passage public correspondant dans les sources de Shaul. Précisez le sujet ou la référence biblique.",
 	he: "לא נמצאו קטעים ציבוריים מתאימים במקורות שאול הזמינים. אפשר לציין נושא או מראה מקום מדויק יותר.",
 	es: "No encontré pasajes públicos coincidentes en las fuentes de Shaul disponibles. Prueba con un tema o una referencia más específica.",
 	en: "I couldn't find matching public passages in the available Shaul sources. Try a more specific topic or Scripture reference.",

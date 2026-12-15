@@ -1,3 +1,4 @@
+import Animated, { FadeIn, ReduceMotion } from "react-native-reanimated";
 import { useState } from "react";
 import { Text, View } from "react-native";
 import { UserRound } from "lucide-react-native";
@@ -54,15 +55,22 @@ export function Onboarding() {
 	const questions = qahalQuestionIds(profile.experience);
 	const next = questions.find((key) => profile.answers?.[key] === undefined);
 
-	async function save(body: unknown) {
+	const [choice, setChoice] = useState("");
+	async function save(body: unknown, selected = "") {
+		if (busy) return;
+		setChoice(selected);
 		setBusy(true);
 		setError("");
 		try {
-			await productApi.request("/account", { method: "PATCH", body });
+			await Promise.all([
+				productApi.request("/account", { method: "PATCH", body }),
+				selected ? new Promise<void>((resolve) => setTimeout(resolve, 240)) : undefined,
+			]);
 			await refresh();
 		} catch (e) {
 			setError(assembliesErrorMessage(e));
 		} finally {
+			setChoice("");
 			setBusy(false);
 		}
 	}
@@ -80,7 +88,11 @@ export function Onboarding() {
 	);
 
 	return (
-		<View style={{ gap: 20, paddingTop: 12 }}>
+		<Animated.View
+			key={next && profile.experience ? next : title}
+			entering={FadeIn.duration(320).reduceMotion(ReduceMotion.System)}
+			style={{ gap: 20, paddingTop: 12 }}
+		>
 			<Text
 				accessibilityRole="header"
 				style={{
@@ -102,25 +114,25 @@ export function Onboarding() {
 						<OptionRow
 							title={t("assemblies.onboarding.experience.starting")}
 							description={t("assemblies.onboarding.hints.starting")}
-							selected={false}
+							selected={choice === "starting"}
 							disabled={busy}
-							onPress={() => void save({ profile: { experience: "starting" } })}
+							onPress={() => void save({ profile: { experience: "starting" } }, "starting")}
 						/>
 						<OptionRow
 							title={t("assemblies.onboarding.experience.experienced")}
 							description={t("assemblies.onboarding.hints.confess")}
-							selected={false}
+							selected={choice === "experienced"}
 							disabled={busy}
 							onPress={() =>
-								void save({ profile: { experience: "experienced" } })
+								void save({ profile: { experience: "experienced" } }, "experienced")
 							}
 						/>
 						<OptionRow
 							title={t("assemblies.onboarding.experience.leader")}
 							description={t("assemblies.onboarding.hints.leader")}
-							selected={false}
+							selected={choice === "leader"}
 							disabled={busy}
-							onPress={() => void save({ profile: { experience: "leader" } })}
+							onPress={() => void save({ profile: { experience: "leader" } }, "leader")}
 						/>
 					</View>
 				</>
@@ -136,23 +148,23 @@ export function Onboarding() {
 						<OptionRow
 							title={t("assemblies.onboarding.yes")}
 							description={t("assemblies.onboarding.hints.confess")}
-							selected={false}
+							selected={choice === "yes"}
 							disabled={busy}
 							onPress={() =>
 								void save({
 									profile: { answers: { ...profile.answers, [next]: true } },
-								})
+								}, "yes")
 							}
 						/>
 						<OptionRow
 							title={t("assemblies.onboarding.no")}
 							description={t("assemblies.onboarding.hints.notReady")}
-							selected={false}
+							selected={choice === "no"}
 							disabled={busy}
 							onPress={() =>
 								void save({
 									profile: { answers: { ...profile.answers, [next]: false } },
-								})
+								}, "no")
 							}
 						/>
 					</View>
@@ -169,21 +181,21 @@ export function Onboarding() {
 					<View>
 						<OptionRow
 							title={t("assemblies.gender.male")}
-							selected={false}
+							selected={choice === "male"}
 							disabled={busy || !name.trim()}
 							onPress={() =>
-								void save({ display_name: name, profile: { gender: "male" } })
+								void save({ display_name: name, profile: { gender: "male" } }, "male")
 							}
 						/>
 						<OptionRow
 							title={t("assemblies.gender.female")}
-							selected={false}
+							selected={choice === "female"}
 							disabled={busy || !name.trim() || profile.experience === "leader"}
 							onPress={() =>
 								void save({
 									display_name: name,
 									profile: { gender: "female" },
-								})
+								}, "female")
 							}
 						/>
 					</View>
@@ -218,6 +230,7 @@ export function Onboarding() {
 					</Text>
 					<PrimaryButton
 						label={t("assemblies.onboarding.continueToAssemblies")}
+						keepOpacity
 						disabled={busy}
 						onPress={() =>
 							void save({ profile: { visibility_reviewed: true } })
@@ -225,6 +238,6 @@ export function Onboarding() {
 					/>
 				</>
 			)}
-		</View>
+		</Animated.View>
 	);
 }

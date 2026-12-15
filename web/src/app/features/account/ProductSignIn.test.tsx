@@ -80,7 +80,7 @@ test("empty and malformed email stay local, then a valid email sends one magic l
 	fireEvent.change(input, { target: { value: "reader+study@example.com" } });
 	fireEvent.click(send);
 	await waitFor(() =>
-		expect(status).toHaveBeenCalledWith("Check your email for a sign-in link."),
+		expect(ui.getByRole("status").textContent).toContain("Check your email for a sign-in link."),
 	);
 	expect(ui.queryByRole("alert")).toBeNull();
 	expect(emailRequests()).toHaveLength(1);
@@ -89,4 +89,22 @@ test("empty and malformed email stay local, then a valid email sends one magic l
 		public: true,
 		body: { email: "reader+study@example.com", language: "en", link: false },
 	});
+	expect(status).not.toHaveBeenCalledWith("Check your email for a sign-in link.");
+	expect(send.textContent).toContain("1:00");
+	expect(send.hasAttribute("disabled")).toBe(true);
+	fireEvent.submit(send.closest("form")!);
+	expect(emailRequests()).toHaveLength(1);
+	const clock = spyOn(Date, "now").mockReturnValue(Date.now() + 61_000);
+	try {
+		await waitFor(() => expect(send.hasAttribute("disabled")).toBe(false), { timeout: 2500 });
+	} finally {
+		clock.mockRestore();
+	}
+	expect(send.textContent).toBe("Resend link");
+	fireEvent.click(send);
+	await waitFor(() => expect(send.textContent).toContain("1:00"));
+	expect(emailRequests()).toHaveLength(2);
+	fireEvent.change(input, { target: { value: "other@example.test" } });
+	expect(ui.queryByRole("status")).toBeNull();
+	expect(send.textContent).toBe("Send magic link");
 });
