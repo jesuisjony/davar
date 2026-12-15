@@ -45,7 +45,7 @@ export const fetchGreekChapterVerses = async (
   bookId: string,
   chapter: number,
   options?: {
-    language?: "en" | "es" | "he";
+    language?: "en" | "es" | "he" | "fr";
     isConnected?: boolean;
     revision?: string;
   },
@@ -117,7 +117,7 @@ export const fetchGreekChapterVerses = async (
         }))
       : await fetchChapterVerses(bookId, chapter, {
           isConnected: options?.isConnected,
-          language: options?.language,
+          language: options?.language === "fr" ? "en" : options?.language,
         });
   const translations = new Map(
     translatedVerses.map((verse) => [verse.verse, verse]),

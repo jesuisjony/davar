@@ -273,12 +273,14 @@ export function PrimaryButton({
 	label,
 	onPress,
 	disabled = false,
+	keepOpacity = false,
 	destructive = false,
 	testID,
 }: {
 	label: string;
 	onPress: () => void;
 	disabled?: boolean;
+	keepOpacity?: boolean;
 	destructive?: boolean;
 	testID?: string;
 }) {
@@ -292,7 +294,7 @@ export function PrimaryButton({
 			onPress={onPress}
 			style={({ pressed }) => ({
 				borderRadius: 16,
-				opacity: disabled ? 0.45 : pressed ? 0.8 : 1,
+				opacity: disabled && !keepOpacity ? 0.45 : pressed ? 0.8 : 1,
 				shadowColor: colors.shadowDark,
 				shadowOffset: { width: 2, height: 3 },
 				shadowOpacity: 0.4,
@@ -475,6 +477,7 @@ export function OptionRow({
 		<Pressable
 			accessibilityRole="button"
 			accessibilityLabel={title}
+			accessibilityState={{ selected, disabled }}
 			disabled={disabled}
 			onPress={onPress}
 			style={{
@@ -484,7 +487,7 @@ export function OptionRow({
 				paddingVertical: 16,
 				borderBottomWidth: 1,
 				borderColor: colors.border,
-				opacity: disabled ? 0.45 : 1,
+				opacity: disabled && !selected ? 0.45 : 1,
 			}}
 		>
 			<RowText title={title} description={description} titleSize={16} />

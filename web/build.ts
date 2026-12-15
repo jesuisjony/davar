@@ -184,6 +184,12 @@ if (existsSync(publicDir)) {
 	cpSync(publicDir, distDir, { recursive: true, force: true });
 }
 
+cpSync(
+	join(import.meta.dir, "..", "data", "bym", "json"),
+	join(distDir, "data", "bym"),
+	{ recursive: true },
+);
+
 rmSync(join(distDir, "data", "bundles", "ts2009.json"), {
 	force: true,
 });

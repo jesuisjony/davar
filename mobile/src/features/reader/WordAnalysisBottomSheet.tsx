@@ -196,7 +196,7 @@ const resolveStrongNumber = (
 type MappedDefinition = {
   text: string;
   source: string;
-  language: "en" | "es" | "he";
+  language: "en" | "es" | "he" | "fr";
   review_status?: "approved" | "imported" | "draft" | "blocked";
   license?: string;
   sense?: string;
@@ -206,7 +206,7 @@ type MappedDefinition = {
 
 const mapStaticDefinitions = (
   definitions: StaticDictionaryDefinition[] | undefined,
-  language: "en" | "es" | "he",
+  language: "en" | "es" | "he" | "fr",
 ): MappedDefinition[] => {
   const definitionLanguage = language;
   return (definitions ?? [])
@@ -241,7 +241,7 @@ type GreekLexiconEntry = {
   translit_he?: string;
   definitions?: Partial<
     Record<
-      "en" | "es" | "he",
+      "en" | "es" | "he" | "fr",
       {
         short?: string | null;
         fuller?: string | null;
@@ -264,7 +264,7 @@ type GreekLexiconEntry = {
 const toGreekLexiconResponse = (
   entry: GreekLexiconEntry,
   strong: string,
-  language: "en" | "es" | "he",
+  language: "en" | "es" | "he" | "fr",
   customEntry?: StaticCustomDefinition,
 ): LexiconResponse => {
   const localized = entry.definitions?.[language];
@@ -357,7 +357,7 @@ const loadGreekOccurrenceInstances = async (
 
 const loadGreekLexiconEntry = async (
   strong: string,
-  language: "en" | "es" | "he",
+  language: "en" | "es" | "he" | "fr",
 ): Promise<LexiconResponse | null> => {
   const revision = GREEK_RECORDED_REVISION;
   try {

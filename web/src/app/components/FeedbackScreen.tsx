@@ -1,7 +1,7 @@
 import { getSupportTelegramUrl, useTranslation } from "../hooks/useTranslation";
 
 interface FeedbackScreenProps {
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	onBack: () => void;
 }
 

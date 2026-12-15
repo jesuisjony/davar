@@ -1,0 +1,224 @@
+{
+  "book_info": {
+    "book_id": "jonah",
+    "bym_name": "Yonah (Jonas)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 4,
+    "total_verses": 48
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "La parole de YHWH apparut à Yonah, fils d'Amitthaï, en disant :"
+        },
+        {
+          "verse": 2,
+          "bym": "Lève-toi, va à Ninive, la grande ville, et crie contre elle ! Car leur méchanceté est montée jusqu'à moi."
+        },
+        {
+          "verse": 3,
+          "bym": "Yonah se leva pour s'enfuir à Tarsis, loin des faces de YHWH et il descendit à Yapho, où il trouva un navire qui allait à Tarsis. Il paya le prix du transport et y entra pour aller à Tarsis, loin des faces de YHWH."
+        },
+        {
+          "verse": 4,
+          "bym": "Mais YHWH fit lever un grand vent sur la mer, et il y eut une grande tempête sur la mer, de sorte que le navire semblait se briser."
+        },
+        {
+          "verse": 5,
+          "bym": "Les mariniers eurent peur, ils crièrent, chaque homme vers ses elohîm. Ils jetèrent dans la mer les objets qui étaient dans le navire pour l'alléger. Yonah descendit au fond du navire, se coucha et s'endormit profondément."
+        },
+        {
+          "verse": 6,
+          "bym": "Le chef des marins s'approcha de lui et lui dit : quoi, tu t'es endormi ? Lève-toi, crie vers ton Elohîm ! Peut-être ton Elohîm pensera à nous et nous ne périrons pas."
+        },
+        {
+          "verse": 7,
+          "bym": "Ils se dirent, chaque homme à son compagnon : Venez ! nous ferons tomber le sort et nous saurons qui est la cause de ce malheur. Ils firent tomber le sort et le sort tomba sur Yonah."
+        },
+        {
+          "verse": 8,
+          "bym": "Ils lui dirent : Dis-nous, s’il te plaît, à cause de qui ce malheur nous arrive, quelle est ton occupation et d'où viens-tu ? Quelle est ta terre et de quel peuple es-tu ?"
+        },
+        {
+          "verse": 9,
+          "bym": "Il leur dit : Je suis hébreu et je crains YHWH, l'Elohîm des cieux, qui a fait la mer et la terre sèche."
+        },
+        {
+          "verse": 10,
+          "bym": "Ces hommes eurent peur, une grande terreur et lui dirent : Pourquoi as-tu fait cela ? Car ces hommes savaient qu'il fuyait loin des faces de YHWH, parce qu'il le leur avait déclaré."
+        },
+        {
+          "verse": 11,
+          "bym": "Ils lui dirent : Que te ferons-nous pour que la mer se calme envers nous ? Car la mer allait et tempêtait de plus belle."
+        },
+        {
+          "verse": 12,
+          "bym": "Il leur dit : Prenez-moi et jetez-moi dans la mer, et la mer se calmera, car je sais que c’est à cause de moi que cette grande tempête est contre vous."
+        },
+        {
+          "verse": 13,
+          "bym": "Ces hommes ramaient pour revenir sur la terre sèche, mais ils ne le purent, car la mer allait et tempêtait contre eux."
+        },
+        {
+          "verse": 14,
+          "bym": "Ils crièrent à YHWH et dirent : Oh YHWH, s’il te plaît, ne nous fais pas périr à cause de l'âme de cet homme, et ne mets pas sur nous le sang innocent ! Car toi, YHWH, tu agis comme il te plaît."
+        },
+        {
+          "verse": 15,
+          "bym": "Ils prirent Yonah et le jetèrent dans la mer. Et la fureur de la mer s'arrêta."
+        },
+        {
+          "verse": 16,
+          "bym": "Ces hommes eurent peur, une grande terreur de YHWH. Ils sacrifièrent des sacrifices à YHWH et vouèrent des vœux."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "YHWH ordonna à un grand poisson d'engloutir Yonah, et Yonah fut dans le ventre du poisson trois jours et trois nuits."
+        },
+        {
+          "verse": 2,
+          "bym": "Yonah pria YHWH, son Elohîm, dans le ventre du poisson."
+        },
+        {
+          "verse": 3,
+          "bym": "Il dit : j'ai fait appel à YHWH dans ma détresse et il m'a répondu. Du ventre du shéol, j'ai crié au secours et tu as entendu ma voix."
+        },
+        {
+          "verse": 4,
+          "bym": "Tu m'as jeté dans les profondeurs, au cœur de la mer, et le courant m'a environné. Tous tes flots et toutes tes vagues ont passé sur moi."
+        },
+        {
+          "verse": 5,
+          "bym": "Et moi, je disais : Je suis chassé loin de tes yeux ! Cependant, je verrai encore le temple de ta sainteté."
+        },
+        {
+          "verse": 6,
+          "bym": "Les eaux m'ont environné jusqu'à l'âme. L'abîme m'a enveloppé, les roseaux ont lié ma tête."
+        },
+        {
+          "verse": 7,
+          "bym": "Je suis descendu jusqu'aux bases des montagnes, la terre fermait sur moi ses barres pour toujours, mais tu m'as fait monter vivant de la fosse, YHWH, mon Elohîm !"
+        },
+        {
+          "verse": 8,
+          "bym": "Quand mon âme s'était évanoui en moi, je me suis souvenu de YHWH, et ma prière est venue vers toi, vers le palais de ta sainteté."
+        },
+        {
+          "verse": 9,
+          "bym": "Ceux qui observent des vanités mensongères abandonnent ta miséricorde."
+        },
+        {
+          "verse": 10,
+          "bym": "Moi, avec la voix de louange, je sacrifierai pour toi, j'accomplirai les vœux que j'ai faits. Le salut vient de YHWH."
+        },
+        {
+          "verse": 11,
+          "bym": "YHWH parla au poisson, et le poisson vomit Yonah sur la terre sèche."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "La parole de YHWH apparut à Yonah une seconde fois, en disant :"
+        },
+        {
+          "verse": 2,
+          "bym": "Lève-toi, va à Ninive, la grande ville, et proclames-y la proclamation dont moi-même je t’ai parlé !"
+        },
+        {
+          "verse": 3,
+          "bym": "Yonah se leva et alla à Ninive, selon la parole de YHWH. Or Ninive était une grande ville devant Elohîm, de trois jours de marche."
+        },
+        {
+          "verse": 4,
+          "bym": "Yonah entra dans la ville et commença par y marcher toute une journée. Il proclamait et disait : Encore 40 jours, et Ninive sera renversée !"
+        },
+        {
+          "verse": 5,
+          "bym": "Les hommes de Ninive crurent en Elohîm, ils proclamèrent un jeûne et se vêtirent de sacs, depuis le plus grand d'entre eux jusqu'au plus petit."
+        },
+        {
+          "verse": 6,
+          "bym": "La parole toucha le roi de Ninive. Il se leva de son trône, ôta son manteau, se couvrit d'un sac et s'assit sur la cendre."
+        },
+        {
+          "verse": 7,
+          "bym": "Il fit crier et dire dans Ninive, par décret du roi et de ses grands, en disant : Que les humains, les bêtes, les bœufs et les brebis, ne goûtent de rien, ne paissent pas et ne boivent pas d'eau !"
+        },
+        {
+          "verse": 8,
+          "bym": "Humains et bêtes se couvriront de sacs, ils feront appel à Elohîm avec force. Chaque homme reviendra de sa mauvaise voie et de la violence qui est dans ses paumes !"
+        },
+        {
+          "verse": 9,
+          "bym": "Qui sait ? Elohîm reviendra et se repentira ! Il reviendra de la chaleur de ses narines et nous ne périrons pas."
+        },
+        {
+          "verse": 10,
+          "bym": "Et Elohîm vit leurs œuvres. Oui, ils revenaient de leur mauvaise voie. Elohîm se repentit du mal qu'il avait dit qu'il leur ferait et ne le fit pas."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Yonah le prit mal, très mal et il se fâcha."
+        },
+        {
+          "verse": 2,
+          "bym": "Il pria YHWH et dit : Oh ! Je te prie YHWH, n’était-ce pas là mon discours quand j'étais encore sur mon sol ? J’avais anticipé sur cela en fuyant vers Tarsis. Oui, je savais que tu es le El compatissant, miséricordieux, lent à la colère et grand en bonté, et qui te repens du mal."
+        },
+        {
+          "verse": 3,
+          "bym": "Maintenant, YHWH, s’il te plaît, enlève-moi mon âme, car la mort vaut mieux pour moi que la vie."
+        },
+        {
+          "verse": 4,
+          "bym": "YHWH dit : Fais-tu bien de te fâcher ?"
+        },
+        {
+          "verse": 5,
+          "bym": "Yonah sortit de la ville et s'assit à l'orient de la ville, là il se fit une cabane et y resta à l'ombre, jusqu'à ce qu'il vît ce qui arriverait à la ville."
+        },
+        {
+          "verse": 6,
+          "bym": "YHWH Elohîm prépara un ricin qui s’éleva au-dessus de Yonah, pour devenir une ombre sur sa tête et pour le délivrer de son mal. Yonah se réjouit d’une grande joie à cause de ce ricin."
+        },
+        {
+          "verse": 7,
+          "bym": "Elohîm prépara un ver à la montée de l’aube, le lendemain, qui frappa le ricin et il sécha."
+        },
+        {
+          "verse": 8,
+          "bym": "Il arriva que quand le soleil fut levé, Elohîm prépara un vent chaud d'orient qu'on n'apercevait pas, et le soleil frappa la tête de Yonah, au point qu'il s'évanouit. Il demanda la mort pour son âme et dit : La mort vaut mieux pour moi que la vie."
+        },
+        {
+          "verse": 9,
+          "bym": "Elohîm dit à Yonah : Fais-tu bien de te fâcher ainsi au sujet de ce ricin ? Il dit : Je fais bien de me fâcher jusqu'à la mort."
+        },
+        {
+          "verse": 10,
+          "bym": "Et YHWH dit : Toi, tu as pitié d’un ricin pour lequel tu n'as pas travaillé et que tu n'as pas fait croître, qui a été le fils d'une nuit et a péri comme le fils d'une nuit."
+        },
+        {
+          "verse": 11,
+          "bym": "Et moi, n’aurai-je pas pitié de Ninive, la grande ville, où existent plus de 120 000 humains qui ne connaissent ni leur droite ni leur gauche, et des animaux en grand nombre ?"
+        }
+      ]
+    }
+  ]
+}

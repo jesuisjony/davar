@@ -1110,7 +1110,7 @@ function greekChapterCacheKey(
 	book: string,
 	chapter: number,
 	options?: {
-		language?: "en" | "es" | "he";
+		language?: "en" | "es" | "he" | "fr";
 		includeTranslation?: boolean;
 		revision?: string;
 	},
@@ -1128,7 +1128,7 @@ export function peekGreekChapterVerses(
 	book: string,
 	chapter: number,
 	options?: {
-		language?: "en" | "es" | "he";
+		language?: "en" | "es" | "he" | "fr";
 		includeTranslation?: boolean;
 		revision?: string;
 	},
@@ -1415,7 +1415,7 @@ type GreekLexiconEntry = {
 	translit_en?: string;
 	translit_es?: string;
 	translit_he?: string;
-	definitions?: Partial<Record<"en" | "es" | "he", GreekDefinition>>;
+	definitions?: Partial<Record<"en" | "es" | "he" | "fr", GreekDefinition>>;
 	occurrences_count?: number;
 	instances?: Array<{
 		book: string;
@@ -1483,7 +1483,7 @@ export const getGreekChapterVerses = async (
 	book: string,
 	chapter: number,
 	options?: {
-		language?: "en" | "es" | "he";
+		language?: "en" | "es" | "he" | "fr";
 		includeTranslation?: boolean;
 		revision?: string;
 	},
@@ -1515,7 +1515,7 @@ export const getGreekChapterVerses = async (
 						translation_language: "he" as const,
 					}))
 				: await getChapterVerses(book, chapter, {
-						language: options?.language,
+						language: options?.language === "fr" ? "en" : options?.language,
 					});
 	const translationByVerse = new Map(
 		translations.map((verse) => [verse.verse, verse]),
@@ -1568,7 +1568,7 @@ export const getGreekVerse = async (
 	chapter: number,
 	verse: number,
 	options?: {
-		language?: "en" | "es" | "he";
+		language?: "en" | "es" | "he" | "fr";
 		revision?: string;
 	},
 ): Promise<VerseResponse> => {
@@ -1592,7 +1592,7 @@ export const getGreekVerse = async (
 
 export const loadGreekLexiconEntry = async (
 	strong?: string,
-	language: "en" | "es" | "he" = "en",
+	language: "en" | "es" | "he" | "fr" = "en",
 	revision = GREEK_RECORDED_REVISION,
 ): Promise<WordAnalysis | null> => {
 	if (!isGreekPreviewEnabled() || !strong?.startsWith("G")) return null;

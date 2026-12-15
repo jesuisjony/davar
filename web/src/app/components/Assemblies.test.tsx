@@ -185,6 +185,9 @@ describe("Assemblies discovery and membership UI", () => {
 			expect(ui.getByText("No assemblies found for this search.")).toBeTruthy(),
 		);
 		expect(ui.queryByRole("alert")).toBeNull();
+		expect(ui.queryByRole("button", { name: "Find assemblies" })).toBeNull();
+		fireEvent.click(ui.getByText("Change area"));
+		expect(ui.getByRole("slider")).toBeTruthy();
 	});
 	test("late local results cannot replace the newer online search", async () => {
 		let resolveLocal: (value: unknown) => void = () => {};
@@ -679,10 +682,8 @@ describe("Assemblies leader path and notifications", () => {
 			expect(ui.getByText("You have not joined an assembly yet.")).toBeTruthy(),
 		);
 		fireEvent.click(ui.getByRole("button", { name: "Settings" }));
-		const toggle = ui.getByLabelText(
-			"Telegram notifications",
-		) as HTMLInputElement;
-		expect(toggle.checked).toBe(true);
+		const toggle = ui.getByRole("switch", { name: "Telegram notifications" });
+		expect(toggle.getAttribute("aria-checked")).toBe("true");
 		fireEvent.click(toggle);
 		await waitFor(() => expect(onAccount).toHaveBeenCalledWith(disabled));
 		expect(
@@ -692,8 +693,8 @@ describe("Assemblies leader path and notifications", () => {
 		).toEqual({ method: "PATCH", body: { enabled: false } });
 		ui.rerender(workspace(disabled, onAccount));
 		expect(
-			(ui.getByLabelText("Telegram notifications") as HTMLInputElement).checked,
-		).toBe(false);
+			ui.getByRole("switch", { name: "Telegram notifications" }).getAttribute("aria-checked"),
+		).toBe("false");
 		fireEvent.click(ui.getByLabelText("Telegram notifications"));
 		await waitFor(() =>
 			expect(assign).toHaveBeenCalledWith("https://telegram.example/auth"),
@@ -867,11 +868,18 @@ test("Starting onboarding preserves negative answers and progresses through name
 	await waitFor(() =>
 		expect(ui.getByText("Question 1 of 2 · Progress saved")).toBeTruthy(),
 	);
-	fireEvent.click(ui.getByRole("button", { name: "No" }));
+	const no = ui.getByRole("button", { name: "No" });
+	fireEvent.click(no);
+	expect(no.getAttribute("aria-pressed")).toBe("true");
+	expect(no.querySelector(".qahal-radio--on svg")).toBeTruthy();
+	const yes = ui.getByRole("button", { name: "Yes" });
+	expect(yes.hasAttribute("disabled")).toBe(true);
+	fireEvent.click(yes);
 	await waitFor(() =>
 		expect(ui.getByText("Question 2 of 2 · Progress saved")).toBeTruthy(),
 	);
 	expect(current.profile.answers?.["1"]).toBe(false);
+	expect(ui.getByRole("button", { name: "No" }).getAttribute("aria-pressed")).toBe("false");
 	fireEvent.click(ui.getByRole("button", { name: "Yes" }));
 	await waitFor(() =>
 		expect(ui.getByRole("button", { name: "Male" })).toBeTruthy(),
@@ -892,7 +900,13 @@ test("Starting onboarding preserves negative answers and progresses through name
 		}),
 	);
 	expect(ui.getByText("Hidden by default")).toBeTruthy();
-	fireEvent.click(ui.getByRole("button", { name: "Continue" }));
+	const proceed = ui.getByRole("button", { name: "Continue" });
+	fireEvent.click(ui.getByRole("switch", { name: "Visible nearby" }));
+	expect(proceed.hasAttribute("disabled")).toBe(true);
+	await waitFor(() => expect(proceed.hasAttribute("disabled")).toBe(false));
+	expect(ui.getByRole("button", { name: "Continue" })).toBe(proceed);
+	expect(current.discoverable).toBe(true);
+	fireEvent.click(proceed);
 	await waitFor(() => expect(current.profile.visibility_reviewed).toBe(true));
 	expect(current.profile.answers).toEqual({ "1": false, "3": true });
 });
@@ -1017,6 +1031,7 @@ describe("Hebrew assemblies workspace", () => {
 		expect(
 			ui.getByRole("button", { name: he.assemblies.kind.in_person }),
 		).toBeTruthy();
+		fireEvent.click(ui.getByText(he.assemblies.v2.changeArea));
 		expect(
 			ui.getByRole("button", { name: he.assemblies.discovery.find }),
 		).toBeTruthy();

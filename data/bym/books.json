@@ -1,0 +1,530 @@
+[
+  {
+    "book_id": "genesis",
+    "bym_name": "Bereshit (Genèse)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 50,
+    "total_verses": 1533
+  },
+  {
+    "book_id": "exodus",
+    "bym_name": "Shemot (Exode)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 40,
+    "total_verses": 1213
+  },
+  {
+    "book_id": "leviticus",
+    "bym_name": "Vayiqra (Lévitique)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 27,
+    "total_verses": 859
+  },
+  {
+    "book_id": "numbers",
+    "bym_name": "Bamidbar (Nombres)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 36,
+    "total_verses": 1288
+  },
+  {
+    "book_id": "deuteronomy",
+    "bym_name": "Devarim (Deutéronome)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 34,
+    "total_verses": 959
+  },
+  {
+    "book_id": "joshua",
+    "bym_name": "Yéhoshoua (Josué)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 24,
+    "total_verses": 658
+  },
+  {
+    "book_id": "judges",
+    "bym_name": "Shoftim (Juges)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 21,
+    "total_verses": 618
+  },
+  {
+    "book_id": "samuel1",
+    "bym_name": "1 Shemouél (1 Samuel)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 31,
+    "total_verses": 811
+  },
+  {
+    "book_id": "samuel2",
+    "bym_name": "2 Shemouél (2 Samuel)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 24,
+    "total_verses": 695
+  },
+  {
+    "book_id": "kings1",
+    "bym_name": "1 Melakhim (1 Rois)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 22,
+    "total_verses": 817
+  },
+  {
+    "book_id": "kings2",
+    "bym_name": "2 Melakhim (2 Rois)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 25,
+    "total_verses": 719
+  },
+  {
+    "book_id": "isaiah",
+    "bym_name": "Yesha'yah (Ésaïe)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 66,
+    "total_verses": 1291
+  },
+  {
+    "book_id": "jeremiah",
+    "bym_name": "Yirmeyah (Jérémie)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 52,
+    "total_verses": 1364
+  },
+  {
+    "book_id": "ezekiel",
+    "bym_name": "Yehezkel (Ézéchiel)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 48,
+    "total_verses": 1273
+  },
+  {
+    "book_id": "hosea",
+    "bym_name": "Hoshea (Osée)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 14,
+    "total_verses": 197
+  },
+  {
+    "book_id": "joel",
+    "bym_name": "Yoel (Joël)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 4,
+    "total_verses": 73
+  },
+  {
+    "book_id": "amos",
+    "bym_name": "Amowc (Amos)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 9,
+    "total_verses": 146
+  },
+  {
+    "book_id": "obadiah",
+    "bym_name": "Obadyah (Abdias)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 1,
+    "total_verses": 21
+  },
+  {
+    "book_id": "jonah",
+    "bym_name": "Yonah (Jonas)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 4,
+    "total_verses": 48
+  },
+  {
+    "book_id": "micah",
+    "bym_name": "Miykayah (Michée)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 7,
+    "total_verses": 105
+  },
+  {
+    "book_id": "nahum",
+    "bym_name": "Nahoum (Nahum)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 3,
+    "total_verses": 47
+  },
+  {
+    "book_id": "habakkuk",
+    "bym_name": "Chabaqquwq (Habaquq)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 3,
+    "total_verses": 56
+  },
+  {
+    "book_id": "zephaniah",
+    "bym_name": "Tsephanyah (Sophonie)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 3,
+    "total_verses": 53
+  },
+  {
+    "book_id": "haggai",
+    "bym_name": "Chaggay (Aggée)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 2,
+    "total_verses": 38
+  },
+  {
+    "book_id": "zechariah",
+    "bym_name": "Zekaryah (Zacharie)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 14,
+    "total_verses": 211
+  },
+  {
+    "book_id": "malachi",
+    "bym_name": "Malakhi (Malachie)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 3,
+    "total_verses": 55
+  },
+  {
+    "book_id": "psalms",
+    "bym_name": "Tehilim (Psaumes)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 150,
+    "total_verses": 2527
+  },
+  {
+    "book_id": "proverbs",
+    "bym_name": "Mishlei (Proverbes)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 31,
+    "total_verses": 915
+  },
+  {
+    "book_id": "job",
+    "bym_name": "Iyov (Job)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 42,
+    "total_verses": 1070
+  },
+  {
+    "book_id": "songofsolomon",
+    "bym_name": "Shir Hashirim (Cantique)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 8,
+    "total_verses": 117
+  },
+  {
+    "book_id": "ruth",
+    "bym_name": "Routh (Ruth)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 4,
+    "total_verses": 85
+  },
+  {
+    "book_id": "lamentations",
+    "bym_name": "Eikha (Lamentations)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 5,
+    "total_verses": 154
+  },
+  {
+    "book_id": "ecclesiastes",
+    "bym_name": "Qohelet (Ecclésiaste)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 12,
+    "total_verses": 222
+  },
+  {
+    "book_id": "esther",
+    "bym_name": "Meguila Esther (Esther)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 10,
+    "total_verses": 167
+  },
+  {
+    "book_id": "daniel",
+    "bym_name": "Daniye'l (Daniel)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 12,
+    "total_verses": 357
+  },
+  {
+    "book_id": "ezra",
+    "bym_name": "Ezra (Esdras)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 10,
+    "total_verses": 280
+  },
+  {
+    "book_id": "nehemiah",
+    "bym_name": "Nehemyah (Néhémie)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 13,
+    "total_verses": 405
+  },
+  {
+    "book_id": "chronicles1",
+    "bym_name": "1 Hayyamim dibre (1 Chroniques)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 29,
+    "total_verses": 943
+  },
+  {
+    "book_id": "chronicles2",
+    "bym_name": "2 Hayyamim dibre (2 Chroniques)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 36,
+    "total_verses": 822
+  },
+  {
+    "book_id": "matthew",
+    "bym_name": "Mattithyah (Matthieu)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 28,
+    "total_verses": 1071
+  },
+  {
+    "book_id": "mark",
+    "bym_name": "Markos (Marc)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 16,
+    "total_verses": 678
+  },
+  {
+    "book_id": "luke",
+    "bym_name": "Loukas (Luc)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 24,
+    "total_verses": 1151
+  },
+  {
+    "book_id": "john",
+    "bym_name": "Yohanan (Jean)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 21,
+    "total_verses": 879
+  },
+  {
+    "book_id": "acts",
+    "bym_name": "Actes",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 28,
+    "total_verses": 1007
+  },
+  {
+    "book_id": "james",
+    "bym_name": "Yaacov (Jacques)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 5,
+    "total_verses": 108
+  },
+  {
+    "book_id": "galatians",
+    "bym_name": "Galates",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 6,
+    "total_verses": 149
+  },
+  {
+    "book_id": "thessalonians1",
+    "bym_name": "1 Thessaloniciens",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 5,
+    "total_verses": 89
+  },
+  {
+    "book_id": "thessalonians2",
+    "bym_name": "2 Thessaloniciens",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 3,
+    "total_verses": 47
+  },
+  {
+    "book_id": "corinthians1",
+    "bym_name": "1 Corinthiens",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 16,
+    "total_verses": 437
+  },
+  {
+    "book_id": "corinthians2",
+    "bym_name": "2 Corinthiens",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 13,
+    "total_verses": 257
+  },
+  {
+    "book_id": "romans",
+    "bym_name": "Romains",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 16,
+    "total_verses": 433
+  },
+  {
+    "book_id": "ephesians",
+    "bym_name": "Ephésiens",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 6,
+    "total_verses": 155
+  },
+  {
+    "book_id": "philippians",
+    "bym_name": "Philippiens",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 4,
+    "total_verses": 104
+  },
+  {
+    "book_id": "colossians",
+    "bym_name": "Colossiens",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 4,
+    "total_verses": 95
+  },
+  {
+    "book_id": "philemon",
+    "bym_name": "Philemon",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 1,
+    "total_verses": 25
+  },
+  {
+    "book_id": "timothy1",
+    "bym_name": "1 Timotheos (1 Timothée)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 6,
+    "total_verses": 113
+  },
+  {
+    "book_id": "titus",
+    "bym_name": "Titos (Tite)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 3,
+    "total_verses": 46
+  },
+  {
+    "book_id": "peter1",
+    "bym_name": "1 Petros (1 Pierre)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 5,
+    "total_verses": 105
+  },
+  {
+    "book_id": "peter2",
+    "bym_name": "2 Petros (2 Pierre)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 3,
+    "total_verses": 61
+  },
+  {
+    "book_id": "timothy2",
+    "bym_name": "2 Timotheos (2 Timothée)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 4,
+    "total_verses": 83
+  },
+  {
+    "book_id": "jude",
+    "bym_name": "Yéhouda (Jude)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 1,
+    "total_verses": 25
+  },
+  {
+    "book_id": "hebrews",
+    "bym_name": "Hébreux",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 13,
+    "total_verses": 303
+  },
+  {
+    "book_id": "john1",
+    "bym_name": "1 Yohanan (1 Jean)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 5,
+    "total_verses": 105
+  },
+  {
+    "book_id": "john2",
+    "bym_name": "2 Yohanan (2 Jean)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 1,
+    "total_verses": 13
+  },
+  {
+    "book_id": "john3",
+    "bym_name": "3 Yohanan (3 Jean)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 1,
+    "total_verses": 14
+  },
+  {
+    "book_id": "revelation",
+    "bym_name": "Apokalupsis (Apocalypse)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 22,
+    "total_verses": 404
+  }
+]

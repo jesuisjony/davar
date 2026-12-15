@@ -24,10 +24,10 @@ type NonVerseScreen = Exclude<RouteScreen, "verse">;
 export type NonVerseScreenProps = {
 	commentaryContext?: CommentaryContext | null;
 	screen: NonVerseScreen;
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	theme: "light" | "dark";
 	onThemeChange: (theme: "light" | "dark") => void;
-	onLanguageChange: (language: "en" | "es" | "he") => void;
+	onLanguageChange: (language: "en" | "es" | "he" | "fr") => void;
 	besorahLanguage: BesorahLanguage;
 	onBesorahLanguageChange: (language: BesorahLanguage) => void;
 	greekAvailable: boolean;

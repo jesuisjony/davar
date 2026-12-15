@@ -1,0 +1,1697 @@
+{
+  "book_info": {
+    "book_id": "nehemiah",
+    "bym_name": "Nehemyah (Néhémie)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 13,
+    "total_verses": 405
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Paroles de Nehemyah, fils de Chakalyah. Il arriva au mois de Kisleu, la vingtième année, comme j'étais à Suse, la capitale,"
+        },
+        {
+          "verse": 2,
+          "bym": "que Chananiy, l'un de mes frères, et quelques hommes arrivèrent de Yéhouda. Je les questionnai au sujet des Juifs rescapés qui étaient restés de la captivité et au sujet de Yeroushalaim."
+        },
+        {
+          "verse": 3,
+          "bym": "Et ils me dirent : Les restants qui sont restés de la captivité, là-bas dans la province, sont dans une grande misère et dans l'insulte. Il y a des brèches dans la muraille de Yeroushalaim et ses portes sont brûlées par le feu."
+        },
+        {
+          "verse": 4,
+          "bym": "Or il arriva que, dès que j'entendis ces paroles, je m'assis, je pleurai et je fus dans le deuil plusieurs jours. Je jeûnai et je priai devant l'Elohîm des cieux,"
+        },
+        {
+          "verse": 5,
+          "bym": "et je dis : Oh ! Je t'en prie, YHWH ! Elohîm des cieux, El grand et redoutable, qui garde l'alliance et la miséricorde de ceux qui t'aiment et qui observent tes commandements !"
+        },
+        {
+          "verse": 6,
+          "bym": "S'il te plaît, que ton oreille soit attentive et que tes yeux soient ouverts pour écouter la prière de ton serviteur. Je prie devant toi en ce temps-ci, jour et nuit, pour tes serviteurs les fils d'Israël, en confessant les péchés des fils d'Israël, que nous avons commis contre toi. Moi et la maison de mon père, nous avons péché."
+        },
+        {
+          "verse": 7,
+          "bym": "Nous sommes coupables, nous sommes coupables devant toi, nous n'avons pas gardé les commandements, les lois et les ordonnances que tu prescrivis à Moshé, ton serviteur."
+        },
+        {
+          "verse": 8,
+          "bym": "Souviens-toi, s’il te plaît, de la parole que tu as ordonnée à Moshé, ton serviteur, en disant : Lorsque vous commettrez des délits, je vous disperserai parmi les peuples."
+        },
+        {
+          "verse": 9,
+          "bym": "Mais si, revenant à moi, vous gardez mes commandements et les observez, vos bannis seraient-ils à l’extrémité des cieux, de là je les rassemblerai et je les ferai venir au lieu que j'ai choisi pour y faire habiter mon nom."
+        },
+        {
+          "verse": 10,
+          "bym": "Ils sont tes serviteurs et ton peuple, que tu as rachetés par ta grande puissance et par ta main forte."
+        },
+        {
+          "verse": 11,
+          "bym": "Oh ! Adonaï, s'il te plaît, que ton oreille soit maintenant attentive à la prière de ton serviteur, et à la supplication de tes serviteurs qui prennent plaisir à craindre ton nom ! S'il te plaît, donne aujourd'hui du succès à ton serviteur, et donne-le aux matrices, face à cet homme ! J’étais échanson du roi."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Il arriva, au mois de Nisan, la vingtième année du roi Artaxerxès, comme le vin était devant lui, que je pris le vin et le donnai au roi. Or je n'avais jamais paru triste devant lui."
+        },
+        {
+          "verse": 2,
+          "bym": "Le roi me dit : Pourquoi tes faces sont-elles tristes, puisque tu n'es pas malade ? Cela ne peut être qu'une tristesse de cœur. J'eus une très grande peur,"
+        },
+        {
+          "verse": 3,
+          "bym": "et je dis au roi : Que le roi vive éternellement ! Pourquoi mes faces ne seraient-elles pas tristes, quand la ville, la maison des sépulcres de mes pères est en désolation et que ses portes ont été dévorées par le feu ?"
+        },
+        {
+          "verse": 4,
+          "bym": "Le roi me dit : En cela, que demandes-tu ? Je priai l'Elohîm des cieux,"
+        },
+        {
+          "verse": 5,
+          "bym": "et je dis au roi : Si le roi le trouve bon, et si ton serviteur est agréable devant toi, envoie-moi en Yéhouda, vers la ville des sépulcres de mes pères, pour la rebâtir."
+        },
+        {
+          "verse": 6,
+          "bym": "Le roi me dit, et sa femme aussi qui était assise auprès de lui : Combien de temps ton voyage durera-t-il, et quand seras-tu de retour ? Je lui fixai le temps, et le roi trouva bon de m'envoyer."
+        },
+        {
+          "verse": 7,
+          "bym": "Je dis au roi : Si le roi le trouve bon, qu'on me donne des lettres pour les gouverneurs de l'autre côté du fleuve, afin qu'ils me laissent passer, jusqu'à ce que j'arrive en Yéhouda,"
+        },
+        {
+          "verse": 8,
+          "bym": "et des lettres pour Asaph, le garde de la forêt du roi, afin qu'il me donne du bois pour la charpente des portes de la forteresse près de la maison, pour les murailles de la ville, et pour la maison dans laquelle j'entrerai. Et le roi me l'accorda, car la main de mon Elohîm était bonne sur moi."
+        },
+        {
+          "verse": 9,
+          "bym": "J'allai vers les gouverneurs qui sont de l'autre côté du fleuve et je leur donnai les lettres du roi. Le roi avait aussi envoyé avec moi des chefs de l'armée et des cavaliers."
+        },
+        {
+          "verse": 10,
+          "bym": "Sanballat, le Horonite et Tobiyah, le serviteur Ammonite, l'ayant appris, prirent très mal le fait qu'un homme soit venu pour chercher le bien des fils d'Israël."
+        },
+        {
+          "verse": 11,
+          "bym": "J'arrivai à Yeroushalaim et j’y fus trois jours."
+        },
+        {
+          "verse": 12,
+          "bym": "Je me levai de nuit, moi et le peu d'hommes qui étaient avec moi, mais je ne déclarai à personne ce qu'Elohîm avait mis dans mon cœur de faire pour Yeroushalaim. Il n'y avait pas d'autre bête avec moi que la bête sur laquelle j'étais monté."
+        },
+        {
+          "verse": 13,
+          "bym": "Je sortis de nuit par la porte de la vallée, en face de la source du Dragon, vers la porte du fumier, en inspectant les murailles de Yeroushalaim où il y avait des brèches et ses portes dévorées par le feu."
+        },
+        {
+          "verse": 14,
+          "bym": "Je passai près de la porte de la source et vers l'étang du roi, et il n’y avait pas de place par où pût passer la bête qui était sous moi."
+        },
+        {
+          "verse": 15,
+          "bym": "Je montai de nuit par le torrent et j'inspectai la muraille. Puis en revenant, je rentrai par la porte de la vallée et ainsi je fus de retour."
+        },
+        {
+          "verse": 16,
+          "bym": "Or les dirigeants ne savaient pas où j’étais allé et ce que je faisais. Jusque-là je n’avais rien déclaré aux Juifs : ni aux prêtres, ni aux nobles, ni aux dirigeants, ni aux autres qui faisaient l’œuvre."
+        },
+        {
+          "verse": 17,
+          "bym": "Je leur dis : Vous voyez la misère dans laquelle nous sommes ! Comment Yeroushalaim est en désolation et ses portes brûlées par le feu ! Venez et nous bâtirons les murailles de Yeroushalaim et nous ne serons plus dans l'insulte."
+        },
+        {
+          "verse": 18,
+          "bym": "Je leur déclarai comment la main de mon Elohîm avait été bonne sur moi, et quelles paroles le roi m'avait dites. Ils dirent : Nous nous lèverons et nous bâtirons ! Ils fortifièrent leurs mains pour le bien."
+        },
+        {
+          "verse": 19,
+          "bym": "Sanballat, le Horonite, Tobiyah, le serviteur Ammonite, et Guéshem, l'Arabe, l'ayant appris, se moquèrent de nous et nous méprisèrent. Ils dirent : Qu'est-ce que vous faites ? Ne vous rebellez-vous pas contre le roi ?"
+        },
+        {
+          "verse": 20,
+          "bym": "Je leur retournai la parole et leur dis : L'Elohîm des cieux lui-même nous fera réussir ! Nous, qui sommes ses serviteurs, nous nous lèverons et nous bâtirons. Mais vous, vous n'avez ni part, ni droit, ni souvenir, à Yeroushalaim."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Élyashiyb, le grand-prêtre, se leva avec ses frères, les prêtres, et ils bâtirent la porte des brebis. Ils la consacrèrent et en posèrent les battants. Ils la consacrèrent depuis la tour de Méah jusqu'à la tour de Hananeel."
+        },
+        {
+          "verse": 2,
+          "bym": "Les hommes de Yeriycho bâtirent à son côté, et Zakkour, fils d'Imri, bâtit à côté d'eux."
+        },
+        {
+          "verse": 3,
+          "bym": "Les fils de Senaa bâtirent la porte des poissons. Ils en firent la charpente et y mirent ses portes, ses serrures et ses barres."
+        },
+        {
+          "verse": 4,
+          "bym": "À côté d’eux fortifiait Merémoth, fils d'Ouriyah, fils d'Hakkots, et à côté d'eux fortifiait Meshoullam, fils de Berekyah, fils de Meshézabeel, et à côté d'eux fortifiait Tsadok, fils de Ba`ana."
+        },
+        {
+          "verse": 5,
+          "bym": "À côté d’eux fortifiaient les Tekoïtes, mais les chefs d'entre eux n'introduisirent pas leur cou au service de leur Seigneur."
+        },
+        {
+          "verse": 6,
+          "bym": "Et Yoyada, fils de Paséach, et Meshoullam, fils de Besodeyah, fortifièrent la vieille porte. Ils en firent la charpente, y mirent ses battants, ses serrures et ses barres."
+        },
+        {
+          "verse": 7,
+          "bym": "À côté d’eux fortifiaient Melatyah, le Gabaonite, Yadon, le Méronothite, et les hommes de Gabaon et de Mitspah, vers le siège du gouverneur de ce côté du fleuve."
+        },
+        {
+          "verse": 8,
+          "bym": "À côté d'eux fortifiait Ouzziel, fils de Charhayah, d'entre les orfèvres, et à côté de lui fortifiait Chananyah, fils d'un parfumeur. Et ainsi ils relevèrent Yeroushalaim jusqu'à la muraille large."
+        },
+        {
+          "verse": 9,
+          "bym": "À côté d’eux fortifiait Rephayah, fils de Hour, chef d'un demi-quartier de Yeroushalaim."
+        },
+        {
+          "verse": 10,
+          "bym": "À côté d’eux fortifiait Yedayah, fils de Haroumaph, en face de sa maison, et à côté de lui fortifiait Hattoush, fils de Chashabneyah."
+        },
+        {
+          "verse": 11,
+          "bym": "Malkiyah, fils de Harim, et Hashoub, fils de Pachath-Moab, fortifiaient une seconde section et la tour des fours."
+        },
+        {
+          "verse": 12,
+          "bym": "À côté d’eux fortifiait, avec ses filles, Shalloum, fils d'Hallochesh, chef de la moitié du quartier de Yeroushalaim."
+        },
+        {
+          "verse": 13,
+          "bym": "Hanoun et les habitants de Zanoach fortifièrent la porte de la vallée. Ils la bâtirent et mirent ses battants, ses serrures, et ses barres : 1 000 coudées de muraille jusqu'à la porte du fumier."
+        },
+        {
+          "verse": 14,
+          "bym": "Malkiyah, fils de Rékab, chef du quartier de Beth-Hakkérem, fortifia la porte du fumier. Il la bâtit et mit ses battants, ses serrures et ses barres."
+        },
+        {
+          "verse": 15,
+          "bym": "Shalloun, fils de Kol-Hozeh, chef du quartier de Mitspah, fortifiait la porte de la source. Il la bâtit et la couvrit, et mit ses portes, ses serrures, ses barres, ainsi que la muraille de l'étang de Siloé, vers le jardin du roi, jusqu'aux marches qui descendent de la cité de David."
+        },
+        {
+          "verse": 16,
+          "bym": "Après lui fortifiait Nehemyah, fils d'Azbouq, chef de la moitié du quartier de Beth-Tsour, jusqu'à l'endroit des sépulcres de David, et jusqu'à l'étang qui avait été refait, et jusqu'à la maison des hommes vaillants."
+        },
+        {
+          "verse": 17,
+          "bym": "Après lui, fortifiaient les Lévites, Rehoum, fils de Bani, et à son côté, fortifiait Chashabyah, chef de la moitié du quartier de Qe'iylah, pour ceux de son quartier."
+        },
+        {
+          "verse": 18,
+          "bym": "Après lui fortifiaient leurs frères, Bavvaï, fils de Hénadad, chef de la moitié du quartier de Qe'iylah."
+        },
+        {
+          "verse": 19,
+          "bym": "À son côté, Ézer, fils de Yéshoua, chef de Mitspah, en fortifiait autant, à l'endroit où l'on monte à l'arsenal, à l'angle."
+        },
+        {
+          "verse": 20,
+          "bym": "Après lui Baroukh, fils de Zabbaï, fortifiait avec ardeur une seconde section, depuis l'angle jusqu'à la porte de la maison d'Élyashiyb, le grand-prêtre."
+        },
+        {
+          "verse": 21,
+          "bym": "Après lui Merémoth, fils d'Ouriyah, fils d'Hakkots, fortifiait une seconde section, depuis l'entrée de la maison d'Élyashiyb, jusqu'à l'extrémité de la maison d'Élyashiyb."
+        },
+        {
+          "verse": 22,
+          "bym": "Après lui fortifiaient les prêtres, habitants des environs."
+        },
+        {
+          "verse": 23,
+          "bym": "Après eux, Benyamin et Hashoub fortifiaient devant leur maison. Après eux, Azaryah, fils de Ma`aseyah, fils d'Ananyah, fortifiait auprès de sa maison."
+        },
+        {
+          "verse": 24,
+          "bym": "Après lui, Binnouï, fils de Hénadad, fortifiait une seconde section, depuis la maison d'Azaryah jusqu'à l'angle et jusqu'au coin."
+        },
+        {
+          "verse": 25,
+          "bym": "Palal, fils d'Ouzaï, fortifiait vis-à-vis de l'angle, et de la tour qui sort de la tour supérieure du roi, qui est auprès de la cour de la prison. Après lui fortifiait Pedayah, fils de Pareosh."
+        },
+        {
+          "verse": 26,
+          "bym": "Les Néthiniens demeuraient sur la colline, vers l'est, jusqu'à l'endroit de la porte des eaux et vers la tour qui sort."
+        },
+        {
+          "verse": 27,
+          "bym": "Après eux, les Tekoïtes fortifiaient une seconde section, depuis l'endroit de la grande tour qui sort en dehors, jusqu'à la muraille de la colline."
+        },
+        {
+          "verse": 28,
+          "bym": "Au-dessus de la porte des chevaux, les prêtres fortifiaient, chacun devant de sa maison."
+        },
+        {
+          "verse": 29,
+          "bym": "Après eux, Tsadok, fils d'Immer, restaurait devant sa maison. Après lui fortifiait Shema’yah, fils de Shekanyah, gardien de la porte de l'est."
+        },
+        {
+          "verse": 30,
+          "bym": "Après lui, Chananyah, fils de Shelemyah et Hanoun le sixième fils de Tsalaph, en fortifiaient une seconde section. Après eux, Meshoullam, fils de Berekyah, restaurait vis-à-vis de sa chambre."
+        },
+        {
+          "verse": 31,
+          "bym": "Après lui, Malkiyah, fils de l'orfèvre, restaurait jusqu'à la maison des Néthiniens et des marchands, vis-à-vis de la porte de Miphkad, et jusqu'à la chambre haute de l’Angle."
+        },
+        {
+          "verse": 32,
+          "bym": "Entre la chambre haute de l’Angle et la porte des brebis, les orfèvres et les marchands la fortifièrent."
+        },
+        {
+          "verse": 33,
+          "bym": "Or il arriva lorsque Sanballat apprit que nous bâtissions la muraille, qu'il s'enflamma et fut très fâché. Il se moqua des Juifs."
+        },
+        {
+          "verse": 34,
+          "bym": "Il parla en face de ses frères et de l’armée de Samarie en disant : Que font ces faibles Juifs ? Abandonneront-ils ? Sacrifieront-ils ? Finiront-ils en un jour ? Feront-ils vivre des pierres avec des monceaux de poussière ? Elles sont brûlées !"
+        },
+        {
+          "verse": 35,
+          "bym": "Et Tobiyah, l'Ammonite, qui était auprès de lui, dit : Même s’ils bâtissaient, un renard montera et fera une brèche dans leur muraille de pierres !"
+        },
+        {
+          "verse": 36,
+          "bym": "Entends, notre Elohîm ! Oui, nous sommes méprisés ! Retourne leurs insultes sur leur tête, et livre-les au pillage sur une terre de captivité."
+        },
+        {
+          "verse": 37,
+          "bym": "Ne couvre pas leur iniquité, leurs péchés, ne les efface pas en face de toi, car ils ont vexé ceux qui bâtissent !"
+        },
+        {
+          "verse": 38,
+          "bym": "Nous avons bâti la muraille. Toute la muraille fut reliée jusqu'à sa moitié, et le peuple avait le cœur au travail."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Il arriva que lorsque Sanballat, Tobiyah, les Arabes, les Ammonites et les Asdodiens apprirent que la restauration des murailles de Yeroushalaim progressait et que les brèches commençaient à se fermer, ils furent très fâchés."
+        },
+        {
+          "verse": 2,
+          "bym": "Et ils se liguèrent tous ensemble pour venir faire la guerre contre Yeroushalaim et y mettre la confusion."
+        },
+        {
+          "verse": 3,
+          "bym": "Nous avons prié notre Elohîm, et nous avons établi une garde contre eux, jour et nuit, en face d’eux."
+        },
+        {
+          "verse": 4,
+          "bym": "Yéhouda disait : La force des ouvriers a trébuché, et il y a beaucoup de débris, en sorte que nous ne pourrons pas bâtir la muraille."
+        },
+        {
+          "verse": 5,
+          "bym": "Nos ennemis disaient : Qu'ils n'en sachent rien et qu'ils ne voient rien, jusqu'à ce que nous entrions au milieu d'eux. Nous les tuerons et nous ferons ainsi cesser l'ouvrage."
+        },
+        {
+          "verse": 6,
+          "bym": "Il arriva que les Juifs qui habitaient près d’eux vinrent et nous le dirent dix fois, de tous les lieux d’où ils revenaient vers nous."
+        },
+        {
+          "verse": 7,
+          "bym": "Je plaçai le peuple dans les parties inférieures, derrière la muraille et dans des lieux découverts. Je le plaçai selon leurs familles, avec leurs épées, leurs lances et leurs arcs."
+        },
+        {
+          "verse": 8,
+          "bym": "Je regardai, et je me levai en disant aux nobles, aux dirigeants et au reste du peuple : N'ayez pas peur devant eux ! Souvenez-vous d'Adonaï, qui est grand et redoutable, et combattez pour vos frères, pour vos fils et pour vos filles, pour vos femmes et pour vos maisons !"
+        },
+        {
+          "verse": 9,
+          "bym": "Il arriva que lorsque nos ennemis apprirent que cela nous était connu, Elohîm fit échouer leur projet et nous sommes tous retournés aux murailles, chaque homme à son ouvrage."
+        },
+        {
+          "verse": 10,
+          "bym": "Depuis ce jour-là, il arriva que la moitié de mes serviteurs faisait l'ouvrage, et l'autre moitié avait des lances, des boucliers, des arcs et des cuirasses, avec les chefs derrière toute la maison de Yéhouda."
+        },
+        {
+          "verse": 11,
+          "bym": "Ceux qui bâtissaient la muraille et ceux qui portaient la charge ou chargeaient, d’une main faisaient l'ouvrage et de l'autre tenaient une arme."
+        },
+        {
+          "verse": 12,
+          "bym": "Et ceux qui bâtissaient avaient, chaque homme son épée ceinte sur les reins tout en bâtissant. Et celui qui sonnait du shofar se tenait près de moi."
+        },
+        {
+          "verse": 13,
+          "bym": "Je dis aux nobles, aux dirigeants et au reste du peuple : L'ouvrage est grand et étendu, et nous sommes séparés sur la muraille, éloignés chaque homme de son frère."
+        },
+        {
+          "verse": 14,
+          "bym": "À l'endroit où vous entendrez le son du shofar, c'est là que vous vous rassemblerez vers nous. Notre Elohîm combattra pour nous."
+        },
+        {
+          "verse": 15,
+          "bym": "Nous faisions l’ouvrage - la moitié tenant des lances - depuis le lever de l’aurore jusqu’à l’apparition des étoiles."
+        },
+        {
+          "verse": 16,
+          "bym": "En ce temps-là aussi, je dis au peuple : Que chaque homme passe la nuit dans Yeroushalaim avec son serviteur, afin de faire la garde la nuit et de travailler le jour."
+        },
+        {
+          "verse": 17,
+          "bym": "Nous ne quittions pas nos vêtements, ni moi, ni mes frères, ni mes serviteurs, ni les hommes de garde qui me suivaient. Chaque homme n'avait que ses armes et de l'eau."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Il y eut un grand cri de détresse du peuple et de leurs femmes contre leurs frères les Juifs."
+        },
+        {
+          "verse": 2,
+          "bym": "Il y en avait qui disaient : Nos fils, nos filles et nous-mêmes, nous sommes nombreux, nous prendrons du blé, nous mangerons et nous vivrons."
+        },
+        {
+          "verse": 3,
+          "bym": "Et il y en avait qui disaient : Nous engageons nos champs, nos vignes et nos maisons, pour avoir du blé pendant la famine."
+        },
+        {
+          "verse": 4,
+          "bym": "Il y en avait qui disaient : Nous avons emprunté de l'argent sur nos champs et sur nos vignes pour le tribut du roi."
+        },
+        {
+          "verse": 5,
+          "bym": "Maintenant, notre chair est comme la chair de nos frères, nos fils comme leurs fils, et voici, nous forçons nos fils et nos filles à être esclaves : certaines de nos filles y sont forcées. Nos mains sont impuissantes, nos champs et nos vignes appartiennent à d'autres."
+        },
+        {
+          "verse": 6,
+          "bym": "Je fus très fâché quand j'entendis leur cri et ces paroles-là."
+        },
+        {
+          "verse": 7,
+          "bym": "Je résolus dans mon cœur contester contre les nobles et les dirigeants, et je leur dis : Vous prêtez en exigeant un intérêt chaque homme de son frère ! Je convoquai une grande assemblée contre eux."
+        },
+        {
+          "verse": 8,
+          "bym": "Je leur dis : Nous avons racheté selon notre pouvoir nos frères juifs, qui avaient été vendus aux nations, et vous vendriez vous-mêmes vos frères, ou nous seraient-ils vendus ? Ils gardèrent le silence et ne trouvèrent pas de parole."
+        },
+        {
+          "verse": 9,
+          "bym": "Je dis : Cette manière d'agir n'est pas bonne. Ne voulez-vous pas marcher dans la crainte de notre Elohîm, à cause des insultes des nations qui sont nos ennemies ?"
+        },
+        {
+          "verse": 10,
+          "bym": "Moi aussi, mes frères et mes serviteurs, nous leur avons prêté de l'argent et du blé. Abandonnons, s'il vous plaît, cette dette !"
+        },
+        {
+          "verse": 11,
+          "bym": "S’il vous plaît, rendez-leur en ce jour leurs champs, leurs vignes, leurs oliviers et leurs maisons, et le centième de l'argent, du blé, du vin nouveau et de l'huile que vous leur avez prêtés !"
+        },
+        {
+          "verse": 12,
+          "bym": "Ils dirent : Nous les rendrons et nous ne leur demanderons rien. Nous ferons ce que tu dis. J'appelai les prêtres et je les fis jurer d'agir selon cette parole."
+        },
+        {
+          "verse": 13,
+          "bym": "Je secouai aussi mon bras et je dis : Ainsi Elohîm secouera tout homme qui ne confirmera pas cette parole, hors de sa maison et de son travail, ainsi il sera secoué et vidé ! Toute l'assemblée dit : Amen ! Ils louèrent YHWH. Et le peuple agit selon cette parole."
+        },
+        {
+          "verse": 14,
+          "bym": "Aussi, depuis le jour où l'on m'a donné l'ordre de devenir leur gouverneur en terre de Yéhouda, depuis la vingtième année jusqu'à la trente-deuxième année du roi Artaxerxès, pendant 12 ans, ni moi, ni mes frères, n'avons mangé le pain du gouverneur."
+        },
+        {
+          "verse": 15,
+          "bym": "Les premiers gouverneurs qui étaient avant moi pesaient sur le peuple et prenaient d'eux du pain et du vin, ainsi que 40 sicles d'argent ; leurs serviteurs aussi dominaient sur le peuple. Mais moi, je n'ai pas agi de la sorte face à la crainte d'Elohîm."
+        },
+        {
+          "verse": 16,
+          "bym": "J'ai même renforcé l’ouvrage de cette muraille, et nous n'avons pas acheté de champ, et tous mes serviteurs rassemblés étaient à l'ouvrage."
+        },
+        {
+          "verse": 17,
+          "bym": "Les Juifs et les dirigeants, 150 hommes, et ceux qui venaient à nous des nations autour de nous étaient à ma table."
+        },
+        {
+          "verse": 18,
+          "bym": "Ce qui était préparé pour un jour - un bœuf, six moutons choisis et des volailles - était préparé pour moi et, tous les dix jours, toutes sortes de vins en abondance. Et avec cela, je n’ai pas exigé le pain du gouverneur, parce que le service pesait sur ce peuple."
+        },
+        {
+          "verse": 19,
+          "bym": "Mon Elohîm, souviens-toi pour mon bonheur de tout ce que j'ai fait pour ce peuple !"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Or il arriva que Sanballat, Tobiyah, et Guéshem, l'Arabe, et le reste de nos ennemis apprirent que j'avais bâti la muraille, et qu'il n'y restait aucune brèche, bien que jusqu'à ce temps-là, je n'avais pas encore fixé les battants aux portes."
+        },
+        {
+          "verse": 2,
+          "bym": "Sanballat et Guéshem envoyèrent vers moi, en disant : Viens ! Nous nous rencontrerons ensemble dans les villages de la vallée d'Ono. Ils projetaient de me faire du mal."
+        },
+        {
+          "verse": 3,
+          "bym": "J’envoyai vers eux des messagers pour leur dire : Je fais un grand ouvrage, et je ne peux pas descendre. Pourquoi l’ouvrage cesserait-il quand je le relâcherai pour descendre vers vous ?"
+        },
+        {
+          "verse": 4,
+          "bym": "Ils m'envoyèrent quatre fois la même parole et je leur retournai la même parole."
+        },
+        {
+          "verse": 5,
+          "bym": "Sanballat m'envoya cette même parole une cinquième fois par son jeune serviteur, qui tenait à la main une lettre ouverte."
+        },
+        {
+          "verse": 6,
+          "bym": "Il y était écrit : On entend dire parmi les nations, et Guéshem le dit, que toi et les Juifs, vous pensez à vous révolter, et que c'est pour cela que tu rebâtis la muraille et, selon ces paroles, c’est toi qui deviendrais leur roi."
+        },
+        {
+          "verse": 7,
+          "bym": "Tu aurais même établi des prophètes pour te proclamer à Yeroushalaim et pour dire : Il est roi de Yéhouda. Maintenant, le roi entendra ces paroles. Maintenant viens ! Nous nous consulterons ensemble."
+        },
+        {
+          "verse": 8,
+          "bym": "Je lui envoyai dire : Il n'existe aucune des choses dont tu parles, mais c'est toi qui l'inventes dans ton propre cœur !"
+        },
+        {
+          "verse": 9,
+          "bym": "Car tous voulaient nous faire peur, se disant : Leurs mains se relâcheront à l’ouvrage et il ne se fera jamais. Maintenant, fortifie mes mains !"
+        },
+        {
+          "verse": 10,
+          "bym": "Et moi, j’entrai dans la maison de Shema’yah, fils de Delayah, fils de Mehétabeel. Il s'était enfermé et il me dit : Nous nous rencontrerons dans la maison d'Elohîm, au milieu du temple et nous fermerons les portes du temple, car ils viennent pour te tuer dans la nuit, ils viennent pour te tuer."
+        },
+        {
+          "verse": 11,
+          "bym": "Je dis : Un homme comme moi fuirait-il ? Et qui est celui qui comme moi entrera dans le temple et vivra ? Je n'y entrerai pas."
+        },
+        {
+          "verse": 12,
+          "bym": "Je reconnus que, voici, ce n’était pas Elohîm qui l’avait envoyé, mais il avait prononcé cette prophétie contre moi parce que Sanballat et Tobiyah l'avaient engagé."
+        },
+        {
+          "verse": 13,
+          "bym": "Ils l'avaient engagé pour que j'aie peur, que j'agisse ainsi, pour que je pèche. Cela deviendrait pour eux une mauvaise réputation afin de m'insulter."
+        },
+        {
+          "verse": 14,
+          "bym": "Souviens-toi, Elohîm, de Tobiyah, de Sanballat, de leurs actions et aussi de No`adyah, la prophétesse et du reste des prophètes qui ont cherché à me faire peur !"
+        },
+        {
+          "verse": 15,
+          "bym": "La muraille fut achevée le vingt-cinquième jour du mois d'Éloul, en 52 jours."
+        },
+        {
+          "verse": 16,
+          "bym": "Il arriva que quand tous nos ennemis l’apprirent et que toutes les nations autour de nous l’eurent vu, ils tombèrent de haut à leurs propres yeux et surent que cet ouvrage s’était fait avec notre Elohîm."
+        },
+        {
+          "verse": 17,
+          "bym": "En ces jours-là aussi les nobles de Yéhouda envoyaient beaucoup de lettres à Tobiyah et celles de Tobiyah venaient à eux."
+        },
+        {
+          "verse": 18,
+          "bym": "Car par serment, il était le possesseur de beaucoup en Yéhouda, parce qu'il était le gendre de Shekanyah, fils d'Arach, et que son fils Yehohanan avait pris la fille de Meshoullam, fils de Berekyah."
+        },
+        {
+          "verse": 19,
+          "bym": "Il arriva qu'ils disaient même du bien de lui en face de moi et lui rapportaient mes paroles. Il arriva que Tobiyah envoyait des lettres pour me faire peur."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Il arriva que lorsque la muraille fut bâtie et que j’eus fixé les portes, les portiers, les chanteurs et les Lévites furent chargés de la surveillance."
+        },
+        {
+          "verse": 2,
+          "bym": "Je donnai cet ordre à Chananiy, mon frère, et à Chananyah, chef de la forteresse de Yeroushalaim. C'était en effet un homme fidèle et craignant Elohîm plus que beaucoup d'autres."
+        },
+        {
+          "verse": 3,
+          "bym": "Je leur dis : Les portes de Yeroushalaim ne seront pas ouvertes jusqu’à la chaleur du soleil et, quand ceux qui se tiendront debout auront fermé les portes, verrouillez-les ! On fera tenir debout les gardes parmi les habitants de Yeroushalaim, chaque homme à son poste, chaque homme devant sa maison."
+        },
+        {
+          "verse": 4,
+          "bym": "C'était une ville aux mains larges et grande, mais le peuple peu nombreux au milieu d'elle, et ses maisons n'étaient pas bâties."
+        },
+        {
+          "verse": 5,
+          "bym": "Et mon Elohîm me mit à cœur de rassembler les nobles, les dirigeants et le peuple, pour en faire le dénombrement selon leurs généalogies. Je trouvai le registre du dénombrement selon les généalogies de ceux qui étaient montés la première fois, et j’y trouvai écrit :"
+        },
+        {
+          "verse": 6,
+          "bym": "Ceux-ci sont les fils de la province qui montèrent de la captivité, que Neboukadnetsar, roi de Babel, avait emmenés en exil et qui retournèrent à Yeroushalaim et en Yéhouda, chaque homme dans sa ville."
+        },
+        {
+          "verse": 7,
+          "bym": "Ils vinrent avec Zerubbabel, Yéshoua, Nehemyah, Azaryah, Ra`amyah, Nachamani, Mordekay, Bilshan, Mispéreth, Bigvaï, Nehoum, et Ba`anah. Nombre des hommes du peuple d'Israël :"
+        },
+        {
+          "verse": 8,
+          "bym": "Les fils de Pareosh, 2 172."
+        },
+        {
+          "verse": 9,
+          "bym": "Les fils de Shephatyah, 372."
+        },
+        {
+          "verse": 10,
+          "bym": "Les fils d'Arach, 652."
+        },
+        {
+          "verse": 11,
+          "bym": "Les fils de Pachath-Moab, des fils de Yéshoua et de Yoab, 2 818."
+        },
+        {
+          "verse": 12,
+          "bym": "Les fils d'Éylam, 1 254."
+        },
+        {
+          "verse": 13,
+          "bym": "Les fils de Zatthou, 845."
+        },
+        {
+          "verse": 14,
+          "bym": "Les fils de Zakkay, 760."
+        },
+        {
+          "verse": 15,
+          "bym": "Les fils de Binnouï, 648"
+        },
+        {
+          "verse": 16,
+          "bym": "Les fils de Bébaï, 628."
+        },
+        {
+          "verse": 17,
+          "bym": "Les fils d'Azgad, 2 322."
+        },
+        {
+          "verse": 18,
+          "bym": "Les fils d'Adonikam, 667."
+        },
+        {
+          "verse": 19,
+          "bym": "Les fils de Bigvaï, 2 067."
+        },
+        {
+          "verse": 20,
+          "bym": "Les fils d'Adin, 655."
+        },
+        {
+          "verse": 21,
+          "bym": "Les fils d'Ather, d'Hizqiyah, 98."
+        },
+        {
+          "verse": 22,
+          "bym": "Les fils de Hashoum, 328."
+        },
+        {
+          "verse": 23,
+          "bym": "Les fils de Betsaï, 324."
+        },
+        {
+          "verse": 24,
+          "bym": "Les fils de Hariph, 112."
+        },
+        {
+          "verse": 25,
+          "bym": "Les fils de Gabaon, 95."
+        },
+        {
+          "verse": 26,
+          "bym": "Les hommes de Bethléhem et de Netophah, 188."
+        },
+        {
+          "verse": 27,
+          "bym": "Les hommes d'Anathoth, 128."
+        },
+        {
+          "verse": 28,
+          "bym": "Les hommes de Beth-Azmaveth, 42."
+        },
+        {
+          "verse": 29,
+          "bym": "Les hommes de Qiryath-Yéarim, de Kephiyrah et de Beéroth, 743."
+        },
+        {
+          "verse": 30,
+          "bym": "Les hommes de Ramah et de Guéba, 621."
+        },
+        {
+          "verse": 31,
+          "bym": "Les hommes de Micmas, 122."
+        },
+        {
+          "verse": 32,
+          "bym": "Les hommes de Béth-El et de Aï, 123."
+        },
+        {
+          "verse": 33,
+          "bym": "Les hommes de l'autre Nebo, 52."
+        },
+        {
+          "verse": 34,
+          "bym": "Les fils d'un autre Éylam, 1 254."
+        },
+        {
+          "verse": 35,
+          "bym": "Les fils de Harim, 320."
+        },
+        {
+          "verse": 36,
+          "bym": "Les fils de Yeriycho, 345."
+        },
+        {
+          "verse": 37,
+          "bym": "Les fils de Lod, de Hadid et d'Ono, 721."
+        },
+        {
+          "verse": 38,
+          "bym": "Les fils de Senaa, 3 930."
+        },
+        {
+          "verse": 39,
+          "bym": "Prêtres : Les fils de Yekda`yah, de la maison de Yéshoua, 973."
+        },
+        {
+          "verse": 40,
+          "bym": "Les fils d'Immer, 1 052."
+        },
+        {
+          "verse": 41,
+          "bym": "Les fils de Pashhour, 1 247."
+        },
+        {
+          "verse": 42,
+          "bym": "Les fils de Harim, 1 017."
+        },
+        {
+          "verse": 43,
+          "bym": "Lévites : Les fils de Yéshoua et de Qadmiy'el, d'entre les fils de Howdevah, 74."
+        },
+        {
+          "verse": 44,
+          "bym": "Chanteurs : Les fils d'Asaph, 148."
+        },
+        {
+          "verse": 45,
+          "bym": "Portiers : Les fils de Shalloum, les fils d'Ather, les fils de Thalmon, les fils d'Aqqoub, les fils de Hathitha, les fils de Shobaï, 138."
+        },
+        {
+          "verse": 46,
+          "bym": "Néthiniens : Les fils de Tsicha, les fils de Hasoupha, les fils de Thabbaoth,"
+        },
+        {
+          "verse": 47,
+          "bym": "les fils de Kéros, les fils de Sia, les fils de Padon,"
+        },
+        {
+          "verse": 48,
+          "bym": "les fils de Lebana, les fils de Hagaba, les fils de Salmaï,"
+        },
+        {
+          "verse": 49,
+          "bym": "les fils de Hanan, les fils de Guiddel, les fils de Gachar,"
+        },
+        {
+          "verse": 50,
+          "bym": "les fils de Reayah, les fils de Retsin, les fils de Nekoda,"
+        },
+        {
+          "verse": 51,
+          "bym": "les fils de Gazzam, les fils d'Ouzza, les fils de Paséach,"
+        },
+        {
+          "verse": 52,
+          "bym": "les fils de Bésaï, les fils de Mehounim, les fils de Nephishsim,"
+        },
+        {
+          "verse": 53,
+          "bym": "les fils de Baqbouq, les fils de Haqoupha, les fils de Har-hour,"
+        },
+        {
+          "verse": 54,
+          "bym": "les fils de Batslith, les fils de Mehida, les fils de Harsha,"
+        },
+        {
+          "verse": 55,
+          "bym": "les fils de Barkos, les fils de Sisera, les fils de Thamach,"
+        },
+        {
+          "verse": 56,
+          "bym": "les fils de Netsiach, les fils de Hathipha."
+        },
+        {
+          "verse": 57,
+          "bym": "Fils des serviteurs de Shelomoh : Les fils de Sothaï, les fils de Sophéreth, les fils de Perida,"
+        },
+        {
+          "verse": 58,
+          "bym": "les fils de Ya`ala, les fils de Darkon, les fils de Guiddel,"
+        },
+        {
+          "verse": 59,
+          "bym": "les fils de Shephatyah, les fils de Hatthil, les fils de Pokéreth-Hatsebaïm, les fils d'Amon."
+        },
+        {
+          "verse": 60,
+          "bym": "Tous les Néthiniens, et les fils des serviteurs de Shelomoh, étaient 392."
+        },
+        {
+          "verse": 61,
+          "bym": "Voici ceux qui montèrent de Thel-Mélach, de Thel-Harsha, de Keroub-Addôn et d'Immer, lesquels ne purent montrer la maison de leurs pères, ni leur semence, pour prouver qu'ils étaient d'Israël."
+        },
+        {
+          "verse": 62,
+          "bym": "Les fils de Delayah, les fils de Tobiyah, les fils de Nekoda, 642."
+        },
+        {
+          "verse": 63,
+          "bym": "Et d’entre les prêtres : les fils de Chabayah, les fils d'Hakkots, les fils de Barzillaï, qui prit pour femme une des filles de Barzillaï, le Galaadite, et qui fut appelé de leur nom."
+        },
+        {
+          "verse": 64,
+          "bym": "Ils cherchèrent leur registre généalogique, mais ils n'y furent pas trouvés, et on les déclara souillés et hors de la prêtrise."
+        },
+        {
+          "verse": 65,
+          "bym": "Le gouverneur leur dit de ne pas manger du saint des saints, jusqu'à ce que le prêtre eût consulté l'ourim et le thoummim."
+        },
+        {
+          "verse": 66,
+          "bym": "Toute l'assemblée réunie était de 42 360,"
+        },
+        {
+          "verse": 67,
+          "bym": "outre leurs serviteurs et leurs servantes, ceux-là : 7 337 ; avec des chanteurs et des chanteuses : 245."
+        },
+        {
+          "verse": 68,
+          "bym": "Leurs chevaux : 736 ; leurs mulets : 245 ; 435 chameaux et 6 720 ânes."
+        },
+        {
+          "verse": 69,
+          "bym": "Une partie des têtes des pères donnèrent pour l'ouvrage. Le gouverneur donna au trésor 1 000 drachmes d'or, 50 cuvettes, 530 tuniques de prêtres."
+        },
+        {
+          "verse": 70,
+          "bym": "Certains des têtes de pères donnèrent pour le trésor de l'ouvrage 20 000 drachmes d'or et 2 200 mines d'argent."
+        },
+        {
+          "verse": 71,
+          "bym": "Le reste du peuple donna 20 000 drachmes d'or, 2 000 mines d'argent et 67 tuniques de prêtres."
+        },
+        {
+          "verse": 72,
+          "bym": "Les prêtres, les Lévites, les portiers, les chanteurs, quelques-uns du peuple, les Néthiniens et tout Israël, habitèrent dans leurs villes. Le septième mois arriva, et les fils d'Israël étaient dans leurs villes."
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Or tout le peuple se rassembla comme un seul homme sur la place qui est face à la porte des eaux. Et ils dirent à Ezra, le scribe, d'apporter le livre de la torah de Moshé, que YHWH avait ordonné à Israël."
+        },
+        {
+          "verse": 2,
+          "bym": "Le premier jour du septième mois, Ezra, le prêtre, apporta la torah face à l'assemblée, aux hommes, jusqu'aux femmes et à tous ceux qui avaient du discernement pour entendre."
+        },
+        {
+          "verse": 3,
+          "bym": "Il la lit, face à la place qui est face à la porte des eaux, dès la lumière jusqu’au milieu du jour, en présence des hommes, des femmes et de ceux qui avaient du discernement. Les oreilles de tout le peuple étaient attentives au livre de la torah."
+        },
+        {
+          "verse": 4,
+          "bym": "Ezra, le scribe, se tenait debout sur une estrade de bois qu'on avait faite pour le discours. Mattithyah, Shéma, Anayah, Ouriyah, Chilqiyah et Ma`aseyah, se tenaient debout à côté de lui, à sa droite et, à sa gauche, Pedayah, Miyshael, Malkiyah, Hashoum, Hashbaddanah, Zekaryah et Meshoullam."
+        },
+        {
+          "verse": 5,
+          "bym": "Ezra ouvrit le livre aux yeux de tout le peuple, car il était au-dessus de tout le peuple, et lorsqu'il l'eut ouvert, tout le peuple se tint debout."
+        },
+        {
+          "verse": 6,
+          "bym": "Ezra bénit YHWH, le grand Elohîm, et tout le peuple répondit en élevant leurs mains : Amen ! Amen ! Et ils s'inclinèrent et se prosternèrent devant YHWH, le visage contre terre."
+        },
+        {
+          "verse": 7,
+          "bym": "Yéshoua, Bani, Sherebyah, Yamin, Aqqoub, Shabbethaï, Hodiyah, Ma`aseyah, Qeliyta, Azaryah, Yozabad, Hanan, Pelayah et les Lévites, faisaient discerner la torah au peuple, et le peuple se tenait à sa place."
+        },
+        {
+          "verse": 8,
+          "bym": "Ils lisaient distinctement dans le livre de la torah d'Elohîm, ils en donnaient le sens et faisaient discerner la lecture."
+        },
+        {
+          "verse": 9,
+          "bym": "Nehemyah, le gouverneur, Ezra, le prêtre-scribe et les Lévites qui faisaient discerner le peuple, dirent à tout le peuple : Ce jour est sacré pour YHWH notre Elohîm. Ne soyez pas dans les lamentations et ne pleurez pas ! Car tout le peuple pleurait en entendant les paroles de la torah."
+        },
+        {
+          "verse": 10,
+          "bym": "Il leur dit : Allez, mangez des viandes grasses, buvez du vin doux et envoyez-en des portions à ceux qui n'ont rien de prêt, car ce jour est sacré pour notre Seigneur. Ne soyez pas tristes, car la joie de YHWH est votre force !"
+        },
+        {
+          "verse": 11,
+          "bym": "Les Lévites calmaient tout le peuple, en disant : Taisez-vous car ce jour est sacré, et ne vous affligez pas."
+        },
+        {
+          "verse": 12,
+          "bym": "Tout le peuple s'en alla pour manger et boire, pour envoyer des portions, et pour faire une grande réjouissance, parce qu'ils avaient discerné les paroles qu'on leur avait fait connaître."
+        },
+        {
+          "verse": 13,
+          "bym": "Le second jour, les têtes des pères de tout le peuple, les prêtres et les Lévites, se rassemblèrent auprès d'Ezra, le scribe, pour sagement comprendre les paroles de la torah."
+        },
+        {
+          "verse": 14,
+          "bym": "Et ils trouvèrent écrit dans la torah que YHWH avait ordonnée par la main de Moshé, que les fils d'Israël devaient habiter sous des cabanes pendant la fête au septième mois,"
+        },
+        {
+          "verse": 15,
+          "bym": "et qu’ils devaient faire entendre et faire passer une voix dans toutes leurs villes et à Yeroushalaim, en disant : Sortez dans la montagne, et apportez des feuilles d'oliviers, des feuilles de l’arbre à huile, des feuilles de myrte, des feuilles de palmier et des feuilles d'arbres touffus, afin de faire des cabanes, selon ce qui est écrit."
+        },
+        {
+          "verse": 16,
+          "bym": "Le peuple sortit et rapporta de quoi se faire des cabanes, chaque homme sur son toit, dans les cours de leurs maisons, et dans les parvis de la maison d'Elohîm, sur la place de la porte des eaux, et sur la place de la porte d'Éphraïm."
+        },
+        {
+          "verse": 17,
+          "bym": "Toute l'assemblée de ceux qui étaient revenus de la captivité fit des cabanes, et ils habitèrent sous ces cabanes. Or les fils d'Israël n'en avaient pas fait de telles depuis les jours de Yéshoua, fils de Noun, jusqu'à ce jour. Et il y eut une très grande joie."
+        },
+        {
+          "verse": 18,
+          "bym": "On lut dans le livre de la torah d'Elohîm jour après jour, depuis le premier jour jusqu'au dernier jour. Ils firent la fête pendant 7 jours, et il y eut une assemblée solennelle au huitième jour, selon l’ordonnance."
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Le vingt-quatrième jour du même mois, les fils d'Israël se rassemblèrent pour un jeûne, couverts de sacs et de terre."
+        },
+        {
+          "verse": 2,
+          "bym": "Et la semence d'Israël se sépara de tous les fils d'étrangers et ils se présentèrent pour confesser leurs péchés et les iniquités de leurs pères."
+        },
+        {
+          "verse": 3,
+          "bym": "Ils se levèrent à leur place, et on lut dans le livre de la torah de YHWH, leur Elohîm, pendant un quart de la journée. Et pendant un autre quart, ils confessèrent et se prosternèrent devant YHWH, leur Elohîm."
+        },
+        {
+          "verse": 4,
+          "bym": "Yéshoua, Bani, Qadmiy'el, Shebanyah, Bounni, Sherebyah, Bani et Kenani se levèrent sur la tribune des Lévites, et crièrent à grande voix à YHWH, leur Elohîm."
+        },
+        {
+          "verse": 5,
+          "bym": "Et les Lévites, Yéshoua, Qadmiy'el, Bani, Chashabneyah, Sherebyah, Hodiyah, Shebanyah et Pethachyah, dirent : Levez-vous, bénissez YHWH votre Elohîm, d'éternité en éternité ! Que l'on bénisse ton nom glorieux, qui est au-dessus de toute bénédiction et de toute louange !"
+        },
+        {
+          "verse": 6,
+          "bym": "Toi, lui, YHWH, toi seul, toi, tu as fait les cieux, les cieux des cieux et toute leur armée, la Terre et tout ce qui y est, les mers et toutes les choses qui y vivent. Tu donnes la vie à toutes ces choses et l'armée des cieux se prosterne devant toi."
+        },
+        {
+          "verse": 7,
+          "bym": "Toi, lui, YHWH, l'Elohîm, qui as choisi Abram, tu l’as fait sortir d'Our en Chaldée, tu lui as donné le nom d'Abraham."
+        },
+        {
+          "verse": 8,
+          "bym": "Tu as trouvé son cœur fidèle devant toi et tu as conclu l'alliance avec lui pour donner la terre des Kena'ânéens, des Héthiens, des Amoréens, des Phéréziens, des Yebousiens et des Guirgasiens, pour la donner à sa semence. Et tu as accompli ce que tu as promis parce que tu es juste."
+        },
+        {
+          "verse": 9,
+          "bym": "Tu as vu l'affliction de nos pères en Égypte et tu as entendu leurs cris près de la Mer Rouge."
+        },
+        {
+          "verse": 10,
+          "bym": "Tu as donné des signes et des miracles contre pharaon et contre tous ses serviteurs, et contre tout le peuple de sa terre, parce que tu savais avec quelle arrogance ils les avaient maltraités et tu t’es fait un nom comme en ce jour."
+        },
+        {
+          "verse": 11,
+          "bym": "Tu as fendu la mer devant eux, ils sont passés à sec au milieu de la mer mais tu as jeté dans les profondeurs ceux qui les poursuivaient, comme une pierre dans les eaux violentes."
+        },
+        {
+          "verse": 12,
+          "bym": "Tu les as conduits le jour par la colonne de nuée, et la nuit par la colonne de feu qui était leur lumière dans le chemin où ils marchaient."
+        },
+        {
+          "verse": 13,
+          "bym": "Tu es descendu sur la montagne de Sinaï, tu leur as parlé du haut des cieux et leur as donné des ordonnances justes et la torah de vérité, des statuts et des commandements bons."
+        },
+        {
+          "verse": 14,
+          "bym": "Tu leur as fait connaître ton saint shabbat et tu leur as donné les commandements, les statuts, et la torah par la main de Moshé, ton serviteur."
+        },
+        {
+          "verse": 15,
+          "bym": "Tu leur as donné aussi, du haut des cieux, du pain quand ils avaient faim, et tu as fait sortir de l'eau du rocher quand ils avaient soif. Et tu leur as dit d'entrer et de prendre possession de la terre que tu avais juré, à main levée, de leur donner."
+        },
+        {
+          "verse": 16,
+          "bym": "Mais eux, nos pères, se sont montrés arrogants et ont raidi leur cou. Ils n'ont pas écouté tes commandements."
+        },
+        {
+          "verse": 17,
+          "bym": "Ils ont refusé d'écouter et ils ne se sont pas souvenus des merveilles que tu avais faites en leur faveur. Mais ils ont raidi leur cou et, dans leur rébellion, ils se sont donnés une tête pour retourner à leur esclavage. Mais toi, tu es l'Éloah qui pardonne, miséricordieux, compatissant, lent à la colère et grand en bonté, et tu ne les as pas abandonnés."
+        },
+        {
+          "verse": 18,
+          "bym": "Même quand ils se sont fait un veau en métal fondu, en disant : Voici ton Elohîm qui t'a fait sortir hors d'Égypte, et qu'ils ont commis contre toi de grands blasphèmes ;"
+        },
+        {
+          "verse": 19,
+          "bym": "et toi, dans ton immense miséricorde, tu ne les as pas abandonnés dans le désert. Et la colonne de nuée ne s'est pas écartée d'eux pendant le jour pour les conduire sur ce chemin, ni la colonne de feu pendant la nuit qui était la lumière du chemin sur lequel ils marchaient."
+        },
+        {
+          "verse": 20,
+          "bym": "Tu leur as donné ton bon Esprit pour les rendre sages. Tu n'as pas refusé ta manne à leur bouche et tu leur as donné de l'eau quand ils avaient soif."
+        },
+        {
+          "verse": 21,
+          "bym": "Pendant 40 ans, tu les as nourris dans le désert, et ils n’ont manqué de rien. Leurs vêtements ne se sont pas usés et leurs pieds n'ont pas enflé."
+        },
+        {
+          "verse": 22,
+          "bym": "Tu leur as donné des royaumes et des peuples et tu les leur as répartis comme territoires frontaliers, et ils ont pris possession de la terre de Sihon, c'est la terre du roi de Hesbon, et de la terre de Og, roi de Bashân."
+        },
+        {
+          "verse": 23,
+          "bym": "Et tu as multiplié leurs fils comme les étoiles des cieux et tu les as fait entrer sur la terre dont tu avais dit à leurs pères qu'ils y entreraient pour en prendre possession."
+        },
+        {
+          "verse": 24,
+          "bym": "Leurs fils sont entrés sur la terre et en ont pris possession. Tu as humilié devant eux les habitants de la terre, les Kena'ânéens, tu les as livrés entre leurs mains avec leurs rois et les peuples de la terre, pour qu'ils les traitent selon leur volonté."
+        },
+        {
+          "verse": 25,
+          "bym": "Ils ont pris des villes fortifiées et un sol fertile. Ils ont pris possession de maisons remplies de toutes sortes de biens, de puits qu'on avait creusés, de vignes, d'oliviers et d'arbres fruitiers en abondance. Ils ont mangé, ils se sont rassasiés, ils se sont engraissés et ils ont vécu dans les délices, par ta grande bonté."
+        },
+        {
+          "verse": 26,
+          "bym": "Ils furent désobéissants et se révoltèrent contre toi. Ils ont rejeté ta torah derrière leur dos, ils ont tué tes prophètes, qui les avertissaient pour qu'ils reviennent à toi, et ils ont commis contre toi de grands blasphèmes."
+        },
+        {
+          "verse": 27,
+          "bym": "Tu les as livrés entre les mains de leurs ennemis, qui les ont opprimés. Mais au temps de leur détresse, ils ont crié vers toi, et toi, tu les as entendus des cieux, et selon tes grandes matrices, tu leur as donné des sauveurs qui les ont sauvés de la main de leurs ennemis."
+        },
+        {
+          "verse": 28,
+          "bym": "Mais dès qu'ils ont eu du repos, ils ont recommencé à faire le mal devant toi, et tu les as abandonnés entre les mains de leurs ennemis, qui dominèrent sur eux. Mais, de nouveau, ils ont crié vers toi, et toi, tu les as entendus des cieux, et, dans tes grandes matrices, tu les as délivrés plusieurs fois et en divers temps."
+        },
+        {
+          "verse": 29,
+          "bym": "Tu as témoigné contre eux pour les faire retourner vers ta torah, mais ils se sont montrés arrogants et n'ont pas écouté tes commandements. Ils ont péché contre tes ordonnances qui font vivre l'être humain qui les observe. Ils ont rendu rebelle leur épaule et ont raidi leur cou, ils n'ont pas écouté."
+        },
+        {
+          "verse": 30,
+          "bym": "Tu les as tirés pendant de nombreuses années et tu les as avertis par ton Esprit, par la main de tes prophètes, mais ils n'ont pas prêté l'oreille. C'est pourquoi tu les as livrés entre les mains des peuples des terres."
+        },
+        {
+          "verse": 31,
+          "bym": "Dans tes grandes matrices, tu ne les as pas livrés à la destruction et tu ne les as pas abandonnés, car tu es le El compatissant et miséricordieux."
+        },
+        {
+          "verse": 32,
+          "bym": "Et maintenant, notre Elohîm, le El Gadowl, le Gibbor et le redoutable, qui garde ton alliance et la miséricorde, qu'elle ne soit pas peu de chose devant toi toute cette détresse qui nous a atteints, nous, nos rois, nos chefs, nos prêtres, nos prophètes, nos pères et tout ton peuple, depuis le temps des rois d'Assyrie jusqu'à aujourd'hui."
+        },
+        {
+          "verse": 33,
+          "bym": "Tu as été juste dans toutes les choses qui nous sont arrivées, car tu as agi avec fidélité, mais nous, nous avons agi méchamment."
+        },
+        {
+          "verse": 34,
+          "bym": "Et nos rois, nos chefs, nos prêtres et nos pères n'ont pas pratiqué ta torah et n'ont pas été attentifs à tes commandements ni à tes témoignages par lesquels tu les as avertis."
+        },
+        {
+          "verse": 35,
+          "bym": "Ils ne t'ont pas servi durant leur règne, au milieu des grands biens que tu leur accordais, sur la terre vaste et riche que tu avais mise devant eux, et ils ne se sont pas détournés de leurs mauvaises œuvres."
+        },
+        {
+          "verse": 36,
+          "bym": "Voici, nous sommes aujourd'hui esclaves sur la terre que tu as donnée à nos pères pour en manger le fruit et les biens. Voici, nous y sommes esclaves !"
+        },
+        {
+          "verse": 37,
+          "bym": "Elle rapporte ses produits en abondance pour les rois que tu as établis sur nous à cause de nos péchés, et qui dominent sur nos corps et sur nos bêtes, à leur volonté, de sorte que nous sommes dans une grande angoisse !"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "À cause de tout cela, nous avons conclu une ferme alliance que nous avons mise par écrit. Nos chefs, nos Lévites et nos prêtres y ont apposé leur sceau."
+        },
+        {
+          "verse": 2,
+          "bym": "Voici ceux qui apposèrent leur sceau : Nehemyah, le gouverneur, fils de Chakalyah, et Tsidqiyah."
+        },
+        {
+          "verse": 3,
+          "bym": "Serayah, Azaryah, Yirmeyah,"
+        },
+        {
+          "verse": 4,
+          "bym": "Pashhour, Amaryah, Malkiyah,"
+        },
+        {
+          "verse": 5,
+          "bym": "Hattoush, Shebanyah, Mallouk,"
+        },
+        {
+          "verse": 6,
+          "bym": "Harim, Merémoth, Obadyah,"
+        },
+        {
+          "verse": 7,
+          "bym": "Daniye'l, Guinnethon, Baroukh,"
+        },
+        {
+          "verse": 8,
+          "bym": "Meshoullam, Abiyah, Miyamin,"
+        },
+        {
+          "verse": 9,
+          "bym": "Ma`azyah, Bilgaï et Shema’yah. Ce sont les prêtres."
+        },
+        {
+          "verse": 10,
+          "bym": "Des Lévites : Yéshoua, fils d'Azanyah, Binnouï d'entre les fils de Hénadad, et Qadmiy'el."
+        },
+        {
+          "verse": 11,
+          "bym": "Et leurs frères : Shebanyah, Hodiyah, Qeliyta, Pelayah, Hanan,"
+        },
+        {
+          "verse": 12,
+          "bym": "Miyka, Rehob, Chashabyah."
+        },
+        {
+          "verse": 13,
+          "bym": "Zakkour, Sherebyah, Shebanyah,"
+        },
+        {
+          "verse": 14,
+          "bym": "Hodiyah, Bani et Beninou."
+        },
+        {
+          "verse": 15,
+          "bym": "Des têtes du peuple : Pareosh, Pachath-Moab, Éylam, Zatthou, Bani,"
+        },
+        {
+          "verse": 16,
+          "bym": "Bounni, Azgad, Bébaï,"
+        },
+        {
+          "verse": 17,
+          "bym": "Adoniyah, Bigvaï, Adin,"
+        },
+        {
+          "verse": 18,
+          "bym": "Ather, Hizqiyah, Azzour,"
+        },
+        {
+          "verse": 19,
+          "bym": "Hodiyah, Hashoum, Betsaï,"
+        },
+        {
+          "verse": 20,
+          "bym": "Hariph, Anathoth, Nébaï,"
+        },
+        {
+          "verse": 21,
+          "bym": "Magpiash, Meshoullam, Hézir,"
+        },
+        {
+          "verse": 22,
+          "bym": "Meshézabeel, Tsadok, Yaddoua,"
+        },
+        {
+          "verse": 23,
+          "bym": "Pelatyah, Hanan, Anayah,"
+        },
+        {
+          "verse": 24,
+          "bym": "Hoshea, Chananyah, Hashoub,"
+        },
+        {
+          "verse": 25,
+          "bym": "Hallochesh, Pilcha, Shobek,"
+        },
+        {
+          "verse": 26,
+          "bym": "Rehoum, Hashabnah, Ma`aseyah,"
+        },
+        {
+          "verse": 27,
+          "bym": "Achiyah, Hanan, Anan,"
+        },
+        {
+          "verse": 28,
+          "bym": "Mallouk, Harim et Ba`anah."
+        },
+        {
+          "verse": 29,
+          "bym": "Quant au reste du peuple, les prêtres, les Lévites, les portiers, les chanteurs, les Néthiniens et tous ceux qui s'étaient séparés des peuples de ces terres pour suivre la torah d'Elohîm, leurs femmes, leurs fils et leurs filles, tous ceux qui avaient de la connaissance et du discernement,"
+        },
+        {
+          "verse": 30,
+          "bym": "se joignirent à leurs frères, les grands, et s'engagèrent par imprécation et serment, de marcher dans la torah d'Elohîm, qui avait été donnée par la main de Moshé, serviteur d'Elohîm, de garder et de mettre en pratique tous les commandements de YHWH, notre Adonaï, ses jugements et ses ordonnances,"
+        },
+        {
+          "verse": 31,
+          "bym": "de ne pas donner nos filles aux peuples de la terre et de ne pas prendre leurs filles pour nos fils."
+        },
+        {
+          "verse": 32,
+          "bym": "Quant aux peuples de la terre qui font venir des marchandises et toutes sortes de grains le jour du shabbat, pour les vendre, nous ne les prendrons pas d’eux, le shabbat, ni un jour sacré. Nous abandonnerons la septième année, ainsi que la charge de toute main."
+        },
+        {
+          "verse": 33,
+          "bym": "Nous nous sommes imposés des commandements pour donner un tiers de sicle par année pour le service de la maison de notre Elohîm,"
+        },
+        {
+          "verse": 34,
+          "bym": "pour les rangées de pain, pour l'offrande perpétuelle et pour l'holocauste perpétuel, pour ceux des shabbats, des nouvelles lunes et des fêtes, pour les choses consacrées, pour les sacrifices pour le péché afin de faire la propitiation pour Israël et pour toute l'œuvre de la maison de notre Elohîm."
+        },
+        {
+          "verse": 35,
+          "bym": "Nous avons fait tomber les sorts au sujet de l'offrande du bois, nous, les prêtres, les Lévites et le peuple, pour les faire venir à la maison de notre Elohîm, selon les maisons de nos pères et dans les temps fixés, d'année en année, pour le brûler sur l'autel de YHWH, notre Elohîm, ainsi qu'il est écrit dans la torah,"
+        },
+        {
+          "verse": 36,
+          "bym": "et pour faire venir les prémices de notre sol et les prémices de tous les fruits de tous les arbres, à la maison de YHWH, d'année en année,"
+        },
+        {
+          "verse": 37,
+          "bym": "les premiers-nés de nos fils et de nos bêtes, comme il est écrit dans la torah, et de faire venir à la maison de notre Elohîm, aux prêtres qui font le service dans la maison de notre Elohîm, les premiers-nés de nos bœufs et de notre petit bétail,"
+        },
+        {
+          "verse": 38,
+          "bym": "et les prémices de notre pâte, nos offrandes, les fruits de tous les arbres, le vin nouveau et l'huile, aux prêtres, dans les chambres de la maison de notre Elohîm, et la dîme de notre sol aux Lévites. Et eux, les Lévites, prendront les dîmes dans toutes les villes agricoles."
+        },
+        {
+          "verse": 39,
+          "bym": "Le prêtre, fils d'Aaron, sera avec les Lévites lorsque les Lévites prendront la dîme. Et les Lévites monteront la dîme de la dîme à la maison de notre Elohîm, dans les chambres de la maison où sont les magasins."
+        },
+        {
+          "verse": 40,
+          "bym": "Car les fils d'Israël et les fils de Lévi feront venir dans ces chambres les offrandes du blé, du vin nouveau et de l'huile, là sont les ustensiles du sanctuaire, et les prêtres qui font le service, les portiers et les chanteurs. Ainsi, nous n'abandonnerons pas la maison de notre Elohîm."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Les chefs du peuple habitèrent à Yeroushalaim. Le reste du peuple fit tomber les sorts pour faire venir un sur dix habiter Yeroushalaim, la ville sainte. Les neuf parties étant pour les villes."
+        },
+        {
+          "verse": 2,
+          "bym": "Le peuple bénit tous ceux qui se présentèrent volontairement pour habiter à Yeroushalaim."
+        },
+        {
+          "verse": 3,
+          "bym": "Voici les têtes de la province qui habitèrent à Yeroushalaim et dans les villes de Yéhouda. Chaque homme dans sa propriété, selon sa ville, Israël, prêtres, Lévites, Néthiniens, et les fils des serviteurs de Shelomoh."
+        },
+        {
+          "verse": 4,
+          "bym": "À Yeroushalaim habitèrent des fils de Yéhouda et des fils de Benyamin. Des fils de Yéhouda : Athayah, fils d'Ouzyah, fils de Zekaryah, fils d'Amaryah, fils de Shephatyah, fils de Mahalal'el, d'entre les fils de Pérets,"
+        },
+        {
+          "verse": 5,
+          "bym": "et Ma`aseyah, fils de Baroukh, fils de Kol-Hozeh, fils de Chazayah, fils d'Adayah, fils de Yoyariyb, fils de Zekaryah, fils de Shiloni."
+        },
+        {
+          "verse": 6,
+          "bym": "Total des fils de Pérets, qui s'établirent à Yeroushalaim : 468 hommes talentueux."
+        },
+        {
+          "verse": 7,
+          "bym": "Voici les fils de Benyamin : Sallou, fils de Meshoullam, fils de Yoed, fils de Pedayah, fils de Qolayah, fils de Ma`aseyah, fils d'Ithiel, fils de Yesha`yah,"
+        },
+        {
+          "verse": 8,
+          "bym": "et après lui, Gabbaï et Sallaï : 928."
+        },
+        {
+          "verse": 9,
+          "bym": "Yoel, fils de Zicri, était leur chef, et Yéhouda, fils de Hassenoua, était le second chef de la ville."
+        },
+        {
+          "verse": 10,
+          "bym": "Des prêtres : Yekda`yah, fils de Yoyariyb, Yakiyn,"
+        },
+        {
+          "verse": 11,
+          "bym": "Serayah, fils de Chilqiyah, fils de Meshoullam, fils de Tsadok, fils de Merayoth, fils d'Ahitoub, prince de la maison d'Elohîm,"
+        },
+        {
+          "verse": 12,
+          "bym": "et leurs frères, faisant le service de la maison : 822. Adayah, fils de Yeroham, fils de Pelalyah, fils d'Amtsi, fils de Zekaryah, fils de Pashhour, fils de Malkiyah,"
+        },
+        {
+          "verse": 13,
+          "bym": "et ses frères, têtes des pères : 242 ; et Amashsaï, fils d'Azareel, fils d'Achzaï, fils de Meshillémoth, fils d'Immer,"
+        },
+        {
+          "verse": 14,
+          "bym": "et leurs frères, vaillants et talentueux : 128. Zabdiel, fils de Guedolim, leur chef."
+        },
+        {
+          "verse": 15,
+          "bym": "Des Lévites : Shema’yah, fils de Hashoub, fils d'Azrikam, fils de Chashabyah, fils de Bounni,"
+        },
+        {
+          "verse": 16,
+          "bym": "Shabbethaï et Yozabad chargés des ouvrages extérieurs de la maison d'Elohîm, d'entre les têtes des Lévites."
+        },
+        {
+          "verse": 17,
+          "bym": "Mattanyah, fils de Miyka, fils de Zabdi, fils d'Asaph, était la tête qui commençait le premier à chanter les louanges dans la prière, et Baqboukyah, le second parmi ses frères, puis Abda, fils de Shammoua, fils de Galal, fils de Yedoutoun."
+        },
+        {
+          "verse": 18,
+          "bym": "Total des Lévites dans la ville sainte : 284."
+        },
+        {
+          "verse": 19,
+          "bym": "Et les portiers : Aqqoub, Thalmon, et leurs frères qui gardaient les portes : 172."
+        },
+        {
+          "verse": 20,
+          "bym": "Le reste d'Israël, des prêtres et des Lévites, s'établit dans toutes les villes de Yéhouda, chacun dans son héritage."
+        },
+        {
+          "verse": 21,
+          "bym": "Mais les Néthiniens habitèrent sur la colline. Tsicha et Guishpa étaient préposés sur les Néthiniens."
+        },
+        {
+          "verse": 22,
+          "bym": "Celui qui avait la charge des Lévites à Yeroushalaim était Ouzzi, fils de Bani, fils de Chashabyah, fils de Mattanyah, fils de Miyka, d'entre les fils d'Asaph, chanteurs, pour l'ouvrage de la maison d'Elohîm,"
+        },
+        {
+          "verse": 23,
+          "bym": "car il y avait un commandement du roi à leur égard, et il y avait un salaire fixe pour les chanteurs, parole du jour en son jour."
+        },
+        {
+          "verse": 24,
+          "bym": "Pethachyah, fils de Meshézabeel, d'entre les fils de Zérach, fils de Yéhouda, était sous la main du roi pour toutes les affaires du peuple."
+        },
+        {
+          "verse": 25,
+          "bym": "Dans les villages et leurs territoires, quelques-uns des fils de Yéhouda habitèrent à Qiryath-Arba et ses filles, à Dibon et ses filles, à Yeqabtseel et dans ses villages,"
+        },
+        {
+          "verse": 26,
+          "bym": "à Yéshoua, à Moladah, à Beth-Paleth,"
+        },
+        {
+          "verse": 27,
+          "bym": "à Hatsar-Shoual, à Beer-Shéba et ses filles,"
+        },
+        {
+          "verse": 28,
+          "bym": "à Tsiklag, à Mekonah et ses filles,"
+        },
+        {
+          "verse": 29,
+          "bym": "à En-Rimmon, à Tsor`ah, à Yarmouth,"
+        },
+        {
+          "verse": 30,
+          "bym": "à Zanoach, à Adoullam, et dans leurs villages, à Lakis et dans ses territoires, à Azéqah et ses filles. Ils habitèrent depuis Beer-Shéba jusqu'à la vallée de Hinnom."
+        },
+        {
+          "verse": 31,
+          "bym": "Les fils de Benyamin : depuis Guéba, Micmash, Ayyah, Béth-El et ses filles,"
+        },
+        {
+          "verse": 32,
+          "bym": "Anathoth, Nob, Ananyah,"
+        },
+        {
+          "verse": 33,
+          "bym": "Hatsor, Ramah, Guitthaïm,"
+        },
+        {
+          "verse": 34,
+          "bym": "Hadid, Tseboïm, Neballath,"
+        },
+        {
+          "verse": 35,
+          "bym": "Lod et Ono, la vallée des ouvriers."
+        },
+        {
+          "verse": 36,
+          "bym": "D'entre les Lévites, des classes de Yéhouda se rattachèrent à Benyamin."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Voici les prêtres et les Lévites qui montèrent avec Zerubbabel, fils de Shealthiel, et avec Yéshoua : Serayah, Yirmeyah, Ezra,"
+        },
+        {
+          "verse": 2,
+          "bym": "Amaryah, Mallouk, Hattoush,"
+        },
+        {
+          "verse": 3,
+          "bym": "Shekanyah, Rehoum, Merémoth,"
+        },
+        {
+          "verse": 4,
+          "bym": "Iddo, Guinnethoï, Abiyah,"
+        },
+        {
+          "verse": 5,
+          "bym": "Miyamin, Ma`adyah, Bilgah,"
+        },
+        {
+          "verse": 6,
+          "bym": "Shema’yah, Yoyariyb, Yekda`yah,"
+        },
+        {
+          "verse": 7,
+          "bym": "Sallou, Amok, Chilqiyah, Yekda`yah. Ce furent là les têtes des prêtres, et de leurs frères, du temps de Yéshoua."
+        },
+        {
+          "verse": 8,
+          "bym": "Lévites : Yéshoua, Binnouï, Qadmiy'el, Sherebyah, Yéhouda, Mattanyah, qui présidait au chant des louanges, lui et ses frères."
+        },
+        {
+          "verse": 9,
+          "bym": "Baqboukyah et Ounni, leurs frères, qui étaient en fonction vis-à-vis d'eux."
+        },
+        {
+          "verse": 10,
+          "bym": "Yéshoua engendra Yoyaqiym, Yoyaqiym engendra Élyashiyb, Élyashiyb engendra Yoyada,"
+        },
+        {
+          "verse": 11,
+          "bym": "Yoyada engendra Yonathan, et Yonathan engendra Yaddoua."
+        },
+        {
+          "verse": 12,
+          "bym": "Au temps de Yoyaqiym, les prêtres têtes des pères étaient : pour Serayah, Merayah ; pour Yirmeyah, Chananyah ;"
+        },
+        {
+          "verse": 13,
+          "bym": "pour Ezra, Meshoullam ; pour Amaryah, Yehohanan ;"
+        },
+        {
+          "verse": 14,
+          "bym": "pour Melouki, Yonathan ; pour Shebanyah, Yossef ;"
+        },
+        {
+          "verse": 15,
+          "bym": "pour Harim, Adna ; pour Merayoth, Helkaï ;"
+        },
+        {
+          "verse": 16,
+          "bym": "pour Iddo, Zekaryah ; pour Guinnethon, Meshoullam ;"
+        },
+        {
+          "verse": 17,
+          "bym": "pour Abiyah, Zicri ; pour Minyamin et Mo`adyah, Pilthaï ;"
+        },
+        {
+          "verse": 18,
+          "bym": "pour Bilgah, Shammoua ; pour Shema’yah, Yehonathan ;"
+        },
+        {
+          "verse": 19,
+          "bym": "pour Yoyariyb, Matthnaï ; pour Yekda`yah, Ouzzi ;"
+        },
+        {
+          "verse": 20,
+          "bym": "pour Sallaï, Kallaï ; pour Amok, Héber ;"
+        },
+        {
+          "verse": 21,
+          "bym": "pour Chilqiyah, Chashabyah ; pour Yekda`yah, Netanél."
+        },
+        {
+          "verse": 22,
+          "bym": "Aux jours d'Élyashiyb, de Yoyada, de Yohanan et de Yaddoua, les Lévites, têtes de famille et les prêtres, furent inscrits sous le règne de Darius, le Perse."
+        },
+        {
+          "verse": 23,
+          "bym": "Les fils de Lévi, têtes des pères, furent enregistrés dans le livre de « Discours des jours », jusqu’aux jours de Yohanan, fils d'Élyashiyb."
+        },
+        {
+          "verse": 24,
+          "bym": "Les têtes des Lévites : Chashabyah, Sherebyah et Yéshoua, fils de Qadmiy'el, et leurs frères, pour louer et célébrer, selon l'ordre de David, homme d'Elohîm, une garde juxtaposée à une garde."
+        },
+        {
+          "verse": 25,
+          "bym": "Mattanyah, Baqboukyah, Obadyah, Meshoullam, Thalmon, et Aqqoub, les portiers, faisaient la garde au seuil des portes."
+        },
+        {
+          "verse": 26,
+          "bym": "Ce fut aux jours de Yoyaqiym, fils de Yéshoua, fils de Yotsadak, et aux jours de Nehemyah, le gouverneur, et d'Ezra, prêtre et scribe."
+        },
+        {
+          "verse": 27,
+          "bym": "Lors de la dédicace de la muraille de Yeroushalaim, on envoya chercher les Lévites de tous les lieux où ils étaient, pour les faire venir à Yeroushalaim, afin de faire la dédicace avec joie, avec des louanges, des chants, des cymbales, des luths et des harpes."
+        },
+        {
+          "verse": 28,
+          "bym": "Les fils des chanteurs se rassemblèrent du district des alentours de Yeroushalaim, des villages des Netophathiens,"
+        },
+        {
+          "verse": 29,
+          "bym": "de Beth-Guilgal, et des territoires de Guéba et d'Azmaveth, car les chanteurs s'étaient bâtis des villages aux alentours de Yeroushalaim."
+        },
+        {
+          "verse": 30,
+          "bym": "Les prêtres et les Lévites se purifièrent, et ils purifièrent le peuple, les portes et la muraille."
+        },
+        {
+          "verse": 31,
+          "bym": "Je fis monter sur la muraille les chefs de Yéhouda, et j'établis deux grandes processions de louange, à droite sur la muraille, à la porte du fumier."
+        },
+        {
+          "verse": 32,
+          "bym": "Après eux marchait Hosha`yah, avec la moitié des chefs de Yéhouda,"
+        },
+        {
+          "verse": 33,
+          "bym": "Azaryah, Ezra, Meshoullam,"
+        },
+        {
+          "verse": 34,
+          "bym": "Yéhouda, Benyamin, Shema’yah et Yirmeyah,"
+        },
+        {
+          "verse": 35,
+          "bym": "des fils des prêtres avec les trompettes, Zekaryah, fils de Yonathan, fils de Shema’yah, fils de Mattanyah, fils de Miykayah, fils de Zakkour, fils d'Asaph,"
+        },
+        {
+          "verse": 36,
+          "bym": "et ses frères, Shema’yah, Azareel, Milalaï, Guilalaï, Maaï, Netanél, Yéhouda, et Chananiy, avec les instruments des cantiques de David, homme d'Elohîm. Ezra, le scribe, marchait devant eux."
+        },
+        {
+          "verse": 37,
+          "bym": "À la porte de la source, qui était vis-à-vis d'eux, ils montèrent les marches de la cité de David, par la montée de la muraille, depuis la maison de David, jusqu'à la porte des eaux, vers l'est."
+        },
+        {
+          "verse": 38,
+          "bym": "La seconde louange marchait en avant, et moi-même derrière elle, ainsi que la moitié du peuple, sur la muraille, au-dessus de la tour des fours, jusqu'à la muraille large,"
+        },
+        {
+          "verse": 39,
+          "bym": "et au-dessus de la porte d'Éphraïm, vers la vieille porte, vers la porte des poissons, la tour de Hananeel, et la tour de Méah, jusqu'à la porte des brebis. Et l'on s'arrêta à la porte de la prison."
+        },
+        {
+          "verse": 40,
+          "bym": "Les deux louanges se tinrent debout dans la maison d'Elohîm, moi aussi, avec les dirigeants qui étaient avec moi,"
+        },
+        {
+          "verse": 41,
+          "bym": "et les prêtres Élyakim, Ma`aseyah, Minyamin, Miykayah, Élyehow`eynay, Zekaryah, Chananyah, avec les trompettes,"
+        },
+        {
+          "verse": 42,
+          "bym": "et Ma`aseyah, Shema’yah, Èl’azar, Ouzzi, Yehohanan, Malkiyah, Éylam et Ézer. Puis les chanteurs, desquels Yizrachyah avait la charge, se firent entendre."
+        },
+        {
+          "verse": 43,
+          "bym": "Ils sacrifièrent ce jour-là de nombreux sacrifices et ils se réjouirent, car Elohîm les avait réjouis d’une grande joie. Les femmes et les enfants se réjouirent aussi et la joie de Yeroushalaim fut entendue au loin."
+        },
+        {
+          "verse": 44,
+          "bym": "En ce jour, on désigna des hommes sur les chambres des magasins pour les offrandes, pour les prémices et pour les dîmes, afin d’y recueillir, du territoire des villes, les portions ordonnées par la torah aux prêtres et aux Lévites. Car Yéhouda se réjouissait de ce que les prêtres et de ce que les Lévites étaient à leur poste,"
+        },
+        {
+          "verse": 45,
+          "bym": "et parce qu'ils avaient gardé la charge qui leur avait été donnée de la part de leur Elohîm, et la charge de la purification. Les chanteurs et les portiers remplissaient aussi leurs fonctions, selon le commandement de David, et de Shelomoh, son fils."
+        },
+        {
+          "verse": 46,
+          "bym": "Car aux jours de David et d’Asaph, dans l’ancien temps, il y avait des têtes de chanteurs et des chants de louange pour louer Elohîm."
+        },
+        {
+          "verse": 47,
+          "bym": "Tout Israël, aux jours de Zerubbabel et de Nehemyah, donna les portions des chanteurs et des portiers, jour par jour ; on donna aux Lévites les choses consacrées, et les Lévites donnèrent aux fils d'Aaron les choses consacrées."
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "En ce jour-là, on a lu dans le livre de Moshé, aux oreilles du peuple et l'on y a trouvé écrit que les Ammonites et les Moabites n'entreraient jamais dans l'assemblée d'Elohîm,"
+        },
+        {
+          "verse": 2,
+          "bym": "parce qu'ils n'étaient pas venus au-devant des fils d'Israël avec du pain et de l'eau et qu'ils avaient engagé Balaam contre eux pour les maudire. Mais notre Elohîm avait changé la malédiction en bénédiction."
+        },
+        {
+          "verse": 3,
+          "bym": "Il arriva que lorsqu’ils entendirent la torah, on sépara d'Israël toutes les races mélangées."
+        },
+        {
+          "verse": 4,
+          "bym": "Or avant cela, Élyashiyb, prêtre établi sur les chambres de la maison de notre Elohîm, un proche de Tobiyah,"
+        },
+        {
+          "verse": 5,
+          "bym": "avait fait pour lui une grande chambre où l'on mettait auparavant les offrandes, l'encens, les ustensiles, les dîmes du blé, du vin nouveau et de l'huile, c'était un commandement pour les Lévites, pour les chanteurs et pour les portiers, avec les contributions pour les prêtres."
+        },
+        {
+          "verse": 6,
+          "bym": "Quand tout cela eut lieu, je n’étais pas à Yeroushalaim, car j'étais retourné vers le roi la trente-deuxième année d'Artaxerxès, roi de Babel. Et à la fin de l'année, j'ai demandé au roi la permission"
+        },
+        {
+          "verse": 7,
+          "bym": "d'aller à Yeroushalaim et j'ai discerné le mal fait par Élyashiyb en faveur de Tobiyah, en lui faisant une chambre dans le parvis de la maison d'Elohîm."
+        },
+        {
+          "verse": 8,
+          "bym": "Cela me déplut beaucoup et j'ai jeté tous les objets de la maison de Tobiyah hors de la chambre."
+        },
+        {
+          "verse": 9,
+          "bym": "J'ai ordonné qu'on purifie les chambres avant d'y faire revenir les objets de la maison d'Elohîm, les offrandes et l'encens."
+        },
+        {
+          "verse": 10,
+          "bym": "J'ai su que les portions des Lévites ne leur avaient pas été données, et que les Lévites et les chanteurs qui faisaient le service s'étaient enfuis chaque homme vers son champ."
+        },
+        {
+          "verse": 11,
+          "bym": "J'ai fait des reproches aux dirigeants en leur disant : Pourquoi la maison d'Elohîm a-t-elle été abandonnée ? Je les ai rassemblés et les ai placés à leur poste."
+        },
+        {
+          "verse": 12,
+          "bym": "Tout Yéhouda apporta les dîmes du blé, du vin nouveau et de l'huile dans les magasins."
+        },
+        {
+          "verse": 13,
+          "bym": "J'ai établi des surveillants pour les magasins, Shelemyah le prêtre, Tsadok le scribe, et Pedayah l'un des Lévites, avec sous leur main, Hanan, fils de Zakkour, fils de Mattanyah, parce qu'ils étaient considérés comme fidèles. Et je les ai chargés de faire les distributions à leurs frères."
+        },
+        {
+          "verse": 14,
+          "bym": "Souviens-toi de moi, mon Elohîm, à cause de cela et n'efface pas ce que j'ai fait avec fidélité pour la maison de mon Elohîm, et pour ce qu'il est ordonné d'y faire !"
+        },
+        {
+          "verse": 15,
+          "bym": "En ces jours-là, le shabbat, j'ai vu en Yéhouda des gens fouler aux pressoirs, rentrer des tas et charger même sur des ânes du vin, des raisins, des figues et toutes sortes de fardeaux pour les introduire à Yeroushalaim le jour du shabbat. Je les ai avertis, le jour où ils vendaient leurs provisions."
+        },
+        {
+          "verse": 16,
+          "bym": "Et les Tyriens qui y habitaient, faisaient venir du poisson et toutes sortes de marchandises. Ils les vendaient, le shabbat, aux fils de Yéhouda et dans Yeroushalaim."
+        },
+        {
+          "verse": 17,
+          "bym": "J'ai fait des reproches aux nobles de Yéhouda en leur disant : Que signifie cette action mauvaise que vous faites, en profanant le jour du shabbat ?"
+        },
+        {
+          "verse": 18,
+          "bym": "Vos pères n'ont-ils pas fait la même chose, et n'est-ce pas pour cela que notre Elohîm a fait venir tout ce mal sur nous et sur cette ville ? Et vous, vous ajoutez la chaleur contre Israël en violant le shabbat !"
+        },
+        {
+          "verse": 19,
+          "bym": "Il arriva que, lorsque les portes de Yeroushalaim commencèrent à être dans l’ombre, avant le shabbat, j'ai dit que les portes soient fermées, et j'ai dit qu’on ne les ouvre pas jusqu’après le shabbat. J'ai placé quelques-uns de mes serviteurs aux portes, afin d'empêcher l'entrée des fardeaux le jour du shabbat."
+        },
+        {
+          "verse": 20,
+          "bym": "Les marchands et les vendeurs de toutes sortes de marchandises ont passé la nuit hors de Yeroushalaim, une ou deux fois."
+        },
+        {
+          "verse": 21,
+          "bym": "J'ai témoigné contre eux en leur disant : Pourquoi passez-vous la nuit devant la muraille ? Si vous le faites encore, je mettrai la main sur vous. Depuis ce temps-là, ils ne sont plus venus le shabbat."
+        },
+        {
+          "verse": 22,
+          "bym": "J'ai dit aux Lévites d'être purs et de venir garder les portes pour sanctifier le jour du shabbat. Souviens-toi de moi, mon Elohîm, à cause de cela, et aie compassion de moi selon la grandeur de ta miséricorde !"
+        },
+        {
+          "verse": 23,
+          "bym": "En ces jours-là aussi, je vis que les Juifs avaient fait habiter chez eux des femmes asdodiennes, ammonites et moabites."
+        },
+        {
+          "verse": 24,
+          "bym": "Leurs fils parlaient à moitié l'asdodien et ne savaient pas parler la langue judaïque, mais ils parlaient la langue d'un peuple ou d'un autre peuple."
+        },
+        {
+          "verse": 25,
+          "bym": "Je leur ai fait des reproches et les ai maudits. J'ai frappé quelques-uns d'entre eux, je leur ai arraché des cheveux et leur ai fait jurer par Elohîm en disant : Vous ne donnerez pas vos filles à leurs fils et vous ne prendrez leurs filles ni pour vos fils ni pour vous."
+        },
+        {
+          "verse": 26,
+          "bym": "Shelomoh, le roi d'Israël, n'avait-il pas péché par ce moyen ? Il n'y avait pas de roi semblable à lui parmi un grand nombre de nations, il était aimé de son Elohîm, et Elohîm l’avait donné pour roi de tout Israël. Mais lui aussi, les femmes étrangères l’ont fait pécher."
+        },
+        {
+          "verse": 27,
+          "bym": "Vous écouterions-nous pour faire tout ce grand mal, pour commettre un délit contre notre Elohîm en faisant habiter chez nous des femmes étrangères ?"
+        },
+        {
+          "verse": 28,
+          "bym": "Un des fils de Yoyada, fils d'Élyashiyb, le grand-prêtre, était gendre de Sanballat, le Horonite. Je l'ai chassé loin de moi."
+        },
+        {
+          "verse": 29,
+          "bym": "Souviens-toi d'eux, mon Elohîm ! à cause de la souillure de la prêtrise, de l’alliance de la prêtrise et des Lévites !"
+        },
+        {
+          "verse": 30,
+          "bym": "Je les ai purifiés de tous les étrangers, j'ai fait tenir debout les prêtres et les Lévites dans leur fonction, chaque homme dans son service,"
+        },
+        {
+          "verse": 31,
+          "bym": "pour l'offrande de bois aux temps fixés et pour les prémices. Souviens-toi de moi en bien, mon Elohîm !"
+        }
+      ]
+    }
+  ]
+}

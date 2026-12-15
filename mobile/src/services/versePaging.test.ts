@@ -102,3 +102,11 @@ test("fractional native offsets tolerate rounding without paging early", () => {
     }),
   ).toBeNull();
 });
+
+test("the compact dock floats above system navigation in both modes", () => {
+  expect(NAVIGATION_DOCK_HEIGHT).toBe(60);
+  for (const inset of [0, 16, 34, 48]) {
+    expect(getNavigationDockBottomInset(inset)).toBe(inset + 10);
+    expect(getNavigationDockContentPadding(inset)).toBe(inset + 82);
+  }
+});

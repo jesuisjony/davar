@@ -18,7 +18,7 @@ import { fetchJson } from "./staticDataFetch";
 export interface DefinitionItem {
 	text: string;
 	source: "custom" | "strong" | "bdb" | string;
-	language: "en" | "es" | "he" | string;
+	language: "en" | "es" | "he" | "fr" | string;
 	review_status?: "approved" | "imported" | "draft" | "blocked";
 	license?: string;
 	sense?: string;
@@ -189,7 +189,7 @@ export const getPolicyInstances = (
 
 const mapDefinitions = (
 	definitions: RawDefinition[] | undefined,
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 ): DefinitionItem[] => {
 	if (!definitions?.length) return [];
 

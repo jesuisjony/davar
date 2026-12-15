@@ -1,3 +1,4 @@
+import { PillToggle } from "../../components/PillToggle";
 import {
 	Calendar,
 	Link2,
@@ -313,11 +314,12 @@ export function AssembliesWorkspace({
 		);
 	} else if (section === "settings") {
 		body = (
-			<section className="space-y-6 max-w-xl">
+			<section className="space-y-6 max-w-xl pt-4">
 				<div>
-					<p className="qahal-section-label mb-1">
+					<h2 className="mb-3 text-base font-semibold">
 						{t("assemblies.v2.profile.title")}
-					</p>
+					</h2>
+					<div className="rounded-2xl border border-[var(--border)] px-5 [&_.qahal-card]:shadow-none [&_.qahal-card]:rounded-none [&_.qahal-card]:px-0 [&_.qahal-card]:bg-transparent">
 					<NearbyVisibility
 						label={t("assemblies.workspace.visibleNearby")}
 						description={t("assemblies.onboarding.shareYourNameCity")}
@@ -325,29 +327,24 @@ export function AssembliesWorkspace({
 						disabled={busy}
 						onChange={(discoverable) => void run(() => save({ discoverable }))}
 					/>
-					<label className="qahal-toggle-row cursor-pointer">
-						<span className="text-[15px]">
-							{t("assemblies.workspace.shareContact")}
-						</span>
-						<input
-							type="checkbox"
-							checked={account.contact_visible}
+					<label htmlFor="assembly-shareContact" className="qahal-toggle-row gap-4 has-disabled:opacity-60">
+						<span className="text-[15px] font-medium">{t("assemblies.workspace.shareContact")}</span>
+						<PillToggle
+							id="assembly-shareContact"
+							label={t("assemblies.workspace.shareContact")}
+							value={account.contact_visible}
 							disabled={busy || !account.providers.includes("telegram")}
-							onChange={(e) =>
-								void run(() => save({ contact_visible: e.target.checked }))
-							}
+							onChange={(contact_visible) => void run(() => save({ contact_visible }))}
 						/>
 					</label>
-					<label className="qahal-toggle-row cursor-pointer">
-						<span className="text-[15px]">
-							{t("assemblies.workspace.telegramNotifications")}
-						</span>
-						<input
-							type="checkbox"
+					<label htmlFor="assembly-telegramNotifications" className="qahal-toggle-row gap-4 !border-0">
+						<span className="text-[15px] font-medium">{t("assemblies.workspace.telegramNotifications")}</span>
+						<PillToggle
+							id="assembly-telegramNotifications"
+							label={t("assemblies.workspace.telegramNotifications")}
 							disabled={busy}
-							checked={account.settings.telegram_notifications === true}
-							onChange={(e) => {
-								const enabled = e.target.checked;
+							value={account.settings.telegram_notifications === true}
+							onChange={(enabled) => {
 								void run(async () => {
 									if (!enabled) {
 										onAccount(
@@ -374,10 +371,11 @@ export function AssembliesWorkspace({
 							}}
 						/>
 					</label>
+					</div>
 				</div>
 
-				<details className="space-y-3">
-					<summary className="qahal-section-label cursor-pointer">
+				<details className="space-y-3 border-b border-[var(--border)] pb-4">
+					<summary className="cursor-pointer py-2 text-[15px] font-medium marker:text-[var(--accent)]">
 						{t("assemblies.workspace.linkedIdentities")}
 					</summary>
 					<p>
@@ -440,20 +438,8 @@ export function AssembliesWorkspace({
 				</>
 			) : (
 				<>
-					<label className="qahal-input-wrap">
-						<Search size={16} aria-hidden="true" />
-						<input
-							type="search"
-							aria-label={t("assemblies.v2.searchPlaceholder")}
-							placeholder={t("assemblies.v2.searchPlaceholder")}
-							value={query}
-							onChange={(e) => setQuery(e.target.value)}
-							className="qahal-input"
-						/>
-					</label>
-
 					<div className="space-y-3">
-						<div className="qahal-tabs">
+						<div className="grid grid-cols-2 gap-1 rounded-xl bg-[var(--border)] p-1">
 							<button
 								type="button"
 								aria-pressed={kind === "in_person"}
@@ -462,7 +448,7 @@ export function AssembliesWorkspace({
 									setKind("in_person");
 									setManaged(null);
 								}}
-								className={`qahal-tab ${kind === "in_person" ? "qahal-tab--active" : ""}`}
+								className="min-h-10 rounded-lg text-sm font-medium text-[var(--text-secondary)] aria-pressed:bg-[var(--background)] aria-pressed:text-[var(--accent-deep)] aria-pressed:shadow-sm"
 							>
 								{t("assemblies.kind.in_person")}
 							</button>
@@ -474,18 +460,31 @@ export function AssembliesWorkspace({
 									setKind("online");
 									setManaged(null);
 								}}
-								className={`qahal-tab ${kind === "online" ? "qahal-tab--active" : ""}`}
+								className="min-h-10 rounded-lg text-sm font-medium text-[var(--text-secondary)] aria-pressed:bg-[var(--background)] aria-pressed:text-[var(--accent-deep)] aria-pressed:shadow-sm"
 							>
 								{t("assemblies.kind.online")}
 							</button>
 						</div>
+
+						<label className="qahal-input-wrap">
+						<Search size={16} aria-hidden="true" />
+						<input
+							type="search"
+							aria-label={t("assemblies.v2.searchPlaceholder")}
+							placeholder={t("assemblies.v2.searchPlaceholder")}
+							value={query}
+							onChange={(e) => setQuery(e.target.value)}
+							className="qahal-input"
+						/>
+					</label>
 
 						{kind === "in_person" ? (
 							<div className="space-y-3">
 								<button
 									type="button"
 									onClick={() => setAreaOpen((prev) => !prev)}
-									className="inline-flex items-center gap-1.5 text-[13px] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+									aria-expanded={areaOpen || !hasLocation}
+									className="flex w-full min-h-10 items-center gap-2 text-sm text-[var(--text-secondary)]"
 								>
 									<MapPin size={14} aria-hidden="true" />
 									<span>
@@ -494,6 +493,7 @@ export function AssembliesWorkspace({
 											distance: radius,
 										})}
 									</span>
+									<span className="ms-auto font-medium text-[var(--accent-deep)]">{t("assemblies.v2.changeArea")}</span>
 								</button>
 
 								{areaOpen || !hasLocation ? (
@@ -553,12 +553,6 @@ export function AssembliesWorkspace({
 						</p>
 					) : null}
 
-					{profile.experience === "starting" ? (
-						<p className="text-[14px] text-[var(--text-secondary)]">
-							{t("assemblies.discovery.startingNotice")}
-						</p>
-					) : null}
-
 					{searching ? (
 						<div
 							className="space-y-3"
@@ -583,8 +577,8 @@ export function AssembliesWorkspace({
 						</div>
 					) : null}
 
-					{searched && !discovered.length ? (
-						<div role="status" className="qahal-card space-y-1.5">
+					{searched && !discovered.length && !people.length && (kind === "online" || !areaOpen) ? (
+						<div role="status" className="space-y-2 rounded-2xl border border-[var(--border)] px-5 py-7 text-center">
 							<p className="text-[15px] font-semibold">
 								{kind === "online"
 									? t("assemblies.v2.noOnlineTitle")
@@ -593,17 +587,15 @@ export function AssembliesWorkspace({
 							<p className="text-[14px] text-[var(--text-secondary)]">
 								{t("assemblies.discovery.empty")}
 							</p>
-							<button
-								type="button"
-								onClick={() =>
-									kind === "online" ? void run(search) : setAreaOpen(true)
-								}
-								className="qahal-quiet"
-							>
-								{kind === "online"
-									? t("assemblies.discovery.refresh")
-									: t("assemblies.v2.changeArea")}
-							</button>
+							{query.trim() ? (
+								<button type="button" onClick={() => setQuery("")} className="qahal-quiet">
+									{t("assemblies.discovery.find")}
+								</button>
+							) : kind === "online" ? (
+								<button type="button" onClick={() => void run(search)} className="qahal-quiet">
+									{t("assemblies.discovery.refresh")}
+								</button>
+							) : null}
 						</div>
 					) : null}
 
@@ -615,7 +607,13 @@ export function AssembliesWorkspace({
 						onSelect={(assembly) => setSelectedId(assembly.id)}
 					/>
 
-					{!areaOpen && hasLocation && kind === "in_person" ? (
+					{profile.experience === "starting" ? (
+						<p className="text-[14px] text-[var(--text-secondary)]">
+							{t("assemblies.discovery.startingNotice")}
+						</p>
+					) : null}
+
+					{!searched && !searching && !areaOpen && hasLocation && kind === "in_person" ? (
 						<button
 							type="button"
 							disabled={busy || searching}
@@ -630,7 +628,7 @@ export function AssembliesWorkspace({
 
 		body = (
 			<>
-				<div className="qahal-desk">
+				<div className={selectedAssembly ? "qahal-desk" : "max-w-xl pt-4"}>
 					<aside className="qahal-rail">
 						{rail}
 						{canCreateAssembly(account) ? (
@@ -844,7 +842,7 @@ export function AssembliesWorkspace({
 					<div className="pt-8 mt-6 border-t border-[var(--border)] space-y-6">
 						{profile.experience === "leader" && !account.leader_verified ? (
 							<details className="space-y-3">
-								<summary className="qahal-section-label cursor-pointer">
+								<summary className="cursor-pointer py-2 text-[15px] font-medium marker:text-[var(--accent)]">
 									{t("assemblies.endorsements.title")}
 								</summary>
 								<p className="text-[14px] text-[var(--text-secondary)] mt-2">

@@ -63,8 +63,8 @@ interface NavigationBarProps {
 	onMobileDesignGuideClick?: () => void;
 	theme: "light" | "dark";
 	onThemeChange: (theme: "light" | "dark") => void;
-	language: "en" | "es" | "he";
-	onLanguageChange: (language: "en" | "es" | "he") => void;
+	language: "en" | "es" | "he" | "fr";
+	onLanguageChange: (language: "en" | "es" | "he" | "fr") => void;
 	besorahLanguage: BesorahLanguage;
 	onBesorahLanguageChange: (language: BesorahLanguage) => void;
 	greekAvailable: boolean;
@@ -394,6 +394,7 @@ export function NavigationBar({
 						{ value: "en", label: t("languages.en") },
 						{ value: "es", label: t("languages.es") },
 						{ value: "he", label: t("languages.he") },
+						{ value: "fr", label: t("languages.fr") },
 					],
 				);
 			case "besorahLanguage":

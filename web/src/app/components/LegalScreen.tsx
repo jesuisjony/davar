@@ -6,14 +6,14 @@ import legalContent, { type LegalKind } from "../legal/legalContent";
 
 interface LegalScreenProps {
 	kind: LegalKind;
-	language: "en" | "es" | "he";
+	language: "en" | "es" | "he" | "fr";
 	onBack: () => void;
 }
 
 export function LegalScreen({ kind, language, onBack }: LegalScreenProps) {
 	const { t } = useTranslation(language);
 	const doc = useMemo(
-		() => legalContent.getLegalDoc(kind, language),
+		() => legalContent.getLegalDoc(kind, language === "fr" ? "en" : language),
 		[kind, language],
 	);
 

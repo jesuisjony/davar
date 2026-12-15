@@ -1,0 +1,870 @@
+{
+  "book_info": {
+    "book_id": "hosea",
+    "bym_name": "Hoshea (Osée)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 14,
+    "total_verses": 197
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "La parole de YHWH qui vint à Hoshea, fils de Béeri, aux jours d'Ouzyah, de Yotham, d'Achaz et de Yehizqiyah, rois de Yéhouda, et aux jours de Yarobam, fils de Yoash, roi d'Israël."
+        },
+        {
+          "verse": 2,
+          "bym": "Au commencement YHWH parla à Hoshea. YHWH dit à Hoshea : Va et prends pour toi une femme de prostitution et des enfants de prostitution, car la terre se prostitue, elle se prostitue loin derrière YHWH !"
+        },
+        {
+          "verse": 3,
+          "bym": "Il alla et prit Gomer, fille de Diblaïm. Elle devint enceinte et lui enfanta un fils."
+        },
+        {
+          "verse": 4,
+          "bym": "Et YHWH lui dit : Appelle-le du nom de Yizre`e'l, car encore un peu de temps, et je punirai la maison de Yehuw pour le sang versé à Yizre`e'l, et je ferai cesser le royaume de la maison d'Israël."
+        },
+        {
+          "verse": 5,
+          "bym": "Et il arrivera qu'en ce jour-là, je briserai l'arc d'Israël dans la vallée de Yizre`e'l."
+        },
+        {
+          "verse": 6,
+          "bym": "Elle devint encore enceinte et enfanta une fille. Il lui dit : Appelle-la du nom de Lo-Rouhama, car je ne continuerai plus à faire miséricorde à la maison d'Israël, mais je les enlèverai, je les enlèverai."
+        },
+        {
+          "verse": 7,
+          "bym": "Mais je ferai miséricorde à la maison de Yéhouda. Je les sauverai par YHWH, leur Elohîm, et je ne les sauverai ni par l'arc, ni par l'épée, ni par les combats, ni par les chevaux, ni par les cavaliers."
+        },
+        {
+          "verse": 8,
+          "bym": "Elle sevra Lo-Rouhama, puis elle devint enceinte et enfanta un fils."
+        },
+        {
+          "verse": 9,
+          "bym": "Et il dit : Appelle-le du nom de Lo-Ammi, car vous n'êtes pas mon peuple, et je ne serai pas à vous."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Le nombre des fils d'Israël deviendra comme le sable de la mer, qui ne peut ni se mesurer ni se compter. Il arrivera que dans le lieu où il leur est dit : Vous n'êtes pas mon peuple ! On leur dira : Vous êtes les fils du El Haï !"
+        },
+        {
+          "verse": 2,
+          "bym": "Les fils de Yéhouda et les fils d'Israël se réuniront ensemble, ils s'établiront un chef et monteront hors de la terre. Car grand sera le jour de Yizre`e'l."
+        },
+        {
+          "verse": 3,
+          "bym": "Appelez vos frères : Ammi ! Et vos sœurs : Rouhama !"
+        },
+        {
+          "verse": 4,
+          "bym": "Plaidez, plaidez avec votre mère, car elle n'est pas ma femme, et je ne suis pas son homme ! Qu'elle ôte ses prostitutions de devant elle, et ses adultères de son sein !"
+        },
+        {
+          "verse": 5,
+          "bym": "De peur que je la dépouille pour qu'elle soit toute nue, que je ne la mette comme au jour de sa naissance, que je ne la réduise en désert, que je ne la rende comme une terre aride et ne la fasse mourir de soif."
+        },
+        {
+          "verse": 6,
+          "bym": "Je n'aurai pas de miséricorde envers ses fils, car ce sont des fils de prostitution."
+        },
+        {
+          "verse": 7,
+          "bym": "Parce que leur mère s'est prostituée, celle qui les a conçus s'est déshonorée. Car elle a dit : J'irai après ceux que j'aime, qui me donnent mon pain et mes eaux, ma laine et mon lin, mon huile et mes boissons."
+        },
+        {
+          "verse": 8,
+          "bym": "C'est pourquoi voici, je boucherai ton chemin avec des épines, j'y élèverai un mur, afin qu'elle ne trouve plus ses sentiers."
+        },
+        {
+          "verse": 9,
+          "bym": "Elle poursuivra ceux qui l'aiment, mais ne les atteindra pas. Elle les cherchera, mais elle ne les trouvera pas. Puis elle dira : J'irai, et je retournerai vers mon premier homme, car alors j'étais plus heureuse que maintenant."
+        },
+        {
+          "verse": 10,
+          "bym": "Elle n'a pas su que c'était moi qui lui donnais le blé, le vin nouveau et l'huile, qui lui avais multiplié l'argent et l'or avec lesquels ils ont façonné un Baal."
+        },
+        {
+          "verse": 11,
+          "bym": "C'est pourquoi je reviendrai pour prendre mon blé en son temps, mon vin nouveau au temps fixé, et je retirerai ma laine et mon lin qui couvraient sa nudité."
+        },
+        {
+          "verse": 12,
+          "bym": "Et maintenant je découvrirai son impudicité aux yeux de ceux qui l'aiment, et aucun homme ne la délivrera de ma main."
+        },
+        {
+          "verse": 13,
+          "bym": "Je ferai cesser toute sa joie, ses fêtes, ses nouvelles lunes, ses shabbats, et toutes ses solennités."
+        },
+        {
+          "verse": 14,
+          "bym": "Je ravagerai ses vignes et ses figuiers, dont elle disait : Ce sont ici mes salaires que ceux qui m'aiment m'ont donnés ! J'en ferai une forêt, et les bêtes des champs les dévoreront."
+        },
+        {
+          "verse": 15,
+          "bym": "Je la punirai pour les jours des Baalim auxquels elle brûlait de l’encens, quand elle se parait de ses anneaux et de ses colliers et qu'elle s'en allait après ceux qui l'aimaient ; et moi, elle m’oubliait, - déclaration de YHWH."
+        },
+        {
+          "verse": 16,
+          "bym": "C’est pourquoi, voici que moi je l’attirerai, je la conduirai au désert et je parlerai à son cœur."
+        },
+        {
+          "verse": 17,
+          "bym": "Je lui donnerai ses vignes depuis ce lieu-là, et la vallée d'Acor, pour la porte de son espoir, et là, elle chantera comme au temps de sa jeunesse, et comme au jour où elle monta de la terre d'Égypte."
+        },
+        {
+          "verse": 18,
+          "bym": "Il arrivera en ce jour-là - déclaration de YHWH - que tu m'appelleras : Mon homme ! Tu ne m'appelleras plus : Mon Baal !"
+        },
+        {
+          "verse": 19,
+          "bym": "J'ôterai de sa bouche les noms des Baalim, et on ne fera plus mention de leurs noms."
+        },
+        {
+          "verse": 20,
+          "bym": "Je traiterai pour eux une alliance, en ce jour, avec les bêtes des champs, avec les créatures volantes des cieux, et avec les choses rampantes du sol. Je briserai de la terre l'arc, l'épée et la guerre, et je les ferai se reposer en sécurité."
+        },
+        {
+          "verse": 21,
+          "bym": "Je te fiancerai à moi pour toujours. Je te fiancerai à moi par la justice, la droiture, la bonté et la matrice,"
+        },
+        {
+          "verse": 22,
+          "bym": "et je te fiancerai par la fermeté, et tu connaîtras YHWH."
+        },
+        {
+          "verse": 23,
+          "bym": "Et il arrivera en ce jour-là, que je répondrai, - déclaration de YHWH -, je répondrai aux cieux, et les cieux répondront à la terre,"
+        },
+        {
+          "verse": 24,
+          "bym": "et la terre répondra au blé, au vin nouveau et à l'huile, et ils répondront à Yizre`e'l."
+        },
+        {
+          "verse": 25,
+          "bym": "Je la sèmerai pour moi sur la terre, et je ferai miséricorde à Lo-Rouhama. Je dirai à Lo-Ammi : Tu es mon peuple ! Et lui, il dira : Mon Elohîm !"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "YHWH me dit : Va encore aimer une femme aimée d'un ami et adultère, selon l'amour de YHWH envers les fils d'Israël, qui toutefois se tournent vers d'autres elohîm et aiment les gâteaux de raisins."
+        },
+        {
+          "verse": 2,
+          "bym": "Je l’achetai pour 15 pièces d'argent, un omer et demi d'orge."
+        },
+        {
+          "verse": 3,
+          "bym": "Je lui dis : Tu resteras avec moi pendant beaucoup de jours, tu ne t'abandonneras plus à la prostitution, tu ne seras à aucun homme, et je serai aussi fidèle envers toi."
+        },
+        {
+          "verse": 4,
+          "bym": "Car les fils d'Israël resteront beaucoup de jours sans roi, sans chef, sans sacrifice, sans monument, sans éphod et sans théraphim."
+        },
+        {
+          "verse": 5,
+          "bym": "Après cela, les fils d'Israël reviendront et chercheront YHWH, leur Elohîm, et David, leur roi. Ils trembleront devant YHWH et devant sa bonté, dans les derniers jours."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Écoutez la parole de YHWH, fils d'Israël ! Car YHWH a un procès avec les habitants de la terre, parce qu'il n'y a ni vérité, ni miséricorde, ni connaissance d'Elohîm sur la terre."
+        },
+        {
+          "verse": 2,
+          "bym": "Il n'y a que parjures et mensonges, meurtres, vols et adultères. On use de violence, et le sang se mêle au sang."
+        },
+        {
+          "verse": 3,
+          "bym": "C'est pourquoi la terre sera dans le deuil, et tous ceux qui l'habitent seront languissants, et avec eux toutes les bêtes des champs et toutes les créatures volantes des cieux ; même les poissons de la mer périront."
+        },
+        {
+          "verse": 4,
+          "bym": "Cependant, que nul homme ne conteste et que nul homme ne juge ! Car ton peuple est comme ceux qui contestent avec les prêtres."
+        },
+        {
+          "verse": 5,
+          "bym": "Tu tomberas en plein jour, et le prophète aussi tombera avec toi de nuit, et j'exterminerai ta mère."
+        },
+        {
+          "verse": 6,
+          "bym": "Mon peuple est détruit, faute de connaissance. Puisque tu as rejeté la connaissance, je te rejetterai afin que tu ne remplisses plus les fonctions de la prêtrise devant moi. De même que tu as oublié la torah de ton Elohîm, j'oublierai aussi tes fils."
+        },
+        {
+          "verse": 7,
+          "bym": "À mesure qu'ils se sont multipliés, ils ont péché contre moi : je changerai leur gloire en ignominie."
+        },
+        {
+          "verse": 8,
+          "bym": "Ils se nourrissent des péchés de mon peuple, leur âme soutient leur iniquité."
+        },
+        {
+          "verse": 9,
+          "bym": "Il en sera du peuple comme du prêtre. Je le châtierai selon ses voies, et je lui rendrai selon ses œuvres."
+        },
+        {
+          "verse": 10,
+          "bym": "Ils mangeront, mais ils ne seront pas rassasiés, ils se prostitueront et ne se multiplieront pas, parce qu'ils ont abandonné YHWH et ne lui ont prêté aucune attention."
+        },
+        {
+          "verse": 11,
+          "bym": "La prostitution, le vin et le vin nouveau prennent possession du cœur."
+        },
+        {
+          "verse": 12,
+          "bym": "Mon peuple consulte son bois, et c'est son bâton qui l'informe ! En effet, l'esprit de prostitution égare, ils commettent l'adultère loin de leur Elohîm."
+        },
+        {
+          "verse": 13,
+          "bym": "Ils sacrifient sur le sommet des montagnes, ils brûlent de l'encens sur les collines, sous les chênes, sous les peupliers, et les térébinthes, parce que leur ombrage est agréable. C'est pourquoi vos filles se prostituent, et vos belles-filles commettent l'adultère."
+        },
+        {
+          "verse": 14,
+          "bym": "Je ne punirai pas vos filles parce qu'elles se prostituent, ni vos belles-filles parce qu'elles commettent l'adultère, car eux-mêmes se retirent avec des prostituées, et sacrifient avec des femmes débauchées. Ainsi le peuple qui est sans intelligence sera jeté dehors."
+        },
+        {
+          "verse": 15,
+          "bym": "Si tu commets l'adultère, Israël, que Yéhouda ne se rende pas coupable ! N'entrez pas dans Guilgal, et ne montez pas à Beth-Aven, et ne jurez pas : YHWH est vivant !"
+        },
+        {
+          "verse": 16,
+          "bym": "Parce qu'Israël se révolte comme une génisse têtue, maintenant YHWH les fera paître comme des agneaux dans de vastes plaines."
+        },
+        {
+          "verse": 17,
+          "bym": "Éphraïm s'est associé aux idoles, abandonne-le !"
+        },
+        {
+          "verse": 18,
+          "bym": "Dès qu'ils se détournent de leur boisson, ils se prostituent, ils se prostituent. Leurs chefs aiment ce qui fait leur honte."
+        },
+        {
+          "verse": 19,
+          "bym": "Le vent l'a enfermé dans ses ailes, et ils auront honte de leurs sacrifices."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Écoutez ceci, prêtres ! Maison d'Israël, sois attentive ! Maison du roi, prêtez l'oreille ! Car c'est à vous que s'adresse le jugement, parce que vous étiez devenus un piège à Mitspah, et un filet tendu sur le Thabor."
+        },
+        {
+          "verse": 2,
+          "bym": "Ils tuent et se révoltent profondément, mais je serai pour eux tous un châtiment !"
+        },
+        {
+          "verse": 3,
+          "bym": "Je sais qui est Éphraïm, et Israël ne m'est pas caché. En effet, maintenant, Éphraïm, tu t'es prostitué et Israël s'est rendu impur."
+        },
+        {
+          "verse": 4,
+          "bym": "Leurs mauvaises habitudes ne leur permettront pas de revenir à leur Elohîm, parce que l'esprit de fornication est au milieu d'eux, et ils ne connaissent pas YHWH."
+        },
+        {
+          "verse": 5,
+          "bym": "L'orgueil d'Israël témoigne en face de lui : Israël et Éphraïm trébucheront dans leur iniquité ; Yéhouda aussi trébuchera avec eux."
+        },
+        {
+          "verse": 6,
+          "bym": "Ils iront avec leurs brebis et leurs bœufs chercher YHWH, mais ils ne le trouveront pas : il s'est retiré du milieu d'eux."
+        },
+        {
+          "verse": 7,
+          "bym": "Ils se sont montrés infidèles envers YHWH, car ils ont engendré des fils étrangers ; maintenant un mois suffira pour les dévorer avec leurs biens."
+        },
+        {
+          "verse": 8,
+          "bym": "Sonnez du shofar à Guibea. Sonnez de la trompette à Ramah ! Poussez des cris de guerre à Beth-Aven ! Derrière toi, Benyamin !"
+        },
+        {
+          "verse": 9,
+          "bym": "Éphraïm sera en désolation au jour de la correction. Aux tribus d'Israël, je le fais connaître avec fidélité."
+        },
+        {
+          "verse": 10,
+          "bym": "Les chefs de Yéhouda sont comme ceux qui déplacent les bornes ; je répandrai sur eux ma fureur comme un torrent."
+        },
+        {
+          "verse": 11,
+          "bym": "Éphraïm est opprimé, écrasé par le jugement, parce qu'il s’était résolu à marcher derrière les préceptes."
+        },
+        {
+          "verse": 12,
+          "bym": "Je serai comme une mite pour Éphraïm, comme de la pourriture pour la maison de Yéhouda."
+        },
+        {
+          "verse": 13,
+          "bym": "Éphraïm voit sa maladie, et Yéhouda ses plaies. Éphraïm s'en est allé vers le roi d'Assyrie, et s'est adressé au roi Yareb. Mais il ne pourra ni vous guérir, ni panser vos plaies."
+        },
+        {
+          "verse": 14,
+          "bym": "Car je serai comme un lion pour Éphraïm, comme un lionceau pour la maison de Yéhouda. C'est moi, c'est moi qui déchirerai, puis je m'en irai, j'emporterai, et il n’y aura personne qui délivre."
+        },
+        {
+          "verse": 15,
+          "bym": "Je m'en irai, je reviendrai en mon lieu, jusqu'à ce qu'ils se reconnaissent coupables, et qu'ils cherchent mes faces. Ils me chercheront de bonne heure dans leur détresse."
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Venez, nous retournerons vers YHWH ! Oui, il a déchiré, mais il nous guérira, il a frappé, mais il nous bandera."
+        },
+        {
+          "verse": 2,
+          "bym": "En deux jours, il nous fera vivre, et le troisième jour, il nous rétablira et nous vivrons en face de lui."
+        },
+        {
+          "verse": 3,
+          "bym": "Nous connaîtrons, et nous suivrons YHWH afin de le connaître ! Sa venue est certaine comme l'aurore. Il viendra pour nous comme la pluie, comme la pluie du printemps qui arrose la terre."
+        },
+        {
+          "verse": 4,
+          "bym": "Que te ferai-je, Éphraïm ? Que te ferai-je, Yéhouda ? Votre piété est comme la nuée du matin, comme la rosée qui se dissipe dès le matin."
+        },
+        {
+          "verse": 5,
+          "bym": "C'est pourquoi je les ai taillés en pièces par mes prophètes, je les ai tués par les paroles de ma bouche, et mon jugement sort comme la lumière."
+        },
+        {
+          "verse": 6,
+          "bym": "Car je prends plaisir à la miséricorde et non aux sacrifices, et à la connaissance d'Elohîm plus qu'aux holocaustes."
+        },
+        {
+          "verse": 7,
+          "bym": "Comme Adam, ils ont transgressé l'alliance. C'est là qu'ils ont agi en traître envers moi."
+        },
+        {
+          "verse": 8,
+          "bym": "Galaad est une ville d'ouvriers d'iniquité, couverte de traces de sang."
+        },
+        {
+          "verse": 9,
+          "bym": "Comme des bandes de maraudeurs qui guettent un homme, telle est la troupe des prêtres. Ils assassinent sur le chemin de Shekem, car ils exécutent leurs méchants desseins."
+        },
+        {
+          "verse": 10,
+          "bym": "J'ai vu des choses infâmes dans la maison d'Israël : Là Éphraïm se prostitue, Israël en est souillé."
+        },
+        {
+          "verse": 11,
+          "bym": "À toi aussi Yéhouda, une moisson est préparée, quand je ramènerai les captifs de mon peuple."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Comme je guérissais Israël, l'iniquité d'Éphraïm et la méchanceté de Samarie se sont révélées, car ils ont pratiqué la fausseté. Le voleur entre, tandis que la bande dépouille au-dehors."
+        },
+        {
+          "verse": 2,
+          "bym": "Et ils ne se disent pas dans leur cœur que je me souviens de toute leur méchanceté. Maintenant leurs œuvres les entourent, elles sont en face de moi."
+        },
+        {
+          "verse": 3,
+          "bym": "Ils réjouissent le roi par leur méchanceté, et les chefs par leurs mensonges."
+        },
+        {
+          "verse": 4,
+          "bym": "Eux tous commettent l'adultère, pareils à un four allumé par le boulanger, qui cesse d'éveiller depuis qu'il a pétri la pâte, jusqu'à ce qu'elle soit levée."
+        },
+        {
+          "verse": 5,
+          "bym": "Au jour de notre roi, les chefs l'ont rendu malade par la chaleur du vin, il a tendu la main aux moqueurs."
+        },
+        {
+          "verse": 6,
+          "bym": "Oui, dans leur embuscade, ils présentent leur cœur semblable à un four qui, même si le boulanger dort toute la nuit, est brûlant au matin comme un feu de flammes."
+        },
+        {
+          "verse": 7,
+          "bym": "Ils sont tous échauffés comme un four, ils dévorent leurs chefs et tous leurs rois tombent. Aucun d'eux ne fait appel à moi."
+        },
+        {
+          "verse": 8,
+          "bym": "Éphraïm même se mêle avec les peuples, Éphraïm est comme un gâteau qui n'a pas été retourné."
+        },
+        {
+          "verse": 9,
+          "bym": "Les étrangers ont dévoré sa force, et il ne le sait pas. Les cheveux gris sont aussi éparpillés sur lui, et il ne le sait pas."
+        },
+        {
+          "verse": 10,
+          "bym": "L'orgueil d'Israël témoigne contre sa face : ils ne reviennent pas à YHWH, leur Elohîm, et ils ne le cherchent pas, malgré tout cela."
+        },
+        {
+          "verse": 11,
+          "bym": "Éphraïm est devenu comme une colombe naïve, sans cœur : ils appellent l'Égypte, ils vont vers l'Assyrie."
+        },
+        {
+          "verse": 12,
+          "bym": "Quand ils s'en iront, j'étendrai mon filet sur eux, et je les abattrai comme les créatures volantes des cieux, je les châtierai comme ils l'ont entendu dans leur assemblée."
+        },
+        {
+          "verse": 13,
+          "bym": "Malheur à eux, parce qu'ils me fuient ! La destruction sera sur eux, parce qu'ils ont agi méchamment contre moi ! Moi, je les rachèterai, mais ils disent des mensonges contre moi."
+        },
+        {
+          "verse": 14,
+          "bym": "Ils ne crient pas vers moi dans leur cœur, quand ils gémissent sur leurs couches. Ils se liguent pour du blé et du vin nouveau, et ils se détournent de moi."
+        },
+        {
+          "verse": 15,
+          "bym": "Je les ai châtiés, et j'ai fortifié leurs bras, mais ils projettent le mal contre moi."
+        },
+        {
+          "verse": 16,
+          "bym": "Ce n'est pas au Très-Haut qu'ils retournent. Ils sont devenus comme un arc qui trompe : leurs chefs tomberont par l'épée, à cause de la colère de leur langue. Voilà leur moquerie en terre d'Égypte !"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Mets le shofar à ta bouche ! Il vient comme un aigle contre la maison de YHWH, parce qu'ils ont transgressé mon alliance, et qu'ils ont agi méchamment contre ma torah."
+        },
+        {
+          "verse": 2,
+          "bym": "Ils crieront à moi : Mon Elohîm, nous te connaissons, nous, Israël !"
+        },
+        {
+          "verse": 3,
+          "bym": "Israël a rejeté ce qui est bon : l'ennemi le poursuivra."
+        },
+        {
+          "verse": 4,
+          "bym": "Ils ont fait des rois, mais non de ma part, ils ont établi des princes que je ne connaissais pas. Ils se sont fait des idoles avec leur argent et leur or. C'est pourquoi ils seront retranchés."
+        },
+        {
+          "verse": 5,
+          "bym": "Samarie, ton veau t'a rejetée ! Ma colère s'est embrasée contre eux. Jusqu'à quand seront-ils incapables d'innocence ?"
+        },
+        {
+          "verse": 6,
+          "bym": "Car il vient d'Israël, c'est un artisan qui l'a fait, et il n'est pas Elohîm ! C'est pourquoi le veau de Samarie sera mis en pièces."
+        },
+        {
+          "verse": 7,
+          "bym": "Parce qu'ils sèment du vent, ils moissonneront le vent d'orage. Ils n'auront pas un épi de blé. Le grain qui poussera ne donnera pas de farine, et s'il en faisait, les étrangers la dévoreraient."
+        },
+        {
+          "verse": 8,
+          "bym": "Israël est dévoré ! Il est maintenant parmi les nations comme un vase dont on ne se soucie pas."
+        },
+        {
+          "verse": 9,
+          "bym": "Oui, ils sont montés vers l'Assyrie, un âne sauvage qui s’isole. Éphraïm a donné des faveurs amoureuses à ses amours."
+        },
+        {
+          "verse": 10,
+          "bym": "Mais parce qu'ils ont donné des faveurs amoureuses aux nations, je les rassemblerai maintenant, et ils commenceront à être amoindris à cause du fardeau du roi des princes."
+        },
+        {
+          "verse": 11,
+          "bym": "Parce qu'Éphraïm a multiplié les autels afin de pécher, ils auront des autels pour pécher."
+        },
+        {
+          "verse": 12,
+          "bym": "J’écrirai pour lui des myriades de ma torah, elles seront considérées comme étrangères."
+        },
+        {
+          "verse": 13,
+          "bym": "Quant aux sacrifices de mes offrandes, ils sacrifient de la chair et la mangent : YHWH ne les accepte pas. Maintenant il se souviendra de leur iniquité, et punira leurs péchés : ils retourneront en Égypte."
+        },
+        {
+          "verse": 14,
+          "bym": "Israël a oublié celui qui l'a fait, et il a bâti des palais, et Yéhouda a multiplié les villes fortifiées. C'est pourquoi j'enverrai le feu dans ses villes et il dévorera leurs palais."
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Israël, ne te réjouis pas, ne sois pas dans l'allégresse, comme les autres peuples, car tu t'es prostitué loin de ton Elohîm, tu as aimé le salaire de prostituée dans toutes les aires à blé !"
+        },
+        {
+          "verse": 2,
+          "bym": "L'aire et la cuve ne les nourriront pas, et le vin nouveau les trompera."
+        },
+        {
+          "verse": 3,
+          "bym": "Ils ne resteront pas sur la terre de YHWH : Éphraïm retournera en Égypte, et ils mangeront en Assyrie ce qui est impur."
+        },
+        {
+          "verse": 4,
+          "bym": "Ils ne feront pas d'aspersions de vin à YHWH : elles ne lui seraient pas agréables. Leurs sacrifices seront pour eux comme le pain de deuil. Tous ceux qui en mangeront se rendront impurs, car leur pain ne sera que pour leur âme, il n'entrera pas dans la maison de YHWH."
+        },
+        {
+          "verse": 5,
+          "bym": "Que ferez-vous aux jours des fêtes solennelles, aux jours des fêtes de YHWH ?"
+        },
+        {
+          "verse": 6,
+          "bym": "Car voici, ils partent à cause de la dévastation. L'Égypte les recueillera, Moph les enterrera. Les ronces prendront possession de leur argent précieux, et les épines seront dans leurs tentes."
+        },
+        {
+          "verse": 7,
+          "bym": "Les jours du châtiment sont venus, les jours de la rétribution sont venus, et Israël le saura ! Le prophète est fou, l'homme de l'esprit est insensé, à cause de la grandeur de ton iniquité, et de la grande animosité."
+        },
+        {
+          "verse": 8,
+          "bym": "La sentinelle d'Éphraïm est avec mon Elohîm, le prophète est un filet d'oiseleur sur toutes ses voies, en animosité contre la maison de son Elohîm."
+        },
+        {
+          "verse": 9,
+          "bym": "Ils se sont profondément corrompus, comme aux jours de Guibea. YHWH se souviendra de leur iniquité, il punira leurs péchés."
+        },
+        {
+          "verse": 10,
+          "bym": "J'ai trouvé Israël comme des raisins dans le désert, j'ai vu vos pères comme les premiers fruits d'un figuier, mais ils sont allés vers Baal-Peor, ils se sont consacrés à l'infâme idole, et ils sont devenus abominables comme ce qu'ils ont aimé."
+        },
+        {
+          "verse": 11,
+          "bym": "La gloire d'Éphraïm s'envolera aussi vite qu'une créature volante : plus de naissance, plus de grossesse, plus de conception."
+        },
+        {
+          "verse": 12,
+          "bym": "Oui, s’ils font grandir leurs fils, je les priverai d’humains. Oui, malheur aussi à eux quand je me détournerai d'eux !"
+        },
+        {
+          "verse": 13,
+          "bym": "Éphraïm, quand je l’ai vu, était comme Tyr, plantée dans un pâturage. Éphraïm fera sortir ses fils vers celui qui les tuera."
+        },
+        {
+          "verse": 14,
+          "bym": "YHWH, donne-leur ! Que leur donnerais-tu ? Donne-leur un sein qui avorte et des mamelles desséchées."
+        },
+        {
+          "verse": 15,
+          "bym": "Toute leur méchanceté s'est manifestée à Guilgal, c'est là que je les ai haïs. Je les chasserai de ma maison à cause de la méchanceté de leurs actions. Je ne les aimerai plus, tous leurs chefs sont des rebelles."
+        },
+        {
+          "verse": 16,
+          "bym": "Éphraïm est frappé, sa racine est devenue sèche. Ils ne porteront plus de fruit et, s'ils enfantent, je tuerai les délices de leur ventre."
+        },
+        {
+          "verse": 17,
+          "bym": "Mon Elohîm les rejettera, parce qu'ils ne l'ont pas écouté, et ils deviendront errants parmi les nations."
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Israël est une vigne dévastée, il ne fait de fruit que pour lui-même. Plus ses fruits étaient abondants, plus il a multiplié les autels. Plus sa terre était prospère, plus il a embelli ses monuments."
+        },
+        {
+          "verse": 2,
+          "bym": "Leur cœur est partagé : ils vont être déclarés coupables. Il renversera leurs autels, il détruira leurs monuments."
+        },
+        {
+          "verse": 3,
+          "bym": "Oui, maintenant ils diront : Nous n'avons pas de roi car nous n'avons pas craint YHWH, et le roi, que pourrait-il faire pour nous ?"
+        },
+        {
+          "verse": 4,
+          "bym": "Ils prononcent des paroles, en jurant faussement quand ils traitent alliance. Aussi, le jugement germera comme une plante vénéneuse dans les sillons des champs."
+        },
+        {
+          "verse": 5,
+          "bym": "À cause des génisses de Beth-Aven, les habitants de Samarie auront peur. Oui, le peuple mènera deuil sur elle, ses prêtres idolâtres exulteront à cause d’elle, à cause de sa gloire. Oui, elle s'en va en exil, loin d'eux."
+        },
+        {
+          "verse": 6,
+          "bym": "Même elle sera transportée en Assyrie, pour en faire un présent au roi Yareb. Éphraïm sera dans la confusion, et Israël aura honte de ses desseins."
+        },
+        {
+          "verse": 7,
+          "bym": "Samarie est ravagée, son roi est comme l'écume sur les faces des eaux."
+        },
+        {
+          "verse": 8,
+          "bym": "Les hauts lieux de Beth-Aven, le péché d'Israël, seront détruits, les épines et les chardons monteront sur leurs autels. Ils diront aux montagnes : Couvrez-nous ! Et aux collines : Tombez sur nous !"
+        },
+        {
+          "verse": 9,
+          "bym": "Israël, tu as péché dès les jours de Guibea ! Là ils restèrent debout, la guerre contre les fils de l'iniquité ne les atteignit pas à Guibea."
+        },
+        {
+          "verse": 10,
+          "bym": "Je désire les châtier ! Des peuples se rassembleront contre eux et lieront à leurs deux sources."
+        },
+        {
+          "verse": 11,
+          "bym": "Éphraïm est une génisse exercée, qui aime à fouler le blé, mais je m'approcherai de son superbe cou. J'attellerai Éphraïm, Yéhouda labourera, Yaacov brisera ses mottes."
+        },
+        {
+          "verse": 12,
+          "bym": "Semez pour vous selon la justice, moissonnez à la bouche de la miséricorde, labourez pour vous un sol labourable ! Il est temps de chercher YHWH, jusqu'à ce qu'il vienne, et répande sur vous sa justice."
+        },
+        {
+          "verse": 13,
+          "bym": "Vous avez cultivé la méchanceté, et vous avez moissonné l'injustice, vous avez mangé le fruit du mensonge. En effet, vous avez eu confiance dans vos voies, dans la multitude de vos vaillants hommes."
+        },
+        {
+          "verse": 14,
+          "bym": "Un vacarme s'élèvera parmi ton peuple et on détruira toutes tes forteresses, comme la destruction par Shalman de Beth-Arbel, au jour de la bataille, où la mère fut écrasée sur les fils."
+        },
+        {
+          "verse": 15,
+          "bym": "Voilà ce que vous fera Béth-El, face à la méchanceté de vos méchancetés. Le roi d'Israël sera détruit, il sera détruit dès l'aurore."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Quand Israël était jeune enfant, je l'ai aimé, et j'ai appelé mon fils hors d'Égypte."
+        },
+        {
+          "verse": 2,
+          "bym": "Ils les ont appelés, alors ils s’en sont allés de devant eux. Ils ont sacrifié aux Baalim, et offert de l'encens aux images gravées."
+        },
+        {
+          "verse": 3,
+          "bym": "Et j'ai appris à Éphraïm à marcher en le prenant par les bras et ils n'ont pas vu que je les guérissais."
+        },
+        {
+          "verse": 4,
+          "bym": "Je les ai tirés avec des cordes humaines, avec des chaînes d'amour. J'étais devenu pour eux comme celui qui soulève le joug de dessus leur mâchoire, je me suis incliné vers eux pour les nourrir."
+        },
+        {
+          "verse": 5,
+          "bym": "Ils ne reviendront pas en terre d'Égypte, mais le roi d'Assyrie sera leur roi, parce qu'ils n'ont pas voulu revenir."
+        },
+        {
+          "verse": 6,
+          "bym": "L'épée fondra sur leurs villes, les réduira à néant, consumera leurs forces, et les dévorera, à cause de leurs desseins."
+        },
+        {
+          "verse": 7,
+          "bym": "Et mon peuple s'est accroché à son apostasie. On les appelle vers le Très-Haut, mais aucun d'eux ne l'exalte."
+        },
+        {
+          "verse": 8,
+          "bym": "Comment te donnerais-je, Éphraïm ? Te livrerai-je, Israël ? Comment te donnerais-je en Admah ? Te placerai-je comme Tseboïm ? Mon cœur s'agite au-dedans de moi, mes compassions sont brûlantes."
+        },
+        {
+          "verse": 9,
+          "bym": "Je n'agirai pas selon la chaleur de mes narines, je ne reviendrai pas détruire Éphraïm, car je suis El et non pas un homme, le Saint au milieu de toi, je n'entrerai pas dans la ville."
+        },
+        {
+          "verse": 10,
+          "bym": "Ils marcheront après YHWH, qui rugira comme un lion. Quand il rugira, lui, ses fils accourront tremblants, de la mer."
+        },
+        {
+          "verse": 11,
+          "bym": "Ils trembleront comme un oiseau depuis l'Égypte, - et comme une colombe, depuis la terre d'Assyrie. Je les ferai habiter dans leurs maisons, - déclaration de YHWH."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Éphraïm m'entoure de mensonges, et la maison d'Israël de tromperies. Mais Yéhouda va encore çà et là avec El, avec le Saint, le Fidèle."
+        },
+        {
+          "verse": 2,
+          "bym": "Éphraïm se nourrit de vent et court après le vent d'orient. Il multiplie tout le jour le mensonge et la violence. Il traite alliance avec l'Assyrie et l'on porte des huiles de senteur en Égypte."
+        },
+        {
+          "verse": 3,
+          "bym": "YHWH a un procès avec Yéhouda, et il punira Yaacov pour sa conduite, il lui rendra selon ses œuvres."
+        },
+        {
+          "verse": 4,
+          "bym": "Dans le ventre, il a supplanté son frère et, par sa force, il a lutté avec Elohîm."
+        },
+        {
+          "verse": 5,
+          "bym": "Il a lutté avec l'ange et il a vaincu, il a pleuré et lui a demandé grâce. Il l'a trouvé à Béth-El, et c'est là qu'il nous a parlé."
+        },
+        {
+          "verse": 6,
+          "bym": "Et YHWH, l'Elohîm Tsevaot, YHWH, son souvenir."
+        },
+        {
+          "verse": 7,
+          "bym": "Et toi, reviens à ton Elohîm, garde la miséricorde et la justice, et aie continuellement espérance en ton Elohîm."
+        },
+        {
+          "verse": 8,
+          "bym": "Kena'ân a dans sa main des balances trompeuses, il aime frauder."
+        },
+        {
+          "verse": 9,
+          "bym": "Éphraïm dit : En effet, je suis devenu riche, je me suis acquis des richesses, mais c'est entièrement le produit de mon travail. On ne trouvera en moi aucune iniquité, rien qui soit un péché."
+        },
+        {
+          "verse": 10,
+          "bym": "Et moi, je suis YHWH, ton Elohîm, dès la terre d'Égypte, je te ferai encore habiter dans des tentes, comme aux jours des temps fixés."
+        },
+        {
+          "verse": 11,
+          "bym": "Je parlerai par les prophètes, et je multiplierai les visions, et par la main des prophètes je proposerai des comparaisons."
+        },
+        {
+          "verse": 12,
+          "bym": "Si Galaad n’est qu’iniquité, certainement ils ne seront que vanité. Ils sacrifient des bœufs à Guilgal ! Même leurs autels seront comme des monceaux de pierres sur les sillons des champs."
+        },
+        {
+          "verse": 13,
+          "bym": "Yaacov s'enfuit en terre de Syrie, Israël servit pour une femme, et pour une femme il fut gardien."
+        },
+        {
+          "verse": 14,
+          "bym": "YHWH fit monter Israël hors d'Égypte par un prophète, et par un prophète, Israël fut gardé."
+        },
+        {
+          "verse": 15,
+          "bym": "Éphraïm l'a provoqué amèrement à la colère, c'est pourquoi son Adonaï rejettera sur lui le sang qu'il a répandu, et lui rendra ses insultes."
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Dès qu'Éphraïm parlait, c'était un tremblement : il s’était élevé en Israël ; mais il s'est rendu coupable par Baal, et il est mort."
+        },
+        {
+          "verse": 2,
+          "bym": "Et maintenant ils continuent de pécher : ils se sont fait avec leur argent des images en métal fondu, des idoles selon leur intelligence ; toutes sont l'œuvre d'artisans. Ils disent à leur sujet : Ceux qui sacrifient des êtres humains et qui embrassent les veaux."
+        },
+        {
+          "verse": 3,
+          "bym": "C'est pourquoi ils deviendront comme la nuée du matin, comme la rosée qui s’en va de bonne heure, comme la balle chassée par la tempête hors de l’aire, comme la fumée sortant de la cheminée."
+        },
+        {
+          "verse": 4,
+          "bym": "Moi, je suis YHWH, ton Elohîm, depuis la terre d'Égypte, d'Elohîm, excepté moi, tu n’en connais pas, et de sauveur, il n’en est pas en dehors de moi."
+        },
+        {
+          "verse": 5,
+          "bym": "Moi, je t'ai connu dans le désert, dans une terre de la sécheresse."
+        },
+        {
+          "verse": 6,
+          "bym": "Dans leurs pâturages, ils se rassasieront, ils se sont rassasiés, et leur cœur s’est élevé : c'est pour cela qu'ils m'ont oublié."
+        },
+        {
+          "verse": 7,
+          "bym": "Je deviendrai pour eux comme un lion : je les épierai sur la route comme un léopard."
+        },
+        {
+          "verse": 8,
+          "bym": "Je les rencontrerai comme une ourse à qui on a enlevé ses petits et je déchirerai l'enveloppe de leur cœur. Là, je les dévorerai comme une lionne, les bêtes des champs les mettront en pièces."
+        },
+        {
+          "verse": 9,
+          "bym": "Tu t'es détruit toi-même, Israël ! Mais en moi est ton secours."
+        },
+        {
+          "verse": 10,
+          "bym": "Où est maintenant ton roi ? Qu'il te sauve dans toutes tes villes ! Où sont tes juges, au sujet desquels tu as dit : Donne-moi un roi et des princes ?"
+        },
+        {
+          "verse": 11,
+          "bym": "Je t'ai donné un roi dans ma colère, et je te le prendrai dans ma fureur."
+        },
+        {
+          "verse": 12,
+          "bym": "L'iniquité d'Éphraïm est mise à l'étroit, son péché est caché."
+        },
+        {
+          "verse": 13,
+          "bym": "Les douleurs de l'enfantrice viendront sur lui, lui, le fils non sage, car il ne se tient pas à temps à la brèche des fils."
+        },
+        {
+          "verse": 14,
+          "bym": "Je les rachèterai de la main du shéol, je les délivrerai de la mort. Mort, où est ta peste ? Shéol, où est ta destruction ? La repentance se cache à mes yeux !"
+        },
+        {
+          "verse": 15,
+          "bym": "S'il fructifie entre ses frères, le vent d’orient viendra, le vent de YHWH qui monte du désert. Il desséchera sa source et tarira sa fontaine. C'est lui qui pillera le trésor, tous les objets précieux."
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Samarie sera châtiée, car elle s'est rebellée contre son Elohîm. Ils tomberont par l'épée, leurs petits enfants seront écrasés et l'on fendra le ventre de leurs femmes enceintes."
+        },
+        {
+          "verse": 2,
+          "bym": "Israël, reviens à YHWH ton Elohîm ! Car tu es tombé par ton iniquité."
+        },
+        {
+          "verse": 3,
+          "bym": "Prenez avec vous des paroles et revenez à YHWH ! Dites-lui : Pardonne toute iniquité et prends ce qui est bon ! Nous t'offrirons pour sacrifices la louange de nos lèvres."
+        },
+        {
+          "verse": 4,
+          "bym": "L'Assyrie ne nous sauvera pas. Nous ne monterons plus sur des chevaux et nous ne dirons plus à l'ouvrage de nos mains : Notre elohîm ! Car c'est auprès de toi que l'orphelin trouve de la compassion."
+        },
+        {
+          "verse": 5,
+          "bym": "Je guérirai leur apostasie, je les aimerai de bon cœur, parce que ma colère s'est détournée d'eux."
+        },
+        {
+          "verse": 6,
+          "bym": "Je deviendrai comme la rosée pour Israël, il fleurira comme le lis, et il poussera ses racines comme le Liban."
+        },
+        {
+          "verse": 7,
+          "bym": "Ses branches s'étendront, et sa majesté deviendra comme celle de l'olivier, avec un parfum comme celui du Liban."
+        },
+        {
+          "verse": 8,
+          "bym": "Ils reviendront s'asseoir sous son ombre. Ils feront revivre le blé, ils feront fleurir la vigne. Son souvenir sera comme le vin du Liban."
+        },
+        {
+          "verse": 9,
+          "bym": "Éphraïm, qu'ai-je à faire encore avec les idoles ? Moi, je lui répondrai et je le regarderai. Moi, je serai pour lui comme un cyprès verdoyant. De moi provient le fruit qui se trouve en toi."
+        },
+        {
+          "verse": 10,
+          "bym": "Qui est sage pour comprendre ces choses, intelligent pour les connaître ? Car les voies de YHWH sont droites, et les justes y marcheront, mais les rebelles y tomberont."
+        }
+      ]
+    }
+  ]
+}

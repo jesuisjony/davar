@@ -1,12 +1,12 @@
 const EMPTY_VERSES: never[] = [];
 
 export function hebrewReadingLanguage(
-	language: "en" | "es" | "he",
+	language: "en" | "es" | "he" | "fr",
 	translationOnly: boolean,
 ): "en" | "es" | undefined {
 	if (translationOnly) return language === "es" ? "es" : "en";
 	if (language === "he") return undefined;
-	return language;
+	return language === "fr" ? "en" : language;
 }
 
 export function readerSourceMode({
