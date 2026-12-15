@@ -292,7 +292,6 @@ export default function CalendarScreen() {
                   flex: 1,
                   fontFamily: "Manrope_400Regular",
                   fontSize: 38,
-                  lineHeight: 43,
                   color: colors.textPrimary,
                   textAlign: rtl ? "right" : "left",
                   writingDirection: rtl ? "rtl" : "ltr",
@@ -374,7 +373,6 @@ export default function CalendarScreen() {
               <Caption>{t("calendar.searchUnavailable")}</Caption>
             ) : null}
           </View>
-          <Caption>{t("calendar.cityHint")}</Caption>
         </View>
       </Page>
     );
