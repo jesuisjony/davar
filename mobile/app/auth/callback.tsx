@@ -11,6 +11,10 @@ export default function AuthCallback() {
     code?: string;
     error?: string;
   }>();
+  return <SignInResult key={code} code={code} error={error} />;
+}
+
+function SignInResult({ code, error }: { code?: string; error?: string }) {
   const { t } = useTranslation();
   const account = useSession((state) => state.account);
   const [failure, setFailure] = useState<string>();
@@ -18,7 +22,6 @@ export default function AuthCallback() {
   useEffect(() => {
     if (!code) return;
     let active = true;
-    setFailure(undefined);
     void completeSignIn(code).then(
       () => {
         if (active) router.replace("/assemblies" as never);
