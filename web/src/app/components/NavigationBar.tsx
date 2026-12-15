@@ -1,5 +1,4 @@
-import { BymReader } from "./BymReader";
-import { bymCredit, bymUrl } from "@davar/shared/bym";
+import { BymAttribution } from "./BymReader";
 import { frenchTitle } from "@davar/shared/frenchReader";
 import { APP_VERSION } from "@davar/shared/appVersion";
 import {
@@ -600,26 +599,13 @@ export function NavigationBar({
 						/>
 					</div>
 				</div>
-				{language === "fr" && (
-					<a
-						href={bymUrl}
-						target="_blank"
-						rel="noreferrer"
-						className="px-2 py-1 text-xs text-[var(--text-secondary)]"
-					>
-						{bymCredit}
-					</a>
-				)}
+				{language === "fr" && <BymAttribution />}
 				<div
 					ref={bookListRef}
 					className="min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-xl bg-[var(--navigation-bg)] p-1"
 				>
 					<div className="flex flex-col gap-0.5">
-                        {language === "fr" && <details className="px-2 py-1 text-sm">
-                          <summary className="cursor-pointer">Lire l’édition BYM complète</summary>
-                          <BymReader />
-                        </details>}
-                        {filteredBooks.map((item) => {
+						{filteredBooks.map((item) => {
 							const isCurrentBook = item.name === book;
 							return (
 								<button

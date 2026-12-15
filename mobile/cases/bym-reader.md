@@ -2,8 +2,8 @@
 id: bym-reader
 title: Open the French BYM reader
 description: >
-  Choosing French keeps Settings open. The full BYM catalog opens from the French book picker and can be dismissed.
-ticket: "549"
+  Choosing French keeps Settings open. The standard picker shows localized books and BYM attribution and closes back to the same verse.
+ticket: "585"
 ---
 steps:
   - app.deeplink: "davar://verse"
@@ -17,9 +17,11 @@ steps:
   - app.wait: "route:verse-detail"
   - app.see: { testId: reading-location-chip, text: "Genèse · ⁦2⁩" }
   - app.press: "#reading-location-chip"
-  - app.press: "Lire l’édition BYM complète"
-  - app.see: { text: "Choisir un livre" }
-  - app.press: "Fermer"
+  - app.see: { testId: navigation-bcv-picker }
+  - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production" }
+  - app.see: { text: "Exode" }
+  - app.press: "#navigation-close-button"
+  - app.see: { testId: reading-location-chip, text: "Genèse · ⁦2⁩" }
 
 expected: |
-  Choosing French keeps Settings open. The full BYM catalog opens from the French book picker and can be dismissed.
+  Choosing French keeps Settings open. The standard picker shows localized books and BYM attribution and closes back to the same verse.
