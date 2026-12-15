@@ -67,6 +67,17 @@ async function identifiedUser(
 }
 
 describe("account", () => {
+	test("name feedback excludes self, normalizes spelling and returns no profile", async () => {
+		const owner = await identifiedUser();
+		const other = await identifiedUser();
+		const path = "/account/name-availability";
+		const query = { display_name: " @Sample Reader " };
+		expect((await send(owner, "/account", "PATCH", { display_name: "sample reader" })).status).toBe(200);
+		expect((await send(owner, path, "POST", query)).body).toEqual({ available: true });
+		expect((await send(other, path, "POST", query)).body).toEqual({ available: false });
+		expect((await send(await identifiedUser({}, false), path, "POST", query)).status).toBe(403);
+	});
+
 	test("shows the account shape and never caches", async () => {
 		const { app } = makeTestContext();
 		const userId = await identifiedUser();

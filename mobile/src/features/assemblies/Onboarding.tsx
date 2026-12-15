@@ -6,6 +6,8 @@ import {
 	qahalQuestionIds,
 	qahalQuestionKey,
 } from "@davar/shared/qahalQuestions";
+import { checkAssemblyName } from "@davar/shared/assemblyName";
+import { useEffect as useNameEffect } from "react";
 import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { productApi, useSession } from "../account/session";
@@ -45,7 +47,7 @@ export function Onboarding() {
 	const account = useSession((s) => s.account)!;
 	const refresh = useSession((s) => s.refresh);
 	const { colors, rtl } = useProductStyle();
-	const { t } = useTranslation();
+	const { t, language } = useTranslation();
 	const [name, setName] = useState(
 		account.display_name === "Reader" ? "" : account.display_name,
 	);
@@ -54,6 +56,11 @@ export function Onboarding() {
 	const profile = account.profile;
 	const questions = qahalQuestionIds(profile.experience);
 	const next = questions.find((key) => profile.answers?.[key] === undefined);
+	const [hint, setHint] = useState("");
+	const checkingName = !!profile.experience && !next && !profile.gender;
+	useNameEffect(() => {
+		if (checkingName) return checkAssemblyName(productApi, name, language, setHint);
+	}, [checkingName, name, language]);
 
 	const [choice, setChoice] = useState("");
 	async function save(body: unknown, selected = "") {
@@ -177,6 +184,7 @@ export function Onboarding() {
 						onChange={setName}
 						leading={<UserRound size={16} color={colors.textSecondary} />}
 					/>
+					<View accessibilityLiveRegion="polite" style={{ minHeight: 20 }}><Copy>{hint}</Copy></View>
 					<StepCaption compact>{t("assemblies.onboarding.genderNote")}</StepCaption>
 					<View>
 						<OptionRow

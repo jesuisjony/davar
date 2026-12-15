@@ -1,5 +1,5 @@
 import { Hono } from "hono";
-import { and, desc, eq } from "drizzle-orm";
+import { and, desc, eq, gt, isNotNull, ne } from "drizzle-orm";
 import { z } from "zod";
 import { identities, memberships, notifications, users } from "../../db/schema.js";
 import { DomainError } from "../../lib/errors.js";
@@ -212,6 +212,35 @@ accountRoutes.get("/account/notifications", async (c) => {
 			created_at: row.createdAt.toISOString(),
 		})),
 	});
+});
+
+function normalizeName(name: string) {
+	return name.trim().replace(/^@+/, "").trim().toLowerCase();
+}
+
+accountRoutes.post("/account/name-availability", async (c) => {
+	const { db, config, env, flags } = c.get("deps");
+	const user = await requireAssemblyAccess(db, config, c, env, flags);
+	await checkRateLimit(db, `name-availability/${user.id}`, 30);
+	const input = parseBody(z.object({ display_name: z.string().trim().min(1).max(100) }), await c.req.json().catch(() => ({})));
+	const name = normalizeName(input.display_name);
+	if (!name) throw new DomainError("validation_failed");
+	const keys = decryptionKeys(config);
+	let cursor: string | undefined;
+	for (;;) {
+		const page = await db.select({ id: users.id, displayName: users.displayName })
+			.from(users)
+			.where(and(ne(users.id, user.id), isNotNull(users.displayName), cursor ? gt(users.id, cursor) : undefined))
+			.orderBy(users.id).limit(100);
+		for (const row of page) {
+			if (normalizeName((await dec(row.displayName, keys)) ?? "") === name) {
+				return c.json({ available: false });
+			}
+		}
+		const last = page.at(-1);
+		if (!last || page.length < 100) return c.json({ available: true });
+		cursor = last.id;
+	}
 });
 
 accountRoutes.get("/cities", async (c) => {

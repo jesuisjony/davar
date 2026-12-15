@@ -7,6 +7,9 @@ import {
 	type qahalOnboardingStep,
 } from "@davar/shared/qahalQuestions";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
+import { productApi } from "../../services/productApi";
+import { checkAssemblyName } from "@davar/shared/assemblyName";
+import { useEffect as useNameEffect } from "react";
 import { NearbyVisibility } from "./NearbyVisibility";
 import type { AssemblyButton } from "./types";
 
@@ -35,6 +38,11 @@ export function AssemblyOnboarding({
 	);
 	const keys = qahalQuestionIds(profile.experience);
 	const next = keys.find((key) => profile.answers?.[key] === undefined);
+	const [hint, setHint] = useState("");
+	const checkingName = step === "name";
+	useNameEffect(() => {
+		if (checkingName) return checkAssemblyName(productApi, name, language, setHint);
+	}, [checkingName, name, language]);
 
 	const [choice, setChoice] = useState<string>();
 	const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -178,6 +186,7 @@ export function AssemblyOnboarding({
 						/>
 					</span>
 				</label>
+				<p role="status" className="min-h-5 text-sm text-[var(--text-secondary)]">{hint}</p>
 				<p className="text-[13px] text-[var(--text-secondary)]">
 					{t("assemblies.onboarding.genderNote")}
 				</p>
