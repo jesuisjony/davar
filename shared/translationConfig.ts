@@ -10,7 +10,7 @@ export { TTH_BOOK_MAPPING };
 
 export type AppLanguage = "en" | "es" | "he" | "fr";
 export type BesorahTextVersion = "delitzsch" | "hutter";
-export type TranslationKey = "ts2009" | "tth" | "delitzsch";
+export type TranslationKey = "bym" | "ts2009" | "tth" | "delitzsch";
 export type TranslationSource = "ts2009" | "tth" | "bes";
 
 export type TranslationTarget = {
@@ -37,6 +37,8 @@ type DssCommentaryInput = {
 
 export const getTranslationKey = (language: AppLanguage): TranslationKey => {
   switch (language) {
+    case "fr":
+      return "bym";
     case "en":
       return "ts2009";
     case "es":

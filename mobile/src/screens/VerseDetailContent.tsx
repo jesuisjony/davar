@@ -1,3 +1,5 @@
+import { type FrenchEdition, requestFrenchBook, frenchVerses, frenchTitle } from "@davar/shared/frenchReader";
+import { staticDataRequest } from "@/src/services/api";
 import { FullChapterView } from "@/src/components/FullChapterView";
 import {
   useCallback,
@@ -177,9 +179,9 @@ export const VerseDetailContent = () => {
 
   const chapterScrollOffsets = useRef(new Map<string, number>());
   const chapterMeasurements = useRef(new Map<string, Map<number, number>>());
-  const [chapterVerses, setChapterVerses] = useState<DisplayVerse[]>([]);
+  const [sourceRows, setChapterVerses] = useState<DisplayVerse[]>([]);
   const [isLoading, setIsLoading] = useState(false);
-  const [translationPending, setTranslationPending] = useState(false);
+  const [sourcePending, setTranslationPending] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [booksMeta, setBooksMeta] = useState<BookResponse[]>([]);
   const [activeFlowFootnote, setActiveFlowFootnote] =
@@ -195,6 +197,12 @@ export const VerseDetailContent = () => {
   };
 
   const { bookId, chapter, verse: verseNumber } = parseVerseId(verseId);
+  const frenchId = language === "fr" ? bookId.trim().toLowerCase() : "";
+  const [edition, setEdition] = useState<FrenchEdition | null>(null);
+  useEffect(() => requestFrenchBook(frenchId, path => staticDataRequest(path), setEdition), [frenchId]);
+  const chapterVerses = useMemo(() => frenchVerses(sourceRows, frenchId, chapter, edition),
+    [sourceRows, frenchId, chapter, edition]);
+  const translationPending = frenchId ? edition?.id !== frenchId : sourcePending;
   const verse =
     chapterVerses.find((item) => item.verse === verseNumber) ??
     chapterVerses[0];
@@ -558,7 +566,7 @@ export const VerseDetailContent = () => {
       : formatBookDisplayName(
           language === "es"
             ? (bookMeta?.spanish_name ?? t("common.loading"))
-            : (bookMeta?.name ?? t("common.loading")),
+            : language === "fr" ? frenchTitle(bookId) : (bookMeta?.name ?? t("common.loading")),
         );
 
   const renderVersePage = useCallback(

@@ -45,3 +45,58 @@ test("an earlier book cannot leak into a later selection", () => {
 		bymChapter(load("revelation"), "revelation", 22)?.verses.at(-1)?.verse,
 	).toBe(21);
 });
+
+import {
+	frenchTitle,
+	frenchVerses,
+	requestFrenchBook,
+} from "@davar/shared/frenchReader";
+import { displayBookName } from "../utils/bookLabels";
+
+test("localized titles cover every book and keep readable English names", () => {
+	for (const { book_id } of bymBooks)
+		expect(frenchTitle(book_id)).not.toBe(book_id);
+	expect(displayBookName("SongOfSolomon", [], "en")).toBe("Song of Solomon");
+	expect(displayBookName("SongOfSolomon", [], "fr")).toBe(
+		"Cantique des cantiques",
+	);
+	expect(frenchTitle("John1")).toBe("1 Jean");
+	expect(frenchTitle("Genesis")).toBe("Genèse");
+});
+
+test("French replaces English text and notes without mutating cached source rows", () => {
+	const rows = [
+		{
+			chapter: 1,
+			verse: 1,
+			translation: "English",
+			translation_footnotes: ["note"],
+		},
+	];
+	const edition = { id: "genesis", book: load("genesis") };
+	expect(frenchVerses(rows, "genesis", 1, edition)[0]).toMatchObject({
+		translation: edition.book.chapters[0].verses[0].bym,
+		translation_language: "fr",
+		translation_footnotes: undefined,
+	});
+	expect(frenchVerses(rows, "john", 1, edition)[0].translation).toBe("");
+	expect(
+		frenchVerses(rows, "genesis", 1, { ...edition, book: null })[0].translation,
+	).toContain("indisponible");
+	expect(frenchVerses(rows, "", 1, edition)).toBe(rows);
+	expect(rows[0].translation).toBe("English");
+});
+
+test("a cancelled French request cannot overwrite a newer selection", async () => {
+	let updated = false;
+	const cancel = requestFrenchBook(
+		"john",
+		async () => load("john"),
+		() => {
+			updated = true;
+		},
+	);
+	cancel?.();
+	await Promise.resolve();
+	expect(updated).toBe(false);
+});
