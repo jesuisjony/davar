@@ -21,3 +21,9 @@ Origin distinguishes authored, imported, inferred, generated and reviewed inform
 | HUMAN_REVIEWED_DECISION | Reserved for the review log. Prohibited in input records. |
 
 For the external study, inspect [the exact paragraph](https://github.com/jesuisjony/shaul/blob/8a570a23414ff3bea0d566f291e6c9dbb8f415c9/content/besorah/romanos_6_union_con_el_Mesias_muerte_al_pecado_vida_nueva.md#L75) and its surrounding section. Recompute the digest from the raw file at that commit. The offline builder carries that verified reference without downloading content. A transcript would require separate source, speaker and segment identifiers. A study cannot replace the source-language token or dictionary entry when interpretations disagree.
+
+## Offline review
+
+Run `python3 -m scripts.translation_review <new-output-directory>` from the checkout root. The command uses synthetic Spanish placeholder wording only. It saves the evidence packet, validated requests and responses, and separate review tasks for verse text and lexical definition. Rerun with the same directory to reuse completed stages. Use a fresh directory for an independent attempt. Corrupt records stop automatic reuse. Keep those records for inspection.
+
+The Python interface accepts generation and selection providers independently. The OpenRouter adapter takes an injected transport and a pinned revision. The offline tests simulate transient service responses. No production provider transport is configured. Do not send licensed evidence externally without clearance. A named human review must match the exact packet and candidate. The pilot cannot publish because required witnesses and publication rights remain unresolved. The CLI never records an approval on its own.
