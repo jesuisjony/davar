@@ -9,6 +9,7 @@ export interface SentMail {
 	to: string[];
 	subject: string;
 	body: string;
+	html: string;
 	createdAt: string;
 }
 
@@ -17,8 +18,48 @@ export function magicLink(state: string, apiPublicUrl: string): string {
 	return `${base}/api/v1/auth/email/callback?state=${encodeURIComponent(state)}`;
 }
 
-export function magicLinkBody(url: string): string {
-	return `Open this link to sign in to Davar. It expires in 10 minutes and can be used once.\n\n${url}`;
+const signInCopy = {
+	en: {
+		subject: "Sign in to Davar",
+		action: "Sign in",
+		expiry: "This link expires in 10 minutes and can be used only once.",
+		notice: "If you didn’t request this email, you can ignore it.",
+	},
+	es: {
+		subject: "Inicia sesión en Davar",
+		action: "Iniciar sesión",
+		expiry: "Este enlace vence en 10 minutos y solo se puede usar una vez.",
+		notice: "Si no solicitaste este correo, puedes ignorarlo.",
+	},
+	he: {
+		subject: "כניסה ל־Davar",
+		action: "כניסה",
+		expiry: "הקישור תקף ל־10 דקות וניתן להשתמש בו פעם אחת בלבד.",
+		notice: "אם לא ביקשת לקבל את ההודעה הזו, אפשר להתעלם ממנה.",
+	},
+};
+
+function signInMessage(url: string, language?: string) {
+	const lang = language === "es" || language === "he" ? language : "en";
+	const dir = lang === "he" ? "rtl" : "ltr";
+	const { subject, action, expiry, notice } = signInCopy[lang];
+	const body = [subject, action, url, expiry, notice].join("\n\n");
+	const html = `<!doctype html>
+<html lang="${lang}" dir="${dir}">
+<body style="margin:0;background:#f4f2ed">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" dir="${dir}">
+<tr><td align="center" style="padding:32px 16px">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:480px;background:#fffdf8;border-radius:20px">
+<tr><td align="center" style="padding:32px 24px;font:16px/1.5 Arial,sans-serif;color:#353933">
+<img src="https://davar.bible/apple-touch-icon.png" alt="Davar" width="64" height="64" style="border-radius:14px">
+<h1 style="font-size:24px;margin:16px 0 24px">${subject}</h1>
+<a href="${Bun.escapeHTML(url)}" style="display:inline-block;background:#335647;color:#ffffff;padding:12px 32px;border-radius:24px;font-weight:bold;text-decoration:none">${action}</a>
+<p style="margin:24px 0 12px">${expiry}</p>
+<p style="margin:0;font-size:14px">${notice}</p>
+</td></tr></table>
+</td></tr></table>
+</body></html>`;
+	return { subject, body, html };
 }
 
 export function mailboxDir(rootDir?: string): string {
@@ -26,7 +67,7 @@ export function mailboxDir(rootDir?: string): string {
 }
 
 export async function deliverSandboxMail(
-	mail: { to: string[]; subject: string; body: string },
+	mail: Omit<SentMail, "createdAt">,
 	rootDir?: string,
 ): Promise<void> {
 	for (const address of mail.to) {
@@ -41,9 +82,7 @@ export async function deliverSandboxMail(
 		join(directory, `${id}.json`),
 		JSON.stringify({
 			id,
-			to: mail.to,
-			subject: mail.subject,
-			body: mail.body,
+			...mail,
 			created_at: new Date().toISOString(),
 		}),
 		{ mode: 0o600 },
@@ -53,6 +92,7 @@ export async function deliverSandboxMail(
 export async function sendSignInMail(input: {
 	to: string;
 	state: string;
+	language?: string;
 	apiPublicUrl: string;
 	mailFrom: string;
 	sandbox: boolean;
@@ -61,18 +101,17 @@ export async function sendSignInMail(input: {
 	env?: NodeJS.ProcessEnv;
 }): Promise<void> {
 	const url = magicLink(input.state, input.apiPublicUrl);
-	const subject = "Sign in to Davar";
-	const body = magicLinkBody(url);
+	const { subject, body, html } = signInMessage(url, input.language);
 	if (input.outbox) {
-		input.outbox.push({ to: [input.to], subject, body, createdAt: new Date().toISOString() });
+		input.outbox.push({ to: [input.to], subject, body, html, createdAt: new Date().toISOString() });
 		return;
 	}
 	if (input.sandbox) {
-		await deliverSandboxMail({ to: [input.to], subject, body }, input.rootDir);
+		await deliverSandboxMail({ to: [input.to], subject, body, html }, input.rootDir);
 		return;
 	}
 	const env = input.env ?? process.env;
-	const message = { from: input.mailFrom, to: input.to, subject, text: body };
+	const message = { from: input.mailFrom, to: input.to, subject, text: body, html };
 	const apiKey = env.RESEND_API_KEY?.trim();
 	if (apiKey) {
 		const signal = AbortSignal.timeout(mailTimeoutMs);

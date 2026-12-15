@@ -147,9 +147,32 @@ describe("sign-in mail transport", () => {
 			from: message.mailFrom,
 			to: message.to,
 			subject: "Sign in to Davar",
-			text: "Open this link to sign in to Davar. It expires in 10 minutes and can be used once.\n\nhttps://api.example.test/api/v1/auth/email/callback?state=state-token",
+			text: `Sign in to Davar\n\nSign in\n\n${message.apiPublicUrl}/api/v1/auth/email/callback?state=${message.state}\n\nThis link expires in 10 minutes and can be used only once.\n\nIf you didn’t request this email, you can ignore it.`,
+			html: expect.stringContaining('lang="en"'),
 		});
 	});
+
+	for (const [language, dir, subject, action, expiry, notice] of [
+		["es", "ltr", "Inicia sesión en Davar", "Iniciar sesión", "10 minutos y solo se puede usar una vez", "Si no solicitaste"],
+		["he", "rtl", "כניסה ל־Davar", "כניסה", "10 דקות וניתן להשתמש בו פעם אחת בלבד", "אם לא ביקשת"],
+		["fr", "ltr", "Sign in to Davar", "Sign in", "10 minutes and can be used only once", "If you didn’t request"],
+	] as const) {
+		test(`both email parts use the expected copy for ${language}`, async () => {
+			using post = spyOn(globalThis, "fetch").mockResolvedValue(new Response());
+			await sendSignInMail({ ...message, env, language, state: "reader's choice" });
+			const mail = JSON.parse(String(post.mock.calls[0]![1]?.body));
+			expect(mail.subject).toBe(subject);
+			expect(mail.html).toContain(`dir="${dir}"`);
+			for (const part of [mail.text, mail.html]) {
+				for (const phrase of [subject, action, expiry, notice]) expect(part).toContain(phrase);
+			}
+			const url = `${message.apiPublicUrl}/api/v1/auth/email/callback?state=reader's%20choice`;
+			expect(mail.text).toContain(url);
+			expect(mail.html).toContain(`href="${url.replace("'", "&#x27;")}"`);
+			expect(mail.html).toContain(`>${action}</a>`);
+			expect(mail.html).toContain('<img src="https://davar.bible/apple-touch-icon.png" alt="Davar"');
+		});
+	}
 
 	test("Resend errors expose only the status and never retry over SMTP", async () => {
 		resetTransport();

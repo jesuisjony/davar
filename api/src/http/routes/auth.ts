@@ -23,6 +23,7 @@ import { z } from "zod";
 const PROVIDER_ORDER = ["google", "apple", "facebook", "telegram", "x", "email"];
 
 const startSchema = z.object({
+	language: z.string().optional(),
 	return_uri: z.string().optional(),
 	email: z.string().optional().nullable(),
 	// Rails compares params[:link] / params[:notification_consent] with ==
@@ -122,6 +123,7 @@ authRoutes.post("/:provider/start", async (c) => {
 		env,
 		sendMail: (to, state) =>
 			sendSignInMail({
+				language: body.language,
 				to,
 				state,
 				apiPublicUrl: config.apiPublicUrl,

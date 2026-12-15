@@ -87,6 +87,6 @@ test("empty and malformed email stay local, then a valid email sends one magic l
 	expect(emailRequests()[0][1]).toMatchObject({
 		method: "POST",
 		public: true,
-		body: { email: "reader+study@example.com", link: false },
+		body: { email: "reader+study@example.com", language: "en", link: false },
 	});
 });
