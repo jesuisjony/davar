@@ -608,6 +608,7 @@ export default function CalendarScreen() {
                 style={{
                   fontFamily: "Manrope_400Regular",
                   fontSize: 20,
+                  lineHeight: 24,
                   color: colors.textPrimary,
                   textAlign: "center",
                   writingDirection: rtl ? "rtl" : "ltr",
@@ -657,6 +658,31 @@ export default function CalendarScreen() {
                 </Text>
               </Pressable>
             ) : null}
+          </View>
+        ) : !day && (busy || dayBusy) ? (
+          <View
+            accessible
+            accessibilityRole="progressbar"
+            accessibilityLabel={t("calendar.loading")}
+            testID="calendar-day-skeleton"
+            style={{ alignItems: "center", paddingVertical: 6 }}
+          >
+            <View style={{ height: 88, justifyContent: "center" }}>
+              <View style={{ width: 80, height: 56, borderRadius: 12, backgroundColor: colors.textSecondary, opacity: 0.15 }} />
+            </View>
+            {[128, 176, 144].map((width, index) => (
+              <View
+                key={width}
+                style={{
+                  width,
+                  height: index ? 18 : 24,
+                  marginTop: index ? 4 : 0,
+                  borderRadius: 6,
+                  backgroundColor: colors.textSecondary,
+                  opacity: 0.15,
+                }}
+              />
+            ))}
           </View>
         ) : null}
         <View>
@@ -713,12 +739,6 @@ export default function CalendarScreen() {
             onPress={() => setScreen("sources")}
           />
         </View>
-        {!day && (busy || dayBusy) ? (
-          <ActivityIndicator
-            color={colors.primary}
-            accessibilityLabel={t("calendar.loading")}
-          />
-        ) : null}
         {error || dayError ? (
           <Caption>{t("calendar.unavailable")}</Caption>
         ) : null}
