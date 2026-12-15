@@ -52,15 +52,16 @@ function signInMessage(url: string, language?: string) {
 	const body = [subject, action, url, expiry, notice].join("\n\n");
 	const html = `<!doctype html>
 <html lang="${lang}" dir="${dir}">
-<body style="margin:0;background:#f4f2ed">
+<body style="margin:0;background:#fffdf9">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" dir="${dir}">
 <tr><td align="center" style="padding:32px 16px">
-<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:480px;background:#fffdf8;border-radius:20px">
-<tr><td align="center" style="padding:32px 24px;font:16px/1.5 Arial,sans-serif;color:#353933">
-<h1 style="font-size:24px;margin:0 0 24px">${subject}</h1>
-<a href="${Bun.escapeHTML(url)}" style="display:inline-block;background:#335647;color:#ffffff;padding:12px 32px;border-radius:24px;font-weight:bold;text-decoration:none">${action}</a>
-<p style="margin:24px 0 12px">${expiry}</p>
-<p style="margin:0;font-size:14px">${notice}</p>
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:460px">
+<tr><td align="${dir === "rtl" ? "right" : "left"}" style="padding:12px;font:16px/1.5 Arial,sans-serif;color:#253651">
+<img src="cid:davar-logo" width="42" height="42" alt="" style="display:block;border-radius:10px;margin-bottom:24px">
+<h1 style="font-size:26px;margin:0 0 24px">${subject}</h1>
+<a href="${Bun.escapeHTML(url)}" style="display:inline-block;background:#3d5a8c;color:#ffffff;padding:12px 26px;border-radius:12px;font-weight:bold;text-decoration:none">${action}</a>
+<p style="margin:20px 0 24px;color:#465973">${expiry}</p>
+<p style="margin:0;padding-top:16px;border-top:1px solid #dde3eb;font-size:14px;color:#596980">${notice}</p>
 </td></tr></table>
 </td></tr></table>
 </body></html>`;
@@ -106,7 +107,11 @@ export async function sendSignInMail(input: {
 	env?: NodeJS.ProcessEnv;
 }): Promise<void> {
 	const url = magicLink(input.state, input.apiPublicUrl);
-	const { subject, body, html } = signInMessage(url, input.language);
+	const { subject, body, html: template } = signInMessage(url, input.language);
+	const logo = await Bun.file(new URL("./davar.png", import.meta.url)).bytes();
+	const html = input.outbox || input.sandbox
+		? template.replace("cid:davar-logo", `data:image/png;base64,${Buffer.from(logo).toString("base64")}`)
+		: template;
 	if (input.outbox) {
 		input.outbox.push({ to: [input.to], subject, body, html, createdAt: new Date().toISOString() });
 		return;
@@ -128,7 +133,15 @@ export async function sendSignInMail(input: {
 					Authorization: `Bearer ${apiKey}`,
 					"Content-Type": "application/json",
 				},
-				body: JSON.stringify(message),
+				body: JSON.stringify({
+					...message,
+					attachments: [{
+						filename: "davar.png",
+						content: Buffer.from(logo).toString("base64"),
+						content_id: "davar-logo",
+						content_type: "image/png",
+					}],
+				}),
 				signal,
 			});
 		} catch (error) {
@@ -154,5 +167,8 @@ export async function sendSignInMail(input: {
 				? { user: env.SMTP_USER, pass: env.SMTP_PASS }
 				: undefined,
 	});
-	await transport.sendMail(message);
+	await transport.sendMail({
+		...message,
+		attachments: [{ filename: "davar.png", content: Buffer.from(logo), cid: "davar-logo", contentType: "image/png" }],
+	});
 }

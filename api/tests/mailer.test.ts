@@ -149,6 +149,7 @@ describe("sign-in mail transport", () => {
 			subject: "Sign in to Davar",
 			text: `Sign in to Davar\n\nSign in\n\n${message.apiPublicUrl}/api/v1/auth/email/callback?state=${message.state}\n\nThis link expires in 10 minutes and can be used only once.\n\nIf you didn’t request this email, you can ignore it.`,
 			html: expect.stringContaining('lang="en"'),
+			attachments: [{ filename: "davar.png", content_id: "davar-logo", content_type: "image/png", content: expect.stringMatching(/^iVBOR/) }],
 		});
 	});
 
@@ -171,7 +172,9 @@ describe("sign-in mail transport", () => {
 			expect(mail.text).toContain(url);
 			expect(mail.html).toContain(`href="${url.replace("'", "&#x27;")}"`);
 			expect(mail.html).toContain(`>${action}</a>`);
-			expect(mail.html).not.toContain("<img");
+			expect(mail.html.match(/<img[^>]*src="[^"]+"/g)).toEqual(['<img src="cid:davar-logo"']);
+			expect(mail.html).not.toMatch(/src=["']https?:/);
+			expect(mail.html).toContain("#3d5a8c");
 		});
 	}
 
