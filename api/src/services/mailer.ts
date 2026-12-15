@@ -51,8 +51,7 @@ function signInMessage(url: string, language?: string) {
 <tr><td align="center" style="padding:32px 16px">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:480px;background:#fffdf8;border-radius:20px">
 <tr><td align="center" style="padding:32px 24px;font:16px/1.5 Arial,sans-serif;color:#353933">
-<img src="https://davar.bible/apple-touch-icon.png" alt="Davar" width="64" height="64" style="border-radius:14px">
-<h1 style="font-size:24px;margin:16px 0 24px">${subject}</h1>
+<h1 style="font-size:24px;margin:0 0 24px">${subject}</h1>
 <a href="${Bun.escapeHTML(url)}" style="display:inline-block;background:#335647;color:#ffffff;padding:12px 32px;border-radius:24px;font-weight:bold;text-decoration:none">${action}</a>
 <p style="margin:24px 0 12px">${expiry}</p>
 <p style="margin:0;font-size:14px">${notice}</p>

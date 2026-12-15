@@ -170,7 +170,7 @@ describe("sign-in mail transport", () => {
 			expect(mail.text).toContain(url);
 			expect(mail.html).toContain(`href="${url.replace("'", "&#x27;")}"`);
 			expect(mail.html).toContain(`>${action}</a>`);
-			expect(mail.html).toContain('<img src="https://davar.bible/apple-touch-icon.png" alt="Davar"');
+			expect(mail.html).not.toContain("<img");
 		});
 	}
 
