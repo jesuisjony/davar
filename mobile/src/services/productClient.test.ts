@@ -33,6 +33,21 @@ describe("product account cache", () => {
 			globalThis.fetch = original;
 		}
 	});
+	test("cancelled reads abort the transport and never return cached results", async () => {
+		const cache = storage();
+		const controller = new AbortController();
+		const api = new ProductClient("https://api.example", cache, (_, init) => {
+			if (!cache.map.size) return Promise.resolve(new Response("{}"));
+			return new Promise((_, reject) => {
+				init?.signal?.addEventListener("abort", () => reject(new Error("aborted")));
+			});
+		});
+		const options = { public: true, cache: true, signal: controller.signal };
+		await api.request("/cities?q=Sa", options);
+		const pending = api.request("/cities?q=Sa", options);
+		controller.abort();
+		await expect(pending).rejects.toThrow("aborted");
+	});
 	test("network loss can reuse reads but authorization errors cannot", async () => {
 		const cache = storage();
 		let status = "success";

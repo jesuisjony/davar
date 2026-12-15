@@ -1,4 +1,8 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import {
+	searchAssemblyCities,
+	type CitySearch,
+} from "@davar/shared/assemblyCitySearch";
 import { productApi, useSession } from "../account/session";
 import { Action, Copy, Field } from "../product/ui";
 import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
@@ -6,41 +10,22 @@ import { useTranslation } from "@/src/i18n/useTranslation";
 export function CityPicker() {
 	const { t } = useTranslation();
 	const [query, setQuery] = useState("");
-	const [error, setError] = useState("");
-	const [cities, setCities] = useState<
-		{ city: string; country: string; selection: string }[]
-	>([]);
-	const refresh = useSession((s) => s.refresh);
+	const [{ cities, error }, setSearch] = useState<CitySearch>({ cities: [] });
 	const [busy, setBusy] = useState(false);
-	async function search() {
-		setBusy(true);
-		setError("");
-		try {
-			setCities(
-				(
-					await productApi.request<{ cities: typeof cities }>(
-						`/cities?q=${encodeURIComponent(query)}`,
-					)
-				).cities,
-			);
-		} catch (e) {
-			setError(assembliesErrorMessage(e));
-		} finally {
-			setBusy(false);
-		}
-	}
+	useEffect(() => searchAssemblyCities(productApi, query, setSearch), [query]);
+	const refresh = useSession((s) => s.refresh);
 	async function choose(selection: string) {
 		setBusy(true);
-		setError("");
+		setSearch({ cities });
 		try {
 			await productApi.request("/account/city", {
 				method: "PATCH",
 				body: { selection },
 			});
 			await refresh();
-			setCities([]);
+			setSearch({ cities: [] });
 		} catch (e) {
-			setError(assembliesErrorMessage(e));
+			setSearch({ cities, error: assembliesErrorMessage(e) });
 		} finally {
 			setBusy(false);
 		}
@@ -50,12 +35,9 @@ export function CityPicker() {
 			<Field
 				label={t("assemblies.city.search")}
 				value={query}
-				onChange={setQuery}
-			/>
-			<Action
-				label={t("assemblies.city.find")}
-				disabled={busy || query.length < 2}
-				onPress={() => void search()}
+				onChange={(text) => {
+					if (!busy) setQuery(text);
+				}}
 			/>
 			{error ? <Copy>{t(error)}</Copy> : null}
 			{cities.map((c) => (

@@ -159,6 +159,7 @@ export class ProductClient {
 			cache?: boolean;
 			public?: boolean;
 			cacheKey?: string;
+			signal?: AbortSignal;
 		} = {},
 	): Promise<T> {
 		const method = options.method || "GET";
@@ -171,7 +172,10 @@ export class ProductClient {
 			throw new ProductApiError("authentication_required", 401);
 		const key = `davar-v2-cache/${owner}/${options.cacheKey || path}`;
 		const controller = new AbortController();
-		const timeout = setTimeout(() => controller.abort(), 35000);
+		const abort = () => controller.abort();
+		if (options.signal?.aborted) abort();
+		else options.signal?.addEventListener("abort", abort);
+		const timeout = setTimeout(abort, 35000);
 		try {
 			const response = await this.transport(
 				`${this.baseUrl.replace(/\/$/, "")}/api/v1${path}`,
@@ -206,6 +210,7 @@ export class ProductClient {
 		} catch (error) {
 			// Authorization and validation failures never fall back to cached private data.
 			if (
+				!options.signal?.aborted &&
 				options.cache &&
 				(options.public || generation === this.generation) &&
 				!(error instanceof ProductApiError)
@@ -220,6 +225,7 @@ export class ProductClient {
 			throw error;
 		} finally {
 			clearTimeout(timeout);
+			options.signal?.removeEventListener("abort", abort);
 		}
 	}
 }

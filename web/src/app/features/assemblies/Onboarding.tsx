@@ -98,8 +98,18 @@ export function AssemblyOnboarding({
 	} else if (step === "questions" && next) {
 		body = (
 			<div className="max-w-lg mx-auto space-y-6 py-4">
-				<div className="space-y-2">
-					<h2 className="qahal-title">{t(qahalQuestionKey(next))}</h2>
+				<div key={next} className="qahal-question space-y-2">
+					<h2 className="qahal-title grid">
+						{keys.map((key) => (
+							<span
+								key={key}
+								aria-hidden={key !== next}
+								className={`col-start-1 row-start-1 ${key === next ? "" : "invisible"}`}
+							>
+								{t(qahalQuestionKey(key))}
+							</span>
+						))}
+					</h2>
 					<p className="qahal-subtitle">
 						{t("assemblies.onboarding.progress", {
 							current: keys.indexOf(next) + 1,
