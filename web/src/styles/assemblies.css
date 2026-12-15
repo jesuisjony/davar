@@ -201,7 +201,16 @@
 
 @media (prefers-reduced-motion: no-preference) {
 	.qahal-question {
-		animation: assemblies-fade-in 180ms ease-out;
+		animation: qahal-enter 320ms cubic-bezier(.22, 1, .36, 1);
+	}
+
+	@keyframes qahal-enter {
+		from { opacity: 0; transform: translateY(6px); }
+		to { opacity: 1; transform: none; }
+	}
+
+	.qahal-option, .qahal-radio {
+		transition: background-color 150ms ease, opacity 150ms ease, border-color 150ms ease;
 	}
 }
 
@@ -567,7 +576,13 @@
 	cursor: pointer;
 }
 
-.qahal-option:disabled {
+.qahal-option[aria-pressed="true"] {
+	background: color-mix(in srgb, var(--accent) 9%, transparent);
+	border-color: var(--accent);
+	cursor: default;
+}
+
+.qahal-option:disabled[aria-pressed="false"] {
 	opacity: 0.45;
 	cursor: default;
 }

@@ -475,6 +475,7 @@ export function OptionRow({
 		<Pressable
 			accessibilityRole="button"
 			accessibilityLabel={title}
+			accessibilityState={{ selected, disabled }}
 			disabled={disabled}
 			onPress={onPress}
 			style={{
@@ -484,7 +485,7 @@ export function OptionRow({
 				paddingVertical: 16,
 				borderBottomWidth: 1,
 				borderColor: colors.border,
-				opacity: disabled ? 0.45 : 1,
+				opacity: disabled && !selected ? 0.45 : 1,
 			}}
 		>
 			<RowText title={title} description={description} titleSize={16} />
