@@ -21,6 +21,7 @@ import type {
 import {
 	assembliesErrorMessage,
 	assemblyMembershipLabel,
+	pinnedAssemblyIds,
 	type AssemblySection,
 	assemblySections,
 	canCreateAssembly,
@@ -46,6 +47,7 @@ import { CityChooser } from "../../components/CityChooser";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import { productApi } from "../../services/productApi";
 import { AssemblyManagement } from "./AssemblyManagement";
+import { SearchArea } from "./SearchArea";
 import { DiscoveryResults } from "./DiscoveryResults";
 import { NearbyVisibility } from "./NearbyVisibility";
 import { AssemblyOnboarding } from "./Onboarding";
@@ -66,7 +68,7 @@ export function AssembliesWorkspace({
 	signOut?: ReactNode;
 }) {
 	const { t, isRTL } = useTranslation(language);
-	const [section, setSection] = useState<AssemblySection>("mine");
+	const [section, setSection] = useState<AssemblySection>(() => pinnedAssemblyIds(account).length ? "mine" : "discover");
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searched, setSearched] = useState(false);
@@ -480,6 +482,11 @@ export function AssembliesWorkspace({
 
 						{kind === "in_person" ? (
 							<div className="space-y-3">
+								{hasLocation && profile.city ? (
+									<SearchArea city={profile.city} language={language}
+										radius={Number(radius)} change={setRadius}
+										distance={t("assemblies.discovery.distance", { distance: radius })} />
+								) : null}
 								<button
 									type="button"
 									onClick={() => setAreaOpen((prev) => !prev)}
