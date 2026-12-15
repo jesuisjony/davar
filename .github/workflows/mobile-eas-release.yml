@@ -55,8 +55,11 @@ jobs:
 
       - name: Setup Expo and EAS
         uses: expo/expo-github-action@v8
+        env:
+          NPM_CONFIG_BEFORE: "2026-12-14"
         with:
-          eas-version: latest
+          packager: npm
+          eas-version: "28.3.1"
           token: ${{ secrets.EXPO_TOKEN }}
 
       - name: Validate release input combination

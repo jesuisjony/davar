@@ -936,8 +936,11 @@ jobs:
       - name: Setup Expo and EAS
         if: steps.classify.outputs.mode != 'skip'
         uses: expo/expo-github-action@v8
+        env:
+          NPM_CONFIG_BEFORE: "2026-12-14"
         with:
-          eas-version: latest
+          packager: npm
+          eas-version: "28.3.1"
           token: ${{ secrets.EXPO_TOKEN }}
 
       - name: Install mobile dependencies
