@@ -1,6 +1,6 @@
 # French BYM reader
 
-Select French to read BYM in the main reader. The reader uses the displayed chapter and verse numbers to look up BYM text. Those numbers can differ between editions. A missing reference gets a French notice. To browse the complete edition with its own navigation, open Settings and select **Français · BYM** beside the language controls. Choose a book and chapter to read the French edition. The reader uses BYM’s own numbering, independently of the Hebrew and Greek overlays. The attribution links to [Bible de Yéhoshoua ha Mashiah, ANJC Production](https://bym.bible). Keep Davar free and retain that credit on both clients.
+Select French to read BYM in the main reader. The reader uses the displayed chapter and verse numbers to look up BYM text. Those numbers can differ between editions. A missing reference gets a French notice. To browse the complete edition with its own navigation, open the book picker and select **Lire l’édition BYM complète** beside the language controls. Choose a book and chapter to read the French edition. The reader uses BYM’s own numbering, independently of the Hebrew and Greek overlays. The attribution links to [Bible de Yéhoshoua ha Mashiah, ANJC Production](https://bym.bible). Keep Davar free and retain that credit on both clients.
 
 ## Rebuild
 

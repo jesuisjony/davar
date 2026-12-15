@@ -32,7 +32,7 @@ export function BymReader({ color }: { color: string }) {
   );
   return (
     <>
-      {action("Français · BYM", () => setOpen(true))}
+      {action("Lire l’édition BYM complète", () => setOpen(true))}
       {open && (
         <Modal visible onRequestClose={back}>
           <SafeAreaView style={{ flex: 1, backgroundColor: colors.background, paddingHorizontal: 20 }}>

@@ -1,3 +1,4 @@
+import { BymReader } from "./BymReader";
 import { bymCredit, bymUrl } from "@davar/shared/bym";
 import { frenchTitle } from "@davar/shared/frenchReader";
 import { NAVIGATION_DOCK_HEIGHT, getNavigationDockBottomInset } from "@/src/constants/navigationDock";
@@ -467,6 +468,7 @@ const NavigationSheetComponent = (
             {bymCredit}
           </Text>
         )}
+        {language === "fr" && <BymReader color={colors.textPrimary} />}
         {searchVisible && (
           <TextInput
             autoFocus

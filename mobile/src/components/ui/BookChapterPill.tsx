@@ -44,7 +44,7 @@ export const BookChapterPill = ({
       testID="reading-location-chip"
       hitSlop={spacing[2]}
       onPress={(event) => {
-        event.stopPropagation();
+        event.stopPropagation?.();
         onPress();
       }}
       style={({ pressed }) => [
