@@ -122,3 +122,18 @@ def test_review_comparison_preserves_final_forms_and_separates_marks():
     assert differences("אב׃", "אב") == ["punctuation_or_spacing"]
     assert differences("בָּ", "בָּ") == []
     assert differences("אב", None) == []
+
+
+def test_duplicate_page_decision_requires_both_hashes():
+    from scripts.hutter import dispositions as disp
+
+    pages = ["hebrew/example/1.png", "hebrew/example/2.png"]
+    finding = dict(finding_id="id", book="example", chapter=1, verse=1, error_class="multi_page_extraction_review",
+                   crops=[], page_images=[disp.local_path(p) for p in pages])
+    row = dict(finding, disposition="verified_current", reviewer="reviewer", rationale="same page",
+               image={"path": pages[0], "sha256": "a"}, identical_pages=pages, text_sha256=disp.sha256_text("v"))
+    index = {p: {"sha256": "a"} for p in pages}
+    args = ([row], [finding], {("example", 1, 1): "v"}, [], index)
+    assert not disp.validate(*args)
+    index[pages[1]]["sha256"] = "b"
+    assert "duplicate page evidence changed" in disp.validate(*args)[0]
