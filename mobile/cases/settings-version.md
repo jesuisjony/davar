@@ -13,6 +13,7 @@ steps:
   - app.wait: "route:verse"
   - app.press: Settings
   - app.wait: "route:settings"
+  - app.see: { text: "Calendar" }
   - app.wait: { target: "#settings-version", scroll: true }
   - app.see: { testId: "settings-version", text: "{{env.EXPECTED_APP_VERSION}}" }
   - app.see: { text: "Runtime", absent: true }
