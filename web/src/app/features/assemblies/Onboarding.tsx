@@ -41,7 +41,7 @@ export function AssemblyOnboarding({
 	useEffect(() => () => {
 		if (timer.current) clearTimeout(timer.current);
 		timer.current = null;
-	}, [step, next]);
+	}, []);
 
 	function optionRow(
 		label: string,
