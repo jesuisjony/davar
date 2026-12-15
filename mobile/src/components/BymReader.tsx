@@ -17,7 +17,6 @@ export function BymReader({ color }: { color: string }) {
   useEffect(() => {
     if (!selected) return;
     let current = true;
-    setFailed(false);
     staticDataRequest<BymBook>(`bym/${selected.book_id}.json`).then(
       (data) => { if (current) setBook(data); },
       () => { if (current) setFailed(true); },
@@ -54,7 +53,7 @@ export function BymReader({ color }: { color: string }) {
               {bymCredit}
             </Text>
             <ScrollView key={index + ":" + number}>
-              {!selected ? bymBooks.map((item, i) => action(item.bym_name, () => select(i))) :
+              {!selected ? bymBooks.map((item, i) => action(item.bym_name, () => { setFailed(false); select(i); })) :
                 !number ? Array.from({ length: selected.total_chapters }, (_, i) =>
                   action(`Chapitre ${i + 1}`, () => setNumber(i + 1))) :
                 chapter ? chapter.verses.map((v) => (

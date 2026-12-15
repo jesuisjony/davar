@@ -1,10 +1,15 @@
-import { bymBooks, bymChapter, type BymBook } from "@davar/shared/bym";
 import { expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { type BymBook, bymBooks, bymChapter } from "@davar/shared/bym";
 
 function load(id: string): BymBook {
-	return JSON.parse(readFileSync(join(import.meta.dir, "../../../../data/bym/json", `${id}.json`), "utf8"));
+	return JSON.parse(
+		readFileSync(
+			join(import.meta.dir, "../../../../data/bym/json", `${id}.json`),
+			"utf8",
+		),
+	);
 }
 
 test("BYM books retain chapter and verse numbering and text", () => {
@@ -30,7 +35,13 @@ test("BYM books retain chapter and verse numbering and text", () => {
 test("an earlier book cannot leak into a later selection", () => {
 	const genesis = load("genesis");
 	expect(bymChapter(genesis, "john", 1)).toBeNull();
-	expect(bymChapter(genesis, "genesis", 1)?.verses[0].bym).toContain("Au commencement");
-	expect(bymChapter(load("john"), "john", 1)?.verses[0].bym).toContain("Au commencement était le Logos");
-	expect(bymChapter(load("revelation"), "revelation", 22)?.verses.at(-1)?.verse).toBe(21);
+	expect(bymChapter(genesis, "genesis", 1)?.verses[0].bym).toContain(
+		"Au commencement",
+	);
+	expect(bymChapter(load("john"), "john", 1)?.verses[0].bym).toContain(
+		"Au commencement était le Logos",
+	);
+	expect(
+		bymChapter(load("revelation"), "revelation", 22)?.verses.at(-1)?.verse,
+	).toBe(21);
 });

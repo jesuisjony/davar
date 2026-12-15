@@ -1,9 +1,9 @@
 import {
+	type BymBook,
 	bymBooks,
 	bymChapter,
 	bymCredit,
 	bymUrl,
-	type BymBook,
 } from "@davar/shared/bym";
 import { useEffect, useState } from "react";
 import { fetchJson } from "../services/staticDataFetch";
@@ -17,7 +17,6 @@ export function BymReader() {
 	useEffect(() => {
 		if (!selected) return;
 		let current = true;
-		setFailed(false);
 		fetchJson<BymBook>(`/data/bym/${selected.book_id}.json`).then(
 			(data) => {
 				if (current) setBook(data);
@@ -39,6 +38,7 @@ export function BymReader() {
 					className="max-w-[55%] bg-transparent"
 					value={index}
 					onChange={(event) => {
+						setFailed(false);
 						select(Number(event.target.value));
 						setNumber(1);
 					}}
@@ -60,8 +60,11 @@ export function BymReader() {
 							value={number}
 							onChange={(event) => setNumber(Number(event.target.value))}
 						>
-							{Array.from({ length: selected.total_chapters }, (_, i) => (
-								<option key={i + 1}>{i + 1}</option>
+							{Array.from(
+								{ length: selected.total_chapters },
+								(_, i) => i + 1,
+							).map((chapterNumber) => (
+								<option key={chapterNumber}>{chapterNumber}</option>
 							))}
 						</select>
 					</label>
@@ -70,7 +73,7 @@ export function BymReader() {
 					</a>
 					{chapter ? (
 						<article
-							key={selected.book_id + number}
+							key={`${selected.book_id}-${number}`}
 							className="mt-3 max-h-[55vh] overflow-y-auto leading-8"
 						>
 							{chapter.verses.map((v) => (
