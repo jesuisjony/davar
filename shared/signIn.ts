@@ -41,3 +41,28 @@ export async function loadProviders(
 		return new Set(["email"]);
 	}
 }
+
+const resendLabels = {
+	en: "Resend link",
+	es: "Reenviar enlace",
+	he: "שליחה חוזרת של הקישור",
+	fr: "Renvoyer le lien",
+};
+
+export function resendLabel(language: string, seconds: number) {
+	const label = resendLabels[language as keyof typeof resendLabels] ?? resendLabels.en;
+	if (!seconds) return label;
+	return `${label} · ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+}
+
+export function watchResend(deadline: number, update: (seconds: number) => void) {
+	if (!deadline) return;
+	const tick = () => {
+		const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+		update(remaining);
+		if (!remaining) clearInterval(timer);
+	};
+	const timer = setInterval(tick, 1000);
+	tick();
+	return () => clearInterval(timer);
+}

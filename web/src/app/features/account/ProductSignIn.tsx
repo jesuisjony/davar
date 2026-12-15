@@ -1,9 +1,10 @@
+import { CircleCheck } from "lucide-react";
 import {
 	type Account,
 	SIGN_IN_PROVIDERS,
 	type SignInProvider,
 } from "@davar/shared/productContracts";
-import { brands, loadProviders, validEmail } from "@davar/shared/signIn";
+import { brands, loadProviders, validEmail, resendLabel, watchResend } from "@davar/shared/signIn";
 import { useEffect, useId, useState } from "react";
 import { NeumorphCard } from "../../components/NeumorphCard";
 import { useProductCapabilities } from "../../hooks/useProductCapabilities";
@@ -26,6 +27,9 @@ export function ProductSignIn({
 	onEmailSent?: () => void;
 	onStatus: (message: string) => void;
 }) {
+	const [deadline, setDeadline] = useState(0);
+	const [seconds, setSeconds] = useState(0);
+	useEffect(() => watchResend(deadline, setSeconds), [deadline]);
 	const [email, setEmail] = useState("");
 	const [invalid, setInvalid] = useState(false);
 	const errorId = useId();
@@ -52,7 +56,7 @@ export function ProductSignIn({
 		);
 	}
 
-	const emailDisabled = busy || available?.has("email") === false;
+	const emailDisabled = busy || seconds > 0 || available?.has("email") === false;
 
 	function start(provider: SignInProvider) {
 		if (provider === "email" && emailDisabled) return;
@@ -62,8 +66,12 @@ export function ProductSignIn({
 			return;
 		}
 		setInvalid(false);
+		if (provider === "email") {
+			setDeadline(0);
+			onStatus("");
+		}
 		void run(async () => {
-			const result = await productApi.request<{ authorization_url: string }>(
+			const result = await productApi.request<{ authorization_url: string; email_sent?: boolean }>(
 				`/auth/${provider}/start`,
 				{
 					method: "POST",
@@ -76,8 +84,10 @@ export function ProductSignIn({
 				},
 			);
 			if (provider === "email") {
+				if (!result.email_sent) throw new Error(t("settings.account.unavailable"));
+				setSeconds(60);
+				setDeadline(Date.now() + 60_000);
 				onEmailSent?.();
-				onStatus(t("settings.account.emailSent"));
 			} else window.location.assign(result.authorization_url);
 		});
 	}
@@ -135,6 +145,9 @@ export function ProductSignIn({
 						email,
 						(value) => {
 							setEmail(value);
+							setDeadline(0);
+							setSeconds(0);
+							onStatus("");
 							setInvalid(false);
 						},
 						{
@@ -151,12 +164,18 @@ export function ProductSignIn({
 							{t("settings.account.invalidEmail")}
 						</p>
 					)}
+					{deadline > 0 && (
+						<div role="status" className="flex items-center gap-3 rounded-xl bg-emerald-500/10 p-3">
+							<CircleCheck aria-hidden="true" className="shrink-0 text-emerald-600" />
+							<span>{t("settings.account.emailSent")}</span>
+						</div>
+					)}
 					<ProductButton
 						type="submit"
 						variant="primary"
 						disabled={emailDisabled}
 					>
-						{t("settings.account.emailAction")}
+						{deadline ? resendLabel(language, seconds) : t("settings.account.emailAction")}
 					</ProductButton>
 				</form>
 			</div>
