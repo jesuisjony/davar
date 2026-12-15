@@ -44,7 +44,7 @@ ui:
   biblical: "Biblical"
   rabbinic: "Rabbinic"
   year_start_unresolved: "Year start unresolved"
-  month_pending: "Month pending"
+  month_pending: "Waiting for a report from Israel"
   month_confirmed: "Confirmed month"
   source_unavailable: "Source unavailable"
   requires_review: "Requires review"

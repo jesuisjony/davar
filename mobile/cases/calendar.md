@@ -14,7 +14,7 @@ steps:
   - app.see: { text: "Jerusalem", timeoutMs: 5000 }
   - app.press: "Jerusalem, Israel"
   - app.see: { text: "Month ?", timeoutMs: 5000 }
-  - app.see: { text: "Awaiting a report from Israel." }
+  - app.see: { text: "Waiting for a report from Israel" }
   - app.press: "Source, Observations and references"
   - app.see: { text: "Sources" }
   - app.see: { text: "Last sync" }
