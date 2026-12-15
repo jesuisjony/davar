@@ -47,8 +47,10 @@ import {
 } from "@davar/shared/commentaryChat";
 import {
 	canSendFeedback,
+	feedbackConfirmationMs,
 	feedbackReducer,
 	initialFeedback,
+	scheduleFeedbackDismissal,
 	sendAnswerFeedback,
 } from "@davar/shared/answerFeedback";
 import { commentaryCitationLabel } from "@davar/shared/commentaryCitations";
@@ -494,6 +496,54 @@ function Sources({
 	);
 }
 
+function FeedbackConfirmation() {
+	const { t } = useTranslation();
+	const { accent, start } = useChatColors();
+	const [progress] = useState(() => new Animated.Value(0));
+	useEffect(() => {
+		let mounted = true;
+		void AccessibilityInfo.isReduceMotionEnabled().then((reduced) => {
+			if (!mounted) return;
+			if (reduced) {
+				progress.setValue(0.5);
+				return;
+			}
+			Animated.timing(progress, {
+				toValue: 1,
+				duration: feedbackConfirmationMs,
+				easing: Easing.linear,
+				useNativeDriver: true,
+			}).start();
+		});
+		return () => {
+			mounted = false;
+			progress.stopAnimation();
+		};
+	}, [progress]);
+
+	return (
+		<Animated.Text
+			accessibilityLiveRegion="polite"
+			numberOfLines={2}
+			style={{
+				flex: 1,
+				alignSelf: "center",
+				color: accent,
+				textAlign: start,
+				lineHeight: 20,
+				paddingHorizontal: 8,
+				maxHeight: 40,
+				opacity: progress.interpolate({
+					inputRange: [0, 0.1, 0.9, 1],
+					outputRange: [0, 1, 1, 0],
+				}),
+			}}
+		>
+			{t("commentaryChat.feedbackSent")}
+		</Animated.Text>
+	);
+}
+
 const feedbackOptions = [
 	{ rating: "up", label: "commentaryChat.feedbackUp", icon: ThumbsUp },
 	{ rating: "down", label: "commentaryChat.feedbackDown", icon: ThumbsDown },
@@ -508,9 +558,14 @@ function AnswerActions({
 	onRegenerate?: () => void;
 }) {
 	const { t, language } = useTranslation();
-	const { colors, row, rtl, start, accent } = useChatColors();
+	const { colors, row, rtl, start } = useChatColors();
 	const [feedback, dispatch] = useReducer(feedbackReducer, initialFeedback);
 	const sending = feedback.status === "sending";
+	const submitted = feedback.status === "sent" || feedback.status === "dismissed";
+
+	useEffect(() => {
+		if (feedback.status === "sent") return scheduleFeedbackDismissal(dispatch);
+	}, [feedback.status]);
 
 	function send() {
 		return sendAnswerFeedback(productApi, message, feedback, dispatch, {
@@ -531,7 +586,7 @@ function AnswerActions({
 						onPress={onRegenerate}
 					/>
 				) : null}
-				{message.state === "complete" && feedback.status !== "sent"
+				{message.state === "complete" && !submitted
 					? feedbackOptions.map(({ rating, label, icon }) => (
 							<IconButton
 								key={label}
@@ -543,12 +598,9 @@ function AnswerActions({
 							/>
 						))
 					: null}
+				{feedback.status === "sent" ? <FeedbackConfirmation /> : null}
 			</View>
-			{feedback.status === "sent" ? (
-				<Text accessibilityLiveRegion="polite" style={{ color: accent, textAlign: start }}>
-					{t("commentaryChat.feedbackSent")}
-				</Text>
-			) : feedback.status !== "closed" ? (
+			{!submitted && feedback.status !== "closed" ? (
 				<>
 					<TextInput
 						testID="feedback-input"

@@ -1,7 +1,9 @@
 import {
 	canSendFeedback,
+	feedbackConfirmationMs,
 	feedbackReducer,
 	initialFeedback,
+	scheduleFeedbackDismissal,
 	sendAnswerFeedback,
 } from "@davar/shared/answerFeedback";
 import {
@@ -447,15 +449,20 @@ function Feedback({
 	const [state, dispatch] = useReducer(feedbackReducer, initialFeedback);
 	const sending = state.status === "sending";
 	const field = useRef<HTMLTextAreaElement>(null);
-	const open = state.status !== "closed" && state.status !== "sent";
+	const open = state.status === "editing" || sending || state.status === "failed";
+	useEffect(() => {
+		if (state.status === "sent") return scheduleFeedbackDismissal(dispatch);
+	}, [state.status]);
 	useEffect(() => {
 		if (open) field.current?.focus();
 	}, [open]);
+	if (state.status === "dismissed") return null;
 	if (state.status === "sent")
 		return (
 			<p
 				role="status"
-				className="self-center px-2 text-sm text-[var(--text-secondary)]"
+				className="commentary-feedback min-w-0 flex-1 self-center px-2 text-sm leading-5 line-clamp-2 text-[var(--text-secondary)]"
+				style={{ animationDuration: `${feedbackConfirmationMs}ms` }}
 			>
 				{t("commentaryChat.feedbackSent")}
 			</p>

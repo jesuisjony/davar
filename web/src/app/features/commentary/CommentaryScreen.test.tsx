@@ -19,7 +19,7 @@ import { useScreenNavigation } from "../reader/useScreenNavigation";
 import { Commentary } from "./CommentaryScreen";
 
 installTestDom("http://localhost:5300/commentary");
-const { act, cleanup, fireEvent, render, waitFor, within } = await import(
+const { act, cleanup, fireEvent, render, waitFor, waitForElementToBeRemoved, within } = await import(
 	"@testing-library/react"
 );
 let request = spyOn(productApi, "request");
@@ -655,7 +655,7 @@ test("a rate limit keeps the question and retries it on request", async () => {
 	expect(questionsSent()).toEqual(["What is Abba?", "What is Abba?"]);
 });
 
-test("negative feedback sends the answer ID and note once without asking another question", async () => {
+test("negative feedback sends the answer ID and note once, then the confirmation disappears", async () => {
 	const thread = threadWith("Abba means father.", [source]);
 	thread.messages[1].generation = { prompt_version: "test-v1" };
 	serveChat(async () => ({}), thread);
@@ -676,6 +676,12 @@ test("negative feedback sends the answer ID and note once without asking another
 	await waitFor(() =>
 		expect(answer.getByText("Thanks, feedback sent")).toBeTruthy(),
 	);
+	await waitForElementToBeRemoved(
+		() => answer.queryByText("Thanks, feedback sent"),
+		{ timeout: 3500 },
+	);
+	expect(answer.queryByRole("button", { name: "Not helpful" })).toBeNull();
+	expect(answer.queryByRole("button", { name: "Write feedback" })).toBeNull();
 	expect(
 		request.mock.calls.filter(([path]) => path === "/answer-feedback"),
 	).toEqual([

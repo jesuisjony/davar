@@ -354,6 +354,21 @@ button,
 	background: var(--muted);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+	.commentary-feedback {
+		animation: commentary-feedback ease-in-out both;
+	}
+}
+
+@keyframes commentary-feedback {
+	0%, 100% {
+		opacity: 0;
+	}
+	10%, 90% {
+		opacity: 1;
+	}
+}
+
 .commentary-thinking {
 	background-image: linear-gradient(
 		90deg,
