@@ -33,7 +33,38 @@ export function savePendingAssemblyCode(code: string) {
 export function clearPendingAssemblyCode() {
 	try {
 		window.sessionStorage.removeItem(PENDING_CODE_KEY);
+		window.localStorage.removeItem(EMAIL_INVITATION_KEY);
 	} catch {
 		// Storage may be disabled after the code was saved.
 	}
+}
+
+const EMAIL_INVITATION_KEY = "davar.assemblies.emailInvitation";
+
+export function rememberEmailInvitation() {
+	const code = loadPendingAssemblyCode();
+	if (!code) return;
+	try {
+		window.localStorage.setItem(
+			EMAIL_INVITATION_KEY,
+			JSON.stringify({
+				code,
+				expiresAt: Date.now() + 10 * 60 * 1000,
+			}),
+		);
+	} catch {}
+}
+
+export function restoreEmailInvitation() {
+	if (loadPendingAssemblyCode()) return;
+	try {
+		const stored = window.localStorage.getItem(EMAIL_INVITATION_KEY);
+		if (!stored) return;
+		const { code, expiresAt } = JSON.parse(stored);
+		if (typeof code === "string" && expiresAt > Date.now()) {
+			savePendingAssemblyCode(code);
+		} else {
+			window.localStorage.removeItem(EMAIL_INVITATION_KEY);
+		}
+	} catch {}
 }

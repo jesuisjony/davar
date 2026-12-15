@@ -17,11 +17,13 @@ export function ProductSignIn({
 	busy,
 	run,
 	onStatus,
+	onEmailSent,
 }: {
 	language: AppLanguage;
 	account: Account | null;
 	busy: boolean;
 	run: (action: () => Promise<void>) => Promise<void>;
+	onEmailSent?: () => void;
 	onStatus: (message: string) => void;
 }) {
 	const [email, setEmail] = useState("");
@@ -73,8 +75,10 @@ export function ProductSignIn({
 					},
 				},
 			);
-			if (provider === "email") onStatus(t("settings.account.emailSent"));
-			else window.location.assign(result.authorization_url);
+			if (provider === "email") {
+				onEmailSent?.();
+				onStatus(t("settings.account.emailSent"));
+			} else window.location.assign(result.authorization_url);
 		});
 	}
 

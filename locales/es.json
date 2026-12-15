@@ -357,6 +357,7 @@
       "linkDescription": "Vincular otro método de inicio de sesión",
       "emailLabel": "Correo electrónico",
       "emailAction": "Enviar enlace mágico",
+      "expiredLink": "Este enlace de inicio de sesión venció o ya se usó. Ingresa tu correo para solicitar otro enlace.",
       "emailSent": "Revisa tu correo para encontrar el enlace de inicio de sesión.",
       "unavailable": "No se pudo iniciar sesión. Inténtalo de nuevo.",
       "signOut": "Cerrar sesión",

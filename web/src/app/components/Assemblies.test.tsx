@@ -1020,3 +1020,73 @@ describe("Qahal v2 owner decisions", () => {
 		);
 	});
 });
+
+async function assembliesSignIn() {
+	const { ProductScreen } = await import("./ProductScreen");
+	const { webSession } = await import("../services/productApi");
+	request.mockImplementation(async (path) => {
+		switch (path) {
+			case "/capabilities":
+				return { flags: { assemblies: true, account_sign_in: true } } as never;
+			case "/auth/providers":
+				return { providers: [{ id: "email", available: true }] } as never;
+			case "/auth/email/start":
+				return { email_sent: true } as never;
+			case "/auth/exchange":
+				return { token: crypto.randomUUID() } as never;
+			case "/account":
+				return { ...reader, admitted: false } as never;
+			case "/account/admission":
+				return reader as never;
+			default:
+				return { assemblies: [local], people: [] } as never;
+		}
+	});
+	const screen = <ProductScreen screen="assemblies" language="en" />;
+	return { screen, webSession };
+}
+
+test("used email links offer a new link without requiring an access code", async () => {
+	const { screen } = await assembliesSignIn();
+	dom.history.replaceState(null, "", "?error=expired_or_used_link");
+	const ui = render(screen);
+	expect((await ui.findByRole("alert")).textContent).toContain(
+		"has expired or was already used",
+	);
+	expect(dom.location.search).toBe("");
+	fireEvent.change(ui.getByLabelText("Email"), {
+		target: { value: "reader@example.test" },
+	});
+	fireEvent.click(ui.getByRole("button", { name: "Send magic link" }));
+	await ui.findByText("Check your email for a sign-in link.");
+	expect(request.mock.calls.some(([path]) => path === "/auth/exchange")).toBe(
+		false,
+	);
+});
+
+test("opening the email in a fresh tab redeems the invitation and opens assemblies", async () => {
+	const { screen, webSession } = await assembliesSignIn();
+	const first = render(screen);
+	fireEvent.change(await first.findByRole("textbox", { name: "Access code" }), {
+		target: { value: "01234567" },
+	});
+	fireEvent.change(await first.findByLabelText("Email"), {
+		target: { value: "reader@example.test" },
+	});
+	fireEvent.click(first.getByRole("button", { name: "Send magic link" }));
+	await first.findByText("Check your email for a sign-in link.");
+	first.unmount();
+	dom.sessionStorage.clear();
+	dom.history.replaceState(null, "", `?code=${crypto.randomUUID()}`);
+	const next = render(screen);
+	await next.findByRole("heading", { name: "Local QA" });
+	expect(next.queryByRole("textbox", { name: "Access code" })).toBeNull();
+	expect(dom.location.search).toBe("");
+	expect(
+		request.mock.calls
+			.filter(([path]) => path === "/account/admission")
+			.map(([, options]) => options?.body),
+	).toEqual([{ code: "01234567" }]);
+	next.unmount();
+	await webSession.logout();
+});

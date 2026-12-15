@@ -121,12 +121,22 @@ function expiredOrUsed(attempt: AttemptRow): boolean {
 	);
 }
 
+function expiredLink(attempt: AttemptRow, allowedReturnUris?: string[]): string {
+	if (attempt.provider !== "email" || !allowedReturnUris?.includes(attempt.return_uri)) {
+		throw new DomainError("expired_or_used_link", 401);
+	}
+	const uri = new URL(attempt.return_uri);
+	uri.searchParams.set("error", "expired_or_used_link");
+	return uri.toString();
+}
+
 export async function finishAuthentication(
 	db: DatabaseOrTx,
 	input: {
 		provider: string;
 		state: string | null | undefined;
 		code?: string | null;
+		expiredLinkReturnUris?: string[];
 		apiPublicUrl: string;
 		primaryKey: string;
 		deterministicKey: string;
@@ -145,7 +155,7 @@ export async function finishAuthentication(
 	)) as unknown as AttemptRow[];
 	const draft = preview[0];
 	if (!draft) throw new DomainError("not_found", 404);
-	if (expiredOrUsed(draft)) throw new DomainError("expired_or_used_link", 401);
+	if (expiredOrUsed(draft)) return expiredLink(draft, input.expiredLinkReturnUris);
 	let subject: string;
 	if (input.provider === "email") {
 		const email = await dec(draft.email, keys);
@@ -170,9 +180,7 @@ export async function finishAuthentication(
 		)) as unknown as AttemptRow[];
 		const attempt = rows[0];
 		if (!attempt) throw new DomainError("not_found", 404);
-		if (expiredOrUsed(attempt)) {
-			throw new DomainError("expired_or_used_link", 401);
-		}
+		if (expiredOrUsed(attempt)) return expiredLink(attempt, input.expiredLinkReturnUris);
 		const user = await resolveAccount(tx, {
 			provider: input.provider,
 			subject,
