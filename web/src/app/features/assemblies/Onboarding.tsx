@@ -241,7 +241,7 @@ export function AssemblyOnboarding({
 					onClick={() =>
 						run(() => save({ profile: { visibility_reviewed: true } }))
 					}
-					className="qahal-primary w-full"
+					className="qahal-primary qahal-visibility-continue w-full"
 				>
 					{t("assemblies.continue")}
 				</button>

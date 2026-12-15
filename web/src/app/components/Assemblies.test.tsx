@@ -899,7 +899,13 @@ test("Starting onboarding preserves negative answers and progresses through name
 		}),
 	);
 	expect(ui.getByText("Hidden by default")).toBeTruthy();
-	fireEvent.click(ui.getByRole("button", { name: "Continue" }));
+	const proceed = ui.getByRole("button", { name: "Continue" });
+	fireEvent.click(ui.getByRole("switch", { name: "Visible nearby" }));
+	expect(proceed.hasAttribute("disabled")).toBe(true);
+	await waitFor(() => expect(proceed.hasAttribute("disabled")).toBe(false));
+	expect(ui.getByRole("button", { name: "Continue" })).toBe(proceed);
+	expect(current.discoverable).toBe(true);
+	fireEvent.click(proceed);
 	await waitFor(() => expect(current.profile.visibility_reviewed).toBe(true));
 	expect(current.profile.answers).toEqual({ "1": false, "3": true });
 });

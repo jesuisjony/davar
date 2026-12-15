@@ -273,12 +273,14 @@ export function PrimaryButton({
 	label,
 	onPress,
 	disabled = false,
+	keepOpacity = false,
 	destructive = false,
 	testID,
 }: {
 	label: string;
 	onPress: () => void;
 	disabled?: boolean;
+	keepOpacity?: boolean;
 	destructive?: boolean;
 	testID?: string;
 }) {
@@ -292,7 +294,7 @@ export function PrimaryButton({
 			onPress={onPress}
 			style={({ pressed }) => ({
 				borderRadius: 16,
-				opacity: disabled ? 0.45 : pressed ? 0.8 : 1,
+				opacity: disabled && !keepOpacity ? 0.45 : pressed ? 0.8 : 1,
 				shadowColor: colors.shadowDark,
 				shadowOffset: { width: 2, height: 3 },
 				shadowOpacity: 0.4,

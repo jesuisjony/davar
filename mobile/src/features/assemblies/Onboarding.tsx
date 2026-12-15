@@ -230,6 +230,7 @@ export function Onboarding() {
 					</Text>
 					<PrimaryButton
 						label={t("assemblies.onboarding.continueToAssemblies")}
+						keepOpacity
 						disabled={busy}
 						onPress={() =>
 							void save({ profile: { visibility_reviewed: true } })
