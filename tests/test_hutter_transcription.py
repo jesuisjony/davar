@@ -111,3 +111,14 @@ def test_review_ledger_spans_all_27_books_and_keeps_verifiable_provenance():
     flagged = {(f["book"], f["chapter"], f["verse"]) for f in audit(ROOT)["findings"]
                if f["error_class"] == "pointing_unverified"}
     assert flagged == {key for key, row in governing.items() if row["review_status"] == "letters_confirmed"}
+
+
+def test_review_comparison_preserves_final_forms_and_separates_marks():
+    from scripts.hutter.review_queue import differences
+
+    assert differences("מלך", "מלכ") == ["consonants"]
+    assert differences("אָב", "אב") == ["marks"]
+    assert differences("א ב", "אב") == ["boundaries", "punctuation_or_spacing"]
+    assert differences("אב׃", "אב") == ["punctuation_or_spacing"]
+    assert differences("בָּ", "בָּ") == []
+    assert differences("אב", None) == []

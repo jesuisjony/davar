@@ -234,3 +234,32 @@ python -m scripts.hutter.review_morphology_api \\
 `error` rows must not be treated as mappings. Evaluate proposals against a
 held-out reviewed set before applying anything to the corpus. The prompt and
 parser enforce the closed candidate set, JSON shape, and explicit abstention.
+
+### Read-only review queue for #157 and #125
+
+Run `python -m scripts.hutter.review_queue > /tmp/hutter.json`. Add
+`--cache /path/to/dataset` for a local snapshot containing `hebrew/<book>/*.png`.
+Missing files stay outside verified_files. A hash mismatch aborts generation.
+The queue rebuilds the audit, lists structural and pointing flags before
+consonant disagreements, and retains crop coordinates, page hashes and stable
+finding IDs. Look up the two readings by ID in the transcription audit. An
+empty difference list can mean no whole-verse comparison is possible.
+A page hash authenticates bytes against the index only. Adjudicate in the
+existing disposition workflow. Never infer a historical variant from OCR.
+
+The separate mapping snapshot counts methods, including provisional assignments.
+Unresolved rows use one-based word positions and consonantal search forms.
+Pending IDs identify issues in the same verse, without implying token-level
+causation. An empty ID list does not establish a reviewed reading or definition.
+
+The [archive item](https://archive.org/details/hutter-polyglot) identifies
+the 1599 Nuremberg printed New Testament. Page 3 of its original
+`0.1 - Nuremburg cover page.pdf` (catalog SHA-1
+`c473bcfa1f67be4a35bc139fb83bec5c1fbf2b1e`) names Hutter and dates the
+twelve-language printing to 1599. Page 1 carries a Bristol Baptist College
+library stamp. This does not establish the full custody history or prove the
+identity of every derived crop. The historical printing is public domain.
+The archive metadata supplies no explicit scan license. The public
+[dataset](https://huggingface.co/datasets/jhonnyisaacc/hutter/tree/0448fc8161a2f612f19264569061679a06c34397)
+declares CC0-1.0 for its contribution. Do not extend that declaration to
+third-party material. The queue contains references and hashes without scans.
