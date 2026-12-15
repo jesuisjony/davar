@@ -6,6 +6,7 @@ import {
 	translationColumnWidth,
 	translationLineWidths,
 } from "./app/components/translationLines";
+import { mountAfterFonts } from "./readerFonts";
 
 const html = readFileSync(join(import.meta.dir, "..", "index.html"), "utf8");
 const source = html.match(
@@ -249,4 +250,32 @@ test("the opening verse leaves room for the desktop scroll hint only while the r
 	expect(showsHint(null)).toBe(true);
 	expect(showsHint({ desktopScrollHintCount: 4 })).toBe(true);
 	expect(showsHint({ desktopScrollHintCount: 5 })).toBe(false);
+});
+
+test("the reader shares the overlay font barrier on a cold start", async () => {
+	const main = readFileSync(join(import.meta.dir, "main.tsx"), "utf8");
+	const mounted: string[] = [];
+	expect(main).toContain("mountAfterFonts(ready");
+	expect(main).toContain(".__davarReaderFonts");
+	expect(source).toContain("globalThis.__davarReaderFonts = fontsReady");
+	const { promise, resolve } = Promise.withResolvers<void>();
+	mountAfterFonts(promise, () => mounted.push("reader"));
+	expect(mounted).toEqual([]);
+	resolve();
+	await promise;
+	expect(mounted).toEqual(["reader"]);
+	mountAfterFonts(undefined, () => mounted.push("other route"));
+	expect(mounted).toEqual(["reader", "other route"]);
+});
+
+test("critical fonts resolve locally even without the external stylesheet", () => {
+	const rules =
+		html.match(/<style id="davar-fonts">([\s\S]*?)<\/style>/)?.[1] ?? "";
+	for (const face of ["cardo-hebrew", "suez-one-hebrew", "inter-latin"]) {
+		expect(rules).toContain(`/fonts/reader/${face}-`);
+	}
+	for (const [, path] of rules.matchAll(/url\("(\/fonts\/reader\/[^"]+)"\)/g)) {
+		const bytes = readFileSync(join(import.meta.dir, "../public", path));
+		expect(bytes.subarray(0, 4).toString()).toBe("wOF2");
+	}
 });
