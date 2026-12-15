@@ -43,19 +43,30 @@ class RetryLater(Exception):
     pass
 
 
-class Provider(Protocol):
+class Generator(Protocol):
     revision: str
     def generate(self, request: dict) -> dict: ...
+
+
+class Evaluator(Protocol):
+    revision: str
     def decide(self, request: dict) -> dict: ...
 
 
 @dataclass(frozen=True)
 class OpenRouter:
+    snapshots = ("anthropic/claude-4.5-haiku-20251001", "openai/gpt-4.1-mini-2025-04-14")
     revision: str
     transport: Callable[[dict], tuple[int, dict]]
 
+    def __post_init__(self):
+        if self.revision not in self.snapshots and self.revision != "fixture@revision":
+            raise ValueError("unknown model snapshot")
+
     def _call(self, request):
-        payload = {"model": self.revision, "response_format": {"type": "json_object"},
+        payload = {"model": self.revision, "max_tokens": 256, "temperature": 0,
+                   "provider": {"data_collection": "deny", "require_parameters": True},
+                   "response_format": {"type": "json_object"},
                    "messages": [{"role": "user", "content": encode(request).decode()}]}
         status, response = self.transport(payload)
         if status == 429 or 500 <= status < 600:
@@ -108,7 +119,8 @@ def invoke(root, provider, request, wait):
     path = root / "runs" / (identity + ".json")
     if path.exists():
         record = json.loads(path.read_bytes())
-        if record["request"] != request or digest(record["response"]) != record["responseDigest"]:
+        if (set(record) != {"request", "response", "responseDigest"} or record["request"] != request
+                or digest(record["response"]) != record["responseDigest"]):
             raise ValueError("stale run")
         validate(request, record["response"])
         return record
@@ -127,8 +139,8 @@ def invoke(root, provider, request, wait):
     return record
 
 
-def run(root: Path, packet: dict, generator: Provider | None = None,
-        evaluator: Provider | None = None, wait=sleep):
+def run(root: Path, packet: dict, generator: Generator | None = None,
+        evaluator: Evaluator | None = None, wait=sleep):
     source = evidence(packet)
     store(root / "evidence" / (source + ".json"), packet)
     results = []
@@ -182,6 +194,8 @@ def record_review(root: Path, row: dict, review: Review):
         raise ValueError("review does not match the evidence and candidate")
     if (root / "queue" / (digest(row) + ".json")).read_bytes() != encode(row):
         raise ValueError("queue changed")
+    if (root / "evidence" / (review["evidenceDigest"] + ".json")).read_bytes() != encode(pilot()):
+        raise ValueError("archived evidence changed")
     identity = row["requestDigest"]
     if len(identity) != 64 or not all(c in "0123456789abcdef" for c in identity):
         raise ValueError("invalid digest")

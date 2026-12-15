@@ -26,4 +26,20 @@ For the external study, inspect [the exact paragraph](https://github.com/jesuisj
 
 Run `python3 -m scripts.translation_review <new-output-directory>` from the checkout root. The command uses synthetic Spanish placeholder wording only. It saves the evidence packet, validated requests and responses, and separate review tasks for verse text and lexical definition. Rerun with the same directory to reuse completed stages. Use a fresh directory for an independent attempt. Corrupt records stop automatic reuse. Keep those records for inspection.
 
-The Python interface accepts generation and selection providers independently. The OpenRouter adapter takes an injected transport and a pinned revision. The offline tests simulate transient service responses. No production provider transport is configured. Do not send licensed evidence externally without clearance. A named human review must match the exact packet and candidate. The pilot cannot publish because required witnesses and publication rights remain unresolved. The CLI never records an approval on its own.
+The Python interface accepts generation and selection providers independently. The OpenRouter adapter takes an injected transport and a pinned revision. The offline tests simulate transient service responses. The Romans command has no live transport. Do not send licensed evidence externally without clearance. A named human review must match the exact packet and candidate. The pilot cannot publish because required witnesses and publication rights remain unresolved. The CLI never records an approval on its own.
+
+## Synthetic gateway check
+
+Bind the Codex Vault secret to `OPENROUTER_API_KEY` at runtime. Keep it out of shell history, files, CI and logs. Use a private, trusted directory outside the checkout for each experiment. Running the following command can incur charges.
+
+```sh
+python3 -m scripts.translation_smoke /path/to/private/run --live-synthetic
+```
+
+Only the fixed notebook sentence is in scope. The script requests Claude Haiku 4.5 (20251001) and independently asks GPT-4.1 mini (2025-04-14) to select, reject or defer. It checks the dated slugs against the OpenRouter catalog, including the mapping when the response uses a shorter ID. It denies provider data collection, disables redirects and limits each completion to 256 tokens. These controls do not grant evidence rights.
+
+Inspect `runs/` for validated requests and responses and `synthetic/` for the unpublished outcome. Compare candidate and decision digests on replay. Cached stages require no key. Simulated tests use a separate directory. Changing the workflow, code, prompt, model or source invalidates reuse. A new directory creates a fresh, potentially different sample. Use one writer per directory. Interrupted calls without a persisted response may be billed again. Inspect usage before retrying an ambiguous failure.
+
+Each file under `usage/` describes one attempted stage, including retries. Group by request digest, sum reported cost (USD) and token counts, and report missing values separately. Latency includes catalog lookup. HTTP 429 and 5xx allow two retries with one and two second waits. Other errors stop the job. Keep failed attempts for audit. A selection measures format compliance only. It cannot approve or publish a translation.
+
+Before adding a live corpus route, record external-processing rights for each exact source and field, preregister the comparison and obtain budget approval. Keep human decisions bound to the original evidence and candidate digests. The offline review API appends each decision, including rejections, without changing source or release state.
