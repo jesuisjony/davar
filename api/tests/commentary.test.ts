@@ -396,7 +396,7 @@ describe("conversations", () => {
 		const scripted = generatorFor(GRACE_ANSWER);
 		const { app } = makeTestContext(scripted);
 		const { headers } = await identified();
-		const { status } = await ask(app, headers, { content: "Hello", request_id: "locale_001", locale: "fr" });
+		const { status } = await ask(app, headers, { content: "Hello", request_id: "locale_001", locale: "de" });
 		expect(status).toBe(422);
 		expect(scripted.calls).toHaveLength(0);
 	});

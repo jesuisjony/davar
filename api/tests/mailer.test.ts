@@ -155,7 +155,8 @@ describe("sign-in mail transport", () => {
 	for (const [language, dir, subject, action, expiry, notice] of [
 		["es", "ltr", "Inicia sesión en Davar", "Iniciar sesión", "10 minutos y solo se puede usar una vez", "Si no solicitaste"],
 		["he", "rtl", "כניסה ל־Davar", "כניסה", "10 דקות וניתן להשתמש בו פעם אחת בלבד", "אם לא ביקשת"],
-		["fr", "ltr", "Sign in to Davar", "Sign in", "10 minutes and can be used only once", "If you didn’t request"],
+		["fr", "ltr", "Connexion à Davar", "Se connecter", "10 minutes et ne peut servir qu’une fois", "Si vous n’avez pas demandé"],
+		["de", "ltr", "Sign in to Davar", "Sign in", "10 minutes and can be used only once", "If you didn’t request"],
 	] as const) {
 		test(`both email parts use the expected copy for ${language}`, async () => {
 			using post = spyOn(globalThis, "fetch").mockResolvedValue(new Response());
