@@ -440,20 +440,8 @@ export function AssembliesWorkspace({
 				</>
 			) : (
 				<>
-					<label className="qahal-input-wrap">
-						<Search size={16} aria-hidden="true" />
-						<input
-							type="search"
-							aria-label={t("assemblies.v2.searchPlaceholder")}
-							placeholder={t("assemblies.v2.searchPlaceholder")}
-							value={query}
-							onChange={(e) => setQuery(e.target.value)}
-							className="qahal-input"
-						/>
-					</label>
-
 					<div className="space-y-3">
-						<div className="qahal-tabs">
+						<div className="grid grid-cols-2 gap-1 rounded-xl bg-[var(--border)] p-1">
 							<button
 								type="button"
 								aria-pressed={kind === "in_person"}
@@ -462,7 +450,7 @@ export function AssembliesWorkspace({
 									setKind("in_person");
 									setManaged(null);
 								}}
-								className={`qahal-tab ${kind === "in_person" ? "qahal-tab--active" : ""}`}
+								className="min-h-10 rounded-lg text-sm font-medium text-[var(--text-secondary)] aria-pressed:bg-[var(--background)] aria-pressed:text-[var(--accent-deep)] aria-pressed:shadow-sm"
 							>
 								{t("assemblies.kind.in_person")}
 							</button>
@@ -474,18 +462,31 @@ export function AssembliesWorkspace({
 									setKind("online");
 									setManaged(null);
 								}}
-								className={`qahal-tab ${kind === "online" ? "qahal-tab--active" : ""}`}
+								className="min-h-10 rounded-lg text-sm font-medium text-[var(--text-secondary)] aria-pressed:bg-[var(--background)] aria-pressed:text-[var(--accent-deep)] aria-pressed:shadow-sm"
 							>
 								{t("assemblies.kind.online")}
 							</button>
 						</div>
+
+						<label className="qahal-input-wrap">
+						<Search size={16} aria-hidden="true" />
+						<input
+							type="search"
+							aria-label={t("assemblies.v2.searchPlaceholder")}
+							placeholder={t("assemblies.v2.searchPlaceholder")}
+							value={query}
+							onChange={(e) => setQuery(e.target.value)}
+							className="qahal-input"
+						/>
+					</label>
 
 						{kind === "in_person" ? (
 							<div className="space-y-3">
 								<button
 									type="button"
 									onClick={() => setAreaOpen((prev) => !prev)}
-									className="inline-flex items-center gap-1.5 text-[13px] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+									aria-expanded={areaOpen || !hasLocation}
+									className="flex w-full min-h-10 items-center gap-2 text-sm text-[var(--text-secondary)]"
 								>
 									<MapPin size={14} aria-hidden="true" />
 									<span>
@@ -494,6 +495,7 @@ export function AssembliesWorkspace({
 											distance: radius,
 										})}
 									</span>
+									<span className="ms-auto font-medium text-[var(--accent-deep)]">{t("assemblies.v2.changeArea")}</span>
 								</button>
 
 								{areaOpen || !hasLocation ? (
@@ -553,12 +555,6 @@ export function AssembliesWorkspace({
 						</p>
 					) : null}
 
-					{profile.experience === "starting" ? (
-						<p className="text-[14px] text-[var(--text-secondary)]">
-							{t("assemblies.discovery.startingNotice")}
-						</p>
-					) : null}
-
 					{searching ? (
 						<div
 							className="space-y-3"
@@ -583,8 +579,8 @@ export function AssembliesWorkspace({
 						</div>
 					) : null}
 
-					{searched && !discovered.length ? (
-						<div role="status" className="qahal-card space-y-1.5">
+					{searched && !discovered.length && !people.length && (kind === "online" || !areaOpen) ? (
+						<div role="status" className="space-y-2 rounded-2xl border border-[var(--border)] px-5 py-7 text-center">
 							<p className="text-[15px] font-semibold">
 								{kind === "online"
 									? t("assemblies.v2.noOnlineTitle")
@@ -593,17 +589,15 @@ export function AssembliesWorkspace({
 							<p className="text-[14px] text-[var(--text-secondary)]">
 								{t("assemblies.discovery.empty")}
 							</p>
-							<button
-								type="button"
-								onClick={() =>
-									kind === "online" ? void run(search) : setAreaOpen(true)
-								}
-								className="qahal-quiet"
-							>
-								{kind === "online"
-									? t("assemblies.discovery.refresh")
-									: t("assemblies.v2.changeArea")}
-							</button>
+							{query.trim() ? (
+								<button type="button" onClick={() => setQuery("")} className="qahal-quiet">
+									{t("assemblies.discovery.find")}
+								</button>
+							) : kind === "online" ? (
+								<button type="button" onClick={() => void run(search)} className="qahal-quiet">
+									{t("assemblies.discovery.refresh")}
+								</button>
+							) : null}
 						</div>
 					) : null}
 
@@ -615,7 +609,13 @@ export function AssembliesWorkspace({
 						onSelect={(assembly) => setSelectedId(assembly.id)}
 					/>
 
-					{!areaOpen && hasLocation && kind === "in_person" ? (
+					{profile.experience === "starting" ? (
+						<p className="text-[14px] text-[var(--text-secondary)]">
+							{t("assemblies.discovery.startingNotice")}
+						</p>
+					) : null}
+
+					{!searched && !searching && !areaOpen && hasLocation && kind === "in_person" ? (
 						<button
 							type="button"
 							disabled={busy || searching}
@@ -630,7 +630,7 @@ export function AssembliesWorkspace({
 
 		body = (
 			<>
-				<div className="qahal-desk">
+				<div className={selectedAssembly ? "qahal-desk" : "max-w-xl pt-4"}>
 					<aside className="qahal-rail">
 						{rail}
 						{canCreateAssembly(account) ? (

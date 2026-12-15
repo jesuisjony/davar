@@ -185,6 +185,9 @@ describe("Assemblies discovery and membership UI", () => {
 			expect(ui.getByText("No assemblies found for this search.")).toBeTruthy(),
 		);
 		expect(ui.queryByRole("alert")).toBeNull();
+		expect(ui.queryByRole("button", { name: "Find assemblies" })).toBeNull();
+		fireEvent.click(ui.getByText("Change area"));
+		expect(ui.getByRole("slider")).toBeTruthy();
 	});
 	test("late local results cannot replace the newer online search", async () => {
 		let resolveLocal: (value: unknown) => void = () => {};
@@ -1030,6 +1033,7 @@ describe("Hebrew assemblies workspace", () => {
 		expect(
 			ui.getByRole("button", { name: he.assemblies.kind.in_person }),
 		).toBeTruthy();
+		fireEvent.click(ui.getByText(he.assemblies.v2.changeArea));
 		expect(
 			ui.getByRole("button", { name: he.assemblies.discovery.find }),
 		).toBeTruthy();
