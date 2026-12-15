@@ -1,5 +1,7 @@
+import { productApi } from "../../services/productApi";
+import { checkAssemblyName } from "@davar/shared/assemblyName";
 import { Check, UserRound } from "lucide-react";
-import { type ReactNode, useState } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 import type { Account } from "@davar/shared/productContracts";
 import {
 	qahalQuestionIds,
@@ -35,6 +37,11 @@ export function AssemblyOnboarding({
 	);
 	const keys = qahalQuestionIds(profile.experience);
 	const next = keys.find((key) => profile.answers?.[key] === undefined);
+	const [hint, setHint] = useState("");
+	const checkingName = step === "name";
+	useEffect(() => {
+		if (checkingName) return checkAssemblyName(productApi, name, language, setHint);
+	}, [checkingName, name, language]);
 
 	function optionRow(
 		label: string,
@@ -162,6 +169,7 @@ export function AssemblyOnboarding({
 						/>
 					</span>
 				</label>
+				<p role="status" className="min-h-5 text-sm text-[var(--text-secondary)]">{hint}</p>
 				<p className="text-[13px] text-[var(--text-secondary)]">
 					{t("assemblies.onboarding.genderNote")}
 				</p>

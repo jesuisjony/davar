@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { checkAssemblyName } from "@davar/shared/assemblyName";
+import { useEffect, useState } from "react";
 import { Text, View } from "react-native";
 import { UserRound } from "lucide-react-native";
 import {
@@ -44,7 +45,7 @@ export function Onboarding() {
 	const account = useSession((s) => s.account)!;
 	const refresh = useSession((s) => s.refresh);
 	const { colors, rtl } = useProductStyle();
-	const { t } = useTranslation();
+	const { t, language } = useTranslation();
 	const [name, setName] = useState(
 		account.display_name === "Reader" ? "" : account.display_name,
 	);
@@ -53,6 +54,11 @@ export function Onboarding() {
 	const profile = account.profile;
 	const questions = qahalQuestionIds(profile.experience);
 	const next = questions.find((key) => profile.answers?.[key] === undefined);
+	const [hint, setHint] = useState("");
+	const checkingName = !!profile.experience && !next && !profile.gender;
+	useEffect(() => {
+		if (checkingName) return checkAssemblyName(productApi, name, language, setHint);
+	}, [checkingName, name, language]);
 
 	async function save(body: unknown) {
 		setBusy(true);
@@ -165,6 +171,7 @@ export function Onboarding() {
 						onChange={setName}
 						leading={<UserRound size={16} color={colors.textSecondary} />}
 					/>
+					<View accessibilityLiveRegion="polite" style={{ minHeight: 20 }}><Copy>{hint}</Copy></View>
 					<StepCaption compact>{t("assemblies.onboarding.genderNote")}</StepCaption>
 					<View>
 						<OptionRow
