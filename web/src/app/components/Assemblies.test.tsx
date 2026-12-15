@@ -636,7 +636,9 @@ describe("Assemblies leader path and notifications", () => {
 		fireEvent.change(ui.getByLabelText("Find a verified leader"), {
 			target: { value: " Ana Levi " },
 		});
-		fireEvent.click(ui.getByRole("button", { name: "Find leader" }));
+		await act(async () => {
+			fireEvent.click(ui.getByRole("button", { name: "Find leader" }));
+		});
 		await waitFor(() =>
 			expect(ui.getByRole("button", { name: "Ana Levi · Haifa" })).toBeTruthy(),
 		);
@@ -645,7 +647,9 @@ describe("Assemblies leader path and notifications", () => {
 				([path]) => path === "/assemblies/leaders?q=Ana%20Levi",
 			),
 		).toBe(true);
-		fireEvent.click(ui.getByRole("button", { name: "Ana Levi · Haifa" }));
+		await act(async () => {
+			fireEvent.click(ui.getByRole("button", { name: "Ana Levi · Haifa" }));
+		});
 		await waitFor(() =>
 			expect(ui.queryByRole("button", { name: "Ana Levi · Haifa" })).toBeNull(),
 		);
