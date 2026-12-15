@@ -69,7 +69,7 @@ export function ProductSignIn({
 					body: {
 						return_uri: window.location.origin + window.location.pathname,
 						link: !!account,
-						...(provider === "email" && { email: email.trim() }),
+						...(provider === "email" && { email: email.trim(), language }),
 					},
 				},
 			);

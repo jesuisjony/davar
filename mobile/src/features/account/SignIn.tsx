@@ -23,7 +23,7 @@ export function SignIn({
 	const [status, setStatus] = useState("");
 	const [busy, setBusy] = useState(false);
 	const { capabilities } = useProductCapabilities();
-	const { t } = useTranslation();
+	const { t, language } = useTranslation();
 	const { colors } = useProductStyle();
 	const [available, setAvailable] = useState<Set<SignInProvider>>();
 	const enabled = capabilities.flags.account_sign_in;
@@ -64,7 +64,7 @@ export function SignIn({
 				public: !link,
 				body: {
 					return_uri: returnUri,
-					...(provider === "email" && { email: email.trim() }),
+					...(provider === "email" && { email: email.trim(), language }),
 					link,
 					notification_consent: telegramNotifications,
 				},

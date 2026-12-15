@@ -84,11 +84,12 @@ describe("email magic link state machine", () => {
 		const start = await app.request("/api/v1/auth/email/start", {
 			method: "POST",
 			headers: { "Content-Type": "application/json" },
-			body: JSON.stringify({ return_uri: "davar://auth/callback", email: "Reader@Example.org" }),
+			body: JSON.stringify({ return_uri: "davar://auth/callback", email: "Reader@Example.org", language: "he" }),
 		});
 		expect(start.status).toBe(200);
 		expect(await start.json()).toEqual({ email_sent: true });
 		expect(outbox).toHaveLength(1);
+		expect(outbox[0]?.subject).toBe("כניסה ל־Davar");
 		const url = outbox[0]?.body.split(/\s/).find((word) => word.startsWith("http")) ?? "";
 		const state = new URL(url).searchParams.get("state") ?? "";
 		expect(state.length).toBeGreaterThan(10);
