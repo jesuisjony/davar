@@ -125,6 +125,20 @@ describe("Assemblies discovery and membership UI", () => {
 			ui.getByLabelText("Share my Telegram contact").hasAttribute("disabled"),
 		).toBe(true);
 	});
+	test("nearby visibility changes only name and city sharing", async () => {
+		const ui = render(workspace(reader));
+		fireEvent.click(ui.getByRole("button", { name: "Settings" }));
+		const toggle = ui.getByRole("switch", { name: "Visible nearby" });
+		expect(toggle.getAttribute("aria-checked")).toBe("false");
+		expect(ui.getByText("Show nearby people my name and city.")).toBeTruthy();
+		fireEvent.click(toggle);
+		await waitFor(() =>
+			expect(request).toHaveBeenCalledWith("/account", {
+				method: "PATCH",
+				body: { discoverable: true },
+			}),
+		);
+	});
 	test("Starting users can browse without an impossible join action", async () => {
 		const account = {
 			...reader,
@@ -182,6 +196,7 @@ describe("Assemblies discovery and membership UI", () => {
 		);
 		const ui = render(workspace(reader));
 		fireEvent.click(ui.getByRole("button", { name: "Discover" }));
+		expect(ui.getByText("Loading assemblies…")).toBeTruthy();
 		request.mockResolvedValueOnce({
 			assemblies: [
 				{ ...local, id: "online", name: "Online QA", kind: "online" },
@@ -986,9 +1001,11 @@ describe("Hebrew assemblies workspace", () => {
 		await waitFor(() =>
 			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
 		);
-		const status = ui.getByText(
-			`Buenos Aires · ${he.assemblies.membership.not_member} · 0 ק״מ`,
+		const status = ui.getByRole("button", { name: /Local QA/ });
+		expect(status.textContent).toContain(
+			`Buenos Aires · ${he.assemblies.discovery.underOneKm}`,
 		);
+		expect(status.textContent).toContain(he.assemblies.membership.not_member);
 		expect(direction(status)).toBe("rtl");
 		const join = ui.getByRole("button", { name: he.assemblies.card.join });
 		expect(join.textContent).toMatch(hebrew);

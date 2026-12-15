@@ -15,7 +15,7 @@ import {
 	ChevronRight,
 	X,
 } from "lucide-react-native";
-import { useProductStyle } from "../product/ui";
+import { Card, useProductStyle } from "../product/ui";
 
 export function BackLink({
 	label,
@@ -160,6 +160,7 @@ export function ListRow({
 	trailing,
 	onPress,
 	testID,
+	card = false,
 }: {
 	leading: ReactNode;
 	title: string;
@@ -167,6 +168,7 @@ export function ListRow({
 	trailing?: ReactNode;
 	onPress?: () => void;
 	testID?: string;
+	card?: boolean;
 }) {
 	const { colors, rtl } = useProductStyle();
 	const Chevron = rtl ? ChevronLeft : ChevronRight;
@@ -176,8 +178,8 @@ export function ListRow({
 				flexDirection: rtl ? "row-reverse" : "row",
 				alignItems: "center",
 				gap: 16,
-				paddingVertical: 16,
-				borderBottomWidth: 1,
+				paddingVertical: card ? 0 : 16,
+				borderBottomWidth: card ? 0 : 1,
 				borderColor: colors.border,
 			}}
 		>
@@ -191,15 +193,17 @@ export function ListRow({
 		</View>
 	);
 
-	if (!onPress) return inner;
+	const content = card ? <Card>{inner}</Card> : inner;
+	if (!onPress) return content;
 	return (
 		<Pressable
 			testID={testID}
 			accessibilityRole="button"
 			accessibilityLabel={title}
+			accessibilityHint={card && meta ? meta : undefined}
 			onPress={onPress}
 		>
-			{inner}
+			{content}
 		</Pressable>
 	);
 }
@@ -521,15 +525,14 @@ export function ToggleRow({
 			style={{
 				flexDirection: rtl ? "row-reverse" : "row",
 				alignItems: "center",
-				gap: 16,
-				paddingVertical: 16,
-				borderBottomWidth: 1,
-				borderColor: colors.border,
+				gap: 12,
 			}}
 		>
 			<RowText title={title} description={description} titleSize={15} />
 			<Switch
 				accessibilityLabel={title}
+				accessibilityHint={description}
+				trackColor={{ true: colors.primaryDeep }}
 				disabled={disabled}
 				value={value}
 				onValueChange={onValueChange}

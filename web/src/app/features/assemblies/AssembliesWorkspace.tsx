@@ -46,6 +46,7 @@ import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import { productApi } from "../../services/productApi";
 import { AssemblyManagement } from "./AssemblyManagement";
 import { DiscoveryResults } from "./DiscoveryResults";
+import { NearbyVisibility } from "./NearbyVisibility";
 import { AssemblyOnboarding } from "./Onboarding";
 
 const assembliesApi = createAssembliesClient(productApi);
@@ -317,19 +318,13 @@ export function AssembliesWorkspace({
 					<p className="qahal-section-label mb-1">
 						{t("assemblies.v2.profile.title")}
 					</p>
-					<label className="qahal-toggle-row cursor-pointer">
-						<span className="text-[15px]">
-							{t("assemblies.workspace.visibleNearby")}
-						</span>
-						<input
-							type="checkbox"
-							disabled={busy}
-							checked={account.discoverable}
-							onChange={(e) =>
-								void run(() => save({ discoverable: e.target.checked }))
-							}
-						/>
-					</label>
+					<NearbyVisibility
+						label={t("assemblies.workspace.visibleNearby")}
+						description={t("assemblies.onboarding.shareYourNameCity")}
+						value={account.discoverable}
+						disabled={busy}
+						onChange={(discoverable) => void run(() => save({ discoverable }))}
+					/>
 					<label className="qahal-toggle-row cursor-pointer">
 						<span className="text-[15px]">
 							{t("assemblies.workspace.shareContact")}
@@ -565,12 +560,19 @@ export function AssembliesWorkspace({
 					) : null}
 
 					{searching ? (
-						<div role="status" aria-label={t("assemblies.discovery.loading")}>
-							<span className="sr-only">
+						<div
+							className="space-y-3"
+							role="status"
+							aria-label={t("assemblies.discovery.loading")}
+						>
+							<span className="qahal-section-label">
 								{t("assemblies.discovery.loading")}
 							</span>
 							{[0, 1, 2].map((i) => (
-								<div key={i} className="qahal-skeleton-row">
+								<div
+									key={i}
+									className="qahal-skeleton-row qahal-card motion-safe:animate-pulse"
+								>
 									<div className="qahal-skeleton-dot" />
 									<div className="flex-1 space-y-2">
 										<div className="qahal-skeleton-line w-40" />
@@ -582,7 +584,7 @@ export function AssembliesWorkspace({
 					) : null}
 
 					{searched && !discovered.length ? (
-						<div role="status" className="space-y-1.5 py-2">
+						<div role="status" className="qahal-card space-y-1.5">
 							<p className="text-[15px] font-semibold">
 								{kind === "online"
 									? t("assemblies.v2.noOnlineTitle")

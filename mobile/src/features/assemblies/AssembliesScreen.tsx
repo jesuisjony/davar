@@ -638,11 +638,13 @@ function AssembliesContent() {
 							{kind === "in_person" && !hasAssemblyLocation(account.profile) ? (
 								<Copy>{t("assemblies.discovery.cityRequired")}</Copy>
 							) : searching ? (
-								<View>
+								<Card>
+									<View accessibilityLiveRegion="polite">
+										<Copy>{t("assemblies.discovery.loading")}</Copy>
+									</View>
 									<SkeletonRow />
 									<SkeletonRow />
-									<SkeletonRow />
-								</View>
+								</Card>
 							) : (
 								<DiscoveryResults
 									assemblies={unpinnedAssemblies(account, assemblies)}
@@ -666,9 +668,10 @@ function AssembliesContent() {
 								onPress={() => setLinking(!linking)}
 							/>
 							{linking ? <SignIn link /> : null}
-							<View>
+							<Card>
 								<ToggleRow
 									title={t("assemblies.workspace.visibleNearby")}
+									description={t("assemblies.onboarding.shareYourNameCity")}
 									disabled={busy}
 									value={account.discoverable}
 									onValueChange={(value) =>
@@ -700,7 +703,7 @@ function AssembliesContent() {
 										})
 									}
 								/>
-							</View>
+							</Card>
 
 							{account.settings.telegram_notifications === true ? (
 								<QuietButton

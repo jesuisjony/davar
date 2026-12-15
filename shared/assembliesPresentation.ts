@@ -4,6 +4,13 @@ import { ProductApiError } from "./productClient";
 export const assemblySections = ["mine", "discover", "settings"] as const;
 export type AssemblySection = (typeof assemblySections)[number];
 
+export function assemblyDistanceBand(km: number) {
+  if (km < 1) return "assemblies.discovery.underOneKm";
+  if (km < 5) return "assemblies.discovery.oneToFiveKm";
+  if (km < 25) return "assemblies.discovery.fiveToTwentyFiveKm";
+  return "assemblies.discovery.twentyFiveKmPlus";
+}
+
 export function hasAssemblyLocation(profile: Account["profile"]) {
   return typeof profile.latitude === "number" && Number.isFinite(profile.latitude) &&
     typeof profile.longitude === "number" && Number.isFinite(profile.longitude);

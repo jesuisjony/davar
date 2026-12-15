@@ -8,7 +8,7 @@ import {
 import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { productApi, useSession } from "../account/session";
-import { Copy, useProductStyle } from "../product/ui";
+import { Card, Copy, useProductStyle } from "../product/ui";
 import { CityPicker } from "./CityPicker";
 import {
 	OptionRow,
@@ -196,13 +196,15 @@ export function Onboarding() {
 			) : (
 				<>
 					<StepCaption>{t("assemblies.onboarding.visibilityIntro")}</StepCaption>
-					<ToggleRow
-						title={t("assemblies.onboarding.visibleNearby")}
-						description={t("assemblies.onboarding.shareYourNameCity")}
-						value={account.discoverable}
-						disabled={busy}
-						onValueChange={(value) => void save({ discoverable: value })}
-					/>
+					<Card>
+						<ToggleRow
+							title={t("assemblies.onboarding.visibleNearby")}
+							description={t("assemblies.onboarding.shareYourNameCity")}
+							value={account.discoverable}
+							disabled={busy}
+							onValueChange={(value) => void save({ discoverable: value })}
+						/>
+					</Card>
 					<Text
 						style={{
 							fontFamily: "Inter_400Regular",

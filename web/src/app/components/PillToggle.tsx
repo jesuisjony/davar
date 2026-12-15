@@ -1,4 +1,6 @@
 interface PillToggleProps {
+	id?: string;
+	describedBy?: string;
 	label: string;
 	value: boolean;
 	onChange: (value: boolean) => void;
@@ -7,6 +9,8 @@ interface PillToggleProps {
 }
 
 export function PillToggle({
+	id,
+	describedBy,
 	label,
 	value,
 	onChange,
@@ -16,7 +20,9 @@ export function PillToggle({
 	return (
 		<button
 			type="button"
+			id={id}
 			role="switch"
+			aria-describedby={describedBy}
 			aria-label={label}
 			aria-checked={value}
 			disabled={disabled}

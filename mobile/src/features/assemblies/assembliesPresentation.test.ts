@@ -1,5 +1,5 @@
 import {describe, expect, test} from "bun:test";
-import {assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, canSeeEndorsements, createAssemblyLabel, hasAssemblyLocation, notificationText, type PinnedAssemblies, pinnedAssemblyIds, unpinnedAssemblies} from "@davar/shared/assembliesPresentation";
+import {assemblyDistanceBand, assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, canSeeEndorsements, createAssemblyLabel, hasAssemblyLocation, notificationText, type PinnedAssemblies, pinnedAssemblyIds, unpinnedAssemblies} from "@davar/shared/assembliesPresentation";
 import {createAssembliesClient} from "@davar/shared/assembliesClient";
 import {isCompleteAccessCode, normalizeAccessCode} from "@davar/shared/assemblyAccessCode";
 import type {Account, Assembly} from "@davar/shared/productContracts";
@@ -15,6 +15,11 @@ function english(key: string) {
 const account: Account = {id: "qa", display_name: "QA", admitted: true, onboarding_complete: true, leader_verified: false, providers: ["email"], profile: {experience: "experienced", gender: "female"}, settings: {}, settings_version: 0, consultations_remaining: 1, discoverable: false, contact_visible: false};
 const assembly: Assembly = {id: "local", name: "QA", kind: "in_person", city: "City", can_manage: false, member_state: "not_member", distance_km: null, meeting_url: null, established_year: null, leader_name: null, member_count: 0};
 describe("shared Assemblies behavior on mobile", () => {
+  test("nearby distance bands have translations at each boundary", () => {
+    expect([0, 0.9, 1, 4.9, 5, 24.9, 25, 100].map(km => english(assemblyDistanceBand(km)))).toEqual([
+      "Under 1 km", "Under 1 km", "1–5 km", "1–5 km", "5–25 km", "5–25 km", "25+ km", "25+ km",
+    ]);
+  });
   test("endorsements belong to the leader path and creation names its kind", () => {
     expect(canSeeEndorsements(account)).toBe(false);
     expect(canSeeEndorsements({...account, profile: {experience: "leader"}})).toBe(true);
