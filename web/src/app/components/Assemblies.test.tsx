@@ -867,11 +867,18 @@ test("Starting onboarding preserves negative answers and progresses through name
 	await waitFor(() =>
 		expect(ui.getByText("Question 1 of 2 · Progress saved")).toBeTruthy(),
 	);
-	fireEvent.click(ui.getByRole("button", { name: "No" }));
+	const no = ui.getByRole("button", { name: "No" });
+	fireEvent.click(no);
+	expect(no.getAttribute("aria-pressed")).toBe("true");
+	expect(no.querySelector(".qahal-radio--on svg")).toBeTruthy();
+	const yes = ui.getByRole("button", { name: "Yes" });
+	expect(yes.hasAttribute("disabled")).toBe(true);
+	fireEvent.click(yes);
 	await waitFor(() =>
 		expect(ui.getByText("Question 2 of 2 · Progress saved")).toBeTruthy(),
 	);
 	expect(current.profile.answers?.["1"]).toBe(false);
+	expect(ui.getByRole("button", { name: "No" }).getAttribute("aria-pressed")).toBe("false");
 	fireEvent.click(ui.getByRole("button", { name: "Yes" }));
 	await waitFor(() =>
 		expect(ui.getByRole("button", { name: "Male" })).toBeTruthy(),

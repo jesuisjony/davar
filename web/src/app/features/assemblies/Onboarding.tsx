@@ -1,5 +1,5 @@
 import { Check, UserRound } from "lucide-react";
-import { type ReactNode, useState } from "react";
+import { type ReactNode, useState, useEffect, useRef } from "react";
 import type { Account } from "@davar/shared/productContracts";
 import {
 	qahalQuestionIds,
@@ -36,19 +36,35 @@ export function AssemblyOnboarding({
 	const keys = qahalQuestionIds(profile.experience);
 	const next = keys.find((key) => profile.answers?.[key] === undefined);
 
+	const [choice, setChoice] = useState<string>();
+	const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+	useEffect(() => () => {
+		if (timer.current) clearTimeout(timer.current);
+		timer.current = null;
+	}, [step, next]);
+
 	function optionRow(
 		label: string,
 		description: string | null,
 		selected: boolean,
-		onClick: () => void,
+		onClick: () => Promise<void>,
 		disabled = false,
 	) {
+		selected = choice ? label === choice : selected;
 		return (
 			<button
 				type="button"
 				aria-label={label}
-				disabled={busy || disabled}
-				onClick={onClick}
+				aria-pressed={selected}
+				disabled={busy || disabled || !!choice}
+				onClick={() => {
+					if (timer.current) return;
+					setChoice(label);
+					timer.current = setTimeout(() => {
+						timer.current = null;
+						void onClick().finally(() => setChoice(undefined));
+					}, 240);
+				}}
 				className="qahal-option"
 			>
 				<span className="min-w-0 flex-1">
@@ -89,7 +105,7 @@ export function AssemblyOnboarding({
 								t(`assemblies.onboarding.experience.${experience}`),
 								t(hints[experience]),
 								profile.experience === experience,
-								() => void run(() => save({ profile: { experience } })),
+								() => run(() => save({ profile: { experience } })),
 							)}
 						</div>
 					))}
@@ -99,7 +115,7 @@ export function AssemblyOnboarding({
 	} else if (step === "questions" && next) {
 		body = (
 			<div className="max-w-lg mx-auto space-y-6 py-4">
-				<div key={next} className="qahal-question space-y-2">
+				<div className="space-y-2">
 					<h2 className="qahal-title grid">
 						{keys.map((key) => (
 							<span
@@ -124,7 +140,7 @@ export function AssemblyOnboarding({
 						t("assemblies.onboarding.hints.confess"),
 						false,
 						() =>
-							void run(() =>
+							run(() =>
 								save({
 									profile: { answers: { ...profile.answers, [next]: true } },
 								}),
@@ -135,7 +151,7 @@ export function AssemblyOnboarding({
 						t("assemblies.onboarding.hints.notReady"),
 						false,
 						() =>
-							void run(() =>
+							run(() =>
 								save({
 									profile: { answers: { ...profile.answers, [next]: false } },
 								}),
@@ -171,7 +187,7 @@ export function AssemblyOnboarding({
 						null,
 						false,
 						() =>
-							void run(() =>
+							run(() =>
 								save({ display_name: name, profile: { gender: "male" } }),
 							),
 						!name.trim(),
@@ -181,7 +197,7 @@ export function AssemblyOnboarding({
 						null,
 						false,
 						() =>
-							void run(() =>
+							run(() =>
 								save({ display_name: name, profile: { gender: "female" } }),
 							),
 						!name.trim() || profile.experience === "leader",
@@ -217,13 +233,13 @@ export function AssemblyOnboarding({
 					description={t("assemblies.onboarding.shareYourNameCity")}
 					value={account.discoverable}
 					disabled={busy}
-					onChange={(discoverable) => void run(() => save({ discoverable }))}
+					onChange={(discoverable) => run(() => save({ discoverable }))}
 				/>
 				<button
 					type="button"
 					disabled={busy}
 					onClick={() =>
-						void run(() => save({ profile: { visibility_reviewed: true } }))
+						run(() => save({ profile: { visibility_reviewed: true } }))
 					}
 					className="qahal-primary w-full"
 				>
@@ -233,5 +249,5 @@ export function AssemblyOnboarding({
 		);
 	}
 
-	return body;
+	return <div key={step === "questions" ? next : step} className="qahal-question">{body}</div>;
 }
