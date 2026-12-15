@@ -41,10 +41,11 @@ export function UpdatePrompt() {
         <View style={styles.content}>
           <View style={styles.header}>
             <Image
-              source={require("../../assets/images/davar_nobackground.png")}
+              source={require("../../assets/images/android-icon-monochrome.png")}
               resizeMode="contain"
               accessibilityRole="image"
               accessibilityLabel={t("settings.updates.prompt.logo")}
+              tintColor={themeMode === "dark" ? colors.background : undefined}
               style={styles.logo}
             />
           </View>
@@ -123,7 +124,6 @@ function createStyles(colors: ReturnType<typeof getColors>, isRTL: boolean) {
     logo: {
       width: 160,
       height: 160,
-      tintColor: colors.background,
     },
     message: {
       writingDirection,
