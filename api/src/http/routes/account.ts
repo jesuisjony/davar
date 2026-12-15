@@ -237,8 +237,9 @@ accountRoutes.post("/account/name-availability", async (c) => {
 				return c.json({ available: false });
 			}
 		}
-		if (page.length < 100) return c.json({ available: true });
-		cursor = page[page.length - 1].id;
+		const last = page.at(-1);
+		if (!last || page.length < 100) return c.json({ available: true });
+		cursor = last.id;
 	}
 });
 
