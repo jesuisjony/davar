@@ -220,6 +220,7 @@ describe("Assemblies discovery and membership UI", () => {
 				}),
 			),
 		);
+		expect(ui.queryByText("Local QA")).toBeNull();
 		expect(
 			ui.getByText("Select your city to search nearby assemblies."),
 		).toBeTruthy();

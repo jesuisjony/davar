@@ -173,12 +173,14 @@ export function AssembliesWorkspace({
 	}, [account, assemblies, query]);
 
 	useEffect(() => {
-		if (
-			section === "discover" &&
-			account.onboarding_complete &&
-			(kind === "online" || hasLocation)
-		)
-			void search();
+		if (section !== "discover" || !account.onboarding_complete) return;
+		if (kind === "in_person" && !hasLocation) {
+			setAssemblies([]);
+			setPeople([]);
+			setSearched(false);
+			return;
+		}
+		void search();
 		return () => {
 			searchVersion.current++;
 			setSearching(false);
