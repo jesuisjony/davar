@@ -204,7 +204,7 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 							aria-hidden="true"
 						/>
 						<h1
-							className="min-w-0 flex-1 text-[38px] leading-[1.12]"
+							className="min-w-0 flex-1 text-[38px] leading-[1.45]"
 							style={{ fontFamily: "Manrope, sans-serif" }}
 						>
 							{t("calendar.chooseCity").replaceAll("\n", " ")}
@@ -259,7 +259,6 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 						<p role="status">{t("calendar.searchUnavailable")}</p>
 					) : null}
 				</div>
-				<Caption>{t("calendar.cityHint")}</Caption>
 			</div>
 		);
 	else if (view === "sources")
