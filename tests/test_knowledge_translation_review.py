@@ -63,3 +63,118 @@ def test_human_review_is_bound_to_one_field_and_cannot_publish(tmp_path):
         record_review(tmp_path, definition, review)
     with pytest.raises(ValueError):
         record_review(tmp_path, text, {**review, "reviewer": ""})
+
+
+def test_synthetic_interrupted_evaluation_and_replay(tmp_path):
+    from scripts.translation_smoke import smoke, CLAUDE, GPT, SOURCE
+    calls = []
+
+    def send(payload):
+        model = payload["model"]
+        calls.append(model)
+        request = json.loads(payload["messages"][0]["content"])
+        assert request["source"] == SOURCE
+        assert "records" not in request and "Rom.6.14" not in str(payload)
+        assert payload["provider"]["data_collection"] == "deny"
+        if len(calls) == 2:
+            return 401, {"error": "sensitive"}
+        operation = Fixture().generate if model == CLAUDE else Fixture().decide
+        return 200, {"model": model, "usage": {"cost": 0.001, "private": "sensitive"},
+                     "choices": [{"message": {"content": json.dumps(operation(request))}}]}
+
+    with pytest.raises(ValueError):
+        smoke(tmp_path, send)
+    first = smoke(tmp_path, send)
+    replay = smoke(tmp_path, send)
+    assert calls == [CLAUDE, GPT, GPT]
+    assert first["publication"] == "unpublished"
+    assert first["attempts"][0]["cost"] == 0.001
+    assert {**first, "attempts": []} == replay
+    assert len(list((tmp_path / "simulation" / "usage").glob("*.json"))) == 3
+    assert all("sensitive" not in path.read_text() for path in tmp_path.rglob("*.json"))
+
+
+def test_synthetic_wrong_model_and_rate_limit(tmp_path):
+    from scripts.translation_smoke import smoke
+    from scripts.translation_review import RetryLater
+    waits = []
+    with pytest.raises(RetryLater):
+        smoke(tmp_path, lambda _: (429, {}), waits.append)
+    assert waits == [1, 2]
+    with pytest.raises(ValueError):
+        smoke(tmp_path, lambda _: (200, {"model": "auto"}))
+    assert not (tmp_path / "simulation" / "runs").exists()
+
+
+def test_review_rechecks_archived_evidence(tmp_path):
+    from scripts.translation_review import record_review
+    row = run(tmp_path, pilot(), Fixture())[0]
+    next((tmp_path / "evidence").glob("*.json")).write_text("{}")
+    with pytest.raises(ValueError):
+        record_review(tmp_path, row, dict(candidate=row["candidate"], evidenceDigest=row["evidenceDigest"],
+                      reviewer="fixture", rationale="test", reviewedAt="2026-01-01T00:00:00Z", state="approved"))
+
+
+def test_live_boundary_and_catalog(tmp_path, monkeypatch):
+    from scripts.translation_smoke import CLAUDE, post, resolve
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+    with pytest.raises(ValueError, match="synthetic input required"):
+        post({"messages": [{"content": json.dumps(pilot())}], "model": CLAUDE})
+    with pytest.raises(ValueError):
+        OpenRouter("anthropic/claude-haiku-4.5", post)
+    entry = {"id": "anthropic/claude-haiku-4.5", "canonical_slug": CLAUDE}
+    assert resolve(CLAUDE, entry["id"], [entry]) == CLAUDE
+    for catalog in ([], [entry, entry], [{**entry, "canonical_slug": "other"}]):
+        with pytest.raises(ValueError):
+            resolve(CLAUDE, entry["id"], catalog)
+
+
+def test_gateway_replay_without_binding(tmp_path, monkeypatch):
+    from io import BytesIO
+    from scripts import translation_smoke as gateway
+
+    class Response(BytesIO):
+        status = 200
+
+    class Gateway:
+        def open(self, request, timeout):
+            if isinstance(request, str):
+                return Response(json.dumps({"data": [
+                    {"id": "short", "canonical_slug": gateway.CLAUDE},
+                    {"id": "other", "canonical_slug": gateway.GPT}
+                ]}).encode())
+            assert request.full_url == "https://openrouter.ai/api/v1/chat/completions"
+            assert request.has_header("Authorization")
+            payload = json.loads(request.data)
+            task = json.loads(payload["messages"][0]["content"])
+            generate = task["stage"] == "generate"
+            output = Fixture().generate(task) if generate else Fixture().decide(task)
+            return Response(json.dumps({"model": "short" if generate else "other",
+                "choices": [{"message": {"content": json.dumps(output)}}]}).encode())
+
+    monkeypatch.setattr(gateway, "build_opener", lambda handler: Gateway())
+    monkeypatch.setenv("OPENROUTER_API_KEY", "synthetic-test-binding")
+    first = gateway.smoke(tmp_path)
+    monkeypatch.delenv("OPENROUTER_API_KEY")
+    assert gateway.smoke(tmp_path) == {**first, "attempts": []}
+    assert all("synthetic-test-binding" not in path.read_text() for path in tmp_path.rglob("*.json"))
+
+
+def test_synthetic_gateway_rejects_extra_data_before_authentication(tmp_path, monkeypatch):
+    from scripts import translation_smoke as gateway
+
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+
+    def transport(payload):
+        with pytest.raises(ValueError, match="binding unavailable"):
+            gateway.post(payload)
+        task = json.loads(payload["messages"][0]["content"])
+        for altered in (dict(task, extra="unapproved"), dict(task, prompt="unapproved")):
+            with pytest.raises(ValueError, match="synthetic input required"):
+                gateway.post(dict(payload, messages=[dict(role="user", content=gateway.encode(altered).decode())]))
+        with pytest.raises(ValueError, match="synthetic input required"):
+            gateway.post(dict(payload, provider={}))
+        response = Fixture().generate(task) if task["stage"] == "generate" else Fixture().decide(task)
+        return 200, {"model": payload["model"], "choices": [{"message": {"content": json.dumps(response)}}]}
+
+    gateway.smoke(tmp_path, send=transport)
