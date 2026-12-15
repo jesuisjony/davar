@@ -1,3 +1,9 @@
+import {
+	type FrenchEdition,
+	requestFrenchBook,
+	frenchVerses,
+} from "@davar/shared/frenchReader";
+import { fetchJson } from "../../services/staticDataFetch";
 import type { BesorahLanguage } from "@davar/shared/greekBesorah";
 import { GREEK_BESORAH_BOOK_NAMES } from "@davar/shared/greekBesorah";
 import type { Dispatch, SetStateAction } from "react";
@@ -139,9 +145,25 @@ export function useVerseLibrary({
 		translationExpected: paintSourceFirst && Boolean(hebrewTranslationLanguage),
 		hasBook: Boolean(currentBook),
 	});
-	const readerVerses = readerChapter.verses;
+	const frenchId = language === "fr" ? currentBook.trim().toLowerCase() : "";
+	const [edition, setEdition] = useState<FrenchEdition | null>(null);
+	useEffect(
+		() =>
+			requestFrenchBook(
+				frenchId,
+				(path) => fetchJson("/data/" + path),
+				setEdition,
+			),
+		[frenchId],
+	);
+	const readerVerses = useMemo(
+		() => frenchVerses(readerChapter.verses, frenchId, currentChapter, edition),
+		[readerChapter.verses, frenchId, currentChapter, edition],
+	);
 	const readerLoading = readerChapter.loading;
-	const readerTranslationPending = readerChapter.translationPending;
+	const readerTranslationPending = frenchId
+		? edition?.id !== frenchId
+		: readerChapter.translationPending;
 	const currentVerseData = useMemo(
 		() => readerVerses.find((item) => item.verse === currentVerse) ?? null,
 		[readerVerses, currentVerse],

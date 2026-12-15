@@ -1,3 +1,4 @@
+import { frenchTitle } from "@davar/shared/frenchReader";
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import BottomSheet, {
@@ -181,6 +182,8 @@ export const BookSelectorSheet = ({
     const query = searchQuery.toLowerCase();
     return booksMeta.filter(
       (book) =>
+        frenchTitle(book.name).toLowerCase().includes(query) ||
+        formatBookDisplayName(book.name).toLowerCase().includes(query) ||
         book.name.toLowerCase().includes(query) ||
         book.hebrew_name.toLowerCase().includes(query) ||
         book.hebrew_transliteration.toLowerCase().includes(query) ||
@@ -227,7 +230,7 @@ export const BookSelectorSheet = ({
   const renderBookItem = useCallback(
     ({ item }: { item: BookResponse }) => {
       const isSelected = item.id === currentBookId;
-      const displayName = formatBookDisplayName(language === "es" ? item.spanish_name : item.name);
+      const displayName = language === "fr" ? frenchTitle(item.name) : formatBookDisplayName(language === "es" ? item.spanish_name : item.name);
       return (
         <Pressable
           onPress={() => handleSelectBook(item.id)}

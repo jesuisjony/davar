@@ -1,4 +1,3 @@
-import { BymReader } from "@/src/components/BymReader";
 import { Fragment, useMemo, type ReactNode } from "react";
 import { APP_VERSION } from "@davar/shared/appVersion";
 import { router } from "expo-router";
@@ -424,7 +423,6 @@ export default function SettingsScreen() {
         {SHARED_SETTINGS_ORDER.map((id) => (
           <Fragment key={id}>
             {renderSharedSetting(id)}
-            {id === "language" ? <BymReader color={colors.textPrimary} /> : null}
           </Fragment>
         ))}
         {toggleRow(

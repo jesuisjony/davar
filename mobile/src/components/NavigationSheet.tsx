@@ -1,3 +1,6 @@
+import { BymReader } from "./BymReader";
+import { bymCredit, bymUrl } from "@davar/shared/bym";
+import { frenchTitle } from "@davar/shared/frenchReader";
 import { NAVIGATION_DOCK_HEIGHT, getNavigationDockBottomInset } from "@/src/constants/navigationDock";
 import React, {
   useCallback,
@@ -8,6 +11,7 @@ import React, {
   useState,
 } from "react";
 import {
+  Linking,
   BackHandler,
   Pressable,
   ScrollView,
@@ -368,6 +372,7 @@ const NavigationSheetComponent = (
 
   const getBookDisplayName = useCallback(
     (book: Metadata["books"][number]) => {
+      if (language === "fr") return frenchTitle(book.name);
       if (language === "he") return stripNikud(book.hebrew_name);
       return formatBookDisplayName(
         language === "es" && book.spanish_name.trim()
@@ -385,6 +390,7 @@ const NavigationSheetComponent = (
         (book) =>
           !query ||
           [
+            getBookDisplayName(book),
             book.name,
             book.spanish_name,
             stripNikud(book.hebrew_name),
@@ -457,6 +463,12 @@ const NavigationSheetComponent = (
             </Pressable>
           </View>
         </View>
+        {language === "fr" && (
+          <Text accessibilityRole="link" style={styles.hint} onPress={() => void Linking.openURL(bymUrl)}>
+            {bymCredit}
+          </Text>
+        )}
+        {language === "fr" && <BymReader color={colors.textPrimary} />}
         {searchVisible && (
           <TextInput
             autoFocus

@@ -1,3 +1,4 @@
+import { frenchTitle } from "@davar/shared/frenchReader";
 import type { BesorahLanguage } from "@davar/shared/greekBesorah";
 import { GREEK_BESORAH_BOOK_NAMES } from "@davar/shared/greekBesorah";
 import { formatBookDisplayName } from "./bookNameFormatter";
@@ -98,6 +99,7 @@ export function displayBookName(
 	books: LoadedBook[],
 	language: "en" | "es" | "he" | "fr",
 ): string {
+	if (language === "fr") return frenchTitle(book);
 	if (language !== "es") return formatBookDisplayName(book);
 	const spanish =
 		findBook(book, books)?.spanish_name ||

@@ -7,6 +7,7 @@
  */
 export function formatBookDisplayName(bookName: string): string {
 	if (!bookName) return bookName;
+	if (/^songofsolomon$/i.test(bookName)) return "Song of Solomon";
 
 	// Match a number at the end of the string (e.g., "John1", "Corinthians2")
 	const match = bookName.match(/^(.+?)(\d+)$/);

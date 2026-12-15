@@ -1,3 +1,6 @@
+import { BymReader } from "./BymReader";
+import { bymCredit, bymUrl } from "@davar/shared/bym";
+import { frenchTitle } from "@davar/shared/frenchReader";
 import { APP_VERSION } from "@davar/shared/appVersion";
 import {
 	centerPrimaryDestination,
@@ -282,7 +285,14 @@ export function NavigationBar({
 	const normalizedBookSearch = bookSearch.trim().toLowerCase();
 	const filteredBooks = normalizedBookSearch
 		? books.filter((item) => {
-				const haystack = [item.name, item.spanish, item.hebrew, item.greek]
+				const haystack = [
+					formatBookDisplayName(item.name),
+					frenchTitle(item.name),
+					item.name,
+					item.spanish,
+					item.hebrew,
+					item.greek,
+				]
 					.filter(Boolean)
 					.join(" ")
 					.toLowerCase();
@@ -590,12 +600,26 @@ export function NavigationBar({
 						/>
 					</div>
 				</div>
+				{language === "fr" && (
+					<a
+						href={bymUrl}
+						target="_blank"
+						rel="noreferrer"
+						className="px-2 py-1 text-xs text-[var(--text-secondary)]"
+					>
+						{bymCredit}
+					</a>
+				)}
 				<div
 					ref={bookListRef}
 					className="min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-xl bg-[var(--navigation-bg)] p-1"
 				>
 					<div className="flex flex-col gap-0.5">
-						{filteredBooks.map((item) => {
+                        {language === "fr" && <details className="px-2 py-1 text-sm">
+                          <summary className="cursor-pointer">Lire l’édition BYM complète</summary>
+                          <BymReader />
+                        </details>}
+                        {filteredBooks.map((item) => {
 							const isCurrentBook = item.name === book;
 							return (
 								<button
@@ -612,7 +636,9 @@ export function NavigationBar({
 									<span className="min-w-0 truncate text-[11px]">
 										{language === "es"
 											? formatBookDisplayName(item.spanish)
-											: formatBookDisplayName(item.name)}
+											: language === "fr"
+												? frenchTitle(item.name)
+												: formatBookDisplayName(item.name)}
 									</span>
 									<span
 										className="shrink-0 text-[11px]"
@@ -658,48 +684,46 @@ export function NavigationBar({
 					</span>
 					<div className="flex w-full justify-center gap-0.5 p-1 rounded-full bg-[var(--navigation-bg)] sm:w-auto sm:gap-1">
 						{centeredNavDestinations.map((destination) => (
-								<button
-									key={destination.id}
-									type="button"
-									onClick={() => {
-										if (destination.id === "settings") {
-											setOpenMenu(
-												openMenu === "settings" ? null : "settings",
+							<button
+								key={destination.id}
+								type="button"
+								onClick={() => {
+									if (destination.id === "settings") {
+										setOpenMenu(openMenu === "settings" ? null : "settings");
+									} else {
+										setOpenMenu(null);
+										if (destination.id === "verse") {
+											setScriptureNavigationCollapsed((collapsed) =>
+												isScripture ? !collapsed : false,
 											);
-										} else {
-											setOpenMenu(null);
-											if (destination.id === "verse") {
-												setScriptureNavigationCollapsed((collapsed) =>
-													isScripture ? !collapsed : false,
-												);
-											}
-											onDestinationClick(destination.id);
 										}
-									}}
-									aria-current={
-										destination.id !== "settings" &&
-										activeDestination === destination.id
-											? "page"
+										onDestinationClick(destination.id);
+									}
+								}}
+								aria-current={
+									destination.id !== "settings" &&
+									activeDestination === destination.id
+										? "page"
+										: undefined
+								}
+								aria-expanded={
+									destination.id === "settings"
+										? settingsOpen
+										: destination.id === "verse"
+											? scriptureNavigationOpen
 											: undefined
-									}
-									aria-expanded={
-										destination.id === "settings"
-											? settingsOpen
-											: destination.id === "verse"
-												? scriptureNavigationOpen
-												: undefined
-									}
-									aria-controls={
-										destination.id === "settings"
-											? "navigation-settings"
-											: destination.id === "verse"
-												? "scripture-navigation"
-												: undefined
-									}
-									className={`flex-1 px-1 py-2 rounded-full text-[10px] sm:flex-none sm:px-[14px] sm:text-[13px] text-[var(--text-primary)] ${(destination.id === "settings" ? settingsOpen : activeDestination === destination.id) ? "bg-[var(--accent-glow)]" : ""}`}
-								>
-									{t(PRIMARY_NAV_LABELS[destination.id])}
-								</button>
+								}
+								aria-controls={
+									destination.id === "settings"
+										? "navigation-settings"
+										: destination.id === "verse"
+											? "scripture-navigation"
+											: undefined
+								}
+								className={`flex-1 px-1 py-2 rounded-full text-[10px] sm:flex-none sm:px-[14px] sm:text-[13px] text-[var(--text-primary)] ${(destination.id === "settings" ? settingsOpen : activeDestination === destination.id) ? "bg-[var(--accent-glow)]" : ""}`}
+							>
+								{t(PRIMARY_NAV_LABELS[destination.id])}
+							</button>
 						))}
 					</div>
 				</nav>

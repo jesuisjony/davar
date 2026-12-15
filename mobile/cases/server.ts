@@ -279,7 +279,11 @@ const server = Bun.serve({
 			state.pendingAssembly.member_state = "not_member";
 			return new Response(null, { status: 204 });
 		}
-		if (pathname.startsWith("/data/")) {
+        if (/^\/data\/bym\/[a-z0-9]+\.json$/.test(pathname)) {
+            const file = Bun.file(join(import.meta.dir, "../../data/bym/json", pathname.slice("/data/bym/".length)));
+            if (await file.exists()) return new Response(file);
+        }
+        if (pathname.startsWith("/data/")) {
 			const file = Bun.file(join(dataRoot, pathname.slice(6)));
 			if (await file.exists()) return new Response(file);
 		}
