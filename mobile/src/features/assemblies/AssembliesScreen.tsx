@@ -37,7 +37,15 @@ import { Linking, Pressable, Text, View } from "react-native";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { productApi, useSession } from "../account/session";
 import { SignIn } from "../account/SignIn";
-import { Action, Busy, Card, Copy, Field, Page, useProductStyle } from "../product/ui";
+import {
+	Action,
+	Busy,
+	Card,
+	Copy,
+	Field,
+	Page,
+	useProductStyle,
+} from "../product/ui";
 import { useProductCapabilities } from "../product/useProductCapabilities";
 import { AssembliesEntry } from "./AssembliesEntry";
 import { AssemblyCard } from "./AssemblyCard";
@@ -72,7 +80,6 @@ export default function AssembliesScreen() {
 		</AssembliesEntry>
 	);
 }
-
 
 function AssembliesContent() {
 	const [section, setSection] = useState<AssemblySection>("mine");
@@ -630,8 +637,7 @@ function AssembliesContent() {
 							) : null}
 							{kind === "in_person" && !hasAssemblyLocation(account.profile) ? (
 								<Copy>{t("assemblies.discovery.cityRequired")}</Copy>
-							) : null}
-							{searching ? (
+							) : searching ? (
 								<View>
 									<SkeletonRow />
 									<SkeletonRow />
