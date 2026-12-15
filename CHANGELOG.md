@@ -1,5 +1,30 @@
 # Changelog
 
+## [1.77.0](https://github.com/jesuisjony/davar/compare/v1.76.0...v1.77.0) (2026-12-15)
+
+
+### Features
+
+* **api:** expose read-only MCP tools through REST and OpenAPI ([#525](https://github.com/jesuisjony/davar/issues/525)) ([c63e4c2](https://github.com/jesuisjony/davar/commit/c63e4c2a17f199c4784b970fd54b36122f0a7619))
+* **api:** import and retrieve writings alongside Shaul knowledge ([#527](https://github.com/jesuisjony/davar/issues/527)) ([fc2084a](https://github.com/jesuisjony/davar/commit/fc2084a1f563f9eba52619c6bbc9107241656d68))
+* **assemblies:** explain nearby visibility and group results by distance band ([#545](https://github.com/jesuisjony/davar/issues/545)) ([58a6600](https://github.com/jesuisjony/davar/commit/58a660053f801287aa7d42b48aedfb9773020158))
+* **assemblies:** organize the home into membership, discovery and settings ([#544](https://github.com/jesuisjony/davar/issues/544)) ([b38b79e](https://github.com/jesuisjony/davar/commit/b38b79ebc8393e20fac8708705a64df1e5da8f67))
+* **assemblies:** search cities while typing and fade between questions ([#541](https://github.com/jesuisjony/davar/issues/541)) ([9510fd4](https://github.com/jesuisjony/davar/commit/9510fd400194b28f8219b75f02df5ee79fca05e8))
+* **auth:** send localized HTML and plain-text sign-in emails ([#536](https://github.com/jesuisjony/davar/issues/536)) ([f30ff76](https://github.com/jesuisjony/davar/commit/f30ff767873a27f9b428efe6ff814045ae547adc))
+
+
+### Bug Fixes
+
+* **assemblies:** resume invitations after email sign-in ([#537](https://github.com/jesuisjony/davar/issues/537)) ([d59b3d7](https://github.com/jesuisjony/davar/commit/d59b3d7b9c036a0f41f510b234bc64b1ec10ea59))
+* **auth:** remove the logo from the sign-in email ([#540](https://github.com/jesuisjony/davar/issues/540)) ([d5a415b](https://github.com/jesuisjony/davar/commit/d5a415b36e7c5ff68750e2fa543c90f4ee1516f5))
+* **calendar:** give city headings room for descenders and remove the hint ([#535](https://github.com/jesuisjony/davar/issues/535)) ([b83ec9c](https://github.com/jesuisjony/davar/commit/b83ec9cace1c8b80d72ceec138ce5cff0cea9e0b))
+* **calendar:** restore the December month after a missing October sighting ([#524](https://github.com/jesuisjony/davar/issues/524)) ([305cf0c](https://github.com/jesuisjony/davar/commit/305cf0c3841a0e5367f230bd903dbfa241aaec9b))
+* **commentary:** fade out feedback confirmations in the answer action row ([#543](https://github.com/jesuisjony/davar/issues/543)) ([ade09c3](https://github.com/jesuisjony/davar/commit/ade09c3538a2dd8ddd63ce4f2a468c67c7934574))
+* **mobile:** center the logo on blue and pair the update actions ([#523](https://github.com/jesuisjony/davar/issues/523)) ([61a7c30](https://github.com/jesuisjony/davar/commit/61a7c3072da2da0b9c705fa5c4d4e00f1aa08531))
+* **mobile:** show one animated update pill below Settings resources ([#518](https://github.com/jesuisjony/davar/issues/518)) ([b3c024c](https://github.com/jesuisjony/davar/commit/b3c024cab32911a5bd27cb4de70391f4ac0e96eb))
+* **mobile:** use the transparent monochrome logo in UpdatePrompt ([#542](https://github.com/jesuisjony/davar/issues/542)) ([c39a5a6](https://github.com/jesuisjony/davar/commit/c39a5a6b040b51dcb37d2d062c0defde8daa6cff))
+* **web:** fit navigation bar to its content ([#521](https://github.com/jesuisjony/davar/issues/521)) ([c1b1ded](https://github.com/jesuisjony/davar/commit/c1b1ded72768bb64b3c488ddd373543d086846cb))
+
 ## [1.76.0](https://github.com/jesuisjony/davar/compare/v1.75.0...v1.76.0) (2026-12-14)
 
 
