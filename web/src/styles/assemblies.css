@@ -394,12 +394,6 @@
 	background: color-mix(in srgb, var(--muted) 65%, transparent);
 }
 
-.qahal-row--selected {
-	background: var(--muted);
-	border-radius: 12px;
-	border-bottom-color: transparent;
-}
-
 .qahal-row-title {
 	font-size: 17px;
 	font-weight: 500;
@@ -632,8 +626,23 @@
 	display: flex;
 	align-items: center;
 	gap: 16px;
-	padding: 16px 0;
-	border-bottom: 1px solid var(--border);
+}
+
+.qahal-card {
+	padding: 16px;
+	border: 1px solid var(--neomorph-border);
+	border-radius: 16px;
+	background: var(--neomorph-bg);
+	box-shadow:
+		3px 3px 8px var(--neomorph-shadow-dark),
+		-3px -3px 8px var(--neomorph-shadow-light);
+	overflow-wrap: anywhere;
+}
+
+.qahal-card[aria-current="true"] {
+	border-color: var(--accent);
+	background: var(--muted);
+	box-shadow: inset 2px 2px 6px var(--neomorph-inset-shadow-dark);
 }
 
 .qahal-skeleton-dot {

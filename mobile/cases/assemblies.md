@@ -25,6 +25,8 @@ steps:
   - app.see: { testId: assemblies-area-row, absent: true }
   - app.press: "#assemblies-section-settings"
   - app.see: { text: "Linked identities" }
+  - app.see: { text: "Visible nearby" }
+  - app.see: { text: "Show nearby people my name and city." }
   - app.see: { text: "Share my Telegram contact" }
   - app.see: { text: "Allow Telegram notifications" }
   - app.press: "Linked identities"

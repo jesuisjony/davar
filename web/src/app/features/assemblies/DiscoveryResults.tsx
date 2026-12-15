@@ -5,11 +5,11 @@ import {
 	UserRound,
 	Users,
 } from "lucide-react";
-import { assemblyMembershipLabel } from "@davar/shared/assembliesPresentation";
-import type {
-	Assembly,
-	AssemblyPerson,
-} from "@davar/shared/productContracts";
+import {
+	assemblyDistanceBand,
+	assemblyMembershipLabel,
+} from "@davar/shared/assembliesPresentation";
+import type { Assembly, AssemblyPerson } from "@davar/shared/productContracts";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 
 export function DiscoveryResults({
@@ -26,30 +26,28 @@ export function DiscoveryResults({
 	onSelect: (assembly: Assembly) => void;
 }) {
 	const { t } = useTranslation(language);
+	if (!assemblies.length && !people.length) return null;
 	return (
 		<div className="space-y-4">
 			{assemblies.length > 0 ? (
-				<div>
+				<div className="space-y-3">
 					{assemblies.map((assembly) => {
 						const isSelected = assembly.id === selectedId;
-						const metaParts = [
-							assembly.city || t("assemblies.kind.online"),
-							t(assemblyMembershipLabel(assembly.member_state)),
-						];
-						if (assembly.distance_km !== null) {
-							metaParts.push(
-								t("assemblies.discovery.distance", {
-									distance: assembly.distance_km,
-								}),
-							);
-						}
+						const membership = t(
+							assemblyMembershipLabel(assembly.member_state),
+						);
+						const location = assembly.city || t("assemblies.kind.online");
+						const detail =
+							assembly.distance_km === null
+								? membership
+								: t(assemblyDistanceBand(assembly.distance_km));
 						return (
 							<button
 								key={assembly.id}
 								type="button"
 								onClick={() => onSelect(assembly)}
 								aria-current={isSelected ? "true" : undefined}
-								className={`qahal-row ${isSelected ? "qahal-row--selected" : ""}`}
+								className="qahal-row qahal-card"
 							>
 								<span
 									className="text-[var(--accent-deep)] flex-none"
@@ -64,8 +62,11 @@ export function DiscoveryResults({
 								<span className="min-w-0 flex-1">
 									<span className="block qahal-row-title">{assembly.name}</span>
 									<span className="block qahal-row-meta">
-										{metaParts.join(" · ")}
+										{location} · {detail}
 									</span>
+									{assembly.distance_km !== null ? (
+										<span className="block qahal-row-meta">{membership}</span>
+									) : null}
 								</span>
 								<ChevronRight
 									size={16}
@@ -79,12 +80,15 @@ export function DiscoveryResults({
 			) : null}
 
 			{people.length > 0 ? (
-				<div className="space-y-1 pt-2">
+				<div className="space-y-3 pt-2">
 					<p className="qahal-section-label">
 						{t("assemblies.v2.peopleNearby")}
 					</p>
 					{people.map((person) => (
-						<div key={person.id} className="qahal-row !cursor-default">
+						<div
+							key={person.id}
+							className="qahal-row qahal-card !cursor-default"
+						>
 							<span
 								className="text-[var(--accent-deep)] flex-none"
 								aria-hidden="true"

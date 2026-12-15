@@ -7,6 +7,7 @@ import {
 	type qahalOnboardingStep,
 } from "@davar/shared/qahalQuestions";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
+import { NearbyVisibility } from "./NearbyVisibility";
 import type { AssemblyButton } from "./types";
 
 export function AssemblyOnboarding({
@@ -211,24 +212,13 @@ export function AssemblyOnboarding({
 						{t("assemblies.onboarding.visibilityIntro")}
 					</p>
 				</div>
-				<label className="qahal-toggle-row cursor-pointer">
-					<span className="min-w-0 flex-1">
-						<span className="block text-[15px] font-medium">
-							{t("assemblies.onboarding.visibleNearby")}
-						</span>
-						<span className="block text-[13px] text-[var(--text-secondary)] mt-1">
-							{t("assemblies.onboarding.shareMyNameCity")}
-						</span>
-					</span>
-					<input
-						type="checkbox"
-						disabled={busy}
-						checked={account.discoverable}
-						onChange={(e) =>
-							void run(() => save({ discoverable: e.target.checked }))
-						}
-					/>
-				</label>
+				<NearbyVisibility
+					label={t("assemblies.onboarding.visibleNearby")}
+					description={t("assemblies.onboarding.shareYourNameCity")}
+					value={account.discoverable}
+					disabled={busy}
+					onChange={(discoverable) => void run(() => save({ discoverable }))}
+				/>
 				<button
 					type="button"
 					disabled={busy}

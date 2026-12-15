@@ -5,9 +5,10 @@ import {
 	UserRound,
 	Users,
 } from "lucide-react-native";
+import { assemblyDistanceBand } from "@davar/shared/assembliesPresentation";
 import type { Assembly, AssemblyPerson } from "@davar/shared/productContracts";
 import { useTranslation } from "@/src/i18n/useTranslation";
-import { useProductStyle } from "../product/ui";
+import { Card, useProductStyle } from "../product/ui";
 import { ListRow, QuietButton } from "./v2Ui";
 
 export function DiscoveryResults({
@@ -37,15 +38,11 @@ export function DiscoveryResults({
 	return (
 		<View style={{ gap: 16 }}>
 			{assemblies.length > 0 ? (
-				<View>
+				<View style={{ gap: 12 }}>
 					{assemblies.map((assembly) => {
 						const parts = [assembly.city || t("assemblies.kind.online")];
 						if (assembly.distance_km !== null) {
-							parts.push(
-								t("assemblies.discovery.distance", {
-									distance: assembly.distance_km,
-								}),
-							);
+							parts.push(t(assemblyDistanceBand(assembly.distance_km)));
 						}
 						if (assembly.can_manage) {
 							parts.push(t("assemblies.discovery.yourQahal"));
@@ -53,6 +50,7 @@ export function DiscoveryResults({
 						return (
 							<ListRow
 								key={assembly.id}
+								card
 								testID={`assembly-row-${assembly.id}`}
 								leading={
 									assembly.kind === "online" ? (
@@ -79,7 +77,7 @@ export function DiscoveryResults({
 			) : null}
 
 			{searched && !assemblies.length ? (
-				<View style={{ gap: 8, paddingVertical: 8 }}>
+				<Card>
 					<Text
 						style={{
 							fontFamily: "Inter_600SemiBold",
@@ -118,11 +116,11 @@ export function DiscoveryResults({
 							onPress={onChangeArea}
 						/>
 					) : null}
-				</View>
+				</Card>
 			) : null}
 
 			{people.length > 0 ? (
-				<View style={{ gap: 4 }}>
+				<View style={{ gap: 12 }}>
 					<Text
 						style={{
 							fontFamily: "Inter_600SemiBold",
@@ -136,6 +134,7 @@ export function DiscoveryResults({
 					{people.map((person) => (
 						<ListRow
 							key={person.id}
+							card
 							leading={
 								<UserRound
 									size={22}
