@@ -1,3 +1,4 @@
+import { SearchArea } from "./SearchArea";
 import {
 	Calendar,
 	Link2,
@@ -20,6 +21,7 @@ import type {
 import {
 	assembliesErrorMessage,
 	assemblyMembershipLabel,
+	pinnedAssemblyIds,
 	type AssemblySection,
 	assemblySections,
 	canCreateAssembly,
@@ -65,7 +67,7 @@ export function AssembliesWorkspace({
 	signOut?: ReactNode;
 }) {
 	const { t, isRTL } = useTranslation(language);
-	const [section, setSection] = useState<AssemblySection>("mine");
+	const [section, setSection] = useState<AssemblySection>(() => pinnedAssemblyIds(account).length ? "mine" : "discover");
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searched, setSearched] = useState(false);
@@ -482,6 +484,11 @@ export function AssembliesWorkspace({
 
 						{kind === "in_person" ? (
 							<div className="space-y-3">
+								{hasLocation && profile.city ? (
+									<SearchArea city={profile.city} language={language}
+										radius={Number(radius)} change={setRadius}
+										distance={t("assemblies.discovery.distance", { distance: radius })} />
+								) : null}
 								<button
 									type="button"
 									onClick={() => setAreaOpen((prev) => !prev)}
