@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.78.0](https://github.com/jesuisjony/davar/compare/v1.77.2...v1.78.0) (2026-12-15)
+
+
+### Features
+
+* queue reproducible offline Romans candidates for human review ([#592](https://github.com/jesuisjony/davar/issues/592)) ([fe5703f](https://github.com/jesuisjony/davar/commit/fe5703f0028bd7e3253b6b8e44dfc81769a7ecb1))
+
 ## [1.77.2](https://github.com/jesuisjony/davar/compare/v1.77.1...v1.77.2) (2026-12-15)
 
 
