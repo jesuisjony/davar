@@ -841,12 +841,12 @@
     "feedbackUp": "Utile",
     "feedbackDown": "Inutile",
     "feedbackNote": "Donner mon avis",
-    "feedbackPrompt": "Que pourrait-on améliorer ?",
+    "feedbackPrompt": "Que pourrait-on améliorer\u202f?",
     "feedbackSend": "Envoyer",
     "feedbackCancel": "Annuler",
     "feedbackSent": "Merci, votre avis a été envoyé",
     "feedbackError": "Envoi impossible. Réessayez.",
-    "title": "Que souhaitez-vous comprendre aujourd’hui ?",
+    "title": "Que souhaitez-vous comprendre aujourd’hui\u202f?",
     "composerLabel": "Demander",
     "placeholder": "Posez votre question…",
     "followUp": "Posez une autre question…",
@@ -885,14 +885,14 @@
     "readArticles": "Lire les articles de Shaul",
     "connectAi": "Connecter votre IA",
     "starters": {
-      "sonOfMan": "Qu’est-ce que le Fils de l’homme ?",
-      "sonOfGod": "Qu’est-ce que le Fils d’Elohîm ?",
-      "father": "Qu’est-ce que le Père ?",
-      "faith": "Que signifie la foi ?",
-      "passage": "Que signifie {reference} ?",
-      "passageShaul": "Comment Shaul explique-t-il {reference} ?",
-      "passageContext": "Quel est le contexte de {reference} ?",
-      "word": "Que signifie « {word} » dans {reference} ?"
+      "sonOfMan": "Qu’est-ce que le Fils de l’homme\u202f?",
+      "sonOfGod": "Qu’est-ce que le Fils d’Elohîm\u202f?",
+      "father": "Qu’est-ce que le Père\u202f?",
+      "faith": "Que signifie la foi\u202f?",
+      "passage": "Que signifie {reference}\u202f?",
+      "passageShaul": "Comment Shaul explique-t-il {reference}\u202f?",
+      "passageContext": "Quel est le contexte de {reference}\u202f?",
+      "word": "Que signifie « {word} » dans {reference}\u202f?"
     },
     "startersLabel": "Questions suggérées",
     "edit": "Modifier la question",
@@ -908,10 +908,10 @@
     "attachVerse": "Ouvrir le commentaire de ce verset",
     "followUpsLabel": "Pour approfondir",
     "followUps": {
-      "source": "Que nous enseigne encore « {title} » ?",
-      "simpler": "Pouvez-vous l’expliquer plus simplement ?",
-      "passage": "Quel est le lien avec {reference} ?",
-      "scripture": "Quels passages appuient cette idée ?"
+      "source": "Que nous enseigne encore « {title} »\u202f?",
+      "simpler": "Pouvez-vous l’expliquer plus simplement\u202f?",
+      "passage": "Quel est le lien avec {reference}\u202f?",
+      "scripture": "Quels passages appuient cette idée\u202f?"
     }
   }
 }
