@@ -427,6 +427,20 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 							</button>
 						) : null}
 					</div>
+				) : !day && (busy || dayBusy) ? (
+					<div role="status" className="flex flex-col items-center gap-1">
+						<span className="sr-only">{t("calendar.loading")}</span>
+						<div
+							aria-hidden="true"
+							data-testid="calendar-day-skeleton"
+							className="grid h-[82.8px] w-20 place-items-center"
+						>
+							<div className="h-14 w-full rounded-xl bg-current opacity-10" />
+						</div>
+						<div className="h-7 w-32 rounded bg-current opacity-10" />
+						<div className="h-[18px] w-44 rounded bg-current opacity-10" />
+						<div className="h-[18px] w-36 rounded bg-current opacity-10" />
+					</div>
 				) : null}
 				<div>
 					<Row
@@ -475,9 +489,6 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 						/>
 					</div>
 				</div>
-				{!day && (busy || dayBusy) ? (
-					<p role="status">{t("calendar.loading")}</p>
-				) : null}
 				{error || dayError ? (
 					<p role="status">{t("calendar.unavailable")}</p>
 				) : null}

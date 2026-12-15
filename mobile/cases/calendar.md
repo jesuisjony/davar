@@ -21,6 +21,7 @@ steps:
   - app.press: "Back to calendar"
   - app.press: "Next day"
   - app.see: { text: "Month 10" }
+  - app.see: { testId: calendar-day-skeleton, absent: true }
   - app.see: { text: "New moon confirmed" }
   - app.press: "Previous day"
   - app.see: { text: "Month ?" }

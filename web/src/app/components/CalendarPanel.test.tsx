@@ -77,6 +77,7 @@ for (const busy of [true, false]) {
 		expect(ui.getByRole("status").textContent).toBe(
 			translate("en", busy ? "calendar.loading" : "calendar.unavailable"),
 		);
+		expect(Boolean(ui.queryByTestId("calendar-day-skeleton"))).toBe(busy);
 		expect(ui.queryByRole("heading", { level: 2 })).toBeNull();
 		for (const key of [
 			"awaitingMoon",
