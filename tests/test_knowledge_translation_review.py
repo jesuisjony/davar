@@ -158,3 +158,23 @@ def test_gateway_replay_without_binding(tmp_path, monkeypatch):
     monkeypatch.delenv("OPENROUTER_API_KEY")
     assert gateway.smoke(tmp_path) == {**first, "attempts": []}
     assert all("synthetic-test-binding" not in path.read_text() for path in tmp_path.rglob("*.json"))
+
+
+def test_synthetic_gateway_rejects_extra_data_before_authentication(tmp_path, monkeypatch):
+    from scripts import translation_smoke as gateway
+
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+
+    def transport(payload):
+        with pytest.raises(ValueError, match="binding unavailable"):
+            gateway.post(payload)
+        task = json.loads(payload["messages"][0]["content"])
+        for altered in (dict(task, extra="unapproved"), dict(task, prompt="unapproved")):
+            with pytest.raises(ValueError, match="synthetic input required"):
+                gateway.post(dict(payload, messages=[dict(role="user", content=gateway.encode(altered).decode())]))
+        with pytest.raises(ValueError, match="synthetic input required"):
+            gateway.post(dict(payload, provider={}))
+        response = Fixture().generate(task) if task["stage"] == "generate" else Fixture().decide(task)
+        return 200, {"model": payload["model"], "choices": [{"message": {"content": json.dumps(response)}}]}
+
+    gateway.smoke(tmp_path, send=transport)
