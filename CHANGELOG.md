@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.77.2](https://github.com/jesuisjony/davar/compare/v1.77.1...v1.77.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* prevent orphan question marks in French commentary ([#590](https://github.com/jesuisjony/davar/issues/590)) ([05c4765](https://github.com/jesuisjony/davar/commit/05c4765eda8daa20105c42cd2a7ab1db1bf3a18c))
+
 ## [1.77.1](https://github.com/jesuisjony/davar/compare/v1.77.0...v1.77.1) (2026-12-15)
 
 
