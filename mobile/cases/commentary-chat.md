@@ -24,6 +24,8 @@ steps:
   - app.type: { text: "Explain the source." }
   - app.press: "#feedback-send"
   - app.see: "Thanks, feedback sent"
+  - app.see: { text: "Thanks, feedback sent", absent: true, timeoutMs: 3500 }
+  - app.see: { text: "Write feedback", absent: true }
   - app.press: "#commentary-input"
   - app.type: { text: "What does this mean?" }
   - app.see: "#commentary-input"

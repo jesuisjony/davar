@@ -2,19 +2,26 @@ import type { ProductClient } from "./productClient";
 import type { AnswerFeedback, ChatMessage } from "./productContracts";
 
 type FeedbackState = Pick<AnswerFeedback, "rating" | "text"> & {
-	status: "closed" | "editing" | "sending" | "failed" | "sent";
+	status: "closed" | "editing" | "sending" | "failed" | "sent" | "dismissed";
 };
 
 type FeedbackAction =
 	| { type: "open"; rating: AnswerFeedback["rating"] }
 	| { type: "text"; text: string }
-	| { type: "cancel" | "sending" | "failed" | "sent" };
+	| { type: "cancel" | "sending" | "failed" | "sent" | "dismissed" };
 
 export const initialFeedback: FeedbackState = {
 	status: "closed",
 	rating: null,
 	text: "",
 };
+
+export const feedbackConfirmationMs = 2200;
+
+export function scheduleFeedbackDismissal(dispatch: (action: FeedbackAction) => void) {
+	const timer = setTimeout(() => dispatch({ type: "dismissed" }), feedbackConfirmationMs);
+	return () => clearTimeout(timer);
+}
 
 export function canSendFeedback(state: FeedbackState) {
 	return (
@@ -35,7 +42,8 @@ export function feedbackReducer(
 		case "cancel":
 			return initialFeedback;
 		case "sent":
-			return { ...initialFeedback, status: "sent" };
+		case "dismissed":
+			return { ...initialFeedback, status: action.type };
 		case "sending":
 		case "failed":
 			return { ...state, status: action.type };
