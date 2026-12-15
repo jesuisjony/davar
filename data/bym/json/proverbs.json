@@ -1,0 +1,3827 @@
+{
+  "book_info": {
+    "book_id": "proverbs",
+    "bym_name": "Mishlei (Proverbes)",
+    "credit": "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+    "url": "https://bym.bible",
+    "total_chapters": 31,
+    "total_verses": 915
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Les proverbes de Shelomoh, fils de David et roi d'Israël."
+        },
+        {
+          "verse": 2,
+          "bym": "Pour connaître la sagesse et la correction, pour discerner les paroles du discernement,"
+        },
+        {
+          "verse": 3,
+          "bym": "pour recevoir une correction de bon sens, de justice, de jugement et d'équité."
+        },
+        {
+          "verse": 4,
+          "bym": "Pour donner de la sagacité aux stupides, de la connaissance et de la réflexion aux jeunes hommes."
+        },
+        {
+          "verse": 5,
+          "bym": "Le sage écoutera, et il augmentera son instruction. Celui qui discerne acquerra de sages conseils,"
+        },
+        {
+          "verse": 6,
+          "bym": "afin de discerner les proverbes et les énigmes, les discours des sages et leurs énigmes."
+        },
+        {
+          "verse": 7,
+          "bym": "La crainte de YHWH est le commencement de la connaissance. Les fous méprisent la sagesse et la correction."
+        },
+        {
+          "verse": 8,
+          "bym": "Mon fils, écoute la correction de ton père et n'abandonne pas la torah de ta mère."
+        },
+        {
+          "verse": 9,
+          "bym": "Car elles sont, sur ta tête, une couronne de grâce et des colliers autour de ton cou."
+        },
+        {
+          "verse": 10,
+          "bym": "Mon fils, si les pécheurs te séduisent, n’y consens pas."
+        },
+        {
+          "verse": 11,
+          "bym": "S'ils disent : Viens avec nous ! Nous nous mettrons en embuscade pour le sang, nous nous cacherons pour guetter l’innocent, sans cause !"
+        },
+        {
+          "verse": 12,
+          "bym": "Nous les engloutirons vivants comme le shéol, et tout entiers comme ceux qui descendent dans la fosse."
+        },
+        {
+          "verse": 13,
+          "bym": "Nous trouverons toutes sortes de richesses précieuses, nous remplirons nos maisons de butin."
+        },
+        {
+          "verse": 14,
+          "bym": "Tu tireras au sort ton lot au milieu de nous, une seule bourse sera pour nous tous !"
+        },
+        {
+          "verse": 15,
+          "bym": "Mon fils, ne te mets pas en chemin avec eux, détourne ton pied de leur sentier !"
+        },
+        {
+          "verse": 16,
+          "bym": "Car leurs pieds courront vers le mal, et ils se hâteront de répandre le sang."
+        },
+        {
+          "verse": 17,
+          "bym": "Car en vain s'étend le filet aux yeux de tout Baal ailé."
+        },
+        {
+          "verse": 18,
+          "bym": "Mais eux, c’est contre leur propre sang qu’ils se mettront en embuscade, ils se cacheront pour guetter leurs propres âmes."
+        },
+        {
+          "verse": 19,
+          "bym": "Telle est la voie de celui qui convoite le gain injuste, qui enlève l’âme de ses maîtres."
+        },
+        {
+          "verse": 20,
+          "bym": "La sagesse criera au dehors, elle donnera de sa voix sur les places."
+        },
+        {
+          "verse": 21,
+          "bym": "En tête des lieux tumultueux, elle appellera ; aux entrées des portes, dans la ville, elle dira ces paroles :"
+        },
+        {
+          "verse": 22,
+          "bym": "Stupides, jusqu'à quand aimerez-vous la stupidité, et les moqueurs prendront-ils plaisir à la moquerie, et les insensés haïront-ils la connaissance ?"
+        },
+        {
+          "verse": 23,
+          "bym": "Revenez à ma réprimande ! Voici, je verserai sur vous mon Esprit, je vous ferai connaître mes paroles."
+        },
+        {
+          "verse": 24,
+          "bym": "Oui, j'ai appelé et vous avez refusé, j'ai étendu ma main et personne n’a été attentif !"
+        },
+        {
+          "verse": 25,
+          "bym": "Vous avez ignoré tous mes conseils, vous n'avez pas accepté ma réprimande."
+        },
+        {
+          "verse": 26,
+          "bym": "Moi aussi je rirai de votre malheur, je me moquerai quand la terreur viendra sur vous."
+        },
+        {
+          "verse": 27,
+          "bym": "Quand la terreur viendra sur vous comme une tempête dévastatrice, quand votre désastre arrivera comme un vent d'orage, quand la détresse et l'angoisse viendront sur vous."
+        },
+        {
+          "verse": 28,
+          "bym": "Alors on m’appellera et je ne répondrai pas, on me cherchera de bonne heure et on ne me trouvera pas."
+        },
+        {
+          "verse": 29,
+          "bym": "Parce qu'ils ont haï la connaissance et qu'ils n'ont pas choisi la crainte de YHWH,"
+        },
+        {
+          "verse": 30,
+          "bym": "qu'ils n'ont pas voulu de mes conseils et qu’ils ont rejeté toutes mes réprimandes,"
+        },
+        {
+          "verse": 31,
+          "bym": "ils se nourriront du fruit de leur voie, ils se rassasieront de leurs propres conseils."
+        },
+        {
+          "verse": 32,
+          "bym": "Car l'apostasie des stupides les tuera, et la tranquillité des insensés les perdra."
+        },
+        {
+          "verse": 33,
+          "bym": "Mais celui qui m'écoute habitera en sécurité et sera tranquille, sans craindre aucun mal."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Mon fils, si tu reçois mes paroles et que tu gardes précieusement avec toi mes commandements,"
+        },
+        {
+          "verse": 2,
+          "bym": "si tu rends ton oreille attentive à la sagesse et que tu inclines ton cœur à l'intelligence,"
+        },
+        {
+          "verse": 3,
+          "bym": "oui, si tu appelles à toi le discernement et que tu donnes ta voix à l'intelligence,"
+        },
+        {
+          "verse": 4,
+          "bym": "si tu la cherches comme de l'argent et si tu la recherches soigneusement comme des trésors,"
+        },
+        {
+          "verse": 5,
+          "bym": "alors tu connaîtras la crainte de YHWH et tu trouveras la connaissance d'Elohîm."
+        },
+        {
+          "verse": 6,
+          "bym": "Car YHWH donnera la sagesse, et de sa bouche, la connaissance et l'intelligence."
+        },
+        {
+          "verse": 7,
+          "bym": "Il mettra en réserve le succès durable pour ceux qui sont droits, et il est le bouclier de ceux qui marchent dans l'intégrité,"
+        },
+        {
+          "verse": 8,
+          "bym": "pour garder les sentiers de la justice, il fera attention à la voie de ses fidèles."
+        },
+        {
+          "verse": 9,
+          "bym": "Alors tu comprendras la justice, le jugement, l'équité, et toutes les routes du bonheur."
+        },
+        {
+          "verse": 10,
+          "bym": "Oui, la sagesse viendra dans ton cœur et la connaissance fera les délices de ton âme."
+        },
+        {
+          "verse": 11,
+          "bym": "La discrétion te gardera, l'intelligence veillera sur toi,"
+        },
+        {
+          "verse": 12,
+          "bym": "pour te délivrer de la voie mauvaise et de l'homme qui parle avec perversité,"
+        },
+        {
+          "verse": 13,
+          "bym": "de ceux qui abandonnent les sentiers de la droiture pour marcher dans les voies des ténèbres,"
+        },
+        {
+          "verse": 14,
+          "bym": "qui se réjouissent de faire du mal et qui exultent dans la perversité des méchants,"
+        },
+        {
+          "verse": 15,
+          "bym": "eux dont les sentiers sont tortueux et les voies pleines de détours."
+        },
+        {
+          "verse": 16,
+          "bym": "Pour te délivrer de la femme étrange, de l'étrangère aux paroles flatteuses,"
+        },
+        {
+          "verse": 17,
+          "bym": "qui abandonne l'ami de sa jeunesse et qui oublie l'alliance de son Elohîm."
+        },
+        {
+          "verse": 18,
+          "bym": "Car sa maison s'est enfoncée vers la mort, et son chemin, vers les fantômes."
+        },
+        {
+          "verse": 19,
+          "bym": "Tous ceux qui entrent chez elle ne reviendront pas, ils n'atteindront pas les sentiers de vies."
+        },
+        {
+          "verse": 20,
+          "bym": "Ainsi tu marcheras dans la voie de ceux qui sont bons, et tu garderas les sentiers des justes."
+        },
+        {
+          "verse": 21,
+          "bym": "Car les justes habiteront la Terre, les intègres y seront laissés."
+        },
+        {
+          "verse": 22,
+          "bym": "Mais les méchants seront retranchés de la Terre, et les traîtres en seront arrachés."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Mon fils, tu n'oublieras pas ma torah, et ton cœur gardera mes commandements,"
+        },
+        {
+          "verse": 2,
+          "bym": "car la longueur des jours, les années de vies et la paix te seront ajoutées."
+        },
+        {
+          "verse": 3,
+          "bym": "La bonté et la vérité ne t'abandonneront pas, lie-les à ton cou, écris-les sur la tablette de ton cœur,"
+        },
+        {
+          "verse": 4,
+          "bym": "et trouve grâce et une bonne compréhension aux yeux d'Elohîm et des humains !"
+        },
+        {
+          "verse": 5,
+          "bym": "Confie-toi de tout ton cœur en YHWH et tu ne t'appuieras pas sur ton discernement."
+        },
+        {
+          "verse": 6,
+          "bym": "Dans toutes tes voies, connais-le et il dirigera tes sentiers."
+        },
+        {
+          "verse": 7,
+          "bym": "Ne deviens pas sage à tes propres yeux, crains YHWH et détourne-toi du mal :"
+        },
+        {
+          "verse": 8,
+          "bym": "cela deviendra la guérison de ton nombril et un rafraîchissement pour tes os."
+        },
+        {
+          "verse": 9,
+          "bym": "Honore YHWH avec tes richesses, avec les premiers de tout ton revenu !"
+        },
+        {
+          "verse": 10,
+          "bym": "Tes greniers seront remplis d'abondance, et tes cuves déborderont de vin nouveau."
+        },
+        {
+          "verse": 11,
+          "bym": "Mon fils, tu ne refuseras pas la correction de YHWH et tu n'auras pas d'aversion pour son châtiment."
+        },
+        {
+          "verse": 12,
+          "bym": "Car YHWH châtie celui qu'il aime, comme un père le fils auquel il prend plaisir."
+        },
+        {
+          "verse": 13,
+          "bym": "Heureux l'humain qui a trouvé la sagesse, et l'humain qui fournira l'intelligence."
+        },
+        {
+          "verse": 14,
+          "bym": "Car son gain est meilleur que le gain de l'argent, et son revenu est meilleur que l'or."
+        },
+        {
+          "verse": 15,
+          "bym": "Elle est plus précieuse que les perles, et tous tes délices ne peuvent l’égaler."
+        },
+        {
+          "verse": 16,
+          "bym": "Il y a la longueur des jours à sa droite, la richesse et la gloire à sa gauche."
+        },
+        {
+          "verse": 17,
+          "bym": "Ses voies sont des voies agréables, et tous ses sentiers sont paix."
+        },
+        {
+          "verse": 18,
+          "bym": "Elle est un arbre de vies pour ceux qui se fortifient en elle, et tous ceux qui la saisissent sont heureux."
+        },
+        {
+          "verse": 19,
+          "bym": "YHWH a fondé la Terre par la sagesse, il a disposé les cieux par l'intelligence."
+        },
+        {
+          "verse": 20,
+          "bym": "C'est par sa connaissance que les abîmes se sont ouverts et que les nuages distilleront la rosée."
+        },
+        {
+          "verse": 21,
+          "bym": "Mon fils, ces enseignements ne s'écarteront pas de tes yeux, garde le succès durable et la réflexion !"
+        },
+        {
+          "verse": 22,
+          "bym": "Ils deviendront vies pour ton âme et ornement pour ton cou."
+        },
+        {
+          "verse": 23,
+          "bym": "Alors tu marcheras avec sécurité dans ta voie, et ton pied ne trébuchera pas."
+        },
+        {
+          "verse": 24,
+          "bym": "Si tu te couches, tu seras sans crainte, et quand tu seras couché ton sommeil sera doux."
+        },
+        {
+          "verse": 25,
+          "bym": "Tu ne craindras ni la terreur soudaine ni la ruine des méchants quand elle arrivera."
+        },
+        {
+          "verse": 26,
+          "bym": "Car YHWH deviendra ton espérance, et il gardera ton pied de la capture."
+        },
+        {
+          "verse": 27,
+          "bym": "Tu ne refuseras pas un bienfait à son possesseur, quand El te donne le pouvoir de le faire."
+        },
+        {
+          "verse": 28,
+          "bym": "Ne dis pas à ton prochain : « Va-t’en et reviens, demain je te donnerai ! » quand tu as la chose avec toi."
+        },
+        {
+          "verse": 29,
+          "bym": "Tu ne comploteras pas le mal contre ton prochain alors qu'il demeure auprès de toi en sécurité."
+        },
+        {
+          "verse": 30,
+          "bym": "Tu ne contesteras pas sans motif avec un humain, s'il ne t'a fait aucun mal."
+        },
+        {
+          "verse": 31,
+          "bym": "Tu n’envieras pas l'homme violent, et ne choisiras aucune de ses voies."
+        },
+        {
+          "verse": 32,
+          "bym": "Car le pervers est une abomination pour YHWH, mais son intimité est pour ceux qui sont justes."
+        },
+        {
+          "verse": 33,
+          "bym": "La malédiction de YHWH est dans la maison du méchant, mais il bénira la demeure des justes."
+        },
+        {
+          "verse": 34,
+          "bym": "S'il se moque des moqueurs, il donnera sa grâce aux humbles."
+        },
+        {
+          "verse": 35,
+          "bym": "Les sages hériteront la gloire, mais la honte élève les insensés."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Écoutez, mes fils, la correction d'un père, et soyez attentifs pour connaître le discernement."
+        },
+        {
+          "verse": 2,
+          "bym": "Car je vous ai donné une bonne instruction, vous ne rejetterez pas ma torah."
+        },
+        {
+          "verse": 3,
+          "bym": "J'étais devenu un fils pour mon père, un fils tendre et unique auprès de ma mère."
+        },
+        {
+          "verse": 4,
+          "bym": "Il m'a enseigné et m'a dit : Ton cœur saisira mes paroles, garde mes commandements et tu vivras."
+        },
+        {
+          "verse": 5,
+          "bym": "Acquiers la sagesse, acquiers le discernement ! Tu n'oublieras pas les paroles de ma bouche et ne t'en détourneras pas."
+        },
+        {
+          "verse": 6,
+          "bym": "Tu ne l'abandonneras pas et elle te gardera. Aime-la et elle te protégera."
+        },
+        {
+          "verse": 7,
+          "bym": "La principale chose, c'est la sagesse : acquiers la sagesse, et avec toutes tes possessions, acquiers le discernement."
+        },
+        {
+          "verse": 8,
+          "bym": "Exalte-la, et elle t'élèvera. Elle te glorifiera quand tu l'auras embrassée."
+        },
+        {
+          "verse": 9,
+          "bym": "Elle donnera à ta tête une couronne de grâce, elle te livrera une couronne de beauté."
+        },
+        {
+          "verse": 10,
+          "bym": "Écoute, mon fils, et reçois mes paroles, ainsi les années de ta vie te seront multipliées."
+        },
+        {
+          "verse": 11,
+          "bym": "Je t'ai enseigné la voie de la sagesse, je t'ai conduit dans les sentiers de la droiture."
+        },
+        {
+          "verse": 12,
+          "bym": "Quand tu marcheras, ton pas ne sera pas à l'étroit, et si tu cours, tu ne trébucheras pas."
+        },
+        {
+          "verse": 13,
+          "bym": "Fortifie-toi dans la correction, tu ne la laisseras pas tomber, garde-la, car elle est ta vie."
+        },
+        {
+          "verse": 14,
+          "bym": "Tu n'entreras pas dans le sentier des méchants et ne marcheras pas dans la voie des mauvais."
+        },
+        {
+          "verse": 15,
+          "bym": "Évite-la, tu n'y passeras pas, détourne-t'en et passe outre !"
+        },
+        {
+          "verse": 16,
+          "bym": "Car ils ne dormiront pas s’ils ne font pas le mal, et leur sommeil est volé s’ils ne font pas trébucher quelqu'un."
+        },
+        {
+          "verse": 17,
+          "bym": "Parce qu'ils mangent le pain de méchanceté, et qu'ils boivent le vin des violences."
+        },
+        {
+          "verse": 18,
+          "bym": "Le sentier des justes est comme la lumière éclatante, continuant à briller jusqu’à ce que le jour soit établi."
+        },
+        {
+          "verse": 19,
+          "bym": "La voie des méchants c'est l'obscurité : ils n'ont su pas sur quoi ils trébucheront."
+        },
+        {
+          "verse": 20,
+          "bym": "Mon fils, sois attentif à mes paroles, incline ton oreille à mes discours."
+        },
+        {
+          "verse": 21,
+          "bym": "Ils ne se détourneront pas de tes yeux, garde-les au milieu de ton cœur."
+        },
+        {
+          "verse": 22,
+          "bym": "Car ils sont vie pour ceux qui les trouvent et santé pour toute leur chair."
+        },
+        {
+          "verse": 23,
+          "bym": "Garde ton cœur plus que tout ce que l’on garde, car de lui procèdent les sources de vies."
+        },
+        {
+          "verse": 24,
+          "bym": "Détourne-toi de la bouche tortueuse, et éloigne de toi la perversité des lèvres."
+        },
+        {
+          "verse": 25,
+          "bym": "Tes yeux regarderont en face et tes paupières se dirigeront droit devant toi."
+        },
+        {
+          "verse": 26,
+          "bym": "Aplanis la route de tes pieds et toutes tes voies seront stables."
+        },
+        {
+          "verse": 27,
+          "bym": "Tu ne tourneras ni à droite ni à gauche et détourne ton pied du mal !"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Mon fils, sois attentif à ma sagesse, incline ton oreille à mon intelligence,"
+        },
+        {
+          "verse": 2,
+          "bym": "pour garder mes avis, et tes lèvres préserveront la connaissance."
+        },
+        {
+          "verse": 3,
+          "bym": "Car les lèvres de l'étrangère distilleront des rayons de miel, et son palais est plus doux que l'huile."
+        },
+        {
+          "verse": 4,
+          "bym": "Mais à la fin elle est amère comme de l'absinthe, tranchante comme une épée à deux tranchants."
+        },
+        {
+          "verse": 5,
+          "bym": "Ses pieds descendent à la mort, ses pas atteindront le shéol,"
+        },
+        {
+          "verse": 6,
+          "bym": "de peur que tu n'aplanisses pas le chemin de vies, ses pistes sont errantes sans que tu le saches."
+        },
+        {
+          "verse": 7,
+          "bym": "Maintenant, fils, écoutez-moi, et vous ne vous détournerez pas des paroles de ma bouche."
+        },
+        {
+          "verse": 8,
+          "bym": "Éloigne ta voie de la femme étrangère et tu ne t'approcheras pas de l'entrée de sa maison."
+        },
+        {
+          "verse": 9,
+          "bym": "De peur que tu ne donnes ta splendeur à d'autres et tes années à ce qui est cruel,"
+        },
+        {
+          "verse": 10,
+          "bym": "de peur que les étrangers ne se rassasient de tes biens et que le fruit de ton travail ne soit dans la maison d'un étranger,"
+        },
+        {
+          "verse": 11,
+          "bym": "et que tu ne gémisses quand tu seras près de ta fin, quand ta chair et ton corps seront consumés."
+        },
+        {
+          "verse": 12,
+          "bym": "Et tu diras : Comment ai-je haï la correction ? Comment mon cœur a-t-il méprisé les réprimandes ?"
+        },
+        {
+          "verse": 13,
+          "bym": "Comment n'ai-je pas obéi à la voix de ceux qui m'instruisaient, et n'ai-je pas incliné mon oreille à ceux qui m'enseignaient ?"
+        },
+        {
+          "verse": 14,
+          "bym": "J’ai été presque dans tous les maux au milieu de la congrégation et de l’assemblée."
+        },
+        {
+          "verse": 15,
+          "bym": "Bois les eaux de ta citerne et de ce qui coule du milieu de ton puits !"
+        },
+        {
+          "verse": 16,
+          "bym": "Tes sources se disperseront-elles dans les rues ? Tes canaux d'eaux sur les places publiques ?"
+        },
+        {
+          "verse": 17,
+          "bym": "Qu'ils soient à toi seul, et non aux étrangers avec toi."
+        },
+        {
+          "verse": 18,
+          "bym": "Que ta source soit bénie, et réjouis-toi de la femme de ta jeunesse,"
+        },
+        {
+          "verse": 19,
+          "bym": "biche des amours, chèvre de montagne pleine de grâce ! Que ses mamelles te rassasient en tout temps, et sois continuellement égaré par son amour !"
+        },
+        {
+          "verse": 20,
+          "bym": "Pourquoi, mon fils, serais-tu égaré par une étrangère et embrasserais-tu le sein d'une inconnue ?"
+        },
+        {
+          "verse": 21,
+          "bym": "Car les voies de l'homme sont devant les yeux de YHWH qui aplanit toutes ses pistes."
+        },
+        {
+          "verse": 22,
+          "bym": "Les iniquités du méchant le captureront, et il sera saisi par les cordes de son péché."
+        },
+        {
+          "verse": 23,
+          "bym": "Il mourra faute de correction et il s'égarera par la grandeur de sa folie."
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Mon fils, si tu t'es porté garant auprès de ton prochain, si tu as frappé dans la main de l'étranger,"
+        },
+        {
+          "verse": 2,
+          "bym": "tu es enlacé par les paroles de ta bouche, tu es pris par les paroles de ta bouche."
+        },
+        {
+          "verse": 3,
+          "bym": "Mon fils, fais maintenant ceci, et délivre-toi, car tu es venu dans la paume de ton ami, va, prosterne-toi et importune ton ami."
+        },
+        {
+          "verse": 4,
+          "bym": "Tu ne donneras pas de sommeil à tes yeux, ni assoupissement à tes paupières."
+        },
+        {
+          "verse": 5,
+          "bym": "Délivre-toi comme une gazelle de la main et comme un oiseau de la main de l’oiseleur."
+        },
+        {
+          "verse": 6,
+          "bym": "Va, paresseux, vers la fourmi, regarde ses voies et deviens sage !"
+        },
+        {
+          "verse": 7,
+          "bym": "Elle n'a ni chef, ni commissaire, ni gouverneur."
+        },
+        {
+          "verse": 8,
+          "bym": "Elle préparera en été sa nourriture, elle a amassé pendant la moisson sa viande."
+        },
+        {
+          "verse": 9,
+          "bym": "Paresseux, jusqu'à quand resteras-tu couché ? Quand te lèveras-tu de ton sommeil ?"
+        },
+        {
+          "verse": 10,
+          "bym": "Un peu de sommeil, un peu d'assoupissement, un peu croiser les mains en se couchant..."
+        },
+        {
+          "verse": 11,
+          "bym": "Et elle venue, elle arrive, la pauvreté, et le besoin, comme l'homme au bouclier."
+        },
+        {
+          "verse": 12,
+          "bym": "Un être humain bon à rien, un homme méchant, marche avec une bouche tortueuse."
+        },
+        {
+          "verse": 13,
+          "bym": "Il fait signe de ses yeux, il parle de ses pieds, il enseigne de ses doigts."
+        },
+        {
+          "verse": 14,
+          "bym": "Il y a la perversité dans son cœur, il complote le mal en tout temps, il fait naître des querelles."
+        },
+        {
+          "verse": 15,
+          "bym": "C'est pourquoi sa calamité viendra soudainement, il sera subitement brisé, il n'y aura pas de guérison."
+        },
+        {
+          "verse": 16,
+          "bym": "Ces six choses YHWH les a haïes, et sept, une abomination pour son âme :"
+        },
+        {
+          "verse": 17,
+          "bym": "les yeux hautains, la langue mensongère, les mains qui répandent le sang innocent,"
+        },
+        {
+          "verse": 18,
+          "bym": "le cœur qui complote des projets méchants, les pieds qui se hâtent de courir au mal,"
+        },
+        {
+          "verse": 19,
+          "bym": "le faux témoin qui exhale des mensonges et celui qui sème des querelles entre les frères."
+        },
+        {
+          "verse": 20,
+          "bym": "Mon fils, garde le commandement de ton père et n'abandonne pas la torah de ta mère !"
+        },
+        {
+          "verse": 21,
+          "bym": "Lie-les constamment sur ton cœur, attache-les à ton cou !"
+        },
+        {
+          "verse": 22,
+          "bym": "Ils te conduiront quand tu marcheras, ils te garderont quand tu te coucheras, ils te parleront quand tu te réveilleras."
+        },
+        {
+          "verse": 23,
+          "bym": "Car le commandement est une lampe et la torah une lumière, et les réprimandes de la correction sont la voie de vies :"
+        },
+        {
+          "verse": 24,
+          "bym": "pour te garder de la mauvaise femme et des flatteries de la langue étrangère."
+        },
+        {
+          "verse": 25,
+          "bym": "Tu ne convoiteras pas sa beauté dans ton cœur, elle ne te prendra pas par ses paupières."
+        },
+        {
+          "verse": 26,
+          "bym": "Car pour une femme prostituée on en vient jusqu’à un morceau de pain, et la femme d'un homme fera la chasse à une âme précieuse."
+        },
+        {
+          "verse": 27,
+          "bym": "Un homme prendra-t-il du feu dans son sein sans que ses vêtements brûlent ?"
+        },
+        {
+          "verse": 28,
+          "bym": "Si un homme marche sur des charbons ardents ses pieds ne seront-ils pas brûlés ?"
+        },
+        {
+          "verse": 29,
+          "bym": "Ainsi en est-il de celui qui va vers la femme de son ami : quiconque la touche ne sera pas tenu pour innocent."
+        },
+        {
+          "verse": 30,
+          "bym": "On ne méprisera pas un voleur qui volera pour remplir son âme affamée,"
+        },
+        {
+          "verse": 31,
+          "bym": "si on le trouve, il rendra sept fois autant, il donnera toutes les richesses de sa maison."
+        },
+        {
+          "verse": 32,
+          "bym": "Celui qui commet un adultère avec une femme manque de cœur. Celui qui le fera, détruira son âme."
+        },
+        {
+          "verse": 33,
+          "bym": "Il ne trouvera que plaies et ignominie, et son insulte ne sera pas effacée."
+        },
+        {
+          "verse": 34,
+          "bym": "Car la jalousie est le courroux d'un homme fort, et il n'épargnera pas au jour de la vengeance."
+        },
+        {
+          "verse": 35,
+          "bym": "Il ne portera pas les faces de toute rançon et n'acceptera rien, quand même tu multiplierais les pots-de-vin."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Mon fils, observe mes paroles, et garde avec toi mes commandements !"
+        },
+        {
+          "verse": 2,
+          "bym": "Garde mes commandements et vis. Garde ma torah comme la prunelle de tes yeux !"
+        },
+        {
+          "verse": 3,
+          "bym": "Lie-les à tes doigts, écris-les sur la tablette de ton cœur !"
+        },
+        {
+          "verse": 4,
+          "bym": "Dis à la sagesse : Tu es ma sœur ! et appelle le discernement ton parent."
+        },
+        {
+          "verse": 5,
+          "bym": "Pour te garder de la femme étrangère, de l'étrangère qui emploie des paroles doucereuses."
+        },
+        {
+          "verse": 6,
+          "bym": "Car, depuis la fenêtre de ma maison, je regardais à travers mon treillis,"
+        },
+        {
+          "verse": 7,
+          "bym": "je vis parmi les stupides, j’aperçus parmi les fils un jeune homme qui manquait de cœur."
+        },
+        {
+          "verse": 8,
+          "bym": "Il passait dans la rue, près de son angle, et il marchait sur le chemin de sa maison,"
+        },
+        {
+          "verse": 9,
+          "bym": "sur le soir à la fin du jour, lorsque la nuit devenait noire et obscure."
+        },
+        {
+          "verse": 10,
+          "bym": "Et voici qu’une femme vint à sa rencontre, ayant le vêtement d’une prostituée et la ruse dans le cœur."
+        },
+        {
+          "verse": 11,
+          "bym": "Elle était bruyante et rebelle. Ses pieds ne restaient pas dans sa maison :"
+        },
+        {
+          "verse": 12,
+          "bym": "tantôt dehors, tantôt sur les places, elle était en embuscade à chaque coin de rue."
+        },
+        {
+          "verse": 13,
+          "bym": "Et elle le saisit et l'embrassa et, avec une face forte, lui dit :"
+        },
+        {
+          "verse": 14,
+          "bym": "J’avais sur moi des sacrifices d'offrande de paix, j'ai aujourd'hui accompli mes vœux."
+        },
+        {
+          "verse": 15,
+          "bym": "C'est pourquoi je suis sortie à ta rencontre, pour chercher tes faces, et je t'ai trouvé."
+        },
+        {
+          "verse": 16,
+          "bym": "J'ai orné mon lit de couvre-pieds, d'étoffes de fil d'Égypte."
+        },
+        {
+          "verse": 17,
+          "bym": "J'ai aspergé ma couche de myrrhe, d'aloès et de cinnamome."
+        },
+        {
+          "verse": 18,
+          "bym": "Viens, nous nous enivrerons d'amour jusqu'au matin, nous nous réjouiront avec les objets aimés."
+        },
+        {
+          "verse": 19,
+          "bym": "Car l'homme n'est pas à la maison, il est parti pour un voyage lointain."
+        },
+        {
+          "verse": 20,
+          "bym": "Il a pris dans sa main un sac d'argent. Au jour de la pleine lune, il viendra dans sa maison."
+        },
+        {
+          "verse": 21,
+          "bym": "Elle le détourna par la multitude de ses instructions, elle le bannit, avec ses lèvres flatteuses."
+        },
+        {
+          "verse": 22,
+          "bym": "Soudain il s'en alla après elle, comme un bœuf qui va à l'abattage, comme le fou qu'on lie pour le corriger,"
+        },
+        {
+          "verse": 23,
+          "bym": "jusqu'à ce que la flèche lui ait transpercé le foie. Comme l'oiseau qui se hâte vers le filet, sans savoir qu’il y va de son âme même."
+        },
+        {
+          "verse": 24,
+          "bym": "Maintenant, fils, écoutez-moi et soyez attentifs aux paroles de ma bouche."
+        },
+        {
+          "verse": 25,
+          "bym": "Ton cœur ne se détournera pas vers les voies d'une telle femme, tu ne t'égareras pas dans ses sentiers."
+        },
+        {
+          "verse": 26,
+          "bym": "Car elle en a fait tomber beaucoup, blessés à mort. Ils sont nombreux, tous ceux qu'elle a tués."
+        },
+        {
+          "verse": 27,
+          "bym": "Sa maison est le chemin du shéol qui descend vers les chambres de la mort."
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "La sagesse ne criera-t-elle pas ? L'intelligence ne donnera-t-elle pas de sa voix ?"
+        },
+        {
+          "verse": 2,
+          "bym": "Elle s'est présentée sur le sommet des lieux élevés, sur le chemin, aux carrefours."
+        },
+        {
+          "verse": 3,
+          "bym": "À la main des portes, à la bouche de la ville, à l’entrée des ouvertures, elle poussera un cri :"
+        },
+        {
+          "verse": 4,
+          "bym": "Hommes, c'est vers vous que je crierai, ma voix aux fils de l’humain !"
+        },
+        {
+          "verse": 5,
+          "bym": "Discernez la sagacité, stupides ! Insensés, discernez le cœur !"
+        },
+        {
+          "verse": 6,
+          "bym": "Écoutez, car je parlerai des choses princières, l'ouverture de mes lèvres est pour la droiture."
+        },
+        {
+          "verse": 7,
+          "bym": "Car ma bouche grommellera la vérité, et la méchanceté est abominable à mes lèvres."
+        },
+        {
+          "verse": 8,
+          "bym": "Tous les discours de ma bouche sont selon la justice, il n'y a rien en eux de faux, ni de déformé."
+        },
+        {
+          "verse": 9,
+          "bym": "Ils sont tous justes pour celui qui est intelligent, et droits pour ceux qui ont trouvé la connaissance."
+        },
+        {
+          "verse": 10,
+          "bym": "Prenez ma correction et non pas de l'argent, la connaissance plutôt que l'or le plus précieux."
+        },
+        {
+          "verse": 11,
+          "bym": "Car la sagesse est meilleure que les perles, et tous les délices ne peuvent l’égaler."
+        },
+        {
+          "verse": 12,
+          "bym": "Moi, la sagesse, j'ai demeuré dans la sagacité, et je trouverai la connaissance de la réflexion."
+        },
+        {
+          "verse": 13,
+          "bym": "La crainte de YHWH c'est la haine du mal. Je hais l'orgueil et l'arrogance, la voie de la méchanceté et la bouche hypocrite."
+        },
+        {
+          "verse": 14,
+          "bym": "À moi le conseil, le succès durable. Moi, le discernement, à moi la force !"
+        },
+        {
+          "verse": 15,
+          "bym": "Par moi régneront les rois, et par moi les princes décréteront avec justice."
+        },
+        {
+          "verse": 16,
+          "bym": "Par moi gouverneront les seigneurs, les princes, et tous les juges de la Terre."
+        },
+        {
+          "verse": 17,
+          "bym": "J'aimerai ceux qui m'aiment, et ceux qui me cherchent me trouveront."
+        },
+        {
+          "verse": 18,
+          "bym": "Avec moi sont la richesse et la gloire, les richesses durables et la justice."
+        },
+        {
+          "verse": 19,
+          "bym": "Mon fruit est meilleur que l'or, que l'or raffiné, et mon produit que l'argent de choix."
+        },
+        {
+          "verse": 20,
+          "bym": "Je marcherai dans le chemin de la justice, au milieu des sentiers de la droiture,"
+        },
+        {
+          "verse": 21,
+          "bym": "pour faire hériter les biens réels à ceux qui m’aiment, et pour remplir leurs trésors."
+        },
+        {
+          "verse": 22,
+          "bym": "YHWH m'a acquise au commencement de sa voie, avant ses œuvres, dès lors."
+        },
+        {
+          "verse": 23,
+          "bym": "J'ai été établie depuis l'éternité, en tête, bien avant la Terre."
+        },
+        {
+          "verse": 24,
+          "bym": "J'ai été engendrée lorsqu'il n'y avait pas encore d'abîmes, ni de sources chargées d'eaux."
+        },
+        {
+          "verse": 25,
+          "bym": "Avant que les montagnes soient affermies, avant que les collines existent, j'ai été engendrée."
+        },
+        {
+          "verse": 26,
+          "bym": "Il n'avait encore fait ni la Terre, ni les campagnes, ni le premier grain de la poussière du monde."
+        },
+        {
+          "verse": 27,
+          "bym": "Quand il affermit les cieux, moi, j’étais là, quand il traça un cercle sur les faces de l'abîme,"
+        },
+        {
+          "verse": 28,
+          "bym": "quand il fixa les nuages en haut et que les sources de l'abîme jaillirent avec force,"
+        },
+        {
+          "verse": 29,
+          "bym": "quand il donna une limite à la mer, pour que les eaux ne franchissent pas les bords, quand il posa les fondements de la Terre,"
+        },
+        {
+          "verse": 30,
+          "bym": "j'étais devenue architecte auprès de lui, j'étais devenue ses délices, de jour en jour, jouant en face de lui en tout temps."
+        },
+        {
+          "verse": 31,
+          "bym": "Jouant dans le monde, sur sa terre, et trouvant mes délices avec les fils de l'être humain."
+        },
+        {
+          "verse": 32,
+          "bym": "Et maintenant, mes fils, écoutez-moi : Heureux ceux qui gardent mes voies."
+        },
+        {
+          "verse": 33,
+          "bym": "Écoutez la correction pour devenir sages, ne la rejetez pas !"
+        },
+        {
+          "verse": 34,
+          "bym": "Heureux l'être humain qui m'écoute, qui veille tout le jour à mes portes, et qui monte la garde aux montants de mes portes !"
+        },
+        {
+          "verse": 35,
+          "bym": "Car celui qui me trouve, a trouvé la vie et obtient la faveur de YHWH."
+        },
+        {
+          "verse": 36,
+          "bym": "Mais celui qui pèche contre moi fait mal à son âme. Tous ceux qui me haïssent ont aimé la mort."
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "La Sagesse a bâti sa maison, elle a taillé ses sept colonnes."
+        },
+        {
+          "verse": 2,
+          "bym": "Elle a abattu ses animaux, elle a mêlé son vin, elle a aussi dressé sa table."
+        },
+        {
+          "verse": 3,
+          "bym": "Elle a envoyé ses servantes, elle criera du haut des lieux les plus élevés de la ville :"
+        },
+        {
+          "verse": 4,
+          "bym": "Qui est stupide ? Il se détournera par ici. Elle a dit à ceux qui manquent de cœur :"
+        },
+        {
+          "verse": 5,
+          "bym": "Venez, mangez de mon pain, et buvez du vin que j'ai mêlé."
+        },
+        {
+          "verse": 6,
+          "bym": "Abandonnez la naïveté et vous vivrez, marchez dans la voie du discernement !"
+        },
+        {
+          "verse": 7,
+          "bym": "Celui qui corrige le moqueur en reçoit de l'ignominie, et celui qui reprend le méchant en reçoit une tache."
+        },
+        {
+          "verse": 8,
+          "bym": "Ne reprends pas le moqueur, de peur qu'il ne te haïsse ! Reprends le sage et il t'aimera."
+        },
+        {
+          "verse": 9,
+          "bym": "Donne au sage et il deviendra encore plus sage, donne la connaissance au juste et il augmentera son instruction."
+        },
+        {
+          "verse": 10,
+          "bym": "Le commencement de la sagesse est la crainte de YHWH. La connaissance des saints, c'est le discernement."
+        },
+        {
+          "verse": 11,
+          "bym": "Car tes jours se multiplieront par moi, et des années de vie te seront ajoutées."
+        },
+        {
+          "verse": 12,
+          "bym": "Si tu es sage, tu es sage pour toi-même, si tu es moqueur, tu en porteras seul la peine."
+        },
+        {
+          "verse": 13,
+          "bym": "La femme folle est bruyante, stupide, et elle ne connaît rien."
+        },
+        {
+          "verse": 14,
+          "bym": "Et elle s'assied à la porte de sa maison sur un siège, dans les lieux élevés de la ville,"
+        },
+        {
+          "verse": 15,
+          "bym": "pour appeler ceux qui passent sur la route, qui vont droit leur chemin :"
+        },
+        {
+          "verse": 16,
+          "bym": "Que celui qui est stupide entre ici ! Et elle dit à celui qui manque de cœur :"
+        },
+        {
+          "verse": 17,
+          "bym": "Les eaux volées sont douces et le pain pris en secret est agréable !"
+        },
+        {
+          "verse": 18,
+          "bym": "Et il ne sait pas que là sont les fantômes, que ceux qu’elle a invités sont dans le plus profond du shéol."
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Proverbes de Shelomoh. Le fils sage réjouira son père, mais le fils insensé est le chagrin de sa mère."
+        },
+        {
+          "verse": 2,
+          "bym": "Les trésors de méchanceté ne profiteront pas, mais la justice délivrera de la mort."
+        },
+        {
+          "verse": 3,
+          "bym": "YHWH n’affamera pas l'âme du juste, mais il repoussera les désirs des méchants."
+        },
+        {
+          "verse": 4,
+          "bym": "Celui qui agit d'une paume paresseuse s'appauvrit, mais la main des diligents enrichira."
+        },
+        {
+          "verse": 5,
+          "bym": "L'enfant prudent amasse en été, celui qui dort durant la moisson est un enfant qui fait honte."
+        },
+        {
+          "verse": 6,
+          "bym": "Les bénédictions seront sur la tête du juste, mais la violence couvrira la bouche des méchants."
+        },
+        {
+          "verse": 7,
+          "bym": "La mémoire du juste est en bénédiction, mais la réputation des méchants tombera en pourriture."
+        },
+        {
+          "verse": 8,
+          "bym": "Celui qui est sage de cœur reçoit les commandements, mais celui qui est fou des lèvres sera jeté dehors."
+        },
+        {
+          "verse": 9,
+          "bym": "Celui qui marche dans l'intégrité marche avec assurance, mais celui qui pervertit ses voies sera découvert."
+        },
+        {
+          "verse": 10,
+          "bym": "Celui qui cligne de l'œil cause de la douleur, et celui qui est fou des lèvres sera jeté dehors."
+        },
+        {
+          "verse": 11,
+          "bym": "La bouche du juste est une source de vies, mais la violence couvre la bouche des méchants."
+        },
+        {
+          "verse": 12,
+          "bym": "La haine excitera les querelles, mais l'amour couvrera toutes les transgressions."
+        },
+        {
+          "verse": 13,
+          "bym": "La sagesse se trouvera sur les lèvres de celui qui est intelligent, mais la verge est pour le dos de celui qui manque de cœur."
+        },
+        {
+          "verse": 14,
+          "bym": "Les sages cacheront la connaissance, mais la bouche du fou est près de la destruction."
+        },
+        {
+          "verse": 15,
+          "bym": "La richesse du riche est sa ville forte, mais la pauvreté des misérables est leur ruine."
+        },
+        {
+          "verse": 16,
+          "bym": "L'œuvre du juste est pour la vie, mais le revenu du méchant est pour le péché."
+        },
+        {
+          "verse": 17,
+          "bym": "Celui qui fait attention à la correction est dans le chemin de vies, mais celui qui néglige la réprimande s'égare."
+        },
+        {
+          "verse": 18,
+          "bym": "Celui qui couvre la haine a des lèvres menteuses, et celui qui répand la diffamation est un insensé."
+        },
+        {
+          "verse": 19,
+          "bym": "Dans la multitude de paroles, la transgression ne manque pas, mais celui qui retient ses lèvres est prudent."
+        },
+        {
+          "verse": 20,
+          "bym": "La langue du juste est un argent choisi, mais le cœur des méchants est bien peu de chose."
+        },
+        {
+          "verse": 21,
+          "bym": "Les lèvres du juste en nourrissent beaucoup, mais les fous mourront par manque de cœur."
+        },
+        {
+          "verse": 22,
+          "bym": "La bénédiction de YHWH enrichira, et il n'y ajoutera aucune peine."
+        },
+        {
+          "verse": 23,
+          "bym": "C'est comme un jeu pour un insensé de pratiquer la méchanceté, mais la sagesse appartient à l'homme intelligent."
+        },
+        {
+          "verse": 24,
+          "bym": "Ce que craint le méchant, c’est ce qui lui arrive, et ce que désirent les justes leur est accordé."
+        },
+        {
+          "verse": 25,
+          "bym": "Comme le vent d'orage passe, ainsi le méchant disparaît, mais le juste possède un fondement éternel."
+        },
+        {
+          "verse": 26,
+          "bym": "Ce que le vinaigre est aux dents et la fumée aux yeux, tel est le paresseux pour ceux qui l'envoient."
+        },
+        {
+          "verse": 27,
+          "bym": "La crainte de YHWH augmentera les jours, mais les années des méchants seront écourtées."
+        },
+        {
+          "verse": 28,
+          "bym": "L'espérance des justes c'est la joie, mais l'attente des méchants périra."
+        },
+        {
+          "verse": 29,
+          "bym": "La voie de YHWH est le refuge pour l'intégrité, mais elle est la ruine pour ceux qui pratiquent la méchanceté."
+        },
+        {
+          "verse": 30,
+          "bym": "Le juste ne sera jamais ébranlé, mais les méchants ne demeureront pas sur la Terre."
+        },
+        {
+          "verse": 31,
+          "bym": "La bouche du juste produit la sagesse, mais la langue perverse sera retranchée."
+        },
+        {
+          "verse": 32,
+          "bym": "Les lèvres du juste connaissent la faveur, la bouche des méchants, la perversité."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "La balance trompeuse est une abomination pour YHWH, mais le poids complet est pour lui un plaisir."
+        },
+        {
+          "verse": 2,
+          "bym": "Quand l'orgueil vient, la honte vient aussi, mais la sagesse est avec ceux qui sont modestes."
+        },
+        {
+          "verse": 3,
+          "bym": "L'intégrité des justes les conduit, mais la perversité des traîtres les détruit."
+        },
+        {
+          "verse": 4,
+          "bym": "Les richesses ne serviront à rien au jour de la colère, mais la justice délivrera de la mort."
+        },
+        {
+          "verse": 5,
+          "bym": "La justice de l'innocent rendra droite sa voie, mais le méchant tombera par sa méchanceté."
+        },
+        {
+          "verse": 6,
+          "bym": "La justice des justes les délivrera, mais les traîtres seront capturés par leur méchanceté."
+        },
+        {
+          "verse": 7,
+          "bym": "À la mort d'un être humain méchant, l'espoir périra, et l'espérance douloureuse a péri aussi."
+        },
+        {
+          "verse": 8,
+          "bym": "Le juste est sauvé de la détresse, et le méchant y entrera à sa place."
+        },
+        {
+          "verse": 9,
+          "bym": "Par sa bouche l'athée corrompra son prochain, mais les justes seront sauvés par la connaissance."
+        },
+        {
+          "verse": 10,
+          "bym": "La ville se réjouira quand les justes sont heureux, et quand les méchants périssent, ce sont des cris de joie."
+        },
+        {
+          "verse": 11,
+          "bym": "La ville s'élèvera par la bénédiction des justes, mais elle sera renversée par la bouche des méchants."
+        },
+        {
+          "verse": 12,
+          "bym": "Celui qui méprise son prochain manque de cœur, mais l'homme prudent sera silencieux."
+        },
+        {
+          "verse": 13,
+          "bym": "Celui qui, en marchant calomnie, révèle les secrets, mais celui dont l'esprit est fidèle couvre la chose."
+        },
+        {
+          "verse": 14,
+          "bym": "Quand il n’y a pas de direction le peuple tombera, mais la délivrance est dans la multitude de conseillers."
+        },
+        {
+          "verse": 15,
+          "bym": "Mauvais, c'est mauvais quand on cautionne un étranger ; celui qui hait les topes est en sécurité."
+        },
+        {
+          "verse": 16,
+          "bym": "La femme de grâce saisira la gloire, et les terrifiants saisiront la richesse."
+        },
+        {
+          "verse": 17,
+          "bym": "Un homme de bonté fait du bien à son âme, mais le cruel trouble sa chair."
+        },
+        {
+          "verse": 18,
+          "bym": "Le méchant fait une œuvre trompeuse, mais celui qui sème la justice a un vrai salaire."
+        },
+        {
+          "verse": 19,
+          "bym": "Ainsi la justice mène à la vie, mais celui qui poursuit le mal aboutit à sa mort."
+        },
+        {
+          "verse": 20,
+          "bym": "Ceux qui ont le cœur pervers sont en abomination pour YHWH, mais ceux qui sont intègres dans leurs voies lui sont agréables."
+        },
+        {
+          "verse": 21,
+          "bym": "De la main à la main, le méchant ne restera pas impuni, mais la semence des justes sera délivrée."
+        },
+        {
+          "verse": 22,
+          "bym": "Une belle femme qui se détourne du jugement est un anneau d'or au groin d'un pourceau."
+        },
+        {
+          "verse": 23,
+          "bym": "Le souhait des justes n'est que le bien, l'attente des méchants c'est l'indignation."
+        },
+        {
+          "verse": 24,
+          "bym": "Tel éparpille et augmente encore, tel autre épargne ce qui est dû et se trouve dans la pauvreté."
+        },
+        {
+          "verse": 25,
+          "bym": "L'âme qui bénit deviendra prospère, et celui qui arrose abondamment sera lui-même arrosé."
+        },
+        {
+          "verse": 26,
+          "bym": "Sera maudit du peuple, celui qui cache le froment, mais la bénédiction est sur la tête de celui qui le vend."
+        },
+        {
+          "verse": 27,
+          "bym": "Celui qui cherche ce qui est bon désire la faveur, mais le mal atteindra celui qui le recherche."
+        },
+        {
+          "verse": 28,
+          "bym": "Celui qui se confie dans ses richesses tombera, mais les justes pousseront comme le feuillage."
+        },
+        {
+          "verse": 29,
+          "bym": "Celui qui trouble sa maison héritera du vent, et le fou deviendra l'esclave de celui qui est sage de cœur."
+        },
+        {
+          "verse": 30,
+          "bym": "Le fruit du juste est un arbre de vies, et celui qui gagne les âmes est sage."
+        },
+        {
+          "verse": 31,
+          "bym": "Si le juste est payé de retour sur la Terre, combien plus le méchant et le pécheur !"
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Celui qui aime la correction aime la connaissance, mais celui qui hait la réprimande est abruti."
+        },
+        {
+          "verse": 2,
+          "bym": "L'homme bon obtient la faveur de YHWH, mais il condamne l'homme qui forme des complots."
+        },
+        {
+          "verse": 3,
+          "bym": "L'être humain ne sera pas affermi par la méchanceté, mais la racine des justes ne sera pas ébranlée."
+        },
+        {
+          "verse": 4,
+          "bym": "La femme talentueuse est la couronne de son mari, mais celle qui fait honte est comme la pourriture dans ses os."
+        },
+        {
+          "verse": 5,
+          "bym": "Les pensées des justes ne sont que justice, mais les conseils des méchants ne sont que fraude."
+        },
+        {
+          "verse": 6,
+          "bym": "Les paroles des méchants sont une embuscade de sang, mais la bouche des justes les délivrera."
+        },
+        {
+          "verse": 7,
+          "bym": "Les méchants sont renversés, et ils ne sont plus, mais la maison des justes se tiendra debout."
+        },
+        {
+          "verse": 8,
+          "bym": "Un homme sera loué d’après sa prudence, mais celui qui a le cœur pervers devient l'objet du mépris."
+        },
+        {
+          "verse": 9,
+          "bym": "Mieux vaut être méprisé et avoir un serviteur, que glorifié et manquer de pain."
+        },
+        {
+          "verse": 10,
+          "bym": "Le juste connaît l'âme de sa bête, mais les matrices des méchants sont cruelles."
+        },
+        {
+          "verse": 11,
+          "bym": "Celui qui travaille son sol sera rassasié de pain, mais celui qui court après des futilités manque de cœur."
+        },
+        {
+          "verse": 12,
+          "bym": "Le méchant convoite le filet des hommes mauvais, mais la racine des justes produit."
+        },
+        {
+          "verse": 13,
+          "bym": "Il y a dans la transgression des lèvres un piège pernicieux, mais le juste sortira de la détresse."
+        },
+        {
+          "verse": 14,
+          "bym": "L'homme sera rassasié de ce qui est bon par le fruit de sa bouche, et on rendra à l'être humain selon l'œuvre de ses mains."
+        },
+        {
+          "verse": 15,
+          "bym": "La voie du fou est droite à ses yeux, mais celui qui écoute le conseil est sage."
+        },
+        {
+          "verse": 16,
+          "bym": "Le fou fera un jour connaître sa colère, mais le rusé couvre son ignominie."
+        },
+        {
+          "verse": 17,
+          "bym": "Celui qui exhalera la fidélité, fera connaître la justice, mais le faux témoin, la tromperie."
+        },
+        {
+          "verse": 18,
+          "bym": "Tel qui parle à la légère perce comme une épée, mais la langue des sages est guérison."
+        },
+        {
+          "verse": 19,
+          "bym": "La lèvre de vérité est affermie pour toujours, mais la langue de mensonge n’est que pour un instant."
+        },
+        {
+          "verse": 20,
+          "bym": "La tromperie est dans le cœur de ceux qui complotent le mal, mais la joie est pour ceux qui conseillent la paix."
+        },
+        {
+          "verse": 21,
+          "bym": "Aucun malheur n'arrivera au juste, mais les méchants seront remplis de maux."
+        },
+        {
+          "verse": 22,
+          "bym": "Les lèvres mensongères sont une abomination à YHWH, mais ceux qui agissent fidèlement lui sont agréables."
+        },
+        {
+          "verse": 23,
+          "bym": "L'humain rusé cache sa connaissance, mais le cœur des insensés proclamera la folie."
+        },
+        {
+          "verse": 24,
+          "bym": "La main des diligents gouvernera, mais la main paresseuse sera tributaire."
+        },
+        {
+          "verse": 25,
+          "bym": "L'anxiété dans le cœur de l'homme le courbera, mais une bonne parole le réjouira."
+        },
+        {
+          "verse": 26,
+          "bym": "Le juste explore la voie pour son compagnon, mais le chemin des méchants les égarera."
+        },
+        {
+          "verse": 27,
+          "bym": "Le paresseux ne rôtira pas son gibier, mais les richesses précieuses de l'être humain sont au diligent."
+        },
+        {
+          "verse": 28,
+          "bym": "La vie est dans le chemin de la justice, et la voie de son sentier ne tend pas à la mort."
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Un fils sage écoute la correction de son père, mais le moqueur n'écoute pas la réprimande."
+        },
+        {
+          "verse": 2,
+          "bym": "Par le fruit de sa bouche l’homme mangera ce qui est bon, mais l'âme des traîtres n'est que violence."
+        },
+        {
+          "verse": 3,
+          "bym": "Celui qui veille sur sa bouche garde son âme, mais celui qui ouvre grand ses lèvres se ruine."
+        },
+        {
+          "verse": 4,
+          "bym": "L'âme du paresseux a des désirs qu'il ne peut satisfaire, mais l'âme des diligents sera engraissée."
+        },
+        {
+          "verse": 5,
+          "bym": "Le juste haïra la parole mensongère, mais le méchant aura une mauvaise odeur et sera honteux."
+        },
+        {
+          "verse": 6,
+          "bym": "La justice gardera celui qui est intègre dans sa voie, mais la méchanceté tordra le pécheur."
+        },
+        {
+          "verse": 7,
+          "bym": "Tel fait le riche et n'a rien du tout, tel autre fait le pauvre et possède de grandes richesses."
+        },
+        {
+          "verse": 8,
+          "bym": "Les richesses d'un homme servent de rançon pour son âme, mais le pauvre n’a jamais entendu la réprimande."
+        },
+        {
+          "verse": 9,
+          "bym": "La lumière des justes réjouira, mais la lampe des méchants sera éteinte."
+        },
+        {
+          "verse": 10,
+          "bym": "L'orgueil donne seulement la querelle, mais la sagesse est avec ceux qui sont conseillés."
+        },
+        {
+          "verse": 11,
+          "bym": "Les richesses provenant de la vanité seront diminuées, mais celui qui amasse à la main les augmentera."
+        },
+        {
+          "verse": 12,
+          "bym": "Un espoir différé fait languir le cœur, mais un désir accompli est un arbre de vies."
+        },
+        {
+          "verse": 13,
+          "bym": "Celui qui méprise la parole sera détruit, mais celui qui craint le commandement sera récompensé."
+        },
+        {
+          "verse": 14,
+          "bym": "La torah du sage est une source de vies pour détourner des pièges de la mort."
+        },
+        {
+          "verse": 15,
+          "bym": "Une bonne compréhension donnera de la grâce, mais la voie des traîtres est perpétuelle."
+        },
+        {
+          "verse": 16,
+          "bym": "Tout homme rusé agira avec connaissance, mais l'insensé déploiera sa folie."
+        },
+        {
+          "verse": 17,
+          "bym": "Un messager méchant tombera dans le malheur, mais un messager digne de confiance est guérison."
+        },
+        {
+          "verse": 18,
+          "bym": "La pauvreté et l'ignominie arrivent à celui qui rejette la correction, mais celui qui garde la réprimande est honoré."
+        },
+        {
+          "verse": 19,
+          "bym": "Un désir accompli sera doux à l'âme, mais se détourner du mal est une abomination pour les insensés."
+        },
+        {
+          "verse": 20,
+          "bym": "Celui qui marche avec les sages deviendra sage, mais le compagnon des insensés sera détruit."
+        },
+        {
+          "verse": 21,
+          "bym": "Le mal poursuivra les pécheurs, mais le bien sera rendu aux justes."
+        },
+        {
+          "verse": 22,
+          "bym": "Quelqu’un de bon laissera un héritage aux fils de ses fils, mais la richesse du pécheur est mise en réserve pour le juste."
+        },
+        {
+          "verse": 23,
+          "bym": "Le sol labourable du pauvre abonde de nourriture, mais il en est qui périssent faute de justice."
+        },
+        {
+          "verse": 24,
+          "bym": "Celui qui épargne sa verge hait son fils, mais celui qui l'aime cherchait à le corriger."
+        },
+        {
+          "verse": 25,
+          "bym": "Le juste mange à satiété de son âme, mais le ventre des méchants manquera."
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "La sagesse des femmes a bâti sa maison, mais la folie la renversera de ses mains."
+        },
+        {
+          "verse": 2,
+          "bym": "Celui qui marche dans la droiture craint YHWH, mais celui dont les voies sont perverses le méprise."
+        },
+        {
+          "verse": 3,
+          "bym": "La verge d'orgueil est dans la bouche du fou, mais les lèvres des sages les garderont."
+        },
+        {
+          "verse": 4,
+          "bym": "Là où il n'y a pas de bœuf, la crèche est vide, mais l'abondance du revenu provient de la force du bœuf."
+        },
+        {
+          "verse": 5,
+          "bym": "Le témoin digne de confiance ne mentira pas, mais le faux témoin exhalera le mensonge."
+        },
+        {
+          "verse": 6,
+          "bym": "Le moqueur cherche la sagesse et ne la trouve pas, mais la connaissance est aisée à trouver pour l'homme intelligent."
+        },
+        {
+          "verse": 7,
+          "bym": "Va-t’en de devant l'homme insensé : ce n'est pas sur ses lèvres que tu aperçois la connaissance."
+        },
+        {
+          "verse": 8,
+          "bym": "La sagesse d'un rusé est de discerner sa voie, mais la folie des insensés est la tromperie."
+        },
+        {
+          "verse": 9,
+          "bym": "Les fous se moquent de la culpabilité, mais parmi les justes se trouve la faveur."
+        },
+        {
+          "verse": 10,
+          "bym": "Le cœur connaît l’amertume de son âme et nul étranger ne partage sa joie."
+        },
+        {
+          "verse": 11,
+          "bym": "La maison des méchants sera détruite, mais la tente des justes fleurira."
+        },
+        {
+          "verse": 12,
+          "bym": "Il y a une voie qui semble droite à l'homme, mais dont l'issue est la voie de la mort."
+        },
+        {
+          "verse": 13,
+          "bym": "Même en riant le cœur peut être triste, et la fin de la joie c'est le chagrin."
+        },
+        {
+          "verse": 14,
+          "bym": "Celui qui a un cœur hypocrite sera rassasié de ses voies, mais l'homme bon sera rassasié de ce qui est en lui."
+        },
+        {
+          "verse": 15,
+          "bym": "Le simple croira à toute parole, mais le rusé discernera ses pas."
+        },
+        {
+          "verse": 16,
+          "bym": "Le sage craint et se détourne du mal, mais l'insensé se met en colère et il est tout confiant."
+        },
+        {
+          "verse": 17,
+          "bym": "Celui qui est prompt à la colère agit follement, et l'homme plein de ruse est haï."
+        },
+        {
+          "verse": 18,
+          "bym": "Les naïfs hériteront la folie, mais les rusés seront couronnés de connaissance."
+        },
+        {
+          "verse": 19,
+          "bym": "Les mauvais s'inclinent devant les bons, et les méchants aux portes du juste."
+        },
+        {
+          "verse": 20,
+          "bym": "Le pauvre est haï même par son ami, mais les amis du riche sont nombreux !"
+        },
+        {
+          "verse": 21,
+          "bym": "Celui qui méprise son prochain commet un péché, mais celui qui a pitié des pauvres est heureux."
+        },
+        {
+          "verse": 22,
+          "bym": "Ceux qui méditent le mal ne s'égarent-ils pas ? Mais la bonté et la vérité sont pour ceux qui méditent le bien."
+        },
+        {
+          "verse": 23,
+          "bym": "Tout travail procure un profit, mais les discours des lèvres ne mènent qu'à la disette."
+        },
+        {
+          "verse": 24,
+          "bym": "La richesse est une couronne pour les sages ; la folie des insensés est folie."
+        },
+        {
+          "verse": 25,
+          "bym": "Le témoin fidèle délivre les âmes, mais celui qui exhalera le mensonge est trompeur."
+        },
+        {
+          "verse": 26,
+          "bym": "Dans la crainte de YHWH il y a une ferme assurance, et une retraite pour ses fils."
+        },
+        {
+          "verse": 27,
+          "bym": "La crainte de YHWH est une source de vies pour se détourner des pièges de la mort."
+        },
+        {
+          "verse": 28,
+          "bym": "La gloire d'un roi, c'est la multitude du peuple, mais quand le peuple manque, c'est la ruine du prince."
+        },
+        {
+          "verse": 29,
+          "bym": "Celui qui est lent à la colère a une grande intelligence, mais celui qui est prompt à s'emporter excite la folie."
+        },
+        {
+          "verse": 30,
+          "bym": "La vie de la chair, c'est la santé du cœur, mais la jalousie est la pourriture des os."
+        },
+        {
+          "verse": 31,
+          "bym": "Celui qui fait tort au pauvre déshonore celui qui l'a fait, mais celui qui a pitié de l'indigent honore YHWH."
+        },
+        {
+          "verse": 32,
+          "bym": "Le méchant est chassé par son mal, mais le juste trouve un refuge dans sa mort."
+        },
+        {
+          "verse": 33,
+          "bym": "La sagesse repose dans un cœur intelligent, et elle se fait connaître au milieu des insensés."
+        },
+        {
+          "verse": 34,
+          "bym": "La justice élève une nation, mais le péché est la honte des peuples."
+        },
+        {
+          "verse": 35,
+          "bym": "Le roi prend plaisir au serviteur prudent, mais sa fureur sera contre celui qui lui fait honte."
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Une réponse douce détournera le courroux, mais une parole qui peine fera monter la colère."
+        },
+        {
+          "verse": 2,
+          "bym": "La langue des sages fera du bien à la connaissance, mais la bouche des insensés proférera la sottise."
+        },
+        {
+          "verse": 3,
+          "bym": "Les yeux de YHWH sont en tous lieux, observant les méchants et les bons."
+        },
+        {
+          "verse": 4,
+          "bym": "La langue guérisseuse est un arbre de vies, mais celle où il y a de la perversité est une brèche dans l'esprit."
+        },
+        {
+          "verse": 5,
+          "bym": "Le fou méprisera la correction de son père, mais celui qui prend garde à la réprimande se montrera rusé."
+        },
+        {
+          "verse": 6,
+          "bym": "Il y a un grand trésor dans la maison du juste, mais il y a du trouble dans les revenus du méchant."
+        },
+        {
+          "verse": 7,
+          "bym": "Les lèvres des sages éparpilleront la connaissance, mais il n'en est pas ainsi du cœur des insensés."
+        },
+        {
+          "verse": 8,
+          "bym": "Le sacrifice des méchants est une abomination pour YHWH, mais la prière des justes lui est agréable."
+        },
+        {
+          "verse": 9,
+          "bym": "La voie du méchant est une abomination pour YHWH, mais il aimera celui qui poursuit la justice."
+        },
+        {
+          "verse": 10,
+          "bym": "La correction est désagréable pour celui qui abandonne le chemin, et celui qui hait la réprimande mourra."
+        },
+        {
+          "verse": 11,
+          "bym": "Le shéol et l'abîme sont devant YHWH. Combien plus les cœurs des fils des humains !"
+        },
+        {
+          "verse": 12,
+          "bym": "Celui qui parle avec arrogance n’aimera pas qu'on le corrige, et il n'ira pas vers les sages."
+        },
+        {
+          "verse": 13,
+          "bym": "Le cœur joyeux rend les faces heureuses, mais l'esprit est abattu par la douleur du cœur."
+        },
+        {
+          "verse": 14,
+          "bym": "Un cœur intelligent cherchera la connaissance, mais la bouche des insensés se nourrira de folie."
+        },
+        {
+          "verse": 15,
+          "bym": "Tous les jours de l'affligé sont mauvais, mais un cœur heureux est un festin perpétuel."
+        },
+        {
+          "verse": 16,
+          "bym": "Mieux vaut peu avec la crainte de YHWH, qu'un grand trésor avec lequel il y a du trouble."
+        },
+        {
+          "verse": 17,
+          "bym": "Mieux vaut un plat de légumes là où il y a de l'amitié, qu'un bœuf engraissé là où il y a de la haine."
+        },
+        {
+          "verse": 18,
+          "bym": "Un homme coléreux excite la querelle, mais l'homme lent à la colère apaise la dispute."
+        },
+        {
+          "verse": 19,
+          "bym": "La voie du paresseux est comme une haie d'épines, mais le chemin des justes est aplani."
+        },
+        {
+          "verse": 20,
+          "bym": "Un fils sage réjouira son père, et un homme insensé méprise sa mère."
+        },
+        {
+          "verse": 21,
+          "bym": "La folie est la joie de celui qui manque de cœur, mais un homme ayant de l'intelligence rendra droite sa marche."
+        },
+        {
+          "verse": 22,
+          "bym": "Les projets échouent faute de conseil, mais, par la multitude des conseillers, ils seront accomplis."
+        },
+        {
+          "verse": 23,
+          "bym": "L'homme a de la joie dans les réponses de sa bouche, et combien est bonne une parole dite en son temps !"
+        },
+        {
+          "verse": 24,
+          "bym": "Le chemin de vies est en haut pour celui qui est prudent, afin qu'il se détourne du shéol qui est en bas."
+        },
+        {
+          "verse": 25,
+          "bym": "YHWH arrachera la maison des orgueilleux, mais il affermira la borne de la veuve."
+        },
+        {
+          "verse": 26,
+          "bym": "Les pensées mauvaises sont une abomination pour YHWH, mais les paroles pleines de bonté sont pures."
+        },
+        {
+          "verse": 27,
+          "bym": "Celui qui est avide de gain injuste trouble sa maison, mais celui qui hait les présents vivra."
+        },
+        {
+          "verse": 28,
+          "bym": "Le cœur du juste méditera pour répondre, mais la bouche des méchants fera couler le mal."
+        },
+        {
+          "verse": 29,
+          "bym": "YHWH est loin des méchants, mais il écoutera la prière des justes."
+        },
+        {
+          "verse": 30,
+          "bym": "La lumière des yeux réjouira le cœur, et la bonne nouvelle oindra les os."
+        },
+        {
+          "verse": 31,
+          "bym": "L'oreille qui écoute la correction qui donne la vie logera parmi les sages."
+        },
+        {
+          "verse": 32,
+          "bym": "Celui qui rejette la correction méprise son âme, mais celui qui écoute la réprimande acquiert le cœur."
+        },
+        {
+          "verse": 33,
+          "bym": "La crainte de YHWH est la discipline de la sagesse, et l'humilité précède la gloire."
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Les projets du cœur dépendent de l'être humain, mais la réponse de la langue vient de YHWH."
+        },
+        {
+          "verse": 2,
+          "bym": "Toutes les voies de l'homme sont pures à ses yeux, mais celui qui pèse les esprits, c'est YHWH."
+        },
+        {
+          "verse": 3,
+          "bym": "Roule vers YHWH tes affaires et tes projets seront stables."
+        },
+        {
+          "verse": 4,
+          "bym": "YHWH a tout fait pour sa réponse, même le méchant pour le jour mauvais."
+        },
+        {
+          "verse": 5,
+          "bym": "Tout cœur hautain est en abomination à YHWH. De la main à la main, il ne restera pas impuni."
+        },
+        {
+          "verse": 6,
+          "bym": "Par la miséricorde et la vérité on fera la propitiation de l'iniquité, et par la crainte de YHWH on se détourne du mal."
+        },
+        {
+          "verse": 7,
+          "bym": "YHWH prend-t-il plaisir aux voies d'un homme, il rendra même ses ennemis paisibles à son égard."
+        },
+        {
+          "verse": 8,
+          "bym": "Il vaut mieux peu avec justice, qu'un gros revenu là où il n'y a pas de justice."
+        },
+        {
+          "verse": 9,
+          "bym": "Le cœur de l'être humain méditera sur sa voie, mais YHWH affermira ses pas."
+        },
+        {
+          "verse": 10,
+          "bym": "La divination est sur les lèvres du roi, sa bouche ne commettra pas un délit dans le jugement."
+        },
+        {
+          "verse": 11,
+          "bym": "La balance et le poids justes sont à YHWH, tous les poids du sachet sont aussi son œuvre."
+        },
+        {
+          "verse": 12,
+          "bym": "Agir avec méchanceté est une abomination pour les rois, car un trône s'affermira par la justice."
+        },
+        {
+          "verse": 13,
+          "bym": "La faveur du roi est pour les lèvres justes, et celui qui parle avec droiture il l'aimera."
+        },
+        {
+          "verse": 14,
+          "bym": "Le courroux du roi est comme des messagers de mort, mais l'homme sage l'apaisera."
+        },
+        {
+          "verse": 15,
+          "bym": "La lumière sur les faces du roi, c'est la vie, et sa faveur est comme une pluie de printemps."
+        },
+        {
+          "verse": 16,
+          "bym": "Combien acquérir la sagesse est meilleur que l'or ! Et acquérir le discernement est préférable à l'argent !"
+        },
+        {
+          "verse": 17,
+          "bym": "La grande route des justes, c'est de se détourner du mal. Celui qui veille sur sa voie garde son âme."
+        },
+        {
+          "verse": 18,
+          "bym": "Avant l'écrasement, il y a l'orgueil, et avant la chute, l'esprit hautain."
+        },
+        {
+          "verse": 19,
+          "bym": "Mieux vaut être d'un esprit humble avec les humbles, que de partager le butin avec les orgueilleux."
+        },
+        {
+          "verse": 20,
+          "bym": "Celui qui prête attention à la parole trouvera le bonheur, et celui qui se confie en YHWH est heureux."
+        },
+        {
+          "verse": 21,
+          "bym": "On appellera prudent le sage de cœur, et la douceur des lèvres augmentera l'instruction."
+        },
+        {
+          "verse": 22,
+          "bym": "La prudence est une source de vies pour ceux qui la possèdent, mais la correction des fous c'est leur folie."
+        },
+        {
+          "verse": 23,
+          "bym": "Le cœur sage rendra la bouche prudente et augmentera l'instruction sur ses lèvres."
+        },
+        {
+          "verse": 24,
+          "bym": "Les paroles agréables sont des rayons de miel, douces à l'âme et santé pour les os."
+        },
+        {
+          "verse": 25,
+          "bym": "Il existe une voie qui semble droite à l'homme, mais dont la fin est la voie de la mort."
+        },
+        {
+          "verse": 26,
+          "bym": "L'âme du travailleur, a travaillé pour lui-même, car sa bouche le pressait."
+        },
+        {
+          "verse": 27,
+          "bym": "L'homme bon à rien creuse le mal, et il y a comme un feu brûlant sur ses lèvres."
+        },
+        {
+          "verse": 28,
+          "bym": "L'homme qui use de perversité fera étendre des querelles, et le rapporteur divise les grands amis."
+        },
+        {
+          "verse": 29,
+          "bym": "L'homme violent séduira son prochain, et il l'a fait marcher dans une voie qui n'est pas bonne."
+        },
+        {
+          "verse": 30,
+          "bym": "Fermant les yeux pour méditer la perversité, et serrant ses lèvres il a consumé le mal."
+        },
+        {
+          "verse": 31,
+          "bym": "Les cheveux gris sont une couronne d'honneur : c'est sur la voie de la justice qu'on la trouvera."
+        },
+        {
+          "verse": 32,
+          "bym": "Celui qui est lent à la colère vaut mieux que l'homme vaillant, et celui qui est maître de son cœur vaut mieux que celui qui prend des villes."
+        },
+        {
+          "verse": 33,
+          "bym": "On jette le sort dans un creux, mais c'est de YHWH que vient tout jugement."
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Mieux vaut un morceau de pain sec là où il y a la tranquillité, qu'une maison pleine de viandes, là où il y a des querelles."
+        },
+        {
+          "verse": 2,
+          "bym": "Un serviteur prudent dominera sur le fils qui fait honte, et il partagera l'héritage avec les frères."
+        },
+        {
+          "verse": 3,
+          "bym": "Le creuset est pour éprouver l'argent, et le fourneau l'or, mais YHWH éprouve les cœurs."
+        },
+        {
+          "verse": 4,
+          "bym": "Le méchant est attentif à la lèvre trompeuse, et le menteur écoute la mauvaise langue."
+        },
+        {
+          "verse": 5,
+          "bym": "Celui qui se moque du pauvre a insulté son Faiseur. Celui qui se réjouit d'un désastre ne restera pas impuni."
+        },
+        {
+          "verse": 6,
+          "bym": "Les fils des fils sont la couronne des vieillards, et les pères sont la splendeur de leurs fils."
+        },
+        {
+          "verse": 7,
+          "bym": "Le langage excellent ne convient pas à un insensé. Combien moins au noble le langage de mensonge !"
+        },
+        {
+          "verse": 8,
+          "bym": "Les pots-de-vin sont une pierre précieuse aux yeux de ceux qui les possèdent : où qu'ils se tournent, ils réussissent."
+        },
+        {
+          "verse": 9,
+          "bym": "Celui qui couvre une transgression cherche l'amour, mais celui qui répète la chose divise les amis."
+        },
+        {
+          "verse": 10,
+          "bym": "Une réprimande pénètrera plus dans celui qui est intelligent que 100 coups dans l'insensé."
+        },
+        {
+          "verse": 11,
+          "bym": "Le méchant ne cherchera que rébellion, mais le messager cruel sera envoyé contre lui."
+        },
+        {
+          "verse": 12,
+          "bym": "Il vaut mieux qu'un homme rencontre une ourse privée de ses petits qu'un insensé dans sa folie."
+        },
+        {
+          "verse": 13,
+          "bym": "Le mal ne partira pas de la maison de celui qui rend le mal pour le bien."
+        },
+        {
+          "verse": 14,
+          "bym": "Le commencement d'une dispute, ce sont des eaux qui s'échappent : avant que la querelle ne soit exposée, va-t’en !"
+        },
+        {
+          "verse": 15,
+          "bym": "Celui qui déclare juste le méchant et celui qui déclare méchant le juste, sont tous deux en abomination à YHWH."
+        },
+        {
+          "verse": 16,
+          "bym": "À quoi sert le prix dans la main du fou ? Il n'a pas à cœur d'acheter la sagesse !"
+        },
+        {
+          "verse": 17,
+          "bym": "L'ami aime en tout temps, et un frère naîtra pour la détresse."
+        },
+        {
+          "verse": 18,
+          "bym": "L'être humain qui manque de cœur frappe dans la paume et s'engage comme caution en face de son compagnon."
+        },
+        {
+          "verse": 19,
+          "bym": "Celui qui aime les querelles aime la transgression, celui qui élève sa porte cherche sa ruine."
+        },
+        {
+          "verse": 20,
+          "bym": "Un cœur pervers ne trouve pas le bonheur, et celui qui tourne sa langue ici et là tombe dans le malheur."
+        },
+        {
+          "verse": 21,
+          "bym": "Celui qui engendre un insensé en aura du chagrin, et le père d'un insensé ne se réjouira pas."
+        },
+        {
+          "verse": 22,
+          "bym": "Le cœur joyeux est un remède, mais l'esprit abattu dessèchera les os."
+        },
+        {
+          "verse": 23,
+          "bym": "Le méchant prend les pots-de-vin en secret pour pervertir les voies du jugement."
+        },
+        {
+          "verse": 24,
+          "bym": "La sagesse est en face de l'homme prudent, mais les yeux du fou sont à l'extrémité de la Terre."
+        },
+        {
+          "verse": 25,
+          "bym": "Un fils insensé est le chagrin de son père, et l'amertume de celle qui l'a enfanté."
+        },
+        {
+          "verse": 26,
+          "bym": "Il n'est pas bon de condamner l'innocent à l'amende, ni aux nobles de frapper quelqu'un pour avoir agi avec droiture."
+        },
+        {
+          "verse": 27,
+          "bym": "Celui qui retient ses paroles sait ce qu'est la connaissance, et celui qui a l'esprit calme est un homme intelligent."
+        },
+        {
+          "verse": 28,
+          "bym": "Même un fou, en se taisant est réputé sage, et celui qui ferme ses lèvres est intelligent."
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Le séparé cherchera son propre désir, et il s'emportera contre tout succès durable."
+        },
+        {
+          "verse": 2,
+          "bym": "L'insensé ne prendra pas plaisir à l'intelligence, mais à révéler son cœur."
+        },
+        {
+          "verse": 3,
+          "bym": "À la venue du méchant, est venu aussi le mépris, et avec la honte, l’insulte."
+        },
+        {
+          "verse": 4,
+          "bym": "Les paroles de la bouche d'un homme sont des eaux profondes, et la source de la sagesse est un torrent qui bouillonne."
+        },
+        {
+          "verse": 5,
+          "bym": "Il n'est pas bon de porter les faces du méchant en faisant fléchir le droit du juste."
+        },
+        {
+          "verse": 6,
+          "bym": "Les lèvres de l'insensé entreront en querelle, et sa bouche appellera les coups."
+        },
+        {
+          "verse": 7,
+          "bym": "La bouche de l'insensé est une ruine pour lui, et ses lèvres sont un piège pour son âme."
+        },
+        {
+          "verse": 8,
+          "bym": "Les paroles du rapporteur sont comme des friandises, elles ont descendu jusqu'au fond des entrailles."
+        },
+        {
+          "verse": 9,
+          "bym": "Celui qui se relâche dans son travail est frère du maître destructeur."
+        },
+        {
+          "verse": 10,
+          "bym": "Le nom de YHWH est une tour forte, le juste y accourra et y sera inaccessiblement haut."
+        },
+        {
+          "verse": 11,
+          "bym": "Les richesses du riche sont sa ville forte et comme une haute muraille de retraite, selon son imagination."
+        },
+        {
+          "verse": 12,
+          "bym": "Le cœur de l'homme s'élèvera avant que la ruine arrive, mais l'humilité précède la gloire."
+        },
+        {
+          "verse": 13,
+          "bym": "Celui qui répond à un discours avant de l'avoir entendu, fait un acte de folie et attire la confusion."
+        },
+        {
+          "verse": 14,
+          "bym": "L'esprit d'un homme le soutiendra dans sa maladie, mais l'esprit abattu, qui le relèvera ?"
+        },
+        {
+          "verse": 15,
+          "bym": "Le cœur de celui qui est intelligent acquerra la connaissance, et l'oreille des sages cherchera la connaissance."
+        },
+        {
+          "verse": 16,
+          "bym": "Le présent d'un être humain l'élargira et le conduira devant les grands."
+        },
+        {
+          "verse": 17,
+          "bym": "Dans un procès, le premier est juste, mais son prochain vient, et l’examine."
+        },
+        {
+          "verse": 18,
+          "bym": "Le sort fera cesser les procès et fera une séparation entre les puissants."
+        },
+        {
+          "verse": 19,
+          "bym": "Un frère qui se rebelle est plus inaccessible qu'une ville forte, et les disputes sont comme les verrous d'une forteresse."
+        },
+        {
+          "verse": 20,
+          "bym": "Le ventre de chacun sera rassasié du fruit de sa bouche, il sera rassasié du revenu de ses lèvres."
+        },
+        {
+          "verse": 21,
+          "bym": "La mort et la vie sont au pouvoir de la langue, et celui qui l'aime en mangera les fruits."
+        },
+        {
+          "verse": 22,
+          "bym": "Celui qui a trouvé une femme a trouvé le bonheur et il obtiendra une faveur de YHWH."
+        },
+        {
+          "verse": 23,
+          "bym": "Le pauvre parlera des supplications, mais le riche répondra d'une manière féroce."
+        },
+        {
+          "verse": 24,
+          "bym": "Avoir beaucoup d'amis est nuisible à un homme, mais il existe tel ami plus attaché qu’un frère."
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Le pauvre qui marche dans son intégrité vaut mieux que celui qui pervertit ses lèvres et qui est un insensé."
+        },
+        {
+          "verse": 2,
+          "bym": "De même, il n'est pas bon que l'âme soit sans la connaissance, et celui qui se hâte avec ses pieds pèche."
+        },
+        {
+          "verse": 3,
+          "bym": "La folie de l'être humain tord sa voie et c'est contre YHWH que son cœur se fâche."
+        },
+        {
+          "verse": 4,
+          "bym": "Les richesses attirent un grand nombre d'amis, mais celui qui est pauvre est abandonné même par son ami."
+        },
+        {
+          "verse": 5,
+          "bym": "Le faux témoin ne restera pas impuni, et celui qui exhalera des mensonges n'échappera pas."
+        },
+        {
+          "verse": 6,
+          "bym": "Beaucoup supplient en face l'homme généreux, et tout le monde est ami de l'homme qui fait des présents."
+        },
+        {
+          "verse": 7,
+          "bym": "Tous les frères du pauvre l'ont haïe, oui, même ses amis se sont éloignés de lui. Il les poursuit de ses discours, mais ils ne sont plus là."
+        },
+        {
+          "verse": 8,
+          "bym": "Celui qui acquiert un cœur aime son âme, et celui qui prend garde à l'intelligence trouvera le bonheur."
+        },
+        {
+          "verse": 9,
+          "bym": "Le faux témoin ne restera pas impuni, et celui qui exhalera des mensonges périra."
+        },
+        {
+          "verse": 10,
+          "bym": "Il ne convient pas à un insensé de vivre dans le luxe, encore moins à un esclave de gouverner les princes !"
+        },
+        {
+          "verse": 11,
+          "bym": "La prudence d'un humain allongera sa colère, et sa splendeur, c'est de passer par-dessus la transgression."
+        },
+        {
+          "verse": 12,
+          "bym": "La fureur du roi est comme le rugissement d'un jeune lion, mais sa faveur est comme la rosée sur l'herbe."
+        },
+        {
+          "verse": 13,
+          "bym": "Un fils insensé est un grand malheur pour son père, et les querelles d'une femme sont une gouttière continuelle."
+        },
+        {
+          "verse": 14,
+          "bym": "Maison et richesse sont l’héritage des pères, mais la femme prudente vient de YHWH."
+        },
+        {
+          "verse": 15,
+          "bym": "La paresse fera tomber un profond sommeil, et l'âme paresseuse sera affamée."
+        },
+        {
+          "verse": 16,
+          "bym": "Celui qui garde le commandement garde son âme, celui qui méprise ses voies mourra."
+        },
+        {
+          "verse": 17,
+          "bym": "Celui qui a pitié du pauvre prête à YHWH, qui lui rendra son bienfait."
+        },
+        {
+          "verse": 18,
+          "bym": "Châtie ton fils quand il y a de l’espoir, et ton âme ne s’élèvera pas pour le faire mourir."
+        },
+        {
+          "verse": 19,
+          "bym": "Le sévère, dans son grand courroux, en porte la peine. Car si tu l'en délivres, tu le feras de nouveau."
+        },
+        {
+          "verse": 20,
+          "bym": "Écoute le conseil et reçois la correction, afin que tu deviennes sage à la fin de tes jours."
+        },
+        {
+          "verse": 21,
+          "bym": "Il y a dans le cœur de l'homme beaucoup de projets, mais c'est le conseil de YHWH qui s'accomplira."
+        },
+        {
+          "verse": 22,
+          "bym": "Le désir d'un être humain c'est la bonté, et le pauvre vaut mieux que l’homme menteur."
+        },
+        {
+          "verse": 23,
+          "bym": "La crainte de YHWH conduit à la vie et, rassasié, on passera la nuit, on ne sera pas visité par le mal."
+        },
+        {
+          "verse": 24,
+          "bym": "Le paresseux a caché sa main dans le plat, mais il ne la ramènera pas à sa bouche."
+        },
+        {
+          "verse": 25,
+          "bym": "Frappe le moqueur, le stupide prendra garde. Corrige celui qui est intelligent, et il comprendra la connaissance."
+        },
+        {
+          "verse": 26,
+          "bym": "Celui qui ruine son père et qui fait fuir sa mère est un fils qui fait honte et qui cause de l'embarras."
+        },
+        {
+          "verse": 27,
+          "bym": "Cesse, mon fils, d'obéir à une discipline, si c'est pour t'égarer loin des paroles de la sagesse."
+        },
+        {
+          "verse": 28,
+          "bym": "Le témoin bon à rien se moque de la justice, et la bouche des méchants engloutit l'iniquité."
+        },
+        {
+          "verse": 29,
+          "bym": "Les jugements sont établis pour les moqueurs, et les coups pour le dos des insensés."
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Le vin est moqueur et la boisson forte est bruyante, quiconque en fait excès n'est pas sage."
+        },
+        {
+          "verse": 2,
+          "bym": "La terreur du roi est comme le rugissement d'un jeune lion, celui qui se met en colère contre lui pèche contre son âme."
+        },
+        {
+          "verse": 3,
+          "bym": "C'est une gloire pour l'homme de s'abstenir des disputes, mais chaque fou s'emportera."
+        },
+        {
+          "verse": 4,
+          "bym": "Le paresseux ne labourera pas à cause de l’hiver, au temps de la moisson, il demandera, mais il n’y aura rien."
+        },
+        {
+          "verse": 5,
+          "bym": "Le conseil dans le cœur d’un homme est une eau profonde, et l’homme d’intelligence y puisera."
+        },
+        {
+          "verse": 6,
+          "bym": "Beaucoup d'humains se proclameront hommes de bonté, mais qui trouvera un homme de confiance ?"
+        },
+        {
+          "verse": 7,
+          "bym": "Le juste marche dans son intégrité, heureux ses fils après lui."
+        },
+        {
+          "verse": 8,
+          "bym": "Le roi, assis sur le trône de justice, éparpillant de ses yeux tout mal."
+        },
+        {
+          "verse": 9,
+          "bym": "Qui dira : J'ai purifié mon cœur, je suis pur de mon péché ?"
+        },
+        {
+          "verse": 10,
+          "bym": "Pierre et pierre, épha et épha : les deux sont aussi en abomination pour YHWH."
+        },
+        {
+          "verse": 11,
+          "bym": "En effet, on reconnaîtra par les actions d'un jeune homme si son œuvre sera pure et si elle sera droite."
+        },
+        {
+          "verse": 12,
+          "bym": "L'oreille entendant et l'œil voyant, YHWH les a faits tous les deux."
+        },
+        {
+          "verse": 13,
+          "bym": "Tu n'aimeras pas le sommeil, de peur que tu ne deviennes pauvre. Ouvre tes yeux, rassasie-toi de pain !"
+        },
+        {
+          "verse": 14,
+          "bym": "Mauvais ! Mauvais ! Dira l'acheteur, et en s'en allant, il se glorifiera."
+        },
+        {
+          "verse": 15,
+          "bym": "Il y a de l'or et beaucoup de perles, mais les lèvres de la connaissance sont un vase précieux."
+        },
+        {
+          "verse": 16,
+          "bym": "Quelqu’un s’est-il porté garant pour un étranger ? Saisis son vêtement et prends de lui un gage, à cause de cet inconnu !"
+        },
+        {
+          "verse": 17,
+          "bym": "Le pain du mensonge est doux à l'homme, mais ensuite sa bouche sera remplie de gravier."
+        },
+        {
+          "verse": 18,
+          "bym": "Les projets s'affermiront par le conseil : fais la guerre avec de sages conseils."
+        },
+        {
+          "verse": 19,
+          "bym": "Celui qui marche en calomniant révèle les secrets. Ne te mêle pas avec celui qui séduit par ses lèvres."
+        },
+        {
+          "verse": 20,
+          "bym": "La lampe de celui qui traite avec mépris son père ou sa mère, s'éteindra au milieu des ténèbres les plus noires."
+        },
+        {
+          "verse": 21,
+          "bym": "L'héritage pour lequel on s'est hâté d'acquérir au début ne sera pas béni à la fin."
+        },
+        {
+          "verse": 22,
+          "bym": "Tu ne diras pas : Je rendrai le mal. Mais espère en YHWH, et il te sauvera."
+        },
+        {
+          "verse": 23,
+          "bym": "Pierre et pierre sont en abomination à YHWH, et une balance trompeuse n'est pas une chose bonne."
+        },
+        {
+          "verse": 24,
+          "bym": "Les pas de l'homme fort sont dirigés par YHWH, comment l'être humain comprendra-t-il sa voie ?"
+        },
+        {
+          "verse": 25,
+          "bym": "C'est un piège pour l'être humain d'avoir parlé d'une façon téméraire : « Consécration ! » et, après les vœux, de réfléchir."
+        },
+        {
+          "verse": 26,
+          "bym": "Un roi sage éparpille les méchants et retournera contre eux la roue."
+        },
+        {
+          "verse": 27,
+          "bym": "Le souffle de l'être humain est une lampe de YHWH : elle cherche toutes les chambres du ventre."
+        },
+        {
+          "verse": 28,
+          "bym": "La bonté et la vérité garderont le roi, et il a soutenu son trône par la bonté."
+        },
+        {
+          "verse": 29,
+          "bym": "La force des jeunes hommes est leur splendeur, et les cheveux gris sont l'honneur des anciens."
+        },
+        {
+          "verse": 30,
+          "bym": "La meurtrissure et la blessure sont un remède au mal, et les coups, les chambres du ventre."
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Le cœur du roi est un canal d'eaux dans la main de YHWH : il l'inclinera partout où il désirera."
+        },
+        {
+          "verse": 2,
+          "bym": "Toute voie de l’homme est droite à ses yeux, mais c'est YHWH qui pèse les cœurs."
+        },
+        {
+          "verse": 3,
+          "bym": "Faire la justice et le jugement est choisi par YHWH plutôt que le sacrifice."
+        },
+        {
+          "verse": 4,
+          "bym": "Hauteur des yeux, cœur large, ce sol labourable des méchants est un péché."
+        },
+        {
+          "verse": 5,
+          "bym": "Les projets du diligent ne sont que l'abondance, et tout ce qui est fait à la hâte n'est que pauvreté !"
+        },
+        {
+          "verse": 6,
+          "bym": "L'acquisition des trésors par une langue du mensonge, c’est une vapeur se dissipant des chercheurs de mort."
+        },
+        {
+          "verse": 7,
+          "bym": "La violence des méchants les emportera, parce qu'ils ont refusé de faire le jugement."
+        },
+        {
+          "verse": 8,
+          "bym": "La voie de l'homme criminel est tortueuse, mais l'œuvre de celui qui est pur est droite."
+        },
+        {
+          "verse": 9,
+          "bym": "Il vaut mieux habiter au coin d'un toit, que dans une maison spacieuse avec une femme querelleuse."
+        },
+        {
+          "verse": 10,
+          "bym": "L'âme du méchant a désiré le mal, et son prochain ne trouve pas grâce à ses yeux."
+        },
+        {
+          "verse": 11,
+          "bym": "Quand on punit le moqueur, le stupide deviendra sage, et quand on instruit le sage, il recevra la connaissance."
+        },
+        {
+          "verse": 12,
+          "bym": "Le juste considère la maison du méchant et il tord les méchants dans la détresse."
+        },
+        {
+          "verse": 13,
+          "bym": "Celui qui ferme son oreille au cri du pauvre criera lui-même et on ne lui répondra pas."
+        },
+        {
+          "verse": 14,
+          "bym": "Un présent secret apaisera le courroux, et un pot-de-vin dans le sein, un courroux féroce."
+        },
+        {
+          "verse": 15,
+          "bym": "C'est une joie pour le juste de faire le jugement, mais la destruction est pour les ouvriers de la méchanceté."
+        },
+        {
+          "verse": 16,
+          "bym": "L'humain s'egarant loin du chemin de la sagesse reposera dans l'assemblée des fantômes."
+        },
+        {
+          "verse": 17,
+          "bym": "L'homme qui aime la joie sera dans la pauvreté, et celui qui aime le vin et l'huile ne s'enrichit pas."
+        },
+        {
+          "verse": 18,
+          "bym": "Le méchant est la rançon du juste, et à la place de ceux qui sont droits, le traître."
+        },
+        {
+          "verse": 19,
+          "bym": "Il vaut mieux habiter dans une terre déserte qu'avec une femme querelleuse et en colère."
+        },
+        {
+          "verse": 20,
+          "bym": "Il y a un trésor précieux et de l'huile dans la demeure du sage, mais un être humain fou les engloutira."
+        },
+        {
+          "verse": 21,
+          "bym": "Celui qui poursuit la justice et la miséricorde trouvera la vie, la justice et la gloire."
+        },
+        {
+          "verse": 22,
+          "bym": "Un sage est monté contre une ville des hommes vaillants et il fera descendre la force de sa confiance."
+        },
+        {
+          "verse": 23,
+          "bym": "Celui qui garde sa bouche et sa langue garde son âme de la détresse."
+        },
+        {
+          "verse": 24,
+          "bym": "Moqueur, tel est le nom de l'arrogant, de l'orgueilleux qui agit dans un débordement d'orgueil."
+        },
+        {
+          "verse": 25,
+          "bym": "Le désir du paresseux le tuera, parce que ses mains ont refusé d'œuvrer."
+        },
+        {
+          "verse": 26,
+          "bym": "Tout le jour il convoite et il désire, mais le juste donnera et ne refusera rien."
+        },
+        {
+          "verse": 27,
+          "bym": "Le sacrifice des méchants est une abomination, surtout s’ils le font venir dans un mauvais dessein ?"
+        },
+        {
+          "verse": 28,
+          "bym": "Le témoin menteur périra, mais l'homme qui écoute parlera à jamais."
+        },
+        {
+          "verse": 29,
+          "bym": "L'homme méchant a fortifié ses faces, mais le juste, lui, affermira ses voies."
+        },
+        {
+          "verse": 30,
+          "bym": "Il n'y a ni sagesse, ni intelligence, ni conseil, contre YHWH."
+        },
+        {
+          "verse": 31,
+          "bym": "Le cheval est préparé pour le jour de la bataille, mais la délivrance est à YHWH."
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Un nom est préférable à de grandes richesses, et la grâce est meilleure que l'or et l'argent."
+        },
+        {
+          "verse": 2,
+          "bym": "Le riche et le pauvre se rencontrent. Celui qui les a tous faits, c’est YHWH."
+        },
+        {
+          "verse": 3,
+          "bym": "Le rusé a vu le mal et s'est caché, mais les stupides sont passés et ont été punis."
+        },
+        {
+          "verse": 4,
+          "bym": "La récompense de l'humilité et de la crainte de YHWH sont les richesses, la gloire et la vie."
+        },
+        {
+          "verse": 5,
+          "bym": "Il y a des épines et des pièges sur la voie du pervers, celui qui aime son âme s'en éloigne."
+        },
+        {
+          "verse": 6,
+          "bym": "Entraîne le jeune homme à l'entrée de sa voie, même quand il sera vieux, il ne s'en détournera pas."
+        },
+        {
+          "verse": 7,
+          "bym": "Le riche domine sur les pauvres, et celui qui emprunte est l'esclave de l'homme qui prête."
+        },
+        {
+          "verse": 8,
+          "bym": "Celui qui sème l'injustice moissonne le malheur, et la verge de sa colère prendra fin."
+        },
+        {
+          "verse": 9,
+          "bym": "Celui qui a l'œil bienveillant sera béni, parce qu'il donne de son pain au pauvre."
+        },
+        {
+          "verse": 10,
+          "bym": "Chasse le moqueur et la discorde s’en ira, les disputes et la honte cesseront."
+        },
+        {
+          "verse": 11,
+          "bym": "Le roi est ami de celui qui aime la pureté de cœur, et qui a de la grâce dans ses paroles."
+        },
+        {
+          "verse": 12,
+          "bym": "Les yeux de YHWH veillent sur la connaissance, et il tord les paroles du traître."
+        },
+        {
+          "verse": 13,
+          "bym": "Le paresseux dit : Le lion est dehors ! Je serai tué dans les rues !"
+        },
+        {
+          "verse": 14,
+          "bym": "La bouche des étrangers est une fosse profonde, celui contre qui YHWH est indigné y tombera."
+        },
+        {
+          "verse": 15,
+          "bym": "La folie est liée au cœur du jeune homme, la verge de la correction l'éloignera de lui."
+        },
+        {
+          "verse": 16,
+          "bym": "Celui qui opprime le pauvre pour s’accroître ou qui donne au riche, finira en effet dans la pauvreté."
+        },
+        {
+          "verse": 17,
+          "bym": "Prête ton oreille, écoute les paroles des sages et applique ton cœur à ma connaissance."
+        },
+        {
+          "verse": 18,
+          "bym": "Car il est agréable que tu les gardes dans ton ventre, pour qu’elles soient établies ensemble sur tes lèvres."
+        },
+        {
+          "verse": 19,
+          "bym": "Afin que ta confiance soit en YHWH, je te l'ai aujourd'hui fait connaître à toi."
+        },
+        {
+          "verse": 20,
+          "bym": "N’ai-je pas écrit pour toi comme auparavant sur le conseil et la connaissance,"
+        },
+        {
+          "verse": 21,
+          "bym": "pour te faire connaître la vérité, des paroles de vérité, afin de répondre par des paroles de vérité à ceux qui t'envoient ?"
+        },
+        {
+          "verse": 22,
+          "bym": "Ne dépouille pas le pauvre parce qu'il est pauvre, et n'opprime pas le malheureux à la porte."
+        },
+        {
+          "verse": 23,
+          "bym": "Car YHWH défendra leur cause et il dépouillera l’âme de ceux qui les auront dépouillés."
+        },
+        {
+          "verse": 24,
+          "bym": "Ne t'associe pas au maître colère, ne va pas avec l'homme coléreux !"
+        },
+        {
+          "verse": 25,
+          "bym": "De peur que tu n'apprennes ses voies et que tu ne reçoives un piège pour ton âme."
+        },
+        {
+          "verse": 26,
+          "bym": "Ne sois pas parmi ceux qui frappent dans la paume, parmi ceux qui se portent garants pour des prêts."
+        },
+        {
+          "verse": 27,
+          "bym": "Si tu n'as pas de quoi payer, pourquoi prendrait-on ton lit de dessous toi ?"
+        },
+        {
+          "verse": 28,
+          "bym": "Ne déplace pas la borne ancienne que tes pères ont faite."
+        },
+        {
+          "verse": 29,
+          "bym": "As-tu vu un homme habile dans son travail ? Il se tiendra devant des rois, il ne se tiendra pas devant des gens insignifiants."
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Quand tu t'assieds pour manger avec un gouverneur, discerner, tu discerneras qui est en face de toi."
+        },
+        {
+          "verse": 2,
+          "bym": "Mets un couteau à la gorge si tu es maître de ton âme !"
+        },
+        {
+          "verse": 3,
+          "bym": "Tu ne désireras pas ses mets, car c'est une nourriture trompeuse."
+        },
+        {
+          "verse": 4,
+          "bym": "Tu ne te lasseras pas pour t’enrichir, aie le discernement de t'arrêter."
+        },
+        {
+          "verse": 5,
+          "bym": "Tes yeux voleraient-ils vers elle ? Elle ne sera plus là ! Car se faire, elle se fera des ailes et s'envoler, elle s'envolera comme un aigle vers les cieux."
+        },
+        {
+          "verse": 6,
+          "bym": "Ne mange pas le pain de celui qui a mauvais œil, et ne désire pas ses mets,"
+        },
+        {
+          "verse": 7,
+          "bym": "car il est tel qu'il pense dans son âme. Il te dira bien : Mange et bois, mais son cœur n'est pas avec toi."
+        },
+        {
+          "verse": 8,
+          "bym": "Tu vomiras le morceau que tu as mangé, et tu auras perdu tes paroles agréables."
+        },
+        {
+          "verse": 9,
+          "bym": "Tu ne parleras pas aux oreilles de l'insensé, car il méprisera la prudence de ton discours."
+        },
+        {
+          "verse": 10,
+          "bym": "Tu ne déplaceras pas la borne ancienne et n'entreras pas dans les champs des orphelins,"
+        },
+        {
+          "verse": 11,
+          "bym": "car leur Racheteur est puissant, il défendra leur cause contre toi."
+        },
+        {
+          "verse": 12,
+          "bym": "Applique ton cœur à la correction, et tes oreilles aux paroles de connaissance."
+        },
+        {
+          "verse": 13,
+          "bym": "Tu ne refuseras pas la correction au garçon. Si tu le frappes de la verge, il n'en mourra pas."
+        },
+        {
+          "verse": 14,
+          "bym": "En le frappant de la verge, tu sauveras son âme du shéol."
+        },
+        {
+          "verse": 15,
+          "bym": "Mon fils, si ton cœur est sage, mon cœur à moi s'en réjouira."
+        },
+        {
+          "verse": 16,
+          "bym": "Mes reins se réjouiront quand tes lèvres diront ce qui est droit."
+        },
+        {
+          "verse": 17,
+          "bym": "Ton cœur n'enviera les pécheurs, mais sois tout le jour dans la crainte de YHWH."
+        },
+        {
+          "verse": 18,
+          "bym": "Car il y aura certainement une issue, et ton espérance ne sera pas détruite."
+        },
+        {
+          "verse": 19,
+          "bym": "Toi, mon fils, écoute et sois sage ! Dirige ton cœur dans cette voie !"
+        },
+        {
+          "verse": 20,
+          "bym": "Ne sois pas parmi les ivrognes, parmi les gaspilleurs des viandes."
+        },
+        {
+          "verse": 21,
+          "bym": "Car l'ivrogne et le gaspilleur s'appauvriront, et la paresse fera porter des vêtements déchirés."
+        },
+        {
+          "verse": 22,
+          "bym": "Écoute ton père, celui qui t'a engendré ! Ne méprise pas ta mère quand elle sera devenue vieille !"
+        },
+        {
+          "verse": 23,
+          "bym": "Achète la vérité, et ne la vends pas, achète la sagesse, la correction et le discernement."
+        },
+        {
+          "verse": 24,
+          "bym": "Le père du juste exultera, il sera dans l’allégresse, l’enfanteur du sage s'en réjouira."
+        },
+        {
+          "verse": 25,
+          "bym": "Ton père et ta mère se réjouiront, celle qui t'a enfanté exultera !"
+        },
+        {
+          "verse": 26,
+          "bym": "Mon fils, donne-moi ton cœur, et tes yeux prendront plaisir à ma voie."
+        },
+        {
+          "verse": 27,
+          "bym": "Car la femme débauchée est une fosse profonde, et l'étrangère un puits de détresse."
+        },
+        {
+          "verse": 28,
+          "bym": "Même elle se mettra en embuscade pour une proie, et elle augmentera parmi les humains le nombre des traîtres."
+        },
+        {
+          "verse": 29,
+          "bym": "Pour qui le malheur ? Pour qui les hélas ? Pour qui les disputes ? Pour qui les bruits ? Pour qui les blessures sans cause ? Pour qui les yeux rouges ?"
+        },
+        {
+          "verse": 30,
+          "bym": "Pour ceux qui s'arrêtent auprès du vin, pour ceux qui vont chercher des vins mélangés."
+        },
+        {
+          "verse": 31,
+          "bym": "Tu ne regarderas pas le vin quand il se montre rouge, quand il donne sa couleur dans la coupe, et qu'il coule aisément."
+        },
+        {
+          "verse": 32,
+          "bym": "Il mord par derrière comme un serpent, et il pique comme une vipère."
+        },
+        {
+          "verse": 33,
+          "bym": "Tes yeux regarderont les femmes étrangères, et ton cœur dira des choses perverses."
+        },
+        {
+          "verse": 34,
+          "bym": "Tu deviendras comme celui qui se couche au cœur de la mer, comme celui qui se couche au sommet d'un mât :"
+        },
+        {
+          "verse": 35,
+          "bym": "On m'a battu, mais je ne suis pas devenu malade ! On m’a battu, mais je ne l’ai pas su ! Quand me réveillerai-je ? J'irai en chercher encore !"
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Tu n'envieras pas les hommes mauvais et tu ne désireras pas être avec eux."
+        },
+        {
+          "verse": 2,
+          "bym": "Car leur cœur méditera la destruction et leurs lèvres parleront de malheur."
+        },
+        {
+          "verse": 3,
+          "bym": "C'est par la sagesse qu'une maison sera bâtie et c'est par l'intelligence qu'elle sera affermie."
+        },
+        {
+          "verse": 4,
+          "bym": "Par la connaissance les chambres seront remplies de toutes les richesses précieuses et agréables."
+        },
+        {
+          "verse": 5,
+          "bym": "Un homme fort et sage a de la force, un homme qui a de la connaissance affermit son pouvoir."
+        },
+        {
+          "verse": 6,
+          "bym": "Car c'est avec de sages conseils que tu feras la guerre, et le salut est dans le grand nombre des conseillers."
+        },
+        {
+          "verse": 7,
+          "bym": "La sagesse est trop élevée pour un fou, il n'ouvrira pas sa bouche à la porte."
+        },
+        {
+          "verse": 8,
+          "bym": "Celui qui projette de faire le mal, on l'appellera le maître des complots."
+        },
+        {
+          "verse": 9,
+          "bym": "Le méchant dessein de la folie n'est que péché, et le moqueur est en abomination aux humains."
+        },
+        {
+          "verse": 10,
+          "bym": "Es-tu découragé au jour de la détresse ? Ta force sera étroite."
+        },
+        {
+          "verse": 11,
+          "bym": "Délivre ceux qu’on emmène vers la mort ! Tu retiendras ceux qui sont sur le point d'être assassinés."
+        },
+        {
+          "verse": 12,
+          "bym": "Quand tu diras : Voici, nous ne savions pas ! Le Peseur des cœurs ne le discernera-t-il pas, lui ? Le Surveillant de ton âme ne le saura-t-il pas ? Et n'a-t-il pas rendu à l'être humain selon son œuvre ?"
+        },
+        {
+          "verse": 13,
+          "bym": "Mon fils, mange le miel, car il est bon. Le rayon de miel, car il est doux à ton palais."
+        },
+        {
+          "verse": 14,
+          "bym": "De même, connais la sagesse pour ton âme : si tu la trouves, il y a une issue pour toi et ton espérance ne sera pas retranchée."
+        },
+        {
+          "verse": 15,
+          "bym": "Méchant, ne te mets pas en embuscade contre la demeure du juste ! Tu ne pilleras pas le lieu de son repos."
+        },
+        {
+          "verse": 16,
+          "bym": "Car le juste tombe sept fois et se relève, mais les méchants trébuchent dans le mal."
+        },
+        {
+          "verse": 17,
+          "bym": "Si ton ennemi tombe, tu ne t'en réjouiras pas, s'il trébuche, ton cœur n'exultera pas,"
+        },
+        {
+          "verse": 18,
+          "bym": "de peur que YHWH ne le voie, que cela ne lui déplaise et qu'il ne détourne de lui sa colère."
+        },
+        {
+          "verse": 19,
+          "bym": "Tu ne t'irriteras pas à cause de ceux qui font le mal, tu envieras pas les méchants,"
+        },
+        {
+          "verse": 20,
+          "bym": "car il n'y a pas de récompense pour le méchant, la lampe des méchants sera éteinte."
+        },
+        {
+          "verse": 21,
+          "bym": "Mon fils, crains YHWH et le roi ! Tu n'entreprendras rien avec ceux qui s'altèrent,"
+        },
+        {
+          "verse": 22,
+          "bym": "car leur désastre s'élèvera soudainement, et qui connaît la ruine des deux ?"
+        },
+        {
+          "verse": 23,
+          "bym": "Ces choses aussi sont pour les sages : Reconnaître les faces dans le jugement n’est pas bon."
+        },
+        {
+          "verse": 24,
+          "bym": "Celui qui dit au méchant : Tu es juste ! Les peuples le maudiront et les nations seront indignées contre lui."
+        },
+        {
+          "verse": 25,
+          "bym": "Mais ceux qui le réprimandent seront agréables, sur eux viendra une heureuse bénédiction."
+        },
+        {
+          "verse": 26,
+          "bym": "Il donne un baiser sur les lèvres, celui qui répond par des paroles justes."
+        },
+        {
+          "verse": 27,
+          "bym": "Arrange ton travail au-dehors, prépare ton champ ! Après tu bâtiras ta maison."
+        },
+        {
+          "verse": 28,
+          "bym": "Ne témoigne pas contre ton prochain sans cause ! Car voudrais-tu tromper de tes lèvres ?"
+        },
+        {
+          "verse": 29,
+          "bym": "Ne dis pas : Je le traiterai comme il m'a traité, je rendrai à cet homme selon ce qu'il m'a fait."
+        },
+        {
+          "verse": 30,
+          "bym": "Je suis passé près du champ d'un homme paresseux, et près de la vigne d'un humain qui manque de cœur,"
+        },
+        {
+          "verse": 31,
+          "bym": "et voici, les chardons y croissaient partout, les orties en couvraient la surface et son mur de pierres était renversé."
+        },
+        {
+          "verse": 32,
+          "bym": "En voyant cela, je l’ai mis dans mon cœur et j'ai reçu la correction de ce que j'ai vu."
+        },
+        {
+          "verse": 33,
+          "bym": "Un peu de sommeil, un peu d'assoupissement, un peu croiser les mains pour dormir ! ..."
+        },
+        {
+          "verse": 34,
+          "bym": "Et ta pauvreté viendra, elle arrivera, et ton besoin comme un homme au bouclier."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Ceux-ci aussi sont des proverbes de Shelomoh, que les hommes d'Hizqiyah, roi de Yéhouda, ont recueillis."
+        },
+        {
+          "verse": 2,
+          "bym": "La gloire d'Elohîm, c'est de cacher les choses, et la gloire des rois, c'est de sonder les choses."
+        },
+        {
+          "verse": 3,
+          "bym": "Les cieux dans leur hauteur, la terre dans sa profondeur, et le cœur des rois, sont insondables."
+        },
+        {
+          "verse": 4,
+          "bym": "Ôte les scories de l'argent, et il en sortira un vase pour l'orfèvre."
+        },
+        {
+          "verse": 5,
+          "bym": "De même, ôte le méchant de devant le roi, et son trône sera affermi par la justice."
+        },
+        {
+          "verse": 6,
+          "bym": "Tu ne te glorifieras pas devant le roi, et ne te tiendras pas à la place des grands."
+        },
+        {
+          "verse": 7,
+          "bym": "Car il vaut mieux qu'on te dise : Monte ici ! que si l'on t'abaisse devant un prince que tes yeux voient."
+        },
+        {
+          "verse": 8,
+          "bym": "Tu ne sortiras pas à la hâte pour contester, car que feras-tu à la fin, - quand ton prochain t’aura confondu ?"
+        },
+        {
+          "verse": 9,
+          "bym": "Plaide ta cause contre ton prochain, mais tu ne révéleras pas le secret d'un autre."
+        },
+        {
+          "verse": 10,
+          "bym": "De peur que celui qui l'entend ne te couvre de honte et que ta diffamation soit sans retour."
+        },
+        {
+          "verse": 11,
+          "bym": "Des pommes d'or avec des images sculptées d'argent, telle est une parole dite à propos."
+        },
+        {
+          "verse": 12,
+          "bym": "Un anneau d’or et un ornement d'or fin, Tel le sage réprimandant une oreille qui écoute."
+        },
+        {
+          "verse": 13,
+          "bym": "Le messager fidèle est pour ceux qui l'envoient comme la fraîcheur de la neige au temps de la moisson : il restaure l'âme de son seigneur."
+        },
+        {
+          "verse": 14,
+          "bym": "Vapeurs et nuages sans pluie, tel est l'homme qui se vante d'un don mensonger."
+        },
+        {
+          "verse": 15,
+          "bym": "Le chef est fléchi par la patience, et la langue douce brise les os."
+        },
+        {
+          "verse": 16,
+          "bym": "Si tu trouves du miel, manges-en ce qui te suffit, de peur qu'en étant rassasié, tu ne le vomisses."
+        },
+        {
+          "verse": 17,
+          "bym": "Que ton pied soit rare dans la maison de ton prochain, de peur qu'étant rassasié de toi, il ne te haïsse."
+        },
+        {
+          "verse": 18,
+          "bym": "L'homme qui porte un faux témoignage contre son prochain est un marteau, une épée et une flèche aiguisée."
+        },
+        {
+          "verse": 19,
+          "bym": "La confiance en un traître au jour de la détresse est une dent cassée et un pied qui glisse."
+        },
+        {
+          "verse": 20,
+          "bym": "Un vêtement ôté en un jour froid, du vinaigre sur du nitre, tel est celui qui chante des chansons à un cœur triste."
+        },
+        {
+          "verse": 21,
+          "bym": "Si ton ennemi a faim, donne-lui du pain à manger, et, s’il a soif, donne-lui de l’eau à boire."
+        },
+        {
+          "verse": 22,
+          "bym": "Car tu amasseras des charbons ardents sur sa tête, et YHWH te le rendra."
+        },
+        {
+          "verse": 23,
+          "bym": "Le vent du nord engendrera la pluie, et la langue calomnieuse les faces indignées."
+        },
+        {
+          "verse": 24,
+          "bym": "Il vaut mieux habiter à l'angle d'un toit que de partager la demeure d'une femme querelleuse."
+        },
+        {
+          "verse": 25,
+          "bym": "De l'eau fraîche pour une âme altérée et épuisée, telle est une bonne nouvelle venant d'une terre lointaine."
+        },
+        {
+          "verse": 26,
+          "bym": "Le juste qui tremble devant le méchant est une fontaine foulée aux pieds et une source corrompue."
+        },
+        {
+          "verse": 27,
+          "bym": "Il n'est pas bon de manger beaucoup de miel, ni de rechercher gloire sur gloire."
+        },
+        {
+          "verse": 28,
+          "bym": "Une ville en brèche, sans murailles, tel est l'homme qui n'a pas autorité sur son esprit."
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Comme la neige en été, et la pluie pendant la moisson, ainsi la gloire ne convient pas à un insensé."
+        },
+        {
+          "verse": 2,
+          "bym": "Comme l'oiseau qui va çà et là, comme l’hirondelle qui s’envole, ainsi la malédiction sans cause n'atteint pas."
+        },
+        {
+          "verse": 3,
+          "bym": "Le fouet est pour le cheval, le mors pour l'âne, et la verge pour le dos des insensés."
+        },
+        {
+          "verse": 4,
+          "bym": "Tu ne répondras pas à l'insensé selon sa folie, de peur que tu ne lui ressembles toi-même."
+        },
+        {
+          "verse": 5,
+          "bym": "Réponds à l'insensé selon sa folie, de peur qu’il ne devienne un sage à ses yeux."
+        },
+        {
+          "verse": 6,
+          "bym": "Celui qui envoie des paroles par la main d'un insensé se coupe les pieds et boit la violence."
+        },
+        {
+          "verse": 7,
+          "bym": "Les jambes du boiteux sont suspendus : tel est un proverbe dans la bouche des insensés."
+        },
+        {
+          "verse": 8,
+          "bym": "Lier une pierre à la fronde, ainsi est celui qui donne gloire à un insensé."
+        },
+        {
+          "verse": 9,
+          "bym": "Une épine montée dans la main d’un ivrogne, tel est un proverbe dans la bouche des insensés."
+        },
+        {
+          "verse": 10,
+          "bym": "Le fort fait tout trembler : il engage des insensés et des transgresseurs."
+        },
+        {
+          "verse": 11,
+          "bym": "Comme le chien retourne à ce qu'il a vomi, l'insensé répète sa folie."
+        },
+        {
+          "verse": 12,
+          "bym": "As-tu vu un homme qui est sage à ses propres yeux, il y a plus à espérer d'un insensé que de lui."
+        },
+        {
+          "verse": 13,
+          "bym": "Le paresseux a dit : Il y a un lion rugissant sur le chemin, il y a un lion dans les rues."
+        },
+        {
+          "verse": 14,
+          "bym": "La porte tourne sur ses gonds, et le paresseux sur son lit."
+        },
+        {
+          "verse": 15,
+          "bym": "Le paresseux cache sa main dans le plat, et il se lasse de la ramener à sa bouche."
+        },
+        {
+          "verse": 16,
+          "bym": "Le paresseux est plus sage à ses yeux que sept qui répondent avec bon goût."
+        },
+        {
+          "verse": 17,
+          "bym": "Il saisit un chien par les oreilles, celui qui en passant s’emporte pour une dispute qui n’est pas la sienne."
+        },
+        {
+          "verse": 18,
+          "bym": "Comme un fou qui lance des flèches enflammées, des flèches et la mort,"
+        },
+        {
+          "verse": 19,
+          "bym": "tel est l'homme qui trompe son ami, et qui après cela dit : C'était pour rire !"
+        },
+        {
+          "verse": 20,
+          "bym": "Le feu s'éteindra faute de bois ; plus de rapporteur, la dispute s’apaisera."
+        },
+        {
+          "verse": 21,
+          "bym": "Du charbon sur le brasier et du bois sur le feu, ainsi est l'homme de disputes pour enflammer les querelles."
+        },
+        {
+          "verse": 22,
+          "bym": "Les paroles du rapporteur sont comme des friandises, elles descendent jusqu'au fond des entrailles."
+        },
+        {
+          "verse": 23,
+          "bym": "Les lèvres brûlantes et le cœur mauvais sont comme un vase de terre recouvert de scories d'argent."
+        },
+        {
+          "verse": 24,
+          "bym": "Le haineux se déguisera par ses discours, et dans son intérieur il mettra la tromperie."
+        },
+        {
+          "verse": 25,
+          "bym": "Lorsqu'il mettra de la grâce dans sa voix, tu ne le croiras pas, car il y a sept abominations dans son cœur."
+        },
+        {
+          "verse": 26,
+          "bym": "Sa haine se couvrira de dissimulation, son mal sera découvert dans l'assemblée."
+        },
+        {
+          "verse": 27,
+          "bym": "Celui qui creuse la fosse y tombera, et la pierre retournera sur celui qui la roule."
+        },
+        {
+          "verse": 28,
+          "bym": "La langue de mensonge haïra ceux qu'elle écrase et la bouche flatteuse est une occasion de trébucher."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Tu ne te vanteras pas du jour de demain, car tu ne sais pas ce qu'un jour enfantera."
+        },
+        {
+          "verse": 2,
+          "bym": "Un étranger te vantera, et non pas ta propre bouche, un inconnu, et non pas tes lèvres."
+        },
+        {
+          "verse": 3,
+          "bym": "La pierre est pesante, et le sable est lourd, mais l'irritation du fou est plus pesante que tous les deux."
+        },
+        {
+          "verse": 4,
+          "bym": "Il y a de la cruauté dans le courroux et du débordement dans la colère, mais qui tiendra devant la jalousie ?"
+        },
+        {
+          "verse": 5,
+          "bym": "Une réprimande ouverte vaut mieux qu'un amour caché."
+        },
+        {
+          "verse": 6,
+          "bym": "Les blessures faites par un ami sont fidèles, mais les baisers d'un ennemi sont à craindre."
+        },
+        {
+          "verse": 7,
+          "bym": "L'âme rassasiée foulera les rayons de miel, mais pour l'âme qui a faim, toute chose amère est douce."
+        },
+        {
+          "verse": 8,
+          "bym": "Tel un oiseau qui s'écarte de son nid, tel est l'homme qui erre loin de son lieu."
+        },
+        {
+          "verse": 9,
+          "bym": "L'huile et l'encens réjouiront le cœur, telle est la douceur d'un ami dont le conseil vient de l'âme."
+        },
+        {
+          "verse": 10,
+          "bym": "Tu n'abandonneras pas ton ami ni l'ami de ton père, et n'entreras pas dans la maison de ton frère au temps de ta détresse : un voisin proche vaut mieux qu'un frère éloigné."
+        },
+        {
+          "verse": 11,
+          "bym": "Sois sage, mon fils, et réjouis mon cœur ! Et je retournerai la parole à celui qui m’insulte."
+        },
+        {
+          "verse": 12,
+          "bym": "Le rusé a vu le mal et s'est caché, mais les stupides sont passés et ont été punis."
+        },
+        {
+          "verse": 13,
+          "bym": "Prends son vêtement, car il a cautionné un étranger, et exige de lui un gage à cause de l’étrangère."
+        },
+        {
+          "verse": 14,
+          "bym": "Celui qui bénit son ami à grande voix, se levant tôt le matin, cela lui est compté pour une malédiction."
+        },
+        {
+          "verse": 15,
+          "bym": "Une gouttière continuelle au temps de la grosse pluie et une femme querelleuse sont semblables."
+        },
+        {
+          "verse": 16,
+          "bym": "Celui qui la cache, cache le vent, et dans sa droite l’huile crie."
+        },
+        {
+          "verse": 17,
+          "bym": "Le fer aiguise le fer, et l'homme aiguise les faces de son prochain."
+        },
+        {
+          "verse": 18,
+          "bym": "Celui qui garde le figuier mangera de son fruit, et celui qui garde son maître sera honoré."
+        },
+        {
+          "verse": 19,
+          "bym": "Comme sur des eaux les faces font faces, ainsi le cœur de l’être humain pour l’être humain."
+        },
+        {
+          "verse": 20,
+          "bym": "Le shéol et l'abîme ne seront jamais rassasiés, de même les yeux des humains ne seront jamais rassasiés."
+        },
+        {
+          "verse": 21,
+          "bym": "Le creuset est pour l’argent, et le fourneau pour l’or, ainsi l’homme, pour la bouche qui le loue."
+        },
+        {
+          "verse": 22,
+          "bym": "Si tu pilais le fou dans un mortier, au milieu des grains avec un pilon, sa folie ne se détournerait pas de lui."
+        },
+        {
+          "verse": 23,
+          "bym": "Connaître, tu connaîtras les faces de tes brebis, et fixe ton cœur sur tes troupeaux."
+        },
+        {
+          "verse": 24,
+          "bym": "Car le trésor ne dure pas pour toujours, ni la couronne d'âges en âges."
+        },
+        {
+          "verse": 25,
+          "bym": "L'herbe était découverte, et l’on voyait la végétation, et les plantes vertes des montagnes furent rassemblées."
+        },
+        {
+          "verse": 26,
+          "bym": "Les agneaux sont pour ton vêtement, et les boucs pour le prix d'un champ,"
+        },
+        {
+          "verse": 27,
+          "bym": "et la suffisance du lait de chèvre pour ta nourriture, pour la nourriture de ta maison, et pour la vie de tes servantes."
+        }
+      ]
+    },
+    {
+      "chapter": 28,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Le méchant s'est enfui sans qu'on le poursuive, mais les justes auront confiance comme un jeune lion."
+        },
+        {
+          "verse": 2,
+          "bym": "Quand une terre est en rébellion, ses chefs sont nombreux, mais, avec un humain ayant du discernement et du savoir, la stabilité se prolongera."
+        },
+        {
+          "verse": 3,
+          "bym": "Un homme fort et pauvre qui opprime les pauvres, c’est une pluie violente et plus de pain !"
+        },
+        {
+          "verse": 4,
+          "bym": "Ceux qui abandonnent la torah loueront le méchant, mais ceux qui gardent la torah lui feront la guerre."
+        },
+        {
+          "verse": 5,
+          "bym": "Les hommes mauvais ne discerneront pas la justice, mais ceux qui cherchent YHWH discerneront tout."
+        },
+        {
+          "verse": 6,
+          "bym": "Le pauvre qui marche dans son intégrité vaut mieux qu'un pervers aux voies tortueuses quoiqu'il soit riche."
+        },
+        {
+          "verse": 7,
+          "bym": "Celui qui garde la torah est un fils prudent, mais celui qui nourrit les gaspilleurs fera honte à son père."
+        },
+        {
+          "verse": 8,
+          "bym": "Celui qui multiplie sa richesse par l'intérêt et l'usure, l'amasse pour celui qui a pitié des pauvres."
+        },
+        {
+          "verse": 9,
+          "bym": "Celui qui détourne son oreille pour ne pas écouter la torah, sa prière même est une abomination."
+        },
+        {
+          "verse": 10,
+          "bym": "Celui qui égare les justes dans le mauvais chemin tombera dans sa propre fosse, mais ceux qui sont intègres hériteront le bonheur."
+        },
+        {
+          "verse": 11,
+          "bym": "L’homme riche est sage à ses yeux, mais le pauvre qui discerne le sondera."
+        },
+        {
+          "verse": 12,
+          "bym": "Quand les justes se réjouissent, la splendeur est grande, mais quand les méchants sont élevés, l'être humain se déguisera."
+        },
+        {
+          "verse": 13,
+          "bym": "Celui qui cache ses transgressions ne prospèrera pas, mais celui qui les confesse et les délaisse, obtiendra miséricorde."
+        },
+        {
+          "verse": 14,
+          "bym": "Heureux l'être humain qui est continuellement dans la crainte, mais celui qui endurcit son cœur tombera dans la calamité."
+        },
+        {
+          "verse": 15,
+          "bym": "Le méchant qui domine sur un peuple pauvre est un lion rugissant et un ours assoiffé."
+        },
+        {
+          "verse": 16,
+          "bym": "Un chef qui manque d'intelligence opprime beaucoup, celui qui hait le gain injuste prolonge ses jours."
+        },
+        {
+          "verse": 17,
+          "bym": "Un être humain chargé du sang d'une âme fuira jusqu'à la fosse sans qu'on le retienne."
+        },
+        {
+          "verse": 18,
+          "bym": "Celui qui marche dans l'intégrité sera sauvé, mais celui qui suit des voies tortueuses tombera une fois pour toutes."
+        },
+        {
+          "verse": 19,
+          "bym": "Celui qui travaille son sol sera rassasié de pain, mais celui qui poursuit des choses vaines sera rassasié de pauvreté."
+        },
+        {
+          "verse": 20,
+          "bym": "L'homme fidèle abondera en bénédictions, mais celui qui se hâte de s'enrichir ne demeurera pas impuni."
+        },
+        {
+          "verse": 21,
+          "bym": "Il n'est pas bon d'avoir égard aux faces, et pour un morceau de pain un homme fort se révolte."
+        },
+        {
+          "verse": 22,
+          "bym": "L'homme qui a mauvais œil est pressé d'avoir des richesses ! Il ne sait pas que la pauvreté viendra sur lui."
+        },
+        {
+          "verse": 23,
+          "bym": "Celui qui reprend un humain trouvera ensuite plus de faveur que celui qui flatte de sa langue."
+        },
+        {
+          "verse": 24,
+          "bym": "Celui qui pille son père ou sa mère, et qui dit que ce n'est pas une transgression, est compagnon de l'homme destructeur."
+        },
+        {
+          "verse": 25,
+          "bym": "Celui qui a l'âme vaste excite les querelles, mais celui qui se confie en YHWH sera rassasié."
+        },
+        {
+          "verse": 26,
+          "bym": "Celui qui se confie en son propre cœur est un insensé, mais celui qui marche sagement sera délivré."
+        },
+        {
+          "verse": 27,
+          "bym": "Celui qui donne au pauvre ne sera pas dans le besoin, mais celui qui en détourne ses yeux abondera en malédictions."
+        },
+        {
+          "verse": 28,
+          "bym": "Quand les méchants s'élèvent, les humains se cachent, mais quand ils périssent, les justes se multiplient."
+        }
+      ]
+    },
+    {
+      "chapter": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Un homme qui durcit son cou contre les réprimandes sera soudainement brisé sans qu'il y ait de guérison !"
+        },
+        {
+          "verse": 2,
+          "bym": "Quand les justes se multiplient, le peuple se réjouit, mais quand le méchant domine, le peuple gémit."
+        },
+        {
+          "verse": 3,
+          "bym": "L'homme qui aime la sagesse réjouira son père ; celui qui nourrit des prostituées détruira ses richesses."
+        },
+        {
+          "verse": 4,
+          "bym": "Le roi maintiendra la terre par la justice, mais l'homme qui aime les offrandes la renversera."
+        },
+        {
+          "verse": 5,
+          "bym": "L'homme fort qui flatte son prochain lui tend un piège sous ses pas."
+        },
+        {
+          "verse": 6,
+          "bym": "Dans la transgression d'un homme méchant il y a un piège, mais le juste chante et se réjouit."
+        },
+        {
+          "verse": 7,
+          "bym": "Le juste connaît la cause des pauvres, le méchant ne discerne pas la connaissance."
+        },
+        {
+          "verse": 8,
+          "bym": "Les hommes moqueurs exhaleront le feu dans une ville, mais les sages détourneront la colère."
+        },
+        {
+          "verse": 9,
+          "bym": "Un homme sage qui entre en jugement avec un homme fou, qu’il s’agite ou qu’il rie, il n’aura pas de repos."
+        },
+        {
+          "verse": 10,
+          "bym": "Les hommes de sang haïront l'innocent, mais les justes chercheront son âme."
+        },
+        {
+          "verse": 11,
+          "bym": "L'insensé fera sortir tout son souffle, mais le sage, en arrière, le calmera."
+        },
+        {
+          "verse": 12,
+          "bym": "Tous les serviteurs d'un prince qui prête l'oreille à la parole mensongère sont méchants."
+        },
+        {
+          "verse": 13,
+          "bym": "Le pauvre et l’homme d’oppressions se rencontrent, c'est YHWH qui donne la lumière aux yeux de tous les deux."
+        },
+        {
+          "verse": 14,
+          "bym": "Le trône du roi qui rend justice selon la vérité aux pauvres, sera établi à perpétuité."
+        },
+        {
+          "verse": 15,
+          "bym": "La verge et la réprimande donneront la sagesse, mais le jeune homme abandonné fait honte à sa mère."
+        },
+        {
+          "verse": 16,
+          "bym": "Quand les méchants se multiplient, la transgression se multiplie, mais les justes verront leur ruine."
+        },
+        {
+          "verse": 17,
+          "bym": "Corrige ton fils, il te mettra en repos et il donnera du plaisir à ton âme."
+        },
+        {
+          "verse": 18,
+          "bym": "Quand il n'y a pas de vision, le peuple se laisse aller, mais heureux est celui qui garde la torah !"
+        },
+        {
+          "verse": 19,
+          "bym": "L'esclave ne se corrigera pas par des paroles, car il comprendra mais ne répondra pas."
+        },
+        {
+          "verse": 20,
+          "bym": "As-tu vu un homme pressé dans ses paroles ? Il y a plus à espérer d'un fou que de lui."
+        },
+        {
+          "verse": 21,
+          "bym": "Le serviteur devient enfin fils de celui qui le traite avec délicatesse dès sa jeunesse."
+        },
+        {
+          "verse": 22,
+          "bym": "L'homme coléreux excite les querelles, et l'homme furieux a beaucoup de transgressions."
+        },
+        {
+          "verse": 23,
+          "bym": "L'orgueil de l'humain l'abaissera, mais celui qui est humble d'esprit obtiendra la gloire."
+        },
+        {
+          "verse": 24,
+          "bym": "Celui qui partage avec un voleur hait son âme : il entendra la malédiction, mais déclarera rien."
+        },
+        {
+          "verse": 25,
+          "bym": "La terreur de l’humain tendra un piège, mais celui qui se confie en YHWH sera inaccessiblement haut."
+        },
+        {
+          "verse": 26,
+          "bym": "Beaucoup cherchent les faces de celui qui domine, mais c'est de YHWH que vient le jugement de tout homme."
+        },
+        {
+          "verse": 27,
+          "bym": "L'homme injuste est en abomination aux justes, et celui dont la voie est droite est en abomination au méchant."
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Les paroles d'Agour, fils de Yaqeh : fardeau. La déclaration de cet homme fort à Ithiel. À Ithiel et Oucal."
+        },
+        {
+          "verse": 2,
+          "bym": "Oui, je suis le plus abruti de tous les hommes, et je n’ai pas le discernement de l’humain."
+        },
+        {
+          "verse": 3,
+          "bym": "Je n'ai pas appris la sagesse, et je ne connaîtrai pas la connaissance des saints."
+        },
+        {
+          "verse": 4,
+          "bym": "Qui est celui qui est monté aux cieux et qui en descendra ? Qui est celui qui a recueilli le vent dans le creux de sa main, qui a lié les eaux dans son manteau, qui a dressé toutes les bornes de la Terre ? Quel est son nom, et quel est le nom de son fils, puisque tu le sais ?"
+        },
+        {
+          "verse": 5,
+          "bym": "Toute la parole d'Éloah est éprouvée. Il est un bouclier pour ceux qui ont leur refuge en lui."
+        },
+        {
+          "verse": 6,
+          "bym": "Tu n'ajouteras rien à ses paroles, de peur qu'il ne te reprenne et que tu ne sois convaincu de mensonge."
+        },
+        {
+          "verse": 7,
+          "bym": "Je t'ai demandé deux choses : Tu ne me les refuseras pas avant que je meure."
+        },
+        {
+          "verse": 8,
+          "bym": "Éloigne de moi la vanité et la parole de mensonge. Tu ne me donneras ni pauvreté ni richesse, fournis-moi du pain qui m'est prescrit !"
+        },
+        {
+          "verse": 9,
+          "bym": "De peur qu'étant rassasié, je ne te renie et que je ne dise : Qui est YHWH ? De peur qu'étant appauvri, je ne vole et que je ne m’attaque au nom de mon Elohîm."
+        },
+        {
+          "verse": 10,
+          "bym": "Tu ne calomnieras pas un serviteur devant son maître, de peur qu’il ne te maudisse, et qu'il ne t'en arrive du mal."
+        },
+        {
+          "verse": 11,
+          "bym": "Il existe une génération qui maudit son père et qui ne bénit pas sa mère."
+        },
+        {
+          "verse": 12,
+          "bym": "Il existe une génération qui se croit pure et qui toutefois n'est pas lavée de ses excréments."
+        },
+        {
+          "verse": 13,
+          "bym": "Il existe une génération dont les yeux sont hautains et les paupières élevées."
+        },
+        {
+          "verse": 14,
+          "bym": "Il existe une génération dont les dents sont des épées et les mâchoires sont des couteaux pour dévorer les malheureux sur la Terre et les pauvres parmi les humains."
+        },
+        {
+          "verse": 15,
+          "bym": "La sangsue a deux filles : Donne ! Donne ! Il y a trois choses qui ne se rassasient jamais, il y en a même quatre qui ne disent jamais : Assez !"
+        },
+        {
+          "verse": 16,
+          "bym": "Le shéol, la matrice stérile, la terre qui n'est pas rassasiée d'eau et le feu qui ne dit jamais : Assez !"
+        },
+        {
+          "verse": 17,
+          "bym": "L’œil qui se moque d’un père et qui méprise l’obéissance envers une mère, les corbeaux du torrent le crèveront et les petits de l’aigle le mangeront."
+        },
+        {
+          "verse": 18,
+          "bym": "Il y a trois choses qui sont trop merveilleuses pour moi, même quatre que je ne connaissais pas :"
+        },
+        {
+          "verse": 19,
+          "bym": "le chemin de l'aigle dans les cieux, le chemin du serpent sur un rocher, le chemin d'un navire au milieu de la mer, et le chemin de l'homme fort chez la vierge."
+        },
+        {
+          "verse": 20,
+          "bym": "Tel est le chemin de la femme adultère : Elle a mangé et s'est essuyée la bouche, puis elle a dit : Je n'ai rien fait de mal !"
+        },
+        {
+          "verse": 21,
+          "bym": "Sous trois choses tremble la Terre, et sous quatre qu’elle ne pourra pas porter :"
+        },
+        {
+          "verse": 22,
+          "bym": "sous l’esclave quand il règne, et un insensé quand il est rassasié de pain,"
+        },
+        {
+          "verse": 23,
+          "bym": "sous la haïe quand elle est épousée, et la servante quand elle dépossède sa maîtresse."
+        },
+        {
+          "verse": 24,
+          "bym": "Il y a quatre choses petites sur la Terre, qui toutefois sont sages, agissant sagement :"
+        },
+        {
+          "verse": 25,
+          "bym": "Les fourmis, un peuple qui n'est pas fort, et qui néanmoins préparent leur nourriture en été,"
+        },
+        {
+          "verse": 26,
+          "bym": "les damans, un peuple qui n'est pas puissant, et qui néanmoins placent leurs maisons dans les rochers,"
+        },
+        {
+          "verse": 27,
+          "bym": "les sauterelles, qui n'ont pas de roi mais sortent toutes par divisions,"
+        },
+        {
+          "verse": 28,
+          "bym": "le lézard saisit avec les mains, et il est dans les palais des rois."
+        },
+        {
+          "verse": 29,
+          "bym": "Il y a trois choses qui ont une belle allure, même quatre, qui ont une belle marche :"
+        },
+        {
+          "verse": 30,
+          "bym": "Le lion, le plus fort parmi les animaux, et il ne reculera devant qui que ce soit,"
+        },
+        {
+          "verse": 31,
+          "bym": "le cheval qui a les reins ceints, ou le bouc, et le roi devant qui personne ne résiste."
+        },
+        {
+          "verse": 32,
+          "bym": "Si tu as fait l’insensé en t’élevant, et si tu en as la pensée, mets la main sur ta bouche."
+        },
+        {
+          "verse": 33,
+          "bym": "Car la pression du lait produira du beurre, la pression du nez produira du sang, et la pression de la colère produit des disputes."
+        }
+      ]
+    },
+    {
+      "chapter": 31,
+      "verses": [
+        {
+          "verse": 1,
+          "bym": "Les paroles du roi Lemouel. Le fardeau par lequel sa mère l'instruisit."
+        },
+        {
+          "verse": 2,
+          "bym": "Quoi, mon fils ! quoi, fils de mes entrailles ! quoi, fils de mes vœux !"
+        },
+        {
+          "verse": 3,
+          "bym": "Tu ne donneras pas ta force aux femmes ni tes voies à celles qui détruisent les rois."
+        },
+        {
+          "verse": 4,
+          "bym": "Ce n'est pas aux rois, Lemouel, ce n'est pas aux rois de boire du vin, ni aux princes des boissons fortes,"
+        },
+        {
+          "verse": 5,
+          "bym": "de peur qu'en buvant, ils n'oublient les décrets, et n'altèrent la cause de tous les fils de l'affliction."
+        },
+        {
+          "verse": 6,
+          "bym": "Donnez des boissons fortes à celui qui périt, et du vin à celui qui a l'amertume dans le cœur,"
+        },
+        {
+          "verse": 7,
+          "bym": "qu'il boive et qu'il oublie sa pauvreté, qu'il ne se souvienne plus de sa peine !"
+        },
+        {
+          "verse": 8,
+          "bym": "Ouvre ta bouche pour le muet, pour la cause de tous les fils destinés à la destruction."
+        },
+        {
+          "verse": 9,
+          "bym": "Ouvre ta bouche, juge avec justice, plaide la cause du pauvre et de l'indigent."
+        },
+        {
+          "verse": 10,
+          "bym": "[Aleph.] Qui trouvera une femme talentueuse ? Son prix dépasse de loin celui des perles."
+        },
+        {
+          "verse": 11,
+          "bym": "[Beth.] Le cœur de son mari a entièrement confiance en elle, ainsi il ne manquera pas de butin."
+        },
+        {
+          "verse": 12,
+          "bym": "[Guimel.] Elle lui a fait du bien tous les jours de sa vie, et jamais du mal."
+        },
+        {
+          "verse": 13,
+          "bym": "[Daleth.] Elle a cherché de la laine et du lin, et fera ce que désirent ses paumes."
+        },
+        {
+          "verse": 14,
+          "bym": "[He.] Elle est comme les navires d'un marchand, elle fera venir sa nourriture de loin."
+        },
+        {
+          "verse": 15,
+          "bym": "[Vav.] Elle se lèvera pendant qu’il fait encore nuit, elle donnera la nourriture à sa maison, et une portion à ses servantes."
+        },
+        {
+          "verse": 16,
+          "bym": "[Zayin.] Elle pense à un champ et le prend. Elle plante la vigne du fruit de ses paumes."
+        },
+        {
+          "verse": 17,
+          "bym": "[Heth.] Elle a ceint ses reins de force, et rendra ferme ses bras."
+        },
+        {
+          "verse": 18,
+          "bym": "[Teth.] Elle a goûté en effet le meilleur de son gain. Sa lampe ne s'éteindra pas la nuit."
+        },
+        {
+          "verse": 19,
+          "bym": "[Yod.] Elle a étendu les mains vers la quenouille, et ses paumes ont saisi le fuseau."
+        },
+        {
+          "verse": 20,
+          "bym": "[Kaf.] Elle a déployé ses paumes pour le pauvre, elle a étendu les bras vers l'indigent."
+        },
+        {
+          "verse": 21,
+          "bym": "[Lamed.] Elle ne craint pas la neige pour sa maison, car toute sa maison est vêtue d'écarlate."
+        },
+        {
+          "verse": 22,
+          "bym": "[Mem.] Elle s'est fait des couvre-pieds, son vêtement est de lin et de pourpre."
+        },
+        {
+          "verse": 23,
+          "bym": "[Noun.] Son mari est connu aux portes, il s'assied avec les anciens de la terre."
+        },
+        {
+          "verse": 24,
+          "bym": "[Samech.] Elle a fait des chemises, et elle les vendra, et elle a livré des ceintures au marchand."
+        },
+        {
+          "verse": 25,
+          "bym": "[Ayin.] Force et splendeur sont ses vêtements, et elle se rira du jour à venir."
+        },
+        {
+          "verse": 26,
+          "bym": "[Pe.] Elle a ouvert sa bouche avec sagesse, et la torah de la bonté est sur sa langue."
+        },
+        {
+          "verse": 27,
+          "bym": "[Tsade.] Veillant à la marche de sa maison, et ne mangera pas le pain de la paresse."
+        },
+        {
+          "verse": 28,
+          "bym": "[Qof.] Ses fils se sont levés et ils la diront heureuse, son mari la louera :"
+        },
+        {
+          "verse": 29,
+          "bym": "[Resh.] Beaucoup de filles ont agi avec compétence, mais toi, tu t’es élevée au-dessus d'elles toutes."
+        },
+        {
+          "verse": 30,
+          "bym": "[Shin.] La grâce est trompeuse, et la beauté vaine. La femme qui craint YHWH est celle qui sera louée."
+        },
+        {
+          "verse": 31,
+          "bym": "[Tav.] Donnez-lui du fruit de ses mains, et ses œuvres la loueront aux portes."
+        }
+      ]
+    }
+  ]
+}

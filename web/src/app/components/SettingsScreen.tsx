@@ -1,3 +1,4 @@
+import { BymReader } from "./BymReader";
 import type { BesorahLanguage } from "@davar/shared/greekBesorah";
 import { accountEntryOpen } from "@davar/shared/productCapabilities";
 import {
@@ -250,7 +251,10 @@ export function SettingsScreen(
 				</button>
 			) : null}
 			{SHARED_SETTINGS_ORDER.map((id) => (
-				<Fragment key={id}>{renderSetting(id)}</Fragment>
+				<Fragment key={id}>
+					{renderSetting(id)}
+					{id === "language" ? <BymReader /> : null}
+				</Fragment>
 			))}
 			{[
 				["settings.designSystemTitle", props.onDesignSystemClick],
