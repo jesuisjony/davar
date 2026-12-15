@@ -1,0 +1,29 @@
+{
+  "checks": [
+    "pins_match_discovery_and_shaul_bytes",
+    "every_source_file_has_exactly_one_disposition",
+    "inventory_dispositions_and_evidence",
+    "record_schema_and_domain_integrity_per_shard",
+    "provenance_locators_resolve_in_pinned_bytes",
+    "identity_unique_across_shards",
+    "native_reference_unique_per_edition",
+    "passage_language_matches_edition",
+    "withheld_token_fields_and_segmentation_absent",
+    "source_record_count_matches_native_structure",
+    "every_source_record_normalized_or_unresolved"
+  ],
+  "input_manifest_digest": "b3d9870acede528fae320973af529dec1c5e3c2829133ea8acb03596f1db2c26",
+  "records": {
+    "concepts": 52,
+    "editions": 1515,
+    "evidence": 19140,
+    "passages": 70229,
+    "relations": 18,
+    "sources": 2365,
+    "spans": 0,
+    "tokens": 553760
+  },
+  "shards": 1518,
+  "snapshot": "v2",
+  "status": "passed"
+}
