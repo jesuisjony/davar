@@ -13,3 +13,22 @@ export function bymChapter(book: BymBook | null, id: string, chapter: number) {
   if (book?.book_info.book_id !== id) return null;
   return book.chapters.find((item) => item.chapter === chapter) ?? null;
 }
+
+export function loadBymBook(
+	request: Promise<BymBook>,
+	loaded: (book: BymBook) => void,
+	failed: (value: boolean) => void,
+) {
+	let current = true;
+	request.then(
+		(book) => {
+			if (current) loaded(book);
+		},
+		() => {
+			if (current) failed(true);
+		},
+	);
+	return () => {
+		current = false;
+	};
+}

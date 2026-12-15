@@ -1,6 +1,6 @@
 import {
 	type BymBook,
-	bymBooks,
+	bymBooks, loadBymBook,
 	bymChapter,
 	bymCredit,
 	bymUrl,
@@ -16,18 +16,7 @@ export function BymReader() {
 	const selected = bymBooks[index];
 	useEffect(() => {
 		if (!selected) return;
-		let current = true;
-		fetchJson<BymBook>(`/data/bym/${selected.book_id}.json`).then(
-			(data) => {
-				if (current) setBook(data);
-			},
-			() => {
-				if (current) setFailed(true);
-			},
-		);
-		return () => {
-			current = false;
-		};
+		return loadBymBook(fetchJson<BymBook>(`/data/bym/${selected.book_id}.json`), setBook, setFailed);
 	}, [selected]);
 	const chapter = selected && bymChapter(book, selected.book_id, number);
 	return (
