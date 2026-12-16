@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.79.0](https://github.com/jesuisjony/davar/compare/v1.78.0...v1.79.0) (2026-12-16)
+
+
+### Features
+
+* connect Hutter review findings to pinned pages and unresolved forms ([#595](https://github.com/jesuisjony/davar/issues/595)) ([c10c984](https://github.com/jesuisjony/davar/commit/c10c98416b2b3e8df49a8666dbaefeaaa509b231))
+* **translation:** inventory Romans alignment gaps before pilot review ([#597](https://github.com/jesuisjony/davar/issues/597)) ([a05b98d](https://github.com/jesuisjony/davar/commit/a05b98d67b0b99fe67fafd9b357070d299cda821))
+* **translation:** verify independent OpenRouter stages on synthetic input ([#596](https://github.com/jesuisjony/davar/issues/596)) ([3fe97c8](https://github.com/jesuisjony/davar/commit/3fe97c8797a5e21e06e2ea7df9df9ce27f5a9b89))
+
+
+### Bug Fixes
+
+* **hutter:** retain eight printed repetitions in Acts ([#605](https://github.com/jesuisjony/davar/issues/605)) ([19cf415](https://github.com/jesuisjony/davar/commit/19cf415d430ddf5ac66f78be8140c77dab4d63f8))
+* **review:** validate evaluator provenance before human disposition ([#604](https://github.com/jesuisjony/davar/issues/604)) ([a3bb066](https://github.com/jesuisjony/davar/commit/a3bb0669e89f1d1e1552a3b911335e354997845d))
+* **web:** stabilize the opening reader before first paint ([#602](https://github.com/jesuisjony/davar/issues/602)) ([3be5899](https://github.com/jesuisjony/davar/commit/3be5899141305a0b638bb3616b4a4751263c7367))
+
 ## [1.78.0](https://github.com/jesuisjony/davar/compare/v1.77.2...v1.78.0) (2026-12-15)
 
 
