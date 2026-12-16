@@ -9,12 +9,15 @@ permissions:
   pull-requests: write
   issues: write
 
+concurrency: release-please-main
+
 jobs:
   release:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: googleapis/release-please-action@v4
-        with:
-          token: ${{ secrets.RELEASE_PLEASE_TOKEN || github.token }}
-          config-file: release-please-config.json
-          manifest-file: .release-please-manifest.json
+    if: github.ref == 'refs/heads/main'
+    uses: jesuisjony/binah/.github/workflows/release-please.yml@main
+    with:
+      config-file: release-please-config.json
+      manifest-file: .release-please-manifest.json
+      auto-merge: true
+    secrets:
+      token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
