@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.79.1](https://github.com/jesuisjony/davar/compare/v1.79.0...v1.79.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **mobile:** keep calendar content above the navigation dock ([#610](https://github.com/jesuisjony/davar/issues/610)) ([c5019ae](https://github.com/jesuisjony/davar/commit/c5019aeb0e9d6604153629b4423861c33b4c7cf3))
+* **reader:** link ANJC Production in BYM reading views ([#611](https://github.com/jesuisjony/davar/issues/611)) ([d2a5a42](https://github.com/jesuisjony/davar/commit/d2a5a420acf2941ddef60f19617860bfe1beddc6))
+
 ## [1.79.0](https://github.com/jesuisjony/davar/compare/v1.78.0...v1.79.0) (2026-12-16)
 
 
