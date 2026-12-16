@@ -71,7 +71,7 @@ class OpenRouter:
         status, response = self.transport(payload)
         if status == 429 or 500 <= status < 600:
             raise RetryLater
-        if status != 200 or response.get("model") != self.revision:
+        if status != 200 or not isinstance(response, dict) or response.get("model") != self.revision:
             raise ValueError("provider identity or response rejected")
         return json.loads(response["choices"][0]["message"]["content"])
 
