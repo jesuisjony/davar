@@ -16,6 +16,7 @@ steps:
   - app.deeplink: "davar://verse-detail?id=genesis-2-1"
   - app.wait: "route:verse-detail"
   - app.see: { testId: reading-location-chip, text: "Genèse · ⁦2⁩" }
+  - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production" }
   - app.press: "#reading-location-chip"
   - app.see: { testId: navigation-bcv-picker }
   - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production" }
