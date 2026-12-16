@@ -65,9 +65,22 @@ Follow [api/README.md](api/README.md), then from `api/` run
 Expo uses its default Metro port. Web uses 5173 so it can run alongside the API on
 3000. Start web as well when testing mobile with local Scripture data.
 
-### Test baseline
+### Local verification
 
-Run the Python suite from the repository root:
+Run [the full check](scripts/verify.sh) from the repository root with Bun,
+Node, Python and PostgreSQL installed. Keep port 54329 free for its temporary
+test database and fetch `origin/main` before checking mobile case impact.
+
+```bash
+./scripts/verify.sh
+```
+
+The [Claude stop hook](.claude/hooks/stop-verify.sh) caches a successful check
+for the current commit and working tree. Renaming an untracked file or editing
+a tracked binary invalidates that result. Run the script directly to check
+again after an environment change.
+
+To run just the Python suite, use
 
 ```bash
 PYTHONPATH=. python -m pytest -q tests tools/bani/tests
@@ -87,7 +100,7 @@ bun run dev
 
 See `api/README.md` for env vars, the dev sandbox, and jobs.
 
-Web checks from `.github/workflows/web-ci.yml`:
+For a focused web check, run
 
 ```bash
 cd web
@@ -97,15 +110,17 @@ bun test src/app/services/staticData.loading.test.ts ../scripts/generate-static-
 bun run build
 ```
 
-Mobile checks from `.github/workflows/mobile-ci.yml`:
+For a focused mobile check, run
 
 ```bash
 cd mobile
 bun install --frozen-lockfile
 bun run lint
-bun test src/services/*.test.ts
+bun run test
 bun run typecheck
 ```
+
+See [CI](.github/workflows/ci.yml) for the complete job definitions.
 
 ## Project Structure
 
