@@ -8,7 +8,8 @@ import {
 	View,
 	ActivityIndicator,
 } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
+import { SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
+import { getNavigationDockContentPadding } from "@/src/constants/navigationDock";
 import { getColors } from "@/src/theme";
 import { useAppStore } from "@/src/store/useAppStore";
 export function useProductStyle() {
@@ -34,6 +35,11 @@ export function Page({
 	children: ReactNode;
 }) {
 	const { colors, rtl } = useProductStyle();
+	const insets = useSafeAreaInsets();
+	const paddingBottom = Math.max(
+		120,
+		getNavigationDockContentPadding(insets.bottom),
+	);
 	return (
 		<SafeAreaView
 			edges={["top"]}
@@ -41,7 +47,7 @@ export function Page({
 		>
 			<ScrollView
 				keyboardShouldPersistTaps="handled"
-				contentContainerStyle={{ padding: 24, paddingBottom: 120, gap: 16 }}
+				contentContainerStyle={{ padding: 24, paddingBottom, gap: 16 }}
 			>
 				{title ? (
 					<Text
