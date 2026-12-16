@@ -178,3 +178,24 @@ def test_synthetic_gateway_rejects_extra_data_before_authentication(tmp_path, mo
         return 200, {"model": payload["model"], "choices": [{"message": {"content": json.dumps(response)}}]}
 
     gateway.smoke(tmp_path, send=transport)
+
+
+def test_review_binds_saved_evaluation_to_candidate(tmp_path):
+    from scripts.translation_review import record_review, digest, store
+
+    row, other = run(tmp_path, pilot(), Fixture(), Fixture())
+    review = dict(candidate=row["candidate"], evidenceDigest=row["evidenceDigest"],
+                  reviewer="fixture", rationale="test only",
+                  reviewedAt="2026-01-01T00:00:00Z", state="rejected")
+    assert record_review(tmp_path, row, review)["publication"] == "unpublished"
+    changed = dict(row, decisionRequestDigest=other["decisionRequestDigest"], decision=other["decision"])
+    store(tmp_path / "queue" / (digest(changed) + ".json"), changed)
+    with pytest.raises(ValueError, match="evaluator record mismatch"):
+        record_review(tmp_path, changed, review)
+    path = tmp_path / "runs" / (row["decisionRequestDigest"] + ".json")
+    path.write_text("{}")
+    with pytest.raises(ValueError, match="evaluator record changed"):
+        record_review(tmp_path, row, review)
+    path.unlink()
+    with pytest.raises(ValueError, match="evaluator record unavailable"):
+        record_review(tmp_path, row, review)
