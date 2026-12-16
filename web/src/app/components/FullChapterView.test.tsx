@@ -190,3 +190,34 @@ describe("chapter display options", () => {
 		expect(html).toContain(translate("en", "verse.translationUnavailable"));
 	});
 });
+
+test("verse and chapter link ANJC Production only for visible BYM text", () => {
+	for (const [language, translation, credited] of [
+		["fr", "Texte français", true],
+		["fr", "Traduction BYM indisponible pour cette référence.", false],
+		["fr", "", false],
+		["en", "Mock English text", false],
+	] as const) {
+		for (const translationOnly of [false, true]) {
+			const props = { ...baseProps, language, translationOnly };
+			const row = { ...verse, translation, translation_language: language };
+			for (const html of [
+				renderToStaticMarkup(
+					<VerseDisplay
+						{...props}
+						book="Genesis"
+						verseRef="Genesis 1:7"
+						verseNumber={verse.verse}
+						hebrewText={verse.hebrew}
+						words={verse.words}
+						translation={translation}
+					/>,
+				),
+				renderToStaticMarkup(<FullChapterView {...props} verses={[row]} />),
+			]) {
+				expect(html.includes("ANJC Production")).toBe(credited);
+				expect(html.includes('href="https://bym.bible"')).toBe(credited);
+			}
+		}
+	}
+});

@@ -1,4 +1,5 @@
 import { destinationOpen } from "@davar/shared/destinations";
+import { hasBymText } from "@davar/shared/frenchReader";
 import { ChevronDown, ChevronUp, Sparkles } from "lucide-react";
 import { useProductCapabilities } from "../hooks/useProductCapabilities";
 import { useTranslation } from "../hooks/useTranslation";
@@ -21,6 +22,7 @@ import {
 	shouldHideTranslationText,
 } from "../utils/translationConfig";
 import { renderTranslation } from "../utils/translationFormatter";
+import { BymAttribution } from "./BymReader";
 import { CalendarDayPill } from "./CalendarDayPill";
 import { FullChapterView } from "./FullChapterView";
 import { OnboardingWordHint } from "./OnboardingWordHint";
@@ -449,6 +451,11 @@ export function VerseDisplay({
 							renderTranslation(translation, translationRenderOptions)
 						)}
 					</div>
+					{hasBymText(language, translation) && (
+						<div className="mt-2 text-center">
+							<BymAttribution />
+						</div>
+					)}
 				</SwipeIndicator>
 			)}
 

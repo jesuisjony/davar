@@ -80,6 +80,12 @@ export function requestFrenchBook(id: string, read: (path: string) => Promise<By
     () => publish({ id, book: null }));
 }
 
+const unavailableTranslation = "Traduction BYM indisponible pour cette référence.";
+
+export function hasBymText(language?: string, translation?: string) {
+  return language === "fr" && !!translation?.trim() && translation !== unavailableTranslation;
+}
+
 export function frenchVerses<T extends { verse: number; chapter: number }>(
   rows: T[], id: string, chapter: number, edition: FrenchEdition | null,
 ): T[] {
@@ -92,6 +98,6 @@ export function frenchVerses<T extends { verse: number; chapter: number }>(
     translation_language: "fr",
     translation_footnotes: undefined,
     translation: (row.chapter === chapter && byNumber.get(row.verse)) ||
-      (ready || !names.has(id) ? "Traduction BYM indisponible pour cette référence." : ""),
+      (ready || !names.has(id) ? unavailableTranslation : ""),
   }));
 }
