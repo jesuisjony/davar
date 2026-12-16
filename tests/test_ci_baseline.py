@@ -61,6 +61,36 @@ class GateStatusTest(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
 
 
+class ScanHeadTest(unittest.TestCase):
+    def test_fetches_deleted_branch_head_without_changing_checkout(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            origin = Path(tmp) / "origin"
+            checkout = Path(tmp) / "checkout"
+
+            def git(*args: str, cwd: Path = origin) -> str:
+                return subprocess.check_output(["git", *args], cwd=cwd, text=True).strip()
+
+            origin.mkdir()
+            git("init", "-q", "-b", "main")
+            git("config", "user.name", "CI")
+            git("config", "user.email", "ci@example.org")
+            git("commit", "-q", "--allow-empty", "-m", "base")
+            base = git("rev-parse", "HEAD")
+            git("commit", "-q", "--allow-empty", "-m", "release")
+            head = git("rev-parse", "HEAD")
+            git("update-ref", "refs/pull/1/head", head)
+            git("update-ref", "refs/heads/main", base)
+            git("clone", "-q", "--no-local", str(origin), str(checkout))
+            with self.assertRaises(subprocess.CalledProcessError):
+                git("rev-parse", "--verify", "--quiet", f"{head}^", cwd=checkout)
+            command = ["sh", str(CI / "ensure-scan-head.sh"), head]
+            subprocess.run(command, cwd=checkout, check=True, capture_output=True)
+            self.assertEqual(git("rev-list", f"{head}^..{head}", cwd=checkout), head)
+            self.assertEqual(git("rev-parse", "HEAD", cwd=checkout), base)
+            git("remote", "remove", "origin", cwd=checkout)
+            subprocess.run(command, cwd=checkout, check=True, capture_output=True)
+
+
 class BranchNameTest(unittest.TestCase):
     def test_prefixes(self) -> None:
         for name in (
