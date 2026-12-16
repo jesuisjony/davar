@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.79.2](https://github.com/jesuisjony/davar/compare/v1.79.1...v1.79.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **review:** queue malformed provider responses for review ([#614](https://github.com/jesuisjony/davar/issues/614)) ([e82b722](https://github.com/jesuisjony/davar/commit/e82b7229074cb888ef551f4c555572e005722df3)), closes [#188](https://github.com/jesuisjony/davar/issues/188)
+
 ## [1.79.1](https://github.com/jesuisjony/davar/compare/v1.79.0...v1.79.1) (2026-12-16)
 
 
