@@ -43,3 +43,7 @@ Inspect `runs/` for validated requests and responses and `synthetic/` for the un
 Each file under `usage/` describes one attempted stage, including retries. Group by request digest, sum reported cost (USD) and token counts, and report missing values separately. Latency includes catalog lookup. HTTP 429 and 5xx allow two retries with one and two second waits. Other errors stop the job. Keep failed attempts for audit. A selection measures format compliance only. It cannot approve or publish a translation.
 
 Before adding a live corpus route, record external-processing rights for each exact source and field, preregister the comparison and obtain budget approval. Keep human decisions bound to the original evidence and candidate digests. The offline review API appends each decision, including rejections, without changing source or release state.
+
+### Verifying decisions before review
+
+Evaluated offline queue rows carry both the decision digest and the evaluator request digest. Human review checks the saved decision against the original evidence, field, candidate, options and result. A missing or changed evaluator record blocks review. Earlier evaluated rows without the request digest must stay archived. Replay the offline fixture in a fresh directory before reviewing it. A new script revision changes request identities, so do not rerun a paid job to migrate a queue. Candidate-only human selection remains available when evaluation was deliberately omitted.

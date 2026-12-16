@@ -161,6 +161,7 @@ def run(root: Path, packet: dict, generator: Generator | None = None,
                         "options": [digest(candidate)], "candidate": candidate["response"],
                         "records": candidate["request"]["records"]}, wait)
                     result["decision"] = digest(decision)
+                    result["decisionRequestDigest"] = digest(decision["request"])
                     choice = decision["response"]
                     result["reason"] = choice.get("support", choice["action"])
                 else:
@@ -206,6 +207,29 @@ def record_review(root: Path, row: dict, review: Review):
                    ("schema", "evidenceDigest", "locale", "field", "unit", "passage"))):
         raise ValueError("candidate unavailable")
     validate(item["request"], item["response"])
+    if "decision" in row or "decisionRequestDigest" in row:
+        decision_id = row.get("decisionRequestDigest")
+        if not isinstance(decision_id, str) or len(decision_id) != 64 or not all(
+                c in "0123456789abcdef" for c in decision_id):
+            raise ValueError("invalid evaluator request digest")
+        try:
+            decision = json.loads((root / "runs" / (decision_id + ".json")).read_bytes())
+        except (OSError, ValueError) as exc:
+            raise ValueError("evaluator record unavailable") from exc
+        if digest(decision) != row.get("decision"):
+            raise ValueError("evaluator record changed")
+        request = decision["request"]
+        answer = decision["response"]
+        if (digest(request) != decision_id or digest(answer) != decision["responseDigest"]
+                or request["stage"] != "decide" or request["options"] != [review["candidate"]]
+                or request["candidate"] != item["response"]
+                or any(request[k] != item["request"][k] for k in
+                       ("schema", "evidenceDigest", "locale", "field", "unit", "passage", "records"))
+                or row["reason"] != answer.get("support", answer["action"])):
+            raise ValueError("evaluator record mismatch")
+        validate(request, answer)
+    elif row["reason"] != "human selection required":
+        raise ValueError("missing evaluator provenance")
     reviewed = {**row, "state": "reviewed" if review["state"] == "approved" else "rejected",
                 "humanReview": review, "publication": "unpublished"}
     store(root / "reviews" / (digest(reviewed) + ".json"), reviewed)
