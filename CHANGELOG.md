@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.80.0](https://github.com/jesuisjony/davar/compare/v1.79.2...v1.80.0) (2026-12-16)
+
+
+### Features
+
+* **review:** prepare private pilot reports and blinded assessments ([#618](https://github.com/jesuisjony/davar/issues/618)) ([68a8a6d](https://github.com/jesuisjony/davar/commit/68a8a6de99d5771ee7459884ff68f2f3e8b4cfda))
+
 ## [1.79.2](https://github.com/jesuisjony/davar/compare/v1.79.1...v1.79.2) (2026-12-16)
 
 
