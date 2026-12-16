@@ -63,6 +63,11 @@ jobs:
           echo "023070a287cd8cccd71515fedc843f1985bf96c436b7effaecce67290e7e0757  actionlint.tar.gz" | sha256sum -c
           tar -xzf actionlint.tar.gz actionlint
           ./actionlint -color
+      - name: Ensure the pull request head is available after a squash merge
+        if: github.event_name == 'pull_request'
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: sh scripts/ci/ensure-scan-head.sh "$HEAD_SHA"
       - name: Secret scan
         uses: gitleaks/gitleaks-action@v2
         env:
