@@ -32,6 +32,18 @@ def test_stale_dependency_and_malformed_selection_fail_closed(tmp_path):
     assert len(list((tmp_path / "runs").glob("*.json"))) == 2
 
 
+@pytest.mark.parametrize("invalid", [None, [], "error"])
+def test_non_object_provider_envelope_queues_both_fields(tmp_path, invalid):
+    adapter = OpenRouter("fixture@revision", lambda _: (200, invalid))
+    rows = run(tmp_path, pilot(), adapter)
+    assert {row["field"] for row in rows} == {"text", "definition"}
+    assert all(row["state"] == "queued" and row["reason"] == "unverified stage"
+               and row["publication"] == "unpublished" for row in rows)
+    assert len(list((tmp_path / "queue").glob("*.json"))) == 2
+    assert not (tmp_path / "runs").exists()
+    assert all("candidate" in row for row in run(tmp_path, pilot(), Fixture()))
+
+
 def test_adapter_resume_and_retry(tmp_path):
     waits = []
     calls = []
