@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "acts",
+  "dispositions": [
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:def3df41b9e92e19",
+      "text_sha256": "2d6dbd277ae83c538b2bd4c3c39cf492b29fda07d83fb653875229eaa6b2a93d",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000012.png",
+        "sha256": "7dd82f3fc444cb3121ddbcdca89dd34ef595db32bd5f66a57be60ee2bc6b375e"
+      },
+      "rationale": "The third Hebrew line of verse 6 repeats the word for each person between the listening verb and the following clause. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 2,
+      "verse": 40,
+      "finding_id": "hutter:11869a66c2a07905",
+      "text_sha256": "0e1ffa9cfd20e79674bb09f8111965bba43bc16a60abdf7dbe5b051b8109c82d",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000022.png",
+        "sha256": "87e17eeb40a817a603322942d6eed3aad5f022c6034b9f1298cf0adf861e2cb2"
+      },
+      "rationale": "The second Hebrew line of verse 40 starts with two successive forms of the testimony verb with the same consonants. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 2,
+      "verse": 47,
+      "finding_id": "hutter:c5f2e368a5cad8e9",
+      "text_sha256": "4bde7feb3ebe60e557ed46671ee547086514e7a65f40444bd381c1704f027be2",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000024.png",
+        "sha256": "baf233cbb3bf23bb128cab3c2f6d0c12318b4d99f11cd739a25494118a724976"
+      },
+      "rationale": "The final Hebrew line of verse 47 begins with the same day word twice before the closing phrase. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:b0be4cf667d692e4",
+      "text_sha256": "cb1bcbc53ebf1781be7e68046e6b982d4c5e2b617ba9f3553b570e47ff863875",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000024.png",
+        "sha256": "baf233cbb3bf23bb128cab3c2f6d0c12318b4d99f11cd739a25494118a724976"
+      },
+      "rationale": "The day word ends the second Hebrew line of verse 2 and immediately starts the third line. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 3,
+      "verse": 26,
+      "finding_id": "hutter:a8a92a4de057703a",
+      "text_sha256": "9978b624ce68667efa93035c5a65037f22fb2daff3b8120660cb566343134c96",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000034.png",
+        "sha256": "47291fb0ce17e39c51a1365455f1b2f9b630b21f72f38a5b2f2bda1e95bed358"
+      },
+      "rationale": "The third Hebrew line of verse 26 ends with two copies of the distributive word before the final line. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 4,
+      "verse": 36,
+      "finding_id": "hutter:f732dc074c55995c",
+      "text_sha256": "1bb32ac634b7a394f41cbab9d3b0dfbd89264f1a63c48a56c71197dad792ab97",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000048.png",
+        "sha256": "0cdc8b6105f2c5b367972950a1dbed19a1172eeecfe00c3e682e31df77ece914"
+      },
+      "rationale": "The first Hebrew line of verse 36 ends with the pronoun and the second line opens with the pronoun again. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 6,
+      "verse": 7,
+      "finding_id": "hutter:c0b6c5953bf0a2a4",
+      "text_sha256": "6673194192e343f30b747b5a2d0f3ca08eeaf63cac9f2b4f487e71478c1efc6c",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000064.png",
+        "sha256": "8fc9bcbc6839d0228c68eb05a0d2d8118dd424bd0b07f73fe08e90a1b56e6d56"
+      },
+      "rationale": "The third Hebrew line of verse 7 opens with the doubled intensifier. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 7,
+      "verse": 3,
+      "finding_id": "hutter:bf2201d200d115a1",
+      "text_sha256": "99db1783677cda2b5ad4e9f04d9be77c6e71564c9736456ed86840043a1553b9",
+      "error_class": "possible_duplicated_word",
+      "disposition": "verified_current",
+      "reviewer": "OpenAI Codex (visual structural review only)",
+      "image": {
+        "path": "hebrew/acts/000068.png",
+        "sha256": "5115c17fbfb596437c8f0abb722969dc10de0decf6fa6d2db755411bc1154b26"
+      },
+      "rationale": "The first two words after the speech introduction in verse 3 have the same consonants, joined in print. Retain the repetition. Pointing and segmentation remain outside this check."
+    }
+  ]
+}

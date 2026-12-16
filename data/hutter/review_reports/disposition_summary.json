@@ -84,31 +84,31 @@
     },
     "possible_duplicated_word": {
       "findings": {
-        "verified_current": 0,
+        "verified_current": 8,
         "historical_variant": 0,
         "corrected": 0,
         "blocked": 0,
-        "requires_review": 181
+        "requires_review": 173
       },
       "verses": {
-        "verified_current": 0,
+        "verified_current": 8,
         "historical_variant": 0,
         "corrected": 0,
         "blocked": 0,
-        "requires_review": 181
+        "requires_review": 173
       }
     }
   },
   "overall": {
     "findings": {
-      "verified_current": 4,
+      "verified_current": 12,
       "historical_variant": 0,
       "corrected": 0,
       "blocked": 0,
-      "requires_review": 8088
+      "requires_review": 8080
     },
     "verses": {
-      "verified_current": 4,
+      "verified_current": 12,
       "historical_variant": 0,
       "corrected": 0,
       "blocked": 0,
