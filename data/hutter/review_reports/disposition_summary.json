@@ -22,32 +22,32 @@
       "findings": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 4,
-        "blocked": 6,
-        "requires_review": 7469
+        "corrected": 6,
+        "blocked": 9,
+        "requires_review": 7464
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 4,
-        "blocked": 6,
-        "requires_review": 7469
+        "corrected": 6,
+        "blocked": 9,
+        "requires_review": 7464
       }
     },
     "pointing_punctuation_or_segmentation_disagreement": {
       "findings": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 2,
-        "blocked": 0,
-        "requires_review": 419
+        "corrected": 5,
+        "blocked": 6,
+        "requires_review": 410
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 2,
-        "blocked": 0,
-        "requires_review": 419
+        "corrected": 5,
+        "blocked": 6,
+        "requires_review": 410
       }
     },
     "pointing_unverified": {
@@ -84,35 +84,35 @@
     },
     "possible_duplicated_word": {
       "findings": {
-        "verified_current": 8,
+        "verified_current": 9,
         "historical_variant": 0,
         "corrected": 0,
         "blocked": 0,
-        "requires_review": 173
+        "requires_review": 172
       },
       "verses": {
-        "verified_current": 8,
+        "verified_current": 9,
         "historical_variant": 0,
         "corrected": 0,
         "blocked": 0,
-        "requires_review": 173
+        "requires_review": 172
       }
     }
   },
   "overall": {
     "findings": {
-      "verified_current": 12,
+      "verified_current": 13,
       "historical_variant": 0,
-      "corrected": 6,
-      "blocked": 14,
-      "requires_review": 8074
+      "corrected": 11,
+      "blocked": 23,
+      "requires_review": 8059
     },
     "verses": {
-      "verified_current": 12,
+      "verified_current": 13,
       "historical_variant": 0,
-      "corrected": 4,
-      "blocked": 8,
-      "requires_review": 7889
+      "corrected": 9,
+      "blocked": 17,
+      "requires_review": 7875
     }
   }
 }
