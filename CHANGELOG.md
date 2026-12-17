@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.80.1](https://github.com/jesuisjony/davar/compare/v1.80.0...v1.80.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **review:** limit provider egress to an explicit synthetic task ([#621](https://github.com/jesuisjony/davar/issues/621)) ([c9cc50a](https://github.com/jesuisjony/davar/commit/c9cc50a8e9d845c149089b3aa7450de5c453a37e))
+
 ## [1.80.0](https://github.com/jesuisjony/davar/compare/v1.79.2...v1.80.0) (2026-12-16)
 
 
