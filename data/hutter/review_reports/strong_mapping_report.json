@@ -4,29 +4,28 @@
       "book": "acts",
       "verse_count": 999,
       "word_count": 14472,
-      "mapped_count": 14264,
-      "unresolved_count": 208,
-      "coverage": 0.9856274184632393,
+      "mapped_count": 14265,
+      "unresolved_count": 207,
+      "coverage": 0.9856965174129353,
       "confidence_counts": {
-        "high": 12993,
+        "high": 12995,
         "low": 9,
-        "medium": 1262,
-        "unresolved": 208
+        "medium": 1261,
+        "unresolved": 207
       },
       "mapping_method_counts": {
-        "aligned_custom_name": 1,
-        "aligned_spelling_variant": 386,
-        "attested_pointed_surface": 9613,
+        "aligned_spelling_variant": 385,
+        "attested_pointed_surface": 9620,
         "attested_prefixed_form": 1234,
-        "attested_surface": 1399,
+        "attested_surface": 1395,
         "contextual_custom_variant": 12,
         "exact_custom_lemma": 225,
         "lexicon_lemma": 343,
-        "manual_override": 492,
-        "morphology_api_override": 344,
+        "manual_override": 493,
+        "morphology_api_override": 343,
         "ocr_crosscheck": 92,
         "same_verse_spelling": 26,
-        "unresolved": 208,
+        "unresolved": 207,
         "verse_context_custom": 97
       }
     },
@@ -120,27 +119,27 @@
       "book": "ephesians",
       "verse_count": 155,
       "word_count": 1839,
-      "mapped_count": 1807,
-      "unresolved_count": 32,
-      "coverage": 0.9825992387166939,
+      "mapped_count": 1808,
+      "unresolved_count": 31,
+      "coverage": 0.9831430125067971,
       "confidence_counts": {
-        "high": 1658,
+        "high": 1659,
         "low": 1,
         "medium": 148,
-        "unresolved": 32
+        "unresolved": 31
       },
       "mapping_method_counts": {
         "aligned_spelling_variant": 28,
         "attested_pointed_surface": 1288,
         "attested_prefixed_form": 175,
-        "attested_surface": 137,
+        "attested_surface": 138,
         "exact_custom_lemma": 34,
         "lexicon_lemma": 21,
         "manual_override": 58,
         "morphology_api_override": 51,
         "ocr_crosscheck": 10,
         "same_verse_spelling": 2,
-        "unresolved": 32,
+        "unresolved": 31,
         "verse_context_custom": 3
       }
     },
@@ -148,18 +147,18 @@
       "book": "galatians",
       "verse_count": 149,
       "word_count": 1871,
-      "mapped_count": 1840,
-      "unresolved_count": 31,
-      "coverage": 0.9834313201496526,
+      "mapped_count": 1839,
+      "unresolved_count": 32,
+      "coverage": 0.982896846606093,
       "confidence_counts": {
-        "high": 1703,
+        "high": 1702,
         "medium": 137,
-        "unresolved": 31
+        "unresolved": 32
       },
       "mapping_method_counts": {
         "aligned_spelling_variant": 37,
         "attested_pointed_surface": 1297,
-        "attested_prefixed_form": 166,
+        "attested_prefixed_form": 165,
         "attested_surface": 149,
         "contextual_custom_variant": 2,
         "exact_custom_lemma": 20,
@@ -168,7 +167,7 @@
         "morphology_api_override": 68,
         "ocr_crosscheck": 11,
         "same_verse_spelling": 1,
-        "unresolved": 31,
+        "unresolved": 32,
         "verse_context_custom": 4
       }
     },
@@ -756,23 +755,23 @@
   "totals": {
     "book_count": 27,
     "word_count": 107779,
-    "mapped_count": 106329,
-    "unresolved_count": 1450,
-    "coverage": 0.9865465443175386,
+    "mapped_count": 106330,
+    "unresolved_count": 1449,
+    "coverage": 0.9865558225628369,
     "mapping_method_counts": {
-      "aligned_custom_name": 3,
-      "aligned_spelling_variant": 3158,
-      "attested_pointed_surface": 74471,
-      "attested_prefixed_form": 9212,
-      "attested_surface": 8711,
+      "aligned_custom_name": 2,
+      "aligned_spelling_variant": 3157,
+      "attested_pointed_surface": 74478,
+      "attested_prefixed_form": 9211,
+      "attested_surface": 8708,
       "contextual_custom_variant": 31,
       "exact_custom_lemma": 2161,
       "lexicon_lemma": 2126,
-      "manual_override": 2956,
-      "morphology_api_override": 2561,
+      "manual_override": 2957,
+      "morphology_api_override": 2560,
       "ocr_crosscheck": 578,
       "same_verse_spelling": 167,
-      "unresolved": 1450,
+      "unresolved": 1449,
       "verse_context_custom": 194
     }
   },
@@ -921,9 +920,9 @@
       "book": "acts",
       "chapter": 2,
       "verse": 42,
-      "position": 5,
-      "text": "וּשְׁבִר",
-      "normalized": "ושבר",
+      "position": 1,
+      "text": "וַיִּתְעוֹדְדוּ",
+      "normalized": "ויתעודדו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -1328,7 +1327,7 @@
       "chapter": 8,
       "verse": 32,
       "position": 1,
-      "text": "וּפָסוּק",
+      "text": "וּפְסוּק",
       "normalized": "ופסוק",
       "aligned_delitzsch_word": {
         "text": "וְעִנְיַן",
@@ -2276,41 +2275,11 @@
       "book": "acts",
       "chapter": 19,
       "verse": 33,
-      "position": 1,
-      "text": "וַיַּשְׁפּוּ",
-      "normalized": "וישפו",
+      "position": 7,
+      "text": "דָּחֲוּהוּ",
+      "normalized": "דחוהו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "acts",
-      "chapter": 19,
-      "verse": 33,
-      "position": 7,
-      "text": "הַזּוֹד",
-      "normalized": "הזוד",
-      "aligned_delitzsch_word": {
-        "text": "עַד־",
-        "strong": "H5704",
-        "prefixes": []
-      },
-      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
-    },
-    {
-      "book": "acts",
-      "chapter": 19,
-      "verse": 33,
-      "position": 9,
-      "text": "וְאַלֶכְסַנְדְרוֹם",
-      "normalized": "ואלכסנדרומ",
-      "aligned_delitzsch_word": {
-        "text": "וַיָּנֶף",
-        "strong": "Hc/H5130",
-        "prefixes": [
-          "Hc"
-        ]
-      },
-      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "acts",
@@ -2626,9 +2595,19 @@
       "book": "acts",
       "chapter": 24,
       "verse": 22,
-      "position": 7,
-      "text": "פֵאלִיכְס",
-      "normalized": "פאליכס",
+      "position": 1,
+      "text": "וּפִילִכְס",
+      "normalized": "ופילכס",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "acts",
+      "chapter": 24,
+      "verse": 22,
+      "position": 6,
+      "text": "וַיַּאֲרִיכֵם",
+      "normalized": "ויאריכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -5309,22 +5288,6 @@
     {
       "book": "ephesians",
       "chapter": 5,
-      "verse": 6,
-      "position": 16,
-      "text": "הַמְּרִידָה׃",
-      "normalized": "המרידה",
-      "aligned_delitzsch_word": {
-        "text": "הַמֶּרִי׃",
-        "strong": "Hd/H4805",
-        "prefixes": [
-          "Hd"
-        ]
-      },
-      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
-    },
-    {
-      "book": "ephesians",
-      "chapter": 5,
       "verse": 11,
       "position": 2,
       "text": "תַּחְבְּרוּ",
@@ -5574,6 +5537,16 @@
       "position": 4,
       "text": "לְחוֹלֵל",
       "normalized": "לחולל",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 19,
+      "position": 10,
+      "text": "בָּכֶם׃",
+      "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -18760,6 +18733,20 @@
       "first_occurrence": "mark 2:21#5"
     },
     {
+      "normalized": "בכמ",
+      "forms": [
+        "בָּכֶם׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "galatians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "galatians 4:19#10"
+    },
+    {
       "normalized": "בלחונות",
       "forms": [
         "בַּלְּחוּנוֹת"
@@ -20230,6 +20217,20 @@
       "first_occurrence": "peter1 1:11#7"
     },
     {
+      "normalized": "דחוהו",
+      "forms": [
+        "דָּחֲוּהוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "acts"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "acts 19:33#7"
+    },
+    {
       "normalized": "דחילא",
       "forms": [
         "דְחִילָּא"
@@ -20830,20 +20831,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "acts 27:21#27"
-    },
-    {
-      "normalized": "הזוד",
-      "forms": [
-        "הַזּוֹד"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "acts"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "acts 19:33#7"
     },
     {
       "normalized": "הזיק",
@@ -21460,20 +21447,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 5:22#5"
-    },
-    {
-      "normalized": "המרידה",
-      "forms": [
-        "הַמְּרִידָה׃"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "ephesians"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "ephesians 5:6#16"
     },
     {
       "normalized": "המשלטות",
@@ -23002,20 +22975,6 @@
       "first_occurrence": "ephesians 5:32#8"
     },
     {
-      "normalized": "ואלכסנדרומ",
-      "forms": [
-        "וְאַלֶכְסַנְדְרוֹם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "acts"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "acts 19:33#9"
-    },
-    {
       "normalized": "ואלמימ",
       "forms": [
         "וְאִלְּמִים"
@@ -23926,6 +23885,20 @@
       "first_occurrence": "thessalonians1 5:13#7"
     },
     {
+      "normalized": "ויאריכמ",
+      "forms": [
+        "וַיַּאֲרִיכֵם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "acts"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "acts 24:22#6"
+    },
+    {
       "normalized": "ויאריעו",
       "forms": [
         "וְיַאֲרִיעוּ"
@@ -24640,20 +24613,6 @@
       "first_occurrence": "colossians 2:15#7"
     },
     {
-      "normalized": "וישפו",
-      "forms": [
-        "וַיַּשְׁפּוּ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "acts"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "acts 19:33#1"
-    },
-    {
       "normalized": "וישתוחח",
       "forms": [
         "וַיִּשְׁתּוֹחַחַ"
@@ -24764,6 +24723,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "john 19:40#7"
+    },
+    {
+      "normalized": "ויתעודדו",
+      "forms": [
+        "וַיִּתְעוֹדְדוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "acts"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "acts 2:42#1"
     },
     {
       "normalized": "ויתפיר",
@@ -26054,9 +26027,23 @@
       "first_occurrence": "mark 9:22#1"
     },
     {
+      "normalized": "ופילכס",
+      "forms": [
+        "וּפִילִכְס"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "acts"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "acts 24:22#1"
+    },
+    {
       "normalized": "ופסוק",
       "forms": [
-        "וּפָסוּק"
+        "וּפְסוּק"
       ],
       "occurrence_count": 1,
       "books": [
@@ -26220,20 +26207,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "peter1 2:21#7"
-    },
-    {
-      "normalized": "ושבר",
-      "forms": [
-        "וּשְׁבִר"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "acts"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "acts 2:42#5"
     },
     {
       "normalized": "ושברכמ",
@@ -34620,20 +34593,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "philemon 1:16#10"
-    },
-    {
-      "normalized": "פאליכס",
-      "forms": [
-        "פֵאלִיכְס"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "acts"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "acts 24:22#7"
     },
     {
       "normalized": "פאשה",

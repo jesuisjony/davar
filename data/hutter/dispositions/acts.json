@@ -114,6 +114,90 @@
         "sha256": "5115c17fbfb596437c8f0abb722969dc10de0decf6fa6d2db755411bc1154b26"
       },
       "rationale": "The first two words after the speech introduction in verse 3 have the same consonants, joined in print. Retain the repetition. Pointing and segmentation remain outside this check."
+    },
+    {
+      "chapter": 2,
+      "verse": 42,
+      "finding_id": "hutter:06258c908c5fb54f",
+      "text_sha256": "2a40e6810a0ce048a1dad20f07ca56b85b9042f513db0941adad0e057d9a9134",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/acts/000022.png",
+        "sha256": "87e17eeb40a817a603322942d6eed3aad5f022c6034b9f1298cf0adf861e2cb2"
+      },
+      "rationale": "The opening verb has waw followed by two dalets. The bread phrase has a low cluster under bet. The crowded dots under waw and shin need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 42,
+      "finding_id": "hutter:f705c3a9a3cf38ae",
+      "text_sha256": "2a40e6810a0ce048a1dad20f07ca56b85b9042f513db0941adad0e057d9a9134",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/acts/000022.png",
+        "sha256": "87e17eeb40a817a603322942d6eed3aad5f022c6034b9f1298cf0adf861e2cb2"
+      },
+      "rationale": "The opening verb has waw followed by two dalets. The bread phrase has a low cluster under bet. The crowded dots under waw and shin need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 8,
+      "verse": 32,
+      "finding_id": "hutter:f1f8e5ab0c014bd9",
+      "text_sha256": "96e7cfaf4e3c289c2c5c85007a792a33c58e77bcbc986beed256daa8feb7c733",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/acts/000096.png",
+        "sha256": "3eb7e7c4329a29116d67da86301e2edf32af5b9f23660a5cefd76246d4abb8f7"
+      },
+      "rationale": "The comparison starts with kaf. Two points sit under the pe in the opening word and the bet in the passive verb carries a qamats. The final pe dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 8,
+      "verse": 32,
+      "finding_id": "hutter:0321beb9c8577da6",
+      "text_sha256": "96e7cfaf4e3c289c2c5c85007a792a33c58e77bcbc986beed256daa8feb7c733",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/acts/000096.png",
+        "sha256": "3eb7e7c4329a29116d67da86301e2edf32af5b9f23660a5cefd76246d4abb8f7"
+      },
+      "rationale": "The comparison starts with kaf. Two points sit under the pe in the opening word and the bet in the passive verb carries a qamats. The final pe dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 19,
+      "verse": 33,
+      "finding_id": "hutter:445522c3f8de82c2",
+      "text_sha256": "007c81d69ca74d73f4f1f38f854f2679b2d890157f719a2c1e0f2fc8d838a75c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/acts/000230.png",
+        "sha256": "53a0bd28dbcfe36759d4e6ab285608757628c7bfaf8c662974a311153f99d221"
+      },
+      "rationale": "The opening reads waw-yod-mem-shin-kaf-waw. Both names end with rounded samekh. The second line has dalet-het-waw-he-waw. The closing has no extra gam. Marks at het and waw run together.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 24,
+      "verse": 22,
+      "finding_id": "hutter:572b2de678b07140",
+      "text_sha256": "24f0c3c5096586b70304b5ce469464aadaf718df68e8e5572352fc4ca5ff7d72",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/acts/000288.png",
+        "sha256": "3c460ec6b868c537a908a01614e78348bac59f94bcb6ef1f01c29bcd9b5adb67"
+      },
+      "rationale": "Felix opens line one. The second and third lines describe knowledge of the way. The fourth line has a single descent verb and the fifth a joined pair. The points under the opening name are crowded.",
+      "disposition": "blocked"
     }
   ]
 }

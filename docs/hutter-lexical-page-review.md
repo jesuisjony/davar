@@ -14,3 +14,18 @@ Use the [pinned dataset](https://huggingface.co/datasets/jhonnyisaacc/hutter/tre
 | Galatians 4:19 | 4 | galatians/000030.png | fa9b9f1386e5 | The target consonants at the end of the first line appear consistent. Check pointing, verb stem and prefixed preposition before lexical selection. |
 
 Return Acts to transcription review first. For the other two passages, verify the printed reading before testing lexical candidates. Record a second reading and a page-bound disposition for disputed words. If a correction changes the token sequence, rebuild the mapping and rerun the identity checks before attaching a definition. No row here is a disposition, correction, verified lemma or authorization to publish.
+
+## Second visual reading (#622)
+
+Codex inspected the numbered Hebrew text on each of the six full source pages listed above on Dec 17, 2026. The original PNG bytes matched the pinned SHA-256 values before magnification. The [ledger](../data/hutter/transcription_corrections.json) records exact text, crop, reviewer, hash and rationale. This supersedes the preliminary readings and positions above.
+
+| Passage | Decision | Confidence and remaining evidence |
+| --- | --- | --- |
+| Acts 2:42 | Restore the opening verb and revise the bread phrase | High for letters. Obtain a sharper impression of the dots below waw and shin. |
+| Acts 8:32 | Restore kaf in the comparison and revise vowels | High for letters. Resolve pe dots in the last word. |
+| Acts 19:33 | Restore the verbs, both names and the closing clause | High for letters. Check overlapping marks under het and waw on line two. |
+| Acts 24:22 | Reconstruct the five lines starting with Felix | High for letters. Resolve crowded marks on the name. |
+| Ephesians 5:6 | Restore maqaf placement and the final noun | High for text and marks. The final noun ends with dalet, waw and taw. |
+| Galatians 4:19 | Restore the opening vowels and full spelling of the third word | High for text and marks. The fourth word retains its prefixed lamed. |
+
+The [finding dispositions](../data/hutter/dispositions/) distinguish image-confirmed corrections from the four Acts readings that remain blocked for pointing. Automatic remapping after resegmentation does not establish reviewed lexical identity. This sample cannot establish accuracy elsewhere.

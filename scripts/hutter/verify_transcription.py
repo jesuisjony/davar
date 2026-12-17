@@ -4,7 +4,7 @@ from collections import Counter
 from pathlib import Path
 from scripts.hutter.audit_transcription import audit,write,ROOT
 base='2fdb23cad'
-with tempfile.TemporaryDirectory(prefix='davar-hutter-baseline-',dir='/tmp') as td:
+with tempfile.TemporaryDirectory(prefix='davar-hutter-baseline-') as td:
  t=Path(td);h=t/'data/hutter';(h/'staging/output').mkdir(parents=True)
  for name in ['strong_mappings','manifests','api_results_gpt55','image_index.json','transcription_corrections.json']:(h/name).symlink_to(ROOT/'data/hutter'/name,target_is_directory=True)
  (h/'staging/data').symlink_to(ROOT/'data/hutter/staging/data',target_is_directory=True)

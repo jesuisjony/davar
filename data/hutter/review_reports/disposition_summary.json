@@ -22,15 +22,15 @@
       "findings": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 0,
-        "blocked": 0,
+        "corrected": 2,
+        "blocked": 2,
         "requires_review": 7475
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 0,
-        "blocked": 0,
+        "corrected": 2,
+        "blocked": 2,
         "requires_review": 7475
       }
     },
@@ -55,14 +55,14 @@
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 0,
+        "blocked": 4,
         "requires_review": 13
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 0,
+        "blocked": 4,
         "requires_review": 13
       }
     },
@@ -103,15 +103,15 @@
     "findings": {
       "verified_current": 12,
       "historical_variant": 0,
-      "corrected": 0,
-      "blocked": 0,
+      "corrected": 2,
+      "blocked": 6,
       "requires_review": 8080
     },
     "verses": {
       "verified_current": 12,
       "historical_variant": 0,
-      "corrected": 0,
-      "blocked": 0,
+      "corrected": 2,
+      "blocked": 4,
       "requires_review": 7895
     }
   }
