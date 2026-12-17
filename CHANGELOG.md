@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.80.2](https://github.com/jesuisjony/davar/compare/v1.80.1...v1.80.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **hutter:** restore six passages from hash-verified printed pages ([#627](https://github.com/jesuisjony/davar/issues/627)) ([ce0409c](https://github.com/jesuisjony/davar/commit/ce0409ca6b36cb383c77ea5db975a4e5e7eb7cdd))
+
 ## [1.80.1](https://github.com/jesuisjony/davar/compare/v1.80.0...v1.80.1) (2026-12-17)
 
 
