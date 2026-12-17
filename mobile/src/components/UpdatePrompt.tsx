@@ -1,11 +1,26 @@
 import { useMemo } from "react";
-import { Image, Pressable, StyleSheet, Text, View } from "react-native";
+import {
+  ActivityIndicator,
+  Image,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import portuguese from "@/src/i18n/updatePrompt.pt.json";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { useUpdates } from "@/src/providers/UpdatesProvider";
 import { shouldShowUpdatePrompt } from "@/src/services/updatePresentation";
 import { useAppStore } from "@/src/store/useAppStore";
-import { getColors, radii, spacing, typography } from "@/src/theme";
+import {
+  getColors,
+  getNeumorphShadowStyle,
+  radii,
+  spacing,
+  typography,
+} from "@/src/theme";
 
 export function UpdatePrompt() {
   const {
@@ -19,7 +34,8 @@ export function UpdatePrompt() {
   } = useUpdates();
   const online = useAppStore((state) => state.isConnected);
   const themeMode = useAppStore((state) => state.themeMode);
-  const { t, isRTL } = useTranslation();
+  const usesDeviceLanguage = useAppStore((state) => state.usesDeviceLanguage);
+  const { get, isRTL } = useTranslation();
   const colors = getColors(themeMode);
   const styles = useMemo(() => createStyles(colors, isRTL), [colors, isRTL]);
   const visible =
@@ -33,140 +49,131 @@ export function UpdatePrompt() {
     });
   if (!visible) return null;
 
+  const copy =
+    usesDeviceLanguage &&
+    /^pt(?:-|$)/i.test(Intl.DateTimeFormat().resolvedOptions().locale)
+      ? portuguese
+      : get<typeof portuguese>("settings.updates.prompt");
   const updating = status === "downloading";
+  const action = status === "ready" ? copy.restart : copy.update;
 
   return (
-    <View style={styles.overlay}>
-      <SafeAreaView style={styles.safe} edges={["top", "bottom"]}>
-        <View style={styles.content}>
-          <View style={styles.header}>
-            <Image
-              source={require("../../assets/images/android-icon-monochrome.png")}
-              resizeMode="contain"
-              accessibilityRole="image"
-              accessibilityLabel={t("settings.updates.prompt.logo")}
-              tintColor={themeMode === "dark" ? colors.background : undefined}
-              style={styles.logo}
-            />
-          </View>
-          <Text accessibilityLiveRegion="polite" style={styles.message}>
-            {t(
-              updating
-                ? "settings.updates.prompt.updating"
-                : "settings.updates.prompt.message",
-            )}
+    <SafeAreaView style={styles.overlay} accessibilityViewIsModal>
+      <ScrollView contentContainerStyle={styles.content}>
+        <View style={styles.panel}>
+          <Image
+            source={require("../../assets/images/android-icon-monochrome.png")}
+            resizeMode="contain"
+            accessibilityRole="image"
+            accessibilityLabel={copy.logo}
+            tintColor={colors.primaryDeep}
+            style={styles.logo}
+          />
+          <Text accessibilityRole="header" style={styles.title}>
+            {copy.title}
           </Text>
-          <View style={styles.actions}>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityState={{ disabled: updating, busy: updating }}
-              disabled={updating}
-              onPress={() => void apply()}
-              style={({ pressed }) => [
-                styles.update,
-                (pressed || updating) && styles.pressed,
-              ]}
-            >
-              <Text style={styles.updateLabel}>
-                {t("settings.updates.prompt.update")}
-              </Text>
-            </Pressable>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityState={{ disabled: updating }}
-              disabled={updating}
-              onPress={skip}
-              style={({ pressed }) => [
-                styles.skip,
-                (pressed || updating) && styles.pressed,
-              ]}
-            >
-              <Text style={styles.skipLabel}>
-                {t("settings.updates.prompt.skip")}
-              </Text>
-            </Pressable>
-          </View>
+          <Text style={styles.message}>{copy.message}</Text>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityState={{ disabled: updating, busy: updating }}
+            accessibilityLiveRegion="polite"
+            disabled={updating}
+            onPress={() => void apply()}
+            style={({ pressed }) => [styles.update, pressed && styles.pressed]}
+          >
+            {updating && <ActivityIndicator color={colors.background} />}
+            <Text style={styles.updateLabel}>
+              {updating ? copy.updating : action}
+            </Text>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityState={{ disabled: updating }}
+            disabled={updating}
+            onPress={skip}
+            style={({ pressed }) => [
+              styles.skip,
+              (pressed || updating) && styles.pressed,
+            ]}
+          >
+            <Text style={styles.skipLabel}>{copy.skip}</Text>
+          </Pressable>
         </View>
-      </SafeAreaView>
-    </View>
+      </ScrollView>
+    </SafeAreaView>
   );
 }
 
 function createStyles(colors: ReturnType<typeof getColors>, isRTL: boolean) {
-  const writingDirection = isRTL ? "rtl" : "ltr";
-  const fontFamily = isRTL
+  const text = {
+    writingDirection: isRTL ? "rtl" : "ltr",
+    textAlign: "center",
+    fontFamily: isRTL
+      ? typography.families.hebrewUI
+      : typography.families.latinUI,
+    fontSize: typography.sizes.body,
+  } as const;
+  const emphasis = isRTL
     ? typography.families.hebrewUI
-    : typography.families.latinUI;
+    : typography.families.latinUISemiBold;
   return StyleSheet.create({
     overlay: {
-      position: "absolute",
-      top: 0,
-      right: 0,
-      bottom: 0,
-      left: 0,
+      ...StyleSheet.absoluteFill,
       zIndex: 20,
       backgroundColor: colors.background,
     },
-    safe: { flex: 1 },
     content: {
-      flex: 1,
+      flexGrow: 1,
       alignItems: "center",
       justifyContent: "center",
-      paddingHorizontal: spacing[6],
-      gap: spacing[4],
+      padding: spacing[6],
     },
-    header: {
-      alignSelf: "stretch",
+    panel: {
+      width: "100%",
+      maxWidth: 360,
       alignItems: "center",
-      backgroundColor: colors.primaryDeep,
-      borderRadius: radii.lg,
     },
-    logo: {
-      width: 160,
-      height: 160,
-    },
-    message: {
-      writingDirection,
-      textAlign: "center",
-      fontFamily,
-      fontSize: typography.sizes.body,
-      lineHeight: typography.sizes.body * typography.lineHeights.body,
+    logo: { width: 144, height: 144 },
+    title: {
+      ...text,
+      fontFamily: emphasis,
+      fontSize: typography.sizes.h1,
       color: colors.textPrimary,
     },
-    actions: {
-      flexDirection: isRTL ? "row-reverse" : "row",
-      alignItems: "center",
-      gap: spacing[3],
+    message: {
+      ...text,
+      marginTop: spacing[3],
+      lineHeight: typography.sizes.body * typography.lineHeights.body,
+      color: colors.askPlaceholder,
     },
     update: {
-      flexShrink: 1,
-      minHeight: 48,
+      ...getNeumorphShadowStyle("raised", colors),
+      marginTop: spacing[10],
+      flexDirection: isRTL ? "row-reverse" : "row",
+      gap: spacing[2],
+      width: "100%",
+      minHeight: 52,
       alignItems: "center",
       justifyContent: "center",
-      borderRadius: radii.lg,
+      borderRadius: radii.full,
       backgroundColor: colors.primaryDeep,
-      paddingHorizontal: spacing[4],
+      padding: spacing[3],
     },
     updateLabel: {
-      writingDirection,
-      fontFamily: isRTL
-        ? typography.families.hebrewUI
-        : typography.families.latinUISemiBold,
-      fontSize: typography.sizes.body,
+      ...text,
+      flexShrink: 1,
+      fontFamily: emphasis,
       color: colors.background,
     },
     skip: {
-      flexShrink: 1,
-      paddingHorizontal: spacing[4],
-      minHeight: 44,
-      alignItems: "center",
+      marginTop: spacing[2],
+      paddingHorizontal: spacing[6],
+      minHeight: 48,
       justifyContent: "center",
     },
     skipLabel: {
-      writingDirection,
-      fontFamily,
-      fontSize: typography.sizes.body,
-      color: colors.textSecondary,
+      ...text,
+      color: colors.primaryDeep,
     },
     pressed: { opacity: 0.6 },
   });

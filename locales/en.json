@@ -348,7 +348,9 @@
       "dismiss": "Dismiss update banner",
       "prompt": {
         "logo": "Davar logo",
-        "message": "A new update is ready. It only takes a few seconds.",
+        "title": "Update Davar",
+        "message": "Davar will restart after the update. This usually takes a few seconds.",
+        "restart": "Restart Davar",
         "update": "Update",
         "skip": "Skip",
         "updating": "Updating…"

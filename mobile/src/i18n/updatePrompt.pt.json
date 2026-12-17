@@ -1,0 +1,9 @@
+{
+  "logo": "Logotipo do Davar",
+  "title": "Atualizar o Davar",
+  "message": "O Davar será reiniciado após a atualização. Isso costuma levar alguns segundos.",
+  "restart": "Reiniciar o Davar",
+  "update": "Atualizar",
+  "skip": "Pular",
+  "updating": "Atualizando…"
+}

@@ -20,6 +20,7 @@ export type AppState = {
   hebrewFontScale: number;
   setHebrewFontScale: (scale: number) => void;
   language: AppLanguage;
+  usesDeviceLanguage: boolean;
   setLanguage: (language: AppLanguage) => void;
   besorahTextVersion: BesorahTextVersion;
   setBesorahTextVersion: (version: BesorahTextVersion) => void;
@@ -74,7 +75,8 @@ export const useAppStore = create<AppState>((set) => ({
   hebrewFontScale: 1,
   setHebrewFontScale: (scale) => set({ hebrewFontScale: scale }),
   language: getDefaultLanguage(),
-  setLanguage: (language) => set({ language }),
+  usesDeviceLanguage: true,
+  setLanguage: (language) => set({ language, usesDeviceLanguage: false }),
   besorahTextVersion: "delitzsch",
   setBesorahTextVersion: (besorahTextVersion) => set({ besorahTextVersion }),
   besorahLanguage: "hebrew",

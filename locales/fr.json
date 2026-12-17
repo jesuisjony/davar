@@ -348,7 +348,9 @@
       "dismiss": "Masquer la bannière de mise à jour",
       "prompt": {
         "logo": "Logo Davar",
-        "message": "Une mise à jour est prête. Elle ne prendra que quelques secondes.",
+        "title": "Mettre à jour Davar",
+        "message": "Davar redémarrera après la mise à jour. Cela prend généralement quelques secondes.",
+        "restart": "Redémarrer Davar",
         "update": "Mettre à jour",
         "skip": "Passer",
         "updating": "Mise à jour…"
