@@ -137,6 +137,9 @@ test("French location panels use the available height without a source banner", 
 			if (!trigger) throw new Error(`Missing ${kind} trigger`);
 			fireEvent.click(trigger);
 			const panel = container.querySelector(`#${id}`);
+			expect(panel?.parentElement).toBe(
+				container.querySelector(".app-navigation"),
+			);
 			expect(panel?.classList.contains("scripture-picker")).toBe(true);
 			expect(panel?.className).not.toMatch(/aspect-square|max-h-/);
 			expect(panel?.textContent).not.toContain("ANJC Production");
