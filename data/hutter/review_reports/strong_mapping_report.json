@@ -132,10 +132,10 @@
         "aligned_spelling_variant": 28,
         "attested_pointed_surface": 1288,
         "attested_prefixed_form": 175,
-        "attested_surface": 138,
+        "attested_surface": 137,
         "exact_custom_lemma": 34,
         "lexicon_lemma": 21,
-        "manual_override": 58,
+        "manual_override": 59,
         "morphology_api_override": 51,
         "ocr_crosscheck": 10,
         "same_verse_spelling": 2,
@@ -147,13 +147,13 @@
       "book": "galatians",
       "verse_count": 149,
       "word_count": 1871,
-      "mapped_count": 1839,
-      "unresolved_count": 32,
-      "coverage": 0.982896846606093,
+      "mapped_count": 1840,
+      "unresolved_count": 31,
+      "coverage": 0.9834313201496526,
       "confidence_counts": {
-        "high": 1702,
+        "high": 1703,
         "medium": 137,
-        "unresolved": 32
+        "unresolved": 31
       },
       "mapping_method_counts": {
         "aligned_spelling_variant": 37,
@@ -163,11 +163,11 @@
         "contextual_custom_variant": 2,
         "exact_custom_lemma": 20,
         "lexicon_lemma": 34,
-        "manual_override": 51,
+        "manual_override": 52,
         "morphology_api_override": 68,
         "ocr_crosscheck": 11,
         "same_verse_spelling": 1,
-        "unresolved": 32,
+        "unresolved": 31,
         "verse_context_custom": 4
       }
     },
@@ -755,23 +755,23 @@
   "totals": {
     "book_count": 27,
     "word_count": 107779,
-    "mapped_count": 106330,
-    "unresolved_count": 1449,
-    "coverage": 0.9865558225628369,
+    "mapped_count": 106331,
+    "unresolved_count": 1448,
+    "coverage": 0.9865651008081352,
     "mapping_method_counts": {
       "aligned_custom_name": 2,
       "aligned_spelling_variant": 3157,
       "attested_pointed_surface": 74478,
       "attested_prefixed_form": 9211,
-      "attested_surface": 8708,
+      "attested_surface": 8707,
       "contextual_custom_variant": 31,
       "exact_custom_lemma": 2161,
       "lexicon_lemma": 2126,
-      "manual_override": 2957,
+      "manual_override": 2959,
       "morphology_api_override": 2560,
       "ocr_crosscheck": 578,
       "same_verse_spelling": 167,
-      "unresolved": 1449,
+      "unresolved": 1448,
       "verse_context_custom": 194
     }
   },
@@ -5527,16 +5527,6 @@
       "position": 11,
       "text": "וּלְרַהֵב",
       "normalized": "ולרהב",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "galatians",
-      "chapter": 4,
-      "verse": 19,
-      "position": 4,
-      "text": "לְחוֹלֵל",
-      "normalized": "לחולל",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -29861,20 +29851,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "revelation 10:8#17"
-    },
-    {
-      "normalized": "לחולל",
-      "forms": [
-        "לְחוֹלֵל"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "galatians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "galatians 4:19#4"
     },
     {
       "normalized": "לחזרנ",

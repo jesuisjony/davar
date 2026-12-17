@@ -36,6 +36,18 @@ for f in (ROOT/'data/hutter/strong_mappings').glob('*.json'):
  for ca,cb in zip(a['chapters'],b['chapters'],strict=True):
   for va,vb in zip(ca['verses'],cb['verses'],strict=True):
    if va!=vb:assert (f.stem,ca['number'],va['number']) in allowed
+lexical_reviews = json.load(open('data/hutter/page_lexical_reviews.json'))
+dictionary = json.load(open('web/public/data/bundles/dictionary.json'))
+for review in lexical_reviews:
+ b,c,v=review['book'],review['chapter'],review['verse']
+ bv=next(vv for vv in bundle['books'][b]['chapters'][str(c)] if vv['verse']==v)
+ word,=(w for w in bv['words'] if w['text']==review['form'])
+ assert word['strong']==review['strong'],(b,c,v,'identity')
+ category=review['definition'].split('/')[0]
+ identity=review['strong'].split('/')[-1]
+ static=json.load(open(f'web/public/data/dict/{category}.json'))[identity]
+ offline=dictionary[category][identity]
+ assert static['definitions'] and static['definitions']==offline['definitions'],(identity,'definition')
 summary={'baseline_ref':base,'books_image_reviewed':len(ledger['representative_reviews']),'corrected_verses_by_review_status':dict(sorted(Counter(r['review_status'] for r in governing.values()).items())),'crop_pages_corrected':sum('review_note' in page for pages in json.load(open('data/hutter/crop_overrides.json')).values() for page in pages.values()),'before':{k:before[k] for k in ['totals','finding_counts']},'after':{k:after[k] for k in ['totals','finding_counts']},'mapping_before':old['totals'],'mapping_after':new['totals'],'static_and_offline_verified_verses':len(governing),'transcription_accuracy':'Not measured: samples are selected for review and are not a representative gold corpus.'}
 write(Path('data/hutter/review_reports/transcription_summary.json'),summary)
 print(json.dumps(summary,ensure_ascii=False,indent=2))
