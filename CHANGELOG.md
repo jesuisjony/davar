@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.80.4](https://github.com/jesuisjony/davar/compare/v1.80.3...v1.80.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **hutter:** require exact source evidence when reusing reviewed corrections ([#632](https://github.com/jesuisjony/davar/issues/632)) ([813ce92](https://github.com/jesuisjony/davar/commit/813ce923a9aeb9f6c8b30fd56aecde9a6de66c42))
+
 ## [1.80.3](https://github.com/jesuisjony/davar/compare/v1.80.2...v1.80.3) (2026-12-17)
 
 
