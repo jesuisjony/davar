@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.80.6](https://github.com/jesuisjony/davar/compare/v1.80.5...v1.80.6) (2026-12-17)
+
+
+### Bug Fixes
+
+* **mobile:** show a freestanding Davar mark and clear update actions ([#642](https://github.com/jesuisjony/davar/issues/642)) ([5448322](https://github.com/jesuisjony/davar/commit/54483220f71a276870589de2adb4550ddadcd84a))
+* **reader:** move BYM credit to Text Sources and fill available picker height ([#641](https://github.com/jesuisjony/davar/issues/641)) ([d341edc](https://github.com/jesuisjony/davar/commit/d341edca08f4d273731d4aaf952f81dff593fbf2))
+
 ## [1.80.5](https://github.com/jesuisjony/davar/compare/v1.80.4...v1.80.5) (2026-12-17)
 
 
