@@ -30,13 +30,15 @@ The Python interface accepts generation and selection providers independently. T
 
 ## Synthetic gateway check
 
-Bind the Codex Vault secret to `OPENROUTER_API_KEY` at runtime. Keep it out of shell history, files, CI and logs. Use a private, trusted directory outside the checkout for each experiment. Running the following command can incur charges.
+The [Dec 17 provider decision](https://github.com/jesuisjony/binah/blob/main/fleet/DECISIONS.md#provider17) clears OpenRouter for this synthetic task only. Set `DAVAR_REVIEW_PROVIDER` to `openrouter-synthetic` and bind the Codex Vault secret to `OPENROUTER_API_KEY` at runtime. No other provider mode can open the network. A missing or invalid binding disables remote calls. Remove the opt-in to stop new requests. Keep it out of shell history, files, CI and logs. Use a private, trusted directory outside the checkout for each experiment. Running the following command can incur charges.
 
 ```sh
 python3 -m scripts.translation_smoke /path/to/private/run --live-synthetic
 ```
 
-Only the fixed notebook sentence is in scope. The script requests Claude Haiku 4.5 (20251001) and independently asks GPT-4.1 mini (2025-04-14) to select, reject or defer. It checks the dated slugs against the OpenRouter catalog, including the mapping when the response uses a shorter ID. It denies provider data collection, disables redirects and limits each completion to 256 tokens. These controls do not grant evidence rights.
+Only the fixed notebook sentence is in scope. The script requests Claude Haiku 4.5 (20251001) and independently asks GPT-4.1 mini (2025-04-14) to select, reject or defer. It checks the dated slugs against the OpenRouter catalog, including the mapping when the response uses a shorter ID. The route requests zero data retention, denies data collection and fallback, disables redirects and limits each completion to 256 tokens. Do not relax these constraints when no compatible endpoint is available. Confirm the account terms and pinned model access before an authorized paid trial. A routing request alone cannot attest to operator retention practices.
+
+The generator receives the fixed sentence, instructions and synthetic output identifiers. The assessor receives the fixed sentence, instructions, generated candidate text and a single local alias. The workflow restores the selected candidate digest locally only after validating that alias. The provider never needs local provenance hashes, evidence packets, source editions, commentary, translations, lexical records, reviewer identities, decisions or publication records. Use only a private directory under your control, never imported cache files. The usage digest identifies the local adapter request before minimization. Changes to the reviewed fixture, model snapshots, allowed fields or retention terms invalidate clearance. Corpus transfer and publication remain disabled.
 
 Inspect `runs/` for validated requests and responses and `synthetic/` for the unpublished outcome. Compare candidate and decision digests on replay. Cached stages require no key. Simulated tests use a separate directory. Changing the workflow, code, prompt, model or source invalidates reuse. A new directory creates a fresh, potentially different sample. Use one writer per directory. Interrupted calls without a persisted response may be billed again. Inspect usage before retrying an ambiguous failure.
 
