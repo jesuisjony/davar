@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.80.5](https://github.com/jesuisjony/davar/compare/v1.80.4...v1.80.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* **ci:** keep main runs independent across consecutive merges ([#635](https://github.com/jesuisjony/davar/issues/635)) ([4cc3dce](https://github.com/jesuisjony/davar/commit/4cc3dcebcd4429a0f1f6ef943aa751530364ed33))
+* **hutter:** match six printed readings and resolve two verbs ([#637](https://github.com/jesuisjony/davar/issues/637)) ([053c46a](https://github.com/jesuisjony/davar/commit/053c46a3ccbc7f3213dfd4c79d4c9462b97f0e2d))
+
 ## [1.80.4](https://github.com/jesuisjony/davar/compare/v1.80.3...v1.80.4) (2026-12-17)
 
 
