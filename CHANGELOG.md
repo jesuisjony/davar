@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.80.3](https://github.com/jesuisjony/davar/compare/v1.80.2...v1.80.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **hutter:** bind lexical decisions to confirmed page evidence ([#629](https://github.com/jesuisjony/davar/issues/629)) ([851a12b](https://github.com/jesuisjony/davar/commit/851a12bcddcba39b920911564d18b5515ebfd8ec))
+* **hutter:** reconcile the remaining Galatians page readings ([#630](https://github.com/jesuisjony/davar/issues/630)) ([c35f4a0](https://github.com/jesuisjony/davar/commit/c35f4a049a08593571e2d389fe30bf2b4dddc907))
+
 ## [1.80.2](https://github.com/jesuisjony/davar/compare/v1.80.1...v1.80.2) (2026-12-17)
 
 
