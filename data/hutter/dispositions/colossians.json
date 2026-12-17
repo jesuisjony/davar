@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "colossians",
+  "dispositions": [
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:d6b55895a487f16b",
+      "text_sha256": "b5c24ff4a7b88c92adcc33f956c2218b8f06899af1b1a1af4c752a6450448f2b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The printed et–wives join and final repeated resh agree.",
+      "disposition": "corrected",
+      "correction": 0
+    }
+  ]
+}

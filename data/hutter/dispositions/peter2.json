@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "peter2",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:118902b560072302",
+      "text_sha256": "1aa2b66aab5a42953eb98b4ac62c87a333cb2bf9c444715bb903c2b68c93c966",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/peter2/000004.png",
+        "sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd"
+      },
+      "rationale": "Check the join after ki before kakhah.",
+      "disposition": "blocked"
+    }
+  ]
+}

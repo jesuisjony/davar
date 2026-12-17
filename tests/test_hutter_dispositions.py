@@ -202,3 +202,21 @@ def test_a_letters_only_correction_cannot_close_a_finding_as_corrected(tmp_path)
     write_dispositions(tmp_path, [row_for(finding, "corrected", correction=0)])
     with pytest.raises(ValueError, match="not an image-confirmed correction"):
         audit(tmp_path)
+
+
+@pytest.mark.parametrize("field", ["source_image_sha256", "crop_box", "output_image"])
+def test_corrected_finding_requires_the_reviewed_page_and_crop(tmp_path, field):
+    fixture(tmp_path)
+    apply_ledger(tmp_path)
+    finding = ocr_finding(audit(tmp_path))
+    ledger = read(tmp_path / LEDGER)
+    fix = ledger["corrections"][0]
+    fix.update(crop_box={}, output_image=disp.local_path(CROP))
+    row = row_for(finding, "corrected", correction=0)
+    texts = {("john", 1, 1): fix["after"]}
+    index = read(tmp_path / disp.IMAGE_INDEX)["files"]
+    args = ([dict(row, book="john")], [finding], texts, [fix], index)
+    assert not disp.validate(*args)
+    fix[field] = {"source_image_sha256": sha(b"other"), "crop_box": {"left": 1},
+                  "output_image": disp.local_path(OTHER_CROP)}[field]
+    assert any("correction evidence" in error for error in disp.validate(*args))

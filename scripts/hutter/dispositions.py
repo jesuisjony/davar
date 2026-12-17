@@ -149,6 +149,13 @@ def validate(rows, findings, texts, corrections, index):
             review = LEDGER_REVIEWS.get(fix.get("review_status"))
             if not (review and review.pointing_verified) or (fix["book"], fix["chapter"], fix["verse"]) != verse:
                 errors.append(f"{where}: correction {reference!r} is not an image-confirmed correction of this verse")
+            elif index.get(image_key(fix["source_image"]), {}).get("sha256") != fix["source_image_sha256"]:
+                errors.append(f"{where}: correction evidence page digest changed")
+            elif finding and fix.get("output_image") and not any(
+                all(crop.get(key) == fix.get(key) for key in ("source_image", "output_image", "crop_box"))
+                for crop in finding["crops"]
+            ):
+                errors.append(f"{where}: correction evidence no longer matches the audited crop")
             elif fix["after"] != text:
                 errors.append(f"{where}: verse text is not the correction's after text")
     return errors

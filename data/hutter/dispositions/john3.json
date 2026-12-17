@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "john3",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:8bb43721ea5bee6f",
+      "text_sha256": "f69053ed24b53a9b8cd9bba4b8828efa29c7a3d66b1f0099c8e5104914b6f464",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/john3/000006.png",
+        "sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103"
+      },
+      "rationale": "Lower edge does not establish all points in the final phrase.",
+      "disposition": "blocked"
+    }
+  ]
+}

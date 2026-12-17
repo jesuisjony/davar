@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "james",
+  "dispositions": [
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:c2724c9b85b48a34",
+      "text_sha256": "5e778cc512e2b30fadd7ae932f279888fca9df911942a29e7fa88fa7618e82a8",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/james/000012.png",
+        "sha256": "1f58c0638fd81e96f52aadf53a6b544cf685d0e2f9b54adbf886cbf25b4a21d8"
+      },
+      "rationale": "The vowel under het remains unclear.",
+      "disposition": "blocked"
+    }
+  ]
+}

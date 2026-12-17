@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "corinthians2",
+  "dispositions": [
+    {
+      "chapter": 11,
+      "verse": 11,
+      "finding_id": "hutter:848383b5a5b50891",
+      "text_sha256": "612668e71cecb901d71bb04ae186ee499369f4560c8624877e67321c5471b489",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/corinthians2/000068.png",
+        "sha256": "1a988a1b757415af2ee0d5521e216e6ba91691d41588b9486e2f432144b49ea7"
+      },
+      "rationale": "Inspect the join after ki and possible extra waw in the love verb.",
+      "disposition": "blocked"
+    }
+  ]
+}

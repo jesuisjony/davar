@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "john1",
+  "dispositions": [
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:1e329c33ad41bc5c",
+      "text_sha256": "f7efb053cf4e20a10b139a8e7bb2da8322996673e97634cfb5b6985941953d94",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "Check both joins following ki.",
+      "disposition": "blocked"
+    }
+  ]
+}
