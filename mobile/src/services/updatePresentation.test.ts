@@ -59,9 +59,17 @@ describe("update actions", () => {
     ).toBe(false);
   });
 
-  test("the prompt copy exists in English, Spanish and Hebrew", () => {
-    for (const language of ["en", "es", "he"] as const) {
-      for (const key of ["message", "update", "skip", "updating", "logo"]) {
+  test("the prompt copy exists in English, Spanish, French and Hebrew", () => {
+    for (const language of ["en", "es", "fr", "he"] as const) {
+      for (const key of [
+        "title",
+        "message",
+        "update",
+        "skip",
+        "updating",
+        "restart",
+        "logo",
+      ]) {
         const value = translate(language, `settings.updates.prompt.${key}`);
         expect(value).not.toBe(`settings.updates.prompt.${key}`);
         expect(value.length).toBeGreaterThan(0);

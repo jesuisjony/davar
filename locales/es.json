@@ -348,7 +348,9 @@
       "dismiss": "Cerrar aviso de actualización",
       "prompt": {
         "logo": "Logotipo de Davar",
-        "message": "Hay una actualización nueva. Solo tarda unos segundos.",
+        "title": "Actualizar Davar",
+        "message": "Davar se reiniciará tras la actualización. Suele tardar unos segundos.",
+        "restart": "Reiniciar Davar",
         "update": "Actualizar",
         "skip": "Omitir",
         "updating": "Actualizando…"

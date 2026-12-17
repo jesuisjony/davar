@@ -4,14 +4,13 @@ import React, { createContext, useEffect, useMemo, useRef } from "react";
 import { getColors } from "@/src/theme";
 import { useAppStore, type AppState } from "@/src/store/useAppStore";
 import {
-  type AppLanguage,
   loadBesorahLanguage,
   loadBesorahTextVersion,
   loadBookmarks,
   loadCurrentVerseId,
   loadHebrewFontScale,
   loadHebrewOnly,
-  loadLanguage,
+  loadStoredLanguage,
   loadSeferMode,
   loadShowCalendarDayPill,
   loadShowFullChapter,
@@ -151,7 +150,7 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
           loadThemeMode(),
           loadHebrewFontScale(),
           loadBookmarks(),
-          loadLanguage(),
+          loadStoredLanguage(),
           loadBesorahTextVersion(),
           loadBesorahLanguage(),
           loadShowQumran(),
@@ -168,7 +167,7 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
         }
         setHebrewFontScale(savedScale);
         setBookmarks(savedBookmarks);
-        setLanguage(savedLanguage as AppLanguage);
+        if (savedLanguage) setLanguage(savedLanguage);
         setBesorahTextVersion(savedBesorahTextVersion);
         setBesorahLanguage(savedBesorahLanguage);
         // Translation-only has cascading defaults. Restore it before the

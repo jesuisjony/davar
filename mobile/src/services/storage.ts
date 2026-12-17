@@ -90,16 +90,8 @@ export const getDefaultLanguage = (): AppLanguage => {
   return normalizeLanguage(locale) ?? "en";
 };
 
-export const loadLanguage = async (): Promise<AppLanguage> => {
-  const storedLanguage = normalizeLanguage(
-    await AsyncStorage.getItem(STORAGE_KEYS.language),
-  );
-  if (storedLanguage) {
-    return storedLanguage;
-  }
-
-  return getDefaultLanguage();
-};
+export const loadStoredLanguage = async () =>
+  normalizeLanguage(await AsyncStorage.getItem(STORAGE_KEYS.language));
 
 export const saveLanguage = async (language: AppLanguage) => {
   await AsyncStorage.setItem(STORAGE_KEYS.language, language);
