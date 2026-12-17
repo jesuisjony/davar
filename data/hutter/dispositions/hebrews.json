@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "hebrews",
+  "dispositions": [
+    {
+      "chapter": 6,
+      "verse": 14,
+      "finding_id": "hutter:245df7e983c1e4fc",
+      "text_sha256": "2bfde3281f2647bc1e3f0b2d58efadecbf4bb7b22e0d8c478bf7a5c2445fc4c3",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/hebrews/000032.png",
+        "sha256": "469ecad2bcc6c71aee6e6433d929647ee0a19c0667dd700dde98e1974835b233"
+      },
+      "rationale": "Check the visible join after ki before blessing.",
+      "disposition": "blocked"
+    }
+  ]
+}

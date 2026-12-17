@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "timothy2",
+  "dispositions": [
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:f98db8c4ffbadfd6",
+      "text_sha256": "ff6d7f2e621e3fda49100f9b11983225fc9fae048c395ed6e2977971a46bbc68",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/timothy2/000022.png",
+        "sha256": "bee96346bbda8b0c8385fc14ce73e9130bade0a7869f632dd6209691eb1d22fd"
+      },
+      "rationale": "Recheck waw in the love verb and spacing before world.",
+      "disposition": "blocked"
+    }
+  ]
+}

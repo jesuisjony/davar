@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "peter1",
+  "dispositions": [
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:ecc3f7844d7b617e",
+      "text_sha256": "8b0a1fdcde56b0766a1664d2cf95fb23a8f39e0c91449e83ef181f4575be2056",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "Opening vav and the glory and power sequence agree.",
+      "disposition": "corrected",
+      "correction": 8
+    }
+  ]
+}

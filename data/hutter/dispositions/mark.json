@@ -30,6 +30,20 @@
         "sha256": "1c773a094def89b3aa996b1a4e6342e6f2c9dc1b6d3bdb42449fd9010368b6a7"
       },
       "rationale": "Separate printed verse numbers 44, 46 and 48 each introduce the repeated Hebrew refrain, separated by verses 45 and 47. Retain all three occurrences. This resolves duplication only, without certifying pointing or punctuation."
+    },
+    {
+      "chapter": 13,
+      "verse": 26,
+      "finding_id": "hutter:04ab6e56ccc5ed52",
+      "text_sha256": "370432ba0e1324671622e7dfa02b84e1525868c3dcad040af988c8523eb21644",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/mark/000154.png",
+        "sha256": "f5331563cf818bfcdd5926ff13ffbb108a4b515f4e07268ae2da19a2352ae53c"
+      },
+      "rationale": "Recheck the join after son and spelling of strength.",
+      "disposition": "blocked"
     }
   ]
 }

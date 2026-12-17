@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "romans",
+  "dispositions": [
+    {
+      "chapter": 9,
+      "verse": 13,
+      "finding_id": "hutter:09b8dbced734dec1",
+      "text_sha256": "8dfcd4e8ea2deedab42288914865784e07838fbafda6e3bc0d91365e31b91261",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/romans/000074.png",
+        "sha256": "96f353ce2acdbb54db63e2632a72cd54a92ea971d404e1e2c28a5550ce802b1f"
+      },
+      "rationale": "The two object joins and Jacob and Esau sequence agree.",
+      "disposition": "corrected",
+      "correction": 10
+    }
+  ]
+}

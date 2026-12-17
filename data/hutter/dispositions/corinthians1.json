@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "corinthians1",
+  "dispositions": [
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:fe211c031911b9b7",
+      "text_sha256": "9d8419ca36ad6460b9479b632badeca60b2ff4a6a53e531656058dfabff23923",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/corinthians1/000034.png",
+        "sha256": "a6fe917cff77bee2024d4243b96b34a309a7849892cfd69d2635aecba851e756"
+      },
+      "rationale": "The page prints ish twice at the start.",
+      "disposition": "verified_current"
+    },
+    {
+      "chapter": 6,
+      "verse": 2,
+      "finding_id": "hutter:2f89cb37e36ea234",
+      "text_sha256": "6a170a5ef3f4df5253613eb1b4df8aebf95aee406cdde7b49f8dd6f4c83394ad",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/corinthians1/000034.png",
+        "sha256": "a6fe917cff77bee2024d4243b96b34a309a7849892cfd69d2635aecba851e756"
+      },
+      "rationale": "The positions of dots in the judging and small forms remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 4,
+      "finding_id": "hutter:790a373f4c47186b",
+      "text_sha256": "da17b84672e26d66c7ad1cc6ae7eab92f51af344bdd008fdd2b3a3fd9350dab4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/corinthians1/000034.png",
+        "sha256": "a6fe917cff77bee2024d4243b96b34a309a7849892cfd69d2635aecba851e756"
+      },
+      "rationale": "The printed judging and seating verbs agree.",
+      "disposition": "corrected",
+      "correction": 16
+    },
+    {
+      "chapter": 10,
+      "verse": 17,
+      "finding_id": "hutter:2103d90f91dda804",
+      "text_sha256": "5b7861a78d5ca89cd36c0a72f707e43bda409417d38f5452f7492229098f54fe",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/corinthians1/000070.png",
+        "sha256": "d6898a32d543c4b5673a4822313ba205aaa08614f8e8c469c625363ac0705ed0"
+      },
+      "rationale": "The parenthetical cup phrase belongs to this verse.",
+      "disposition": "corrected",
+      "correction": 17
+    }
+  ]
+}
