@@ -1,0 +1,42 @@
+[
+  {
+    "book": "ephesians",
+    "chapter": 5,
+    "verse": 6,
+    "form": "הַמַּרְדוּת׃",
+    "strong": "Hd/H4780",
+    "prefixes": [
+      "Hd"
+    ],
+    "morphology": {
+      "lemma": "מַרְדּוּת",
+      "parse": "Definite article plus feminine singular abstract noun"
+    },
+    "definition": "words/H4780.json",
+    "reviewer": "Codex",
+    "confidence": "high",
+    "reason": "The noun completes the sons-of construct chain. The printed dalet-waw-taw ending supports rebellion, distinct from the earlier staged spelling.",
+    "source_image_sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d",
+    "text_sha256": "38899c29b166755b9d8890f0c58289c6ec41d372cbfd0062f3b752f9b10cddde"
+  },
+  {
+    "book": "galatians",
+    "chapter": 4,
+    "verse": 19,
+    "form": "לְחוֹלֵל",
+    "strong": "Hl/H2342",
+    "prefixes": [
+      "Hl"
+    ],
+    "morphology": {
+      "lemma": "חוּל",
+      "parse": "Polel infinitive construct following prefixed lamed"
+    },
+    "definition": "roots/H2342.json",
+    "reviewer": "Codex",
+    "confidence": "high",
+    "reason": "The renewed action takes the children as its direct object and continues until formation. This supports the bring-forth sense, not dancing or profaning.",
+    "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+    "text_sha256": "2e5a86a6ce44a9d0b74e02208879d3a2706c4193b0f606f5d240ff426a4601f6"
+  }
+]

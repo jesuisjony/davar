@@ -16,7 +16,7 @@ T = TypeVar("T")
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REVIEWED_ISSUES = frozenset({127, 411, 622})
 
-from scripts.hutter.dispositions import LEDGER_REVIEWS, load_index, require_indexed
+from scripts.hutter.dispositions import LEDGER_REVIEWS, load_index, require_indexed, sha256_text
 from scripts.translit.local_translit import LocalTransliterator
 
 
@@ -272,6 +272,39 @@ def load_exact_custom_lemmas() -> dict[str, Counter[str]]:
             if pointed:
                 index[pointed][str(strong)] += 1
     return index
+
+
+def apply_page_reviews(contextual, rows, corrections, image_index):
+    governing = {(r["book"], r["chapter"], r["verse"]): r for r in corrections}
+    seen = set()
+    for row in rows:
+        ref = row["book"], row["chapter"], row["verse"]
+        review = governing.get(ref)
+        if (not review or review.get("issue") not in REVIEWED_ISSUES
+                or review["review_status"] != "image_confirmed"
+                or review["source_image_sha256"] != row["source_image_sha256"]
+                or sha256_text(review["after"]) != row["text_sha256"]):
+            raise ValueError(f"Stale or unconfirmed lexical evidence at {ref}")
+        require_indexed(image_index, review["source_image"], row["source_image_sha256"])
+        normalized = normalize_hebrew(row["form"])
+        matches = [w for w in split_hutter_words(review["after"]) if normalize_hebrew(w) == normalized]
+        key = (*ref, normalized)
+        if matches != [row["form"]] or key in seen:
+            raise ValueError(f"Ambiguous or stale lexical form at {ref}")
+        seen.add(key)
+        identity = base_strong(row["strong"])
+        if (row["definition"] not in {f"words/{identity}.json", f"roots/{identity}.json"}
+                or row["prefixes"] != row["strong"].split("/")[:-1]):
+            raise ValueError(f"Invalid definition or prefix at {ref}")
+        definition = load_json(LEXICON_WORDS_ROOT.parent / row["definition"])
+        if (definition["strong_number"] != identity
+                or definition["lemma"] != row["morphology"]["lemma"]
+                or not definition["definitions"]):
+            raise ValueError(f"Missing or mismatched lexical definition at {ref}")
+        contextual[key] = {
+            **row,
+            "reason": f'{row["reviewer"]} (page_lexical_reviews.json). {row["reason"]} BDB via {row["definition"]}',
+        }
 
 
 def load_manual_overrides() -> tuple[
@@ -1354,6 +1387,12 @@ def main() -> int:
     for review in corrections:
         if review.get("issue") in REVIEWED_ISSUES:
             require_indexed(image_index, review["source_image"], review["source_image_sha256"])
+    apply_page_reviews(
+        contextual_manual_overrides,
+        load_json(REPO_ROOT / "data/hutter/page_lexical_reviews.json"),
+        corrections,
+        image_index,
+    )
     prior_report = load_json(report_path) if args.reviewed_transcriptions_only else None
 
     for book in books:

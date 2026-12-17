@@ -29,3 +29,13 @@ Codex inspected the numbered Hebrew text on each of the six full source pages li
 | Galatians 4:19 | Restore the opening vowels and full spelling of the third word | High for text and marks. The fourth word retains its prefixed lamed. |
 
 The [finding dispositions](../data/hutter/dispositions/) distinguish image-confirmed corrections from the four Acts readings that remain blocked for pointing. Automatic remapping after resegmentation does not establish reviewed lexical identity. This sample cannot establish accuracy elsewhere.
+
+## Lexical decisions (#623)
+
+The [occurrence records](../data/hutter/page_lexical_reviews.json) carry the full page and verse hashes. The mapper requires a confirmed correction, a unique exact form in that verse and a matching lexicon entry. A changed reading requires renewed adjudication.
+
+- Ephesians 5:6. The article and abstract noun complete the construct chain. Retain the [H4780 rebellion sense](../data/dict/lexicon/words/H4780.json) as a reviewed decision.
+- Galatians 4:19. The prefixed Polel infinitive governs the children and describes labor until formation. Use [H2342, BDB “bring forth”](../data/dict/lexicon/roots/H2342.json). The final preposition with suffix in this verse remains unresolved in the mapping report.
+- Acts. The four page readings still lack confirmed pointing. Old positions were invalidated by retokenization. No inferred identity in these passages counts as reviewed.
+
+Run the reviewed-only regeneration and static generation described in the [pipeline notes](../scripts/hutter/README.md), then run `python -m scripts.hutter.verify_transcription` to compare exact word identities and dictionary definitions between the generated site and offline bundles.
