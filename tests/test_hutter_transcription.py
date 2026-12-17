@@ -156,7 +156,7 @@ def test_page_queue_mapping_tracks_reviewed_text_and_pointing_status():
 
 
 def test_page_lexical_reviews_require_confirmed_unique_readings():
-    from scripts.hutter.map_strongs import apply_page_reviews
+    from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
     rows = read(ROOT / "data/hutter/page_lexical_reviews.json")
     corrections = read(ROOT / LEDGER)["corrections"]
@@ -165,6 +165,8 @@ def test_page_lexical_reviews_require_confirmed_unique_readings():
     apply_page_reviews(decisions, rows, corrections, index)
     assert decisions["ephesians", 5, 6, "המרדות"]["strong"] == "Hd/H4780"
     assert decisions["galatians", 4, 19, "לחולל"]["strong"] == "Hl/H2342"
+    assert decisions["acts", 13, 13, "נפרד"]["strong"] == "H6504"
+    assert decisions["corinthians1", 10, 17, normalize_hebrew("מתחברים")]["strong"] == "H2266"
     for row in rows:
         mapping = read(ROOT / f"data/hutter/strong_mappings/{row['book']}.json")
         verse = next(v for c in mapping["chapters"] if c["chapter"] == row["chapter"]
@@ -175,7 +177,7 @@ def test_page_lexical_reviews_require_confirmed_unique_readings():
         assert word["mapping_parse"] == row["morphology"]
         assert row["definition"] in word["mapping_evidence"]
         for changed in (dict(text_sha256="0" * 64), dict(source_image_sha256="0" * 64),
-                        dict(form="א"), dict(strong="H1"), dict(prefixes=[])):
+                        dict(form="א"), dict(strong="H1"), dict(prefixes=[] if row["prefixes"] else ["Hb"])):
             with pytest.raises(ValueError):
                 apply_page_reviews({}, [{**row, **changed}], corrections, index)
         with pytest.raises(ValueError, match="Ambiguous"):

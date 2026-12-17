@@ -14,7 +14,7 @@ from typing import Any, Iterable, TypeVar
 T = TypeVar("T")
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-REVIEWED_ISSUES = frozenset({127, 411, 622, 626})
+REVIEWED_ISSUES = frozenset({127, 155, 411, 622, 626})
 
 from scripts.hutter.dispositions import LEDGER_REVIEWS, load_index, require_indexed, sha256_text
 from scripts.translit.local_translit import LocalTransliterator

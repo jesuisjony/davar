@@ -162,7 +162,7 @@ web chapter JSON and the mobile offline Hutter bundle. Generated bundles are
 not tracked; regenerate them before running the verifier.
 
 `map_strongs --write` regenerates every book and refuses a coverage drop. To
-replace only the reviewed verses of issues 127, 411, 622 and 626 and keep every other
+replace only verses explicitly tagged with issues 127, 155, 411, 622 and 626 and keep every other
 published mapping, run
 `.venv/bin/python -m scripts.hutter.map_strongs --reviewed-transcriptions-only --write`.
 

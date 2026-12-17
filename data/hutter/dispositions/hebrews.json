@@ -16,6 +16,21 @@
       },
       "rationale": "Check the visible join after ki before blessing.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 12,
+      "verse": 20,
+      "finding_id": "hutter:b8670431972a3f73",
+      "text_sha256": "7e507e040395f0ecc2d33d57a85caffcfafd78c06e596591ca0e87702415ef58",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (evidence review)",
+      "image": {
+        "path": "hebrew/hebrews/000088.png",
+        "sha256": "98945add5c16d3251bc3848052fe0a38a626a7858d2a8fd28012d49f2a957ddc"
+      },
+      "rationale": "The earlier inspection records a dagesh and maqaf separators. It does not decide whether the touching verb begins with taw or waw. Check that clause in the numbered block.",
+      "confidence": "insufficient",
+      "disposition": "blocked"
     }
   ]
 }

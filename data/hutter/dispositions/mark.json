@@ -44,6 +44,22 @@
       },
       "rationale": "Recheck the join after son and spelling of strength.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:b0698bf046f119c8",
+      "text_sha256": "53947e470701ec0dc2a0e69dfdd9245cd25690486062b3169b4101c9020c41a2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (prior printed review)",
+      "image": {
+        "path": "hebrew/mark/000024.png",
+        "sha256": "8334d32f5ed140367894cb3de629fd2045b4b1f822ef24324c989480a800d382"
+      },
+      "rationale": "The printed list joins Sidon without another preposition after Tyre and uses bet on the hearing clause.",
+      "confidence": "high",
+      "disposition": "corrected",
+      "correction": 22
     }
   ]
 }

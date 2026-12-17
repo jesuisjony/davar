@@ -38,6 +38,22 @@
         "hebrew/revelation/000152.png"
       ],
       "rationale": "The two indexed page files are byte-identical. The single Hebrew column shows verse 20 followed by verse 21 and the closing formula. Both verse blocks are complete on this page. Retain the current segmentation. This does not adjudicate wording or pointing."
+    },
+    {
+      "chapter": 17,
+      "verse": 3,
+      "finding_id": "hutter:4d5b99f877da7711",
+      "text_sha256": "1c8a8d7d8c4a52ce211223bae02d01fa67a6ad8f0df899c1ba76554e7048365c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (prior printed review)",
+      "image": {
+        "path": "hebrew/revelation/000104.png",
+        "sha256": "6ccc8994d9a36b10b0fd37fa58c271bf28a47b8b8ace98316aee439ad26a23b3"
+      },
+      "rationale": "The review places the seeing verb on line one and purple on line three. The alternate reading substitutes a different verb and color.",
+      "confidence": "high",
+      "disposition": "corrected",
+      "correction": 24
     }
   ]
 }

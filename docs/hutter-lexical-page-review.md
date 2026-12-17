@@ -47,3 +47,25 @@ Codex also read the other six numbered blocks on the same pinned page. Galatians
 The letters of 4:14, 15, 17 and 20 are clear enough to restore the text. The [dispositions](../data/hutter/dispositions/galatians.json) identify crowded or obscured marks that still need a clearer impression. The ledger records best readings of those marks with the status `letters_confirmed`.
 
 The mapper initially stopped because the count of mapped tokens fell by three. Comparing the old and new verses showed that the corrected readings leave seven unresolved words in these six verses, up from four. In particular, a false split in 4:14 had given the detached suffix an unrelated lexical assignment. The changed words in 4:15, 17 and 20 must also stand on their own evidence. After reviewing the six diffs, the first regeneration used the mapper’s explicit coverage-review option for those replacements. Subsequent runs use the usual reviewed-only command. No identity was copied to keep the count unchanged.
+
+## Reusing printed evidence for six OCR findings (#636)
+
+The [ledger](../data/hutter/transcription_corrections.json) records the original before and after text, numbered verse crop, page hash and inspection notes. This pass reused those high-confidence readings from [#156](https://github.com/jesuisjony/davar/pull/156) and [the later pair of repairs](https://github.com/jesuisjony/davar/commit/456e9e24a9437ee9cf8c84f2da02b98d83353b1c). It did not inspect new scans or change the Hebrew. The [dispositions](../data/hutter/dispositions/) refer to zero-based ledger entries 19 through 24. The current text, crop path, crop box and indexed page digest match each entry.
+
+| Verse | Page | Evidence that resolves the OCR disagreement |
+| --- | --- | --- |
+| Acts 13:13 | 000150 | The clause names the city and describes John separating from the group. |
+| John 8:28 | 000104 | The printed form הוה differs from the alternate הוא. |
+| John 10:31 | 000134 | A finite verb precedes the object marker and plural stones. |
+| Mark 3:8 | 000024 | The list joins Sidon to Tyre without repeating the preposition. |
+| 2 Corinthians 11:27 | 000072 | Both the second and third lines repeat the frequency phrase. |
+| Revelation 17:3 | 000104 | The third line gives the color as purple. |
+
+The earlier evidence for 1 Corinthians 6:1 and Hebrews 12:20 settles narrower questions. It does not resolve the conflicting verbs. Check the line after the opening repetition in 1 Corinthians and the touching clause in Hebrews before accepting either alternate reading.
+
+Two separate [lexical reviews](../data/hutter/page_lexical_reviews.json) use the existing confirmed text. Only the two corresponding ledger entries explicitly carry their original issue number, #155, for reviewed regeneration.
+
+- Acts 13:13. The singular subject John and the following separation phrase support the Niphal perfect of [H6504](../data/dict/lexicon/roots/H6504.json).
+- 1 Corinthians 10:17. The plural participle agrees with the pronoun following it. The shared loaf supports the reciprocal sense of [H2266](../data/dict/lexicon/roots/H2266.json). The [prior disposition](../data/hutter/dispositions/corinthians1.json) already covers this verse on page 000070.
+
+Regenerating Acts 13:13 also changed two automatic name matches. The departure clause starts from Paphos (Hm/D0334) and the named person who separates is John (D0708). Both match the [custom definitions](../data/dict/lexicon/custom_definitions.json). Their methods remain an attested pointed form and an aligned name, respectively. Neither contributes to the count of manually reviewed verbs.

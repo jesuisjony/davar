@@ -60,6 +60,21 @@
       "rationale": "The parenthetical cup phrase belongs to this verse.",
       "disposition": "corrected",
       "correction": 17
+    },
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:14d5d7f5dd93b9bb",
+      "text_sha256": "9d8419ca36ad6460b9479b632badeca60b2ff4a6a53e531656058dfabff23923",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (evidence review)",
+      "image": {
+        "path": "hebrew/corinthians1/000034.png",
+        "sha256": "a6fe917cff77bee2024d4243b96b34a309a7849892cfd69d2635aecba851e756"
+      },
+      "rationale": "The repeated opening is documented, but the earlier note does not settle the verb or the following pronoun. Inspect the printed sequence after the neighbor clause again.",
+      "confidence": "insufficient",
+      "disposition": "blocked"
     }
   ]
 }
