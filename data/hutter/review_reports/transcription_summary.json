@@ -2,8 +2,8 @@
   "baseline_ref": "2fdb23cad",
   "books_image_reviewed": 27,
   "corrected_verses_by_review_status": {
-    "image_confirmed": 26,
-    "letters_confirmed": 17
+    "image_confirmed": 28,
+    "letters_confirmed": 21
   },
   "crop_pages_corrected": 6,
   "before": {
@@ -26,16 +26,16 @@
   },
   "after": {
     "totals": {
-      "hebrew_letters": 418775,
-      "non_nfc_verses": 318,
+      "hebrew_letters": 418780,
+      "non_nfc_verses": 324,
       "tokens": 107779,
       "verses": 7943
     },
     "finding_counts": {
       "multi_page_extraction_review": 2,
-      "ocr_disagreement": 7479,
-      "pointing_punctuation_or_segmentation_disagreement": 419,
-      "pointing_unverified": 17,
+      "ocr_disagreement": 7477,
+      "pointing_punctuation_or_segmentation_disagreement": 421,
+      "pointing_unverified": 21,
       "possible_duplicated_verse": 2,
       "possible_duplicated_word": 181
     }
@@ -65,26 +65,26 @@
   "mapping_after": {
     "book_count": 27,
     "word_count": 107779,
-    "mapped_count": 106331,
-    "unresolved_count": 1448,
-    "coverage": 0.9865651008081352,
+    "mapped_count": 106328,
+    "unresolved_count": 1451,
+    "coverage": 0.9865372660722405,
     "mapping_method_counts": {
       "aligned_custom_name": 2,
-      "aligned_spelling_variant": 3157,
-      "attested_pointed_surface": 74478,
-      "attested_prefixed_form": 9211,
-      "attested_surface": 8707,
+      "aligned_spelling_variant": 3156,
+      "attested_pointed_surface": 74487,
+      "attested_prefixed_form": 9210,
+      "attested_surface": 8702,
       "contextual_custom_variant": 31,
       "exact_custom_lemma": 2161,
       "lexicon_lemma": 2126,
-      "manual_override": 2959,
-      "morphology_api_override": 2560,
+      "manual_override": 2958,
+      "morphology_api_override": 2556,
       "ocr_crosscheck": 578,
       "same_verse_spelling": 167,
-      "unresolved": 1448,
+      "unresolved": 1451,
       "verse_context_custom": 194
     }
   },
-  "static_and_offline_verified_verses": 43,
+  "static_and_offline_verified_verses": 49,
   "transcription_accuracy": "Not measured: samples are selected for review and are not a representative gold corpus."
 }

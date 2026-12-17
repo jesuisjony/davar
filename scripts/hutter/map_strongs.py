@@ -14,7 +14,7 @@ from typing import Any, Iterable, TypeVar
 T = TypeVar("T")
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-REVIEWED_ISSUES = frozenset({127, 411, 622})
+REVIEWED_ISSUES = frozenset({127, 411, 622, 626})
 
 from scripts.hutter.dispositions import LEDGER_REVIEWS, load_index, require_indexed, sha256_text
 from scripts.translit.local_translit import LocalTransliterator
@@ -98,7 +98,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--report", type=Path, default=DEFAULT_REPORT_PATH)
     parser.add_argument(
         "--reviewed-transcriptions-only", action="store_true",
-        help="Regenerate only image-reviewed verses of issues 127, 411 and 622; preserve other published mappings.",
+        help="Regenerate only image-reviewed verses of issues 127, 411, 622 and 626; preserve other published mappings.",
     )
     parser.add_argument(
         "--write",

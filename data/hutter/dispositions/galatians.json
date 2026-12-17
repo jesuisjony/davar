@@ -17,6 +17,178 @@
       "rationale": "The first word has qamats and patah. A waw follows the aleph of the third word. The lamed prefix and both final lameds of the next word are distinct.",
       "disposition": "corrected",
       "correction": 43
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:21ee9d51a4f53e10",
+      "text_sha256": "37c21643b75998eaa867f6da761eea3ffe331409d9b3c0b2cd7bb64b5c4d132b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "Line one begins with a joined object marker. Line three has one reception verb with its object attached. The dots around the taw-waw cluster need a sharper print.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:cbe8d65eb9c08ba8",
+      "text_sha256": "37c21643b75998eaa867f6da761eea3ffe331409d9b3c0b2cd7bb64b5c4d132b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "Line one begins with a joined object marker. Line three has one reception verb with its object attached. The dots around the taw-waw cluster need a sharper print.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:fda13d9b825457bf",
+      "text_sha256": "b9de7e7909f58bb0ef6785b2a777d3101944d12ff76ae38cc1f9cadfa31f5e77",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The third word starts with article and resh. Preserve the negative pair across lines two and three and the long maqaf before the eyes. Recheck faint dots under kaf in the third line.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:1b79fd0e0c03de87",
+      "text_sha256": "b9de7e7909f58bb0ef6785b2a777d3101944d12ff76ae38cc1f9cadfa31f5e77",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The third word starts with article and resh. Preserve the negative pair across lines two and three and the long maqaf before the eyes. Recheck faint dots under kaf in the third line.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:1e546b016a76a617",
+      "text_sha256": "152ac33978c0fd8303977c3faf7d90615b4d53b2396f5927ed3517ee26282453",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The second Hebrew line places truth first and the prepositional form last, followed by the verse terminator.",
+      "disposition": "corrected",
+      "correction": 46
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:5fff086814140511",
+      "text_sha256": "48f942256678543839f7f93ea0601c11274ab1f6638794e641be587c243ea8e5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "Line one has the independent pronoun. Line three has two infinitives before the attached second person object. A spot beside the final bet of the second infinitive obscures the vowel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:0990b52a19ee347e",
+      "text_sha256": "48f942256678543839f7f93ea0601c11274ab1f6638794e641be587c243ea8e5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "Line one has the independent pronoun. Line three has two infinitives before the attached second person object. A spot beside the final bet of the second infinitive obscures the vowel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:0e4762df26128625",
+      "text_sha256": "4662808cbc4d6ff5b8448eae05a24c2b55a631e11c634ac62154e03c323c6e35",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The second Hebrew line has lamed-bet-dalet rather than two words after the negation and a yod between he and waw.",
+      "disposition": "corrected",
+      "correction": 48
+    },
+    {
+      "chapter": 4,
+      "verse": 20,
+      "finding_id": "hutter:98f4d322d9709282",
+      "text_sha256": "fef76e2213eadf26cf57180c9142026236acd40280c654a18683a00e96ee61f8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The first line ends with a time expression. The second ends with a joined form terminating in final pe. Ink obscures the marks at the lamed of the first word on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 20,
+      "finding_id": "hutter:dbf36c7d8279a8d8",
+      "text_sha256": "fef76e2213eadf26cf57180c9142026236acd40280c654a18683a00e96ee61f8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The first line ends with a time expression. The second ends with a joined form terminating in final pe. Ink obscures the marks at the lamed of the first word on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:9c5bd14b8ffa39ef",
+      "text_sha256": "152ac33978c0fd8303977c3faf7d90615b4d53b2396f5927ed3517ee26282453",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The second Hebrew line places truth first and the prepositional form last, followed by the verse terminator.",
+      "disposition": "corrected",
+      "correction": 46
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:49715bfc9d7e8767",
+      "text_sha256": "4662808cbc4d6ff5b8448eae05a24c2b55a631e11c634ac62154e03c323c6e35",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The second Hebrew line has lamed-bet-dalet rather than two words after the negation and a yod between he and waw.",
+      "disposition": "corrected",
+      "correction": 48
     }
   ]
 }
