@@ -1199,6 +1199,178 @@
           "evidence": "The first word has qamats and patah. A waw follows the aleph of the third word. The lamed prefix and both final lameds of the next word are distinct."
         }
       ]
+    },
+    {
+      "issue": 626,
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 14,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000030.png",
+      "output_image": "data/hutter/verse_images/galatians/004_014_000030.png",
+      "crop_box": {
+        "left": 106,
+        "top": 46,
+        "right": 750,
+        "bottom": 400
+      },
+      "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+      "before": "וְנִסַּיֹון אֲשֶׁר הָיָה בִּבְשָׂרִי לֹא בָזִיתֶם וְלֹא אֲזַעְתֶּם כִּי אִם כְּמַלְאַךְ אֱלֹהִים קִבַּל תְּנִי כְּיֵשׁוּעַ הַמָּשִׁיחַ",
+      "after": "וְאֶת־מַסָּתִי אֲשֶׁר הִיא בִּבְשָׂרִי לֹא בְזִיתֶם וְלֹא תְעַבְתֶּם כִּי אִם כְּמַלְאַךְ אֱלֹהִים קִבַּלְתּוּנִי כְּיֵשׁוּעַ הַמָּשִׁיחַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "evidence": "Line one begins with a joined object marker. Line three has one reception verb with its object attached. The dots around the taw-waw cluster need a sharper print."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dots around the taw-waw cluster need a sharper print."
+        }
+      ]
+    },
+    {
+      "issue": 626,
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 15,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000030.png",
+      "output_image": "data/hutter/verse_images/galatians/004_015_000030.png",
+      "crop_box": {
+        "left": 106,
+        "top": 364,
+        "right": 750,
+        "bottom": 667
+      },
+      "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+      "before": "וְאַיֵּה חִסְדְּכֶם הַיּוֹשִׁיבִים כִּי מֵעִיד אֲנִי עֲלֵיכֶם אִם יָכֹל הִיָה כִּי אַף עֵינֵיכֶם נִקַּרְתֶּם וּנְתַתֶּם לִי",
+      "after": "וְאַיֵּה חַסְדֵיכֶם הָרִאשׁוֹנִים כִּי־מֵעִיד אֲנִי עֲלֵיכֶם אִם לֹא בִלְתִּי יְכֹלֶת כִּי־אֶת־עֵינֵיכֶם נִקַּרְתֶּם וּנְתַתֶּם לִי׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "evidence": "The third word starts with article and resh. Preserve the negative pair across lines two and three and the long maqaf before the eyes. Recheck faint dots under kaf in the third line."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Recheck faint dots under kaf in the third line."
+        }
+      ]
+    },
+    {
+      "issue": 626,
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 16,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000030.png",
+      "output_image": "data/hutter/verse_images/galatians/004_016_000030.png",
+      "crop_box": {
+        "left": 106,
+        "top": 631,
+        "right": 750,
+        "bottom": 903
+      },
+      "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+      "before": "וְלָכֵן אוֹיִבְכֶם נִהְיֵיתִי בְּדַבְּרִי אֱלֵיכֶם אֱמֶת",
+      "after": "וְלָכֵן אוֹיִבְכֶם נִהְיֵיתִי בְּדַבְּרִי אֱמֶת אֲלֵיכֶם׃",
+      "review_status": "image_confirmed",
+      "reviewer": "Codex",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "evidence": "The second Hebrew line places truth first and the prepositional form last, followed by the verse terminator."
+        }
+      ]
+    },
+    {
+      "issue": 626,
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 17,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000030.png",
+      "output_image": "data/hutter/verse_images/galatians/004_017_000030.png",
+      "crop_box": {
+        "left": 106,
+        "top": 867,
+        "right": 750,
+        "bottom": 1167
+      },
+      "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+      "before": "כִּי מְקַנְּאִים חִמַּת לָכֶם לֹא טֹוב פִּי־אִם הוֹשִׁירִים לְהִתְרַפֵּף וּלְרַהֵב אוֹתָם אֲשֶׁר תְּקַנְּאוּ בָם",
+      "after": "כִּי מְקַנְּאִים הֵמָּה בָכֶם לֹא הֵטֵב כִּי־אִם חוֹשְׁבִים לְהִתְרַפֵּס וְלִרְהַב אֶתְכֶם אֲשֶׁר תְּקַנְּאוּ בָם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "evidence": "Line one has the independent pronoun. Line three has two infinitives before the attached second person object. A spot beside the final bet of the second infinitive obscures the vowel."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A spot beside the final bet of the second infinitive obscures the vowel."
+        }
+      ]
+    },
+    {
+      "issue": 626,
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 18,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000030.png",
+      "output_image": "data/hutter/verse_images/galatians/004_018_000030.png",
+      "crop_box": {
+        "left": 106,
+        "top": 1131,
+        "right": 750,
+        "bottom": 1473
+      },
+      "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+      "before": "כִּי־טֹוב לְקַנֹּא בַּטֹּוב בְּכָל־עֵת וְלֹא רַק בַּעֲדִי בְּהַוֹתִי עִמָּכֶם",
+      "after": "כִּי־טוֹב לְקַנֹּא בַטּוֹב בְּכָל־עֵת וְלֹא לְבַד בִּהְיוֹתִי עִמָּכֶם׃",
+      "review_status": "image_confirmed",
+      "reviewer": "Codex",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "evidence": "The second Hebrew line has lamed-bet-dalet rather than two words after the negation and a yod between he and waw."
+        }
+      ]
+    },
+    {
+      "issue": 626,
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 20,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000030.png",
+      "output_image": "data/hutter/verse_images/galatians/004_020_000030.png",
+      "crop_box": {
+        "left": 106,
+        "top": 1680,
+        "right": 750,
+        "bottom": 2016
+      },
+      "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+      "before": "וַחֲפַצְתִּי לִהְיוֹת עִמָּכֶם עֲלַי וְלַשְׁנוֹת אֶת־קוֹלִי כִּי מִתְפַּלֵּא אֲנִי עֲלֵיכֶם",
+      "after": "וְחָפַצְתִּי לִהְיוֹת עִמָּכֶם מֵעַתָּה וּלְשַׁנּוֹת אֶת־קוֹלִי כִּי־מִתְעַלֵּף אֲנִי עֲלֵיכֶם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "evidence": "The first line ends with a time expression. The second ends with a joined form terminating in final pe. Ink obscures the marks at the lamed of the first word on line two."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Ink obscures the marks at the lamed of the first word on line two."
+        }
+      ]
     }
   ],
   "representative_reviews": [

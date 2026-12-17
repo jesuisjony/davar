@@ -183,3 +183,16 @@ def test_page_lexical_reviews_require_confirmed_unique_readings():
         pending = {**row, "review_status": "letters_confirmed"}
         with pytest.raises(ValueError, match="unconfirmed"):
             apply_page_reviews({}, [row], [pending], index)
+
+
+def test_adjacent_galatians_readings_keep_original_dispositions_and_word_order():
+    rows = read(ROOT / "data/hutter/dispositions/galatians.json")["dispositions"]
+    original = {r["verse"]: r["disposition"] for r in rows
+                if r["chapter"] == 4 and r["error_class"] == "ocr_disagreement"}
+    assert {v: original[v] for v in range(14, 21)} == {
+        14: "blocked", 15: "blocked", 16: "corrected", 17: "blocked",
+        18: "corrected", 19: "corrected", 20: "blocked",
+    }
+    current = dict(verses(read(ROOT / SOURCE / "galatians.json")))
+    assert current[(4, 16)]["text_nikud"].endswith("אֱמֶת אֲלֵיכֶם׃")
+    assert "קִבַּלְתּוּנִי" in current[(4, 14)]["text_nikud"].split()

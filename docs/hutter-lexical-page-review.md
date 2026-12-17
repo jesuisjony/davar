@@ -39,3 +39,11 @@ The [occurrence records](../data/hutter/page_lexical_reviews.json) carry the ful
 - Acts. The four page readings still lack confirmed pointing. Old positions were invalidated by retokenization. No inferred identity in these passages counts as reviewed.
 
 Run the reviewed-only regeneration and static generation described in the [pipeline notes](../scripts/hutter/README.md), then run `python -m scripts.hutter.verify_transcription` to compare exact word identities and dictionary definitions between the generated site and offline bundles.
+
+## Adjacent findings on Galatians page 000030 (#626)
+
+Codex also read the other six numbered blocks on the same pinned page. Galatians 4:16 puts truth before the addressee. Galatians 4:18 uses a single word for “alone” and the longer spelling of the following verb. Both are high-confidence corrections. Their former OCR findings and the remaining pointing disagreements share the same correction references.
+
+The letters of 4:14, 15, 17 and 20 are clear enough to restore the text. The [dispositions](../data/hutter/dispositions/galatians.json) identify crowded or obscured marks that still need a clearer impression. The ledger records best readings of those marks with the status `letters_confirmed`.
+
+The mapper initially stopped because the count of mapped tokens fell by three. Comparing the old and new verses showed that the corrected readings leave seven unresolved words in these six verses, up from four. In particular, a false split in 4:14 had given the detached suffix an unrelated lexical assignment. The changed words in 4:15, 17 and 20 must also stand on their own evidence. After reviewing the six diffs, the first regeneration used the mapper’s explicit coverage-review option for those replacements. Subsequent runs use the usual reviewed-only command. No identity was copied to keep the count unchanged.

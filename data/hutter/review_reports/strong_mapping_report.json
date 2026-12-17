@@ -147,27 +147,27 @@
       "book": "galatians",
       "verse_count": 149,
       "word_count": 1871,
-      "mapped_count": 1840,
-      "unresolved_count": 31,
-      "coverage": 0.9834313201496526,
+      "mapped_count": 1837,
+      "unresolved_count": 34,
+      "coverage": 0.9818278995189738,
       "confidence_counts": {
-        "high": 1703,
-        "medium": 137,
-        "unresolved": 31
+        "high": 1705,
+        "medium": 132,
+        "unresolved": 34
       },
       "mapping_method_counts": {
-        "aligned_spelling_variant": 37,
-        "attested_pointed_surface": 1297,
-        "attested_prefixed_form": 165,
-        "attested_surface": 149,
+        "aligned_spelling_variant": 36,
+        "attested_pointed_surface": 1306,
+        "attested_prefixed_form": 164,
+        "attested_surface": 144,
         "contextual_custom_variant": 2,
         "exact_custom_lemma": 20,
         "lexicon_lemma": 34,
-        "manual_override": 52,
-        "morphology_api_override": 68,
+        "manual_override": 51,
+        "morphology_api_override": 64,
         "ocr_crosscheck": 11,
         "same_verse_spelling": 1,
-        "unresolved": 31,
+        "unresolved": 34,
         "verse_context_custom": 4
       }
     },
@@ -755,23 +755,23 @@
   "totals": {
     "book_count": 27,
     "word_count": 107779,
-    "mapped_count": 106331,
-    "unresolved_count": 1448,
-    "coverage": 0.9865651008081352,
+    "mapped_count": 106328,
+    "unresolved_count": 1451,
+    "coverage": 0.9865372660722405,
     "mapping_method_counts": {
       "aligned_custom_name": 2,
-      "aligned_spelling_variant": 3157,
-      "attested_pointed_surface": 74478,
-      "attested_prefixed_form": 9211,
-      "attested_surface": 8707,
+      "aligned_spelling_variant": 3156,
+      "attested_pointed_surface": 74487,
+      "attested_prefixed_form": 9210,
+      "attested_surface": 8702,
       "contextual_custom_variant": 31,
       "exact_custom_lemma": 2161,
       "lexicon_lemma": 2126,
-      "manual_override": 2959,
-      "morphology_api_override": 2560,
+      "manual_override": 2958,
+      "morphology_api_override": 2556,
       "ocr_crosscheck": 578,
       "same_verse_spelling": 167,
-      "unresolved": 1448,
+      "unresolved": 1451,
       "verse_context_custom": 194
     }
   },
@@ -5490,9 +5490,29 @@
       "book": "galatians",
       "chapter": 4,
       "verse": 14,
-      "position": 13,
-      "text": "קִבַּל",
-      "normalized": "קבל",
+      "position": 2,
+      "text": "מַסָּתִי",
+      "normalized": "מסתי",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 14,
+      "position": 9,
+      "text": "תְעַבְתֶּם",
+      "normalized": "תעבתמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 14,
+      "position": 14,
+      "text": "קִבַּלְתּוּנִי",
+      "normalized": "קבלתוני",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -5500,12 +5520,12 @@
       "book": "galatians",
       "chapter": 4,
       "verse": 15,
-      "position": 3,
-      "text": "הַיּוֹשִׁיבִים",
-      "normalized": "היושיבימ",
+      "position": 2,
+      "text": "חַסְדֵיכֶם",
+      "normalized": "חסדיכמ",
       "aligned_delitzsch_word": {
-        "text": "אָשְׁרְכֶם",
-        "strong": "H835",
+        "text": "אַיֵּה",
+        "strong": "H346",
         "prefixes": []
       },
       "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
@@ -5514,9 +5534,9 @@
       "book": "galatians",
       "chapter": 4,
       "verse": 17,
-      "position": 10,
-      "text": "לְהִתְרַפֵּף",
-      "normalized": "להתרפפ",
+      "position": 4,
+      "text": "בָכֶם",
+      "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -5525,7 +5545,7 @@
       "chapter": 4,
       "verse": 17,
       "position": 11,
-      "text": "וּלְרַהֵב",
+      "text": "וְלִרְהַב",
       "normalized": "ולרהב",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
@@ -5539,6 +5559,20 @@
       "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "galatians",
+      "chapter": 4,
+      "verse": 20,
+      "position": 9,
+      "text": "מִתְעַלֵּף",
+      "normalized": "מתעלפ",
+      "aligned_delitzsch_word": {
+        "text": "נָבוֹךְ",
+        "strong": "H943",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "galatians",
@@ -17330,6 +17364,21 @@
   ],
   "unresolved_queue": [
     {
+      "normalized": "בכמ",
+      "forms": [
+        "בָכֶם",
+        "בָּכֶם׃"
+      ],
+      "occurrence_count": 2,
+      "books": [
+        "galatians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 2
+      },
+      "first_occurrence": "galatians 4:17#4"
+    },
+    {
       "normalized": "נפרד",
       "forms": [
         "נִפְרֵד",
@@ -18721,20 +18770,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 2:21#5"
-    },
-    {
-      "normalized": "בכמ",
-      "forms": [
-        "בָּכֶם׃"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "galatians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "galatians 4:19#10"
     },
     {
       "normalized": "בלחונות",
@@ -21185,20 +21220,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "thessalonians1 5:12#7"
-    },
-    {
-      "normalized": "היושיבימ",
-      "forms": [
-        "הַיּוֹשִׁיבִים"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "galatians"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "galatians 4:15#3"
     },
     {
       "normalized": "הייתיבי",
@@ -24983,7 +25004,7 @@
     {
       "normalized": "ולרהב",
       "forms": [
-        "וּלְרַהֵב"
+        "וְלִרְהַב"
       ],
       "occurrence_count": 1,
       "books": [
@@ -27247,6 +27268,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "john 10:22#3"
+    },
+    {
+      "normalized": "חסדיכמ",
+      "forms": [
+        "חַסְדֵיכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "galatians"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "galatians 4:15#2"
     },
     {
       "normalized": "חספלת",
@@ -29783,20 +29818,6 @@
       "first_occurrence": "luke 12:58#13"
     },
     {
-      "normalized": "להתרפפ",
-      "forms": [
-        "לְהִתְרַפֵּף"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "galatians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "galatians 4:17#10"
-    },
-    {
       "normalized": "לזונימ",
       "forms": [
         "לַזּוֹנִים"
@@ -31113,6 +31134,20 @@
       "first_occurrence": "peter2 2:17#11"
     },
     {
+      "normalized": "מסתי",
+      "forms": [
+        "מַסָּתִי"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "galatians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "galatians 4:14#2"
+    },
+    {
       "normalized": "מע",
       "forms": [
         "מֵעַ"
@@ -31755,6 +31790,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "acts 4:21#2"
+    },
+    {
+      "normalized": "מתעלפ",
+      "forms": [
+        "מִתְעַלֵּף"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "galatians"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "galatians 4:20#9"
     },
     {
       "normalized": "מתקורר",
@@ -35509,9 +35558,9 @@
       "first_occurrence": "thessalonians1 3:3#5"
     },
     {
-      "normalized": "קבל",
+      "normalized": "קבלתוני",
       "forms": [
-        "קִבַּל"
+        "קִבַּלְתּוּנִי"
       ],
       "occurrence_count": 1,
       "books": [
@@ -35520,7 +35569,7 @@
       "reason_counts": {
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
-      "first_occurrence": "galatians 4:14#13"
+      "first_occurrence": "galatians 4:14#14"
     },
     {
       "normalized": "קדאו",
@@ -37173,6 +37222,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "corinthians2 9:2#19"
+    },
+    {
+      "normalized": "תעבתמ",
+      "forms": [
+        "תְעַבְתֶּם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "galatians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "galatians 4:14#9"
     },
     {
       "normalized": "תעלוצ",
