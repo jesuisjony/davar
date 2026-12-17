@@ -38,6 +38,16 @@ def resolve(model, returned, catalog):
     return model
 
 
+def remote_envelope(envelope, fixed):
+    task = {field: fixed[field] for field in ("stage", "prompt", "source")}
+    if fixed["stage"] == "generate":
+        task.update({field: fixed[field] for field in ("locale", "passage", "field")})
+    else:
+        task.update(candidate=fixed["candidate"]["text"], options=["A"])
+    return dict(envelope, provider=dict(envelope["provider"], zdr=True, allow_fallbacks=False),
+                messages=[{"role": "user", "content": encode(task).decode()}])
+
+
 def post(payload):
     message, = payload["messages"]
     task = json.loads(message["content"])
@@ -60,8 +70,9 @@ def post(payload):
                     messages=[{"role": "user", "content": encode(fixed).decode()}])
     if encode(payload) != encode(envelope):
         raise ValueError("synthetic input required")
-    key = os.environ.get("OPENROUTER_API_KEY")
-    if not key:
+    key = os.environ.get("OPENROUTER_API_KEY", "")
+    if (os.environ.get("DAVAR_REVIEW_PROVIDER") != "openrouter-synthetic"
+            or not key or not key.isascii() or not key.isprintable() or " " in key):
         raise ValueError("OpenRouter binding unavailable")
     try:
         opener = build_opener(NoRedirect)
@@ -70,17 +81,24 @@ def post(payload):
         model = payload["model"]
         if model not in OpenRouter.snapshots or not any(m["canonical_slug"] == model for m in catalog):
             raise ValueError("snapshot unavailable")
-        request = Request("https://openrouter.ai/api/v1/chat/completions", encode(payload),
+        request = Request("https://openrouter.ai/api/v1/chat/completions", encode(remote_envelope(envelope, fixed)),
                           {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
         with opener.open(request, timeout=30) as response:
             body = json.loads(response.read(65536))
             if body["model"] != model:
                 body["model"] = resolve(model, body["model"], catalog)
+            if stage == "decide":
+                message = body["choices"][0]["message"]
+                decision = json.loads(message["content"])
+                validate({"stage": stage, "options": ["A"]}, decision)
+                if decision["action"] == "select":
+                    decision["candidate"] = fixed["options"][0]
+                    message["content"] = encode(decision).decode()
             return response.status, body
     except HTTPError as exc:
         exc.close()
         return exc.code, {}
-    except (HTTPException, OSError, ValueError):
+    except (HTTPException, OSError, ValueError, TypeError, KeyError, IndexError):
         raise ValueError("OpenRouter request failed") from None
 
 

@@ -56,6 +56,6 @@ For every book record coverage against its source rows, source and definition ga
 
 ## External provider access
 
-No setting on this command enables a live request. The separate synthetic smoke tool requires `OPENROUTER_API_KEY` from an authorized secret binding and outbound access to the OpenRouter model catalog and chat completions endpoints. It accepts synthetic input only. Never use it to transmit corpus material.
+No setting on this command enables a live request. The separate [synthetic smoke tool](romans-evidence.md#synthetic-gateway-check) requires an explicit `DAVAR_REVIEW_PROVIDER` selection and `OPENROUTER_API_KEY` from an authorized secret binding and outbound access to the OpenRouter model catalog and chat completions endpoints. It accepts synthetic input only. Never use it to transmit corpus material.
 
 A future corpus run requires written transmission clearance per edition and field, named accountable reviewers, approved provider data retention terms, an authorized usage budget and rate policy, access to pinned model revisions, and a separately reviewed transport with a private artifact store. Verify interrupted and resumed requests against the same manifest before relying on provider output. An offline replay supplies no real-provider or publication evidence.

@@ -160,14 +160,28 @@ def test_gateway_replay_without_binding(tmp_path, monkeypatch):
             payload = json.loads(request.data)
             task = json.loads(payload["messages"][0]["content"])
             generate = task["stage"] == "generate"
+            assert payload["provider"] == {
+                "data_collection": "deny", "require_parameters": True,
+                "allow_fallbacks": False, "zdr": True,
+            }
+            assert task["source"] == gateway.SOURCE
+            if generate:
+                assert set(task) == {"stage", "source", "prompt", "passage", "locale", "field"}
+            else:
+                assert set(task) == {"stage", "source", "prompt", "candidate", "options"}
+                assert task["options"] == ["A"]
+                assert task["candidate"] == "Ejemplo de revisión sin publicar"
             output = Fixture().generate(task) if generate else Fixture().decide(task)
             return Response(json.dumps({"model": "short" if generate else "other",
                 "choices": [{"message": {"content": json.dumps(output)}}]}).encode())
 
     monkeypatch.setattr(gateway, "build_opener", lambda handler: Gateway())
     monkeypatch.setenv("OPENROUTER_API_KEY", "synthetic-test-binding")
+    monkeypatch.setenv("DAVAR_REVIEW_PROVIDER", "openrouter-synthetic")
     first = gateway.smoke(tmp_path)
     monkeypatch.delenv("OPENROUTER_API_KEY")
+    monkeypatch.delenv("DAVAR_REVIEW_PROVIDER")
+    assert first["outcome"] == "select"
     assert gateway.smoke(tmp_path) == {**first, "attempts": []}
     assert all("synthetic-test-binding" not in path.read_text() for path in tmp_path.rglob("*.json"))
 
@@ -211,3 +225,21 @@ def test_review_binds_saved_evaluation_to_candidate(tmp_path):
     path.unlink()
     with pytest.raises(ValueError, match="evaluator record unavailable"):
         record_review(tmp_path, row, review)
+
+
+@pytest.mark.parametrize("provider,key", [
+    (None, "mock"), ("openrouter", "mock"), ("openrouter-synthetic", None),
+    ("openrouter-synthetic", " "), ("openrouter-synthetic", "mock\nother"),
+])
+def test_review_egress_requires_explicit_clearance(tmp_path, monkeypatch, provider, key):
+    from scripts import translation_smoke as gateway
+
+    for name, value in (("OPENROUTER_API_KEY", key), ("DAVAR_REVIEW_PROVIDER", provider)):
+        if value is None:
+            monkeypatch.delenv(name, raising=False)
+        else:
+            monkeypatch.setenv(name, value)
+    monkeypatch.setattr(gateway, "build_opener", lambda *_: pytest.fail("unexpected network"))
+    with pytest.raises(ValueError, match="binding unavailable"):
+        gateway.smoke(tmp_path)
+    assert not (tmp_path / "runs").exists()
