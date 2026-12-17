@@ -198,6 +198,22 @@
       },
       "rationale": "Felix opens line one. The second and third lines describe knowledge of the way. The fourth line has a single descent verb and the fifth a joined pair. The points under the opening name are crowded.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 13,
+      "verse": 13,
+      "finding_id": "hutter:64004ee1172b553e",
+      "text_sha256": "1a9bed0ff77f13552249b584aae4e29d9ea59cd5f2a78948c3b0601253877c73",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (prior printed review)",
+      "image": {
+        "path": "hebrew/acts/000150.png",
+        "sha256": "7ca04d0d0157c0ed924f44d429386657c5e18aa586ecd39b234a6ed8092691b6"
+      },
+      "rationale": "The travel clause in the printed review places the separation verb before John. The alternate reading omits that verb and the noun for city.",
+      "confidence": "high",
+      "disposition": "corrected",
+      "correction": 19
     }
   ]
 }

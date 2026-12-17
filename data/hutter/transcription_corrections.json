@@ -479,7 +479,8 @@
           "error_class": "encoding_segmentation_transcription",
           "evidence": "Read the labeled verse from the Hutter crop. <unk> is an extraction artifact; 1 Corinthians 10:17 has printed parentheses around ומכוס אחת. Hebrews 12:20 has one dagesh and single maqaf separators. Other uncertain pointing is retained."
         }
-      ]
+      ],
+      "issue": 155
     },
     {
       "book": "hebrews",
@@ -527,7 +528,8 @@
           "error_class": "final_form_segmentation_transcription",
           "evidence": "Printed verse 13 restores the travel clause: פולוס ואשר עמו מפפוס ... פרגא עיר פמפיליא אז נפרד יוחנן מאתם ... ירושלימה. The OCR had substituted whole words and used medial final mem."
         }
-      ]
+      ],
+      "issue": 155
     },
     {
       "book": "john",

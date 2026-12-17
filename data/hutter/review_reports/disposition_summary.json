@@ -22,16 +22,16 @@
       "findings": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 6,
-        "blocked": 9,
-        "requires_review": 7464
+        "corrected": 12,
+        "blocked": 11,
+        "requires_review": 7456
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
-        "corrected": 6,
-        "blocked": 9,
-        "requires_review": 7464
+        "corrected": 12,
+        "blocked": 11,
+        "requires_review": 7456
       }
     },
     "pointing_punctuation_or_segmentation_disagreement": {
@@ -103,16 +103,16 @@
     "findings": {
       "verified_current": 13,
       "historical_variant": 0,
-      "corrected": 11,
-      "blocked": 23,
-      "requires_review": 8059
+      "corrected": 17,
+      "blocked": 25,
+      "requires_review": 8051
     },
     "verses": {
       "verified_current": 13,
       "historical_variant": 0,
-      "corrected": 9,
-      "blocked": 17,
-      "requires_review": 7875
+      "corrected": 15,
+      "blocked": 19,
+      "requires_review": 7867
     }
   }
 }

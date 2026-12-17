@@ -16,6 +16,22 @@
       },
       "rationale": "Inspect the join after ki and possible extra waw in the love verb.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 11,
+      "verse": 27,
+      "finding_id": "hutter:cca03b30d66af04d",
+      "text_sha256": "6ed9ef5b3c61451785cc4565718f7a3089450cad29d004ea9aea5317f415b34c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (prior printed review)",
+      "image": {
+        "path": "hebrew/corinthians2/000072.png",
+        "sha256": "c909c9645b18af73ebba5a78d2c208d5c4a823ff47c42cb88276e14f165ece85"
+      },
+      "rationale": "Lines two and three both include the frequency phrase. The alternate reading omits the second adjective.",
+      "confidence": "high",
+      "disposition": "corrected",
+      "correction": 23
     }
   ]
 }

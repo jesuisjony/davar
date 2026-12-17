@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "john",
+  "dispositions": [
+    {
+      "chapter": 8,
+      "verse": 28,
+      "finding_id": "hutter:edf40a21a1051b34",
+      "text_sha256": "9eddb37d0919030bdb33f4671885183ae77ba375baa97436ed18fbc3798b342e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (prior printed review)",
+      "image": {
+        "path": "hebrew/john/000104.png",
+        "sha256": "3481479177d08201e3292f5f645892eb6f2484555fa8730c53fbde6c8f587c7c"
+      },
+      "rationale": "The printed review records the participle ending in he, the lifting verb begins with taw, and the final speaker form is explicit.",
+      "confidence": "high",
+      "disposition": "corrected",
+      "correction": 20
+    },
+    {
+      "chapter": 10,
+      "verse": 31,
+      "finding_id": "hutter:a9c85662dbe1131e",
+      "text_sha256": "063c1d67b2198b5c6cc8b717eb8a35726539f304e4e736a8a3ba3a99b764af5b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (prior printed review)",
+      "image": {
+        "path": "hebrew/john/000134.png",
+        "sha256": "001faa421a469d99be41e4a6c1e8b73150e0eba1579fdf45d3ef367432b17e59"
+      },
+      "rationale": "The printed review records a second finite verb before the object marker and plural stones. The alternate infinitive loses that structure.",
+      "confidence": "high",
+      "disposition": "corrected",
+      "correction": 21
+    }
+  ]
+}

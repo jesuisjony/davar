@@ -38,5 +38,41 @@
     "reason": "The renewed action takes the children as its direct object and continues until formation. This supports the bring-forth sense, not dancing or profaning.",
     "source_image_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
     "text_sha256": "2e5a86a6ce44a9d0b74e02208879d3a2706c4193b0f606f5d240ff426a4601f6"
+  },
+  {
+    "book": "acts",
+    "chapter": 13,
+    "verse": 13,
+    "form": "נִפְרַד",
+    "strong": "H6504",
+    "prefixes": [],
+    "morphology": {
+      "lemma": "פָּרַד",
+      "parse": "Niphal perfect third masculine singular"
+    },
+    "definition": "roots/H6504.json",
+    "reviewer": "Codex",
+    "confidence": "high",
+    "reason": "John is the singular subject after the verb. The following phrase with min names the group he separated from before returning to Jerusalem.",
+    "source_image_sha256": "7ca04d0d0157c0ed924f44d429386657c5e18aa586ecd39b234a6ed8092691b6",
+    "text_sha256": "1a9bed0ff77f13552249b584aae4e29d9ea59cd5f2a78948c3b0601253877c73"
+  },
+  {
+    "book": "corinthians1",
+    "chapter": 10,
+    "verse": 17,
+    "form": "מִתְחַבְּרִים",
+    "strong": "H2266",
+    "prefixes": [],
+    "morphology": {
+      "lemma": "חָבַר",
+      "parse": "Hithpael participle masculine plural"
+    },
+    "definition": "roots/H2266.json",
+    "reviewer": "Codex",
+    "confidence": "high",
+    "reason": "The plural subject joins together in sharing one loaf. The participle agrees with the closing first-person plural pronoun and expresses reciprocal union.",
+    "source_image_sha256": "d6898a32d543c4b5673a4822313ba205aaa08614f8e8c469c625363ac0705ed0",
+    "text_sha256": "5b7861a78d5ca89cd36c0a72f707e43bda409417d38f5452f7492229098f54fe"
   }
 ]

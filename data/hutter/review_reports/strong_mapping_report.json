@@ -4,28 +4,29 @@
       "book": "acts",
       "verse_count": 999,
       "word_count": 14472,
-      "mapped_count": 14265,
-      "unresolved_count": 207,
-      "coverage": 0.9856965174129353,
+      "mapped_count": 14266,
+      "unresolved_count": 206,
+      "coverage": 0.9857656163626313,
       "confidence_counts": {
-        "high": 12995,
+        "high": 12997,
         "low": 9,
-        "medium": 1261,
-        "unresolved": 207
+        "medium": 1260,
+        "unresolved": 206
       },
       "mapping_method_counts": {
-        "aligned_spelling_variant": 385,
-        "attested_pointed_surface": 9620,
-        "attested_prefixed_form": 1234,
+        "aligned_custom_name": 1,
+        "aligned_spelling_variant": 384,
+        "attested_pointed_surface": 9621,
+        "attested_prefixed_form": 1233,
         "attested_surface": 1395,
         "contextual_custom_variant": 12,
         "exact_custom_lemma": 225,
         "lexicon_lemma": 343,
-        "manual_override": 493,
+        "manual_override": 494,
         "morphology_api_override": 343,
         "ocr_crosscheck": 92,
         "same_verse_spelling": 26,
-        "unresolved": 207,
+        "unresolved": 206,
         "verse_context_custom": 97
       }
     },
@@ -61,28 +62,28 @@
       "book": "corinthians1",
       "verse_count": 437,
       "word_count": 5881,
-      "mapped_count": 5809,
-      "unresolved_count": 72,
-      "coverage": 0.987757184152355,
+      "mapped_count": 5810,
+      "unresolved_count": 71,
+      "coverage": 0.9879272232613501,
       "confidence_counts": {
-        "high": 5328,
+        "high": 5329,
         "low": 1,
         "medium": 480,
-        "unresolved": 72
+        "unresolved": 71
       },
       "mapping_method_counts": {
         "aligned_custom_name": 1,
         "aligned_spelling_variant": 147,
-        "attested_pointed_surface": 3978,
+        "attested_pointed_surface": 3979,
         "attested_prefixed_form": 601,
         "attested_surface": 506,
         "exact_custom_lemma": 81,
-        "lexicon_lemma": 92,
-        "manual_override": 199,
+        "lexicon_lemma": 91,
+        "manual_override": 200,
         "morphology_api_override": 162,
         "ocr_crosscheck": 29,
         "same_verse_spelling": 4,
-        "unresolved": 72,
+        "unresolved": 71,
         "verse_context_custom": 9
       }
     },
@@ -755,23 +756,23 @@
   "totals": {
     "book_count": 27,
     "word_count": 107779,
-    "mapped_count": 106328,
-    "unresolved_count": 1451,
-    "coverage": 0.9865372660722405,
+    "mapped_count": 106330,
+    "unresolved_count": 1449,
+    "coverage": 0.9865558225628369,
     "mapping_method_counts": {
-      "aligned_custom_name": 2,
-      "aligned_spelling_variant": 3156,
-      "attested_pointed_surface": 74487,
-      "attested_prefixed_form": 9210,
+      "aligned_custom_name": 3,
+      "aligned_spelling_variant": 3155,
+      "attested_pointed_surface": 74489,
+      "attested_prefixed_form": 9209,
       "attested_surface": 8702,
       "contextual_custom_variant": 31,
       "exact_custom_lemma": 2161,
-      "lexicon_lemma": 2126,
-      "manual_override": 2958,
+      "lexicon_lemma": 2125,
+      "manual_override": 2960,
       "morphology_api_override": 2556,
       "ocr_crosscheck": 578,
       "same_verse_spelling": 167,
-      "unresolved": 1451,
+      "unresolved": 1449,
       "verse_context_custom": 194
     }
   },
@@ -1669,16 +1670,6 @@
         "prefixes": []
       },
       "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
-    },
-    {
-      "book": "acts",
-      "chapter": 13,
-      "verse": 13,
-      "position": 12,
-      "text": "נִפְרַד",
-      "normalized": "נפרד",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "acts",
@@ -3872,16 +3863,6 @@
       "position": 26,
       "text": "הַתְּמוּנָא",
       "normalized": "התמונא",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "corinthians1",
-      "chapter": 10,
-      "verse": 17,
-      "position": 14,
-      "text": "מִתְחַבְּרִים",
-      "normalized": "מתחברימ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -17377,22 +17358,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 2
       },
       "first_occurrence": "galatians 4:17#4"
-    },
-    {
-      "normalized": "נפרד",
-      "forms": [
-        "נִפְרֵד",
-        "נִפְרַד"
-      ],
-      "occurrence_count": 2,
-      "books": [
-        "acts",
-        "james"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 2
-      },
-      "first_occurrence": "acts 13:13#12"
     },
     {
       "normalized": "רמה",
@@ -31722,20 +31687,6 @@
       "first_occurrence": "john2 1:11#4"
     },
     {
-      "normalized": "מתחברימ",
-      "forms": [
-        "מִתְחַבְּרִים"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "corinthians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "corinthians1 10:17#14"
-    },
-    {
       "normalized": "מתחברת",
       "forms": [
         "מִתְּחַבְּרֹת"
@@ -33274,6 +33225,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "revelation 13:5#17"
+    },
+    {
+      "normalized": "נפרד",
+      "forms": [
+        "נִפְרֵד"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "james"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "james 3:3#6"
     },
     {
       "normalized": "נצדתי",
