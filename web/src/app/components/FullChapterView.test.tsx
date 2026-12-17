@@ -191,12 +191,12 @@ describe("chapter display options", () => {
 	});
 });
 
-test("verse and chapter link ANJC Production only for visible BYM text", () => {
-	for (const [language, translation, credited] of [
-		["fr", "Texte français", true],
-		["fr", "Traduction BYM indisponible pour cette référence.", false],
-		["fr", "", false],
-		["en", "Mock English text", false],
+test("verse and chapter leave the BYM credit in Text Sources", () => {
+	for (const [language, translation] of [
+		["fr", "Texte français"],
+		["fr", "Traduction BYM indisponible pour cette référence."],
+		["fr", ""],
+		["en", "Mock English text"],
 	] as const) {
 		for (const translationOnly of [false, true]) {
 			const props = { ...baseProps, language, translationOnly };
@@ -215,8 +215,8 @@ test("verse and chapter link ANJC Production only for visible BYM text", () => {
 				),
 				renderToStaticMarkup(<FullChapterView {...props} verses={[row]} />),
 			]) {
-				expect(html.includes("ANJC Production")).toBe(credited);
-				expect(html.includes('href="https://bym.bible"')).toBe(credited);
+				expect(html.includes("ANJC Production")).toBe(false);
+				expect(html.includes('href="https://bym.bible"')).toBe(false);
 			}
 		}
 	}

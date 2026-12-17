@@ -1,4 +1,3 @@
-import { hasBymText } from "@davar/shared/frenchReader";
 import { useTranslation } from "../hooks/useTranslation";
 import type { VerseResponse, WordResponse } from "../services/verseService";
 import {
@@ -14,7 +13,6 @@ import {
 	shouldHideTranslationText,
 } from "../utils/translationConfig";
 import { renderTranslation } from "../utils/translationFormatter";
-import { BymAttribution } from "./BymReader";
 import { TranslationLineHold } from "./TranslationLineHold";
 import { translationWordCount } from "./translationLines";
 
@@ -257,14 +255,6 @@ export function FullChapterView({
 
 	return (
 		<div className="space-y-6 transition-all duration-500 full-chapter-scroll">
-			{!hideTranslationText &&
-				verses.some((verse) =>
-					hasBymText(verse.translation_language, verse.translation),
-				) && (
-					<div className="text-center">
-						<BymAttribution />
-					</div>
-				)}
 			{/* Chapter Verses */}
 			{shouldShowSefer ? (
 				<div className="px-2">

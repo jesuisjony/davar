@@ -17,7 +17,7 @@ export const SETTINGS_RESOURCES = [
 
 export const TEXT_SOURCE_KEYS = [
   "hebrewText", "besorah", "greekText", "greekTags", "greekLexicon",
-  "spanishTranslation", "englishTranslation", "dictionary",
+  "spanishTranslation", "englishTranslation", "frenchTranslation", "dictionary",
 ] as const;
 
 export const ATTRIBUTION_KEYS = ["stepbible", "sblgnt", "ubs"] as const;

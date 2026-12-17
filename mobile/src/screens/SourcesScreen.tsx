@@ -1,5 +1,6 @@
 import { useMemo } from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { bymCredit, bymUrl } from "@davar/shared/bym";
+import { Linking, StyleSheet, Text, View } from "react-native";
 import { ResourcePage } from "@/src/components/ResourcePage";
 
 import { getColors, radii, spacing, typography } from "@/src/theme";
@@ -55,7 +56,7 @@ export function SourcesScreen() {
 
   const sources: {
     title: string;
-    items: { label?: string; value: string; note?: string }[];
+    items: { label?: string; value: string; note?: string; url?: string }[];
   }[] = [
     {
       title: "Tanaj",
@@ -107,6 +108,10 @@ export function SourcesScreen() {
       ],
     },
     {
+      title: t("home.sources.frenchTranslationLabel"),
+      items: [{ value: bymCredit, url: bymUrl }],
+    },
+    {
       title: t("home.sources.dictionaryLabel"),
       items: [
         {
@@ -129,30 +134,33 @@ export function SourcesScreen() {
           >
             {category.title}
           </Text>
-          {category.items.map((item, itemIdx) => (
+          {category.items.map(({ label, value, note, url }, itemIdx) => (
             <View key={itemIdx} style={styles.sourceItem}>
-              {item.label && (
+              {label && (
                 <Text
                   style={[
                     styles.sourceLabel,
                     { textAlign: isRTL ? "right" : "left" },
                   ]}
                 >
-                  {item.label}
+                  {label}
                 </Text>
               )}
               <Text
+                accessibilityRole={url ? "link" : undefined}
+                onPress={url ? () => void Linking.openURL(url) : undefined}
                 style={[
                   styles.sourceValue,
+                  url ? { textDecorationLine: "underline" } : null,
                   {
                     textAlign: isRTL ? "right" : "left",
-                    writingDirection: isRTL ? "rtl" : "ltr",
+                    writingDirection: isRTL && !url ? "rtl" : "ltr",
                   },
                 ]}
               >
-                {item.value}
+                {value}
               </Text>
-              {item.note && (
+              {note && (
                 <Text
                   style={[
                     styles.sourceNote,
@@ -162,7 +170,7 @@ export function SourcesScreen() {
                     },
                   ]}
                 >
-                  {item.note}
+                  {note}
                 </Text>
               )}
             </View>

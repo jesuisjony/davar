@@ -7,6 +7,7 @@ import { CommentarySourcesScreen } from "./CommentarySourcesScreen";
 import { ConnectScreen } from "./ConnectScreen";
 import { DonationPage } from "./DonationPage";
 import { SupportScreen } from "./SupportScreen";
+import { SourcesScreen } from "./SourcesScreen";
 
 installTestDom("http://localhost:5300/donate");
 const { cleanup, render } = await import("@testing-library/react");
@@ -234,3 +235,16 @@ test("connect keeps the MCP URL left-to-right in Hebrew", () => {
 		ui.getByRole("heading", { name: translate("he", "connect.title") }),
 	).toBeTruthy();
 });
+
+for (const language of ["fr", "en", "es", "he"] as const) {
+	test(`Text Sources links the French edition in ${language}`, () => {
+		const ui = render(<SourcesScreen language={language} onBack={() => {}} />);
+		expect(
+			ui.getByText(translate(language, "home.sources.frenchTranslationLabel")),
+		).toBeTruthy();
+		const link = ui.getByRole("link", {
+			name: "Bible de Yéhoshoua ha Mashiah, ANJC Production",
+		});
+		expect(link.getAttribute("href")).toBe("https://bym.bible");
+	});
+}

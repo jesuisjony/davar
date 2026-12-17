@@ -1,6 +1,5 @@
-import { type FrenchEdition, requestFrenchBook, frenchVerses, frenchTitle, hasBymText } from "@davar/shared/frenchReader";
+import { type FrenchEdition, requestFrenchBook, frenchVerses, frenchTitle } from "@davar/shared/frenchReader";
 import { staticDataRequest } from "@/src/services/api";
-import { BymAttribution } from "@/src/components/BymReader";
 import { FullChapterView } from "@/src/components/FullChapterView";
 import {
   useCallback,
@@ -245,14 +244,7 @@ export const VerseDetailContent = () => {
   const isChapterFlowMode =
     showFullChapter && seferMode && (translationOnly || hebrewOnly);
 
-  const showBymCredit =
-    isVersePagerReady &&
-    (!hebrewOnly || translationOnly) &&
-    (showFullChapter
-      ? orderedVerses.some((item) => hasBymText(item.translation_language, item.translation))
-      : hasBymText(verse?.translation_language, verse?.translation));
-  const readerBottomInset = showBymCredit ? 0 : bottomContentInset;
-  const verseBottomPadding = readerBottomInset + spacing[8];
+  const verseBottomPadding = bottomContentInset + spacing[8];
 
   const [showWordHint] = useState(false);
   const swipeSyncTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(
@@ -1000,7 +992,7 @@ export const VerseDetailContent = () => {
               pointerEvents="none"
               style={[
                 styles.swipeHintRow,
-                { bottom: readerBottomInset + spacing[1] },
+                { bottom: bottomContentInset + spacing[1] },
               ]}
             >
               <Text style={styles.swipeHintText}>
@@ -1009,14 +1001,6 @@ export const VerseDetailContent = () => {
             </View>
           ) : null}
         </View>
-        {showBymCredit && (
-          <BymAttribution
-            style={[
-              styles.swipeHintText,
-              { fontSize: 12, paddingVertical: spacing[2], marginBottom: bottomContentInset },
-            ]}
-          />
-        )}
       </SafeAreaView>
       <WordAnalysisBottomSheet
         ref={sheetRef}

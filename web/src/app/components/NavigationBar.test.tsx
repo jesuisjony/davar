@@ -116,3 +116,34 @@ test("the settings dropdown shows the release version only when open", async () 
 	expect(open).toContain(`>${version}<`);
 	expect(closed).not.toContain(`>${version}<`);
 });
+
+test("French location panels use the available height without a source banner", async () => {
+	const { installTestDom } = await import("../testDom");
+	installTestDom("http://localhost/verse");
+	const { render, fireEvent, cleanup } = await import(
+		"@testing-library/react/pure"
+	);
+	const css = await Bun.file(
+		new URL("../../styles/index.css", import.meta.url),
+	).text();
+	expect(css).toMatch(
+		/\.scripture-picker\s*\{\s*height: calc\(100dvh - 100% - /,
+	);
+	const { container } = render(<NavigationBar {...props} language="fr" />);
+	try {
+		for (const kind of ["book", "chapter", "verse"]) {
+			const id = `navigation-${kind}-selector`;
+			const trigger = container.querySelector(`[aria-controls="${id}"]`);
+			if (!trigger) throw new Error(`Missing ${kind} trigger`);
+			fireEvent.click(trigger);
+			const panel = container.querySelector(`#${id}`);
+			expect(panel?.classList.contains("scripture-picker")).toBe(true);
+			expect(panel?.className).not.toMatch(/aspect-square|max-h-/);
+			expect(panel?.textContent).not.toContain("ANJC Production");
+			expect(panel?.querySelector("a")).toBeNull();
+			if (kind === "book") expect(panel?.textContent).toContain("Genèse");
+		}
+	} finally {
+		cleanup();
+	}
+});

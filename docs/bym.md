@@ -1,6 +1,6 @@
 # French BYM reader
 
-Select French to read BYM in the main reader. The reader uses the displayed chapter and verse numbers to look up BYM text. Those numbers can differ between editions. A missing reference gets a French notice. Use the standard book, chapter and verse picker for all languages. The attribution links to [Bible de Yéhoshoua ha Mashiah, ANJC Production](https://bym.bible). Keep Davar free and retain that credit on both clients.
+Select French to read BYM in the main reader. The reader uses the displayed chapter and verse numbers to look up BYM text. Those numbers can differ between editions. A missing reference gets a French notice. Use the standard book, chapter and verse picker for all languages. Settings → Text Sources links to [Bible de Yéhoshoua ha Mashiah, ANJC Production](https://bym.bible). Keep Davar free and retain that credit on both clients.
 
 ## Rebuild
 

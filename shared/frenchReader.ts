@@ -82,10 +82,6 @@ export function requestFrenchBook(id: string, read: (path: string) => Promise<By
 
 const unavailableTranslation = "Traduction BYM indisponible pour cette référence.";
 
-export function hasBymText(language?: string, translation?: string) {
-  return language === "fr" && !!translation?.trim() && translation !== unavailableTranslation;
-}
-
 export function frenchVerses<T extends { verse: number; chapter: number }>(
   rows: T[], id: string, chapter: number, edition: FrenchEdition | null,
 ): T[] {

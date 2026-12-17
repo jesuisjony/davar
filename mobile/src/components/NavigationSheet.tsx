@@ -1,4 +1,3 @@
-import { BymAttribution } from "./BymReader";
 import { frenchTitle } from "@davar/shared/frenchReader";
 import { NAVIGATION_DOCK_HEIGHT, getNavigationDockBottomInset } from "@/src/constants/navigationDock";
 import React, {
@@ -461,7 +460,6 @@ const NavigationSheetComponent = (
             </Pressable>
           </View>
         </View>
-        {language === "fr" && <BymAttribution style={styles.hint} />}
         {searchVisible && (
           <TextInput
             autoFocus
