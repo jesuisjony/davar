@@ -1,3 +1,4 @@
+import { bymCredit, bymUrl } from "@davar/shared/bym";
 import {
 	ATTRIBUTION_KEYS,
 	TEXT_SOURCE_KEYS,
@@ -28,7 +29,20 @@ export function SourcesScreen({
 							{t(`home.sources.${key}Label`)}
 						</h2>
 						<p>
-							{t(`home.sources.${key}Value`)}
+							{key === "frenchTranslation" ? (
+								<a
+									href={bymUrl}
+									target="_blank"
+									rel="noreferrer"
+									className="underline underline-offset-4"
+									lang="fr"
+									dir="ltr"
+								>
+									{bymCredit}
+								</a>
+							) : (
+								t(`home.sources.${key}Value`)
+							)}
 							{key === "dictionary" ? t("home.sources.dictionaryNote") : null}
 						</p>
 						{key === "besorah" && (

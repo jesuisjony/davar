@@ -501,6 +501,7 @@
     "sources": {
       "hebrewTextLabel": "טקסט עברי",
       "hebrewTextValue": "מסורה וקומראן",
+      "frenchTranslationLabel": "תרגום לצרפתית",
       "dictionaryLabel": "מילון",
       "dictionaryValue": "סטרונג, BDB, מותאם",
       "dictionaryNote": " (מילים נבחרות)",

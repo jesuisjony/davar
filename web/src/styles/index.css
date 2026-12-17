@@ -19,6 +19,10 @@
 		-6px -6px 12px var(--neomorph-shadow-light);
 }
 
+.scripture-picker {
+	height: calc(100dvh - 100% - 3rem - env(safe-area-inset-bottom));
+}
+
 .scripture-navigation {
 	display: grid;
 	width: fit-content;

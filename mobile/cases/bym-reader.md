@@ -2,8 +2,8 @@
 id: bym-reader
 title: Open the French BYM reader
 description: >
-  Choosing French keeps Settings open. The standard picker shows localized books and BYM attribution and closes back to the same verse.
-ticket: "585"
+  French book names appear in the picker. The BYM credit belongs in Text Sources alone.
+ticket: "639"
 ---
 steps:
   - app.deeplink: "davar://verse"
@@ -16,13 +16,17 @@ steps:
   - app.deeplink: "davar://verse-detail?id=genesis-2-1"
   - app.wait: "route:verse-detail"
   - app.see: { testId: reading-location-chip, text: "Genèse · ⁦2⁩" }
-  - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production" }
+  - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production", absent: true }
   - app.press: "#reading-location-chip"
   - app.see: { testId: navigation-bcv-picker }
-  - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production" }
+  - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production", absent: true }
   - app.see: { text: "Exode" }
   - app.press: "#navigation-close-button"
   - app.see: { testId: reading-location-chip, text: "Genèse · ⁦2⁩" }
+  - app.deeplink: "davar://sources"
+  - app.wait: "route:sources"
+  - app.see: { text: "Traduction française" }
+  - app.see: { text: "Bible de Yéhoshoua ha Mashiah, ANJC Production" }
 
 expected: |
-  Choosing French keeps Settings open. The standard picker shows localized books and BYM attribution and closes back to the same verse.
+  French book names appear in the picker. The BYM credit belongs in Text Sources alone.

@@ -501,6 +501,7 @@
     "sources": {
       "hebrewTextLabel": "Texte hébreu",
       "hebrewTextValue": "Texte massorétique et Qumrân",
+      "frenchTranslationLabel": "Traduction française",
       "dictionaryLabel": "Dictionnaire",
       "dictionaryValue": "Strong, BDB et définitions personnalisées",
       "dictionaryNote": " (certains mots)",

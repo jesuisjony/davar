@@ -1,4 +1,3 @@
-import { BymAttribution } from "./BymReader";
 import { frenchTitle } from "@davar/shared/frenchReader";
 import { APP_VERSION } from "@davar/shared/appVersion";
 import {
@@ -515,7 +514,7 @@ export function NavigationBar({
 			<section
 				id={`navigation-${kind}-selector`}
 				aria-labelledby={titleId}
-				className={`navigation-surface absolute left-1/2 top-full z-30 mt-3 flex aspect-square max-w-[calc(100vw-32px)] -translate-x-1/2 flex-col gap-2 border border-[var(--neomorph-border)] p-3 sm:left-auto sm:end-0 sm:translate-x-0 ${isChapter ? "w-[280px]" : "w-[232px]"}`}
+				className={`navigation-surface scripture-picker absolute left-1/2 top-full z-30 mt-3 flex max-w-[calc(100vw-32px)] -translate-x-1/2 flex-col gap-2 border border-[var(--neomorph-border)] p-3 ${isChapter ? "w-[280px]" : "w-[232px]"}`}
 				onWheelCapture={(event) => event.stopPropagation()}
 				onTouchMoveCapture={(event) => event.stopPropagation()}
 			>
@@ -576,7 +575,7 @@ export function NavigationBar({
 			<section
 				id="navigation-book-selector"
 				aria-labelledby={titleId}
-				className="navigation-surface absolute left-1/2 top-full z-30 mt-3 flex max-h-[min(440px,calc(100dvh-220px))] w-[300px] max-w-[calc(100vw-32px)] -translate-x-1/2 flex-col gap-2 border border-[var(--neomorph-border)] p-3 sm:left-auto sm:end-0 sm:translate-x-0"
+				className="navigation-surface scripture-picker absolute left-1/2 top-full z-30 mt-3 flex w-[300px] max-w-[calc(100vw-32px)] -translate-x-1/2 flex-col gap-2 border border-[var(--neomorph-border)] p-3"
 				onWheelCapture={(event) => event.stopPropagation()}
 				onTouchMoveCapture={(event) => event.stopPropagation()}
 			>
@@ -599,7 +598,6 @@ export function NavigationBar({
 						/>
 					</div>
 				</div>
-				{language === "fr" && <BymAttribution />}
 				<div
 					ref={bookListRef}
 					className="min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-xl bg-[var(--navigation-bg)] p-1"
@@ -714,7 +712,7 @@ export function NavigationBar({
 					</div>
 				</nav>
 			</div>
-			<div className="relative mx-auto w-fit max-w-full">
+			<div className="mx-auto w-fit max-w-full">
 				<div
 					id="scripture-navigation"
 					className="scripture-navigation navigation-surface"
@@ -804,10 +802,10 @@ export function NavigationBar({
 						</nav>
 					</div>
 				</div>
-				{(openMenu === "chapter" || openMenu === "verse") &&
-					renderNumberSelector(openMenu)}
-				{openMenu === "book" && renderBookSelector()}
 			</div>
+			{(openMenu === "chapter" || openMenu === "verse") &&
+				renderNumberSelector(openMenu)}
+			{openMenu === "book" && renderBookSelector()}
 
 			{openMenu === "settings" && (
 				<section

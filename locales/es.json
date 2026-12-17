@@ -501,6 +501,7 @@
     "sources": {
       "hebrewTextLabel": "Texto hebreo",
       "hebrewTextValue": "Masorético y Qumrán",
+      "frenchTranslationLabel": "Traducción al francés",
       "dictionaryLabel": "Diccionario",
       "dictionaryValue": "Strong, BDB, personalizado",
       "dictionaryNote": " (palabras seleccionadas)",
