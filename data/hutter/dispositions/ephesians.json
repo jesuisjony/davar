@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "ephesians",
+  "dispositions": [
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:44beaca47dbedfc4",
+      "text_sha256": "38899c29b166755b9d8890f0c58289c6ec41d372cbfd0062f3b752f9b10cddde",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "Line three joins the preposition to the sons with maqaf. The final noun ends in dalet-waw-taw, with no intervening yod after resh.",
+      "disposition": "corrected",
+      "correction": 42
+    }
+  ]
+}

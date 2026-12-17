@@ -137,3 +137,19 @@ def test_duplicate_page_decision_requires_both_hashes():
     assert not disp.validate(*args)
     index[pages[1]]["sha256"] = "b"
     assert "duplicate page evidence changed" in disp.validate(*args)[0]
+
+
+def test_page_queue_mapping_tracks_reviewed_text_and_pointing_status():
+    ledger = read(ROOT / LEDGER)["corrections"]
+    rows = [r for r in ledger if r.get("issue") == 622]
+    assert {(r["book"], r["chapter"], r["verse"]) for r in rows} >= {
+        ("acts", 2, 42), ("acts", 8, 32), ("acts", 19, 33), ("acts", 24, 22),
+        ("ephesians", 5, 6), ("galatians", 4, 19),
+    }
+    for row in rows:
+        mapping = read(ROOT / f"data/hutter/strong_mappings/{row['book']}.json")
+        verse = next(v for c in mapping["chapters"] if c["chapter"] == row["chapter"]
+                     for v in c["verses"] if v["verse"] == row["verse"])
+        assert verse["hebrew"] == row["after"]
+        assert verse["transcription_review"]["status"] == row["review_status"]
+        assert verse["transcription_review"]["source_image_sha256"] == row["source_image_sha256"]

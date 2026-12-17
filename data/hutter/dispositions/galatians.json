@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "galatians",
+  "dispositions": [
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:32bb41ababc59dbb",
+      "text_sha256": "2e5a86a6ce44a9d0b74e02208879d3a2706c4193b0f606f5d240ff426a4601f6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/galatians/000030.png",
+        "sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743"
+      },
+      "rationale": "The first word has qamats and patah. A waw follows the aleph of the third word. The lamed prefix and both final lameds of the next word are distinct.",
+      "disposition": "corrected",
+      "correction": 43
+    }
+  ]
+}
