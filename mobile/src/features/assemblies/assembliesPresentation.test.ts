@@ -1,4 +1,5 @@
 import {describe, expect, test} from "bun:test";
+import {qahalOnboardingStep, qahalPathUpdate} from "@davar/shared/qahalQuestions";
 import {assemblyDistanceBand, assemblyMembershipLabel, assembliesErrorMessage, canCreateAssembly, canRequestAssembly, canSeeEndorsements, createAssemblyLabel, hasAssemblyLocation, notificationText, type PinnedAssemblies, pinnedAssemblyIds, unpinnedAssemblies} from "@davar/shared/assembliesPresentation";
 import {createAssembliesClient} from "@davar/shared/assembliesClient";
 import {isCompleteAccessCode, normalizeAccessCode} from "@davar/shared/assemblyAccessCode";
@@ -15,6 +16,18 @@ function english(key: string) {
 const account: Account = {id: "qa", display_name: "QA", admitted: true, onboarding_complete: true, leader_verified: false, providers: ["email"], profile: {experience: "experienced", gender: "female"}, settings: {}, settings_version: 0, consultations_remaining: 1, discoverable: false, contact_visible: false};
 const assembly: Assembly = {id: "local", name: "QA", kind: "in_person", city: "City", can_manage: false, member_state: "not_member", distance_km: null, meeting_url: null, established_year: null, leader_name: null, member_count: 0};
 describe("shared Assemblies behavior on mobile", () => {
+  test("Back from the name step revisits Starting question 3 and changing paths asks the full set", () => {
+    const profile = {experience: "starting" as const, answers: {"1": true, "3": false}};
+    const name = qahalOnboardingStep(profile);
+    expect(name.step).toBe("name");
+    const previous = qahalOnboardingStep(profile, name.index - 1);
+    expect(previous.next).toBe("3");
+    expect(qahalOnboardingStep(profile, previous.forward).step).toBe("name");
+    const leader = qahalPathUpdate(profile, "leader").profile;
+    const first = qahalOnboardingStep(leader);
+    expect(first.next).toBe("1");
+    expect(first.questions).toEqual(["1", "2", "3", "4", "5", "6", "7"]);
+  });
   test("nearby distance bands have translations at each boundary", () => {
     expect([0, 0.9, 1, 4.9, 5, 24.9, 25, 100].map(km => english(assemblyDistanceBand(km)))).toEqual([
       "Under 1 km", "Under 1 km", "1–5 km", "1–5 km", "5–25 km", "5–25 km", "25+ km", "25+ km",

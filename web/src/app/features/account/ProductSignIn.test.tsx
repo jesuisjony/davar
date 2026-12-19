@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import { afterEach, expect, mock, spyOn, test } from "bun:test";
 import { capabilitiesStore } from "../../hooks/useProductCapabilities";
 import { productApi } from "../../services/productApi";
@@ -10,6 +11,7 @@ const { cleanup, fireEvent, render, waitFor } = await import(
 );
 
 afterEach(() => {
+	telegram.enabled = false;
 	cleanup();
 	mock.restore();
 });
@@ -51,6 +53,7 @@ async function signIn() {
 }
 
 test("sign-in shows brand marks and only offers available providers", async () => {
+	telegram.enabled = true;
 	const { ui, request } = await signIn();
 	for (const name of ["Google", "Apple", "Facebook", "Telegram", "X"]) {
 		const button = ui.getByRole("button", { name });
@@ -65,6 +68,7 @@ test("sign-in shows brand marks and only offers available providers", async () =
 
 test("empty and malformed email stay local, then a valid email sends one magic link", async () => {
 	const { ui, status, request } = await signIn();
+	expect(ui.queryByRole("button", { name: "Telegram" })).toBeNull();
 	const input = ui.getByLabelText("Email");
 	const send = ui.getByRole("button", { name: "Send magic link" });
 	const emailRequests = () =>

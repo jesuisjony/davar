@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import { afterEach, beforeEach, describe, expect, spyOn, test } from "bun:test";
 import { Window } from "happy-dom";
 
@@ -98,6 +99,7 @@ beforeEach(() => {
 	});
 });
 afterEach(() => {
+	telegram.enabled = false;
 	cleanup();
 	request.mockRestore();
 });
@@ -114,13 +116,18 @@ describe("Assemblies discovery and membership UI", () => {
 		const ui = render(workspace(reader));
 		await ui.findByRole("heading", { name: "Local QA" });
 		fireEvent.click(ui.getByRole("button", { name: "Widen area" }));
-		await waitFor(() => expect(request.mock.calls.at(-1)?.[0]).toContain("radius_km=30"));
+		await waitFor(() =>
+			expect(request.mock.calls.at(-1)?.[0]).toContain("radius_km=30"),
+		);
 		fireEvent.click(ui.getByRole("button", { name: "Online" }));
 		expect(ui.queryByRole("button", { name: "Widen area" })).toBeNull();
 	});
 	test("entering Discover loads local assemblies and translates membership states", async () => {
+		telegram.enabled = true;
 		const ui = render(workspace(reader));
-		expect(ui.getByRole("button", { name: "Discover" }).getAttribute("aria-pressed")).toBe("true");
+		expect(
+			ui.getByRole("button", { name: "Discover" }).getAttribute("aria-pressed"),
+		).toBe("true");
 		expect(request).toHaveBeenCalledTimes(1);
 		await waitFor(() =>
 			expect(ui.getByRole("heading", { name: "Local QA" })).toBeTruthy(),
@@ -132,6 +139,21 @@ describe("Assemblies discovery and membership UI", () => {
 		expect(
 			ui.getByLabelText("Share my Telegram contact").hasAttribute("disabled"),
 		).toBe(true);
+	});
+	test("Settings hides Telegram even for an already linked account", async () => {
+		const ui = render(
+			workspace({
+				...reader,
+				providers: ["email", "telegram"],
+				settings: { telegram_notifications: true },
+			}),
+		);
+		await ui.findByRole("heading", { name: "Local QA" });
+		fireEvent.click(ui.getByRole("button", { name: "Settings" }));
+		fireEvent.click(ui.getByText("Linked identities"));
+		expect(ui.getByText("email")).toBeTruthy();
+		expect(ui.queryByText(/telegram/i)).toBeNull();
+		expect(ui.queryByLabelText(/telegram/i)).toBeNull();
 	});
 	test("nearby visibility changes only name and city sharing", async () => {
 		const ui = render(workspace(reader));
@@ -401,6 +423,9 @@ describe("Assemblies discovery and membership UI", () => {
 		const ui = render(workspace(reader));
 		fireEvent.click(ui.getByRole("button", { name: "Discover" }));
 		await waitFor(() => expect(ui.getByText(/Shared contact/)).toBeTruthy());
+		expect(ui.queryByRole("link", { name: "Contact" })).toBeNull();
+		telegram.enabled = true;
+		ui.rerender(workspace(reader));
 		expect(ui.getAllByRole("link", { name: "Contact" })).toHaveLength(1);
 		expect(ui.getByRole("link", { name: "Contact" }).getAttribute("href")).toBe(
 			"tg://user?id=990000000001",
@@ -440,6 +465,14 @@ describe("My assemblies and discovery", () => {
 		);
 		expect(ui.getByRole("heading", { name: "Online Mine" })).toBeTruthy();
 		expect(ui.getByText(/Online · Member/)).toBeTruthy();
+		fireEvent.click(ui.getByRole("button", { name: "Leave assembly" }));
+		expect(
+			ui.getByText("Are you sure you want to leave Online Mine?"),
+		).toBeTruthy();
+		fireEvent.click(ui.getByRole("button", { name: "Cancel" }));
+		expect(request.mock.calls.some(([path]) => path.endsWith("/leave"))).toBe(
+			false,
+		);
 		expect(ui.getByRole("button", { name: "Leave assembly" })).toBeTruthy();
 		fireEvent.click(ui.getByRole("button", { name: "Discover" }));
 		expect(
@@ -621,7 +654,7 @@ describe("Assemblies leader path and notifications", () => {
 		cleanup();
 		for (const account of [applicant, verified]) {
 			const ui = render(workspace(account));
-		fireEvent.click(ui.getByRole("button", { name: "My assemblies" }));
+			fireEvent.click(ui.getByRole("button", { name: "My assemblies" }));
 			await waitFor(() =>
 				expect(
 					ui.getByText("You have not joined an assembly yet."),
@@ -673,6 +706,7 @@ describe("Assemblies leader path and notifications", () => {
 		expect(endorsement?.[1]?.body).toEqual({ leader_id: "ana" });
 	});
 	test("Telegram notifications turn off in place and turn on through Telegram consent", async () => {
+		telegram.enabled = true;
 		const enabled: Account = {
 			...reader,
 			providers: ["telegram"],
@@ -705,7 +739,9 @@ describe("Assemblies leader path and notifications", () => {
 		).toEqual({ method: "PATCH", body: { enabled: false } });
 		ui.rerender(workspace(disabled, onAccount));
 		expect(
-			ui.getByRole("switch", { name: "Telegram notifications" }).getAttribute("aria-checked"),
+			ui
+				.getByRole("switch", { name: "Telegram notifications" })
+				.getAttribute("aria-checked"),
 		).toBe("false");
 		fireEvent.click(ui.getByLabelText("Telegram notifications"));
 		await waitFor(() =>
@@ -856,6 +892,63 @@ describe("Assemblies invitation UI", () => {
 	});
 });
 
+test("Back revisits saved steps and switching from Leader to Starting replaces the answers", async () => {
+	let current: Account = {
+		...reader,
+		onboarding_complete: false,
+		profile: {
+			...reader.profile,
+			gender: "male",
+			experience: "leader",
+			visibility_reviewed: false,
+		},
+	};
+	const ui = render(workspace(current, updated));
+	function updated(account: Account) {
+		current = account;
+		ui.rerender(workspace(current, updated));
+	}
+	request.mockImplementation(async (path, options) => {
+		if (path !== "/account") throw new Error("Unexpected request");
+		const body = options?.body as Partial<Account>;
+		return {
+			...current,
+			profile: { ...current.profile, ...body.profile },
+		} as never;
+	});
+	const click = (name: string) =>
+		fireEvent.click(ui.getByRole("button", { name }));
+	click("Back");
+	expect(
+		ui.getByText("Choose your city. Discovery uses an approximate area."),
+	).toBeTruthy();
+	click("Back");
+	expect(
+		ui.getByRole("button", { name: "Male" }).getAttribute("aria-pressed"),
+	).toBe("true");
+	for (let question = 7; question > 0; question--) {
+		click("Back");
+		expect(
+			ui.getByText(`Question ${question} of 7 · Progress saved`),
+		).toBeTruthy();
+	}
+	click("Back");
+	expect(ui.queryByRole("button", { name: "Back" })).toBeNull();
+	click("Starting");
+	await ui.findByText("Question 1 of 2 · Progress saved");
+	click("Yes");
+	await ui.findByText("Question 2 of 2 · Progress saved");
+	click("Back");
+	expect(
+		ui.getByRole("button", { name: "Yes" }).getAttribute("aria-pressed"),
+	).toBe("true");
+	click("No");
+	await ui.findByText("Question 2 of 2 · Progress saved");
+	click("Yes");
+	await ui.findByRole("button", { name: "Female" });
+	expect(current.profile.answers).toEqual({ "1": false, "3": true });
+});
+
 test("Starting onboarding preserves negative answers and progresses through name, city and visibility", async () => {
 	let current: Account = {
 		...reader,
@@ -892,7 +985,9 @@ test("Starting onboarding preserves negative answers and progresses through name
 		expect(ui.getByText("Question 2 of 2 · Progress saved")).toBeTruthy(),
 	);
 	expect(current.profile.answers?.["1"]).toBe(false);
-	expect(ui.getByRole("button", { name: "No" }).getAttribute("aria-pressed")).toBe("false");
+	expect(
+		ui.getByRole("button", { name: "No" }).getAttribute("aria-pressed"),
+	).toBe("false");
 	fireEvent.click(ui.getByRole("button", { name: "Yes" }));
 	await waitFor(() =>
 		expect(ui.getByRole("button", { name: "Male" })).toBeTruthy(),
@@ -1025,7 +1120,9 @@ describe("Hebrew assemblies workspace", () => {
 				language="he"
 			/>,
 		);
-		fireEvent.click(ui.getByRole("button", { name: he.assemblies.sections.mine }));
+		fireEvent.click(
+			ui.getByRole("button", { name: he.assemblies.sections.mine }),
+		);
 		expect(await ui.findByText(he.assemblies.mine.empty)).toBeTruthy();
 		fireEvent.click(
 			ui.getByRole("button", { name: he.assemblies.sections.discover }),
@@ -1091,9 +1188,28 @@ describe("Qahal v2 owner decisions", () => {
 		};
 		request.mockImplementation(async (path, options) => {
 			if (path === "/assemblies/local/members" && options?.method === "POST") {
+				if ((options.body as { username: string }).username === "David") {
+					throw new ProductApiError("ambiguous_member", 409);
+				}
 				return { id: "m-added", state: "member" } as never;
 			}
-			if (path.endsWith("/members")) return { memberships: [] } as never;
+			if (path.endsWith("/members"))
+				return {
+					memberships: [
+						{
+							id: "other",
+							state: "member",
+							user: { name: "David" },
+							is_leader: false,
+						},
+						{
+							id: "leader",
+							state: "member",
+							user: { name: "David" },
+							is_leader: true,
+						},
+					],
+				} as never;
 			if (path === "/assemblies/local") return managedLocal as never;
 			return { assemblies: [managedLocal], people: [] } as never;
 		});
@@ -1108,6 +1224,19 @@ describe("Qahal v2 owner decisions", () => {
 		fireEvent.click(ui.getByRole("button", { name: "People" }));
 		fireEvent.click(ui.getByRole("button", { name: "Add person" }));
 		const input = ui.getByLabelText("Username");
+		expect(ui.getAllByText("Leader · verified")).toHaveLength(1);
+		fireEvent.change(input, { target: { value: "David" } });
+		const buttons = ui.getAllByRole("button", { name: "Add person" });
+		fireEvent.click(buttons[buttons.length - 1]);
+		await waitFor(() =>
+			expect(ui.getByRole("dialog").textContent).toContain(
+				"Several accounts match this name.",
+			),
+		);
+		expect((ui.getByLabelText("Username") as HTMLInputElement).value).toBe(
+			"David",
+		);
+		expect(ui.queryByText("Person added to the assembly.")).toBeNull();
 		fireEvent.change(input, { target: { value: "@miriam_handle" } });
 		const submitButtons = ui.getAllByRole("button", { name: "Add person" });
 		fireEvent.click(submitButtons[submitButtons.length - 1]);
@@ -1120,6 +1249,9 @@ describe("Qahal v2 owner decisions", () => {
 						(opts.body as { username: string })?.username === "@miriam_handle",
 				),
 			).toBe(true),
+		);
+		await waitFor(() =>
+			expect(ui.getByText("Person added to the assembly.")).toBeTruthy(),
 		);
 	});
 });
@@ -1168,6 +1300,7 @@ test("used email links offer a new link without requiring an access code", async
 });
 
 test("opening the email in a fresh tab redeems the invitation and opens assemblies", async () => {
+	telegram.enabled = true;
 	const { screen, webSession } = await assembliesSignIn();
 	const first = render(screen);
 	fireEvent.change(await first.findByRole("textbox", { name: "Access code" }), {

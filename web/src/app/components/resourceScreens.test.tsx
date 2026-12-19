@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import { afterEach, expect, type Mock, spyOn, test } from "bun:test";
 import type { Article } from "@davar/shared/productContracts";
 import { translate } from "../hooks/useTranslation";
@@ -6,6 +7,7 @@ import { installTestDom } from "../testDom";
 import { CommentarySourcesScreen } from "./CommentarySourcesScreen";
 import { ConnectScreen } from "./ConnectScreen";
 import { DonationPage } from "./DonationPage";
+import { FeedbackScreen } from "./FeedbackScreen";
 import { SupportScreen } from "./SupportScreen";
 import { SourcesScreen } from "./SourcesScreen";
 
@@ -21,6 +23,7 @@ const originalPublicApiUrl = process.env.PUBLIC_API_URL;
 let request: Mock<typeof productApi.request> | null = null;
 
 afterEach(() => {
+	telegram.enabled = false;
 	cleanup();
 	request?.mockRestore();
 	request = null;
@@ -46,7 +49,23 @@ const article: Article = {
 	revision: "1",
 };
 
+test("support, feedback and donations have no Telegram links during email-only launch", () => {
+	const ui = render(
+		<>
+			<SupportScreen language="en" onBack={() => {}} />
+			<FeedbackScreen language="en" onBack={() => {}} />
+			<DonationPage language="en" onBack={() => {}} />
+		</>,
+	);
+	expect(ui.container.querySelector('a[href^="https://t.me/"]')).toBeNull();
+	expect(
+		ui.container.querySelectorAll('a[href="mailto:hi@davar.bible"]'),
+	).toHaveLength(2);
+	expect(ui.queryByText(/Telegram/i)).toBeNull();
+});
+
 test("donate is a flat list of giving links", () => {
+	telegram.enabled = true;
 	const ui = render(<DonationPage language="en" onBack={() => {}} />);
 	expect(ui.getByRole("heading", { name: "Donate" })).toBeTruthy();
 	expect(
@@ -103,6 +122,7 @@ test("resource copy is translated in Spanish and Hebrew", () => {
 });
 
 test("support focuses the email and keeps telegram quiet", async () => {
+	telegram.enabled = true;
 	const ui = render(<SupportScreen language="en" onBack={() => {}} />);
 	expect(ui.getByRole("heading", { name: "Support" })).toBeTruthy();
 	expect(ui.getByText("hi@davar.bible")).toBeTruthy();
