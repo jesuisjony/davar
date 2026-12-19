@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.80.7](https://github.com/jesuisjony/davar/compare/v1.80.6...v1.80.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* **assemblies:** prevent ambiguous adds and prepare the email-only launch ([#646](https://github.com/jesuisjony/davar/issues/646)) ([2331282](https://github.com/jesuisjony/davar/commit/2331282b6a6462311b5c925070cee4244b84eb9d))
+
 ## [1.80.6](https://github.com/jesuisjony/davar/compare/v1.80.5...v1.80.6) (2026-12-17)
 
 
