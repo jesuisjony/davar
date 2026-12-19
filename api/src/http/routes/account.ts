@@ -11,6 +11,7 @@ import {
 } from "../../services/profiles.js";
 import { applySettings, SETTING_KEYS } from "../../services/settings.js";
 import { redeemAdmission } from "../../services/admissions.js";
+import { deleteAccount } from "../../services/accounts.js";
 import {
 	cachedCitySearch,
 	resolveCitySelection,
@@ -97,6 +98,14 @@ accountRoutes.get("/account", async (c) => {
 	const { db, config, env } = c.get("deps");
 	const user = await requireUser(db, config, c);
 	return c.json(await accountShape(db, config, user.id, env));
+});
+
+accountRoutes.delete("/account", async (c) => {
+	const { db, config } = c.get("deps");
+	const user = await requireUser(db, config, c);
+	await checkRateLimit(db, `delete-account/${user.id}`, 10);
+	await deleteAccount({ db, config }, user.id);
+	return c.body(null, 204);
 });
 
 accountRoutes.patch("/account", async (c) => {

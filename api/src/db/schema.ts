@@ -70,12 +70,13 @@ export const authAttempts = pgTable("auth_attempts", {
 	expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
 	consumedAt: timestamp("consumed_at", { withTimezone: true }),
 	email: text("email"),
+	emailDigest: text("email_digest"),
 	notificationConsentRequested: boolean("notification_consent_requested")
 		.notNull()
 		.default(false),
 	createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 	updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
-});
+}, (table) => [index("auth_attempts_email_digest_idx").on(table.emailDigest)]);
 
 export const handoffs = pgTable("handoffs", {
 	id: uuid("id").primaryKey().defaultRandom(),
