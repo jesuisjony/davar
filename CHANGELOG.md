@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.0](https://github.com/jesuisjony/davar/compare/v1.80.7...v1.81.0) (2026-12-19)
+
+
+### Features
+
+* **assemblies:** let members delete their accounts safely ([#648](https://github.com/jesuisjony/davar/issues/648)) ([fc73635](https://github.com/jesuisjony/davar/commit/fc73635229d749077330b09f717f6f97a145d4f6))
+
 ## [1.80.7](https://github.com/jesuisjony/davar/compare/v1.80.6...v1.80.7) (2026-12-19)
 
 
