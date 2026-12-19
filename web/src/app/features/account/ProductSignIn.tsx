@@ -1,3 +1,4 @@
+import { visibleProvider } from "@davar/shared/telegram";
 import { CircleCheck } from "lucide-react";
 import {
 	type Account,
@@ -108,6 +109,7 @@ export function ProductSignIn({
 				</p>
 				<div className="flex flex-col gap-3">
 					{SIGN_IN_PROVIDERS.filter((id) => id !== "email").map((id) => {
+						if (!visibleProvider(id)) return null;
 						const { label, paths } = brands[id];
 						return (
 							<ProductButton

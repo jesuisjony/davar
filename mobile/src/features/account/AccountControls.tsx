@@ -1,3 +1,4 @@
+import { visibleProvider } from "@davar/shared/telegram";
 import { useState } from "react";
 import { productApi, useSession } from "./session";
 import { SignIn } from "./SignIn";
@@ -32,10 +33,11 @@ export function AccountControls() {
 		}
 	}
 	if (!account || !account.providers.length) return <SignIn link={!!account} />;
+	const methods = account.providers.filter(visibleProvider).join(", ");
 	return (
 		<Card>
 			<Copy>{account.display_name}</Copy>
-			<Copy>Sign-in methods: {account.providers.join(", ")}</Copy>
+			{methods ? <Copy>Sign-in methods: {methods}</Copy> : null}
 			{error ? <Copy>{error}</Copy> : null}
 			<Action
 				label="Save reading settings to account"

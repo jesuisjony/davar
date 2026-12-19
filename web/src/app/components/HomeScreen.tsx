@@ -7,7 +7,8 @@ import {
 	Shield,
 } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
-import { getSupportTelegramUrl, useTranslation } from "../hooks/useTranslation";
+import { supportUrl } from "@davar/shared/settingsResources";
+import { useTranslation } from "../hooks/useTranslation";
 import { PlayStoreBadge } from "./PlayStoreBadge";
 
 interface HomeScreenProps {
@@ -100,7 +101,7 @@ export function HomeScreen({
 		{
 			label: t("home.aboutItems.support"),
 			Icon: MessageCircle,
-			href: getSupportTelegramUrl(language),
+			href: supportUrl(),
 			target: "_blank",
 		},
 		{

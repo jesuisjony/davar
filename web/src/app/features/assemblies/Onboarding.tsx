@@ -2,9 +2,9 @@ import { Check, UserRound } from "lucide-react";
 import { type ReactNode, useState, useEffect, useRef } from "react";
 import type { Account } from "@davar/shared/productContracts";
 import {
-	qahalQuestionIds,
+	qahalPathUpdate,
 	qahalQuestionKey,
-	type qahalOnboardingStep,
+	qahalOnboardingStep,
 } from "@davar/shared/qahalQuestions";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 import { productApi } from "../../services/productApi";
@@ -14,7 +14,6 @@ import { NearbyVisibility } from "./NearbyVisibility";
 import type { AssemblyButton } from "./types";
 
 export function AssemblyOnboarding({
-	step,
 	account,
 	busy,
 	run,
@@ -22,10 +21,9 @@ export function AssemblyOnboarding({
 	city,
 	language,
 }: {
-	step: NonNullable<ReturnType<typeof qahalOnboardingStep>>;
 	account: Account;
 	busy: boolean;
-	city: ReactNode;
+	city: (onSaved: () => void) => ReactNode;
 	button: AssemblyButton;
 	language: AppLanguage;
 	run: (action: () => Promise<void>) => Promise<void>;
@@ -36,8 +34,18 @@ export function AssemblyOnboarding({
 	const [name, setName] = useState(
 		account.display_name === "Reader" ? "" : account.display_name,
 	);
-	const keys = qahalQuestionIds(profile.experience);
-	const next = keys.find((key) => profile.answers?.[key] === undefined);
+	const [cursor, setCursor] = useState<number>();
+	const { step, next, questions: keys, index, forward } =
+		qahalOnboardingStep(profile, cursor);
+	function advance(body: unknown) {
+		return run(async () => {
+			await save(body);
+			setCursor(forward);
+		});
+	}
+	function finishCity() {
+		setCursor((current) => current === index ? undefined : current);
+	}
 	const [hint, setHint] = useState("");
 	const checkingName = step === "name";
 	useNameEffect(() => {
@@ -113,7 +121,7 @@ export function AssemblyOnboarding({
 								t(`assemblies.onboarding.experience.${experience}`),
 								t(hints[experience]),
 								profile.experience === experience,
-								() => run(() => save({ profile: { experience } })),
+								() => advance(qahalPathUpdate(profile, experience)),
 							)}
 						</div>
 					))}
@@ -146,24 +154,18 @@ export function AssemblyOnboarding({
 					{optionRow(
 						t("assemblies.onboarding.yes"),
 						t("assemblies.onboarding.hints.confess"),
-						false,
-						() =>
-							run(() =>
-								save({
-									profile: { answers: { ...profile.answers, [next]: true } },
-								}),
-							),
+						profile.answers?.[next] === true,
+						() => advance({
+							profile: { answers: { ...profile.answers, [next]: true } },
+						}),
 					)}
 					{optionRow(
 						t("assemblies.onboarding.no"),
 						t("assemblies.onboarding.hints.notReady"),
-						false,
-						() =>
-							run(() =>
-								save({
-									profile: { answers: { ...profile.answers, [next]: false } },
-								}),
-							),
+						profile.answers?.[next] === false,
+						() => advance({
+							profile: { answers: { ...profile.answers, [next]: false } },
+						}),
 					)}
 				</div>
 			</div>
@@ -194,21 +196,15 @@ export function AssemblyOnboarding({
 					{optionRow(
 						t("assemblies.gender.male"),
 						null,
-						false,
-						() =>
-							run(() =>
-								save({ display_name: name, profile: { gender: "male" } }),
-							),
+						profile.gender === "male",
+						() => advance({ display_name: name, profile: { gender: "male" } }),
 						!name.trim(),
 					)}
 					{optionRow(
 						t("assemblies.gender.female"),
 						null,
-						false,
-						() =>
-							run(() =>
-								save({ display_name: name, profile: { gender: "female" } }),
-							),
+						profile.gender === "female",
+						() => advance({ display_name: name, profile: { gender: "female" } }),
 						!name.trim() || profile.experience === "leader",
 					)}
 				</div>
@@ -223,7 +219,7 @@ export function AssemblyOnboarding({
 						{t("assemblies.onboarding.cityIntro")}
 					</p>
 				</div>
-				{city}
+				{city(finishCity)}
 			</div>
 		);
 	} else if (step === "visibility") {
@@ -258,5 +254,19 @@ export function AssemblyOnboarding({
 		);
 	}
 
-	return <div key={step === "questions" ? next : step} className="qahal-question">{body}</div>;
+	return (
+		<div key={next ?? step} className="qahal-question">
+			{index > 0 && (
+				<button
+					type="button"
+					className="qahal-back"
+					disabled={busy || !!choice}
+					onClick={() => setCursor(index - 1)}
+				>
+					{t("assemblies.back")}
+				</button>
+			)}
+			{body}
+		</div>
+	);
 }

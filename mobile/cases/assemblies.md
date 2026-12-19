@@ -27,10 +27,11 @@ steps:
   - app.see: { text: "Linked identities" }
   - app.see: { text: "Visible nearby" }
   - app.see: { text: "Show nearby people my name and city." }
-  - app.see: { text: "Share my Telegram contact" }
-  - app.see: { text: "Allow Telegram notifications" }
+  - app.see: { text: "Share my Telegram contact", absent: true }
+  - app.see: { text: "Allow Telegram notifications", absent: true }
   - app.press: "Linked identities"
   - app.see: { testId: sign-in-email }
+  - app.see: { text: "Telegram", absent: true }
   - app.press: "#assemblies-section-discover"
   - app.see: { text: "Linked identities", absent: true }
   - app.see: { testId: assemblies-area-row, timeoutMs: 10000 }
@@ -59,6 +60,10 @@ steps:
   - app.see: { testId: manage-add-person-trigger, timeoutMs: 5000 }
   - app.press: "#manage-add-person-trigger"
   - app.see: { testId: add-person-sheet, timeoutMs: 5000 }
+  - app.type: { testId: add-person-username-input, text: "David" }
+  - app.press: "#add-person-submit-button"
+  - app.see: { text: "Several accounts match this name. Ask the person to request to join." }
+  - app.see: { testId: add-person-sheet }
   - app.type: { testId: add-person-username-input, text: "@Miriam" }
   - app.press: "#add-person-submit-button"
   - app.see: { text: "Miriam", timeoutMs: 5000 }

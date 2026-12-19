@@ -779,6 +779,46 @@ describe("assembly discovery scenarios", () => {
 });
 
 describe("membership scenarios", () => {
+	test("ambiguous display names and identities leave membership unchanged", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Qahal", kind: "online" });
+		const first = await createUser({ displayName: "Miriam" });
+		await testDb().sql`INSERT INTO users (display_name) SELECT NULL FROM generate_series(1, 1000)`;
+		const second = await createUser({ displayName: "@MIRIAM" });
+		await identify(first, "other_name");
+		await identify(second, "second");
+		await createUser({ displayName: "Other_Name" });
+
+		for (const username of ["@miriam", "other_name"]) {
+			const result = await call(app, `/assemblies/${assembly}/members`, lead, "POST", { username });
+			expect(result.status).toBe(409);
+			expect(result.body).toEqual({ error: { code: "ambiguous_member" } });
+		}
+		expect(await memberStates(app, lead, assembly)).toEqual({ [lead.id]: "member" });
+	});
+
+	test("a name and identity on one account match once and only the leader gets the badge", async () => {
+		const { app } = makeTestContext();
+		const lead = await leader();
+		const assembly = await createAssembly(app, lead, { name: "Qahal", kind: "online" });
+		const path = `/assemblies/${assembly}/members`;
+		const invitee = await createUser({ displayName: "Miriam" });
+		await identify(invitee, "miriam");
+		expect((await call(app, path, lead, "POST", { username: "@Miriam" })).status).toBe(201);
+		const namesake = await reader();
+		expect((await call(app, path, lead, "POST", { username: `reader-${namesake.id}` })).status).toBe(201);
+		const { body } = await call(app, path, lead);
+		expect(body.memberships).toContainEqual(expect.objectContaining({
+			is_leader: true,
+			user: expect.objectContaining({ id: lead.id, name: "Reader" }),
+		}));
+		expect(body.memberships).toContainEqual(expect.objectContaining({
+			is_leader: false,
+			user: expect.objectContaining({ id: namesake.id, name: "Reader" }),
+		}));
+	});
+
 	test("join retries are idempotent and cancellation can request again", async () => {
 		const { app } = makeTestContext();
 		const lead = await leader();

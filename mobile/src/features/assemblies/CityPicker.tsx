@@ -7,7 +7,7 @@ import { productApi, useSession } from "../account/session";
 import { Action, Copy, Field } from "../product/ui";
 import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
-export function CityPicker() {
+export function CityPicker({ onSaved }: { onSaved?: () => void }) {
 	const { t } = useTranslation();
 	const [query, setQuery] = useState("");
 	const [{ cities, error }, setSearch] = useState<CitySearch>({ cities: [] });
@@ -23,6 +23,7 @@ export function CityPicker() {
 				body: { selection },
 			});
 			await refresh();
+			onSaved?.();
 			setSearch({ cities: [] });
 		} catch (e) {
 			setSearch({ cities, error: assembliesErrorMessage(e) });

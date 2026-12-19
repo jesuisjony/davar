@@ -1,3 +1,4 @@
+import { telegram, visibleProvider } from "@davar/shared/telegram";
 import { createAssembliesClient } from "@davar/shared/assembliesClient";
 import { assembliesAccess, destinationById } from "@davar/shared/destinations";
 import { Redirect } from "expo-router";
@@ -295,9 +296,15 @@ function AssembliesContent() {
 									await assembliesApi.pinned(account, setPinned);
 								})
 							}
-							onAddPerson={async (username) => {
+							onAddPerson={async (username, onAdded, onError) => {
 								await run(async () => {
-									await assembliesApi.addMember(selected.id, username);
+									try {
+										await assembliesApi.addMember(selected.id, username);
+									} catch (error) {
+										onError(assembliesErrorMessage(error));
+										return;
+									}
+									onAdded();
 									await open(selected, true);
 									await assembliesApi.pinned(account, setPinned);
 								});
@@ -664,7 +671,7 @@ function AssembliesContent() {
 							<ListRow
 								leading={<Link2 size={22} color={colors.primaryDeep} />}
 								title={t("assemblies.workspace.linkedIdentities")}
-								meta={account.providers.join(", ")}
+								meta={account.providers.filter(visibleProvider).join(", ")}
 								onPress={() => setLinking(!linking)}
 							/>
 							{linking ? <SignIn link /> : null}
@@ -684,44 +691,49 @@ function AssembliesContent() {
 										})
 									}
 								/>
-								<ToggleRow
-									title={t("assemblies.workspace.shareContact")}
-									description={
-										!account.providers.includes("telegram")
-											? t("assemblies.workspace.linkTelegram")
-											: t("assemblies.workspace.shareContactCopy")
-									}
-									disabled={busy || !account.providers.includes("telegram")}
-									value={account.contact_visible}
-									onValueChange={(contact_visible) =>
-										void run(async () => {
-											await productApi.request("/account", {
-												method: "PATCH",
-												body: { contact_visible },
-											});
-											await refresh();
-										})
-									}
-								/>
+								{telegram.enabled ? (
+									<ToggleRow
+										title={t("assemblies.workspace.shareContact")}
+										description={
+											!account.providers.includes("telegram")
+												? t("assemblies.workspace.linkTelegram")
+												: t("assemblies.workspace.shareContactCopy")
+										}
+										disabled={busy || !account.providers.includes("telegram")}
+										value={account.contact_visible}
+										onValueChange={(contact_visible) =>
+											void run(async () => {
+												await productApi.request("/account", {
+													method: "PATCH",
+													body: { contact_visible },
+												});
+												await refresh();
+											})
+										}
+									/>
+								) : null}
 							</Card>
 
-							{account.settings.telegram_notifications === true ? (
-								<QuietButton
-									label={t("assemblies.workspace.disableTelegramNotifications")}
-									disabled={busy}
-									onPress={() =>
-										void run(async () => {
-											await productApi.request(
-												"/account/notification_preferences",
-												{ method: "PATCH", body: { enabled: false } },
-											);
-											await refresh();
-										})
-									}
-								/>
-							) : (
-								<SignIn link telegramNotifications />
-							)}
+							{telegram.enabled &&
+								(account.settings.telegram_notifications === true ? (
+									<QuietButton
+										label={t(
+											"assemblies.workspace.disableTelegramNotifications",
+										)}
+										disabled={busy}
+										onPress={() =>
+											void run(async () => {
+												await productApi.request(
+													"/account/notification_preferences",
+													{ method: "PATCH", body: { enabled: false } },
+												);
+												await refresh();
+											})
+										}
+									/>
+								) : (
+									<SignIn link telegramNotifications />
+								))}
 						</>
 					)}
 					<SheetModal

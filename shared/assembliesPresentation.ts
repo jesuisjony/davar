@@ -1,4 +1,4 @@
-import type { Account, Assembly } from "./productContracts";
+import type { Account, Assembly, MembershipRequest } from "./productContracts";
 import { ProductApiError } from "./productClient";
 
 export const assemblySections = ["mine", "discover", "settings"] as const;
@@ -110,6 +110,7 @@ export const ERROR_KEYS = {
   starting_cannot_join: "assemblies.errors.starting_cannot_join",
   already_member_elsewhere: "assemblies.errors.already_member_elsewhere",
   leader_verification_required: "assemblies.errors.leader_verification_required",
+  ambiguous_member: "assemblies.errors.ambiguous_member",
   leader_cannot_leave: "assemblies.errors.leader_cannot_leave",
   request_not_pending: "assemblies.errors.request_not_pending",
   conflict: "assemblies.errors.conflict",
@@ -126,4 +127,16 @@ export const ERROR_KEYS = {
 export function assembliesErrorMessage(error: unknown) {
   if (!(error instanceof ProductApiError)) return "assemblies.errors.connection";
   return keyFor(ERROR_KEYS, error.code, "assemblies.errors.unavailable");
+}
+
+export function assemblyMembers(members: MembershipRequest[], selectedRequestId: string | null) {
+  const acceptedMembers = members.filter((member) => member.state === "member");
+  const pendingRequests = members.filter((member) => member.state === "requested");
+  const activeRequest = pendingRequests.find((member) => member.id === selectedRequestId) ?? null;
+  return { acceptedMembers, pendingRequests, activeRequest };
+}
+
+export function parseEstablishedYear(value: string) {
+  const year = Number.parseInt(value.trim(), 10);
+  return Number.isFinite(year) ? year : null;
 }

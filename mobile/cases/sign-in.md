@@ -11,7 +11,7 @@ steps:
   - app.see: { text: "Google" }
   - app.see: { text: "Apple" }
   - app.see: { text: "Facebook" }
-  - app.see: { text: "Telegram" }
+  - app.see: { text: "Telegram", absent: true }
   - app.see: { text: "X" }
   - app.press: "Send magic link"
   - app.see: { text: "Enter a valid email address, such as name@example.com." }

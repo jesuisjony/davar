@@ -49,11 +49,13 @@ const state: {
 	members: [
 		{
 			id: "m-leader",
+			is_leader: true,
 			state: "member",
 			user: { id: "u-leader", name: "David", gender: "male", age: 38, contact_url: null },
 		},
 		{
 			id: "m-rut",
+			is_leader: false,
 			state: "member",
 			user: { id: "u-rut", name: "Rut", gender: "female", age: 31, contact_url: null },
 		},
@@ -255,9 +257,13 @@ const server = Bun.serve({
 		if (pathname.endsWith("/assemblies/palermo/members") && request.method === "POST") {
 			const body = (await request.json()) as { username?: string };
 			const clean = (body.username ?? "").replace(/^@+/, "").trim() || "Miriam";
+			if (clean === "David") {
+				return Response.json({ error: { code: "ambiguous_member" } }, { status: 409 });
+			}
 			state.members.push({
 				id: `m-${state.members.length + 1}`,
 				state: "member",
+				is_leader: false,
 				user: {
 					id: `u-${state.members.length + 1}`,
 					name: clean,

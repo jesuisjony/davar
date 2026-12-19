@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import {
 	ChevronRight,
 	Globe,
@@ -99,7 +100,7 @@ export function DiscoveryResults({
 								<span className="block qahal-row-title">{person.name}</span>
 								<span className="block qahal-row-meta">{person.area}</span>
 							</span>
-							{person.contact_url ? (
+							{telegram.enabled && person.contact_url ? (
 								<a
 									href={person.contact_url}
 									className="qahal-quiet !text-[13px]"

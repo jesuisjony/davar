@@ -3,7 +3,8 @@ import { useState } from "react";
 import { Text, View } from "react-native";
 import { UserRound } from "lucide-react-native";
 import {
-	qahalQuestionIds,
+	qahalOnboardingStep,
+	qahalPathUpdate,
 	qahalQuestionKey,
 } from "@davar/shared/qahalQuestions";
 import { checkAssemblyName } from "@davar/shared/assemblyName";
@@ -16,6 +17,7 @@ import { CityPicker } from "./CityPicker";
 import {
 	OptionRow,
 	PrimaryButton,
+	QuietButton,
 	ToggleRow,
 	V2Input,
 } from "./v2Ui";
@@ -54,10 +56,14 @@ export function Onboarding() {
 	const [error, setError] = useState("");
 	const [busy, setBusy] = useState(false);
 	const profile = account.profile;
-	const questions = qahalQuestionIds(profile.experience);
-	const next = questions.find((key) => profile.answers?.[key] === undefined);
+	const [cursor, setCursor] = useState<number>();
+	const { step, next, questions, index, forward } =
+		qahalOnboardingStep(profile, cursor);
+	function finishCity() {
+		setCursor((current) => current === index ? undefined : current);
+	}
 	const [hint, setHint] = useState("");
-	const checkingName = !!profile.experience && !next && !profile.gender;
+	const checkingName = step === "name";
 	useNameEffect(() => {
 		if (checkingName) return checkAssemblyName(productApi, name, language, setHint);
 	}, [checkingName, name, language]);
@@ -74,6 +80,7 @@ export function Onboarding() {
 				selected ? new Promise<void>((resolve) => setTimeout(resolve, 240)) : undefined,
 			]);
 			await refresh();
+			if (selected) setCursor(forward);
 		} catch (e) {
 			setError(assembliesErrorMessage(e));
 		} finally {
@@ -83,23 +90,33 @@ export function Onboarding() {
 	}
 
 	const title = t(
-		!profile.experience
+		step === "experience"
 			? "assemblies.onboarding.pathTitle"
 			: next
 				? qahalQuestionKey(next)
-				: !profile.gender
+				: step === "name"
 					? "assemblies.onboarding.nameTitle"
-					: !profile.city
+					: step === "city"
 						? "assemblies.onboarding.cityTitle"
 						: "assemblies.onboarding.visibilityTitle",
 	);
 
 	return (
 		<Animated.View
-			key={next && profile.experience ? next : title}
+			key={next ?? step}
 			entering={FadeIn.duration(320).reduceMotion(ReduceMotion.System)}
 			style={{ gap: 20, paddingTop: 12 }}
 		>
+			{index > 0 && (
+				<QuietButton
+					label={t("assemblies.back")}
+					disabled={busy}
+					onPress={() => {
+						setError("");
+						setCursor(index - 1);
+					}}
+				/>
+			)}
 			<Text
 				accessibilityRole="header"
 				style={{
@@ -114,32 +131,32 @@ export function Onboarding() {
 				{title}
 			</Text>
 			{error ? <Copy>{t(error)}</Copy> : null}
-			{!profile.experience ? (
+			{step === "experience" ? (
 				<>
 					<StepCaption>{t("assemblies.onboarding.pathIntro")}</StepCaption>
 					<View>
 						<OptionRow
 							title={t("assemblies.onboarding.experience.starting")}
 							description={t("assemblies.onboarding.hints.starting")}
-							selected={choice === "starting"}
+							selected={choice ? choice === "starting" : profile.experience === "starting"}
 							disabled={busy}
-							onPress={() => void save({ profile: { experience: "starting" } }, "starting")}
+							onPress={() => void save(qahalPathUpdate(profile, "starting"), "starting")}
 						/>
 						<OptionRow
 							title={t("assemblies.onboarding.experience.experienced")}
 							description={t("assemblies.onboarding.hints.confess")}
-							selected={choice === "experienced"}
+							selected={choice ? choice === "experienced" : profile.experience === "experienced"}
 							disabled={busy}
 							onPress={() =>
-								void save({ profile: { experience: "experienced" } }, "experienced")
+								void save(qahalPathUpdate(profile, "experienced"), "experienced")
 							}
 						/>
 						<OptionRow
 							title={t("assemblies.onboarding.experience.leader")}
 							description={t("assemblies.onboarding.hints.leader")}
-							selected={choice === "leader"}
+							selected={choice ? choice === "leader" : profile.experience === "leader"}
 							disabled={busy}
-							onPress={() => void save({ profile: { experience: "leader" } }, "leader")}
+							onPress={() => void save(qahalPathUpdate(profile, "leader"), "leader")}
 						/>
 					</View>
 				</>
@@ -155,7 +172,7 @@ export function Onboarding() {
 						<OptionRow
 							title={t("assemblies.onboarding.yes")}
 							description={t("assemblies.onboarding.hints.confess")}
-							selected={choice === "yes"}
+							selected={choice ? choice === "yes" : profile.answers?.[next] === true}
 							disabled={busy}
 							onPress={() =>
 								void save({
@@ -166,7 +183,7 @@ export function Onboarding() {
 						<OptionRow
 							title={t("assemblies.onboarding.no")}
 							description={t("assemblies.onboarding.hints.notReady")}
-							selected={choice === "no"}
+							selected={choice ? choice === "no" : profile.answers?.[next] === false}
 							disabled={busy}
 							onPress={() =>
 								void save({
@@ -176,7 +193,7 @@ export function Onboarding() {
 						/>
 					</View>
 				</>
-			) : !profile.gender ? (
+			) : step === "name" ? (
 				<>
 					<V2Input
 						label={t("assemblies.onboarding.nameTitle")}
@@ -189,7 +206,7 @@ export function Onboarding() {
 					<View>
 						<OptionRow
 							title={t("assemblies.gender.male")}
-							selected={choice === "male"}
+							selected={choice ? choice === "male" : profile.gender === "male"}
 							disabled={busy || !name.trim()}
 							onPress={() =>
 								void save({ display_name: name, profile: { gender: "male" } }, "male")
@@ -197,7 +214,7 @@ export function Onboarding() {
 						/>
 						<OptionRow
 							title={t("assemblies.gender.female")}
-							selected={choice === "female"}
+							selected={choice ? choice === "female" : profile.gender === "female"}
 							disabled={busy || !name.trim() || profile.experience === "leader"}
 							onPress={() =>
 								void save({
@@ -208,10 +225,10 @@ export function Onboarding() {
 						/>
 					</View>
 				</>
-			) : !profile.city ? (
+			) : step === "city" ? (
 				<>
 					<StepCaption>{t("assemblies.onboarding.cityPrivacy")}</StepCaption>
-					<CityPicker />
+					<CityPicker onSaved={finishCity} />
 				</>
 			) : (
 				<>

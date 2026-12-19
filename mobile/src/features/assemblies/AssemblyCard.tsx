@@ -1,18 +1,11 @@
 import { type ReactNode, useState } from "react";
 import { Text, View } from "react-native";
 import { LockKeyhole } from "lucide-react-native";
-import {
-	canRequestAssembly,
-} from "@davar/shared/assembliesPresentation";
+import { canRequestAssembly } from "@davar/shared/assembliesPresentation";
 import type { Account, Assembly } from "@davar/shared/productContracts";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { useProductStyle } from "../product/ui";
-import {
-	FactLine,
-	PrimaryButton,
-	QuietButton,
-	SheetModal,
-} from "./v2Ui";
+import { FactLine, PrimaryButton, QuietButton, SheetModal } from "./v2Ui";
 
 export function AssemblyCard({
 	account,
@@ -31,7 +24,7 @@ export function AssemblyCard({
 }) {
 	const { colors, rtl } = useProductStyle();
 	const { t } = useTranslation();
-	const [withdrawOpen, setWithdrawOpen] = useState(false);
+	const [leaveOpen, setLeaveOpen] = useState(false);
 	const meetingUrl = assembly.meeting_url;
 
 	const isRequested = assembly.member_state === "requested";
@@ -177,7 +170,7 @@ export function AssemblyCard({
 						centered
 						disabled={busy}
 						label={t("assemblies.v2.withdraw.action")}
-						onPress={() => setWithdrawOpen(true)}
+						onPress={() => setLeaveOpen(true)}
 					/>
 				) : null}
 				{!assembly.can_manage && isMember ? (
@@ -185,7 +178,7 @@ export function AssemblyCard({
 						centered
 						disabled={busy}
 						label={t("assemblies.card.leave")}
-						onPress={() => onMembership("leave")}
+						onPress={() => setLeaveOpen(true)}
 					/>
 				) : null}
 				{children}
@@ -193,10 +186,12 @@ export function AssemblyCard({
 
 			<SheetModal
 				testID="withdraw-confirm-sheet"
-				visible={withdrawOpen}
-				title={t("assemblies.v2.withdraw.title")}
+				visible={leaveOpen}
+				title={t(
+					isMember ? "assemblies.card.leave" : "assemblies.v2.withdraw.title",
+				)}
 				closeLabel={t("assemblies.v2.close")}
-				onClose={() => setWithdrawOpen(false)}
+				onClose={() => setLeaveOpen(false)}
 			>
 				<Text
 					style={{
@@ -207,16 +202,25 @@ export function AssemblyCard({
 						textAlign: rtl ? "right" : "left",
 					}}
 				>
-					{t("assemblies.v2.withdraw.body", { name: assembly.name })}
+					{t(
+						isMember
+							? "assemblies.v2.leave.body"
+							: "assemblies.v2.withdraw.body",
+						{ name: assembly.name },
+					)}
 				</Text>
 				<View style={{ gap: 8 }}>
 					<PrimaryButton
 						testID="withdraw-confirm-button"
 						destructive
 						disabled={busy}
-						label={t("assemblies.v2.withdraw.confirm")}
+						label={t(
+							isMember
+								? "assemblies.v2.leave.confirm"
+								: "assemblies.v2.withdraw.confirm",
+						)}
 						onPress={() => {
-							setWithdrawOpen(false);
+							setLeaveOpen(false);
 							onMembership("leave");
 						}}
 					/>
@@ -225,7 +229,7 @@ export function AssemblyCard({
 						centered
 						disabled={busy}
 						label={t("assemblies.v2.withdraw.cancel")}
-						onPress={() => setWithdrawOpen(false)}
+						onPress={() => setLeaveOpen(false)}
 					/>
 				</View>
 			</SheetModal>

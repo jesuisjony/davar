@@ -493,6 +493,7 @@ assemblyRoutes.get("/assemblies/:id/members", async (c) => {
 		result.push({
 			id: membership.id,
 			state: membership.state,
+			is_leader: member.id === assembly.leaderId,
 			user: {
 				id: member.id,
 				name: await dec(member.displayName, decryptionKeys(config)),
@@ -513,33 +514,22 @@ assemblyRoutes.post("/assemblies/:id/members", async (c) => {
 	}
 	const assembly = await managedAssembly(db, uuidParam(c, "id"), user.id);
 	const body = parseBody(addMemberSchema, await c.req.json().catch(() => ({})));
-	const normalized = body.username.replace(/^@+/, "").trim().toLowerCase();
+	const normalize = (name: string) => name.replace(/^@+/, "").trim().toLowerCase();
+	const normalized = normalize(body.username);
 	if (!normalized) throw new DomainError("validation_failed");
 	const keys = decryptionKeys(config);
-	const allUsers = await db
-		.select({ id: users.id, displayName: users.displayName })
+	const candidates = await db
+		.select({ userId: users.id, name: users.displayName })
 		.from(users)
-		.limit(1000);
+		.unionAll(db.select({ userId: identities.userId, name: identities.subject }).from(identities));
 	let targetUserId: string | null = null;
-	for (const candidate of allUsers) {
-		const name = (await dec(candidate.displayName, keys))?.replace(/^@+/, "").trim().toLowerCase();
-		if (name && name === normalized) {
-			targetUserId = candidate.id;
-			break;
+	for (const candidate of candidates) {
+		const name = await dec(candidate.name, keys);
+		if (!name || normalize(name) !== normalized) continue;
+		if (targetUserId && targetUserId !== candidate.userId) {
+			throw new DomainError("ambiguous_member", 409);
 		}
-	}
-	if (!targetUserId) {
-		const allIdentities = await db
-			.select({ userId: identities.userId, subject: identities.subject })
-			.from(identities)
-			.limit(1000);
-		for (const identity of allIdentities) {
-			const subj = (await dec(identity.subject, keys))?.replace(/^@+/, "").trim().toLowerCase();
-			if (subj && subj === normalized) {
-				targetUserId = identity.userId;
-				break;
-			}
-		}
+		targetUserId = candidate.userId;
 	}
 	if (!targetUserId) throw new DomainError("not_found", 404);
 	return c.json(

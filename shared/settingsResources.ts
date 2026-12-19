@@ -1,6 +1,9 @@
+import { telegram } from "./telegram";
+
 export const SUPPORT_EMAIL = "hi@davar.bible";
 export const CREATOR_TELEGRAM_HANDLE = "@jesuisjony";
 export const CREATOR_TELEGRAM_URL = "https://t.me/jesuisjony";
+export const supportUrl = () => telegram.enabled ? CREATOR_TELEGRAM_URL : `mailto:${SUPPORT_EMAIL}`;
 export const GITHUB_URL = "https://github.com/jesuisjony/davar";
 export const COMMENTARY_SOURCE_URL = "https://shaul.vercel.app/";
 export const PLAY_STORE_URL =

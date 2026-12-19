@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import {
 	BadgeCheck,
 	Calendar,
@@ -17,7 +18,7 @@ import type {
 	Assembly,
 	MembershipRequest,
 } from "@davar/shared/productContracts";
-import { genderLabel } from "@davar/shared/assembliesPresentation";
+import { assemblyMembers, genderLabel, parseEstablishedYear } from "@davar/shared/assembliesPresentation";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 
 type ManageSection = "assembly" | "people" | "requests";
@@ -55,7 +56,11 @@ export function AssemblyManagement({
 		established_year: number | null,
 	) => Promise<void>;
 	onDecide: (memberId: string, decision: string) => Promise<void>;
-	onAddPerson: (username: string) => Promise<void>;
+	onAddPerson: (
+		username: string,
+		onAdded: () => void,
+		onError: (error: string) => void,
+	) => Promise<void>;
 }) {
 	const { t } = useTranslation(language);
 	const [section, setSection] = useState<ManageSection>("assembly");
@@ -63,13 +68,14 @@ export function AssemblyManagement({
 		null,
 	);
 	const [addOpen, setAddOpen] = useState(false);
+	const [addError, setAddError] = useState("");
 	const [username, setUsername] = useState("");
 	const [addedNotice, setAddedNotice] = useState(false);
 
-	const acceptedMembers = members.filter((m) => m.state === "member");
-	const pendingRequests = members.filter((m) => m.state === "requested");
-	const activeRequest =
-		pendingRequests.find((m) => m.id === selectedRequestId) ?? null;
+	const { acceptedMembers, pendingRequests, activeRequest } = assemblyMembers(
+		members,
+		selectedRequestId,
+	);
 	const activeRequestGender = activeRequest
 		? genderLabel(activeRequest.user.gender)
 		: null;
@@ -79,34 +85,40 @@ export function AssemblyManagement({
 			? t("assemblies.v2.onlineAssembly")
 			: `${t("assemblies.v2.localAssembly")}${managed.city ? ` · ${managed.city}` : ""}`;
 
-	function parseEstablishedYear(): number | null {
-		const trimmed = establishedYear.trim();
-		if (!trimmed) return null;
-		const parsed = Number.parseInt(trimmed, 10);
-		return Number.isFinite(parsed) ? parsed : null;
-	}
-
 	async function submitAddPerson() {
 		const handle = username.trim();
 		if (!handle) return;
-		await onAddPerson(handle);
-		setUsername("");
-		setAddOpen(false);
-		setAddedNotice(true);
+		setAddError("");
+		await onAddPerson(
+			handle,
+			() => {
+				setUsername("");
+				setAddOpen(false);
+				setAddedNotice(true);
+			},
+			setAddError,
+		);
 	}
 
 	return (
 		<section className="qahal-desk qahal-desk--manage">
 			<aside className="qahal-rail">
 				<button type="button" onClick={onBack} className="qahal-back">
-					<ChevronLeft size={18} className="rtl:rotate-180" aria-hidden="true" />
+					<ChevronLeft
+						size={18}
+						className="rtl:rotate-180"
+						aria-hidden="true"
+					/>
 					{t("tabs.assemblies")}
 				</button>
 				<div className="space-y-1">
 					<h1 className="qahal-title">{t("assemblies.v2.manage.heading")}</h1>
 					<p className="qahal-subtitle">{managed.name}</p>
 				</div>
-				<nav className="space-y-1" aria-label={t("assemblies.v2.manage.heading")}>
+				<nav
+					className="space-y-1"
+					aria-label={t("assemblies.v2.manage.heading")}
+				>
 					<button
 						type="button"
 						onClick={() => setSection("assembly")}
@@ -121,7 +133,9 @@ export function AssemblyManagement({
 							}
 							aria-hidden="true"
 						/>
-						<span className="flex-1">{t("assemblies.v2.manage.assemblyTab")}</span>
+						<span className="flex-1">
+							{t("assemblies.v2.manage.assemblyTab")}
+						</span>
 					</button>
 					<button
 						type="button"
@@ -137,7 +151,9 @@ export function AssemblyManagement({
 							}
 							aria-hidden="true"
 						/>
-						<span className="flex-1">{t("assemblies.v2.manage.peopleTab")}</span>
+						<span className="flex-1">
+							{t("assemblies.v2.manage.peopleTab")}
+						</span>
 					</button>
 					<button
 						type="button"
@@ -187,7 +203,7 @@ export function AssemblyManagement({
 									void onSave(
 										assemblyName.trim(),
 										meeting.trim(),
-										parseEstablishedYear(),
+										parseEstablishedYear(establishedYear),
 									)
 								}
 								className="qahal-primary min-w-[180px]"
@@ -313,13 +329,16 @@ export function AssemblyManagement({
 							{t("assemblies.v2.manage.peopleTab")}
 						</h2>
 						{addedNotice ? (
-							<p role="status" className="text-[13px] text-[var(--accent-deep)]">
+							<p
+								role="status"
+								className="text-[13px] text-[var(--accent-deep)]"
+							>
 								{t("assemblies.v2.manage.personAdded")}
 							</p>
 						) : null}
 						<div>
 							{acceptedMembers.map((member) => {
-								const isLeader = member.user.name === managed.leader_name;
+								const isLeader = member.is_leader;
 								return (
 									<div key={member.id} className="qahal-row !cursor-default">
 										<UserRound
@@ -353,6 +372,7 @@ export function AssemblyManagement({
 							disabled={busy}
 							onClick={() => {
 								setAddedNotice(false);
+								setAddError("");
 								setAddOpen(true);
 							}}
 							className="qahal-quiet"
@@ -404,7 +424,7 @@ export function AssemblyManagement({
 									</span>
 								</div>
 							) : null}
-							{activeRequest.user.contact_url ? (
+							{telegram.enabled && activeRequest.user.contact_url ? (
 								<div className="qahal-fact">
 									<span className="qahal-fact-label">
 										{t("assemblies.v2.facts.contact")}
@@ -484,7 +504,8 @@ export function AssemblyManagement({
 														memberGender ? t(memberGender) : null,
 													]
 														.filter(Boolean)
-														.join(" · ") || t("assemblies.membership.requested")}
+														.join(" · ") ||
+														t("assemblies.membership.requested")}
 												</span>
 											</span>
 											<ChevronRight
@@ -540,6 +561,11 @@ export function AssemblyManagement({
 						<p className="text-[13px] text-[var(--text-secondary)]">
 							{t("assemblies.v2.manage.addPersonHint", { name: managed.name })}
 						</p>
+						{addError ? (
+							<p role="alert" className="text-sm text-red-700">
+								{t(addError)}
+							</p>
+						) : null}
 						<button
 							type="button"
 							disabled={busy || !username.trim()}

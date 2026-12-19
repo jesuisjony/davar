@@ -1,3 +1,5 @@
+import type { Account } from "./productContracts";
+
 export function qahalQuestionKey(id: string) {
 	return `assemblies.qahal.questions.${id}`;
 }
@@ -10,24 +12,38 @@ export function qahalQuestionIds(
 	return experience === "starting" ? STARTING_QUESTIONS : EXPERIENCED_QUESTIONS;
 }
 
-export function qahalOnboardingStep(account: {
-	profile: {
-		experience?: string;
-		answers?: Record<string, boolean>;
-		gender?: string;
-		city?: string;
+type Profile = Account["profile"];
+
+export function qahalOnboardingStep(profile: Profile, cursor?: number) {
+	const questions = qahalQuestionIds(profile.experience);
+	const steps = [
+		"experience",
+		...questions.map(() => "questions" as const),
+		"name",
+		"city",
+		"visibility",
+	] as const;
+	const pending = steps.findIndex((step, index) => {
+		switch (step) {
+			case "experience": return !profile.experience;
+			case "questions": return profile.answers?.[questions[index - 1]] === undefined;
+			case "name": return !profile.gender;
+			case "city": return !profile.city;
+			case "visibility": return true;
+		}
+	});
+	const index = Math.min(cursor ?? pending, pending);
+	const step = steps[index];
+	const next = step === "questions" ? questions[index - 1] : undefined;
+	const forward = step === "name" && !profile.city ? undefined : index + 1;
+	return { step, next, questions, index, forward };
+}
+
+export function qahalPathUpdate(profile: Profile, experience: NonNullable<Profile["experience"]>) {
+	return {
+		profile: {
+			experience,
+			answers: profile.experience === experience ? profile.answers : {},
+		},
 	};
-	onboarding_complete: boolean;
-}) {
-	const profile = account.profile;
-	if (!profile.experience) return "experience";
-	if (
-		qahalQuestionIds(profile.experience).some(
-			(key) => profile.answers?.[key] === undefined,
-		)
-	)
-		return "questions";
-	if (!profile.gender) return "name";
-	if (!profile.city) return "city";
-	return account.onboarding_complete ? null : "visibility";
 }
