@@ -49,24 +49,24 @@ const article: Article = {
 	revision: "1",
 };
 
+function renderResource(Page: typeof SupportScreen | typeof FeedbackScreen | typeof DonationPage) {
+	return render(<Page language="en" onBack={() => {}} />);
+}
+
 test("support, feedback and donations have no Telegram links during email-only launch", () => {
-	const ui = render(
-		<>
-			<SupportScreen language="en" onBack={() => {}} />
-			<FeedbackScreen language="en" onBack={() => {}} />
-			<DonationPage language="en" onBack={() => {}} />
-		</>,
-	);
-	expect(ui.container.querySelector('a[href^="https://t.me/"]')).toBeNull();
-	expect(
-		ui.container.querySelectorAll('a[href="mailto:hi@davar.bible"]'),
-	).toHaveLength(2);
-	expect(ui.queryByText(/Telegram/i)).toBeNull();
+	for (const Page of [SupportScreen, FeedbackScreen, DonationPage]) {
+		const ui = renderResource(Page);
+		const links = Array.from(ui.container.querySelectorAll("a"), (link) => link.href);
+		expect(links.some((href) => href.includes("t.me/"))).toBe(false);
+		if (Page !== DonationPage) expect(links).toContain("mailto:hi@davar.bible");
+		expect(ui.queryByText(/Telegram/i)).toBeNull();
+		ui.unmount();
+	}
 });
 
 test("donate is a flat list of giving links", () => {
 	telegram.enabled = true;
-	const ui = render(<DonationPage language="en" onBack={() => {}} />);
+	const ui = renderResource(DonationPage);
 	expect(ui.getByRole("heading", { name: "Donate" })).toBeTruthy();
 	expect(
 		ui.getByText(
@@ -123,7 +123,7 @@ test("resource copy is translated in Spanish and Hebrew", () => {
 
 test("support focuses the email and keeps telegram quiet", async () => {
 	telegram.enabled = true;
-	const ui = render(<SupportScreen language="en" onBack={() => {}} />);
+	const ui = renderResource(SupportScreen);
 	expect(ui.getByRole("heading", { name: "Support" })).toBeTruthy();
 	expect(ui.getByText("hi@davar.bible")).toBeTruthy();
 	expect(
@@ -138,7 +138,7 @@ test("support focuses the email and keeps telegram quiet", async () => {
 	copy.click();
 	expect(await ui.findByRole("button", { name: "Copied" })).toBeTruthy();
 	cleanup();
-	const fallback = render(<SupportScreen language="en" onBack={() => {}} />);
+	const fallback = renderResource(SupportScreen);
 	Object.defineProperty(navigator, "clipboard", {
 		configurable: true,
 		value: {

@@ -18,7 +18,7 @@ import type {
 	Assembly,
 	MembershipRequest,
 } from "@davar/shared/productContracts";
-import { genderLabel } from "@davar/shared/assembliesPresentation";
+import { assemblyMembers, genderLabel, parseEstablishedYear } from "@davar/shared/assembliesPresentation";
 import { type AppLanguage, useTranslation } from "../../hooks/useTranslation";
 
 type ManageSection = "assembly" | "people" | "requests";
@@ -72,10 +72,10 @@ export function AssemblyManagement({
 	const [username, setUsername] = useState("");
 	const [addedNotice, setAddedNotice] = useState(false);
 
-	const acceptedMembers = members.filter((m) => m.state === "member");
-	const pendingRequests = members.filter((m) => m.state === "requested");
-	const activeRequest =
-		pendingRequests.find((m) => m.id === selectedRequestId) ?? null;
+	const { acceptedMembers, pendingRequests, activeRequest } = assemblyMembers(
+		members,
+		selectedRequestId,
+	);
 	const activeRequestGender = activeRequest
 		? genderLabel(activeRequest.user.gender)
 		: null;
@@ -84,13 +84,6 @@ export function AssemblyManagement({
 		managed.kind === "online"
 			? t("assemblies.v2.onlineAssembly")
 			: `${t("assemblies.v2.localAssembly")}${managed.city ? ` · ${managed.city}` : ""}`;
-
-	function parseEstablishedYear(): number | null {
-		const trimmed = establishedYear.trim();
-		if (!trimmed) return null;
-		const parsed = Number.parseInt(trimmed, 10);
-		return Number.isFinite(parsed) ? parsed : null;
-	}
 
 	async function submitAddPerson() {
 		const handle = username.trim();
@@ -210,7 +203,7 @@ export function AssemblyManagement({
 									void onSave(
 										assemblyName.trim(),
 										meeting.trim(),
-										parseEstablishedYear(),
+										parseEstablishedYear(establishedYear),
 									)
 								}
 								className="qahal-primary min-w-[180px]"

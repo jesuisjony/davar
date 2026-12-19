@@ -13,7 +13,7 @@ import type {
 	Assembly,
 	MembershipRequest,
 } from "@davar/shared/productContracts";
-import { genderLabel } from "@davar/shared/assembliesPresentation";
+import { assemblyMembers, genderLabel, parseEstablishedYear } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { useProductStyle } from "../product/ui";
 import {
@@ -77,20 +77,13 @@ export function AssemblyManagement({
 	const [addError, setAddError] = useState("");
 	const [username, setUsername] = useState("");
 
-	const acceptedMembers = members.filter((m) => m.state === "member");
-	const pendingRequests = members.filter((m) => m.state === "requested");
-	const activeRequest =
-		pendingRequests.find((m) => m.id === selectedRequestId) ?? null;
+	const { acceptedMembers, pendingRequests, activeRequest } = assemblyMembers(
+		members,
+		selectedRequestId,
+	);
 	const activeGender = activeRequest
 		? genderLabel(activeRequest.user.gender)
 		: null;
-
-	function parsedYear(): number | null {
-		const trimmed = establishedYear.trim();
-		if (!trimmed) return null;
-		const parsed = Number.parseInt(trimmed, 10);
-		return Number.isFinite(parsed) ? parsed : null;
-	}
 
 	async function handleAddPerson() {
 		const handle = username.trim();
@@ -202,7 +195,7 @@ export function AssemblyManagement({
 						testID="manage-save-button"
 						label={t("assemblies.v2.manage.saveChanges")}
 						disabled={busy || !name.trim()}
-						onPress={() => onSave(name.trim(), meeting.trim(), parsedYear())}
+						onPress={() => onSave(name.trim(), meeting.trim(), parseEstablishedYear(establishedYear))}
 					/>
 				</View>
 			) : tab === "people" ? (
