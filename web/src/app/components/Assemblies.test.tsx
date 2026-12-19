@@ -25,8 +25,15 @@ Object.defineProperty(globalThis, "IS_REACT_ACT_ENVIRONMENT", {
 	writable: true,
 	value: true,
 });
-const { act, render, cleanup, fireEvent, waitFor, waitForElementToBeRemoved } =
-	await import("@testing-library/react");
+const {
+	act,
+	render,
+	cleanup,
+	fireEvent,
+	waitFor,
+	within,
+	waitForElementToBeRemoved,
+} = await import("@testing-library/react");
 const { AssembliesWorkspace } = await import(
 	"../features/assemblies/AssembliesWorkspace"
 );
@@ -1344,4 +1351,43 @@ test("opening the email in a fresh tab redeems the invitation and opens assembli
 	).toEqual([{ code: "01234567" }]);
 	next.unmount();
 	await webSession.logout();
+});
+
+test("Settings asks before deleting an account and returns to the access screen", async () => {
+	const { screen, webSession } = await assembliesSignIn();
+	request.mockResolvedValueOnce(reader);
+	await webSession.acceptToken(crypto.randomUUID());
+	const ui = render(screen);
+	await ui.findByRole("heading", { name: "Local QA" });
+	fireEvent.click(ui.getByRole("button", { name: "Settings" }));
+	const open = ui.getByRole("button", { name: "Delete account" });
+	fireEvent.click(open);
+	const dialog = ui.getByRole("dialog", { name: "Delete account" });
+	expect(dialog.textContent).toContain("memberships, requests, notifications");
+	fireEvent.click(ui.getByRole("button", { name: "Cancel" }));
+	expect(dialog.hasAttribute("open")).toBe(false);
+	const deletions = () =>
+		request.mock.calls.filter(
+			([path, options]) => path === "/account" && options?.method === "DELETE",
+		);
+	expect(deletions()).toHaveLength(0);
+
+	fireEvent.click(open);
+	request.mockRejectedValueOnce(new ProductApiError("assembly_leader", 409));
+	fireEvent.click(
+		within(dialog).getByRole("button", { name: "Delete account" }),
+	);
+	expect((await ui.findByRole("alert")).textContent).toContain(
+		"You still lead an assembly",
+	);
+	expect(webSession.getSnapshot().account?.id).toBe(reader.id);
+	fireEvent.click(ui.getByRole("button", { name: "Cancel" }));
+
+	fireEvent.click(open);
+	fireEvent.click(
+		within(dialog).getByRole("button", { name: "Delete account" }),
+	);
+	await ui.findByRole("textbox", { name: "Access code" });
+	expect(webSession.getSnapshot().account).toBeNull();
+	expect(deletions()).toHaveLength(2);
 });

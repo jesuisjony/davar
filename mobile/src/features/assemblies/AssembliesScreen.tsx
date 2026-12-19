@@ -37,6 +37,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Linking, Pressable, Text, View } from "react-native";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { productApi, useSession } from "../account/session";
+import { DeleteAccount } from "../account/DeleteAccount";
 import { SignIn } from "../account/SignIn";
 import {
 	Action,
@@ -734,6 +735,7 @@ function AssembliesContent() {
 								) : (
 									<SignIn link telegramNotifications />
 								))}
+							<DeleteAccount disabled={busy} />
 						</>
 					)}
 					<SheetModal

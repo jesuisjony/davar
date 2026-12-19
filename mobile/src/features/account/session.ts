@@ -21,6 +21,7 @@ export const useSession = create<{
 	accept: (token: string) => Promise<void>;
 	restore: () => Promise<void>;
 	logout: () => Promise<void>;
+	deleteAccount: () => Promise<void>;
 }>((set, get) => ({
 	account: null,
 	ready: false,
@@ -56,16 +57,24 @@ export const useSession = create<{
 			set({ ready: true });
 		}
 	},
+	deleteAccount: async () => {
+		await productApi.request("/account", { method: "DELETE" });
+		await clearSession();
+	},
 	logout: async () => {
 		try {
 			await productApi.request("/auth/session", { method: "DELETE" });
 		} finally {
-			await productApi.setSession(null, null);
-			if (Platform.OS !== "web") await SecureStore.deleteItemAsync(SESSION_KEY);
-			set({ account: null, error: null });
+			await clearSession();
 		}
 	},
 }));
+
+async function clearSession() {
+	await productApi.setSession(null, null);
+	useSession.setState({ account: null, error: null });
+	if (Platform.OS !== "web") await SecureStore.deleteItemAsync(SESSION_KEY);
+}
 
 const handoffs = new Map<string, Promise<void>>();
 export function completeSignIn(code: string): Promise<void> {

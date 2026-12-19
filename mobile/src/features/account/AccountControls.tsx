@@ -1,6 +1,7 @@
 import { visibleProvider } from "@davar/shared/telegram";
 import { useState } from "react";
 import { productApi, useSession } from "./session";
+import { DeleteAccount } from "./DeleteAccount";
 import { SignIn } from "./SignIn";
 import { Action, Card, Copy } from "../product/ui";
 import { useAppStore } from "@/src/store/useAppStore";
@@ -80,6 +81,7 @@ export function AccountControls() {
 			/>
 			{linking ? <SignIn link /> : null}
 			<Action label="Sign out" onPress={() => void run(logout)} />
+			<DeleteAccount key={account.id} />
 		</Card>
 	);
 }

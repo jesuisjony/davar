@@ -146,10 +146,21 @@ const server = Bun.serve({
 		}
 		if (pathname.endsWith("/auth/guest") && request.method === "POST")
 			return Response.json({ token: "case-guest-token" });
-		if (pathname.endsWith("/auth/exchange") && request.method === "POST")
-			return Response.json({ token: "qa-session-token" });
+		if (pathname.endsWith("/auth/exchange") && request.method === "POST") {
+			const { code } = (await request.json()) as { code: string };
+			return Response.json({ token: code === "qa-member" ? "qa-member-session" : "qa-session-token" });
+		}
+		if (pathname.endsWith("/account") && request.method === "DELETE") {
+			const authorization = request.headers.get("authorization");
+			if (authorization === "Bearer qa-member-session") return new Response(null, { status: 204 });
+			if (authorization === "Bearer qa-session-token")
+				return Response.json({ error: { code: "assembly_leader" } }, { status: 409 });
+			return new Response(null, { status: 401 });
+		}
 		if (pathname.endsWith("/account") && request.method === "GET") {
 			const authorization = request.headers.get("authorization") ?? "";
+			if (authorization === "Bearer qa-member-session")
+				return Response.json({ ...qaAccount(), id: "qa-member", leader_verified: false, active_assembly_id: null, pending_assembly_ids: [] });
 			return Response.json(
 				authorization === "Bearer qa-session-token"
 					? qaAccount()

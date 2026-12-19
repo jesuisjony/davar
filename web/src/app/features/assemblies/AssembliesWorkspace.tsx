@@ -1,3 +1,4 @@
+import { DeleteAccount } from "../account/DeleteAccount";
 import { telegram, visibleProvider } from "@davar/shared/telegram";
 import { PillToggle } from "../../components/PillToggle";
 import {
@@ -414,6 +415,7 @@ export function AssembliesWorkspace({
 					{signIn}
 				</details>
 				{signOut}
+				<DeleteAccount language={language} disabled={busy} />
 			</section>
 		);
 	} else {
