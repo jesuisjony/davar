@@ -1,10 +1,11 @@
-import { and, eq, sql } from "drizzle-orm";
-import { withSavepoint, type DatabaseOrTx } from "../db/client.js";
-import { identities, users } from "../db/schema.js";
+import { and, eq, inArray, isNotNull, isNull, like, sql } from "drizzle-orm";
+import { withSavepoint, type Ctx, type DatabaseOrTx } from "../db/client.js";
+import { assemblies, authAttempts, identities, rateLimits, users } from "../db/schema.js";
 import { derivedHmacHex } from "../lib/codec.js";
+import { decryptionKeys } from "../lib/config.js";
 import { DomainError } from "../lib/errors.js";
 import { isUniqueViolation } from "../lib/pgErrors.js";
-import { enc } from "./fields.js";
+import { dec, enc } from "./fields.js";
 
 export async function subjectDigest(
 	subject: string,
@@ -84,4 +85,39 @@ export async function resolveAccount(
 		.limit(1);
 	if (!found[0]) throw new Error("Identity resolution failed");
 	return { id: found[0].userId };
+}
+
+export async function deleteAccount({ db, config }: Ctx, userId: string): Promise<void> {
+	await db.transaction(async (tx) => {
+		await tx.select({ id: users.id }).from(users).where(eq(users.id, userId)).for("update");
+		const [led] = await tx.select({ id: assemblies.id }).from(assemblies)
+			.where(eq(assemblies.leaderId, userId));
+		if (led) throw new DomainError("assembly_leader", 409);
+
+		const emails = await tx.select({ digest: identities.subjectDigest }).from(identities)
+			.where(and(eq(identities.userId, userId), eq(identities.provider, "email")));
+		if (emails.length) {
+			const digests = emails.map(({ digest }) => digest);
+			await tx.delete(authAttempts).where(inArray(authAttempts.emailDigest, digests));
+			const legacy = await tx.select({ id: authAttempts.id, email: authAttempts.email })
+				.from(authAttempts)
+				.where(and(isNull(authAttempts.emailDigest), isNotNull(authAttempts.email)));
+			for (const attempt of legacy) {
+				const email = await dec(attempt.email, decryptionKeys(config));
+				if (email && digests.includes(await subjectDigest(email, config.encryptionDeterministicKey))) {
+					await tx.delete(authAttempts).where(eq(authAttempts.id, attempt.id));
+				}
+			}
+		}
+
+		await tx.execute(sql`
+			DELETE FROM notifications
+			WHERE data->>'membership_id' IN (SELECT id::text FROM memberships WHERE user_id = ${userId})
+			   OR data->>'endorsement_id' IN (
+				SELECT id::text FROM endorsements WHERE applicant_id = ${userId} OR leader_id = ${userId}
+			   )
+		`);
+		await tx.delete(rateLimits).where(like(rateLimits.bucket, `%/${userId}/%`));
+		await tx.delete(users).where(eq(users.id, userId));
+	});
 }

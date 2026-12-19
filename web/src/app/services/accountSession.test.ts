@@ -138,3 +138,28 @@ test("a late logout cannot clear a newer account session", async () => {
 	expect(session.getSnapshot().account?.id).toBe("new-reader");
 	expect(api.authenticated()).toBe(true);
 });
+
+test("account deletion keeps a blocked leader signed in and clears a deleted account", async () => {
+	let leading = true;
+	const api = new ProductClient(
+		"https://example.test",
+		createMemoryCacheStorage(),
+		async (url, init) => {
+			expect(url).toEndWith("/api/v1/account");
+			if (init?.method === "GET") return json(account);
+			expect(init?.method).toBe("DELETE");
+			return leading
+				? json({ error: { code: "assembly_leader" } }, 409)
+				: new Response(null, { status: 204 });
+		},
+	);
+	const session = createAccountSession(api);
+	await session.acceptToken("token");
+	await expect(session.deleteAccount()).rejects.toThrow("assembly_leader");
+	expect(session.getSnapshot().account).toEqual(account);
+	expect(api.authenticated()).toBe(true);
+	leading = false;
+	await session.deleteAccount();
+	expect(api.authenticated()).toBe(false);
+	expect(await session.restore()).toBeNull();
+});

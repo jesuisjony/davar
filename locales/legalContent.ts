@@ -35,7 +35,7 @@ const LEGAL_TITLES: Record<keyof LegalContentByLocale, Record<LegalKind, string>
 const EN_TERMS = `# Terms of Service for Davar
 
 **Effective Date:** February 8, 2026  
-**Last Updated:** September 14, 2026
+**Last Updated:** December 19, 2026
 
 Welcome to Davar, an open-source project providing access to the Hebrew Bible (Tanakh) in its original language and hebrew translations of the Besorah, along with select translations and study resources. The Davar mobile application (the "App") is available on the Apple App Store and Google Play Store, and the associated website is located at https://davar.bible (collectively, the "Services").
 
@@ -71,7 +71,7 @@ All use must include required copyright notices for third-party content (see Sec
 
 ## 4. User-Generated Content (Future Feature)
 
-Currently, the App does not allow saving or submitting content. If features like personal notes, highlights, or annotations are added:
+If features like personal notes, highlights, or annotations are added:
 
 - Any content you create remains your personal property.
 - If you enable optional cloud synchronization, you grant us a limited license to store, process, and transmit that content solely to provide synchronization and backup.
@@ -138,7 +138,13 @@ We may modify, suspend, or discontinue any part of the Services without notice. 
 
 ## 10. Privacy
 
-Your use is also governed by our Privacy Policy (available at https://davar.bible/privacy or similar), which details minimal data collection (no accounts required currently; additional if cloud sync added).
+Our [Privacy Policy](https://davar.bible/privacy) also applies.
+
+You can read without an account. If you use Assemblies (Qahal), Davar stores your email address for sign-in and session data to keep you signed in. We use your display name and gender to identify members and review requests, your city and approximate coordinates to find nearby assemblies, and your memberships, join requests and endorsement requests to manage participation and leadership. Telegram is hidden in the first release.
+
+You have the right to access, correct and delete your data. For help, email hi@davar.bible. To permanently delete your account, open Settings in Assemblies, choose **Delete account** and confirm. If you lead an assembly, deletion is blocked until you no longer lead it. Contact us to arrange a change of leadership so other members keep their assembly.
+
+Deletion ends all sessions and removes your profile, sign-in identities and pending sign-ins, settings, memberships, requests, notifications, commentary conversations, feedback and provider connections.
 
 ## 11. Donations and Contributions
 
@@ -172,19 +178,15 @@ May the use of Davar bring you closer to understanding and walking in YHVH’s e
 const EN_PRIVACY = `# Privacy Policy for Davar
 
 **Effective Date:** February 8, 2026  
-**Last Updated:** April 1, 2026
+**Last Updated:** December 19, 2026
 
 Davar (the "App" and "Website") is an open-source project providing access to the Hebrew Bible (Tanakh) in its original language. The App is available on the Apple App Store and Google Play Store, and the Website is hosted at https://davar.bible. This Privacy Policy explains our practices regarding any information when you use the App or visit the Website.
 
-We are committed to your privacy, minimal data practices, and transparency as an open-source initiative. We do not collect personally identifiable information (PII) at this time. Our practices comply with Argentina's Personal Data Protection Law (Ley 25.326) and equivalent international standards (e.g., GDPR for EU users where applicable).
-
-This Privacy Policy is provided in English. If you prefer another language, you may use your browser or device translation tools; the English version is authoritative.
-
 ## 1. Information We Collect – Current Practices
 
-We do not collect any personally identifiable information (such as names, email addresses, phone numbers, precise location, device IDs linked to you, or other identifiers).
+You can read without an account. If you use Assemblies (Qahal), Davar stores your email address for sign-in and session data to keep you signed in. We use your display name and gender to identify members and review requests, your city and approximate coordinates to find nearby assemblies, and your memberships, join requests and endorsement requests to manage participation and leadership. Telegram is hidden in the first release.
 
-- **App Preferences and Local Data**: You can adjust display settings (font size, theme, text alignment, reading mode). These are stored locally on your device only and never transmitted to us or any third party.
+- **App Preferences and Local Data**: You can adjust display settings (font size, theme, text alignment, reading mode). Preferences stay on your device unless you save reading settings to your account.
 - **Verse Notes and Annotations (Future Feature)**: Currently, the App does not support saving notes, highlights, or annotations on verses. If and when we implement this feature:
   - Notes will first be stored locally on your device (no transmission required for basic use).
   - In a future update, we may offer optional cloud synchronization to back up or access notes across devices. This would require your explicit consent and would involve transmitting minimal data (e.g., notes text, verse references, timestamps) to secure servers solely for sync and backup.
@@ -199,21 +201,19 @@ We do not collect any personally identifiable information (such as names, email 
 
 ## 2. How We Use Information
 
-Any limited information (e.g., voluntary emails) is used solely to provide support. No personal data is used for marketing, advertising, or profiling. Future features like cloud-synced notes would be used exclusively to enable saving and retrieving your personal annotations on Scripture.
+We use account data to run Assemblies and respond to support requests. We do not use it for advertising.
 
 ## 3. Information Sharing and Disclosure
 
-We do not share, sell, or disclose any user information because we do not collect personal data automatically. As an open-source project on GitHub[](https://github.com/jesuisjony/davar), any contributions or issues you submit follow GitHub's privacy practices.
+Assembly leaders can see names on membership lists and gender on join requests. Service providers process data for hosting and email delivery. We do not sell personal data.
 
 If cloud features are added, notes would be processed by service providers (e.g., cloud storage like AWS or Google Cloud) under strict data processing agreements ensuring they act only on our instructions, with equivalent protection, and no further use.
-
-No data is transferred internationally at this time. For future cloud features, transfers (if any) would ensure adequate safeguards under Ley 25.326.
 
 ## 4. Data Storage and Security
 
 - **Local Data** (preferences, future local notes) stays on your device.
 - Any future cloud storage would use industry-standard encryption (in transit via HTTPS and at rest where applicable) and security measures.
-- We do not maintain servers holding personal user data currently.
+- Davar stores account data on its servers until you delete your account.
 
 ## 5. Children's Privacy
 
@@ -221,9 +221,10 @@ The App and Website are not directed to children under 13. We do not knowingly c
 
 ## 6. Your Rights
 
-Under Ley 25.326 and similar laws, you have rights to access, rectify, update, or delete any personal data we hold (though currently none). For voluntary emails or future notes:
+You have the right to access, correct and delete your data. For help, email hi@davar.bible. To permanently delete your account, open Settings in Assemblies, choose **Delete account** and confirm. If you lead an assembly, deletion is blocked until you no longer lead it. Contact us to arrange a change of leadership so other members keep their assembly.
 
-- Contact us to exercise rights (e.g., delete synced notes).
+Deletion ends all sessions and removes your profile, sign-in identities and pending sign-ins, settings, memberships, requests, notifications, commentary conversations, feedback and provider connections.
+
 - We respond within 10 days (or as required by law).
 - No fees for rights requests unless excessive.
 
@@ -245,7 +246,7 @@ May Davar be a tool to draw you closer to YHVH’s Word in its pure form.
 const ES_TERMS = `# Términos de Servicio de Davar
 
 **Fecha de entrada en vigor:** 8 de febrero de 2026  
-**Última actualización:** 14 de septiembre de 2026
+**Última actualización:** 19 de diciembre de 2026
 
 Bienvenido a Davar, un proyecto de código abierto que brinda acceso a la Biblia Hebrea (Tanaj) en su idioma original y a traducciones hebreas de la Besorah, junto con traducciones seleccionadas y recursos de estudio. La aplicación móvil de Davar (la "App") está disponible en Apple App Store y Google Play Store, y el sitio web asociado se encuentra en https://davar.bible (en conjunto, los "Servicios").
 
@@ -281,7 +282,7 @@ Todo uso debe incluir los avisos de copyright requeridos para contenido de terce
 
 ## 4. Contenido Generado por el Usuario (Función Futura)
 
-Actualmente, la App no permite guardar ni enviar contenido. Si se agregan funciones como notas personales, resaltados o anotaciones:
+Si se agregan funciones como notas personales, resaltados o anotaciones:
 
 - Cualquier contenido que crees seguirá siendo tu propiedad personal.
 - Si habilitas la sincronización opcional en la nube, nos otorgas una licencia limitada para almacenar, procesar y transmitir ese contenido únicamente para proporcionar sincronización y respaldo.
@@ -348,7 +349,13 @@ Podemos modificar, suspender o discontinuar cualquier parte de los Servicios sin
 
 ## 10. Privacidad
 
-Tu uso también se rige por nuestra Política de Privacidad (disponible en https://davar.bible/privacy o similar), que detalla una recopilación mínima de datos (actualmente sin cuentas obligatorias; adicional si se agrega sincronización en la nube).
+También se aplica nuestra [Política de Privacidad](https://davar.bible/privacy).
+
+Puedes leer sin una cuenta. Si usas Asambleas (Qahal), Davar guarda tu correo electrónico para iniciar sesión y datos de sesión para mantenerla abierta. Usamos tu nombre visible y género para identificar a los miembros y revisar solicitudes, tu ciudad y coordenadas aproximadas para encontrar asambleas cercanas, y tus membresías y solicitudes de ingreso y de aval para gestionar la participación y el liderazgo. Telegram está oculto en la primera versión.
+
+Tienes derecho a acceder a tus datos, corregirlos y eliminarlos. Para obtener ayuda, escribe a hi@davar.bible. Para eliminar tu cuenta de forma permanente, abre los ajustes de Asambleas, elige **Eliminar cuenta** y confirma. Si lideras una asamblea, no podrás eliminar tu cuenta hasta que dejes de liderarla. Escríbenos para coordinar el cambio de liderazgo y conservar la asamblea de los demás miembros.
+
+La eliminación cierra todas las sesiones y borra tu perfil, identidades de acceso, intentos de inicio de sesión pendientes, ajustes, membresías, solicitudes, notificaciones, conversaciones sobre los textos, opiniones enviadas y conexiones con proveedores.
 
 ## 11. Donaciones y Contribuciones
 
@@ -382,19 +389,15 @@ Que el uso de Davar te acerque a comprender y caminar en la Palabra eterna de YH
 const ES_PRIVACY = `# Política de Privacidad de Davar
 
 **Fecha de entrada en vigor:** 8 de febrero de 2026  
-**Última actualización:** 1 de abril de 2026
+**Última actualización:** 19 de diciembre de 2026
 
 Davar (la "App" y el "Sitio Web") es un proyecto de código abierto que brinda acceso a la Biblia Hebrea (Tanaj) en su idioma original y a traducciones hebreas de la Besorah. La App está disponible en Apple App Store y Google Play Store, y el Sitio Web está alojado en https://davar.bible. Esta Política de Privacidad explica nuestras prácticas sobre cualquier información cuando usas la App o visitas el Sitio Web.
 
-Estamos comprometidos con tu privacidad, con prácticas de datos mínimas y con la transparencia como iniciativa de código abierto. Actualmente no recopilamos información personal identificable (PII). Nuestras prácticas cumplen con la Ley 25.326 de Protección de Datos Personales de Argentina y estándares internacionales equivalentes (por ejemplo, GDPR para usuarios de la UE cuando corresponda).
-
-Esta Política de Privacidad se proporciona en inglés. Si prefieres otro idioma, puedes usar las herramientas de traducción de tu navegador o dispositivo; la versión en inglés es la autoritativa.
-
 ## 1. Información que Recopilamos - Prácticas Actuales
 
-No recopilamos información personal identificable (como nombres, correos electrónicos, números de teléfono, ubicación precisa, IDs de dispositivo vinculados contigo u otros identificadores).
+Puedes leer sin una cuenta. Si usas Asambleas (Qahal), Davar guarda tu correo electrónico para iniciar sesión y datos de sesión para mantenerla abierta. Usamos tu nombre visible y género para identificar a los miembros y revisar solicitudes, tu ciudad y coordenadas aproximadas para encontrar asambleas cercanas, y tus membresías y solicitudes de ingreso y de aval para gestionar la participación y el liderazgo. Telegram está oculto en la primera versión.
 
-- **Preferencias de la App y Datos Locales**: Puedes ajustar configuraciones de visualización (tamaño de fuente, tema, alineación de texto, modo de lectura). Se almacenan solo localmente en tu dispositivo y nunca se transmiten a nosotros ni a terceros.
+- **Preferencias de la App y Datos Locales**: Puedes ajustar configuraciones de visualización (tamaño de fuente, tema, alineación de texto, modo de lectura). Las preferencias permanecen en tu dispositivo salvo que guardes los ajustes de lectura en tu cuenta.
 - **Notas y Anotaciones de Versículos (Función Futura)**: Actualmente, la App no permite guardar notas, resaltados o anotaciones. Si implementamos esta función:
   - Las notas se almacenarán primero en tu dispositivo (sin transmisión para uso básico).
   - En una futura actualización, podríamos ofrecer sincronización opcional en la nube para respaldo o acceso entre dispositivos. Esto requeriría tu consentimiento explícito e implicaría transmitir datos mínimos (por ejemplo, texto de notas, referencias de versículos, marcas de tiempo) a servidores seguros únicamente para sincronización y respaldo.
@@ -409,21 +412,19 @@ No recopilamos información personal identificable (como nombres, correos electr
 
 ## 2. Cómo Usamos la Información
 
-Cualquier información limitada (por ejemplo, correos voluntarios) se usa únicamente para brindar soporte. Ningún dato personal se usa para marketing, publicidad o perfilado. Funciones futuras como notas sincronizadas en la nube se usarían exclusivamente para habilitar guardado y recuperación de tus anotaciones personales sobre la Escritura.
+Usamos los datos de la cuenta para ofrecer Asambleas y atender consultas. No los usamos para publicidad.
 
 ## 3. Compartición y Divulgación de Información
 
-No compartimos, vendemos ni divulgamos información de usuarios porque no recopilamos datos personales automáticamente. Como proyecto de código abierto en GitHub[](https://github.com/jesuisjony/davar), cualquier contribución o issue que envíes sigue las prácticas de privacidad de GitHub.
+Los líderes ven los nombres en las listas de miembros y el género en las solicitudes de ingreso. Los proveedores procesan datos para alojar el servicio y enviar correos. No vendemos datos personales.
 
 Si se agregan funciones en la nube, las notas podrían ser procesadas por proveedores de servicios (por ejemplo, almacenamiento en la nube como AWS o Google Cloud) bajo acuerdos estrictos de tratamiento de datos, asegurando que actúen solo bajo nuestras instrucciones, con protección equivalente y sin uso adicional.
-
-Actualmente no hay transferencia internacional de datos. Para futuras funciones en la nube, cualquier transferencia se realizará con salvaguardas adecuadas bajo la Ley 25.326.
 
 ## 4. Almacenamiento y Seguridad de Datos
 
 - **Datos Locales** (preferencias, futuras notas locales) permanecen en tu dispositivo.
 - Cualquier futuro almacenamiento en la nube usaría cifrado estándar de la industria (en tránsito vía HTTPS y en reposo cuando aplique) y medidas de seguridad.
-- Actualmente no mantenemos servidores con datos personales de usuarios.
+- Davar guarda los datos de tu cuenta en sus servidores hasta que elimines la cuenta.
 
 ## 5. Privacidad de Menores
 
@@ -431,9 +432,10 @@ La App y el Sitio Web no están dirigidos a menores de 13 años. No recopilamos 
 
 ## 6. Tus Derechos
 
-Bajo la Ley 25.326 y leyes similares, tienes derecho a acceder, rectificar, actualizar o eliminar cualquier dato personal que tengamos (aunque actualmente no tenemos ninguno). Para correos voluntarios o futuras notas:
+Tienes derecho a acceder a tus datos, corregirlos y eliminarlos. Para obtener ayuda, escribe a hi@davar.bible. Para eliminar tu cuenta de forma permanente, abre los ajustes de Asambleas, elige **Eliminar cuenta** y confirma. Si lideras una asamblea, no podrás eliminar tu cuenta hasta que dejes de liderarla. Escríbenos para coordinar el cambio de liderazgo y conservar la asamblea de los demás miembros.
 
-- Contáctanos para ejercer derechos (por ejemplo, eliminar notas sincronizadas).
+La eliminación cierra todas las sesiones y borra tu perfil, identidades de acceso, intentos de inicio de sesión pendientes, ajustes, membresías, solicitudes, notificaciones, conversaciones sobre los textos, opiniones enviadas y conexiones con proveedores.
+
 - Respondemos dentro de 10 días (o según lo exija la ley).
 - Sin cargos por solicitudes de derechos, salvo casos excesivos.
 
@@ -455,7 +457,7 @@ Que Davar sea una herramienta para acercarte a la Palabra de YHVH en su forma pu
 const HE_TERMS = `# תנאי השירות של Davar
 
 **תאריך כניסה לתוקף:** 8 בפברואר 2026  
-**עדכון אחרון:** 14 בספטמבר 2026
+**עדכון אחרון:** 19 בדצמבר 2026
 
 ברוכים הבאים ל-Davar, פרויקט קוד פתוח המספק גישה לתנ"ך העברי (תנ"ך) בשפת המקור ולתרגומים עבריים של הבשורה, יחד עם תרגומים נבחרים ומשאבי לימוד. אפליקציית Davar לנייד ("האפליקציה") זמינה ב-Apple App Store וב-Google Play Store, והאתר המשויך נמצא ב-https://davar.bible (יחד: "השירותים").
 
@@ -491,7 +493,7 @@ Davar הוא פרויקט קוד פתוח ללא מטרות רווח מסחרי,
 
 ## 4. תוכן שנוצר על ידי משתמשים (פיצ'ר עתידי)
 
-כיום האפליקציה אינה מאפשרת שמירה או שליחה של תוכן. אם יתווספו תכונות כגון הערות אישיות, סימונים או אנוטציות:
+אם יתווספו תכונות כגון הערות אישיות, סימונים או אנוטציות:
 
 - כל תוכן שתיצור יישאר בבעלותך.
 - אם תפעיל סנכרון ענן אופציונלי, תעניק לנו רישיון מוגבל לאחסן, לעבד ולהעביר את התוכן רק לצורך סנכרון וגיבוי.
@@ -558,7 +560,13 @@ Davar הוא פרויקט קוד פתוח. קוד המקור זמין לציבו
 
 ## 10. פרטיות
 
-השימוש שלך כפוף גם למדיניות הפרטיות שלנו (זמינה ב-https://davar.bible/privacy או דומה), המפרטת איסוף נתונים מינימלי (ללא חשבונות נדרשים כיום; ייתכן נתונים נוספים אם יתווסף סנכרון ענן).
+גם [מדיניות הפרטיות](https://davar.bible/privacy) שלנו חלה על השימוש.
+
+אפשר לקרוא ללא חשבון. בשימוש בקהילות (Qahal), Davar שומר את כתובת הדוא״ל לצורך כניסה ואת נתוני ההתחברות כדי להשאיר את החיבור פעיל. שם התצוגה והמגדר משמשים לזיהוי חברים ולבחינת בקשות. העיר והקואורדינטות המשוערות משמשות לאיתור קהילות קרובות. פרטי החברות בקהילות ובקשות הצטרפות והמלצה משמשים לניהול החברות וההנהגה. Telegram מוסתר בגרסה הראשונה.
+
+יש לכם זכות לעיין בנתונים שלכם, לתקן אותם ולמחוק אותם. לעזרה פנו אלינו בכתובת hi@davar.bible. למחיקה לצמיתות פתחו את ההגדרות בקהילות, בחרו **מחיקת חשבון** ואשרו. כל עוד אתם מנהיגים קהילה, מחיקת החשבון חסומה. פנו אלינו לתיאום העברת ההנהגה כדי ששאר החברים יישארו בקהילה.
+
+המחיקה מנתקת את כל החיבורים ומסירה את הפרופיל, זהויות הכניסה, ניסיונות כניסה ממתינים, הגדרות, חברויות, בקשות, התראות, שיחות פרשנות, משוב וחיבורים לספקים.
 
 ## 11. תרומות ומענקים
 
@@ -592,19 +600,15 @@ Davar משלב תוכן של צדדים שלישיים תחת רישיונות �
 const HE_PRIVACY = `# מדיניות הפרטיות של Davar
 
 **תאריך כניסה לתוקף:** 8 בפברואר 2026  
-**עדכון אחרון:** 1 באפריל 2026
+**עדכון אחרון:** 19 בדצמבר 2026
 
 Davar ("האפליקציה" ו"האתר") הוא פרויקט קוד פתוח המספק גישה לתנ"ך העברי בשפת המקור ולתרגומים עבריים של הבשורה. האפליקציה זמינה ב-Apple App Store וב-Google Play Store, והאתר מתארח ב-https://davar.bible. מדיניות פרטיות זו מסבירה את נוהלי הטיפול שלנו במידע כאשר אתה משתמש באפליקציה או מבקר באתר.
 
-אנו מחויבים לפרטיותך, למזעור איסוף נתונים ולשקיפות כיוזמת קוד פתוח. בשלב זה איננו אוספים מידע אישי מזהה (PII). הנהלים שלנו עומדים בחוק הגנת הנתונים האישי של ארגנטינה (Ley 25.326) ובסטנדרטים בינלאומיים מקבילים (למשל GDPR למשתמשי האיחוד האירופי כאשר רלוונטי).
-
-מדיניות פרטיות זו מסופקת באנגלית. אם אתה מעדיף שפה אחרת, ניתן להשתמש בכלי תרגום של הדפדפן או המכשיר; הגרסה האנגלית היא הקובעת.
-
 ## 1. מידע שאנו אוספים - הנהלים הנוכחיים
 
-איננו אוספים מידע אישי מזהה (כגון שמות, כתובות דוא"ל, מספרי טלפון, מיקום מדויק, מזהי מכשיר המקושרים אליך או מזהים אחרים).
+אפשר לקרוא ללא חשבון. בשימוש בקהילות (Qahal), Davar שומר את כתובת הדוא״ל לצורך כניסה ואת נתוני ההתחברות כדי להשאיר את החיבור פעיל. שם התצוגה והמגדר משמשים לזיהוי חברים ולבחינת בקשות. העיר והקואורדינטות המשוערות משמשות לאיתור קהילות קרובות. פרטי החברות בקהילות ובקשות הצטרפות והמלצה משמשים לניהול החברות וההנהגה. Telegram מוסתר בגרסה הראשונה.
 
-- **העדפות אפליקציה ונתונים מקומיים**: ניתן להתאים הגדרות תצוגה (גודל גופן, ערכת נושא, יישור טקסט, מצב קריאה). נתונים אלה נשמרים מקומית במכשיר בלבד ואינם מועברים אלינו או לצד שלישי.
+- **העדפות אפליקציה ונתונים מקומיים**: ניתן להתאים הגדרות תצוגה (גודל גופן, ערכת נושא, יישור טקסט, מצב קריאה). ההעדפות נשמרות במכשיר אלא אם תבחרו לשמור את הגדרות הקריאה בחשבון.
 - **הערות ואנוטציות לפסוקים (פיצ'ר עתידי)**: כיום האפליקציה אינה תומכת בשמירת הערות, סימונים או אנוטציות. אם וכאשר נוסיף תכונה זו:
   - ההערות יישמרו תחילה מקומית במכשיר (ללא העברה לצורך שימוש בסיסי).
   - בעדכון עתידי נוכל להציע סנכרון ענן אופציונלי לגיבוי או גישה בין מכשירים. הדבר ידרוש הסכמה מפורשת שלך ויכלול העברה של נתונים מינימליים (למשל טקסט הערות, הפניות פסוקים וחותמות זמן) לשרתים מאובטחים לצורכי סנכרון וגיבוי בלבד.
@@ -619,21 +623,19 @@ Davar ("האפליקציה" ו"האתר") הוא פרויקט קוד פתוח ה
 
 ## 2. כיצד אנו משתמשים במידע
 
-כל מידע מוגבל (למשל הודעות דוא"ל וולונטריות) משמש אך ורק למתן תמיכה. אין שימוש בנתונים אישיים לשיווק, פרסום או פרופיילינג. תכונות עתידיות כמו הערות מסונכרנות לענן ישמשו בלעדית לאפשר שמירה ושליפה של האנוטציות האישיות שלך על כתבי הקודש.
+נתוני החשבון משמשים להפעלת הקהילות ולמענה לפניות תמיכה. איננו משתמשים בהם לפרסום.
 
 ## 3. שיתוף וגילוי מידע
 
-איננו משתפים, מוכרים או חושפים מידע משתמשים משום שאיננו אוספים נתונים אישיים באופן אוטומטי. כפרויקט קוד פתוח ב-GitHub[](https://github.com/jesuisjony/davar), כל תרומה או issue שתשלח כפופים לנהלי הפרטיות של GitHub.
+מנהיגי הקהילות רואים שמות ברשימות החברים ומגדר בבקשות הצטרפות. ספקים מעבדים נתונים לצורך אירוח השירות ושליחת דוא״ל. איננו מוכרים מידע אישי.
 
 אם יתווספו תכונות ענן, הערות עשויות להיות מעובדות בידי ספקי שירות (למשל אחסון ענן כמו AWS או Google Cloud) תחת הסכמי עיבוד נתונים מחמירים, המבטיחים פעולה לפי הוראותינו בלבד, הגנה מקבילה וללא שימוש נוסף.
-
-נכון לעכשיו אין העברה בינלאומית של נתונים. עבור תכונות ענן עתידיות, כל העברה תתבצע עם אמצעי הגנה נאותים לפי Ley 25.326.
 
 ## 4. אחסון נתונים ואבטחה
 
 - **נתונים מקומיים** (העדפות, והערות מקומיות עתידיות) נשארים במכשיר שלך.
 - כל אחסון ענן עתידי ישתמש בהצפנה בסטנדרט תעשייתי (בתעבורה דרך HTTPS ובמנוחה לפי הצורך) ובאמצעי אבטחה מתאימים.
-- כיום איננו מפעילים שרתים המאחסנים נתוני משתמשים אישיים.
+- נתוני החשבון נשמרים בשרתי Davar עד למחיקת החשבון.
 
 ## 5. פרטיות ילדים
 
@@ -641,9 +643,10 @@ Davar ("האפליקציה" ו"האתר") הוא פרויקט קוד פתוח ה
 
 ## 6. הזכויות שלך
 
-לפי Ley 25.326 וחוקים דומים, יש לך זכות לעיין, לתקן, לעדכן או למחוק כל מידע אישי שאנו מחזיקים (אף שכיום איננו מחזיקים כזה). לגבי דוא"ל וולונטרי או הערות עתידיות:
+יש לכם זכות לעיין בנתונים שלכם, לתקן אותם ולמחוק אותם. לעזרה פנו אלינו בכתובת hi@davar.bible. למחיקה לצמיתות פתחו את ההגדרות בקהילות, בחרו **מחיקת חשבון** ואשרו. כל עוד אתם מנהיגים קהילה, מחיקת החשבון חסומה. פנו אלינו לתיאום העברת ההנהגה כדי ששאר החברים יישארו בקהילה.
 
-- פנה אלינו כדי לממש זכויות (למשל מחיקת הערות מסונכרנות).
+המחיקה מנתקת את כל החיבורים ומסירה את הפרופיל, זהויות הכניסה, ניסיונות כניסה ממתינים, הגדרות, חברויות, בקשות, התראות, שיחות פרשנות, משוב וחיבורים לספקים.
+
 - נשיב בתוך 10 ימים (או כפי שנדרש בדין).
 - אין עמלות לבקשות זכויות אלא אם הבקשות מופרזות.
 
@@ -682,8 +685,8 @@ export const getLegalContent = (
   locale: keyof LegalContentByLocale = "en",
 ): string => LEGAL_CONTENT[locale]?.[kind] ?? LEGAL_CONTENT.en[kind];
 
-const LAST_UPDATED_REGEX = /^\*\*Last Updated:\*\*\s*(.+)$/i;
-const EFFECTIVE_DATE_REGEX = /^\*\*Effective Date:\*\*\s*(.+)$/i;
+const LAST_UPDATED_REGEX = /^\*\*(?:Last Updated|Última actualización|עדכון אחרון):\*\*\s*(.+)$/i;
+const EFFECTIVE_DATE_REGEX = /^\*\*(?:Effective Date|Fecha de entrada en vigor|תאריך כניסה לתוקף):\*\*\s*(.+)$/i;
 const HEADING_REGEX = /^#\s+/;
 
 const extractLastUpdated = (markdown: string): string | null => {

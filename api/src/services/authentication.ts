@@ -3,7 +3,7 @@ import type { DatabaseOrTx } from "../db/client.js";
 import { authAttempts, handoffs, users } from "../db/schema.js";
 import { randomToken, sha256Hex } from "../lib/crypto.js";
 import { DomainError } from "../lib/errors.js";
-import { resolveAccount } from "./accounts.js";
+import { resolveAccount, subjectDigest } from "./accounts.js";
 import { asDateRequired, dec, decryptionRing, enc, type PreviousKeys } from "./fields.js";
 import { issueSession } from "./sessions.js";
 import {
@@ -70,6 +70,7 @@ export async function startAuthentication(
 			...attempt,
 			userId: attempt.userId ?? null,
 			email: await enc(normalized, input.primaryKey),
+			emailDigest: await subjectDigest(normalized, input.deterministicKey),
 			verifier: await enc(attempt.verifier, input.primaryKey),
 		});
 		await input.sendMail(normalized, state);

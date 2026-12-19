@@ -1,3 +1,4 @@
+import { DeleteAccount } from "../features/account/DeleteAccount";
 import { useWebSession } from "../features/account/useWebSession";
 import { useCallback, useEffect, useState } from "react";
 import { ProductSignIn } from "../features/account/ProductSignIn";
@@ -66,6 +67,11 @@ export function AccountScreen({
 					>
 						{t("settings.account.signOut")}
 					</button>
+					<DeleteAccount
+						key={account.id}
+						language={props.language}
+						disabled={busy}
+					/>
 				</>
 			) : null}
 		</ResourcePage>

@@ -19,6 +19,16 @@ export function createAccountSession(
 		state = { ...state, ...patch };
 		for (const listener of listeners) listener();
 	};
+	function invalidate() {
+		generation++;
+		restoring = null;
+		handoffs.clear();
+		return generation;
+	}
+	async function clearSession() {
+		await api.setSession(null, null);
+		update({ account: null, ready: true, error: null });
+	}
 	async function acceptToken(token: string) {
 		const version = ++generation;
 		await api.setSession(token, "bootstrap");
@@ -105,17 +115,20 @@ export function createAccountSession(
 			restoring = pending;
 			return pending;
 		},
+		deleteAccount: async () => {
+			const version = generation;
+			await api.request("/account", { method: "DELETE" });
+			if (version === generation) {
+				invalidate();
+				await clearSession();
+			}
+		},
 		logout: async () => {
-			const version = ++generation;
-			restoring = null;
-			handoffs.clear();
+			const version = invalidate();
 			try {
 				await api.request("/auth/session", { method: "DELETE" });
 			} finally {
-				if (version === generation) {
-					await api.setSession(null, null);
-					update({ account: null, ready: true, error: null });
-				}
+				if (version === generation) await clearSession();
 			}
 		},
 	};
