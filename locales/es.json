@@ -185,6 +185,10 @@
         "copiedMeetingLink": "Enlace copiado",
         "viewPrivacyPolicy": "Ver política de privacidad"
       },
+      "leave": {
+        "body": "¿Seguro que quieres salir de {name}?",
+        "confirm": "Salir"
+      },
       "withdraw": {
         "action": "Retirar solicitud",
         "title": "¿Retirar solicitud?",
@@ -274,6 +278,7 @@
       "starting_cannot_join": "El camino «Principiante» permite explorar. Para unirte se requiere el camino «Con experiencia».",
       "already_member_elsewhere": "Ya perteneces a una asamblea. Sal de ella antes de unirte a otra o crear una nueva.",
       "leader_verification_required": "Necesitas la verificación de líder antes de poder crear una asamblea.",
+      "ambiguous_member": "Varias cuentas tienen este nombre. Pídele a la persona que solicite unirse.",
       "leader_cannot_leave": "El líder de una asamblea no puede salir de su propia asamblea.",
       "request_not_pending": "Esta solicitud ya fue resuelta. Actualiza para ver su estado actual.",
       "conflict": "Esta solicitud ya existe. Actualiza para ver su estado actual.",

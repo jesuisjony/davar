@@ -185,6 +185,10 @@
         "copiedMeetingLink": "Lien de réunion copié",
         "viewPrivacyPolicy": "Voir la politique de confidentialité"
       },
+      "leave": {
+        "body": "Voulez-vous vraiment quitter {name} ?",
+        "confirm": "Quitter"
+      },
       "withdraw": {
         "action": "Retirer la demande",
         "title": "Retirer la demande ?",
@@ -274,6 +278,7 @@
       "starting_cannot_join": "Le parcours Débutant permet de découvrir les assemblées. Pour adhérer, choisissez le parcours Expérimenté.",
       "already_member_elsewhere": "Vous faites déjà partie d’une assemblée. Quittez-la avant d’en rejoindre ou d’en créer une autre.",
       "leader_verification_required": "Faites vérifier votre statut de responsable avant de créer une assemblée.",
+      "ambiguous_member": "Plusieurs comptes portent ce nom. Demandez à la personne de faire une demande d’adhésion.",
       "leader_cannot_leave": "Un responsable ne peut pas quitter sa propre assemblée.",
       "request_not_pending": "Cette demande a déjà été traitée. Actualisez pour voir son statut.",
       "conflict": "Cette demande existe déjà. Actualisez pour voir son statut.",

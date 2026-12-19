@@ -110,6 +110,7 @@ export const ERROR_KEYS = {
   starting_cannot_join: "assemblies.errors.starting_cannot_join",
   already_member_elsewhere: "assemblies.errors.already_member_elsewhere",
   leader_verification_required: "assemblies.errors.leader_verification_required",
+  ambiguous_member: "assemblies.errors.ambiguous_member",
   leader_cannot_leave: "assemblies.errors.leader_cannot_leave",
   request_not_pending: "assemblies.errors.request_not_pending",
   conflict: "assemblies.errors.conflict",

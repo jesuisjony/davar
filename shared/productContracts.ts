@@ -64,6 +64,7 @@ export type Assembly = {
 };
 export type MembershipRequest = {
 	id: string;
+	is_leader: boolean;
 	state: "requested" | "member" | "declined" | "left";
 	user: {
 		id: string;

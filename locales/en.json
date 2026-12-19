@@ -185,6 +185,10 @@
         "copiedMeetingLink": "Meeting link copied",
         "viewPrivacyPolicy": "View privacy policy"
       },
+      "leave": {
+        "body": "Are you sure you want to leave {name}?",
+        "confirm": "Leave"
+      },
       "withdraw": {
         "action": "Withdraw request",
         "title": "Withdraw request?",
@@ -274,6 +278,7 @@
       "starting_cannot_join": "The Starting path allows browsing. Joining requires the Experienced path.",
       "already_member_elsewhere": "You already belong to an assembly. Leave it before joining or creating another.",
       "leader_verification_required": "Leader verification is required before you can create an assembly.",
+      "ambiguous_member": "Several accounts match this name. Ask the person to request to join.",
       "leader_cannot_leave": "An assembly leader cannot leave their own assembly.",
       "request_not_pending": "This request has already been decided. Refresh to see its current state.",
       "conflict": "This request already exists. Refresh to see its current state.",

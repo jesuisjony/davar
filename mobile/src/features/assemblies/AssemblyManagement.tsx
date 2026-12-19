@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import { useState } from "react";
 import { Linking, Text, View } from "react-native";
 import {
@@ -61,7 +62,11 @@ export function AssemblyManagement({
 		established_year: number | null,
 	) => void;
 	onDecide: (id: string, decision: "accepted" | "declined") => void;
-	onAddPerson: (username: string) => Promise<void>;
+	onAddPerson: (
+		username: string,
+		onAdded: () => void,
+		onError: (error: string) => void,
+	) => Promise<void>;
 }) {
 	const { colors, rtl } = useProductStyle();
 	const { t } = useTranslation();
@@ -69,6 +74,7 @@ export function AssemblyManagement({
 		null,
 	);
 	const [addOpen, setAddOpen] = useState(false);
+	const [addError, setAddError] = useState("");
 	const [username, setUsername] = useState("");
 
 	const acceptedMembers = members.filter((m) => m.state === "member");
@@ -89,9 +95,15 @@ export function AssemblyManagement({
 	async function handleAddPerson() {
 		const handle = username.trim();
 		if (!handle) return;
-		await onAddPerson(handle);
-		setUsername("");
-		setAddOpen(false);
+		setAddError("");
+		await onAddPerson(
+			handle,
+			() => {
+				setUsername("");
+				setAddOpen(false);
+			},
+			setAddError,
+		);
 	}
 
 	return (
@@ -197,7 +209,7 @@ export function AssemblyManagement({
 				<View style={{ gap: 16 }}>
 					<View>
 						{acceptedMembers.map((member) => {
-							const isLeader = member.user.name === selected.leader_name;
+							const isLeader = member.is_leader;
 							return (
 								<ListRow
 									key={member.id}
@@ -231,7 +243,10 @@ export function AssemblyManagement({
 						testID="manage-add-person-trigger"
 						label={t("assemblies.v2.manage.addPerson")}
 						disabled={busy}
-						onPress={() => setAddOpen(true)}
+						onPress={() => {
+							setAddError("");
+							setAddOpen(true);
+						}}
 					/>
 				</View>
 			) : activeRequest ? (
@@ -279,7 +294,7 @@ export function AssemblyManagement({
 								value={String(activeRequest.user.age)}
 							/>
 						) : null}
-						{activeRequest.user.contact_url ? (
+						{telegram.enabled && activeRequest.user.contact_url ? (
 							<FactLine
 								label={t("assemblies.v2.facts.contact")}
 								value={t("assemblies.discovery.contactTelegram")}
@@ -379,6 +394,11 @@ export function AssemblyManagement({
 				>
 					{t("assemblies.v2.manage.addPersonHint", { name: selected.name })}
 				</Text>
+				{addError ? (
+					<Text accessibilityRole="alert" style={{ color: "#D4183D" }}>
+						{t(addError)}
+					</Text>
+				) : null}
 				<PrimaryButton
 					testID="add-person-submit-button"
 					label={t("assemblies.v2.manage.addPerson")}

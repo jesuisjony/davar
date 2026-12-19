@@ -1,4 +1,6 @@
-import { getSupportTelegramUrl, useTranslation } from "../hooks/useTranslation";
+import { telegram } from "@davar/shared/telegram";
+import { supportUrl } from "@davar/shared/settingsResources";
+import { useTranslation } from "../hooks/useTranslation";
 
 interface FeedbackScreenProps {
 	language: "en" | "es" | "he" | "fr";
@@ -21,14 +23,14 @@ export function FeedbackScreen({ language, onBack }: FeedbackScreenProps) {
 
 			<div className="legal-content feedback-content">
 				<div className="legal-prose">
-					<p>{t("feedback.telegramReminder")}</p>
+					{telegram.enabled ? <p>{t("feedback.telegramReminder")}</p> : null}
 					<p>
-						<a
-							href={getSupportTelegramUrl(language)}
-							target="_blank"
-							rel="noopener noreferrer"
-						>
-							{t("feedback.telegramLink")}
+						<a href={supportUrl()} target="_blank" rel="noopener noreferrer">
+							{t(
+								telegram.enabled
+									? "feedback.telegramLink"
+									: "support.emailAction",
+							)}
 						</a>
 					</p>
 				</div>

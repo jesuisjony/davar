@@ -1,3 +1,4 @@
+import { visibleProvider } from "@davar/shared/telegram";
 import { CircleCheck } from "lucide-react-native";
 import { authReturnUri } from "@davar/shared/authReturnUri";
 import { Platform, View } from "react-native";
@@ -113,7 +114,7 @@ export function SignIn({
 					)}
 				</Copy>
 			) : null}
-			{SIGN_IN_PROVIDERS.map((provider) => {
+			{SIGN_IN_PROVIDERS.filter(visibleProvider).map((provider) => {
 				if (
 					provider === "email" ||
 					(telegramNotifications && provider !== "telegram")

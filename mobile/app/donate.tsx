@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import { ResourceHeader } from "@/src/components/ResourcePage";
 import { useMemo } from "react";
 import {
@@ -139,25 +140,26 @@ export default function DonateScreen() {
               <Text style={styles.buttonText}>{t("donate.githubSponsor")}</Text>
             </Pressable>
 
-            {/* Contact Row with Telegram icon at the beginning */}
-            <Pressable
-              style={styles.contactRow}
-              onPress={() => openUrlSafely(DONATION_CONFIG.telegram)}
-              accessibilityRole="link"
-              accessibilityLabel={`${t("donate.contactPrefix")} ${t("donate.telegramLabel")} ${DONATION_CONFIG.telegramHandle}`}
-            >
-              <View style={styles.telegramIconWrap}>
-                <FontAwesome
-                  name="telegram"
-                  size={20}
-                  color={colors.textSecondary}
-                />
-              </View>
-              <Text style={styles.contactText}>
-                {t("donate.contactPrefix")} {t("donate.telegramLabel")}{" "}
-                {DONATION_CONFIG.telegramHandle}
-              </Text>
-            </Pressable>
+            {telegram.enabled ? (
+              <Pressable
+                style={styles.contactRow}
+                onPress={() => openUrlSafely(DONATION_CONFIG.telegram)}
+                accessibilityRole="link"
+                accessibilityLabel={`${t("donate.contactPrefix")} ${t("donate.telegramLabel")} ${DONATION_CONFIG.telegramHandle}`}
+              >
+                <View style={styles.telegramIconWrap}>
+                  <FontAwesome
+                    name="telegram"
+                    size={20}
+                    color={colors.textSecondary}
+                  />
+                </View>
+                <Text style={styles.contactText}>
+                  {t("donate.contactPrefix")} {t("donate.telegramLabel")}{" "}
+                  {DONATION_CONFIG.telegramHandle}
+                </Text>
+              </Pressable>
+            ) : null}
           </View>
         </ScrollView>
       </View>

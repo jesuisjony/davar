@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import { Linking } from "react-native";
 import {
   CREATOR_TELEGRAM_HANDLE,
@@ -21,14 +22,16 @@ export default function SupportScreen() {
           onPress={() => void Linking.openURL(`mailto:${SUPPORT_EMAIL}`)}
         />
       </Card>
-      <Card>
-        <Copy>{t("support.creator")}</Copy>
-        <Copy>{CREATOR_TELEGRAM_HANDLE}</Copy>
-        <Action
-          label={t("support.telegramAction")}
-          onPress={() => void Linking.openURL(CREATOR_TELEGRAM_URL)}
-        />
-      </Card>
+      {telegram.enabled ? (
+        <Card>
+          <Copy>{t("support.creator")}</Copy>
+          <Copy>{CREATOR_TELEGRAM_HANDLE}</Copy>
+          <Action
+            label={t("support.telegramAction")}
+            onPress={() => void Linking.openURL(CREATOR_TELEGRAM_URL)}
+          />
+        </Card>
+      ) : null}
     </ResourcePage>
   );
 }

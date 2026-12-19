@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import { Text, View } from "react-native";
 import {
 	Globe,
@@ -145,7 +146,7 @@ export function DiscoveryResults({
 							title={person.name}
 							meta={person.area}
 							trailing={
-								person.contact_url ? (
+								telegram.enabled && person.contact_url ? (
 									<MessageCircle
 										size={18}
 										color={colors.primaryDeep}
@@ -154,7 +155,7 @@ export function DiscoveryResults({
 								) : null
 							}
 							onPress={
-								person.contact_url && !busy
+								telegram.enabled && person.contact_url && !busy
 									? () => onContact(person.contact_url!)
 									: undefined
 							}

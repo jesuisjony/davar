@@ -34,10 +34,8 @@ import {
   saveCodepushCount,
   saveLastSeenUpdateId,
 } from "@/src/services/storage";
-import {
-  useTranslation,
-  getSupportTelegramUrl,
-} from "@/src/i18n/useTranslation";
+import { supportUrl } from "@davar/shared/settingsResources";
+import { useTranslation } from "@/src/i18n/useTranslation";
 import { GreekAttribution } from "@/src/components/GreekAttribution";
 
 const destinationPath = <T extends DestinationId>(id: T) =>
@@ -553,7 +551,7 @@ export default function HomeScreen() {
                     label: t("home.about.items.support"),
                     icon: "chat",
                     onPress: () =>
-                      void openUrlSafely(getSupportTelegramUrl(language)),
+                      void openUrlSafely(supportUrl()),
                   },
                   {
                     label: t("home.about.items.bug"),
@@ -573,7 +571,7 @@ export default function HomeScreen() {
                     label: t("home.about.items.feedback"),
                     icon: "feedback",
                     onPress: () =>
-                      void openUrlSafely(getSupportTelegramUrl(language)),
+                      void openUrlSafely(supportUrl()),
                   },
                 ] as { label: string; icon: IconKey; onPress?: () => void }[]
               ).map((item) => (

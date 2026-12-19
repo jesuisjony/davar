@@ -1,3 +1,4 @@
+import { telegram } from "@davar/shared/telegram";
 import {
 	CREATOR_TELEGRAM_HANDLE,
 	CREATOR_TELEGRAM_URL,
@@ -33,13 +34,15 @@ export function DonateScreen({ language }: DonateScreenProps) {
 					value="GitHub Sponsors"
 					action={t("donate.sponsor")}
 				/>
-				<ResourceLinkRow
-					href={CREATOR_TELEGRAM_URL}
-					icon={Send}
-					label={t("donate.otherWays")}
-					value={CREATOR_TELEGRAM_HANDLE}
-					action={t("donate.ask")}
-				/>
+				{telegram.enabled ? (
+					<ResourceLinkRow
+						href={CREATOR_TELEGRAM_URL}
+						icon={Send}
+						label={t("donate.otherWays")}
+						value={CREATOR_TELEGRAM_HANDLE}
+						action={t("donate.ask")}
+					/>
+				) : null}
 			</div>
 			<div className="flex flex-wrap items-center gap-4 pt-6">
 				<p className="text-[13px] text-[var(--text-secondary)]">

@@ -1,3 +1,4 @@
+import { telegram, visibleProvider } from "@davar/shared/telegram";
 import { PillToggle } from "../../components/PillToggle";
 import {
 	Calendar,
@@ -34,7 +35,6 @@ import {
 	type PinnedAssemblies,
 	unpinnedAssemblies,
 } from "@davar/shared/assembliesPresentation";
-import { qahalOnboardingStep } from "@davar/shared/qahalQuestions";
 import {
 	type ReactNode,
 	useCallback,
@@ -68,7 +68,9 @@ export function AssembliesWorkspace({
 	signOut?: ReactNode;
 }) {
 	const { t, isRTL } = useTranslation(language);
-	const [section, setSection] = useState<AssemblySection>(() => pinnedAssemblyIds(account).length ? "mine" : "discover");
+	const [section, setSection] = useState<AssemblySection>(() =>
+		pinnedAssemblyIds(account).length ? "mine" : "discover",
+	);
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searched, setSearched] = useState(false);
@@ -88,7 +90,8 @@ export function AssembliesWorkspace({
 	const [assemblies, setAssemblies] = useState<Assembly[]>([]);
 	const [people, setPeople] = useState<AssemblyPerson[]>([]);
 	const [selectedId, setSelectedId] = useState<string | null>(null);
-	const [withdrawTarget, setWithdrawTarget] = useState<Assembly | null>(null);
+	const [leaveTarget, setLeaveTarget] = useState<Assembly | null>(null);
+	const leavingMember = leaveTarget?.member_state === "member";
 	const [copiedId, setCopiedId] = useState<string | null>(null);
 	const [managed, setManaged] = useState<Assembly | null>(null);
 	const [members, setMembers] = useState<MembershipRequest[]>([]);
@@ -208,7 +211,7 @@ export function AssembliesWorkspace({
 		await productApi.request(`/assemblies/${assembly.id}/leave`, {
 			method: "DELETE",
 		});
-		setWithdrawTarget(null);
+		setLeaveTarget(null);
 		onAccount(await productApi.request<Account>("/account"));
 	}
 
@@ -234,7 +237,7 @@ export function AssembliesWorkspace({
 	}
 
 	const profile = account.profile;
-	const city = (
+	const city = (onSaved?: () => void) => (
 		<CityChooser
 			language={language}
 			onChoose={async (chosen) => {
@@ -243,17 +246,17 @@ export function AssembliesWorkspace({
 					body: { selection: chosen.selection },
 				});
 				onAccount(await productApi.request<Account>("/account"));
+				onSaved?.();
 			}}
 		/>
 	);
 
-	const onboardingStep = qahalOnboardingStep(account);
+	const onboarding = !account.onboarding_complete;
 	let body: ReactNode = null;
 
-	if (onboardingStep) {
+	if (onboarding) {
 		body = (
 			<AssemblyOnboarding
-				step={onboardingStep}
 				account={account}
 				busy={busy}
 				run={run}
@@ -305,9 +308,15 @@ export function AssembliesWorkspace({
 						await assembliesApi.pinned(account, setPinned);
 					});
 				}}
-				onAddPerson={async (username) => {
+				onAddPerson={async (username, onAdded, onError) => {
 					await run(async () => {
-						await assembliesApi.addMember(managed.id, username);
+						try {
+							await assembliesApi.addMember(managed.id, username);
+						} catch (error) {
+							onError(assembliesErrorMessage(error));
+							return;
+						}
+						onAdded();
 						await manage(managed);
 						await assembliesApi.pinned(account, setPinned);
 					});
@@ -315,6 +324,9 @@ export function AssembliesWorkspace({
 			/>
 		);
 	} else if (section === "settings") {
+		const identities = account.providers.length
+			? account.providers.filter(visibleProvider).join(", ")
+			: t("assemblies.workspace.guest");
 		body = (
 			<section className="space-y-6 max-w-xl pt-4">
 				<div>
@@ -322,57 +334,75 @@ export function AssembliesWorkspace({
 						{t("assemblies.v2.profile.title")}
 					</h2>
 					<div className="rounded-2xl border border-[var(--border)] px-5 [&_.qahal-card]:shadow-none [&_.qahal-card]:rounded-none [&_.qahal-card]:px-0 [&_.qahal-card]:bg-transparent">
-					<NearbyVisibility
-						label={t("assemblies.workspace.visibleNearby")}
-						description={t("assemblies.onboarding.shareYourNameCity")}
-						value={account.discoverable}
-						disabled={busy}
-						onChange={(discoverable) => void run(() => save({ discoverable }))}
-					/>
-					<label htmlFor="assembly-shareContact" className="qahal-toggle-row gap-4 has-disabled:opacity-60">
-						<span className="text-[15px] font-medium">{t("assemblies.workspace.shareContact")}</span>
-						<PillToggle
-							id="assembly-shareContact"
-							label={t("assemblies.workspace.shareContact")}
-							value={account.contact_visible}
-							disabled={busy || !account.providers.includes("telegram")}
-							onChange={(contact_visible) => void run(() => save({ contact_visible }))}
-						/>
-					</label>
-					<label htmlFor="assembly-telegramNotifications" className="qahal-toggle-row gap-4 !border-0">
-						<span className="text-[15px] font-medium">{t("assemblies.workspace.telegramNotifications")}</span>
-						<PillToggle
-							id="assembly-telegramNotifications"
-							label={t("assemblies.workspace.telegramNotifications")}
+						<NearbyVisibility
+							label={t("assemblies.workspace.visibleNearby")}
+							description={t("assemblies.onboarding.shareYourNameCity")}
+							value={account.discoverable}
 							disabled={busy}
-							value={account.settings.telegram_notifications === true}
-							onChange={(enabled) => {
-								void run(async () => {
-									if (!enabled) {
-										onAccount(
-											await productApi.request<Account>(
-												"/account/notification_preferences",
-												{ method: "PATCH", body: { enabled: false } },
-											),
-										);
-										return;
-									}
-									const result = await productApi.request<{
-										authorization_url: string;
-									}>("/auth/telegram/start", {
-										method: "POST",
-										body: {
-											return_uri:
-												window.location.origin + window.location.pathname,
-											link: true,
-											notification_consent: true,
-										},
-									});
-									window.location.assign(result.authorization_url);
-								});
-							}}
+							onChange={(discoverable) =>
+								void run(() => save({ discoverable }))
+							}
 						/>
-					</label>
+						{telegram.enabled ? (
+							<>
+								<label
+									htmlFor="assembly-shareContact"
+									className="qahal-toggle-row gap-4 has-disabled:opacity-60"
+								>
+									<span className="text-[15px] font-medium">
+										{t("assemblies.workspace.shareContact")}
+									</span>
+									<PillToggle
+										id="assembly-shareContact"
+										label={t("assemblies.workspace.shareContact")}
+										value={account.contact_visible}
+										disabled={busy || !account.providers.includes("telegram")}
+										onChange={(contact_visible) =>
+											void run(() => save({ contact_visible }))
+										}
+									/>
+								</label>
+								<label
+									htmlFor="assembly-telegramNotifications"
+									className="qahal-toggle-row gap-4 !border-0"
+								>
+									<span className="text-[15px] font-medium">
+										{t("assemblies.workspace.telegramNotifications")}
+									</span>
+									<PillToggle
+										id="assembly-telegramNotifications"
+										label={t("assemblies.workspace.telegramNotifications")}
+										disabled={busy}
+										value={account.settings.telegram_notifications === true}
+										onChange={(enabled) => {
+											void run(async () => {
+												if (!enabled) {
+													onAccount(
+														await productApi.request<Account>(
+															"/account/notification_preferences",
+															{ method: "PATCH", body: { enabled: false } },
+														),
+													);
+													return;
+												}
+												const result = await productApi.request<{
+													authorization_url: string;
+												}>("/auth/telegram/start", {
+													method: "POST",
+													body: {
+														return_uri:
+															window.location.origin + window.location.pathname,
+														link: true,
+														notification_consent: true,
+													},
+												});
+												window.location.assign(result.authorization_url);
+											});
+										}}
+									/>
+								</label>
+							</>
+						) : null}
 					</div>
 				</div>
 
@@ -380,9 +410,7 @@ export function AssembliesWorkspace({
 					<summary className="cursor-pointer py-2 text-[15px] font-medium marker:text-[var(--accent)]">
 						{t("assemblies.workspace.linkedIdentities")}
 					</summary>
-					<p>
-						{account.providers.join(", ") || t("assemblies.workspace.guest")}
-					</p>
+					{identities ? <p>{identities}</p> : null}
 					{signIn}
 				</details>
 				{signOut}
@@ -469,23 +497,29 @@ export function AssembliesWorkspace({
 						</div>
 
 						<label className="qahal-input-wrap">
-						<Search size={16} aria-hidden="true" />
-						<input
-							type="search"
-							aria-label={t("assemblies.v2.searchPlaceholder")}
-							placeholder={t("assemblies.v2.searchPlaceholder")}
-							value={query}
-							onChange={(e) => setQuery(e.target.value)}
-							className="qahal-input"
-						/>
-					</label>
+							<Search size={16} aria-hidden="true" />
+							<input
+								type="search"
+								aria-label={t("assemblies.v2.searchPlaceholder")}
+								placeholder={t("assemblies.v2.searchPlaceholder")}
+								value={query}
+								onChange={(e) => setQuery(e.target.value)}
+								className="qahal-input"
+							/>
+						</label>
 
 						{kind === "in_person" ? (
 							<div className="space-y-3">
 								{hasLocation && profile.city ? (
-									<SearchArea city={profile.city} language={language}
-										radius={Number(radius)} change={setRadius}
-										distance={t("assemblies.discovery.distance", { distance: radius })} />
+									<SearchArea
+										city={profile.city}
+										language={language}
+										radius={Number(radius)}
+										change={setRadius}
+										distance={t("assemblies.discovery.distance", {
+											distance: radius,
+										})}
+									/>
 								) : null}
 								<button
 									type="button"
@@ -500,7 +534,9 @@ export function AssembliesWorkspace({
 											distance: radius,
 										})}
 									</span>
-									<span className="ms-auto font-medium text-[var(--accent-deep)]">{t("assemblies.v2.changeArea")}</span>
+									<span className="ms-auto font-medium text-[var(--accent-deep)]">
+										{t("assemblies.v2.changeArea")}
+									</span>
 								</button>
 
 								{areaOpen || !hasLocation ? (
@@ -535,7 +571,7 @@ export function AssembliesWorkspace({
 											<summary className="text-[13px] text-[var(--accent-deep)] cursor-pointer">
 												{t("assemblies.discovery.changeCity")}
 											</summary>
-											<div className="mt-2">{city}</div>
+											<div className="mt-2">{city()}</div>
 										</details>
 										<button
 											type="button"
@@ -584,8 +620,14 @@ export function AssembliesWorkspace({
 						</div>
 					) : null}
 
-					{searched && !discovered.length && !people.length && (kind === "online" || !areaOpen) ? (
-						<div role="status" className="space-y-2 rounded-2xl border border-[var(--border)] px-5 py-7 text-center">
+					{searched &&
+					!discovered.length &&
+					!people.length &&
+					(kind === "online" || !areaOpen) ? (
+						<div
+							role="status"
+							className="space-y-2 rounded-2xl border border-[var(--border)] px-5 py-7 text-center"
+						>
 							<p className="text-[15px] font-semibold">
 								{kind === "online"
 									? t("assemblies.v2.noOnlineTitle")
@@ -595,11 +637,19 @@ export function AssembliesWorkspace({
 								{t("assemblies.discovery.empty")}
 							</p>
 							{query.trim() ? (
-								<button type="button" onClick={() => setQuery("")} className="qahal-quiet">
+								<button
+									type="button"
+									onClick={() => setQuery("")}
+									className="qahal-quiet"
+								>
 									{t("assemblies.discovery.find")}
 								</button>
 							) : kind === "online" ? (
-								<button type="button" onClick={() => void run(search)} className="qahal-quiet">
+								<button
+									type="button"
+									onClick={() => void run(search)}
+									className="qahal-quiet"
+								>
 									{t("assemblies.discovery.refresh")}
 								</button>
 							) : null}
@@ -620,7 +670,11 @@ export function AssembliesWorkspace({
 						</p>
 					) : null}
 
-					{!searched && !searching && !areaOpen && hasLocation && kind === "in_person" ? (
+					{!searched &&
+					!searching &&
+					!areaOpen &&
+					hasLocation &&
+					kind === "in_person" ? (
 						<button
 							type="button"
 							disabled={busy || searching}
@@ -755,7 +809,7 @@ export function AssembliesWorkspace({
 											<button
 												type="button"
 												disabled={busy}
-												onClick={() => setWithdrawTarget(selectedAssembly)}
+												onClick={() => setLeaveTarget(selectedAssembly)}
 												className="qahal-quiet"
 											>
 												{t("assemblies.v2.withdraw.action")}
@@ -791,9 +845,7 @@ export function AssembliesWorkspace({
 													<button
 														type="button"
 														disabled={busy}
-														onClick={() =>
-															void run(() => leave(selectedAssembly))
-														}
+														onClick={() => setLeaveTarget(selectedAssembly)}
 														className="qahal-quiet"
 													>
 														{t("assemblies.card.leave")}
@@ -1008,7 +1060,7 @@ export function AssembliesWorkspace({
 						))}
 					</div>
 				) : null}
-				{withdrawTarget ? (
+				{leaveTarget ? (
 					<div
 						className="qahal-modal-backdrop"
 						role="dialog"
@@ -1018,35 +1070,48 @@ export function AssembliesWorkspace({
 						<div className="qahal-modal">
 							<div className="flex items-center justify-between gap-3">
 								<h3 id="qahal-withdraw-title" className="qahal-h2">
-									{t("assemblies.v2.withdraw.title")}
+									{t(
+										leavingMember
+											? "assemblies.card.leave"
+											: "assemblies.v2.withdraw.title",
+									)}
 								</h3>
 								<button
 									type="button"
 									aria-label={t("assemblies.v2.close")}
-									onClick={() => setWithdrawTarget(null)}
+									onClick={() => setLeaveTarget(null)}
 									className="p-1 text-[var(--text-secondary)]"
 								>
 									<X size={20} aria-hidden="true" />
 								</button>
 							</div>
 							<p className="text-[15px] leading-relaxed text-[var(--text-secondary)]">
-								{t("assemblies.v2.withdraw.body", {
-									name: withdrawTarget.name,
-								})}
+								{t(
+									leavingMember
+										? "assemblies.v2.leave.body"
+										: "assemblies.v2.withdraw.body",
+									{
+										name: leaveTarget.name,
+									},
+								)}
 							</p>
 							<div className="flex flex-col items-center gap-2">
 								<button
 									type="button"
 									disabled={busy}
-									onClick={() => void run(() => leave(withdrawTarget))}
+									onClick={() => void run(() => leave(leaveTarget))}
 									className="qahal-primary qahal-primary--destructive w-full"
 								>
-									{t("assemblies.v2.withdraw.confirm")}
+									{t(
+										leavingMember
+											? "assemblies.v2.leave.confirm"
+											: "assemblies.v2.withdraw.confirm",
+									)}
 								</button>
 								<button
 									type="button"
 									disabled={busy}
-									onClick={() => setWithdrawTarget(null)}
+									onClick={() => setLeaveTarget(null)}
 									className="qahal-quiet"
 								>
 									{t("assemblies.v2.withdraw.cancel")}
@@ -1189,7 +1254,7 @@ export function AssembliesWorkspace({
 					{t(error)}
 				</p>
 			) : null}
-			{!onboardingStep && !managed ? (
+			{!onboarding && !managed ? (
 				<>
 					<h1 className="qahal-title">{t("tabs.assemblies")}</h1>
 					<nav className="qahal-tabs" aria-label={t("tabs.assemblies")}>
@@ -1212,7 +1277,7 @@ export function AssembliesWorkspace({
 				</>
 			) : null}
 			{body}
-			{onboardingStep ? signOut : null}
+			{onboarding ? signOut : null}
 		</div>
 	);
 }
