@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.1](https://github.com/jesuisjony/davar/compare/v1.81.0...v1.81.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* **nav:** show Commentary while capabilities load ([#653](https://github.com/jesuisjony/davar/issues/653)) ([a028687](https://github.com/jesuisjony/davar/commit/a028687914a7cbe1026fca01dde1ac0bbdeaa1d3))
+
 ## [1.81.0](https://github.com/jesuisjony/davar/compare/v1.80.7...v1.81.0) (2026-12-19)
 
 
