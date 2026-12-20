@@ -189,7 +189,7 @@ def expect(actual: list[str], expected: set[str], label: str, failures: list[str
 
 def self_check() -> int:
     failures: list[str] = []
-    always = {"CI", "PR title"}
+    always = {"CI", "PR title", "scan-public-text"}
     expect(
         firing(["mobile/App.tsx"], "main"),
         always,
