@@ -1,5 +1,5 @@
 import { expect, spyOn, test } from "bun:test";
-import { CLOSED_CAPABILITIES } from "@davar/shared/productCapabilities";
+import { CLOSED_CAPABILITIES, createCapabilitiesStore } from "@davar/shared/productCapabilities";
 import { renderToStaticMarkup } from "react-dom/server";
 import { capabilitiesStore } from "../hooks/useProductCapabilities";
 import { productApi } from "../services/productApi";
@@ -60,6 +60,28 @@ test("scripture tab uses the translated label", () => {
 	);
 	expect(english).toContain("Scripture");
 	expect(spanish).toContain("Escrituras");
+});
+
+test("commentary appears on first render until capabilities disable it", async () => {
+	const store = createCapabilitiesStore(productApi);
+	const snapshot = spyOn(capabilitiesStore, "getSnapshot").mockImplementation(
+		store.getSnapshot,
+	);
+	const request = spyOn(productApi, "request").mockResolvedValue(CLOSED_CAPABILITIES);
+	try {
+		const pending = store.refresh();
+		const initial = renderToStaticMarkup(<NavigationBar {...props} />);
+		await pending;
+		const resolved = renderToStaticMarkup(<NavigationBar {...props} />);
+		for (const label of ["Scripture", "Commentary", "Calendar", "Settings"]) {
+			expect(initial).toContain(label);
+		}
+		expect(initial).not.toContain("Assemblies");
+		expect(resolved).not.toContain("Commentary");
+	} finally {
+		request.mockRestore();
+		snapshot.mockRestore();
+	}
 });
 
 test("assemblies tab uses the translated label", async () => {

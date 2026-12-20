@@ -13,6 +13,11 @@ import he from "../../../../locales/he.json" with { type: "json" };
 
 const apiUrl = "https://api.davar.test";
 
+const bootstrap: ProductCapabilities = {
+	...CLOSED_CAPABILITIES,
+	flags: { ...CLOSED_CAPABILITIES.flags, commentary: true },
+};
+
 const enabled: ProductCapabilities = {
 	flags: {
 		ai_provider_connections: false,
@@ -75,7 +80,7 @@ test("capabilities fail closed on malformed responses and enforce parent flags",
 	).toEqual([]);
 });
 
-test("logout clears enabled capabilities immediately and discards late account responses", async () => {
+test("logout restores bootstrap capabilities immediately and discards late account responses", async () => {
 	const responses: ((value: ProductCapabilities) => void)[] = [];
 	const requests: { public: boolean }[] = [];
 	let authenticated = true;
@@ -99,11 +104,11 @@ test("logout clears enabled capabilities immediately and discards late account r
 	const late = store.refresh();
 	authenticated = false;
 	store.setOwner(null);
-	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	expect(store.getSnapshot().capabilities).toEqual(bootstrap);
 	const loggedOut = store.refresh();
 	responses[1](enabled);
 	await late;
-	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	expect(store.getSnapshot().capabilities).toEqual(bootstrap);
 	responses[2](CLOSED_CAPABILITIES);
 	await loggedOut;
 	expect(requests.map((r) => r.public)).toEqual([false, false, true]);
@@ -160,6 +165,29 @@ function serverApi(answer: () => Promise<ProductCapabilities>) {
 	};
 }
 
+test("only Commentary opens before an uncached response and an explicit false closes it", async () => {
+	const { api } = serverApi(async () => CLOSED_CAPABILITIES);
+	const store = createCapabilitiesStore(api, memoryCache());
+	const refresh = store.refresh();
+	expect(store.getSnapshot()).toEqual({ capabilities: bootstrap, ready: false });
+	await refresh;
+	expect(store.getSnapshot().capabilities.flags.commentary).toBe(false);
+});
+
+test("an asynchronous cached disable closes Commentary before refresh", async () => {
+	const { api } = serverApi(async () => enabled);
+	const store = createCapabilitiesStore(api, {
+		read: async () => JSON.stringify(CLOSED_CAPABILITIES),
+		write: () => {},
+	});
+	expect(store.getSnapshot().capabilities.flags.commentary).toBe(true);
+	await Promise.resolve();
+	expect(store.getSnapshot()).toEqual({
+		capabilities: CLOSED_CAPABILITIES,
+		ready: false,
+	});
+});
+
 test("a reload shows cached capabilities before the server answers, then the server overwrites them", async () => {
 	const cache = memoryCache({
 		[capabilitiesCacheKey(apiUrl, null)]: enabled,
@@ -207,16 +235,16 @@ test("switching accounts or signing out only reads that account's own cache", as
 		() => new Promise((resolve) => pending.push(resolve)),
 	);
 	const store = createCapabilitiesStore(api, cache);
-	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	expect(store.getSnapshot().capabilities).toEqual(bootstrap);
 	store.setOwner("reader");
 	expect(store.getSnapshot()).toEqual({ capabilities: enabled, ready: false });
 	store.setOwner("other");
 	expect(store.getSnapshot()).toEqual({
-		capabilities: CLOSED_CAPABILITIES,
+		capabilities: bootstrap,
 		ready: false,
 	});
 	store.setOwner(null);
-	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	expect(store.getSnapshot().capabilities).toEqual(bootstrap);
 	for (const resolve of pending) resolve(CLOSED_CAPABILITIES);
 	await Promise.resolve();
 	await Promise.resolve();
@@ -252,7 +280,7 @@ test("an asynchronous cache read never overrides a server answer or another acco
 	const writerRead = reads.at(-1);
 	readerRead?.(stored);
 	await Promise.resolve();
-	expect(slow.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+	expect(slow.getSnapshot().capabilities).toEqual(bootstrap);
 	writerRead?.(stored);
 	await Promise.resolve();
 	expect(slow.getSnapshot()).toEqual({ capabilities: enabled, ready: false });

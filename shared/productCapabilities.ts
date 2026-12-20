@@ -26,6 +26,11 @@ export const CLOSED_CAPABILITIES: ProductCapabilities = {
 	ai: { available: false, shared_openrouter: false, providers: [] },
 };
 
+const BOOTSTRAP_CAPABILITIES: ProductCapabilities = {
+	...CLOSED_CAPABILITIES,
+	flags: { ...CLOSED_CAPABILITIES.flags, commentary: true },
+};
+
 export function accountEntryOpen(capabilities: ProductCapabilities, authenticated: boolean): boolean {
 	return authenticated || capabilities.flags.account_sign_in === true;
 }
@@ -69,7 +74,7 @@ export function createCapabilitiesStore(
 	let owner: string | null = null;
 	let version = 0;
 	let pending: Promise<void> | null = null;
-	let state = { capabilities: CLOSED_CAPABILITIES, ready: false };
+	let state = { capabilities: BOOTSTRAP_CAPABILITIES, ready: false };
 	const listeners = new Set<() => void>();
 	const publish = (capabilities: ProductCapabilities, ready: boolean) => {
 		state = { capabilities, ready };
@@ -128,7 +133,7 @@ export function createCapabilitiesStore(
 			owner = next;
 			version++;
 			pending = null;
-			publish(CLOSED_CAPABILITIES, false);
+			publish(BOOTSTRAP_CAPABILITIES, false);
 			hydrate();
 			void refresh();
 		},
