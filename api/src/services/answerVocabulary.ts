@@ -14,8 +14,14 @@ const names = new Map([
 	["YHWH", "יהוה"],
 ]);
 
+const corpusNames = new Map([
+	["leviticus", "Vayikrá"],
+	["hebrews", "Ivrim"],
+]);
+
 for (const book of books) {
-	const name = book.id === "leviticus" ? "Vayikrá" : book.hebrew_transliteration;
+	const name = corpusNames.get(book.id) ?? book.hebrew_transliteration;
+	if (book.id === "hebrews") names.set(book.hebrew_transliteration, name);
 	for (const title of [book.dict?.en ?? book.name, book.dict?.es ?? book.spanish_name]) {
 		names.set(title.replace(/^(.+?) ?(\d)$/, "$2 $1"), name);
 	}
