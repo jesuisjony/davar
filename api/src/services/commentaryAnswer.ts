@@ -144,8 +144,8 @@ function reportsMissingEvidence(text: string): boolean {
 	return MISSING_EVIDENCE.some((pattern) => pattern.test(text));
 }
 
+const BARE_DENIAL = /^(?:no|non)[.,]?$/i;
 const ABSENT_VERSE = [
-	/^(?:no|non)[.,]?$/i,
 	/no está presente en la evidencia|no hay ninguno de los pasajes citados que\b/i,
 	/(?:is not|isn['’]t) (?:present )?in the evidence|none of the cited passages\b/i,
 	/does(?: not|n['’]t) appear in any (?:verse|passage)|\bno chapter [^.!?]{0,60}(?:indicates|says|mentions)\b/i,
@@ -158,12 +158,24 @@ const ABSENT_VERSE = [
 	/אין (?:כזה )?פסוק|פסוק[^.!?]{0,60}אינו קיים/,
 ];
 
-function onlyReportsGaps(check: AnswerCheck): boolean {
-	return check.defects.length === 1 && check.defects[0] === "no_citations"
-		&& check.text.length > 0
-		&& check.text.split(/(?<=[.!?;])\s+|\n+|,?\s+(?:pero|but|mais|אבל)\s+/i).every((sentence) =>
-			reportsMissingEvidence(sentence) || ABSENT_VERSE.some((pattern) => pattern.test(sentence)),
-		);
+function reportsGap(sentence: string): boolean {
+	return reportsMissingEvidence(sentence) || ABSENT_VERSE.some((pattern) => pattern.test(sentence));
+}
+
+function contrastingClaim(sentence: string): boolean {
+	if (/^(?:pero|but|mais|אבל)\s+/i.test(sentence)) return true;
+	return /(?<!\bno )\b(?:dice|afirma|enseña|sostiene|significa)\b|\b(?:says|asserts|teaches|maintains|means)\b|(?<!\bne )\b(?:dit|affirme|enseigne|soutient|signifie)\b/i.test(sentence);
+}
+
+function uncitedDenial(check: AnswerCheck, scope: "only" | "with-context"): boolean {
+	if (check.defects.length !== 1 || check.defects[0] !== "no_citations") return false;
+	const sentences = check.text.split(/(?<=[.!?;])\s+|\n+|,?\s+(?=(?:pero|but|mais|אבל)\s+)/i);
+	if (scope === "with-context") {
+		if (BARE_DENIAL.test(check.text)) return true;
+		const context = sentences.filter((sentence) => !reportsGap(sentence));
+		return context.length < sentences.length && !context.some(contrastingClaim);
+	}
+	return sentences.every((sentence) => BARE_DENIAL.test(sentence) || reportsGap(sentence));
 }
 
 function highlightedEvidence(question: string, items: readonly EvidenceItem[]): string {
@@ -192,6 +204,7 @@ export function checkAnswer(
 		.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
 		.replace(/[ \t]*\[[^\d\]\n]+\](?!\()/g, "");
 	const prose = locale === "es" ? cleaned
+		.replace(/\*\*(?:In context|Conclusion):\*\*[ \t]*/gi, "")
 		.replace(/\b([Dd])el CARD\b/g, "$1e la nota")
 		.replace(/\bEl mismo CARD\b/g, "La misma nota")
 		.replace(/\bel mismo CARD\b/g, "la misma nota")
@@ -420,7 +433,7 @@ export async function answer(
 	const passages = items.map((item) => ` ${normalizeQuote(item.text)} `);
 	function review(raw: string): AnswerCheck {
 		const check = checkAnswer(raw, items.length, request.locale, limit, grounded);
-		if (onlyReportsGaps(check)) {
+		if (uncitedDenial(check, "only")) {
 			const related = relatedPassages(request.question, request.locale, items);
 			return related && /\[\d+\]/.test(related) ? { ...checkAnswer(related, items.length, request.locale, limit), text: related } : check;
 		}
@@ -456,10 +469,10 @@ export async function answer(
 	const cited = attempts.findLastIndex((check) => !hardFailure(check));
 	const preferDraft = draft.defects.length === 1 && draft.defects[0] === "unsupported_quote"
 		&& !reportsMissingEvidence(draft.text) && reportsMissingEvidence(attempts[1]!.text);
-	const chosenIndex = preferDraft ? 0 : cited === -1 ? attempts.findLastIndex(onlyReportsGaps) : cited;
+	const chosenIndex = preferDraft ? 0 : cited === -1 ? attempts.findLastIndex((check) => uncitedDenial(check, "with-context")) : cited;
 	let chosen = attempts[chosenIndex];
 	const name = requestedName(request.question);
-	if (name && chosen && onlyReportsGaps(chosen)) {
+	if (name && chosen && uncitedDenial(chosen, "only")) {
 		for (const item of items) {
 			if (item.source.kind !== "article" || item.source.section !== "Hoja léxica") continue;
 			const entry = lexicalDefinition(item.text, name);
