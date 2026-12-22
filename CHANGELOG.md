@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.2](https://github.com/jesuisjony/davar/compare/v1.81.1...v1.81.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **commentary:** keep Spanish questions with Hebrew terms in Spanish ([#661](https://github.com/jesuisjony/davar/issues/661)) ([6055f94](https://github.com/jesuisjony/davar/commit/6055f94b23ab8dca27dbdca67fedb4aa94a50f95))
+
 ## [1.81.1](https://github.com/jesuisjony/davar/compare/v1.81.0...v1.81.1) (2026-12-20)
 
 
