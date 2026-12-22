@@ -27,12 +27,14 @@ export function correctVerseWording(text: string, question: string, items: reado
 			const requested = requestedRefs.flatMap((ref) => matchingVerse(ref, items) ?? []);
 			if (requested.length) return requested.map((verse) => `${verse.title}: «${stripMarkers(verse.text)}» [${verse.n}]`).join(" ");
 		}
-		const claim = sentence.match(/\b(?:dice|dijo|promete|afirma|conserva|vierte|traduce|says?|said|promises?|dit|promet)\s+(.+)/iu);
+		const claim = sentence.match(/\b(?:dice|dijo|promete|afirma|conserva|reproduce|vierte|traduce|says?|said|promises?|dit|promet)\s+(.+)/iu);
 		const quotes = [...sentence.matchAll(QUOTES)];
 		const refs = named.filter((ref) => ref.verse && !ref.end);
 		if (!refs.length && claim && (named.length || quotes.length)) {
-			if (context.length !== 1) return sentence;
-			const ref = context[0]!;
+			const words = " " + normalizeQuote(sentence) + " ";
+			const candidates = context.length === 1 ? context : context.filter(({ name }) => words.includes(" " + normalizeQuote(name) + " "));
+			if (candidates.length !== 1) return sentence;
+			const ref = candidates[0]!;
 			for (const { source } of items) {
 				if (source.kind !== "scripture" || source.bookId !== ref.book || source.chapter !== ref.chapter) continue;
 				if (ref.verse && (source.verse < ref.verse || source.verse > (ref.end ?? ref.verse))) continue;

@@ -110,6 +110,7 @@ function normalizeMarkers(raw: string, locale: AnswerLocale): string {
 		.replace(/\[(\d+)†[^\]]*\]/g, "[$1]")
 		.replace(/[([]CARD\s*(\d+)[)\]]/g, "[$1]")
 		.replace(/\[\s*(\[\d+\])\s*\]/g, "$1")
+		.replace(/\[V\s+\d+:\d+\](?=\[\d+\])/g, "")
 		.replace(/\b(?:CARD|[ATV])\s*(?=\[\d+\])/g, "")
 		.replace(/\bCARD\b/g, { en: "note", es: "nota", he: "הערה", fr: "note" }[locale])
 		.replace(/[ \t]*\(\s*\p{Pd}{2,}\s*\)/gu, "")

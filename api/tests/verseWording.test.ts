@@ -13,7 +13,7 @@ function verse(bookId: string, chapter: number, verse: number, title: string, te
 test("uses the named chapter for unquoted wording and a translation credited to another passage", () => {
 	const mark = verse("mark", 15, 34, "Marcos 15:34", "El clamor original.");
 	const psalm = verse("psalms", 22, 1, "Tehilim 22:1", "Otro clamor.", 2);
-	for (const draft of ["Marcos 15 conserva un clamor distinto [2].", "Marcos 15 lo vierte «Otro clamor» [2]."]) {
+	for (const draft of ["El versículo de Marcos reproduce «Otro clamor» [2].", "Marcos 15 conserva un clamor distinto [2].", "Marcos 15 lo vierte «Otro clamor» [2]."]) {
 		expect(correctAttribution(draft, "Tehilim 22:1 y Marcos 15:34", "es", [mark, psalm])).toBe("Marcos 15:34: «El clamor original.» [1]");
 	}
 });

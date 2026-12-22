@@ -14,6 +14,6 @@ test("citations keep their numbers across Unicode label spacing", () => {
 });
 
 test("a restarted answer discards the partial model turn", () => {
-	expect(checkAnswer("Fragment<|end|><|start|>assistant<|channel|>final<|message|>Final [1].", 1, "es").text)
+	expect(checkAnswer("Fragment<|end|><|start|>assistant<|channel|>final<|message|>Final [V 15:34][1].", 1, "es").text)
 		.toBe("Final [1].");
 });
