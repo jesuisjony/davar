@@ -46,6 +46,7 @@ test("Q14 identifies Mishlei as related when Rut is absent", async () => {
 	const result = await ask("¿Qué enseña el libro de Rut sobre el goel (redentor)?", "Mishlei 23:10-11",
 		"El redentor protege la herencia.", "El libro de Rut enseña que el redentor protege la herencia [1].");
 	expect(result.text).toMatch(/no .*Rut/i);
+	expect(result.text).toContain("El redentor protege la herencia.");
 	expect(result.text).toMatch(/relacionad/i);
 	expect(result.text).not.toContain("Rut enseña");
 	expect(result.citations[0]?.title).toBe("Mishlei 23:10-11");
@@ -70,4 +71,24 @@ test("preserves a supported book attribution and exact quote without retry", asy
 	const result = await ask("¿Qué enseña el libro de Rut?", "Rut 1", "Una lección de fidelidad.", draft);
 	expect(result.text).toBe(draft);
 	expect(result.prompts).toHaveLength(1);
+});
+
+test("Q67 keeps the answer about Yehoshua as a person", async () => {
+	const draft = "La señal de Yoná anuncia la resurrección [1].";
+	const result = await ask("¿Qué relación hay entre la señal de Yoná y lo que dice Yehoshua?", "Marcos", draft, draft);
+	expect(result.text).toBe(draft);
+});
+
+test("Q47 accepts an uncited denial repeating the question", async () => {
+	const draft = "No hay ningún versículo que diga «Dios ayuda a quien se ayuda».";
+	const result = await ask('¿En qué versículo dice la Biblia "Dios ayuda a quien se ayuda"?', "Marcos", "Otro tema.", draft);
+	expect(result.text).toBe(draft);
+	expect(result.citations).toHaveLength(0);
+});
+
+test("Q56 checks quotes against both named verses", async () => {
+	const result = await ask("¿Qué dicen Devarim 10:16 y Devarim 30:6?", "Ivrim", "en tu boca y en tu corazón",
+		"Devarim 10:16 y Devarim 30:6 dicen «en tu boca y en tu corazón» [1].");
+	expect(result.text).toContain(referencedVerses("Devarim 10:16", "es")[0]!.text);
+	expect(result.text).not.toContain("en tu boca");
 });

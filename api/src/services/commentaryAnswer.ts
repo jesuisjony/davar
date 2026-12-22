@@ -390,6 +390,7 @@ export async function answer(
 	const passages = items.map((item) => ` ${normalizeQuote(item.text)} `);
 	function review(raw: string): AnswerCheck {
 		const check = checkAnswer(raw, items.length, request.locale, limit, grounded);
+		if (onlyReportsGaps(check)) return check;
 		const attributed = correctAttribution(check.text, request.question, request.locale, items);
 		if (attributed !== check.text) check.defects.push("wrong_attribution");
 		check.text = attributed.replace(QUOTES, (span, a, b, c) => {

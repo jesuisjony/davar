@@ -13,17 +13,25 @@ function mentionsBook(text: string, book: string) {
 }
 
 function relatedPassages(question: string, locale: AnswerLocale, cited: EvidenceItem[]) {
-	if (!/\b(?:libro de|book of|livre de|enseña|dice|teach(?:es)?|say(?:s)?|enseigne)\b|ספר|מלמד/iu.test(question)) return;
-	for (const book of unnumberedBooks(question)) {
+	const subject = question.match(/(?:qué (?:enseña|dice) (?:el )?libro de|what does (?:the )?book of|(?:enseigne|dit) le livre de|ספר)\s+([\p{L}\p{M}]+)/iu);
+	if (!subject || (/^what/i.test(subject[0]) && !/\b(?:teach|say)\b/i.test(question))) return;
+	for (const book of unnumberedBooks(subject[1]!)) {
 		if (cited.some(({ source, text }) => mentionsBook([source.title, source.sourceId.replaceAll("_", " "), text].join("\n"), book))) continue;
-		const name = question.match(/[\p{L}\p{M}]+/gu)?.find((word) => unnumberedBooks(word).has(book)) ?? book.replaceAll("_", " ");
+		const name = subject[1]!;
 		const intro = {
 			es: `Las fuentes citadas no cubren ${name}. Pasajes relacionados`,
 			en: `The cited sources do not cover ${name}. Related passages`,
 			fr: `Les sources citées ne couvrent pas ${name}. Passages connexes`,
 			he: `המקורות המצוטטים אינם עוסקים ב${name}. קטעים קשורים`,
 		}[locale];
-		return intro + ": " + cited.map(({ source, n }) => `${stripMarkers(source.title)} [${n}]`).join(", ") + ".";
+		const terms = new Set(normalizeQuote(question).split(" ").filter((word) => word.length >= 4));
+		const excerpts = new Map<string, number>();
+		for (const { text, n } of cited) {
+			const sentences = stripMarkers(text).split(/(?<=[.!?])\s+|\n+/).map((line) => line.trim()).filter(Boolean);
+			const excerpt = sentences.find((line) => normalizeQuote(line).split(" ").some((word) => terms.has(word))) ?? sentences[0];
+			if (excerpt && !excerpts.has(excerpt)) excerpts.set(excerpt, n);
+		}
+		return intro + ": " + [...excerpts].map(([line, n]) => `${line} [${n}]`).join(" ");
 	}
 }
 
@@ -48,18 +56,17 @@ export function correctAttribution(text: string, question: string, locale: Answe
 	if (related) return related;
 	return text.split(/((?<=[.!?])\s+|\n+)/).map((sentence) => {
 		const refs = questionReferences(sentence).filter((ref) => ref.verse && !ref.end);
-		if (refs.length !== 1) return sentence;
-		const ref = refs[0]!;
-		const verse = matchingVerse(ref, items);
-		if (!verse) return sentence;
-		const wording = " " + normalizeQuote(verse.text) + " ";
+		if (!refs.length) return sentence;
+		const verses = refs.map((ref) => matchingVerse(ref, items)).filter((verse) => verse !== undefined);
+		if (verses.length !== refs.length) return sentence;
+		const wording = verses.map((verse) => " " + normalizeQuote(verse.text) + " ");
 		const quotes = [...sentence.matchAll(QUOTES)];
 		const mismatch = quotes.some(([, a, b, c]) => {
 			const quote = normalizeQuote(a ?? b ?? c!);
-			return quote.includes(" ") && !wording.includes(" " + quote + " ");
+			return quote.includes(" ") && !wording.some((line) => line.includes(" " + quote + " "));
 		});
 		const claim = sentence.match(/\b(?:dice|dijo|promete|afirma|says?|said|promises?|dit|promet)\s+(.+)/iu);
-		if (!mismatch && (!claim || quotes.length || wording.includes(" " + normalizeQuote(stripMarkers(claim[1]!)) + " "))) return sentence;
-		return `${verse.title}: ${stripMarkers(verse.text)} [${verse.n}]`;
+		if (!mismatch && (!claim || quotes.length || verses.length > 1 || wording[0]!.includes(" " + normalizeQuote(stripMarkers(claim[1]!)) + " "))) return sentence;
+		return verses.map((verse) => `${verse.title}: ${stripMarkers(verse.text)} [${verse.n}]`).join(" ");
 	}).join("");
 }
