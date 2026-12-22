@@ -199,3 +199,9 @@ test("Q23, Q33 and Q55 use Ivrim in prose without rewriting quotations", async (
 		"Hebreos 8, Hebrews 9 e Ivrym 7. «Hebreos 8» [1].");
 	expect(result.text).toBe("Ivrim 8, Ivrim 9 e Ivrim 7. «Hebreos 8» [1].");
 });
+
+test("directs a comparison to the matching Hebrew table rows", async () => {
+	const result = await ask("¿Qué diferencia hay entre Shemot 20 y Devarim 5?", "Comparación",
+		"| #shemot_20_8 | זכור | recordar | | #devarim_5_12 | שמור | guardar |", "Los mandatos difieren [1].");
+	expect(result.prompts[0]).toContain("Compare the Hebrew expressions in #shemot_20_8 and #devarim_5_12");
+});

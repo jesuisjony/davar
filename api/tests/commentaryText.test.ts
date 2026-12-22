@@ -181,3 +181,7 @@ test("Ask and MCP check lexical claims, comparisons and sentence boundaries agai
 		expect(prompt).toContain("Never splice a command into indirect speech");
 	}
 });
+
+test("keeps parallel source rows separate in the model evidence", () => {
+	expect(answerEvidenceText("| #a_1 | first | | #b_2 | second |")).toBe("| #a_1 | first |\n| #b_2 | second |");
+});

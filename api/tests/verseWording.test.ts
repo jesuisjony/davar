@@ -30,3 +30,23 @@ test("prefers requested TTH verses to a legacy quote without an inline reference
 	const commentary = 'La nota comenta "la antigua frase" [3].';
 	expect(correctAttribution(commentary, "Juan 3:5–6", "es", items)).toBe(commentary);
 });
+
+test("keeps a verse quoted once when the following sentence repeats its claim", () => {
+	const item = verse("matthew", 5, 17, "Mateo 5:17", "Vine a completar.");
+	const opening = "Mateo 5:17 dice “Vine a **completar**” [1].";
+	const draft = opening + " Mateo 5:17 dice algo distinto [1].";
+	expect(correctAttribution(draft, "Mateo 5:17", "es", [item])).toBe(opening);
+});
+
+test("replaces legacy wording even when sentence punctuation falls inside the quote", () => {
+	const item = verse("john", 3, 5, "Juan 3:5", "La frase correcta.");
+	const draft = 'Juan 3:5 conserva "Primera frase. Segunda frase" [1].';
+	expect(correctAttribution(draft, "Juan 3:5", "es", [item])).toBe("Juan 3:5: «La frase correcta.» [1]");
+});
+
+test("a claim of identical wording must match both verses", () => {
+	const first = verse("mark", 15, 34, "Marcos 15:34", "Primer clamor.");
+	const second = verse("psalms", 22, 1, "Tehilim 22:1", "Otro clamor.", 2);
+	const text = "Marcos 15:34 reproduce literalmente Tehilim 22:1 con las mismas palabras «Otro clamor» [2].";
+	expect(correctAttribution(text, text, "es", [first, second])).toBe("Marcos 15:34: «Primer clamor.» [1] Tehilim 22:1: «Otro clamor.» [2]");
+});
