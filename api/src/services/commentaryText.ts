@@ -5,7 +5,7 @@ export const COMMENTARY_PROMPT_VERSION = "grounded-knowledge-v6";
 export const ANSWER_LOCALES = ["en", "es", "he", "fr"] as const;
 export type AnswerLocale = (typeof ANSWER_LOCALES)[number];
 export type QuestionKind = "definition" | "objection" | "general" | "narrative";
-export type AnswerDefect = "no_citations" | "bad_marker" | "wrong_language" | "too_long" | "term_spelling" | "invented_reference";
+export type AnswerDefect = "no_citations" | "bad_marker" | "wrong_language" | "too_long" | "term_spelling" | "invented_reference" | "unsupported_quote" | "wrong_attribution";
 
 export const ANSWER_LIMIT_WORDS = 175;
 export const DEFINITION_WORD_LIMIT = 220;
@@ -128,6 +128,8 @@ export function correctionTurn(
 		wrong_language: `Write the whole answer in ${LANGUAGE_NAMES[locale]}. A typo in the question does not change the language.`,
 		too_long: `Keep the answer to at most ${limit} words.`,
 		term_spelling: "Use the preferred spellings from the system rules. Write Abá, not Abba or Aba. Write Tanaj, Elohim and Besorah in those spellings.",
+		unsupported_quote: "Quote the evidence exactly or remove quotation marks from paraphrases.",
+		wrong_attribution: "Use the exact text of the named verse. If cited sources do not cover the requested book, say so and label related passages as related.",
 		invented_reference: "Name only book, chapter, and verse references that appear in the evidence. Delete any other reference.",
 	};
 	return `Your answer broke these rules. Rewrite it and return only the corrected answer.\n${defects.map((defect) => `- ${fixes[defect]}`).join("\n")}`;
@@ -330,3 +332,10 @@ export function normalizeText(text: unknown): string {
 export async function answerInputHash(system: string, history: Array<{ role: string; content: string }>): Promise<string> {
 	return sha256Hex(JSON.stringify([system, history]));
 }
+
+export function normalizeQuote(text: string): string {
+	return text.normalize("NFC").toLowerCase().replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/g, "")
+		.replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+export const QUOTES = /«([^»]+)»|[“„]([^”]+)”|"([^"]+)"/g;

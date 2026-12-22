@@ -20,7 +20,7 @@ import {
 import { namedChapters, speakerBooks, unnumberedBooks } from "../verseSearch.js";
 import { definitionRoots, ftsQuery } from "./query.js";
 
-export const INDEX_FORMAT = 4;
+export const INDEX_FORMAT = 5;
 
 export const RETRIEVAL = {
 	columnWeights: { title: 6, heading: 3, tags: 4, text: 1 },
@@ -112,9 +112,12 @@ function* windows(words: Iterable<string>, size: number, overlap: number): Gener
 	let buffer: string[] = [];
 	for (const word of words) {
 		if (buffer.length === size) {
-			yield [start, buffer.join(" ")];
-			start += size - overlap;
-			buffer = buffer.slice(size - overlap);
+			const boundary = size - overlap;
+			const bookContext = /^\D*\d+:\d+/.test(buffer[boundary]!) ? 4 : 0;
+			const next = boundary - bookContext;
+			yield [start, buffer.slice(0, next + overlap).join(" ")];
+			start += next;
+			buffer = buffer.slice(next);
 		}
 		buffer.push(word);
 	}

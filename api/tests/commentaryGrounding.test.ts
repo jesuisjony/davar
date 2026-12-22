@@ -57,3 +57,17 @@ test("Q56 restores the requested verse instead of assigning Ivrim to Devarim", a
 	expect(result.text).toContain(referencedVerses("Devarim 10:16", "es")[0]!.text);
 	expect(result.citations[0]?.kind).toBe("scripture");
 });
+
+test("a quote found in another passage cannot stand in for the named verse", async () => {
+	const result = await ask("¿Qué dice Devarim 10:16?", "Ivrim 10:16", "Una frase de otra fuente",
+		"Devarim 10:16 dice «una frase de otra fuente» [2].");
+	expect(result.text).toContain(referencedVerses("Devarim 10:16", "es")[0]!.text);
+	expect(result.citations[0]?.kind).toBe("scripture");
+});
+
+test("preserves a supported book attribution and exact quote without retry", async () => {
+	const draft = "El libro de Rut enseña «una lección de fidelidad» [1].";
+	const result = await ask("¿Qué enseña el libro de Rut?", "Rut 1", "Una lección de fidelidad.", draft);
+	expect(result.text).toBe(draft);
+	expect(result.prompts).toHaveLength(1);
+});

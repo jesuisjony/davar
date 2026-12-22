@@ -1,0 +1,65 @@
+import { normalizeQuote, QUOTES, stripMarkers, type AnswerLocale } from "./commentaryText.js";
+import type { EvidenceItem } from "./knowledge/index.js";
+import { questionReferences } from "./questionReferences.js";
+import { namedChapters, unnumberedBooks } from "./verseSearch.js";
+
+function citedItems(text: string, items: readonly EvidenceItem[]) {
+	const markers = new Set([...text.matchAll(/\[(\d+)\]/g)].map((match) => Number(match[1])));
+	return items.filter((item) => markers.has(item.n));
+}
+
+function mentionsBook(text: string, book: string) {
+	return unnumberedBooks(text).has(book) || namedChapters(text).some((ref) => ref.book === book);
+}
+
+function relatedPassages(question: string, locale: AnswerLocale, cited: EvidenceItem[]) {
+	if (!/\b(?:libro de|book of|livre de|enseña|dice|teach(?:es)?|say(?:s)?|enseigne)\b|ספר|מלמד/iu.test(question)) return;
+	for (const book of unnumberedBooks(question)) {
+		if (cited.some(({ source, text }) => mentionsBook([source.title, source.sourceId.replaceAll("_", " "), text].join("\n"), book))) continue;
+		const name = question.match(/[\p{L}\p{M}]+/gu)?.find((word) => unnumberedBooks(word).has(book)) ?? book.replaceAll("_", " ");
+		const intro = {
+			es: `Las fuentes citadas no cubren ${name}. Pasajes relacionados`,
+			en: `The cited sources do not cover ${name}. Related passages`,
+			fr: `Les sources citées ne couvrent pas ${name}. Passages connexes`,
+			he: `המקורות המצוטטים אינם עוסקים ב${name}. קטעים קשורים`,
+		}[locale];
+		return intro + ": " + cited.map(({ source, n }) => `${stripMarkers(source.title)} [${n}]`).join(", ") + ".";
+	}
+}
+
+function matchingVerse(ref: ReturnType<typeof questionReferences>[number], items: readonly EvidenceItem[]) {
+	const scripture = items.find(({ source }) => source.kind === "scripture" && source.bookId === ref.book &&
+		source.chapter === ref.chapter && source.verse === ref.verse);
+	if (scripture) return { title: scripture.source.title, text: scripture.text, n: scripture.n };
+	for (const item of items) {
+		for (const match of item.text.matchAll(/^((?:[1-3] )?[\p{L} ]+ \d+:\d+)\s*[:–—-]?\s+(.+)/gmu)) {
+			const [label] = questionReferences(match[1]!);
+			if (label && label.book === ref.book && label.chapter === ref.chapter && label.verse === ref.verse) {
+				return { title: match[1]!, text: match[2]!, n: item.n };
+			}
+		}
+	}
+}
+
+export function correctAttribution(text: string, question: string, locale: AnswerLocale, items: readonly EvidenceItem[]): string {
+	const cited = citedItems(text, items);
+	if (!cited.length) return text;
+	const related = relatedPassages(question, locale, cited);
+	if (related) return related;
+	return text.split(/((?<=[.!?])\s+|\n+)/).map((sentence) => {
+		const refs = questionReferences(sentence).filter((ref) => ref.verse && !ref.end);
+		if (refs.length !== 1) return sentence;
+		const ref = refs[0]!;
+		const verse = matchingVerse(ref, items);
+		if (!verse) return sentence;
+		const wording = " " + normalizeQuote(verse.text) + " ";
+		const quotes = [...sentence.matchAll(QUOTES)];
+		const mismatch = quotes.some(([, a, b, c]) => {
+			const quote = normalizeQuote(a ?? b ?? c!);
+			return quote.includes(" ") && !wording.includes(" " + quote + " ");
+		});
+		const claim = sentence.match(/\b(?:dice|dijo|promete|afirma|says?|said|promises?|dit|promet)\s+(.+)/iu);
+		if (!mismatch && (!claim || quotes.length || wording.includes(" " + normalizeQuote(stripMarkers(claim[1]!)) + " "))) return sentence;
+		return `${verse.title}: ${stripMarkers(verse.text)} [${verse.n}]`;
+	}).join("");
+}

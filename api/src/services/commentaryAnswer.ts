@@ -1,3 +1,4 @@
+import { correctAttribution } from "./attribution.js";
 import { questionReferences } from "./questionReferences.js";
 import { referenceExists } from "./referenceExists.js";
 import { sha256Hex } from "../lib/crypto.js";
@@ -15,6 +16,8 @@ import {
 	detectLanguage,
 	dropEditorial,
 	normalizeText,
+	normalizeQuote,
+	QUOTES,
 	parseRewrite,
 	REWRITE_SYSTEM,
 	stripMarkers,
@@ -384,7 +387,21 @@ export async function answer(
 		},
 	];
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });
-	const attempts = [checkAnswer(first, items.length, request.locale, limit, grounded)];
+	const passages = items.map((item) => ` ${normalizeQuote(item.text)} `);
+	function review(raw: string): AnswerCheck {
+		const check = checkAnswer(raw, items.length, request.locale, limit, grounded);
+		const attributed = correctAttribution(check.text, request.question, request.locale, items);
+		if (attributed !== check.text) check.defects.push("wrong_attribution");
+		check.text = attributed.replace(QUOTES, (span, a, b, c) => {
+			const phrase = a ?? b ?? c;
+			const quote = normalizeQuote(phrase);
+			if (!quote.includes(" ") || passages.some((passage) => passage.includes(` ${quote} `))) return span;
+			if (!check.defects.includes("unsupported_quote")) check.defects.push("unsupported_quote");
+			return phrase;
+		});
+		return check;
+	}
+	const attempts = [review(first)];
 	let prompt = { system, messages };
 	const draft = attempts[0]!;
 	const highlights = reportsMissingEvidence(draft.text) ? highlightedEvidence(request.question, items) : "";
@@ -399,15 +416,7 @@ export async function answer(
 			{ role: "user", content: correction + focus },
 		];
 		prompt = { system, messages: retry };
-		attempts.push(
-			checkAnswer(
-				await io.complete({ purpose: "answer", system, messages: retry, json: false }),
-				items.length,
-				request.locale,
-				limit,
-				grounded,
-			),
-		);
+		attempts.push(review(await io.complete({ purpose: "answer", system, messages: retry, json: false })));
 	}
 	const prompts = [{ system, messages }, prompt];
 	const cited = attempts.findLastIndex((check) => !hardFailure(check));
