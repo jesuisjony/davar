@@ -41,3 +41,14 @@ test("removes internal labels in evidence attributions", () => {
 	expect(normalizeVocabulary("Según la tarjeta, el comentario de PARASHOT 2023 señala", ""))
 		.toBe("Según la nota, el comentario señala");
 });
+
+test("turns evidence-number anchor markers into plain citations", () => {
+	const draft = "Yom Teruá es reposo [8‑#vayikra_23_24]; Bamidbar lo repite [8-#bamidbar_29_1]. El shofar en el jubileo [8‑#vayikra_25_9].";
+	expect(checkAnswer(draft, 9, "es").text)
+		.toBe("Yom Teruá es reposo [8]; Bamidbar lo repite [8]. El shofar en el jubileo [8].");
+	expect(checkAnswer("Viviera [3‑#bamidbar_21_6,8‑9] y [3‑#juan_3_14‑15] [2‑#1_juan_2_3].", 4, "es").text)
+		.toBe("Viviera [3] y [3] [2].");
+	for (const kept of ["Ver [3‑4] y [5‑6] y [1‑9].", "Dice [Vayikrá 23:24] y [V‑Mateo 5:17].", "Texto [nota](https://example.org/a) y [8]."]) {
+		expect(checkAnswer(kept, 9, "es").text).toBe(kept);
+	}
+});

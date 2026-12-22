@@ -95,6 +95,7 @@ function hardFailure(check: AnswerCheck): boolean {
 
 function normalizeAnchors(text: string) {
 	return text
+		.replace(/\[(\d+)\p{Pd}#(?:[1-3][ _])?[\p{L}\p{M}’'-]+_\d+_\d+(?:[-‐‑–—,]+\d+)*\](?!\()/gu, "[$1]")
 		.replace(/\[(#[^\]\n]+_\d+_\d+(?:[-–]\d+)?)\](?!\()/g, "$1")
 		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[\p{White_Space}_]+(\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
 		.replace(/(\p{L}+\s+\d+)_(\d+)/gu, "$1:$2")
