@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.81.3](https://github.com/jesuisjony/davar/compare/v1.81.2...v1.81.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **commentary:** flag nonexistent references before Ask generates an answer ([#663](https://github.com/jesuisjony/davar/issues/663)) ([46b6d6c](https://github.com/jesuisjony/davar/commit/46b6d6ce8c667584a803272f0ddb417497497a8c))
+* **commentary:** retrieve and cite each named passage in Ask ([#665](https://github.com/jesuisjony/davar/issues/665)) ([58613f7](https://github.com/jesuisjony/davar/commit/58613f706f2016181e82492709756bf50ca82146))
+
 ## [1.81.2](https://github.com/jesuisjony/davar/compare/v1.81.1...v1.81.2) (2026-12-22)
 
 
