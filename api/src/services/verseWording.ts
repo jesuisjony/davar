@@ -17,6 +17,10 @@ function matchingVerse(ref: ReturnType<typeof questionReferences>[number], items
 	}
 }
 
+function verseWords(text: string) {
+	return " " + normalizeQuote(text).replace(/\bionah\b/g, "jonás") + " ";
+}
+
 export function correctVerseWording(text: string, question: string, items: readonly EvidenceItem[]) {
 	const requestedRefs = questionReferences(question.replace(/[‐‑]/g, "-"));
 	const quoted = new Set<string>();
@@ -30,25 +34,17 @@ export function correctVerseWording(text: string, question: string, items: reado
 	}
 	sentences.push(text.slice(start));
 	let context = requestedRefs;
-	return sentences.map((sentence) => {
-		function render(verses: { title: string; text: string; n: number }[]) {
-			const lines = [];
-			for (const verse of verses) {
-				if (quoted.has(verse.title)) continue;
-				quoted.add(verse.title);
-				lines.push(`${verse.title}: «${stripMarkers(verse.text)}» [${verse.n}]`);
-			}
-			return lines.length ? sentence.match(/^\s*/)![0] + lines.join(" ") : "";
-		}
+	const parts = sentences.map((sentence) => {
 		const named = questionReferences(sentence.replace(/[‐‑]/g, "-"));
 		if (named.length) context = named;
 		if (named.some(({ book, chapter, verse, end }) => book && chapter && verse && !referenceExists(book, chapter, verse, end))) {
 			const requested = requestedRefs.flatMap((ref) => matchingVerse(ref, items) ?? []);
-			if (requested.length) return render(requested);
+			if (requested.length) return { sentence, verses: requested };
 		}
 		const speech = sentence.match(/\b(?:registra|recoge|reproduce|records?)\b[^.!?¿¡:]*(:\s*.+|[¿¡].+)/iu);
 		const claim = speech ?? sentence.match(/\b(?:dice|dijo|promete|afirma|conserva|reproduce|vierte|traduce|says?|said|promises?|dit|promet)\s+(.+)/iu);
 		const quotes = [...sentence.matchAll(QUOTES)];
+		if (!named.length && quotes.length && /\b(?:nota|clase|note|lesson)\b/i.test(sentence.slice(0, claim?.index ?? 0))) return sentence;
 		const refs = named.flatMap((ref) => {
 			if (!ref.verse) return [];
 			if (!ref.end) return [ref];
@@ -69,28 +65,36 @@ export function correctVerseWording(text: string, question: string, items: reado
 			}
 			if (!ref.verse && refs.length > 1) return sentence;
 		}
-		if (!refs.length) {
-			for (const item of items) {
-				if (item.source.kind === "scripture" && quotes.some(([span]) => normalizeQuote(span) === normalizeQuote(item.text))) quoted.add(item.source.title);
-			}
-			return sentence;
-		}
+		if (!refs.length) return sentence;
 		const verses = refs.map((ref) => matchingVerse(ref, items)).filter((verse) => verse !== undefined);
 		if (verses.length !== refs.length) return sentence;
-		const wording = verses.map((verse) => " " + normalizeQuote(verse.text) + " ");
+		const wording = verses.map((verse) => verseWords(verse.text));
 		const shared = /\b(?:literalmente|mismas palabras|identical wording|same words|verbatim)\b/i.test(sentence);
 		const mismatch = quotes.some(([, a, b, c]) => {
-			const quote = normalizeQuote(a ?? b ?? c!);
+			const quote = verseWords(a ?? b ?? c!).trim();
 			const matches = (line: string) => line.includes(" " + quote + " ");
 			return quote.includes(" ") && !(shared ? wording.every(matches) : wording.some(matches));
 		});
 		const unquoted = claim && !quotes.length ? normalizeQuote(stripMarkers(claim[1]!)) : "";
 		if (!mismatch && (!unquoted || (!speech && verses.length > 1) || wording.some((line) => line.includes(" " + unquoted + " ")))) {
-			for (const verse of verses) {
-				if (quotes.some(([span]) => normalizeQuote(span) === normalizeQuote(verse.text))) quoted.add(verse.title);
-			}
 			return sentence;
 		}
-		return render(verses);
+		return { sentence, verses };
+	});
+	const retained = parts.flatMap((part) => typeof part === "string"
+		? [...part.matchAll(QUOTES)].map(([span]) => verseWords(span)).filter((words) => words.trim().includes(" "))
+		: []);
+	return parts.map((part) => {
+		if (typeof part === "string") return part;
+		const { sentence, verses } = part;
+		const lines = [];
+		for (const verse of verses) {
+			const words = verseWords(verse.text);
+			if (quoted.has(verse.title) || retained.some((quote) => words.includes(quote) || quote.includes(words))) continue;
+			quoted.add(verse.title);
+			lines.push(`${verse.title}: «${stripMarkers(verse.text)}» [${verse.n}]`);
+		}
+		if (lines.length) return sentence.match(/^\s*/)![0] + lines.join(" ");
+		return "";
 	}).join("").trim();
 }

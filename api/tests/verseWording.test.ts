@@ -66,3 +66,32 @@ test("checks quoted wording in a range without a speech verb", () => {
 	expect(correctAttribution("Juan 3:3‑8: «Otra versión» [1].", "Juan 3:5", "es", [john]))
 		.toBe("Juan 3:5: «Texto del pasaje.» [1]");
 });
+
+test("keeps a quoted class note after two excerpts of the requested verse", () => {
+	const item = verse("matthew", 5, 17, "Mateo 5:17", "Entonces dijo: Hoy vuelvo al camino.");
+	const draft = [
+		"Yehoshua dijo que “vuelvo al camino”. [1]",
+		"- La frase literal es “Hoy vuelvo al camino”. [1]",
+		"- La nota de la clase afirma que “el regreso es voluntario”. [4]",
+	].join("\n");
+	expect(correctAttribution(draft, "Mateo 5:17", "es", [item])).toBe(draft);
+});
+
+test("keeps the introduction when later bullets quote both verses with alternate spelling and punctuation", () => {
+	const first = verse("matthew", 12, 39, "Mateo 12:39", "Verán la señal de Ionah.");
+	const second = verse("matthew", 12, 40, "Mateo 12:40", "Esperen, luego regresen.", 2);
+	const draft = [
+		"Yehoshua dice que verán “la señal de Jonás”.",
+		"- Mateo 12:39 muestra “Verán la señal de Jonás”【1†V】.",
+		"- Mateo 12:40 dice «Esperen — luego regresen»【2†V】.",
+	].join("\n");
+	expect(correctAttribution(draft, "Mateo 12:39‑40", "es", [first, second])).toBe(draft);
+});
+
+test("repairs only the missing verse when a later range quotes the other verse", () => {
+	const first = verse("john", 3, 5, "Juan 3:5", "Primera frase.");
+	const second = verse("john", 3, 6, "Juan 3:6", "Segunda frase.", 2);
+	const later = "Juan 3:5‑6 dice «Segunda frase» [2].";
+	expect(correctAttribution('Yehoshua dijo "otra versión". ' + later, "Juan 3:5–6", "es", [first, second]))
+		.toBe("Juan 3:5: «Primera frase.» [1] " + later);
+});
