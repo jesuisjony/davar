@@ -96,7 +96,7 @@ function hardFailure(check: AnswerCheck): boolean {
 function normalizeAnchors(text: string) {
 	return text
 		.replace(/\[(#[^\]\n]+_\d+_\d+(?:[-–]\d+)?)\](?!\()/g, "$1")
-		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[ _](\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
+		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[\p{White_Space}_]+(\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
 		.replace(/(\p{L}+\s+\d+)_(\d+)/gu, "$1:$2");
 }
 
@@ -145,6 +145,11 @@ function reportsMissingEvidence(text: string): boolean {
 }
 
 const ABSENT_VERSE = [
+	/^(?:no|non)[.,]?$/i,
+	/no está presente en la evidencia|no hay ninguno de los pasajes citados que\b/i,
+	/(?:is not|isn['’]t) (?:present )?in the evidence|none of the cited passages\b/i,
+	/does(?: not|n['’]t) appear in any (?:verse|passage)|\bno chapter [^.!?]{0,60}(?:indicates|says|mentions)\b/i,
+	/n['’]est pas (?:présente? )?dans les preuves|aucun des passages cités\b|aucun chapitre [^.!?]{0,60}(?:indique|dit|mentionne)\b/i,
 	/ningún (?:capítulo|versículo|pasaje)[^.!?]{0,60} (?:indica|dice|afirma|menciona)\b/i,
 	/materiales citados[^.!?]*sin mencionar\b/i,
 	/no (?:hay|existe|aparece|se encuentra) (?:[\p{L}]+ ){0,2}(?:versículo|pasaje|referencia)|(?:versículo|pasaje|referencia)[^.!?]{0,60}no (?:existe|aparece|se encuentra)/iu,
