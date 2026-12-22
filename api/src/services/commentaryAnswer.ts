@@ -1,3 +1,4 @@
+import { normalizeVocabulary } from "./answerVocabulary.js";
 import { correctAttribution, relatedPassages } from "./attribution.js";
 import { questionReferences } from "./questionReferences.js";
 import { referenceExists } from "./referenceExists.js";
@@ -473,7 +474,8 @@ export async function answer(
 		prompt: prompts[chosenIndex === -1 ? attempts.length - 1 : chosenIndex]!,
 	};
 	if (!chosen) return { kind: "rejected", trace };
-	return { kind: "answered", ...citeAnswer(chosen.text, items, io.index?.revision ?? "tth"), trace };
+	const text = normalizeVocabulary(chosen.text, evidenceBlob(items));
+	return { kind: "answered", ...citeAnswer(text, items, io.index?.revision ?? "tth"), trace };
 }
 
 export async function simulatedAnswer(

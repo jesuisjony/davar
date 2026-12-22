@@ -187,3 +187,9 @@ test("Q38 and Q54 repair Hebrew in prose using the evidence spelling", async () 
 		"En el texto de la enseñanza se encuentran las palabras ֲנֵס y טְרוּעָה [1].");
 	expect(result.text).toBe("En el texto de la enseñanza se encuentran las palabras נֵס y תְּרוּעָה [1].");
 });
+
+test("Ask leaves other gods, ordinary nouns and ambiguous Hebrew spellings alone", async () => {
+	const result = await ask("¿Qué dice el texto?", "Nota", "נֵס נֶס שָׁלוֹם",
+		"El Dios de Egipto y otro Dios aparecen en los números del texto. נַס y שָׁלוּם [1].");
+	expect(result.text).toBe("El Dios de Egipto y otro Dios aparecen en los números del texto. נַס y שָׁלוֹם [1].");
+});
