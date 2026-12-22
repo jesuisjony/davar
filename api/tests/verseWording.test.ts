@@ -50,3 +50,13 @@ test("a claim of identical wording must match both verses", () => {
 	const text = "Marcos 15:34 reproduce literalmente Tehilim 22:1 con las mismas palabras «Otro clamor» [2].";
 	expect(correctAttribution(text, text, "es", [first, second])).toBe("Marcos 15:34: «Primer clamor.» [1] Tehilim 22:1: «Otro clamor.» [2]");
 });
+
+test("checks unquoted speech attributed to a verse range without rewriting narrative summaries", () => {
+	const first = verse("mark", 15, 34, "Marcos 15:34", "El clamor original.");
+	const second = verse("mark", 15, 35, "Marcos 15:35", "Una respuesta.", 2);
+	const question = "Marcos 15:34‑35";
+	const draft = "En Marcos 15:34‑35 se registra el clamor ¿Por qué me abandonas?";
+	const summary = "En Marcos 15:34‑35 se registra un clamor y una respuesta [1] [2].";
+	expect(correctAttribution(draft, question, "es", [first, second])).toBe("Marcos 15:34: «El clamor original.» [1] Marcos 15:35: «Una respuesta.» [2]");
+	expect(correctAttribution(summary, question, "es", [first, second])).toBe(summary);
+});
