@@ -332,16 +332,26 @@ function evidenceTrace(items: readonly EvidenceItem[]): Promise<AnswerTrace["evi
 
 function comparisonFocus(question: string, items: readonly EvidenceItem[]) {
 	const chapters = namedChapters(question);
-	if (chapters.length !== 2) return "";
+	if (chapters.length !== 2) return;
+	const refs = questionReferences(question).filter((ref) => ref.chapter);
 	for (const item of items) {
-		const rows = [...item.text.matchAll(/\|\s*(#\w[\w-]*)\s*\|\s*[א-ת]/gu)];
-		const [left, right] = chapters.map(({ book, chapter }) =>
-			rows.find((row) => row[1]!.startsWith(`#${book}_${chapter}_`))?.[1]);
-		if (left && right && left !== right) {
-			return `\nCompare the Hebrew expressions in ${left} and ${right} in [${item.n}]. Include both Hebrew expressions and explain each reason given in the article.`;
-		}
+		const rows = [...item.text.matchAll(/\|\s*(#[\w-]+)\s*\|\s*([א-ת][א-ת\p{M}]+)/gu)];
+		const [left, right] = chapters.map(({ book, chapter }, index) => {
+			const prefix = `#${book}_${chapter}_`;
+			const verse = refs[index]?.verse;
+			const matches = rows.filter(([, tag]) => tag!.startsWith(prefix) && (!verse || parseInt(tag!.slice(prefix.length), 10) === verse));
+			return matches.length === 1 ? matches[0] : undefined;
+		});
+		if (!left || !right || left[2] === right[2]) continue;
+		return {
+			prompt: `\nCompare the Hebrew expressions in ${left[1]} and ${right[1]} in [${item.n}]. Include both Hebrew expressions and explain each reason given in the article.`,
+			contrast: [left, right].map((row) => {
+				const label = normalizeAnchors(row[1]!);
+				return `${label[0]!.toUpperCase()}${label.slice(1)} «${row[2]}»`;
+			}).join(" · ") + ` [${item.n}].`,
+			words: [left[2]!, right[2]!],
+		};
 	}
-	return "";
 }
 
 function evidenceBlock(items: readonly EvidenceItem[]): string {
@@ -440,11 +450,12 @@ export async function answer(
 	const limit = wordLimit(questionKind);
 	const system = answerSystem(questionKind, request.locale);
 	const grounded = questionKind === "narrative" ? evidenceBlob(items) : "";
+	const comparison = comparisonFocus(request.question, items);
 	const messages: ChatTurn[] = [
 		...request.history.slice(-4).map((turn) => ({ role: turn.role, content: stripMarkers(turn.content) })),
 		{
 			role: "user",
-			content: `${referenceLine(request.reference)}Question: ${request.question}${comparisonFocus(request.question, items)}\n\nEvidence:\n${evidenceBlock(items)}`,
+			content: `${referenceLine(request.reference)}Question: ${request.question}${comparison?.prompt ?? ""}\n\nEvidence:\n${evidenceBlock(items)}`,
 		},
 	];
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });
@@ -510,7 +521,9 @@ export async function answer(
 		prompt: prompts[chosenIndex === -1 ? attempts.length - 1 : chosenIndex]!,
 	};
 	if (!chosen) return { kind: "rejected", trace };
-	const text = normalizeVocabulary(chosen.text, evidenceBlob(items));
+	const missingContrast = comparison && comparison.words.some((word) => !normalizeQuote(chosen.text).includes(normalizeQuote(word)));
+	const prose = missingContrast ? `${chosen.text}\n${comparison.contrast}` : chosen.text;
+	const text = normalizeVocabulary(prose, evidenceBlob(items));
 	return { kind: "answered", ...citeAnswer(text, items, io.index?.revision ?? "tth"), trace };
 }
 
