@@ -203,5 +203,7 @@ test("Q23, Q33 and Q55 use Ivrim in prose without rewriting quotations", async (
 test("directs a comparison to the matching Hebrew table rows", async () => {
 	const result = await ask("¿Qué diferencia hay entre Shemot 20 y Devarim 5?", "Comparación",
 		"| #shemot_20_8 | זכור | recordar | | #devarim_5_12 | שמור | guardar |", "Los mandatos difieren [1].");
+	expect(result.text).toContain("Shemot 20:8 «זכור»");
+	expect(result.text).toContain("Devarim 5:12 «שמור»");
 	expect(result.prompts[0]).toContain("Compare the Hebrew expressions in #shemot_20_8 and #devarim_5_12");
 });
