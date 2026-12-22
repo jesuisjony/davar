@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.81.5](https://github.com/jesuisjony/davar/compare/v1.81.4...v1.81.5) (2026-12-22)
+
+
+### Bug Fixes
+
+* **commentary:** keep Ask denials and normalize Ivrim and Unicode anchors ([#674](https://github.com/jesuisjony/davar/issues/674)) ([ea66181](https://github.com/jesuisjony/davar/commit/ea661811c7c185165895cd064e697c8f7c7bff82))
+* **commentary:** keep corpus vocabulary and Hebrew spelling in Ask answers ([#672](https://github.com/jesuisjony/davar/issues/672)) ([d048436](https://github.com/jesuisjony/davar/commit/d04843612d1b7f540e297483021ac5116c56f189))
+* **commentary:** strip evidence labels and broken markers from Ask answers ([#671](https://github.com/jesuisjony/davar/issues/671)) ([15072f2](https://github.com/jesuisjony/davar/commit/15072f250b46ffb420e1ccc6396e59bea43b1290))
+* **commentary:** verify quotes and attribution against Ask evidence ([#669](https://github.com/jesuisjony/davar/issues/669)) ([fd26290](https://github.com/jesuisjony/davar/commit/fd2629052e5be9e3932727c4d5abcdcdd5bcdc0d))
+
 ## [1.81.4](https://github.com/jesuisjony/davar/compare/v1.81.3...v1.81.4) (2026-12-22)
 
 
