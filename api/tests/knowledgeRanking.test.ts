@@ -68,3 +68,14 @@ test("Yaakov 2 finds Santiago verse tags in topical notes across rewrites", asyn
 		expect(items[0]?.source.title).toBe("study");
 	}
 });
+
+test("a rewrite naming the last chapter finds the study covering the range", async () => {
+	const dir = mkdtempSync(join(tmpdir(), "range-"));
+	cpSync(join(root, "shaul"), dir, { recursive: true });
+	const file = join(dir, "content", "besorah", "bereshit_2_3_jardin.md");
+	writeFileSync(file, '---\ntitle: "Bereshit 2–3: jardín"\ntags: []\n---\n\n# Tesis\n\nEl árbol.\n\n## Study\n\n' + "Study material. ".repeat(35));
+	const notes = indexFromDocuments(await readShaulCheckout(dir), dir, "fixture");
+	const items = notes.evidence({ question: "¿Dónde aparece el fruto?", queries: ["Bereshit 3"], reference: null });
+	expect(items[0]?.role).toBe("card");
+	expect(items[0]?.source.title).toBe("Bereshit 2–3: jardín");
+});

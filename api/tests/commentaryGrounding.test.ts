@@ -213,3 +213,9 @@ test("restores reference punctuation in space-separated comparison ranges", asyn
 		"Los textos de shemot 20 8‑11 y de devarim 5 12‑15 difieren en 2 000 palabras [1].");
 	expect(result.text).toBe("Los textos de Shemot 20:8‑11 y de Devarim 5:12‑15 difieren en 2 000 palabras [1].");
 });
+
+test("capitalizes the comparison references copied from Hebrew table anchors", async () => {
+	const result = await ask("¿Qué diferencia hay entre Shemot 20 y Devarim 5?", "Comparación",
+		"| #shemot_20_8 | זכור | recordar | | #devarim_5_12 | שמור | guardar |", "En shemot 20:8‑11 זכור y en devarim 5:12‑15 שמור [1].");
+	expect(result.text).toBe("En Shemot 20:8‑11 זכור y en Devarim 5:12‑15 שמור [1].");
+});
