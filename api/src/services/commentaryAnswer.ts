@@ -471,7 +471,7 @@ export async function answer(
 	const draft = attempts[0]!;
 	const highlights = reportsMissingEvidence(draft.text) ? highlightedEvidence(request.question, items) : "";
 	if (draft.defects.length > 0 || highlights) {
-		const correction = draft.defects.length ? correctionTurn(draft.defects, request.locale, items.length, limit) : "Review the coverage of your answer.";
+		const correction = draft.defects.length ? correctionTurn(draft.defects, request.locale, items.length, limit) : "Answer the original question again. Return only the revised answer without discussing your previous response.";
 		const focus = highlights
 			? `\nRecheck ${highlights}\nUse these quoted excerpts to answer every part they support with citations. Report a gap only for the remaining part.`
 			: "";
