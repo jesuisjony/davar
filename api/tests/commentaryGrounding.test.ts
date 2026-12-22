@@ -193,3 +193,9 @@ test("Ask leaves other gods, ordinary nouns and ambiguous Hebrew spellings alone
 		"El Dios de Egipto y otro Dios aparecen en los números del texto. נַס y שָׁלוּם [1].");
 	expect(result.text).toBe("El Dios de Egipto y otro Dios aparecen en los números del texto. נַס y שָׁלוֹם [1].");
 });
+
+test("Q23, Q33 and Q55 use Ivrim in prose without rewriting quotations", async () => {
+	const result = await ask("¿Qué dice el texto?", "Ivrim", "Hebreos 8",
+		"Hebreos 8, Hebrews 9 e Ivrym 7. «Hebreos 8» [1].");
+	expect(result.text).toBe("Ivrim 8, Ivrim 9 e Ivrim 7. «Hebreos 8» [1].");
+});

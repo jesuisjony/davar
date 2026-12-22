@@ -164,6 +164,7 @@ test("Ask cleans evidence labels and broken markers while preserving citation nu
 		["El texto (‑‑ [1], [2]).", "El texto ([1], [2])."],
 		["El texto (‑‑‑).", "El texto."],
 		["Ver [#santiago_2_17] y #devarim_5_14-15 [2].", "Ver santiago 2:17 y devarim 5:14-15 [2]."],
+		["Ver #shemot\u202f20 y #devarim\u00a05 [1].", "Ver shemot 20 y devarim 5 [1]."],
 		["Ver (ver CARD [1] y A [2]) y (CARD [1]).", "Ver (ver [1] y [2]) y [1]."],
 		["A veces (A [2]) T [1] V [2].", "A veces [2] [1] [2]."],
 	] as const) {
