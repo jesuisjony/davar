@@ -492,7 +492,7 @@ export async function answer(
 	if (draft.defects.length > 0 || highlights) {
 		const correction = draft.defects.length ? correctionTurn(draft.defects, request.locale, items.length, limit) : "Answer the original question again. Return only the revised answer without discussing your previous response.";
 		const focus = highlights
-			? `\nRecheck ${highlights}\nUse these quoted excerpts to answer every part they support with citations. Report a gap only for the remaining part.`
+			? `\nRecheck ${highlights}\nUse these quoted excerpts to answer every part they support with citations. If the question assumes a detail missing from a documented event, name the passage, state what it describes with a citation, then identify the unspecified detail. Report a gap only for the remaining part.`
 			: "";
 		const retry: ChatTurn[] = [
 			...messages,
