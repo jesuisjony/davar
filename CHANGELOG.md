@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.6](https://github.com/jesuisjony/davar/compare/v1.81.5...v1.81.6) (2026-12-22)
+
+
+### Bug Fixes
+
+* **ask:** ground verse wording and retrieve single chapter references ([#676](https://github.com/jesuisjony/davar/issues/676)) ([8870d6a](https://github.com/jesuisjony/davar/commit/8870d6ad043da78492c7fa87a4840c375d4c9c57))
+
 ## [1.81.5](https://github.com/jesuisjony/davar/compare/v1.81.4...v1.81.5) (2026-12-22)
 
 
