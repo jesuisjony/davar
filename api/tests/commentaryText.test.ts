@@ -53,6 +53,15 @@ test("a question about what a verse means is not answered as an objection", () =
 	expect(classifyQuestion("¿Quién es Yehoshua?")).toBe("definition");
 });
 
+test("the question language survives quotes from another script", () => {
+	expect(answerLocale("en", "¿Qué enseña Devarim 8 sobre recordar a יהוה en tiempos de abundancia?")).toBe("es");
+	expect(answerLocale("he", "¿Qué dice el libro de Abdías en el capítulo 3, versículo 7 sobre el día de יהוה?")).toBe("es");
+	expect(answerLocale("en", "¿Qué es שַׁבָּת?")).toBe("es");
+	expect(answerLocale("es", "What is שבת?")).toBe("en");
+	expect(answerLocale("es", "Que signifie שבת ?")).toBe("fr");
+	expect(answerLocale("es", "מה המשמעות של Shabbat?")).toBe("he");
+});
+
 test("the question's own language wins over the app language", () => {
 	expect(answerLocale("en", "¿Estamos bajo la gracia?")).toBe("es");
 	expect(answerLocale("es", "What is the Son of Man?")).toBe("en");

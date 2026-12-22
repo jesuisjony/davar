@@ -246,6 +246,10 @@ export function detectLanguage(text: string): AnswerLocale | "unknown" {
 	const hebrew = plain.match(/[\u0590-\u05ff]/g)?.length ?? 0;
 	const letters = plain.match(/\p{L}/gu)?.length ?? 0;
 	if (letters > 0 && hebrew / letters > 0.3) return "he";
+	return detectLatinLanguage(plain);
+}
+
+function detectLatinLanguage(plain: string): AnswerLocale | "unknown" {
 	const words = plain.toLowerCase().match(/\p{L}+/gu) ?? [];
 	const es = words.filter((word) => SPANISH_WORDS.has(word)).length;
 	const en = words.filter((word) => ENGLISH_WORDS.has(word)).length;
@@ -258,8 +262,10 @@ export function detectLanguage(text: string): AnswerLocale | "unknown" {
 const ENGLISH_HINT = /\b(what|who|why|how|is|does|did|the|are|was)\b/;
 
 export function answerLocale(declared: AnswerLocale | null | undefined, question: string): AnswerLocale {
-	if (/[\u0590-\u05ff]/.test(question)) return "he";
-	const detected = detectLanguage(question);
+	const letters = question.match(/\p{L}/gu) ?? [];
+	const hebrew = letters.filter((letter) => /\p{Script=Hebrew}/u.test(letter)).length;
+	if (hebrew > letters.length / 2) return "he";
+	const detected = detectLatinLanguage(question);
 	if (detected !== "unknown") return detected;
 	if (/\b(pourquoi|quel(?:le)?s?|comment|signifie|est-ce|qui est|que dit)\b/i.test(question)) return "fr";
 	if (declared === "fr" && !ENGLISH_HINT.test(question.toLowerCase()) && !/[¿¡ñ]/i.test(question)) return "fr";
