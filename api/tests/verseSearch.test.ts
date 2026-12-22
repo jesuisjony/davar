@@ -116,6 +116,7 @@ test("general questions include each named verse once and preserve both passages
 
 test("note anchors and empty markers leave only the supported citation", () => {
 	const check = checkAnswer("Los mandamientos de #Shemot_20 y #Devarim 5 [ ] [#2].", 2, "es");
+	expect(checkAnswer("#1_Shemuel_3 [#1]", 1, "es").text).toBe("1 Shemuel 3 [1]");
 	expect(check.text).toBe("Los mandamientos de Shemot 20 y Devarim 5 [2].");
 	expect(check.defects).toEqual([]);
 });
@@ -126,5 +127,6 @@ test("retrieved passages keep an uncited gap answer without excusing unsupported
 	for (const text of ["El material no aborda esa cuestión.", "No existe tal versículo."]) {
 		expect(await reply(text + " [ ]")).toMatchObject({ kind: "answered", text, citations: [] });
 	}
+	expect((await reply("No hay evidencia, pero Mateo dice lo contrario.")).kind).toBe("rejected");
 	expect((await reply("El material no aborda esa cuestión. El texto dice lo contrario.")).kind).toBe("rejected");
 });

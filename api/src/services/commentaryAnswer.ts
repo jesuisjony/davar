@@ -93,6 +93,9 @@ function normalizeMarkers(raw: string): string {
 	return raw
 		.trim()
 		.replace(/^```\w*\n?|\n?```$/g, "")
+		.replace(/\[\s*#(\d+)\s*\]/g, "[$1]")
+		.replace(/[ \t]*\[\s*\]/g, "")
+		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[ _](\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
 		.replace(/【(\d+)[^】]*】/g, "[$1]")
 		.replace(/\[(\d+)†[^\]]*\]/g, "[$1]")
 		.replace(/[([]CARD\s*(\d+)[)\]]/g, "[$1]")
@@ -124,6 +127,21 @@ const MISSING_EVIDENCE = [
 
 function reportsMissingEvidence(text: string): boolean {
 	return MISSING_EVIDENCE.some((pattern) => pattern.test(text));
+}
+
+const ABSENT_VERSE = [
+	/no (?:hay|existe|aparece|se encuentra) (?:[\p{L}]+ ){0,2}(?:versículo|pasaje|referencia)|(?:versículo|pasaje|referencia)[^.!?]{0,60}no (?:existe|aparece|se encuentra)/iu,
+	/\bno (?:such )?(?:verse|passage|reference)\b|(?:verse|passage|reference)[^.!?]{0,60}(?:does not|doesn't) exist/i,
+	/aucun (?:verset|passage)|(?:verset|passage|référence)[^.!?]{0,60}n['’]existe pas/i,
+	/אין (?:כזה )?פסוק|פסוק[^.!?]{0,60}אינו קיים/,
+];
+
+function onlyReportsGaps(check: AnswerCheck): boolean {
+	return check.defects.length === 1 && check.defects[0] === "no_citations"
+		&& check.text.length > 0
+		&& check.text.split(/(?<=[.!?;])\s+|\n+|,?\s+(?:pero|but|mais|אבל)\s+/i).every((sentence) =>
+			reportsMissingEvidence(sentence) || ABSENT_VERSE.some((pattern) => pattern.test(sentence)),
+		);
 }
 
 function highlightedEvidence(question: string, items: readonly EvidenceItem[]): string {
@@ -392,7 +410,8 @@ export async function answer(
 		);
 	}
 	const prompts = [{ system, messages }, prompt];
-	const chosenIndex = attempts.findLastIndex((check) => !hardFailure(check));
+	const cited = attempts.findLastIndex((check) => !hardFailure(check));
+	const chosenIndex = cited === -1 ? attempts.findLastIndex(onlyReportsGaps) : cited;
 	const chosen = attempts[chosenIndex];
 	const trace: AnswerTrace = {
 		questionKind,
@@ -401,9 +420,6 @@ export async function answer(
 		chosen: chosen ?? null,
 		prompt: prompts[chosenIndex === -1 ? attempts.length - 1 : chosenIndex]!,
 	};
-	if (!chosen && attempts.every((attempt) => reportsMissingEvidence(attempt.text))) {
-		return { kind: "no_evidence", text: coverageResponse(request.locale) };
-	}
 	if (!chosen) return { kind: "rejected", trace };
 	return { kind: "answered", ...citeAnswer(chosen.text, items, io.index?.revision ?? "tth"), trace };
 }
