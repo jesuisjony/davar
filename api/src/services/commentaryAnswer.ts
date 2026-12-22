@@ -28,7 +28,7 @@ import {
 	type AnswerLocale,
 	type QuestionKind,
 } from "./commentaryText.js";
-import { inventedReferences, loadReferencedChapters, versesForQuestion } from "./verseSearch.js";
+import { inventedReferences, loadReferencedChapters, namedChapters, versesForQuestion } from "./verseSearch.js";
 
 export interface ChatTurn {
 	role: "user" | "assistant";
@@ -95,21 +95,31 @@ function hardFailure(check: AnswerCheck): boolean {
 
 function normalizeAnchors(text: string) {
 	return text
+		.replace(/\[(\d+)\p{Pd}#(?:[1-3][ _])?[\p{L}\p{M}’'-]+_\d+_\d+(?:[-‐‑–—,]+\d+)*\](?!\()/gu, "[$1]")
 		.replace(/\[(#[^\]\n]+_\d+_\d+(?:[-–]\d+)?)\](?!\()/g, "$1")
 		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[\p{White_Space}_]+(\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
-		.replace(/(\p{L}+\s+\d+)_(\d+)/gu, "$1:$2");
+		.replace(/(\p{L}+\s+\d+)_(\d+)/gu, "$1:$2")
+		.replace(/(\p{L}+)[^\S\n]+(\d+)[^\S\n]+(\d+(?:[-‐‑–—]\d+)?)(?![\d:])/gu, (span, book: string, chapter: string, range: string) => {
+			if (!questionReferences(`${book} ${chapter}`)[0]?.book) return span;
+			return `${book[0]!.toUpperCase()}${book.slice(1)} ${chapter}:${range}`;
+		});
 }
 
 function normalizeMarkers(raw: string, locale: AnswerLocale): string {
 	return raw
+		.replace(/(\[#(?:[\p{L}\d _’-]+)_\d+_\d+\])(?=【\d+】)/gu, "$1 ")
+		.replace(/\([AVT]\s+(\d+)\)/g, "[$1]")
 		.trim()
 		.replace(/^```\w*\n?|\n?```$/g, "")
 		.replace(/\[\s*#(\d+)\s*\]/g, "[$1]")
 		.replace(/[ \t]*\[\s*\]/g, "")
+		.replace(/[ \t]*【\s*】/g, "")
 		.replace(/【(\d+)[^】]*】/g, "[$1]")
 		.replace(/\[(\d+)†[^\]]*\]/g, "[$1]")
-		.replace(/[([]CARD\s*(\d+)[)\]]/g, "[$1]")
-		.replace(/\b(?:CARD|[ATV])[ \t]*(?=\[\d+\])/g, "")
+		.replace(/\(CARD\s*(\d+)\)/g, "[$1]")
+		.replace(/\[\s*(\[\d+\])\s*\]/g, "$1")
+		.replace(/\[V\s+\d+:\d+\](?=\[\d+\])/g, "")
+		.replace(/\b(?:CARD|[ATV])\s*(?=\[\d+\])/g, "")
 		.replace(/\bCARD\b/g, { en: "note", es: "nota", he: "הערה", fr: "note" }[locale])
 		.replace(/[ \t]*\(\s*\p{Pd}{2,}\s*\)/gu, "")
 		.replace(/\(\s*\p{Pd}{2,}\s*(?=\[\d+\])/gu, "(")
@@ -200,8 +210,9 @@ export function checkAnswer(
 	evidence = "",
 ): AnswerCheck {
 	const cleaned = raw
+		.replace(/^[\s\S]*<\|start\|>assistant<\|channel\|>final<\|message\|>/, "")
 		.replace(/[\u200B-\u200D\u2060\uFEFF]/g, "")
-		.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
+		.replace(/([ \t]*)\[\s*(?:CARD|[VAT])\s*(\d+)\s*\]/gi, (_, space, n) => Number(n) <= evidenceCount ? `${space}[${n}]` : "")
 		.replace(/[ \t]*\[[^\d\]\n]+\](?!\()/g, "");
 	const prose = locale === "es" ? cleaned
 		.replace(/\*\*(?:In context|Conclusion):\*\*[ \t]*/gi, "")
@@ -258,9 +269,13 @@ function excerptOf(text: string): string {
 
 type AnswerEvidence = EvidenceItem & { citationText?: string };
 
+function evidenceText(item: EvidenceItem) {
+	return item.footnotes ? `${item.text}\nTTH (nota): ${item.footnotes}` : item.text;
+}
+
 function citationFor(item: AnswerEvidence, revision: string): Citation {
 	const { source } = item;
-	const excerpt = excerptOf(item.citationText ?? item.text);
+	const excerpt = excerptOf(item.citationText ?? evidenceText(item));
 	if (source.kind === "transcript") {
 		return {
 			kind: "transcript",
@@ -322,8 +337,32 @@ export function citeAnswer(
 
 function evidenceTrace(items: readonly EvidenceItem[]): Promise<AnswerTrace["evidence"]> {
 	return Promise.all(
-		items.map(async (item) => ({ source_id: item.source.sourceId, anchor: anchor(item), sha256: await sha256Hex(item.text) })),
+		items.map(async (item) => ({ source_id: item.source.sourceId, anchor: anchor(item), sha256: await sha256Hex(evidenceText(item)) })),
 	);
+}
+
+function comparisonFocus(question: string, items: readonly EvidenceItem[]) {
+	const chapters = namedChapters(question);
+	if (chapters.length !== 2) return;
+	const refs = questionReferences(question).filter((ref) => ref.chapter);
+	for (const item of items) {
+		const rows = [...item.text.matchAll(/\|\s*(#[\w-]+)\s*\|\s*([א-ת][א-ת\p{M}]+)/gu)];
+		const [left, right] = chapters.map(({ book, chapter }, index) => {
+			const prefix = `#${book}_${chapter}_`;
+			const verse = refs[index]?.verse;
+			const matches = rows.filter(([, tag]) => tag!.startsWith(prefix) && (!verse || parseInt(tag!.slice(prefix.length), 10) === verse));
+			return matches.length === 1 ? matches[0] : undefined;
+		});
+		if (!left || !right || left[2] === right[2]) continue;
+		return {
+			prompt: `\nCompare the Hebrew expressions in ${left[1]} and ${right[1]} in [${item.n}]. Include both Hebrew expressions and explain each reason given in the article.`,
+			contrast: [left, right].map((row) => {
+				const label = normalizeAnchors(row[1]!);
+				return `${label[0]!.toUpperCase()}${label.slice(1)} «${row[2]}»`;
+			}).join(" · ") + ` [${item.n}].`,
+			words: [left[2]!, right[2]!],
+		};
+	}
 }
 
 function evidenceBlock(items: readonly EvidenceItem[]): string {
@@ -332,7 +371,7 @@ function evidenceBlock(items: readonly EvidenceItem[]): string {
 			const { source } = item;
 			const tag = item.role === "card" ? "[CARD]" : source.kind === "transcript" ? "[T]" : source.kind === "scripture" ? "[V]" : "[A]";
 			const heading = source.kind === "article" && source.section ? ` :: ${source.section}` : "";
-			return `[${item.n}] ${tag} ${source.title}${heading}\n${item.text}`;
+			return `[${item.n}] ${tag} ${source.title}${heading}\n${evidenceText(item)}`;
 		})
 		.join("\n\n");
 }
@@ -422,15 +461,16 @@ export async function answer(
 	const limit = wordLimit(questionKind);
 	const system = answerSystem(questionKind, request.locale);
 	const grounded = questionKind === "narrative" ? evidenceBlob(items) : "";
+	const comparison = comparisonFocus(request.question, items);
 	const messages: ChatTurn[] = [
 		...request.history.slice(-4).map((turn) => ({ role: turn.role, content: stripMarkers(turn.content) })),
 		{
 			role: "user",
-			content: `${referenceLine(request.reference)}Question: ${request.question}\n\nEvidence:\n${evidenceBlock(items)}`,
+			content: `${referenceLine(request.reference)}Question: ${request.question}${comparison?.prompt ?? ""}\n\nEvidence:\n${evidenceBlock(items)}`,
 		},
 	];
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });
-	const passages = items.map((item) => ` ${normalizeQuote(item.text)} `);
+	const passages = items.map((item) => ` ${normalizeQuote(evidenceText(item))} `);
 	function review(raw: string): AnswerCheck {
 		const check = checkAnswer(raw, items.length, request.locale, limit, grounded);
 		if (uncitedDenial(check, "only")) {
@@ -453,9 +493,9 @@ export async function answer(
 	const draft = attempts[0]!;
 	const highlights = reportsMissingEvidence(draft.text) ? highlightedEvidence(request.question, items) : "";
 	if (draft.defects.length > 0 || highlights) {
-		const correction = draft.defects.length ? correctionTurn(draft.defects, request.locale, items.length, limit) : "Review the coverage of your answer.";
+		const correction = draft.defects.length ? correctionTurn(draft.defects, request.locale, items.length, limit) : "Answer the original question again. Return only the revised answer without discussing your previous response.";
 		const focus = highlights
-			? `\nRecheck ${highlights}\nUse these quoted excerpts to answer every part they support with citations. Report a gap only for the remaining part.`
+			? `\nRecheck ${highlights}\nUse these quoted excerpts to answer every part they support with citations. If the question assumes a detail missing from a documented event, name the passage, state what it describes with a citation, then identify the unspecified detail. Report a gap only for the remaining part.`
 			: "";
 		const retry: ChatTurn[] = [
 			...messages,
@@ -492,7 +532,13 @@ export async function answer(
 		prompt: prompts[chosenIndex === -1 ? attempts.length - 1 : chosenIndex]!,
 	};
 	if (!chosen) return { kind: "rejected", trace };
-	const text = normalizeVocabulary(chosen.text, evidenceBlob(items));
+	const missingContrast = comparison && comparison.words.some((word) => !normalizeQuote(chosen.text).includes(normalizeQuote(word)));
+	const draftText = comparison
+		? chosen.text.replace(/(?<!\p{L})\p{Ll}\p{L}*\s+\d+:\d+/gu, (label) =>
+			questionReferences(label)[0]?.book ? label[0]!.toUpperCase() + label.slice(1) : label)
+		: chosen.text;
+	const prose = missingContrast ? `${draftText}\n${comparison.contrast}` : draftText;
+	const text = normalizeVocabulary(prose, evidenceBlob(items));
 	return { kind: "answered", ...citeAnswer(text, items, io.index?.revision ?? "tth"), trace };
 }
 

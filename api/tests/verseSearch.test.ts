@@ -130,3 +130,10 @@ test("retrieved passages keep an uncited gap answer without excusing unsupported
 	expect((await reply("No hay evidencia, pero Mateo dice lo contrario.")).kind).toBe("rejected");
 	expect((await reply("El material no aborda esa cuestión. El texto dice lo contrario.")).kind).toBe("rejected");
 });
+
+test("a named verse supplies the requested TTH gloss separately from its wording", () => {
+	const [item] = versesForQuestion("¿Qué significa Yeshúa en Matityahu 1:21?", "es", "definition");
+	expect(item?.footnotes).toContain("Yeshúa:");
+	expect(item?.footnotes).not.toContain("torceduras:");
+	expect(item?.text).not.toContain("Yeshúa:");
+});

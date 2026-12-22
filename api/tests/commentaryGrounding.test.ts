@@ -172,14 +172,14 @@ test("Ask cleans evidence labels on retry before renumbering citations", async (
 test("Ask uses corpus names in prose and preserves the source quote and citation", async () => {
 	const result = await ask("¿Qué dice el texto?", "Génesis", "Jacob y Abraham en Génesis.",
 		"Jacob y Abraham en Génesis, Éxodo, Levítico, Números, Deuteronomio, Oseas, Salmo y Tehilam. «Jacob y Abraham en Génesis» [1].");
-	expect(result.text).toBe("Yaakov y Avraham en Bereshit, Shemot, Vayikrá, Bamidbar, Devarim, Hoshea, Tehilim y Tehilim. «Jacob y Abraham en Génesis» [1].");
+	expect(result.text).toBe("Yaakov y Avraham en Bereshit, Shemot, Vayikrá, Bamidbar, Devarim, Oseas, Tehilim y Tehilim. «Jacob y Abraham en Génesis» [1].");
 	expect(result.citations[0]?.title).toBe("Génesis");
 });
 
 test("Ask normalizes divine names and English books outside quotes", async () => {
 	const result = await ask("¿Qué dice el texto?", "Shemot", "Jehová es Dios.",
 		'Yehová, Jehová, Yahveh y YHVH. Dios de Israel en Genesis, Exodus, Hosea y Psalms. “Jehová es Dios” y "Jehová es Dios" [1].');
-	expect(result.text).toBe('יהוה, יהוה, יהוה y יהוה. Elohim de Israel en Bereshit, Shemot, Hoshea y Tehilim. “Jehová es Dios” y "Jehová es Dios" [1].');
+	expect(result.text).toBe('יהוה, יהוה, יהוה y יהוה. Elohim de Israel en Bereshit, Shemot, Oseas y Tehilim. “Jehová es Dios” y "Jehová es Dios" [1].');
 });
 
 test("Q38 and Q54 repair Hebrew in prose using the evidence spelling", async () => {
@@ -198,4 +198,24 @@ test("Q23, Q33 and Q55 use Ivrim in prose without rewriting quotations", async (
 	const result = await ask("¿Qué dice el texto?", "Ivrim", "Hebreos 8",
 		"Hebreos 8, Hebrews 9 e Ivrym 7. «Hebreos 8» [1].");
 	expect(result.text).toBe("Ivrim 8, Ivrim 9 e Ivrim 7. «Hebreos 8» [1].");
+});
+
+test("directs a comparison to the matching Hebrew table rows", async () => {
+	const result = await ask("¿Qué diferencia hay entre Shemot 20 y Devarim 5?", "Comparación",
+		"| #shemot_20_8 | זכור | recordar | | #devarim_5_12 | שמור | guardar |", "Los mandatos difieren [1].");
+	expect(result.text).toContain("Shemot 20:8 «זכור»");
+	expect(result.text).toContain("Devarim 5:12 «שמור»");
+	expect(result.prompts[0]).toContain("Compare the Hebrew expressions in #shemot_20_8 and #devarim_5_12");
+});
+
+test("restores reference punctuation in space-separated comparison ranges", async () => {
+	const result = await ask(question, "Mandamientos", "Mandamientos",
+		"Los textos de shemot 20 8‑11 y de devarim 5 12‑15 difieren en 2 000 palabras [1].");
+	expect(result.text).toBe("Los textos de Shemot 20:8‑11 y de Devarim 5:12‑15 difieren en 2 000 palabras [1].");
+});
+
+test("capitalizes the comparison references copied from Hebrew table anchors", async () => {
+	const result = await ask("¿Qué diferencia hay entre Shemot 20 y Devarim 5?", "Comparación",
+		"| #shemot_20_8 | זכור | recordar | | #devarim_5_12 | שמור | guardar |", "El mandamiento en shemot 20:8‑11 dice זכור y en devarim 5:12‑15 dice שמור [1].");
+	expect(result.text).toBe("El mandamiento en Shemot 20:8‑11 dice זכור y en Devarim 5:12‑15 dice שמור [1].");
 });

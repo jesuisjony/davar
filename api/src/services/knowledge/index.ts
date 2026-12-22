@@ -84,6 +84,7 @@ export interface EvidenceItem extends Passage {
 	n: number;
 	role: "card" | "passage";
 	thesisMatched?: boolean;
+	footnotes?: string;
 }
 
 export interface EvidenceRequest {
@@ -301,9 +302,22 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 
 	const articleText = db.query<{ text: string }, [string]>("SELECT text FROM chunks WHERE source_id = ? ORDER BY id");
 
+	const ranges = db.query<{ source_id: string; title: string }, []>("SELECT source_id, title FROM sources WHERE kind = 'article' AND title GLOB '*[0-9][-–][0-9]*'").all().flatMap(({ source_id, title }) => {
+		const match = source_id.match(/\/([^/]+)_(\d+)_(\d+)(?:_|$)/);
+		if (!match || !title.replaceAll("–", "-").includes(`${match[2]}-${match[3]}`)) return [];
+		return [{ book: match[1], first: Number(match[2]), last: Number(match[3]), source_id }];
+	});
+
 	function chapterNotes(question: string, queries: readonly string[]) {
 		const slug = ({ book, chapter }: { book: string; chapter: number }) => `shaul:content/*/${book}_${chapter}`;
-		const slugs = new Set(namedChapters(question).map(slug));
+		const slugs = new Set<string>();
+		function addChapter(ref: { book: string; chapter: number }) {
+			slugs.add(slug(ref));
+			for (const range of ranges) {
+				if (range.book === ref.book && range.first < ref.chapter && ref.chapter <= range.last) slugs.add(range.source_id);
+			}
+		}
+		for (const ref of namedChapters(question)) addChapter(ref);
 		const remaining = unnumberedBooks(question);
 		if (remaining.size) {
 			const counts = new Map<string, Map<number, number>>();
@@ -324,7 +338,7 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 				slugs.add(slug({ book, chapter }));
 			}
 		}
-		for (const ref of namedChapters(queries.slice(1).join("\n"))) slugs.add(slug(ref));
+		for (const ref of namedChapters(queries.slice(1).join("\n"))) addChapter(ref);
 		return slugs;
 	}
 
@@ -348,6 +362,17 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		}
 		const references = namedChapters(question).map(({ book, chapter }) => `"${book.replaceAll("_", " ")} ${chapter}"`);
 		const focuses = new Set<string>();
+		const gloss = question.match(/(\p{L}+)\s+\((\p{L}+)\)/u);
+		if (gloss) {
+			const definition = search.all(`title: "${gloss[1]}" AND text: "${gloss[2]}"`).find((hit) => hit.kind === "article");
+			if (definition) {
+				const words = chunk.get(definition.id)!.text.match(new RegExp(`${gloss[1]}:\\s+(\\p{L}+)\\s+(\\p{L}+)`, "iu"));
+				if (words) {
+					focuses.add(`text: ("${gloss[1]}" AND "${gloss[2]}")`);
+					focuses.add(`text: ("${gloss[2]}" AND "${words[1]}" AND "${words[2]}" NOT "${gloss[1]}")`);
+				}
+			}
+		}
 		const name = requestedName(question);
 		if (name) {
 			const row = search.all(`heading: "hoja lexica" AND text: "${name}"`)
@@ -357,10 +382,8 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 				best.set(row.id, { id: row.id, sourceId: row.source_id, kind: row.kind, score: row.score });
 			}
 		}
-		if (references.length > 1) {
-			focuses.add(`text: (${references.join(" AND ")})`);
-			for (const reference of references) focuses.add(reference);
-		}
+		if (references.length > 1) focuses.add(`text: (${references.join(" AND ")})`);
+		for (const reference of references) focuses.add(reference);
 		if (parts.length > 1) for (const part of parts) focuses.add(ftsQuery(part));
 		for (const match of new Set([...focuses, ...queries.map(ftsQuery)])) {
 			if (!match) continue;
