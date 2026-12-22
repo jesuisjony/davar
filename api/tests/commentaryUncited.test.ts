@@ -35,3 +35,13 @@ test("a bare denial cannot excuse a separate uncited claim", async () => {
 	}, { index: null, complete: async () => "No. Mateo dice lo contrario." });
 	expect(result.kind).toBe("rejected");
 });
+
+test("Q70 keeps a denial alongside uncited context in Spanish", async () => {
+	const denial = "No, ningún capítulo de Bereshit indica que el fruto prohibido fuera una manzana.";
+	const context = "Bereshit 2‑3 describe el árbol del conocimiento y la prohibición.";
+	const conclusion = "La evidencia de la nota no menciona ningún tipo de fruta específica.";
+	const result = await answer({
+		question: "¿Qué capítulo de Bereshit 2:16 indica que el fruto prohibido era una manzana?", locale: "es", reference: null, history: [],
+	}, { index: null, complete: async () => `${denial} **In context:** ${context} **Conclusion:** ${conclusion}` });
+	expect(result).toMatchObject({ kind: "answered", text: `${denial} ${context} ${conclusion}`, citations: [] });
+});
