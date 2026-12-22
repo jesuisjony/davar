@@ -55,7 +55,7 @@ export interface Citation {
 	excerpt: string;
 }
 
-const HARD_DEFECTS: ReadonlySet<AnswerDefect> = new Set(["no_citations", "bad_marker", "invented_reference"]);
+const HARD_DEFECTS: ReadonlySet<AnswerDefect> = new Set(["no_citations", "bad_marker", "invented_reference", "wrong_language"]);
 
 export interface AnswerCheck {
 	text: string;
