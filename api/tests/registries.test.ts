@@ -38,3 +38,8 @@ describe("bundled registries", () => {
 		}
 	});
 });
+
+test("bundled verse counts match the union of repository editions", async () => {
+	const { buildVerseCounts } = await import("../src/jobs/build-verse-counts.js");
+	expect(await Bun.file(join(API, "src/services/verseCounts.json")).json()).toEqual(buildVerseCounts());
+});
