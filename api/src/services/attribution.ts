@@ -1,3 +1,4 @@
+import { stopwords } from "./knowledge/query.js";
 import { normalizeQuote, QUOTES, stripMarkers, type AnswerLocale } from "./commentaryText.js";
 import type { EvidenceItem } from "./knowledge/index.js";
 import { referenceExists } from "./referenceExists.js";
@@ -25,14 +26,19 @@ export function relatedPassages(question: string, locale: AnswerLocale, cited: r
 			fr: `Les sources citées ne couvrent pas ${name}. Passages connexes`,
 			he: `המקורות המצוטטים אינם עוסקים ב${name}. קטעים קשורים`,
 		}[locale];
-		const terms = new Set(normalizeQuote(question).split(" ").filter((word) => word.length >= 4));
-		const excerpts = new Map<string, number>();
+		const topic = normalizeQuote(question.slice(subject.index! + subject[0].length));
+		const terms = new Set(topic.split(" ").filter((word) => word.length >= 3 && !stopwords.has(word) && !["teach", "say"].includes(word)));
+		let best: { line: string; n: number; score: number } | undefined;
 		for (const { text, n } of cited) {
-			const sentences = stripMarkers(text).split(/(?<=[.!?])\s+|\n+/).map((line) => line.trim()).filter(Boolean);
-			const excerpt = sentences.find((line) => normalizeQuote(line).split(" ").some((word) => terms.has(word))) ?? sentences[0];
-			if (excerpt && !excerpts.has(excerpt)) excerpts.set(excerpt, n);
+			for (const sentence of stripMarkers(text).split(/(?<=[.!?])\s+|\n+/)) {
+				const line = sentence.trim().replace(/^[-*•]\s+/, "").replace(/[*_]/g, "");
+				if (/[#|]/.test(line) || line.length > 240 || line.split(/\s+/).length < 3) continue;
+				const words = new Set(normalizeQuote(line).split(" "));
+				const score = [...terms].filter((word) => words.has(word)).length;
+				if (score > (best?.score ?? 0)) best = { line, n, score };
+			}
 		}
-		return intro + ": " + [...excerpts].map(([line, n]) => `${line} [${n}]`).join(" ");
+		return best ? `${intro}: ${best.line} [${best.n}]` : intro.split(". ")[0] + ".";
 	}
 }
 

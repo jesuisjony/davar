@@ -3,7 +3,7 @@ import { answer } from "../src/services/commentaryAnswer.js";
 import type { ArticleSourceId, CorpusDigest } from "../src/services/knowledge/corpus.js";
 import { referencedVerses } from "../src/services/verseSearch.js";
 
-async function ask(question: string, title: string, text: string, draft: string, retry = draft) {
+async function ask(question: string, title: string, text: string, draft: string, retry = draft, section: string | null = null) {
 	const prompts: string[] = [];
 	const result = await answer({ question, locale: "es", reference: null, history: [] }, {
 		index: {
@@ -13,7 +13,7 @@ async function ask(question: string, title: string, text: string, draft: string,
 			source: () => null,
 			evidence: () => [{
 				n: 1, role: "passage", text,
-				source: { kind: "article", sourceId: "fixture" as ArticleSourceId, title, attribution: "", section: null, url: "" },
+				source: { kind: "article", sourceId: "fixture" as ArticleSourceId, title, attribution: "", section, url: "" },
 			}],
 		},
 		complete: async ({ purpose, messages }) => {
@@ -121,4 +121,30 @@ test("Q56 replaces an impossible range with the requested verse", async () => {
 	const result = await ask("¿Qué dice Devarim 10:16?", "Ivrim", "en tu boca y en tu corazón",
 		"En Devarim 30:16‑30 dice «en tu boca y en tu corazón» [2].");
 	expect(result.text).toContain(referencedVerses("Devarim 10:16", "es")[0]!.text);
+});
+
+test("Q24 checks Spanish prose around a Hebrew quotation", async () => {
+	const verse = "כָּכָה גַּם־הָאֱמוּנָה אִם־אֵין בָּהּ מַעֲשִׂים מֵתָה הִיא בְּעַצְמָהּ";
+	const draft = `«${verse}» — la fe sin obras muere por sí misma [1].`;
+	expect((await ask("¿Qué dice Yaakov 2?", "Yaakov", verse, draft)).text).toBe(draft);
+});
+
+test("Q14 includes only related prose", async () => {
+	const result = await ask("¿Qué enseña el libro de Rut sobre el goel?", "Nota",
+		"Tesis: El libro de Yojanán. ## Goel | goel | redentor |\n- El **goel** protege la herencia.", "Rut enseña esto [1].");
+	expect(result.text).toContain("El goel protege la herencia.");
+	expect(result.text).not.toMatch(/Yojanán|[|#*]/);
+});
+
+test("Q30 cites a lexical definition after repeated gaps", async () => {
+	const gap = "Falta evidencia que explique el significado del nombre.";
+	const result = await ask("¿Qué significa el nombre Yehoshua y por qué es importante?", "Nota",
+		"| **(יהושע)** | _Yehoshúa_ | Nombre: יהוה salva / es salvación | Otro |", gap, gap, "Hoja léxica");
+	expect(result.text).toContain("יהוה salva");
+	expect(result.citations).toHaveLength(1);
+});
+
+test("Q30 and Q56 clean evidence labels", async () => {
+	const result = await ask(question, "Nota", "El clamor", "El clamor [sin evidencia] [A9] [T2] [V1] [1].");
+	expect(result.text).toBe("El clamor [1].");
 });

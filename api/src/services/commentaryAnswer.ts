@@ -3,7 +3,7 @@ import { questionReferences } from "./questionReferences.js";
 import { referenceExists } from "./referenceExists.js";
 import { sha256Hex } from "../lib/crypto.js";
 import type { CommentaryReference } from "./context.js";
-import { stopwords } from "./knowledge/query.js";
+import { lexicalDefinition, requestedName, stopwords } from "./knowledge/query.js";
 import { CHANNELS } from "./knowledge/corpus.js";
 import type { EvidenceItem, KnowledgeIndex } from "./knowledge/index.js";
 import {
@@ -174,7 +174,9 @@ export function checkAnswer(
 	limit = ANSWER_LIMIT_WORDS,
 	evidence = "",
 ): AnswerCheck {
-	const text = dropEditorial(normalizeAnchors(normalizeMarkers(raw)))
+	const cleaned = raw.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
+		.replace(/[ \t]*\[[^\d\]\n]+\](?!\()/g, "");
+	const text = dropEditorial(normalizeAnchors(normalizeMarkers(cleaned)))
 		.split(/((?<=[.!?])\s+|\n+)/)
 		.map((sentence) => reportsMissingEvidence(sentence) ? stripMarkers(sentence) : sentence)
 		.join("");
@@ -186,7 +188,7 @@ export function checkAnswer(
 		.split(/(?<=[.!?])\s+|\n+/)
 		.map((sentence) => sentence.trim())
 		.filter((sentence) => sentence.split(/\s+/).length >= 5 && !/:$/.test(sentence));
-	const language = detectLanguage(text);
+	const language = detectLanguage(text.replace(QUOTES, " ").trim() || text);
 	const defects: AnswerDefect[] = [];
 	if (markers.length === 0) defects.push("no_citations");
 	if (badMarkers > 0) defects.push("bad_marker");
@@ -399,7 +401,7 @@ export async function answer(
 		const check = checkAnswer(raw, items.length, request.locale, limit, grounded);
 		if (onlyReportsGaps(check)) {
 			const related = relatedPassages(request.question, request.locale, items);
-			return related ? { ...checkAnswer(related, items.length, request.locale, limit), text: related } : check;
+			return related && /\[\d+\]/.test(related) ? { ...checkAnswer(related, items.length, request.locale, limit), text: related } : check;
 		}
 		const attributed = correctAttribution(check.text, request.question, request.locale, items);
 		if (attributed !== check.text) check.defects.push("wrong_attribution");
@@ -434,7 +436,20 @@ export async function answer(
 	const preferDraft = draft.defects.length === 1 && draft.defects[0] === "unsupported_quote"
 		&& !reportsMissingEvidence(draft.text) && reportsMissingEvidence(attempts[1]!.text);
 	const chosenIndex = preferDraft ? 0 : cited === -1 ? attempts.findLastIndex(onlyReportsGaps) : cited;
-	const chosen = attempts[chosenIndex];
+	let chosen = attempts[chosenIndex];
+	const name = requestedName(request.question);
+	if (name && chosen && onlyReportsGaps(chosen)) {
+		for (const item of items) {
+			if (item.source.kind !== "article" || item.source.section !== "Hoja léxica") continue;
+			const entry = lexicalDefinition(item.text, name);
+			if (!entry) continue;
+			const definition = review(`${entry} [${item.n}].`);
+			if (!hardFailure(definition)) {
+				chosen = definition;
+				break;
+			}
+		}
+	}
 	const trace: AnswerTrace = {
 		questionKind,
 		evidence: await evidenceTrace(items),

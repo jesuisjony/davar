@@ -18,7 +18,7 @@ import {
 	type WritingSourceId,
 } from "./corpus.js";
 import { namedChapters, speakerBooks, unnumberedBooks } from "../verseSearch.js";
-import { definitionRoots, ftsQuery } from "./query.js";
+import { definitionRoots, ftsQuery, lexicalDefinition, requestedName } from "./query.js";
 
 export const INDEX_FORMAT = 5;
 
@@ -348,6 +348,15 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		}
 		const references = namedChapters(question).map(({ book, chapter }) => `"${book.replaceAll("_", " ")} ${chapter}"`);
 		const focuses = new Set<string>();
+		const name = requestedName(question);
+		if (name) {
+			const row = search.all(`heading: "hoja lexica" AND text: "${name}"`)
+				.find((hit) => lexicalDefinition(chunk.get(hit.id)!.text, name));
+			if (row) {
+				priority.add(row.id);
+				best.set(row.id, { id: row.id, sourceId: row.source_id, kind: row.kind, score: row.score });
+			}
+		}
 		if (references.length > 1) {
 			focuses.add(`text: (${references.join(" AND ")})`);
 			for (const reference of references) focuses.add(reference);
