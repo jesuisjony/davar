@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.4](https://github.com/jesuisjony/davar/compare/v1.81.3...v1.81.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **commentary:** validate references in standalone API deployments ([#667](https://github.com/jesuisjony/davar/issues/667)) ([fcb07a3](https://github.com/jesuisjony/davar/commit/fcb07a32e2019f75f73f4d17040cb7fb63c30539))
+
 ## [1.81.3](https://github.com/jesuisjony/davar/compare/v1.81.2...v1.81.3) (2026-12-22)
 
 
