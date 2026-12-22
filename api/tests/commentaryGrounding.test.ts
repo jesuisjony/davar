@@ -207,3 +207,9 @@ test("directs a comparison to the matching Hebrew table rows", async () => {
 	expect(result.text).toContain("Devarim 5:12 «שמור»");
 	expect(result.prompts[0]).toContain("Compare the Hebrew expressions in #shemot_20_8 and #devarim_5_12");
 });
+
+test("restores reference punctuation in space-separated comparison ranges", async () => {
+	const result = await ask(question, "Mandamientos", "Mandamientos",
+		"Los textos de shemot 20 8‑11 y de devarim 5 12‑15 difieren en 2 000 palabras [1].");
+	expect(result.text).toBe("Los textos de Shemot 20:8‑11 y de Devarim 5:12‑15 difieren en 2 000 palabras [1].");
+});
