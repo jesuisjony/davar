@@ -46,7 +46,8 @@ export function correctVerseWording(text: string, question: string, items: reado
 			const requested = requestedRefs.flatMap((ref) => matchingVerse(ref, items) ?? []);
 			if (requested.length) return render(requested);
 		}
-		const claim = sentence.match(/\b(?:dice|dijo|promete|afirma|conserva|reproduce|vierte|traduce|says?|said|promises?|dit|promet)\s+(.+)/iu);
+		const speech = sentence.match(/\b(?:registra|recoge|reproduce|records?)\b[^.!?¿¡:]*(:\s*.+|[¿¡].+)/iu);
+		const claim = speech ?? sentence.match(/\b(?:dice|dijo|promete|afirma|conserva|reproduce|vierte|traduce|says?|said|promises?|dit|promet)\s+(.+)/iu);
 		const quotes = [...sentence.matchAll(QUOTES)];
 		const refs = named.filter((ref) => ref.verse && !ref.end);
 		if (!refs.length && claim && (named.length || quotes.length)) {
@@ -77,7 +78,7 @@ export function correctVerseWording(text: string, question: string, items: reado
 			return quote.includes(" ") && !(shared ? wording.every(matches) : wording.some(matches));
 		});
 		const unquoted = claim && !quotes.length ? normalizeQuote(stripMarkers(claim[1]!)) : "";
-		if (!mismatch && (!unquoted || verses.length > 1 || wording[0]!.includes(" " + unquoted + " "))) {
+		if (!mismatch && (!unquoted || (!speech && verses.length > 1) || wording.some((line) => line.includes(" " + unquoted + " ")))) {
 			for (const verse of verses) {
 				if (quotes.some(([span]) => normalizeQuote(span) === normalizeQuote(verse.text))) quoted.add(verse.title);
 			}

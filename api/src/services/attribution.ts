@@ -59,9 +59,9 @@ export function relatedPassages(question: string, locale: AnswerLocale, cited: r
 }
 
 export function correctAttribution(text: string, question: string, locale: AnswerLocale, items: readonly EvidenceItem[]): string {
-	const cited = citedItems(text, items);
-	if (!cited.length) return text;
-	const related = relatedPassages(question, locale, items);
-	if (related) return related;
+	if (citedItems(text, items).length) {
+		const related = relatedPassages(question, locale, items);
+		if (related) return related;
+	}
 	return correctVerseWording(text, question, items);
 }
