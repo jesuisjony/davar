@@ -168,3 +168,22 @@ test("Ask cleans evidence labels on retry before renumbering citations", async (
 	expect(result.prompts).toHaveLength(2);
 	expect(result.text).toBe("Nicodemo percibe la necesidad de nacer de arriba [1].");
 });
+
+test("Ask uses corpus names in prose and preserves the source quote and citation", async () => {
+	const result = await ask("¿Qué dice el texto?", "Génesis", "Jacob y Abraham en Génesis.",
+		"Jacob y Abraham en Génesis, Éxodo, Levítico, Números, Deuteronomio, Oseas, Salmo y Tehilam. «Jacob y Abraham en Génesis» [1].");
+	expect(result.text).toBe("Yaakov y Avraham en Bereshit, Shemot, Vayikrá, Bamidbar, Devarim, Hoshea, Tehilim y Tehilim. «Jacob y Abraham en Génesis» [1].");
+	expect(result.citations[0]?.title).toBe("Génesis");
+});
+
+test("Ask normalizes divine names and English books outside quotes", async () => {
+	const result = await ask("¿Qué dice el texto?", "Shemot", "Jehová es Dios.",
+		'Yehová, Jehová, Yahveh y YHVH. Dios de Israel en Genesis, Exodus, Hosea y Psalms. “Jehová es Dios” y "Jehová es Dios" [1].');
+	expect(result.text).toBe('יהוה, יהוה, יהוה y יהוה. Elohim de Israel en Bereshit, Shemot, Hoshea y Tehilim. “Jehová es Dios” y "Jehová es Dios" [1].');
+});
+
+test("Q38 and Q54 repair Hebrew in prose using the evidence spelling", async () => {
+	const result = await ask("¿Qué expresa el término?", "Teruá", "תְּרוּעָה",
+		"En el texto de la enseñanza se encuentran las palabras ֲנֵס y טְרוּעָה [1].");
+	expect(result.text).toBe("En el texto de la enseñanza se encuentran las palabras נֵס y תְּרוּעָה [1].");
+});
