@@ -359,6 +359,21 @@ describe("conversations", () => {
 		expect(scripted.answerCalls()[1]!.messages.at(-1)!.content).toContain("Write the whole answer in Spanish.");
 	});
 
+	test("a retry still in the wrong language fails the message", async () => {
+		await knowledgeCorpus();
+		const scripted = generatorFor("התורה מלמדת על החסד ועל האמונה [1].");
+		const { app } = makeTestContext(scripted);
+		const { headers } = await identified();
+		const { status, json } = await ask(app, headers, {
+			content: "¿Estamos bajo la gracia y no bajo la ley?",
+			request_id: "lang_002",
+			locale: "es",
+		});
+		expect(scripted.answerCalls()).toHaveLength(2);
+		expect(status).toBe(503);
+		expect(json).toEqual({ error: { code: "invalid_grounded_response" } });
+	});
+
 	test("when the retry is worse, the stored record describes the answer that was kept", async () => {
 		await knowledgeCorpus();
 		const long = `${"Grace frees the believer from the rule of sin and keeps the Torah in force [1]. ".repeat(12)}`;
