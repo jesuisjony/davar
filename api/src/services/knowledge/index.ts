@@ -346,7 +346,7 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		const references = namedChapters(question).map(({ book, chapter }) => `"${book.replaceAll("_", " ")} ${chapter}"`);
 		const focuses = new Set<string>();
 		if (references.length > 1) {
-			focuses.add(references.join(" AND "));
+			focuses.add(`text: (${references.join(" AND ")})`);
 			for (const reference of references) focuses.add(reference);
 		}
 		if (parts.length > 1) for (const part of parts) focuses.add(ftsQuery(part));

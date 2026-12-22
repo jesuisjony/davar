@@ -293,7 +293,7 @@ function prepare(items: readonly EvidenceItem[]): EvidenceItem[] {
 function combineEvidence(kind: QuestionKind, notes: readonly EvidenceItem[], verses: readonly EvidenceItem[]): AnswerEvidence[] {
 	const verseItems = verses.slice(0, 6);
 	const noteItems = notes.slice(0, kind === "narrative" ? 3 : 9 - verseItems.length);
-	const ordered = kind === "narrative" ? [...verseItems, ...noteItems] : [...noteItems, ...verseItems];
+	const ordered = [...verseItems, ...noteItems];
 	const items: AnswerEvidence[] = ordered.map((item, index) => ({ ...item, n: index + 1 }));
 	for (const item of items) {
 		if (items.length >= 9) break;
