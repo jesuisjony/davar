@@ -45,3 +45,14 @@ test("Q70 keeps a denial alongside uncited context in Spanish", async () => {
 	}, { index: null, complete: async () => `${denial} **In context:** ${context} **Conclusion:** ${conclusion}` });
 	expect(result).toMatchObject({ kind: "answered", text: `${denial} ${context} ${conclusion}`, citations: [] });
 });
+
+test("a contrast after a denial must not introduce an unsupported claim", async () => {
+	const denial = "No, ningún capítulo de Bereshit indica que fuera una manzana.";
+	const context = "Bereshit describe el árbol, pero la evidencia de la nota no menciona el tipo de fruta.";
+	const reply = (text: string) => answer({
+		question: "¿Qué dice Bereshit 2:16?", locale: "es", reference: null, history: [],
+	}, { index: null, complete: async () => text });
+	expect((await reply(denial + " " + context)).kind).toBe("answered");
+	expect((await reply(denial + " Pero era una pera.")).kind).toBe("rejected");
+	expect((await reply(denial + " El texto sostiene que era una pera.")).kind).toBe("rejected");
+});
