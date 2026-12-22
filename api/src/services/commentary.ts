@@ -25,7 +25,6 @@ import {
 	answerInputHash,
 	answerLocale,
 	COMMENTARY_PROMPT_VERSION,
-	coverageResponse,
 	type AnswerLocale,
 } from "./commentaryText.js";
 
@@ -308,9 +307,9 @@ export async function askCommentary(
 			: await answer(request, { index, complete });
 		if (outcome.kind === "rejected") throw new DomainError("invalid_grounded_response", 503);
 		const missing = outcome.kind === "no_evidence";
-		const text = missing ? coverageResponse(locale) : outcome.text;
+		const text = outcome.text;
 		const citations = missing ? [] : outcome.citations;
-		const called = calls > 0 || simulation;
+		const called = calls > 0 || (simulation && !missing);
 		if (deps.signal?.aborted) throw new DomainError("request_cancelled", 409);
 		const updated = await db.transaction(async (tx) => {
 			if (missing && sponsored) {

@@ -883,3 +883,28 @@ describe("answer feedback", () => {
 		expect(await submit({ rating: "up" }, other.headers)).toBe(404);
 	});
 });
+
+for (const [question, reference] of [
+	["¿Qué dice Malaquías 5:3?", "Malaquías 5:3"],
+	["¿Qué dijo Yehoshua sobre el Shabat en Juan 22?", "Juan 22"],
+	["¿Qué dice el libro de Abdías en el capítulo 3, versículo 7?", "Abdías 3:7"],
+	["¿En qué versículo de 3 Corintios explica Pablo cómo celebrar Janucá?", "3 Corintios"],
+	["¿Qué dice en Marcos 17?", "Marcos 17"],
+	["Compara Juan 3:16 con Mateo 12:39-99", "Mateo 12:39-99"],
+	["¿Qué dice Juan 3:99?", "Juan 3:99"],
+] as const) {
+	test(question, async () => {
+		const provider = generatorFor(GRACE_ANSWER);
+		const { app } = makeTestContext(provider);
+		const { headers } = await identified();
+		await knowledgeCorpus();
+		const result = await ask(app, headers, { content: question, request_id: "invalid_reference", locale: "es" });
+		expect(result.status).toBe(200);
+		expect(result.json).toMatchObject({
+			state: "complete",
+			content: `La referencia ${reference} no existe.`,
+			citations: [],
+		});
+		expect(provider.calls).toEqual([]);
+	});
+}
