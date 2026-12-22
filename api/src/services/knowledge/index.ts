@@ -84,6 +84,7 @@ export interface EvidenceItem extends Passage {
 	n: number;
 	role: "card" | "passage";
 	thesisMatched?: boolean;
+	footnotes?: string;
 }
 
 export interface EvidenceRequest {

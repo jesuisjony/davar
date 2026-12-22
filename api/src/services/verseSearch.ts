@@ -4,7 +4,7 @@ import { z } from "zod";
 import type { AnswerLocale } from "./commentaryText.js";
 import type { EvidenceItem } from "./knowledge/index.js";
 import books from "./books.json";
-import { scripture, SCRIPTURE_ATTRIBUTION } from "./scripture.js";
+import { SCRIPTURE_ATTRIBUTION } from "./scripture.js";
 
 const WORD = /[\p{L}\p{N}]+/gu;
 const REFERENCE = /(?:^|[^\p{L}\p{N}])((?:[1-3]\s+)?\p{Lu}[\p{L}'’]+(?:\s+\p{Lu}[\p{L}'’]+)?\s+\d+:\d+)/gu;
@@ -61,6 +61,7 @@ const ALIAS: Record<string, string> = {
 type Book = (typeof books)[number];
 
 interface VerseRow {
+	footnotes?: { word: string; explanation: string }[];
 	bookId: string;
 	chapter: number;
 	verse: number;
@@ -86,7 +87,11 @@ const fileSchema = z.object({
 	chapters: z.array(z.object({
 		chapter: z.number().optional(),
 		number: z.number().optional(),
-		verses: z.array(z.object({ verse: z.number(), tth: z.string() })),
+		verses: z.array(z.object({
+			verse: z.number(),
+			tth: z.string(),
+			footnotes: z.array(z.object({ word: z.string(), explanation: z.string() })).optional().catch(undefined),
+		})),
 	})),
 });
 
@@ -159,6 +164,7 @@ function loadCorpus(): Corpus {
 						bookId: book.id,
 						chapter: chapterNo,
 						verse: row.verse,
+						footnotes: row.footnotes,
 						text,
 						tokens: tokensOf(text),
 					};
@@ -403,7 +409,7 @@ export function namedChapters(question: string) {
 	return namedPassages(question).map(({ book, chapter }) => ({ book: noteBook(book), chapter }));
 }
 
-const remoteBooks = new Map<string, Promise<unknown>>();
+const remoteBooks = new Map<string, Promise<z.infer<typeof fileSchema>>>();
 
 function cachedBook(url: string) {
 	const cached = remoteBooks.get(url);
@@ -425,11 +431,14 @@ export async function loadReferencedChapters(question: string) {
 	const { byRef } = loadCorpus();
 	await Promise.allSettled(refs.map(async ({ book, chapter, first }) => {
 		if (byRef.has(`${book.id}:${chapter}:${first}`)) return;
-		const result = await scripture({ translation: "TTH", reference: { book_id: book.id, chapter } }, cachedBook);
+		if (!book.tth?.code) return;
+		const data = await cachedBook(`https://davar.bible/data/tth/${book.tth.code}.json`);
+		const result = data.chapters.find((entry) => (entry.chapter ?? entry.number) === chapter);
+		if (!result) return;
 		for (const row of result.verses) {
-			const text = plainVerse(row.text);
+			const text = plainVerse(row.tth);
 			if (text) byRef.set(`${book.id}:${chapter}:${row.verse}`, {
-				bookId: book.id, chapter, verse: row.verse, text, tokens: tokensOf(text),
+				bookId: book.id, chapter, verse: row.verse, footnotes: row.footnotes, text, tokens: tokensOf(text),
 			});
 		}
 	}));
@@ -440,6 +449,7 @@ export function referencedVerses(question: string, locale: AnswerLocale): Eviden
 	if (!refs.length) return [];
 	const loaded = loadCorpus();
 	const items = new Map<string, EvidenceItem>();
+	const words = new Set(fold(question).match(WORD));
 	for (let offset = 0; offset < MAX_VERSES; offset++) {
 		for (const { book, chapter, first, last } of refs) {
 			if (first + offset > last) continue;
@@ -448,7 +458,10 @@ export function referencedVerses(question: string, locale: AnswerLocale): Eviden
 			const row = loaded.byRef.get(key);
 			if (!row) continue;
 			const item = toEvidence(row, items.size + 1, locale, loaded);
-			if (item) items.set(key, item);
+			if (!item) continue;
+			const notes = row.footnotes?.filter(({ word }) => words.has(fold(word)) && !STOP.has(fold(word)));
+			if (notes?.length) item.footnotes = notes.map(({ word, explanation }) => `${word}: ${plainVerse(explanation)}`).join("\n");
+			items.set(key, item);
 			if (items.size === MAX_VERSES) return [...items.values()];
 		}
 	}
