@@ -85,6 +85,10 @@ export function normalizeVocabulary(text: string, evidence: string): string {
 
 	function prose(part: string): string {
 		return part
+			.replace(referenceBook, book => {
+				const name = referenceNames.get(book);
+				return name && name.toLowerCase() !== book ? name : book;
+			})
 			.replace(/\s+(?:de\s+)?PARASHOT(?:\s+\d{4})?\b/g, "")
 			.replace(/\b([Tt])arjeta\b/g, (_, initial) => initial === "T" ? "Nota" : "nota")
 			.replace(/(según la )carta(?=,)/gi, "$1nota")
@@ -94,7 +98,6 @@ export function normalizeVocabulary(text: string, evidence: string): string {
 			.replace(/(?<![א-ת\p{M}])\p{M}+(?=[א-ת])/gu, "")
 			.replace(hebrewWord, correct);
 	}
-
 
 	let output = "";
 	let start = 0;
