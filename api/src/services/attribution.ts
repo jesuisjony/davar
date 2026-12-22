@@ -1,5 +1,6 @@
 import { normalizeQuote, QUOTES, stripMarkers, type AnswerLocale } from "./commentaryText.js";
 import type { EvidenceItem } from "./knowledge/index.js";
+import { referenceExists } from "./referenceExists.js";
 import { questionReferences } from "./questionReferences.js";
 import { namedChapters, unnumberedBooks } from "./verseSearch.js";
 
@@ -12,7 +13,7 @@ function mentionsBook(text: string, book: string) {
 	return unnumberedBooks(text).has(book) || namedChapters(text).some((ref) => ref.book === book);
 }
 
-function relatedPassages(question: string, locale: AnswerLocale, cited: EvidenceItem[]) {
+export function relatedPassages(question: string, locale: AnswerLocale, cited: readonly EvidenceItem[]) {
 	const subject = question.match(/(?:qué (?:enseña|dice) (?:el )?libro de|what does (?:the )?book of|(?:enseigne|dit) le livre de|ספר)\s+([\p{L}\p{M}]+)/iu);
 	if (!subject || (/^what/i.test(subject[0]) && !/\b(?:teach|say)\b/i.test(question))) return;
 	for (const book of unnumberedBooks(subject[1]!)) {
@@ -55,7 +56,12 @@ export function correctAttribution(text: string, question: string, locale: Answe
 	const related = relatedPassages(question, locale, cited);
 	if (related) return related;
 	return text.split(/((?<=[.!?])\s+|\n+)/).map((sentence) => {
-		const refs = questionReferences(sentence).filter((ref) => ref.verse && !ref.end);
+		const named = questionReferences(sentence.replace(/[‐‑]/g, "-"));
+		if (named.some(({ book, chapter, verse, end }) => book && chapter && verse && !referenceExists(book, chapter, verse, end))) {
+			const requested = questionReferences(question).flatMap((ref) => matchingVerse(ref, items) ?? []);
+			if (requested.length) return requested.map((verse) => `${verse.title}: ${stripMarkers(verse.text)} [${verse.n}]`).join(" ");
+		}
+		const refs = named.filter((ref) => ref.verse && !ref.end);
 		if (!refs.length) return sentence;
 		const verses = refs.map((ref) => matchingVerse(ref, items)).filter((verse) => verse !== undefined);
 		if (verses.length !== refs.length) return sentence;

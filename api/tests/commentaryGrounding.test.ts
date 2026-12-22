@@ -92,3 +92,33 @@ test("Q56 checks quotes against both named verses", async () => {
 	expect(result.text).toContain(referencedVerses("Devarim 10:16", "es")[0]!.text);
 	expect(result.text).not.toContain("en tu boca");
 });
+
+test("Q24 accepts uncited evidence gaps", async () => {
+	for (const draft of ["No se dispone de evidencia que cite lo que dice Yaakov 2 acerca de la fe y las obras.", "No se cita Yaakov 2."]) {
+		const result = await ask("¿Qué dice Yaakov 2?", "Marcos", "Otro tema.", draft);
+		expect(result.text).toBe(draft);
+	}
+});
+
+test("Q14 supplies related evidence even after an uncited gap", async () => {
+	const result = await ask("¿Qué enseña el libro de Rut sobre el goel?", "Mishlei", "El goel protege la herencia.", "No hay evidencia sobre Rut.");
+	expect(result.text).toContain("El goel protege la herencia.");
+	expect(result.citations[0]?.title).toBe("Mishlei");
+});
+
+test("Q7 normalizes anchors and verse ranges", async () => {
+	const result = await ask(question, "Mandamientos", "Mandamientos", "En #shemot 20, shemot 20_8-11 y devarim 5_12-15 [1].");
+	expect(result.text).toBe("En shemot 20, shemot 20:8-11 y devarim 5:12-15 [1].");
+});
+
+test("Q30 retains a cited paraphrase when retry introduces a gap", async () => {
+	const result = await ask("¿Qué significa Yehoshua?", "Nombre", "Salvación", "Yehoshua significa «la salvación» [1].",
+		"No hay evidencia que defina el nombre. Juan relata otro suceso [1].");
+	expect(result.text).toBe("Yehoshua significa la salvación [1].");
+});
+
+test("Q56 replaces an impossible range with the requested verse", async () => {
+	const result = await ask("¿Qué dice Devarim 10:16?", "Ivrim", "en tu boca y en tu corazón",
+		"En Devarim 30:16‑30 dice «en tu boca y en tu corazón» [2].");
+	expect(result.text).toContain(referencedVerses("Devarim 10:16", "es")[0]!.text);
+});

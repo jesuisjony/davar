@@ -1,4 +1,4 @@
-import { correctAttribution } from "./attribution.js";
+import { correctAttribution, relatedPassages } from "./attribution.js";
 import { questionReferences } from "./questionReferences.js";
 import { referenceExists } from "./referenceExists.js";
 import { sha256Hex } from "../lib/crypto.js";
@@ -27,7 +27,7 @@ import {
 	type AnswerLocale,
 	type QuestionKind,
 } from "./commentaryText.js";
-import { inventedReferences, versesForQuestion } from "./verseSearch.js";
+import { inventedReferences, loadReferencedChapters, versesForQuestion } from "./verseSearch.js";
 
 export interface ChatTurn {
 	role: "user" | "assistant";
@@ -92,13 +92,18 @@ function hardFailure(check: AnswerCheck): boolean {
 	return check.defects.some((defect) => HARD_DEFECTS.has(defect));
 }
 
+function normalizeAnchors(text: string) {
+	return text
+		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[ _](\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
+		.replace(/(\p{L}+\s+\d+)_(\d+)/gu, "$1:$2");
+}
+
 function normalizeMarkers(raw: string): string {
 	return raw
 		.trim()
 		.replace(/^```\w*\n?|\n?```$/g, "")
 		.replace(/\[\s*#(\d+)\s*\]/g, "[$1]")
 		.replace(/[ \t]*\[\s*\]/g, "")
-		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[ _](\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
 		.replace(/【(\d+)[^】]*】/g, "[$1]")
 		.replace(/\[(\d+)†[^\]]*\]/g, "[$1]")
 		.replace(/[([]CARD\s*(\d+)[)\]]/g, "[$1]")
@@ -121,6 +126,7 @@ function normalizeMarkers(raw: string): string {
 }
 
 const MISSING_EVIDENCE = [
+	/\bno se (?:dispone de (?:la )?evidencia|citan?\b)/i,
 	/no (?:hay|tenemos|se (?:encuentra|ofrece|proporciona)) (?:\w+ ){0,2}evidencia|falta (?:la )?evidencia/i,
 	/(?:evidencia|material|pasajes?|fuentes?|textos?)[^.!?]{0,60}\bno (?:contiene|aborda|incluye|explica|menciona|describe|indica|permite|ofrece|aporta|cubre|define|presenta|muestra|establece)/i,
 	/no (?:direct |relevant |supporting )?evidence|(?:evidence|sources?|passages?)[^.!?]{0,60}(?:missing|lacking|insufficient|does not|do not|doesn't|don't)/i,
@@ -168,7 +174,7 @@ export function checkAnswer(
 	limit = ANSWER_LIMIT_WORDS,
 	evidence = "",
 ): AnswerCheck {
-	const text = dropEditorial(normalizeMarkers(raw))
+	const text = dropEditorial(normalizeAnchors(normalizeMarkers(raw)))
 		.split(/((?<=[.!?])\s+|\n+)/)
 		.map((sentence) => reportsMissingEvidence(sentence) ? stripMarkers(sentence) : sentence)
 		.join("");
@@ -264,7 +270,7 @@ export function citeAnswer(
 ): { text: string; citations: Citation[] } {
 	const numbers = new Map<string, number>();
 	const citations: Citation[] = [];
-	const renumbered = text.replace(/\[(\d+)\]/g, (_, n: string) => {
+	const renumbered = normalizeAnchors(text).replace(/\[(\d+)\]/g, (_, n: string) => {
 		const item = items[Number(n) - 1]!;
 		const identity = `${item.source.sourceId}|${anchor(item)}`;
 		let k = numbers.get(identity);
@@ -373,6 +379,7 @@ export async function answer(
 			}),
 		)
 		: [];
+	await loadReferencedChapters(request.question);
 	const verses = prepare(versesForQuestion(request.question, request.locale, questionKind));
 	const items = combineEvidence(questionKind, notes, verses);
 	if (items.length === 0) return { kind: "no_evidence", text: coverageResponse(request.locale) };
@@ -390,7 +397,10 @@ export async function answer(
 	const passages = items.map((item) => ` ${normalizeQuote(item.text)} `);
 	function review(raw: string): AnswerCheck {
 		const check = checkAnswer(raw, items.length, request.locale, limit, grounded);
-		if (onlyReportsGaps(check)) return check;
+		if (onlyReportsGaps(check)) {
+			const related = relatedPassages(request.question, request.locale, items);
+			return related ? { ...checkAnswer(related, items.length, request.locale, limit), text: related } : check;
+		}
 		const attributed = correctAttribution(check.text, request.question, request.locale, items);
 		if (attributed !== check.text) check.defects.push("wrong_attribution");
 		check.text = attributed.replace(QUOTES, (span, a, b, c) => {
@@ -421,7 +431,9 @@ export async function answer(
 	}
 	const prompts = [{ system, messages }, prompt];
 	const cited = attempts.findLastIndex((check) => !hardFailure(check));
-	const chosenIndex = cited === -1 ? attempts.findLastIndex(onlyReportsGaps) : cited;
+	const preferDraft = draft.defects.length === 1 && draft.defects[0] === "unsupported_quote"
+		&& !reportsMissingEvidence(draft.text) && reportsMissingEvidence(attempts[1]!.text);
+	const chosenIndex = preferDraft ? 0 : cited === -1 ? attempts.findLastIndex(onlyReportsGaps) : cited;
 	const chosen = attempts[chosenIndex];
 	const trace: AnswerTrace = {
 		questionKind,

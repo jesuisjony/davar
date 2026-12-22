@@ -4,7 +4,7 @@ import { z } from "zod";
 import type { AnswerLocale } from "./commentaryText.js";
 import type { EvidenceItem } from "./knowledge/index.js";
 import books from "./books.json";
-import { SCRIPTURE_ATTRIBUTION } from "./scripture.js";
+import { scripture, SCRIPTURE_ATTRIBUTION } from "./scripture.js";
 
 const WORD = /[\p{L}\p{N}]+/gu;
 const REFERENCE = /(?:^|[^\p{L}\p{N}])((?:[1-3]\s+)?\p{Lu}[\p{L}'’]+(?:\s+\p{Lu}[\p{L}'’]+)?\s+\d+:\d+)/gu;
@@ -401,6 +401,38 @@ function namedPassages(question: string) {
 
 export function namedChapters(question: string) {
 	return namedPassages(question).map(({ book, chapter }) => ({ book: noteBook(book), chapter }));
+}
+
+const remoteBooks = new Map<string, Promise<unknown>>();
+
+function cachedBook(url: string) {
+	const cached = remoteBooks.get(url);
+	if (cached) return cached;
+	const pending = fetch(url, { signal: AbortSignal.timeout(3000) }).then(async (response) => {
+		if (!response.ok) throw new Error("Verse text unavailable");
+		return fileSchema.parse(await response.json());
+	}).catch((error) => {
+		remoteBooks.delete(url);
+		throw error;
+	});
+	remoteBooks.set(url, pending);
+	return pending;
+}
+
+export async function loadReferencedChapters(question: string) {
+	const refs = namedPassages(question).filter(({ first }) => first > 0).slice(0, MAX_VERSES);
+	if (!refs.length) return;
+	const { byRef } = loadCorpus();
+	await Promise.allSettled(refs.map(async ({ book, chapter, first }) => {
+		if (byRef.has(`${book.id}:${chapter}:${first}`)) return;
+		const result = await scripture({ translation: "TTH", reference: { book_id: book.id, chapter } }, cachedBook);
+		for (const row of result.verses) {
+			const text = plainVerse(row.text);
+			if (text) byRef.set(`${book.id}:${chapter}:${row.verse}`, {
+				bookId: book.id, chapter, verse: row.verse, text, tokens: tokensOf(text),
+			});
+		}
+	}));
 }
 
 export function referencedVerses(question: string, locale: AnswerLocale): EvidenceItem[] {
