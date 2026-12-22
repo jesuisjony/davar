@@ -36,3 +36,22 @@ test("FTS matches a mistyped ending", () => {
 	db.run("INSERT INTO notes VALUES ('teshuva')");
 	expect(db.query("SELECT text FROM notes WHERE notes MATCH ?").get(ftsQuery("teshuvo"))).toEqual({ text: "teshuva" });
 });
+
+test("function words drop out without breaking title variants", () => {
+	expect(ftsQuery("el la los las con por para entre sobre")).toBe("");
+	expect(ftsQuery("the and or with by from about between")).toBe("");
+	expect(ftsQuery("son of man")).toContain('"ben haadam"');
+});
+
+test("chapter searches keep each number with its book", () => {
+	using db = new Database(":memory:");
+	db.run("CREATE VIRTUAL TABLE notes USING fts5(text)");
+	db.run("INSERT INTO notes VALUES ('Shemot 20'), ('Devarim 5:12'), ('Devarim 20'), ('Shemot 5')");
+	const query = ftsQuery("entre Shemot 20 y los de Devarim 5");
+	expect(db.query("SELECT text FROM notes WHERE notes MATCH ? ORDER BY rowid").all(query)).toEqual([
+		{ text: "Shemot 20" },
+		{ text: "Devarim 5:12" },
+	]);
+	expect(ftsQuery("Mateo 12:39-40")).toBe(ftsQuery("Mateo 12:39"));
+	expect(ftsQuery("Juan 5:17")).toContain('"juan 5 17"');
+});

@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { checkAnswer, answer } from "../src/services/commentaryAnswer.js";
 import type { EvidenceItem } from "../src/services/knowledge/index.js";
-import { searchVerses } from "../src/services/verseSearch.js";
+import { namedChapters, searchVerses, versesForQuestion } from "../src/services/verseSearch.js";
 
 function scripture(item: EvidenceItem) {
 	if (item.source.kind !== "scripture") throw new Error("expected a verse");
@@ -96,4 +96,20 @@ test("a teaching question with no notes does not invent a verse search", async (
 		{ index: null, complete: async () => "No [1]." },
 	);
 	expect(outcome.kind).toBe("no_evidence");
+});
+
+test("named chapters resolve to note names even without a TTH translation", () => {
+	expect(namedChapters("Vayikrá 16, Hebrews 8 y Devarim 5:12-15")).toEqual([
+		{ book: "vayikra", chapter: 16 },
+		{ book: "hebreos", chapter: 8 },
+		{ book: "devarim", chapter: 5 },
+	]);
+});
+
+test("general questions include each named verse once and preserve both passages within the limit", () => {
+	const verses = versesForQuestion("Mateo 12:39–40 y Mateo 12:40", "es", "general");
+	expect(verses.map((item) => item.source.title)).toEqual(["Mateo 12:39", "Mateo 12:40"]);
+	const comparison = versesForQuestion("Juan 1:1-10000 y Mateo 3:13", "es", "general");
+	expect(comparison).toHaveLength(6);
+	expect(hasVerse(comparison, "matthew", 3, 13)).toBeDefined();
 });
