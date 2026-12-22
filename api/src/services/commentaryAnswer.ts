@@ -266,9 +266,13 @@ function excerptOf(text: string): string {
 
 type AnswerEvidence = EvidenceItem & { citationText?: string };
 
+function evidenceText(item: EvidenceItem) {
+	return item.footnotes ? `${item.text}\nTTH (nota): ${item.footnotes}` : item.text;
+}
+
 function citationFor(item: AnswerEvidence, revision: string): Citation {
 	const { source } = item;
-	const excerpt = excerptOf(item.citationText ?? item.text);
+	const excerpt = excerptOf(item.citationText ?? evidenceText(item));
 	if (source.kind === "transcript") {
 		return {
 			kind: "transcript",
@@ -330,7 +334,7 @@ export function citeAnswer(
 
 function evidenceTrace(items: readonly EvidenceItem[]): Promise<AnswerTrace["evidence"]> {
 	return Promise.all(
-		items.map(async (item) => ({ source_id: item.source.sourceId, anchor: anchor(item), sha256: await sha256Hex(item.text) })),
+		items.map(async (item) => ({ source_id: item.source.sourceId, anchor: anchor(item), sha256: await sha256Hex(evidenceText(item)) })),
 	);
 }
 
@@ -364,7 +368,7 @@ function evidenceBlock(items: readonly EvidenceItem[]): string {
 			const { source } = item;
 			const tag = item.role === "card" ? "[CARD]" : source.kind === "transcript" ? "[T]" : source.kind === "scripture" ? "[V]" : "[A]";
 			const heading = source.kind === "article" && source.section ? ` :: ${source.section}` : "";
-			return `[${item.n}] ${tag} ${source.title}${heading}\n${item.text}`;
+			return `[${item.n}] ${tag} ${source.title}${heading}\n${evidenceText(item)}`;
 		})
 		.join("\n\n");
 }
@@ -463,7 +467,7 @@ export async function answer(
 		},
 	];
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });
-	const passages = items.map((item) => ` ${normalizeQuote(item.text)} `);
+	const passages = items.map((item) => ` ${normalizeQuote(evidenceText(item))} `);
 	function review(raw: string): AnswerCheck {
 		const check = checkAnswer(raw, items.length, request.locale, limit, grounded);
 		if (uncitedDenial(check, "only")) {
