@@ -18,9 +18,9 @@ import {
 	type WritingSourceId,
 } from "./corpus.js";
 import { namedChapters, speakerBooks, unnumberedBooks } from "../verseSearch.js";
-import { definitionRoots, ftsQuery } from "./query.js";
+import { definitionRoots, ftsQuery, lexicalDefinition, requestedName } from "./query.js";
 
-export const INDEX_FORMAT = 4;
+export const INDEX_FORMAT = 5;
 
 export const RETRIEVAL = {
 	columnWeights: { title: 6, heading: 3, tags: 4, text: 1 },
@@ -112,9 +112,12 @@ function* windows(words: Iterable<string>, size: number, overlap: number): Gener
 	let buffer: string[] = [];
 	for (const word of words) {
 		if (buffer.length === size) {
-			yield [start, buffer.join(" ")];
-			start += size - overlap;
-			buffer = buffer.slice(size - overlap);
+			const boundary = size - overlap;
+			const bookContext = /^\D*\d+:\d+/.test(buffer[boundary]!) ? 4 : 0;
+			const next = boundary - bookContext;
+			yield [start, buffer.slice(0, next + overlap).join(" ")];
+			start += next;
+			buffer = buffer.slice(next);
 		}
 		buffer.push(word);
 	}
@@ -345,6 +348,15 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		}
 		const references = namedChapters(question).map(({ book, chapter }) => `"${book.replaceAll("_", " ")} ${chapter}"`);
 		const focuses = new Set<string>();
+		const name = requestedName(question);
+		if (name) {
+			const row = search.all(`heading: "hoja lexica" AND text: "${name}"`)
+				.find((hit) => lexicalDefinition(chunk.get(hit.id)!.text, name));
+			if (row) {
+				priority.add(row.id);
+				best.set(row.id, { id: row.id, sourceId: row.source_id, kind: row.kind, score: row.score });
+			}
+		}
 		if (references.length > 1) {
 			focuses.add(`text: (${references.join(" AND ")})`);
 			for (const reference of references) focuses.add(reference);

@@ -35,6 +35,18 @@ for (const family of [...titles, singular, plural, divine]) {
 
 const longest = Math.max(...Array.from(variants.keys(), (phrase) => phrase.split(" ").length));
 
+export function requestedName(question: string) {
+	return normalizeText(question).match(/\b(?:significa el nombre|significado del nombre|meaning of the name|does the name) ([a-z]+)\b/)?.[1];
+}
+
+export function lexicalDefinition(text: string, name: string) {
+	const cells = text.split("|").map((cell) => cell.replace(/[*_]/g, "").trim());
+	const index = cells.findIndex((cell) => normalizeText(cell) === name);
+	const meaning = cells[index + 1];
+	if (index < 1 || !meaning || meaning.length > 160) return;
+	return `${cells[index]}: ${meaning.replace(/^Nombre:\s*/i, "")}`;
+}
+
 export function definitionRoots(question: string): string[] {
 	if (classifyQuestion(question) !== "definition") return [];
 	const words = normalizeText(question).split(" ");
