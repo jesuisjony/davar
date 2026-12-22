@@ -1,5 +1,10 @@
-const stopwords = new Set(
+import { classifyQuestion, normalizeText } from "../commentaryText.js";
+import { passage } from "../verseSearch.js";
+
+export const stopwords = new Set(
 	("que significa sginifica significado cual quien quienes es los las un una en de del por como " +
+		"el la lo le les unos unas al con para su sus se son ser mas pero ya tu mi me te yo entre sobre dice cuando donde " +
+		"and or an for on as at be was were this that with from by which whom whose why when where about between says " +
 		"what does it do did mean means meaning who is are the of in to how " +
 		"מה מהו מהי פרוש פירוש המשמעות של זה מי איך").split(" "),
 );
@@ -30,11 +35,24 @@ for (const family of [...titles, singular, plural, divine]) {
 
 const longest = Math.max(...Array.from(variants.keys(), (phrase) => phrase.split(" ").length));
 
+export function definitionRoots(question: string): string[] {
+	if (classifyQuestion(question) !== "definition") return [];
+	const words = normalizeText(question).split(" ");
+	while (words.length && !variants.has(words.join(" ")) && stopwords.has(words[0]!)) words.shift();
+	const forms = variants.get(words.join(" ")) ?? (words.length === 1 ? words : []);
+	return [...new Set(forms.map((form) => form.split(" ")[0]!))];
+}
+
 export function ftsQuery(query: string): string {
 	const terms = new Set<string>();
 	const normalized = query.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
 	for (const part of normalized.match(/"[^"]+"|[^"]+/g) ?? []) {
-		const words = part.match(/\d+:\d+|[\p{L}\p{N}]+/gu)?.map((word) => word.replace(":", " ")) ?? [];
+		const text = part.startsWith('"') ? part : part.replace(passage, (_, book, chapter, verse) => {
+			terms.add(`"${book} ${chapter}"`);
+			if (verse) terms.add(`"${book} ${chapter} ${verse}"`);
+			return " ";
+		});
+		const words = text.match(/\d+:\d+|[\p{L}\p{N}]+/gu)?.map((word) => word.replace(":", " ")) ?? [];
 		if (part.startsWith('"')) {
 			const phrase = words.join(" ");
 			if (phrase) for (const form of variants.get(phrase) ?? [phrase]) terms.add(`"${form}"`);
@@ -42,7 +60,6 @@ export function ftsQuery(query: string): string {
 		}
 		for (let i = 0; i < words.length; i++) {
 			const word = words[i]!;
-			if (stopwords.has(word)) continue;
 			let size = Math.min(longest, words.length - i);
 			while (size > 1 && !variants.has(words.slice(i, i + size).join(" "))) size--;
 			const family = variants.get(words.slice(i, i + size).join(" "));
@@ -51,6 +68,7 @@ export function ftsQuery(query: string): string {
 				i += size - 1;
 				continue;
 			}
+			if (stopwords.has(word)) continue;
 			const next = words[i + 1];
 			if (word === "ha" && next) {
 				terms.add(`"ha ${next}"`);
