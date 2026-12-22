@@ -17,9 +17,10 @@ import {
 	type TranscriptSourceId,
 	type WritingSourceId,
 } from "./corpus.js";
-import { ftsQuery } from "./query.js";
+import { namedChapters, speakerBooks, unnumberedBooks } from "../verseSearch.js";
+import { definitionRoots, ftsQuery } from "./query.js";
 
-export const INDEX_FORMAT = 3;
+export const INDEX_FORMAT = 4;
 
 export const RETRIEVAL = {
 	columnWeights: { title: 6, heading: 3, tags: 4, text: 1 },
@@ -161,7 +162,7 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 			if (document.body.trim().split(/\s+/, minArticleWords).length < minArticleWords) continue;
 			const thesis = markdownSection(document.body, /^# Tesis/);
 			const conclusion = markdownSection(document.body, /^## Conclusión/);
-			if (!thesis || !conclusion) continue;
+			if (!thesis) continue;
 			source.run(
 				document.sourceId,
 				"article",
@@ -176,7 +177,7 @@ function writeIndex(db: Database, documents: readonly KnowledgeDocument[]): void
 			const tags = document.tags.join(" ");
 			for (const section of document.body.split(/\n(?=## )/)) {
 				const heading = section.match(/^##\s+(.*)/)?.[1] ?? "";
-				if (/^(Ver también|Créditos|Conexiones principales|Mapa de la enseñanza|Mapa de relación)(?:\s|$)/i.test(heading)) continue;
+				if (/^(Pendiente de verificar|Ver también|Créditos|Conexiones principales|Mapa de la enseñanza|Mapa de relación)(?:\s|$)/i.test(heading)) continue;
 				const { words, overlap } = RETRIEVAL.articleWindow;
 				for (const [, text] of windows(section.split(/\s+/).filter(Boolean), words, overlap)) {
 					chunk.run(document.sourceId, "article", document.title, heading, tags, text, heading || null, null, null);
@@ -289,12 +290,74 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		"SELECT source_id, title, url, thesis, conclusion, pending FROM sources WHERE source_id = ? AND kind = 'article'",
 	);
 
+	const canonical = db.query<{ id: number; source_id: string }, [string, string]>(
+		`SELECT coalesce(min(id) FILTER (WHERE source_id GLOB 'shaul:content/temas/*' AND section = 'Hoja léxica'), min(id)) AS id,
+		 source_id FROM chunks WHERE kind = 'article'
+		 AND (source_id GLOB ? OR source_id GLOB ?) GROUP BY source_id ORDER BY length(source_id), source_id LIMIT ${RETRIEVAL.cardRanks}`,
+	);
+
+	const articleText = db.query<{ text: string }, [string]>("SELECT text FROM chunks WHERE source_id = ? ORDER BY id");
+
+	function chapterNotes(question: string, queries: readonly string[]) {
+		const slug = ({ book, chapter }: { book: string; chapter: number }) => `shaul:content/*/${book}_${chapter}`;
+		const slugs = new Set(namedChapters(question).map(slug));
+		const remaining = unnumberedBooks(question);
+		if (remaining.size) {
+			const counts = new Map<string, Map<number, number>>();
+			for (const key of [...slugs].slice(0, RETRIEVAL.cardRanks)) {
+				const note = canonical.get(key, key + "_*");
+				if (!note) continue;
+				for (const { text } of articleText.all(note.source_id)) {
+					for (const { book, chapter } of namedChapters(text)) {
+						if (!remaining.has(book)) continue;
+						const chapters = counts.get(book) ?? new Map<number, number>();
+						chapters.set(chapter, (chapters.get(chapter) ?? 0) + 1);
+						counts.set(book, chapters);
+					}
+				}
+			}
+			for (const [book, chapters] of counts) {
+				const [chapter] = [...chapters].sort((a, b) => b[1] - a[1])[0]!;
+				slugs.add(slug({ book, chapter }));
+			}
+		}
+		for (const ref of namedChapters(queries.slice(1).join("\n"))) slugs.add(slug(ref));
+		return slugs;
+	}
+
 	function passages(queries: readonly string[]): Passage[] {
 		const best = new Map<number, { id: number; sourceId: string; kind: KnowledgeDocument["kind"]; score: number }>();
-		for (const query of queries) {
-			const match = ftsQuery(query);
+		const question = queries[0] ?? "";
+		const parts = question.split(/\s+(?:y|and)\s+/i, RETRIEVAL.cardRanks);
+		const priority = new Set<number>();
+		const slugs = chapterNotes(question, queries);
+		for (const term of definitionRoots(parts[0]!)) {
+			slugs.add(`shaul:content/temas/${term}`).add(`shaul:content/*/${term}_1`);
+		}
+		const groups = [...slugs].slice(0, RETRIEVAL.passages).map((slug) => canonical.all(slug, slug + "_*"));
+		for (let rank = 0; rank < RETRIEVAL.cardRanks; rank++) {
+			for (const group of groups) {
+				const row = group[rank];
+				if (!row || priority.size >= RETRIEVAL.cardRanks) continue;
+				priority.add(row.id);
+				best.set(row.id, { id: row.id, sourceId: row.source_id, kind: "article", score: 0 });
+			}
+		}
+		const references = namedChapters(question).map(({ book, chapter }) => `"${book.replaceAll("_", " ")} ${chapter}"`);
+		const focuses = new Set<string>();
+		if (references.length > 1) {
+			focuses.add(`text: (${references.join(" AND ")})`);
+			for (const reference of references) focuses.add(reference);
+		}
+		if (parts.length > 1) for (const part of parts) focuses.add(ftsQuery(part));
+		for (const match of new Set([...focuses, ...queries.map(ftsQuery)])) {
 			if (!match) continue;
-			for (const row of search.all(match)) {
+			const hits = search.all(match);
+			if (focuses.has(match)) {
+				const article = hits.find((row) => row.kind === "article");
+				if (article) priority.add(article.id);
+			}
+			for (const row of hits) {
 				const score = row.score * RETRIEVAL.boost[row.kind];
 				const previous = best.get(row.id);
 				best.set(row.id, {
@@ -314,7 +377,11 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 			const neighbor = ranked.findIndex((hit) => hit.sourceId === leader && hit.id === first.id + 1);
 			if (neighbor > 2) ranked.splice(2, 0, ...ranked.splice(neighbor, 1));
 		}
-		for (const hit of ranked) {
+		const speakers = speakerBooks(question);
+		const preferred = [...priority].map((id) => best.get(id)!);
+		for (const hit of [...preferred, ...ranked.filter(({ id }) => !priority.has(id))]) {
+			const chapterBook = hit.sourceId.match(/^shaul:content\/(?:tanaj|besorah)\/(.+?)_\d/)?.[1];
+			if (chapterBook && speakers.has(chapterBook)) continue;
 			const taken = perSource.get(hit.sourceId) ?? 0;
 			if (taken >= (hit.sourceId === leader ? RETRIEVAL.leadingArticleLimit : RETRIEVAL.perSource)) continue;
 			perSource.set(hit.sourceId, taken + 1);
@@ -332,7 +399,7 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 			source: { kind: "article", sourceId: row.source_id, title: row.title, url: row.url, attribution: ARTICLE_ATTRIBUTION, section: null },
 			text: [
 				`Tesis: ${row.thesis}`,
-				`Conclusión: ${row.conclusion}`,
+				...(row.conclusion ? [`Conclusión: ${row.conclusion}`] : []),
 				...(row.pending ? [`Pendiente de verificar: ${row.pending}`] : []),
 			].join("\n"),
 		};
@@ -387,7 +454,13 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 			return !text.startsWith("## Conclusión ") || !card.text.split("\n").includes(text.replace(/^## Conclusión /, "Conclusión: "));
 		});
 		const items: EvidenceItem[] = [];
-		for (const passage of sections.slice(0, RETRIEVAL.passagesAfterCards)) {
+		const selected = sections.slice(0, RETRIEVAL.passagesAfterCards);
+		for (const [id, card] of cards) {
+			if (selected.some(({ source }) => source.sourceId === id)) continue;
+			items.push({ ...card, n: items.length + 1, role: "card" });
+			cards.delete(id);
+		}
+		for (const passage of selected) {
 			const id = passage.source.sourceId;
 			const card = cards.get(id);
 			if (card) {
@@ -397,9 +470,6 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 				cards.delete(id);
 			}
 			items.push({ ...passage, n: items.length + 1, role: "passage" });
-		}
-		for (const card of cards.values()) {
-			items.push({ ...card, n: items.length + 1, role: "card" });
 		}
 		return items;
 	}

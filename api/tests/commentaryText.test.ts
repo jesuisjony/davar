@@ -113,7 +113,7 @@ test("missing evidence overrides the usual answer outline", () => {
 });
 
 test("definition answers include a cited breakdown, usage and the teacher's reading", () => {
-	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v5");
+	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v6");
 	const definition = answerSystem("definition", "es");
 	expect(definition).toContain("Word breakdown");
 	expect(definition).toContain("Tanaj or Besorah");

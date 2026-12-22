@@ -329,65 +329,108 @@ export function searchVerses(question: string, locale: AnswerLocale): EvidenceIt
 		.filter((item): item is EvidenceItem => item !== null);
 }
 
+const NOTE_BOOKS: Record<string, string> = {
+	leviticus: "vayikra",
+	isaiah: "yeshayahu",
+	jeremiah: "yirmeyahu",
+	habakkuk: "habakuk",
+	ecclesiastes: "qohelet",
+};
+
+function noteBook(book: Book): string {
+	const label = book.section === "besorah" ? book.spanish_name : book.hebrew_transliteration;
+	return NOTE_BOOKS[book.id] ?? fold(label).replaceAll(" ", "_");
+}
+
+const bookNames = new Map<string, Book>();
+for (const book of books) {
+	for (const label of [
+		book.tth?.english_name,
+		book.tth?.spanish_name,
+		book.tth?.tth_name,
+		book.hebrew_transliteration,
+		book.hebrew_transliteration.replaceAll("y", "i"),
+		book.hebrew_name,
+		book.spanish_name,
+		book.name,
+		noteBook(book).replaceAll("_", " "),
+	]) {
+		if (!label) continue;
+		const name = fold(label);
+		bookNames.set(name, book);
+		bookNames.set(name.replace(/^(.+?)\s?([1-3])$/, "$2 $1"), book);
+	}
+}
+
+const aliases = [...bookNames.keys()].sort((a, b) => b.length - a.length).map(RegExp.escape);
+const bookMention = new RegExp(`(?<![\\p{L}\\p{N}])(${aliases.join("|")})(?![\\p{L}\\p{N}])`, "gu");
+
+export function speakerBooks(question: string): Set<string> {
+	const speakers = new Set<string>();
+	const text = fold(question);
+	for (const match of text.matchAll(passage)) {
+		const before = text.slice(0, match.index);
+		const speaker = before.match(/(?:\b(?:dice|dijo|ensena|explica) (\p{L}+) en |\b(\p{L}+) (?:says?|said|teaches|taught) in )$/u);
+		if (!speaker) continue;
+		const book = bookNames.get(speaker[1] ?? speaker[2]!);
+		if (book) speakers.add(noteBook(book));
+	}
+	for (const { book } of namedChapters(question)) speakers.delete(book);
+	return speakers;
+}
+
+export function unnumberedBooks(question: string): Set<string> {
+	const books = new Set([...fold(question).matchAll(bookMention)].map(([, name]) => noteBook(bookNames.get(name!)!)));
+	for (const { book } of namedChapters(question)) books.delete(book);
+	return books;
+}
+
+export const passage = new RegExp(
+	`(?<![\\p{L}\\p{N}])(${aliases.join("|")})\\s+(\\d{1,3})(?::(\\d{1,3})(?:\\s*[-–—]\\s*(\\d+))?)?(?!\\d)`,
+	"gu",
+);
+
+function namedPassages(question: string) {
+	return [...fold(question).matchAll(passage)].map(([, name, chapter, first, last]) => ({
+		book: bookNames.get(name!)!,
+		chapter: Number(chapter),
+		first: Number(first),
+		last: Number(last ?? first),
+	}));
+}
+
+export function namedChapters(question: string) {
+	return namedPassages(question).map(({ book, chapter }) => ({ book: noteBook(book), chapter }));
+}
+
 export function referencedVerses(question: string, locale: AnswerLocale): EvidenceItem[] {
+	const refs = namedPassages(question).filter(({ first }) => first > 0);
+	if (!refs.length) return [];
 	const loaded = loadCorpus();
-	const names: Array<{ name: string; bookId: string }> = [];
-	for (const book of loaded.books) {
-		const labels = [
-			book.tth?.english_name,
-			book.tth?.spanish_name,
-			book.tth?.tth_name,
-			book.hebrew_transliteration,
-			book.spanish_name,
-			book.name,
-		];
-		for (const label of labels) {
-			if (!label) continue;
-			const name = fold(label);
-			if (name.length < 5) continue;
-			names.push({ name, bookId: book.id });
+	const items = new Map<string, EvidenceItem>();
+	for (let offset = 0; offset < MAX_VERSES; offset++) {
+		for (const { book, chapter, first, last } of refs) {
+			if (first + offset > last) continue;
+			const key = `${book.id}:${chapter}:${first + offset}`;
+			if (items.has(key)) continue;
+			const row = loaded.byRef.get(key);
+			if (!row) continue;
+			const item = toEvidence(row, items.size + 1, locale, loaded);
+			if (item) items.set(key, item);
+			if (items.size === MAX_VERSES) return [...items.values()];
 		}
 	}
-	names.sort((left, right) => right.name.length - left.name.length);
-	let rest = ` ${fold(question)} `;
-	const found: Array<{ bookId: string; chapter: number; verse: number }> = [];
-	for (const { name, bookId } of names) {
-		const pattern = new RegExp(
-			`(?<![\\p{L}\\p{N}])${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s+(\\d+):(\\d+)`,
-			"gu",
-		);
-		for (const match of rest.matchAll(pattern)) {
-			found.push({ bookId, chapter: Number(match[1]), verse: Number(match[2]) });
-		}
-		rest = rest.replace(pattern, " ");
-	}
-	const items: EvidenceItem[] = [];
-	const seen = new Set<string>();
-	for (const ref of found) {
-		const key = `${ref.bookId}:${ref.chapter}:${ref.verse}`;
-		if (seen.has(key)) continue;
-		seen.add(key);
-		const row = loaded.byRef.get(key);
-		if (!row) continue;
-		const item = toEvidence(row, items.length + 1, locale, loaded);
-		if (item) items.push(item);
-		if (items.length === MAX_VERSES) break;
-	}
-	return items;
+	return [...items.values()];
 }
 
 export function versesForQuestion(
 	question: string,
 	locale: AnswerLocale,
 	kind: "definition" | "objection" | "general" | "narrative",
-	notesEmpty: boolean,
 ): EvidenceItem[] {
-	if (kind === "narrative") {
-		const found = searchVerses(question, locale);
-		if (found.length > 0) return found;
-	}
-	if (kind === "narrative" || notesEmpty) return referencedVerses(question, locale);
-	return [];
+	const named = referencedVerses(question, locale);
+	if (named.length || kind !== "narrative") return named;
+	return searchVerses(question, locale);
 }
 
 export function inventedReferences(answer: string, evidence: string): string[] {

@@ -2,6 +2,7 @@ import { questionReferences } from "./questionReferences.js";
 import { referenceExists } from "./referenceExists.js";
 import { sha256Hex } from "../lib/crypto.js";
 import type { CommentaryReference } from "./context.js";
+import { stopwords } from "./knowledge/query.js";
 import { CHANNELS } from "./knowledge/corpus.js";
 import type { EvidenceItem, KnowledgeIndex } from "./knowledge/index.js";
 import {
@@ -13,6 +14,7 @@ import {
 	correctionTurn,
 	detectLanguage,
 	dropEditorial,
+	normalizeText,
 	parseRewrite,
 	REWRITE_SYSTEM,
 	stripMarkers,
@@ -112,6 +114,32 @@ function normalizeMarkers(raw: string): string {
 		.trim();
 }
 
+const MISSING_EVIDENCE = [
+	/no (?:hay|tenemos|se (?:encuentra|ofrece|proporciona)) (?:\w+ ){0,2}evidencia|falta (?:la )?evidencia/i,
+	/(?:evidencia|material|pasajes?|fuentes?|textos?)[^.!?]{0,60}\bno (?:contiene|aborda|incluye|explica|menciona|describe|indica|permite|ofrece|aporta|cubre|define|presenta|muestra|establece)/i,
+	/no (?:direct |relevant |supporting )?evidence|(?:evidence|sources?|passages?)[^.!?]{0,60}(?:missing|lacking|insufficient|does not|do not|doesn't|don't)/i,
+	/aucune preuve|(?:preuves?|sources?|passages?) [^.!?]{0,40}ne [^.!?]*pas/i,
+	/אין (?:ראיה|עדות|מידע|הוכחה)/,
+];
+
+function reportsMissingEvidence(text: string): boolean {
+	return MISSING_EVIDENCE.some((pattern) => pattern.test(text));
+}
+
+function highlightedEvidence(question: string, items: readonly EvidenceItem[]): string {
+	const terms = new Set(normalizeText(question).split(" ").filter((word) => word.length > 1 && !stopwords.has(word)));
+	const matches = items.map(({ n, source, text, role }) => {
+		const words = new Set(normalizeText(source.title + " " + text).split(" "));
+		const score = [...terms].filter((term) => words.has(term)).length;
+		const priority = source.kind === "scripture" ? 2 : role === "card" ? 1 : 0;
+		return { n, source, text, score, priority };
+	}).filter(({ score }) => score > 0);
+	return matches.sort((a, b) => b.priority - a.priority || b.score - a.score)
+		.slice(0, 3)
+		.map(({ n, source, text }) => `[${n}] ${source.title}\n${text.slice(0, 500)}`)
+		.join("\n");
+}
+
 export function checkAnswer(
 	raw: string,
 	evidenceCount: number,
@@ -119,7 +147,10 @@ export function checkAnswer(
 	limit = ANSWER_LIMIT_WORDS,
 	evidence = "",
 ): AnswerCheck {
-	const text = dropEditorial(normalizeMarkers(raw));
+	const text = dropEditorial(normalizeMarkers(raw))
+		.split(/((?<=[.!?])\s+|\n+)/)
+		.map((sentence) => reportsMissingEvidence(sentence) ? stripMarkers(sentence) : sentence)
+		.join("");
 	const markers = [...text.matchAll(/\[(\d+)\]/g)].map((match) => Number(match[1]));
 	const badMarkers = markers.filter((n) => n < 1 || n > evidenceCount).length;
 	const words = stripMarkers(text).split(/\s+/).filter(Boolean).length;
@@ -191,7 +222,8 @@ function citationFor(item: AnswerEvidence, revision: string): Citation {
 			excerpt,
 		};
 	}
-	const labels = item.role === "card" ? ["Tesis", "Conclusión"] : source.section ? [source.section] : undefined;
+	const cardLabels = (item.citationText ?? item.text).includes("\nConclusión:") ? ["Tesis", "Conclusión"] : ["Tesis"];
+	const labels = item.role === "card" ? cardLabels : source.section ? [source.section] : undefined;
 	return {
 		kind: "article",
 		source_id: source.sourceId,
@@ -260,9 +292,9 @@ function prepare(items: readonly EvidenceItem[]): EvidenceItem[] {
 
 function combineEvidence(kind: QuestionKind, notes: readonly EvidenceItem[], verses: readonly EvidenceItem[]): AnswerEvidence[] {
 	const verseItems = verses.slice(0, 6);
-	const noteItems = notes.slice(0, kind === "narrative" ? 3 : 9);
-	const ordered = kind === "narrative" ? [...verseItems, ...noteItems] : [...noteItems, ...verseItems];
-	const items: AnswerEvidence[] = ordered.slice(0, 9).map((item, index) => ({ ...item, n: index + 1 }));
+	const noteItems = notes.slice(0, kind === "narrative" ? 3 : 9 - verseItems.length);
+	const ordered = [...verseItems, ...noteItems];
+	const items: AnswerEvidence[] = ordered.map((item, index) => ({ ...item, n: index + 1 }));
 	for (const item of items) {
 		if (items.length >= 9) break;
 		if (!item.thesisMatched) continue;
@@ -320,7 +352,7 @@ export async function answer(
 			}),
 		)
 		: [];
-	const verses = prepare(versesForQuestion(request.question, request.locale, questionKind, notes.length === 0));
+	const verses = prepare(versesForQuestion(request.question, request.locale, questionKind));
 	const items = combineEvidence(questionKind, notes, verses);
 	if (items.length === 0) return { kind: "no_evidence", text: coverageResponse(request.locale) };
 	const limit = wordLimit(questionKind);
@@ -336,11 +368,17 @@ export async function answer(
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });
 	const attempts = [checkAnswer(first, items.length, request.locale, limit, grounded)];
 	let prompt = { system, messages };
-	if (attempts[0]!.defects.length > 0) {
+	const draft = attempts[0]!;
+	const highlights = reportsMissingEvidence(draft.text) ? highlightedEvidence(request.question, items) : "";
+	if (draft.defects.length > 0 || highlights) {
+		const correction = draft.defects.length ? correctionTurn(draft.defects, request.locale, items.length, limit) : "Review the coverage of your answer.";
+		const focus = highlights
+			? `\nRecheck ${highlights}\nUse these quoted excerpts to answer every part they support with citations. Report a gap only for the remaining part.`
+			: "";
 		const retry: ChatTurn[] = [
 			...messages,
 			{ role: "assistant", content: first },
-			{ role: "user", content: correctionTurn(attempts[0]!.defects, request.locale, items.length, limit) },
+			{ role: "user", content: correction + focus },
 		];
 		prompt = { system, messages: retry };
 		attempts.push(
@@ -363,6 +401,9 @@ export async function answer(
 		chosen: chosen ?? null,
 		prompt: prompts[chosenIndex === -1 ? attempts.length - 1 : chosenIndex]!,
 	};
+	if (!chosen && attempts.every((attempt) => reportsMissingEvidence(attempt.text))) {
+		return { kind: "no_evidence", text: coverageResponse(request.locale) };
+	}
 	if (!chosen) return { kind: "rejected", trace };
 	return { kind: "answered", ...citeAnswer(chosen.text, items, io.index?.revision ?? "tth"), trace };
 }
@@ -376,7 +417,7 @@ export async function simulatedAnswer(
 	if (correction) return { kind: "no_evidence", text: correction };
 	const questionKind = classifyQuestion(request.question);
 	const notes = index?.evidence({ question: request.question, queries: [], reference: request.reference }) ?? [];
-	const verses = versesForQuestion(request.question, request.locale, questionKind, notes.length === 0);
+	const verses = versesForQuestion(request.question, request.locale, questionKind);
 	const items = combineEvidence(questionKind, notes, verses);
 	const text = [fixture, ...items.map((item) => `[${item.n}]`)].join(" ");
 	return {

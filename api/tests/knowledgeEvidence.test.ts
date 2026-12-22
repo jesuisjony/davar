@@ -48,3 +48,26 @@ test("a matched thesis and conclusion each appear once in the answer prompt", as
 	expect(prompt.match(/Estar bajo la gracia no anula/g)).toHaveLength(1);
 	expect(prompt.match(/La gracia libra del dominio/g)).toHaveLength(1);
 });
+
+test("Ask rechecks matching evidence once and leaves coverage gaps uncited", async () => {
+	const index = await fixture("shaul");
+	const prompts: string[] = [];
+	const result = await answer(
+		{ question: "¿Qué significa estar bajo la gracia y qué dice sobre el ayuno?", locale: "es", history: [], reference: null },
+		{
+			index,
+			complete: async ({ purpose, messages }) => {
+				if (purpose === "rewrite") return JSON.stringify({ queries: ["bajo la gracia"] });
+				prompts.push(messages.at(-1)!.content);
+				if (prompts.length === 1) return "La gracia libra del dominio del pecado [1]. Falta evidencia sobre el ayuno [2].";
+				return "Estar bajo la gracia no anula la ley [1]. No hay evidencia sobre el ayuno [2].";
+			},
+		},
+	);
+	expect(prompts).toHaveLength(2);
+	expect(prompts[1]).toContain("Recheck [1]");
+	expect(result.kind).toBe("answered");
+	if (result.kind !== "answered") throw new Error(result.kind);
+	expect(result.text).toBe("Estar bajo la gracia no anula la ley [1]. No hay evidencia sobre el ayuno.");
+	expect(result.citations).toHaveLength(1);
+});

@@ -6,4 +6,4 @@ channel: "Somos El Cuerpo del Mesías"
 transcript_source: "fixture"
 ---
 [00:00:00] hoy hablamos del shabat como memoria
-[00:00:04] de la creación y del descanso
+[00:00:04] de la creación y del descanso bajo la gracia
