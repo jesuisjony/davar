@@ -2,6 +2,7 @@ import books from "./books.json";
 import { QUOTES } from "./commentaryText.js";
 
 const names = new Map([
+	["Yahushua", "Yeshúa"],
 	["Jacob", "Yaakov"],
 	["Abraham", "Avraham"],
 	["Tehilam", "Tehilim"],
@@ -38,6 +39,8 @@ for (const book of books) {
 	names.set(spanish, name);
 }
 
+const referenceNames = new Map([...names].map(([alias, name]) => [alias.toLowerCase(), name]));
+const referenceBook = /(?<!\p{L})\p{Ll}\p{L}*(?=\s+\d+:\d+)/gu;
 const vocabulary = new RegExp(`(?<![\\p{L}\\p{M}\\d])(?:${[...names.keys()].sort((a, b) => b.length - a.length).join("|")})(?![\\p{L}\\p{M}\\d])`, "gu");
 const protectedSpan = new RegExp(`${QUOTES.source}|‘[^’]+’|(?<!\\p{L})'[^']+'|\\[(?!\\d+\\])[^\\]]*\\]`, "gu");
 const hebrewWord = /[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]*/gu;
@@ -82,13 +85,17 @@ export function normalizeVocabulary(text: string, evidence: string): string {
 
 	function prose(part: string): string {
 		return part
-			.replace(/\b([Tt]arjeta|[Cc]arta)(?=\s+(?:(?:indica|dice|señala|explica|menciona|afirma|describe|enseña|muestra|recoge)\b|\[\d+\]))/gu, (_, word) => /^[TC]/.test(word) ? "Nota" : "nota")
+			.replace(/\s+(?:de\s+)?PARASHOT(?:\s+\d{4})?\b/g, "")
+			.replace(/\b([Tt])arjeta\b/g, (_, initial) => initial === "T" ? "Nota" : "nota")
+			.replace(/(según la )carta(?=,)/gi, "$1nota")
+			.replace(/\b([Cc]arta)(?=\s+(?:(?:indica|dice|señala|explica|menciona|afirma|describe|enseña|muestra|recoge)\b|\[\d+\]))/gu, (_, word) => /^C/.test(word) ? "Nota" : "nota")
 			.replace(vocabulary, name => names.get(name)!)
 			.replace(/(?<![\p{L}\p{M}]|[Uu]n |[Oo]tro |[Ff]also )Dios(?![\p{L}\p{M}]| de (?!Israel\b|Avraham\b|Yaakov\b|Isaac\b)| falso\b| ajeno\b)/gu, "Elohim")
 			.replace(/(?<![א-ת\p{M}])\p{M}+(?=[א-ת])/gu, "")
 			.replace(hebrewWord, correct);
 	}
 
+	text = text.replace(referenceBook, book => referenceNames.get(book) ?? book);
 	let output = "";
 	let start = 0;
 	for (const match of text.matchAll(protectedSpan)) {

@@ -29,3 +29,15 @@ test("keeps corpus book spellings and distinguishes evidence cards from epistles
 	expect(normalizeVocabulary("La carta indica «la carta indica» en la carta a Romanos.", ""))
 		.toBe("La nota indica «la carta indica» en la carta a Romanos.");
 });
+
+test("renders anchored and spaced references and parenthesized evidence", () => {
+	const draft = checkAnswer("Ver [#santiago_2_17]【2】 y Vayikrá 23 24 (A 1).", 2, "es");
+	expect(normalizeVocabulary(draft.text, "")).toBe("Ver Yaakov 2:17 [2] y Vayikrá 23:24 [1].");
+	expect(normalizeVocabulary("“devarim 8:2 explica; devarim 8:18 confirma”", ""))
+		.toBe("“Devarim 8:2 explica; Devarim 8:18 confirma”");
+});
+
+test("removes internal labels in evidence attributions", () => {
+	expect(normalizeVocabulary("Según la tarjeta, el comentario de PARASHOT 2023 señala", ""))
+		.toBe("Según la nota, el comentario señala");
+});

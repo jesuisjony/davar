@@ -49,7 +49,14 @@ export function correctVerseWording(text: string, question: string, items: reado
 		const speech = sentence.match(/\b(?:registra|recoge|reproduce|records?)\b[^.!?¿¡:]*(:\s*.+|[¿¡].+)/iu);
 		const claim = speech ?? sentence.match(/\b(?:dice|dijo|promete|afirma|conserva|reproduce|vierte|traduce|says?|said|promises?|dit|promet)\s+(.+)/iu);
 		const quotes = [...sentence.matchAll(QUOTES)];
-		const refs = named.filter((ref) => ref.verse && !ref.end);
+		const refs = named.flatMap((ref) => {
+			if (!ref.verse) return [];
+			if (!ref.end) return [ref];
+			if (!quotes.length) return [];
+			return items.flatMap(({ source }) => source.kind === "scripture" && source.bookId === ref.book &&
+				source.chapter === ref.chapter && source.verse >= ref.verse! && source.verse <= ref.end!
+				? [{ ...ref, verse: source.verse, end: undefined }] : []);
+		});
 		if (!refs.length && claim && (named.length || quotes.length)) {
 			const words = " " + normalizeQuote(sentence) + " ";
 			const candidates = context.length === 1 ? context : context.filter(({ name }) => words.includes(" " + normalizeQuote(name) + " "));

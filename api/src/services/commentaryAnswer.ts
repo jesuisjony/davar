@@ -98,7 +98,7 @@ function normalizeAnchors(text: string) {
 		.replace(/\[(#[^\]\n]+_\d+_\d+(?:[-–]\d+)?)\](?!\()/g, "$1")
 		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[\p{White_Space}_]+(\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
 		.replace(/(\p{L}+\s+\d+)_(\d+)/gu, "$1:$2")
-		.replace(/(\p{L}+)[^\S\n]+(\d+)[^\S\n]+(\d+[-‐‑–—]\d+)/gu, (span, book: string, chapter: string, range: string) => {
+		.replace(/(\p{L}+)[^\S\n]+(\d+)[^\S\n]+(\d+(?:[-‐‑–—]\d+)?)(?![\d:])/gu, (span, book: string, chapter: string, range: string) => {
 			if (!questionReferences(`${book} ${chapter}`)[0]?.book) return span;
 			return `${book[0]!.toUpperCase()}${book.slice(1)} ${chapter}:${range}`;
 		});
@@ -106,6 +106,8 @@ function normalizeAnchors(text: string) {
 
 function normalizeMarkers(raw: string, locale: AnswerLocale): string {
 	return raw
+		.replace(/(\[#(?:[\p{L}\d _’-]+)_\d+_\d+\])(?=【\d+】)/gu, "$1 ")
+		.replace(/\([AVT]\s+(\d+)\)/g, "[$1]")
 		.trim()
 		.replace(/^```\w*\n?|\n?```$/g, "")
 		.replace(/\[\s*#(\d+)\s*\]/g, "[$1]")

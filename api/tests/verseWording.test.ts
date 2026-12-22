@@ -60,3 +60,9 @@ test("checks unquoted speech attributed to a verse range without rewriting narra
 	expect(correctAttribution(draft, question, "es", [first, second])).toBe("Marcos 15:34: «El clamor original.» [1] Marcos 15:35: «Una respuesta.» [2]");
 	expect(correctAttribution(summary, question, "es", [first, second])).toBe(summary);
 });
+
+test("checks quoted wording in a range without a speech verb", () => {
+	const john = verse("john", 3, 5, "Juan 3:5", "Texto del pasaje.");
+	expect(correctAttribution("Juan 3:3‑8: «Otra versión» [1].", "Juan 3:5", "es", [john]))
+		.toBe("Juan 3:5: «Texto del pasaje.» [1]");
+});

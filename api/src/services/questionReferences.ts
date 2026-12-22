@@ -4,7 +4,7 @@ function fold(text: string) {
 	return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").normalize("NFC");
 }
 
-const names = new Map([["salmo", "psalms"], ["psalm", "psalms"]]);
+const names = new Map([["vayikra", "leviticus"], ["salmo", "psalms"], ["psalm", "psalms"]]);
 const numbered = new Map<string, string>();
 for (const book of books) {
 	const labels = [
