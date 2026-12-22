@@ -95,11 +95,13 @@ export function normalizeVocabulary(text: string, evidence: string): string {
 			.replace(hebrewWord, correct);
 	}
 
-	text = text.replace(referenceBook, book => referenceNames.get(book) ?? book);
+
 	let output = "";
 	let start = 0;
 	for (const match of text.matchAll(protectedSpan)) {
-		output += prose(text.slice(start, match.index)) + match[0];
+		const span = match[0];
+		output += prose(text.slice(start, match.index)) + (span.startsWith("[") ? span :
+			span.replace(referenceBook, book => referenceNames.get(book) ?? book));
 		start = match.index + match[0].length;
 	}
 	return output + prose(text.slice(start));
