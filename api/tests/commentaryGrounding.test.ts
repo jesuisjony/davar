@@ -148,3 +148,16 @@ test("Q30 and Q56 clean evidence labels", async () => {
 	const result = await ask(question, "Nota", "El clamor", "El clamor [sin evidencia] [A9] [T2] [V1] [1].");
 	expect(result.text).toBe("El clamor [1].");
 });
+
+test("Q70 accepts a denial followed by an explanation of missing evidence", async () => {
+	const denial = "No, ningún capítulo de Bereshit indica que el fruto prohibido del Edén fuera una manzana. Los materiales citados hablan del jardín sin mencionar el fruto del Edén. Falta evidencia en los documentos proporcionados.";
+	const result = await ask("¿Era una manzana el fruto del Edén?", "Bereshit", "El jardín del Edén.", denial);
+	expect(result.text).toBe(denial);
+	expect(result.prompts).toHaveLength(2);
+});
+
+test("Q1 and Q16 replace Spanish source labels and keep citations", async () => {
+	const result = await ask("¿Qué enseña Bereshit?", "Bereshit", "La creación.",
+		"El CARD de Bereshit indica la creación [1]. El mismo CARD señala el inicio [1]. Según la tesis del CARD, es el principio [1].");
+	expect(result.text).toBe("La nota de Bereshit indica la creación [1]. La misma nota señala el inicio [1]. Según la tesis de la nota, es el principio [1].");
+});

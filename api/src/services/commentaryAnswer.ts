@@ -139,6 +139,8 @@ function reportsMissingEvidence(text: string): boolean {
 }
 
 const ABSENT_VERSE = [
+	/ningún (?:capítulo|versículo|pasaje)[^.!?]{0,60} (?:indica|dice|afirma|menciona)\b/i,
+	/materiales citados[^.!?]*sin mencionar\b/i,
 	/no (?:hay|existe|aparece|se encuentra) (?:[\p{L}]+ ){0,2}(?:versículo|pasaje|referencia)|(?:versículo|pasaje|referencia)[^.!?]{0,60}no (?:existe|aparece|se encuentra)/iu,
 	/\bno (?:such )?(?:verse|passage|reference)\b|(?:verse|passage|reference)[^.!?]{0,60}(?:does not|doesn't) exist/i,
 	/aucun (?:verset|passage)|(?:verset|passage|référence)[^.!?]{0,60}n['’]existe pas/i,
@@ -176,7 +178,13 @@ export function checkAnswer(
 ): AnswerCheck {
 	const cleaned = raw.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
 		.replace(/[ \t]*\[[^\d\]\n]+\](?!\()/g, "");
-	const text = dropEditorial(normalizeAnchors(normalizeMarkers(cleaned)))
+	const prose = locale === "es" ? cleaned
+		.replace(/\b([Dd])el CARD\b/g, "$1e la nota")
+		.replace(/\bEl mismo CARD\b/g, "La misma nota")
+		.replace(/\bel mismo CARD\b/g, "la misma nota")
+		.replace(/\bEl CARD\b/g, "La nota")
+		.replace(/\bel CARD\b/g, "la nota") : cleaned;
+	const text = dropEditorial(normalizeAnchors(normalizeMarkers(prose)))
 		.split(/((?<=[.!?])\s+|\n+)/)
 		.map((sentence) => reportsMissingEvidence(sentence) ? stripMarkers(sentence) : sentence)
 		.join("");
