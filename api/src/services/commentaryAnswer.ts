@@ -94,11 +94,12 @@ function hardFailure(check: AnswerCheck): boolean {
 
 function normalizeAnchors(text: string) {
 	return text
+		.replace(/\[(#[^\]\n]+_\d+_\d+(?:[-–]\d+)?)\](?!\()/g, "$1")
 		.replace(/#((?:[1-3][ _]?)?[\p{L}\p{M}’'-]+)[ _](\d+)/gu, (_, book: string, chapter: string) => book.replace("_", " ") + " " + chapter)
 		.replace(/(\p{L}+\s+\d+)_(\d+)/gu, "$1:$2");
 }
 
-function normalizeMarkers(raw: string): string {
+function normalizeMarkers(raw: string, locale: AnswerLocale): string {
 	return raw
 		.trim()
 		.replace(/^```\w*\n?|\n?```$/g, "")
@@ -107,6 +108,10 @@ function normalizeMarkers(raw: string): string {
 		.replace(/【(\d+)[^】]*】/g, "[$1]")
 		.replace(/\[(\d+)†[^\]]*\]/g, "[$1]")
 		.replace(/[([]CARD\s*(\d+)[)\]]/g, "[$1]")
+		.replace(/\b(?:CARD|[ATV])[ \t]*(?=\[\d+\])/g, "")
+		.replace(/\bCARD\b/g, { en: "note", es: "nota", he: "הערה", fr: "note" }[locale])
+		.replace(/[ \t]*\(\s*\p{Pd}{2,}\s*\)/gu, "")
+		.replace(/\(\s*\p{Pd}{2,}\s*(?=\[\d+\])/gu, "(")
 		.replace(/\[(\d+)\s*[-–]\s*(\d+)\]/g, (match, from: string, to: string) => {
 			const [a, b] = [Number(from), Number(to)];
 			return b > a && b - a < 10 ? Array.from({ length: b - a + 1 }, (_, i) => `[${a + i}]`).join("") : match;
@@ -176,7 +181,9 @@ export function checkAnswer(
 	limit = ANSWER_LIMIT_WORDS,
 	evidence = "",
 ): AnswerCheck {
-	const cleaned = raw.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
+	const cleaned = raw
+		.replace(/[\u200B-\u200D\u2060\uFEFF]/g, "")
+		.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
 		.replace(/[ \t]*\[[^\d\]\n]+\](?!\()/g, "");
 	const prose = locale === "es" ? cleaned
 		.replace(/\b([Dd])el CARD\b/g, "$1e la nota")
@@ -184,7 +191,7 @@ export function checkAnswer(
 		.replace(/\bel mismo CARD\b/g, "la misma nota")
 		.replace(/\bEl CARD\b/g, "La nota")
 		.replace(/\bel CARD\b/g, "la nota") : cleaned;
-	const text = dropEditorial(normalizeAnchors(normalizeMarkers(prose)))
+	const text = dropEditorial(normalizeAnchors(normalizeMarkers(prose, locale)))
 		.split(/((?<=[.!?])\s+|\n+)/)
 		.map((sentence) => reportsMissingEvidence(sentence) ? stripMarkers(sentence) : sentence)
 		.join("");

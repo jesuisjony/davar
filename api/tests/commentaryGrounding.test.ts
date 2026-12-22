@@ -161,3 +161,10 @@ test("Q1 and Q16 replace Spanish source labels and keep citations", async () => 
 		"El CARD de Bereshit indica la creación [1]. El mismo CARD señala el inicio [1]. Según la tesis del CARD, es el principio [1].");
 	expect(result.text).toBe("La nota de Bereshit indica la creación [1]. La misma nota señala el inicio [1]. Según la tesis de la nota, es el principio [1].");
 });
+
+test("Ask cleans evidence labels on retry before renumbering citations", async () => {
+	const result = await ask("¿Qué significa nacer de nuevo en Juan 3?", "Juan 3", "Nicodemo percibe la necesidad de nacer de arriba.",
+		"Falta la cita.", "Nicodemo percibe la necesidad de nacer de arriba (CARD [1]).");
+	expect(result.prompts).toHaveLength(2);
+	expect(result.text).toBe("Nicodemo percibe la necesidad de nacer de arriba [1].");
+});
