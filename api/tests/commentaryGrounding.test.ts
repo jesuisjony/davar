@@ -216,6 +216,6 @@ test("restores reference punctuation in space-separated comparison ranges", asyn
 
 test("capitalizes the comparison references copied from Hebrew table anchors", async () => {
 	const result = await ask("¿Qué diferencia hay entre Shemot 20 y Devarim 5?", "Comparación",
-		"| #shemot_20_8 | זכור | recordar | | #devarim_5_12 | שמור | guardar |", "En shemot 20:8‑11 זכור y en devarim 5:12‑15 שמור [1].");
-	expect(result.text).toBe("En Shemot 20:8‑11 זכור y en Devarim 5:12‑15 שמור [1].");
+		"| #shemot_20_8 | זכור | recordar | | #devarim_5_12 | שמור | guardar |", "El mandamiento en shemot 20:8‑11 dice זכור y en devarim 5:12‑15 dice שמור [1].");
+	expect(result.text).toBe("El mandamiento en Shemot 20:8‑11 dice זכור y en Devarim 5:12‑15 dice שמור [1].");
 });

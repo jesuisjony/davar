@@ -530,7 +530,11 @@ export async function answer(
 	};
 	if (!chosen) return { kind: "rejected", trace };
 	const missingContrast = comparison && comparison.words.some((word) => !normalizeQuote(chosen.text).includes(normalizeQuote(word)));
-	const prose = missingContrast ? `${chosen.text}\n${comparison.contrast}` : chosen.text;
+	const draftText = comparison
+		? chosen.text.replace(/(?<!\p{L})\p{Ll}\p{L}*\s+\d+:\d+/gu, (label) =>
+			questionReferences(label)[0]?.book ? label[0]!.toUpperCase() + label.slice(1) : label)
+		: chosen.text;
+	const prose = missingContrast ? `${draftText}\n${comparison.contrast}` : draftText;
 	const text = normalizeVocabulary(prose, evidenceBlob(items));
 	return { kind: "answered", ...citeAnswer(text, items, io.index?.revision ?? "tth"), trace };
 }
