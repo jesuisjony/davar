@@ -348,6 +348,17 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 		}
 		const references = namedChapters(question).map(({ book, chapter }) => `"${book.replaceAll("_", " ")} ${chapter}"`);
 		const focuses = new Set<string>();
+		const gloss = question.match(/(\p{L}+)\s+\((\p{L}+)\)/u);
+		if (gloss) {
+			const definition = search.all(`title: "${gloss[1]}" AND text: "${gloss[2]}"`).find((hit) => hit.kind === "article");
+			if (definition) {
+				const words = chunk.get(definition.id)!.text.match(new RegExp(`${gloss[1]}:\\s+(\\p{L}+)\\s+(\\p{L}+)`, "iu"));
+				if (words) {
+					focuses.add(`text: ("${gloss[1]}" AND "${gloss[2]}")`);
+					focuses.add(`text: ("${gloss[2]}" AND "${words[1]}" AND "${words[2]}" NOT "${gloss[1]}")`);
+				}
+			}
+		}
 		const name = requestedName(question);
 		if (name) {
 			const row = search.all(`heading: "hoja lexica" AND text: "${name}"`)

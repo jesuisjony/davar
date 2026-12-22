@@ -28,7 +28,7 @@ import {
 	type AnswerLocale,
 	type QuestionKind,
 } from "./commentaryText.js";
-import { inventedReferences, loadReferencedChapters, versesForQuestion } from "./verseSearch.js";
+import { inventedReferences, loadReferencedChapters, namedChapters, versesForQuestion } from "./verseSearch.js";
 
 export interface ChatTurn {
 	role: "user" | "assistant";
@@ -106,9 +106,10 @@ function normalizeMarkers(raw: string, locale: AnswerLocale): string {
 		.replace(/^```\w*\n?|\n?```$/g, "")
 		.replace(/\[\s*#(\d+)\s*\]/g, "[$1]")
 		.replace(/[ \t]*\[\s*\]/g, "")
+		.replace(/[ \t]*【\s*】/g, "")
 		.replace(/【(\d+)[^】]*】/g, "[$1]")
 		.replace(/\[(\d+)†[^\]]*\]/g, "[$1]")
-		.replace(/[([]CARD\s*(\d+)[)\]]/g, "[$1]")
+		.replace(/\(CARD\s*(\d+)\)/g, "[$1]")
 		.replace(/\[\s*(\[\d+\])\s*\]/g, "$1")
 		.replace(/\[V\s+\d+:\d+\](?=\[\d+\])/g, "")
 		.replace(/\b(?:CARD|[ATV])\s*(?=\[\d+\])/g, "")
@@ -204,7 +205,7 @@ export function checkAnswer(
 	const cleaned = raw
 		.replace(/^[\s\S]*<\|start\|>assistant<\|channel\|>final<\|message\|>/, "")
 		.replace(/[\u200B-\u200D\u2060\uFEFF]/g, "")
-		.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
+		.replace(/([ \t]*)\[\s*(?:CARD|[VAT])\s*(\d+)\s*\]/gi, (_, space, n) => Number(n) <= evidenceCount ? `${space}[${n}]` : "")
 		.replace(/[ \t]*\[[^\d\]\n]+\](?!\()/g, "");
 	const prose = locale === "es" ? cleaned
 		.replace(/\*\*(?:In context|Conclusion):\*\*[ \t]*/gi, "")
@@ -329,6 +330,20 @@ function evidenceTrace(items: readonly EvidenceItem[]): Promise<AnswerTrace["evi
 	);
 }
 
+function comparisonFocus(question: string, items: readonly EvidenceItem[]) {
+	const chapters = namedChapters(question);
+	if (chapters.length !== 2) return "";
+	for (const item of items) {
+		const rows = [...item.text.matchAll(/\|\s*(#\w[\w-]*)\s*\|\s*[א-ת]/gu)];
+		const [left, right] = chapters.map(({ book, chapter }) =>
+			rows.find((row) => row[1]!.startsWith(`#${book}_${chapter}_`))?.[1]);
+		if (left && right && left !== right) {
+			return `\nCompare the Hebrew expressions in ${left} and ${right} in [${item.n}]. Include both Hebrew expressions and explain each reason given in the article.`;
+		}
+	}
+	return "";
+}
+
 function evidenceBlock(items: readonly EvidenceItem[]): string {
 	return items
 		.map((item) => {
@@ -429,7 +444,7 @@ export async function answer(
 		...request.history.slice(-4).map((turn) => ({ role: turn.role, content: stripMarkers(turn.content) })),
 		{
 			role: "user",
-			content: `${referenceLine(request.reference)}Question: ${request.question}\n\nEvidence:\n${evidenceBlock(items)}`,
+			content: `${referenceLine(request.reference)}Question: ${request.question}${comparisonFocus(request.question, items)}\n\nEvidence:\n${evidenceBlock(items)}`,
 		},
 	];
 	const first = await io.complete({ purpose: "answer", system, messages, json: false });

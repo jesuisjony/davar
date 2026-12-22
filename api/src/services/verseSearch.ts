@@ -386,7 +386,7 @@ export function unnumberedBooks(question: string): Set<string> {
 }
 
 export const passage = new RegExp(
-	`(?<![\\p{L}\\p{N}])(${aliases.join("|")})\\s+(\\d{1,3})(?::(\\d{1,3})(?:\\s*[-–—]\\s*(\\d+))?)?(?!\\d)`,
+	`(?<![\\p{L}\\p{N}])(${aliases.join("|")})\\s+(\\d{1,3})(?:\\s*:\\s*(\\d{1,3})(?:\\s*[-‐‑–—]\\s*(\\d+))?)?(?!\\d)`,
 	"gu",
 );
 

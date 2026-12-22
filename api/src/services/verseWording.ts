@@ -18,14 +18,33 @@ function matchingVerse(ref: ReturnType<typeof questionReferences>[number], items
 }
 
 export function correctVerseWording(text: string, question: string, items: readonly EvidenceItem[]) {
-	const requestedRefs = questionReferences(question);
+	const requestedRefs = questionReferences(question.replace(/[‐‑]/g, "-"));
+	const quoted = new Set<string>();
+	const spans = [...text.matchAll(QUOTES)];
+	const sentences = [];
+	let start = 0;
+	for (const boundary of text.matchAll(/(?<=[.!?])\s+|\n+/g)) {
+		if (spans.some((span) => span.index < boundary.index && boundary.index < span.index + span[0].length)) continue;
+		sentences.push(text.slice(start, boundary.index));
+		start = boundary.index;
+	}
+	sentences.push(text.slice(start));
 	let context = requestedRefs;
-	return text.split(/((?<=[.!?])\s+|\n+)/).map((sentence) => {
+	return sentences.map((sentence) => {
+		function render(verses: { title: string; text: string; n: number }[]) {
+			const lines = [];
+			for (const verse of verses) {
+				if (quoted.has(verse.title)) continue;
+				quoted.add(verse.title);
+				lines.push(`${verse.title}: «${stripMarkers(verse.text)}» [${verse.n}]`);
+			}
+			return lines.length ? sentence.match(/^\s*/)![0] + lines.join(" ") : "";
+		}
 		const named = questionReferences(sentence.replace(/[‐‑]/g, "-"));
 		if (named.length) context = named;
 		if (named.some(({ book, chapter, verse, end }) => book && chapter && verse && !referenceExists(book, chapter, verse, end))) {
 			const requested = requestedRefs.flatMap((ref) => matchingVerse(ref, items) ?? []);
-			if (requested.length) return requested.map((verse) => `${verse.title}: «${stripMarkers(verse.text)}» [${verse.n}]`).join(" ");
+			if (requested.length) return render(requested);
 		}
 		const claim = sentence.match(/\b(?:dice|dijo|promete|afirma|conserva|reproduce|vierte|traduce|says?|said|promises?|dit|promet)\s+(.+)/iu);
 		const quotes = [...sentence.matchAll(QUOTES)];
@@ -42,16 +61,28 @@ export function correctVerseWording(text: string, question: string, items: reado
 			}
 			if (!ref.verse && refs.length > 1) return sentence;
 		}
-		if (!refs.length) return sentence;
+		if (!refs.length) {
+			for (const item of items) {
+				if (item.source.kind === "scripture" && quotes.some(([span]) => normalizeQuote(span) === normalizeQuote(item.text))) quoted.add(item.source.title);
+			}
+			return sentence;
+		}
 		const verses = refs.map((ref) => matchingVerse(ref, items)).filter((verse) => verse !== undefined);
 		if (verses.length !== refs.length) return sentence;
 		const wording = verses.map((verse) => " " + normalizeQuote(verse.text) + " ");
+		const shared = /\b(?:literalmente|mismas palabras|identical wording|same words|verbatim)\b/i.test(sentence);
 		const mismatch = quotes.some(([, a, b, c]) => {
 			const quote = normalizeQuote(a ?? b ?? c!);
-			return quote.includes(" ") && !wording.some((line) => line.includes(" " + quote + " "));
+			const matches = (line: string) => line.includes(" " + quote + " ");
+			return quote.includes(" ") && !(shared ? wording.every(matches) : wording.some(matches));
 		});
 		const unquoted = claim && !quotes.length ? normalizeQuote(stripMarkers(claim[1]!)) : "";
-		if (!mismatch && (!unquoted || verses.length > 1 || wording[0]!.includes(" " + unquoted + " "))) return sentence;
-		return verses.map((verse) => `${verse.title}: «${stripMarkers(verse.text)}» [${verse.n}]`).join(" ");
-	}).join("");
+		if (!mismatch && (!unquoted || verses.length > 1 || wording[0]!.includes(" " + unquoted + " "))) {
+			for (const verse of verses) {
+				if (quotes.some(([span]) => normalizeQuote(span) === normalizeQuote(verse.text))) quoted.add(verse.title);
+			}
+			return sentence;
+		}
+		return render(verses);
+	}).join("").trim();
 }

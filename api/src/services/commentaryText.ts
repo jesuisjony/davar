@@ -68,8 +68,8 @@ Rules:
 const CITATION_DISCIPLINE = `Citation discipline (most important rule):
 - Every sentence ends with at least one [n] pointing to a passage that states it, except sentences reporting missing evidence.
 - Check every clause against its own citation. Delete unsupported claims and conclusions. Give the fact the reader asks for instead of quoting a note's scope or heading.
-- Break a word into parts only where the source explicitly does so. An adjacent word is separate. Keep each root with its own gloss. Preserve approximate meanings as approximate.
-- Compare parallel table rows and columns before reporting a gap. If the wording differs, cite both expressions and explain the difference.
+- Break a word into parts only where the source explicitly does so. An adjacent word is separate. Keep each root with its own gloss from the same row. Do not call an inflected form a root or supply a pronunciation unless the source does. Preserve approximate meanings as approximate.
+- Compare parallel table rows and columns before reporting a gap. When comparing verses, give the contrasting original words side by side with their references, translations and reasons when the table supplies them.
 - Never splice a command into indirect speech. Quote it as a complete sentence or paraphrase it grammatically.
 - Always start with the numbered card or verse for the book and chapter the reader asked about when available. Cite it for what it states before discussing other chapters.
 - Do not strengthen the evidence. When a passage says the note proposes something, keep that wording. Do not add words like "always", "temporary", "moral law", "definitively" unless a passage says them.
@@ -211,7 +211,7 @@ export function isEditorial(text: string): boolean {
 }
 
 export function answerEvidenceText(text: string): string {
-	return dropEditorial(text);
+	return dropEditorial(text.replace(/\|[ \t]+(?=\|[ \t]+#\p{L})/gu, "|\n"));
 }
 
 export function dropEditorial(text: string): string {

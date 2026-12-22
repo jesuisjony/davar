@@ -23,6 +23,7 @@ const corpusNames = new Map([
 
 const transliterated = new Set([
 	"genesis", "exodus", "numbers", "deuteronomy", "joshua", "psalms", "proverbs", "ezra", "james",
+	"judges", "jonah", "nahum", "joel",
 ]);
 
 function numbered(title: string) {
@@ -32,13 +33,13 @@ function numbered(title: string) {
 for (const book of books) {
 	const spanish = numbered(book.dict?.es ?? book.spanish_name);
 	const name = corpusNames.get(book.id) ?? (transliterated.has(book.id) ? book.hebrew_transliteration : spanish);
-	names.set(book.hebrew_transliteration, name);
+	if (book.id !== "leviticus") names.set(book.hebrew_transliteration, name);
 	names.set(numbered(book.dict?.en ?? book.name), name);
 	names.set(spanish, name);
 }
 
 const vocabulary = new RegExp(`(?<![\\p{L}\\p{M}\\d])(?:${[...names.keys()].sort((a, b) => b.length - a.length).join("|")})(?![\\p{L}\\p{M}\\d])`, "gu");
-const protectedSpan = new RegExp(`${QUOTES.source}|‘[^’]+’|(?<!\\p{L})'[^']+'|\\[[^\\]]*\\]`, "gu");
+const protectedSpan = new RegExp(`${QUOTES.source}|‘[^’]+’|(?<!\\p{L})'[^']+'|\\[(?!\\d+\\])[^\\]]*\\]`, "gu");
 const hebrewWord = /[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]*/gu;
 
 function similar(left: string, right: string): boolean {
@@ -81,7 +82,7 @@ export function normalizeVocabulary(text: string, evidence: string): string {
 
 	function prose(part: string): string {
 		return part
-			.replace(/\b([Tt])arjeta(?=\s+(?:indica|dice|señala|explica|menciona|afirma|describe|enseña|muestra|recoge|\[\d+\]))/gu, (_, initial) => initial === "T" ? "Nota" : "nota")
+			.replace(/\b([Tt]arjeta|[Cc]arta)(?=\s+(?:(?:indica|dice|señala|explica|menciona|afirma|describe|enseña|muestra|recoge)\b|\[\d+\]))/gu, (_, word) => /^[TC]/.test(word) ? "Nota" : "nota")
 			.replace(vocabulary, name => names.get(name)!)
 			.replace(/(?<![\p{L}\p{M}]|[Uu]n |[Oo]tro |[Ff]also )Dios(?![\p{L}\p{M}]| de (?!Israel\b|Avraham\b|Yaakov\b|Isaac\b)| falso\b| ajeno\b)/gu, "Elohim")
 			.replace(/(?<![א-ת\p{M}])\p{M}+(?=[א-ת])/gu, "")
