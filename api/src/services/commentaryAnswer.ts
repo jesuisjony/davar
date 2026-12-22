@@ -1,3 +1,5 @@
+import { questionReferences } from "./questionReferences.js";
+import { referenceExists } from "./referenceExists.js";
 import { sha256Hex } from "../lib/crypto.js";
 import type { CommentaryReference } from "./context.js";
 import { CHANNELS } from "./knowledge/corpus.js";
@@ -7,6 +9,7 @@ import {
 	answerEvidenceText,
 	answerSystem,
 	classifyQuestion,
+	coverageResponse,
 	correctionTurn,
 	detectLanguage,
 	dropEditorial,
@@ -76,7 +79,7 @@ export interface AnswerTrace {
 }
 
 export type AnswerOutcome =
-	| { kind: "no_evidence" }
+	| { kind: "no_evidence"; text: string }
 	| { kind: "answered"; text: string; citations: Citation[]; trace: AnswerTrace }
 	| { kind: "rejected"; trace: AnswerTrace };
 
@@ -276,10 +279,30 @@ function evidenceBlob(items: readonly EvidenceItem[]): string {
 	return items.map((item) => `${item.source.title}\n${item.text}`).join("\n");
 }
 
+function referenceCorrection({ question, locale }: AnswerRequest): string | null {
+	const errors: string[] = [];
+	for (const { name, book, chapter, verse, end } of questionReferences(question)) {
+		if (book && (chapter === undefined || referenceExists(book, chapter, verse, end))) continue;
+		let ref = name;
+		if (chapter !== undefined) ref += ` ${chapter}`;
+		if (verse !== undefined) ref += `:${verse}`;
+		if (end !== undefined) ref += `-${end}`;
+		errors.push({
+			es: `La referencia ${ref} no existe.`,
+			en: `The reference ${ref} does not exist.`,
+			fr: `La référence ${ref} n’existe pas.`,
+			he: `מראה המקום ${ref} אינו קיים.`,
+		}[locale]);
+	}
+	return errors.length ? errors.join(" ") : null;
+}
+
 export async function answer(
 	request: AnswerRequest,
 	io: { index: KnowledgeIndex | null; complete: Complete },
 ): Promise<AnswerOutcome> {
+	const correction = referenceCorrection(request);
+	if (correction) return { kind: "no_evidence", text: correction };
 	const questionKind = classifyQuestion(request.question);
 	const notes = io.index
 		? prepare(
@@ -299,7 +322,7 @@ export async function answer(
 		: [];
 	const verses = prepare(versesForQuestion(request.question, request.locale, questionKind, notes.length === 0));
 	const items = combineEvidence(questionKind, notes, verses);
-	if (items.length === 0) return { kind: "no_evidence" };
+	if (items.length === 0) return { kind: "no_evidence", text: coverageResponse(request.locale) };
 	const limit = wordLimit(questionKind);
 	const system = answerSystem(questionKind, request.locale);
 	const grounded = questionKind === "narrative" ? evidenceBlob(items) : "";
@@ -349,6 +372,8 @@ export async function simulatedAnswer(
 	index: KnowledgeIndex | null,
 	fixture: string,
 ): Promise<AnswerOutcome> {
+	const correction = referenceCorrection(request);
+	if (correction) return { kind: "no_evidence", text: correction };
 	const questionKind = classifyQuestion(request.question);
 	const notes = index?.evidence({ question: request.question, queries: [], reference: request.reference }) ?? [];
 	const verses = versesForQuestion(request.question, request.locale, questionKind, notes.length === 0);
