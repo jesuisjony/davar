@@ -17,7 +17,7 @@ import {
 	type TranscriptSourceId,
 	type WritingSourceId,
 } from "./corpus.js";
-import { namedChapters, unnumberedBooks } from "../verseSearch.js";
+import { namedChapters, speakerBooks, unnumberedBooks } from "../verseSearch.js";
 import { definitionRoots, ftsQuery } from "./query.js";
 
 export const INDEX_FORMAT = 4;
@@ -377,8 +377,11 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 			const neighbor = ranked.findIndex((hit) => hit.sourceId === leader && hit.id === first.id + 1);
 			if (neighbor > 2) ranked.splice(2, 0, ...ranked.splice(neighbor, 1));
 		}
+		const speakers = speakerBooks(question);
 		const preferred = [...priority].map((id) => best.get(id)!);
 		for (const hit of [...preferred, ...ranked.filter(({ id }) => !priority.has(id))]) {
+			const chapterBook = hit.sourceId.match(/^shaul:content\/(?:tanaj|besorah)\/(.+?)_\d/)?.[1];
+			if (chapterBook && speakers.has(chapterBook)) continue;
 			const taken = perSource.get(hit.sourceId) ?? 0;
 			if (taken >= (hit.sourceId === leader ? RETRIEVAL.leadingArticleLimit : RETRIEVAL.perSource)) continue;
 			perSource.set(hit.sourceId, taken + 1);

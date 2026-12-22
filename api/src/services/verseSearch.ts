@@ -365,6 +365,20 @@ for (const book of books) {
 const aliases = [...bookNames.keys()].sort((a, b) => b.length - a.length).map(RegExp.escape);
 const bookMention = new RegExp(`(?<![\\p{L}\\p{N}])(${aliases.join("|")})(?![\\p{L}\\p{N}])`, "gu");
 
+export function speakerBooks(question: string): Set<string> {
+	const speakers = new Set<string>();
+	const text = fold(question);
+	for (const match of text.matchAll(passage)) {
+		const before = text.slice(0, match.index);
+		const speaker = before.match(/(?:\b(?:dice|dijo|ensena|explica) (\p{L}+) en |\b(\p{L}+) (?:says?|said|teaches|taught) in )$/u);
+		if (!speaker) continue;
+		const book = bookNames.get(speaker[1] ?? speaker[2]!);
+		if (book) speakers.add(noteBook(book));
+	}
+	for (const { book } of namedChapters(question)) speakers.delete(book);
+	return speakers;
+}
+
 export function unnumberedBooks(question: string): Set<string> {
 	const books = new Set([...fold(question).matchAll(bookMention)].map(([, name]) => noteBook(bookNames.get(name!)!)));
 	for (const { book } of namedChapters(question)) books.delete(book);

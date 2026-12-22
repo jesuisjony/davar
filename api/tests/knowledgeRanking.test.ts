@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { cpSync, mkdtempSync, writeFileSync } from "node:fs";
+import { cpSync, mkdtempSync, renameSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { readShaulCheckout, readWritings } from "../src/services/knowledge/corpus";
@@ -41,4 +41,16 @@ test("a comparison follows the most cited chapter of the other book even without
 	expect(cards.map((item) => item.source.title)).toContain("romanos_6");
 	expect(cards.map((item) => item.source.title)).toContain("hebreos_9");
 	expect(cards.find((item) => item.source.title === "hebreos_9")?.text).toBe("Tesis: Sanctuary");
+});
+
+test("a speaker is distinct from a book unless its chapter is also requested", async () => {
+	const dir = mkdtempSync(join(tmpdir(), "speaker-"));
+	cpSync(join(root, "shaul"), dir, { recursive: true });
+	const folder = join(dir, "content", "besorah");
+	renameSync(join(folder, "romanos_6_gracia.md"), join(folder, "juan_6_gracia.md"));
+	const notes = indexFromDocuments(await readShaulCheckout(dir), dir, "fixture");
+	const ids = (question: string) => notes.passages([question, "Juan 6"]).map(({ source }) => String(source.sourceId));
+	const note = "shaul:content/besorah/juan_6_gracia";
+	expect(ids("¿Qué dice Juan en Mateo 3:11?")).not.toContain(note);
+	expect(ids("¿Qué dice Juan en Mateo 3:11 y en Juan 6?")).toContain(note);
 });
