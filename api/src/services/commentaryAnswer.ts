@@ -109,7 +109,8 @@ function normalizeMarkers(raw: string, locale: AnswerLocale): string {
 		.replace(/【(\d+)[^】]*】/g, "[$1]")
 		.replace(/\[(\d+)†[^\]]*\]/g, "[$1]")
 		.replace(/[([]CARD\s*(\d+)[)\]]/g, "[$1]")
-		.replace(/\b(?:CARD|[ATV])[ \t]*(?=\[\d+\])/g, "")
+		.replace(/\[\s*(\[\d+\])\s*\]/g, "$1")
+		.replace(/\b(?:CARD|[ATV])\s*(?=\[\d+\])/g, "")
 		.replace(/\bCARD\b/g, { en: "note", es: "nota", he: "הערה", fr: "note" }[locale])
 		.replace(/[ \t]*\(\s*\p{Pd}{2,}\s*\)/gu, "")
 		.replace(/\(\s*\p{Pd}{2,}\s*(?=\[\d+\])/gu, "(")
@@ -200,6 +201,7 @@ export function checkAnswer(
 	evidence = "",
 ): AnswerCheck {
 	const cleaned = raw
+		.replace(/^[\s\S]*<\|start\|>assistant<\|channel\|>final<\|message\|>/, "")
 		.replace(/[\u200B-\u200D\u2060\uFEFF]/g, "")
 		.replace(/[ \t]*\[([VAT])(\d+)\]/gi, (marker, _, n) => Number(n) <= evidenceCount ? marker.replace(/[VAT]/i, "") : "")
 		.replace(/[ \t]*\[[^\d\]\n]+\](?!\()/g, "");

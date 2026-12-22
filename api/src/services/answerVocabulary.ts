@@ -17,17 +17,27 @@ const names = new Map([
 const corpusNames = new Map([
 	["leviticus", "Vayikrá"],
 	["hebrews", "Ivrim"],
+	["isaiah", "Yeshayahu"],
+	["jeremiah", "Yirmeyahu"],
 ]);
 
-for (const book of books) {
-	const name = corpusNames.get(book.id) ?? book.hebrew_transliteration;
-	if (book.id === "hebrews") names.set(book.hebrew_transliteration, name);
-	for (const title of [book.dict?.en ?? book.name, book.dict?.es ?? book.spanish_name]) {
-		names.set(title.replace(/^(.+?) ?(\d)$/, "$2 $1"), name);
-	}
+const transliterated = new Set([
+	"genesis", "exodus", "numbers", "deuteronomy", "joshua", "psalms", "proverbs", "ezra", "james",
+]);
+
+function numbered(title: string) {
+	return title.replace(/^(.+?) ?(\d)$/, "$2 $1");
 }
 
-const vocabulary = new RegExp(`(?<![\\p{L}\\p{M}\\d])(?:${[...names.keys()].join("|")})(?![\\p{L}\\p{M}\\d])`, "gu");
+for (const book of books) {
+	const spanish = numbered(book.dict?.es ?? book.spanish_name);
+	const name = corpusNames.get(book.id) ?? (transliterated.has(book.id) ? book.hebrew_transliteration : spanish);
+	names.set(book.hebrew_transliteration, name);
+	names.set(numbered(book.dict?.en ?? book.name), name);
+	names.set(spanish, name);
+}
+
+const vocabulary = new RegExp(`(?<![\\p{L}\\p{M}\\d])(?:${[...names.keys()].sort((a, b) => b.length - a.length).join("|")})(?![\\p{L}\\p{M}\\d])`, "gu");
 const protectedSpan = new RegExp(`${QUOTES.source}|‘[^’]+’|(?<!\\p{L})'[^']+'|\\[[^\\]]*\\]`, "gu");
 const hebrewWord = /[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]*/gu;
 
@@ -71,6 +81,7 @@ export function normalizeVocabulary(text: string, evidence: string): string {
 
 	function prose(part: string): string {
 		return part
+			.replace(/\b([Tt])arjeta(?=\s+(?:indica|dice|señala|explica|menciona|afirma|describe|enseña|muestra|recoge|\[\d+\]))/gu, (_, initial) => initial === "T" ? "Nota" : "nota")
 			.replace(vocabulary, name => names.get(name)!)
 			.replace(/(?<![\p{L}\p{M}]|[Uu]n |[Oo]tro |[Ff]also )Dios(?![\p{L}\p{M}]| de (?!Israel\b|Avraham\b|Yaakov\b|Isaac\b)| falso\b| ajeno\b)/gu, "Elohim")
 			.replace(/(?<![א-ת\p{M}])\p{M}+(?=[א-ת])/gu, "")

@@ -357,10 +357,8 @@ function openIndex(file: string, digest: CorpusDigest, revision: string): Knowle
 				best.set(row.id, { id: row.id, sourceId: row.source_id, kind: row.kind, score: row.score });
 			}
 		}
-		if (references.length > 1) {
-			focuses.add(`text: (${references.join(" AND ")})`);
-			for (const reference of references) focuses.add(reference);
-		}
+		if (references.length > 1) focuses.add(`text: (${references.join(" AND ")})`);
+		for (const reference of references) focuses.add(reference);
 		if (parts.length > 1) for (const part of parts) focuses.add(ftsQuery(part));
 		for (const match of new Set([...focuses, ...queries.map(ftsQuery)])) {
 			if (!match) continue;

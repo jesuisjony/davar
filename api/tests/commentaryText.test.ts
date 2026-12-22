@@ -5,6 +5,7 @@ import {
 	answerLocale,
 	answerSystem,
 	classifyQuestion,
+	COMMENTARY_INSTRUCTIONS,
 	COMMENTARY_PROMPT_VERSION,
 	dropEditorial,
 	isEditorial,
@@ -113,7 +114,7 @@ test("missing evidence overrides the usual answer outline", () => {
 });
 
 test("definition answers include a cited breakdown, usage and the teacher's reading", () => {
-	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v6");
+	expect(COMMENTARY_PROMPT_VERSION).toBe("grounded-knowledge-v7");
 	const definition = answerSystem("definition", "es");
 	expect(definition).toContain("Word breakdown");
 	expect(definition).toContain("Tanaj or Besorah");
@@ -169,5 +170,14 @@ test("Ask cleans evidence labels and broken markers while preserving citation nu
 		["A veces (A [2]) T [1] V [2].", "A veces [2] [1] [2]."],
 	] as const) {
 		expect(checkAnswer(draft, 2, "es").text).toBe(expected);
+	}
+});
+
+test("Ask and MCP check lexical claims, comparisons and sentence boundaries against citations", () => {
+	for (const prompt of [answerSystem("definition", "es"), answerSystem("general", "es"), COMMENTARY_INSTRUCTIONS]) {
+		expect(prompt).toContain("Keep each root with its own gloss");
+		expect(prompt).toContain("Preserve approximate meanings");
+		expect(prompt).toContain("Compare parallel table rows");
+		expect(prompt).toContain("Never splice a command into indirect speech");
 	}
 });

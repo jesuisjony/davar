@@ -54,3 +54,17 @@ test("a speaker is distinct from a book unless its chapter is also requested", a
 	expect(ids("¿Qué dice Juan en Mateo 3:11?")).not.toContain(note);
 	expect(ids("¿Qué dice Juan en Mateo 3:11 y en Juan 6?")).toContain(note);
 });
+
+test("Yaakov 2 finds Santiago verse tags in topical notes across rewrites", async () => {
+	const dir = mkdtempSync(join(tmpdir(), "chapter-"));
+	cpSync(join(root, "shaul"), dir, { recursive: true });
+	const folder = join(dir, "content", "besorah");
+	for (const [slug, text] of [["study", "#santiago_2_17"], ["other", "fe y obras"]] as const) {
+		writeFileSync(join(folder, slug + ".md"), `---\ntitle: "${slug}"\ntags: []\n---\n\n# Tesis\n\nGeneral thesis\n\n## Study\n\n${text} ${"Study material. ".repeat(35)}`);
+	}
+	const notes = indexFromDocuments(await readShaulCheckout(dir), dir, "fixture");
+	for (const queries of [[], ["fe y obras"], ["Juan 14"]]) {
+		const items = notes.evidence({ question: "¿Qué dice Yaakov 2 sobre la fe y las obras?", queries, reference: null });
+		expect(items[0]?.source.title).toBe("study");
+	}
+});
