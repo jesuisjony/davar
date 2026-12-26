@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.83.1](https://github.com/jesuisjony/davar/compare/v1.83.0...v1.83.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **assemblies:** show notification and endorsement results on web and mobile ([#694](https://github.com/jesuisjony/davar/issues/694)) ([27c7fe5](https://github.com/jesuisjony/davar/commit/27c7fe54e552dae831071a81b8a604a95a8f6615))
+
 ## [1.83.0](https://github.com/jesuisjony/davar/compare/v1.82.0...v1.83.0) (2026-12-26)
 
 
