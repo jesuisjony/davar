@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.7](https://github.com/jesuisjony/davar/compare/v1.81.6...v1.81.7) (2026-12-26)
+
+
+### Bug Fixes
+
+* **calendar:** show biblical dates first in Moadim and derive Shavuot ([#679](https://github.com/jesuisjony/davar/issues/679)) ([0b9c9c0](https://github.com/jesuisjony/davar/commit/0b9c9c0ba514c5a435778854efe132935ff247c1))
+
 ## [1.81.6](https://github.com/jesuisjony/davar/compare/v1.81.5...v1.81.6) (2026-12-22)
 
 
