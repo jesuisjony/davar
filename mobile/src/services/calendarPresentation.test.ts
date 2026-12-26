@@ -9,7 +9,7 @@ import {
   formatTimeCity,
   gregorianDateCaption,
   localSunsetClock,
-  moedRowSubtitle,
+  moedRowDates,
   readingCalendarDay,
   readingCalendarPill,
 } from "@davar/shared/calendarPresentation";
@@ -138,7 +138,7 @@ describe("calendar presentation", () => {
     );
     expect(gregorianDateCaption("not-a-date", "en", copy)).toBe("not-a-date");
   });
-  test("a confirmed moed subtitle leads with the civil date and keeps the biblical label", () => {
+  test("moed dates keep the biblical label first and civil date second", () => {
     const copy = (
       key: string,
       params?: Record<string, string | number>,
@@ -151,24 +151,34 @@ describe("calendar presentation", () => {
         return `${params?.month} ${params?.first}\u2013${params?.last}`;
       return key;
     };
+    const dates = (days: CalendarDay[], language: "en" | "es" | "he") =>
+      moedRowDates({ days }, language, copy);
     const pesach = day();
-    expect(moedRowSubtitle([pesach], "en", copy)).toBe("April 2 · Aviv 14");
-    expect(moedRowSubtitle([pesach], "es", copy)).toBe("2 de abril · Aviv 14");
-    expect(moedRowSubtitle([pesach], "he", copy)).toBe("2 באפריל · Aviv 14");
-    expect(moedRowSubtitle([], "en", copy)).toBeNull();
+    expect(dates([pesach], "en")).toEqual({
+      biblical: "Aviv 14",
+      civil: "April 2",
+    });
+    expect(dates([pesach], "es")).toEqual({
+      biblical: "Aviv 14",
+      civil: "2 de abril",
+    });
+    expect(dates([pesach], "he")).toEqual({
+      biblical: "Aviv 14",
+      civil: "2 באפריל",
+    });
+    expect(dates([], "en")).toBeNull();
     expect(
-      moedRowSubtitle(
+      dates(
         [
           day({
             biblical: { day: null, month_id: null, month_ordinal: null },
           }),
         ],
         "en",
-        copy,
       ),
-    ).toBe("April 2");
+    ).toEqual({ biblical: null, civil: "April 2" });
     expect(
-      moedRowSubtitle(
+      dates(
         [
           day({
             civil_date: "2026-04-03",
@@ -180,20 +190,18 @@ describe("calendar presentation", () => {
           }),
         ],
         "en",
-        copy,
       ),
-    ).toBe("April 3 \u2013 April 9 · Aviv 15\u201321");
+    ).toEqual({ biblical: "Aviv 15–21", civil: "April 3 – April 9" });
     expect(
-      moedRowSubtitle(
+      dates(
         [
           day({
             biblical: { day: 14, month_id: null, month_ordinal: null },
           }),
         ],
         "en",
-        copy,
       ),
-    ).toBe("April 2 · Day 14");
+    ).toEqual({ biblical: "Day 14", civil: "April 2" });
   });
   test("annual Shavuot is dated from the confirmed fifty-day count even without a May month sighting", () => {
     const shavuot = day({
@@ -215,6 +223,36 @@ describe("calendar presentation", () => {
         },
       ],
     });
+    const ziv = day({
+      civil_date: "2026-05-18",
+      biblical: { day: 30, month_id: "ziv", month_ordinal: 2 },
+      events: [],
+    });
+    const dates = (preceding: CalendarDay[], language: "en" | "es" = "en") => {
+      const row = annualMoadim(
+        { ...calendar(), days: [...preceding, shavuot] },
+        2026,
+      ).find((row) => row.id === "shavuot");
+      if (!row) throw new Error("Missing Shavuot");
+      return moedRowDates(row, language, translate.bind(null, language));
+    };
+    expect(dates([ziv])).toEqual({
+      biblical: "Third month 6",
+      civil: "May 24",
+    });
+    expect(dates([ziv], "es")).toEqual({
+      biblical: "Tercer mes 6",
+      civil: "24 de mayo",
+    });
+    expect(dates([])).toEqual({ biblical: null, civil: "May 24" });
+    expect(dates([{ ...ziv, month_status: "pending" }])?.biblical).toBeNull();
+    expect(dates([{ ...ziv, civil_date: "2026-04-24" }])?.biblical).toBeNull();
+    expect(
+      dates([
+        { ...ziv, biblical: { day: 30, month_id: null, month_ordinal: null } },
+      ])?.biblical,
+    ).toBe("Month ? 6");
+    expect(shavuot.biblical.day).toBeNull();
     expect(confirmedMoadim(shavuot)).toEqual(["shavuot"]);
     expect(
       annualMoadim(calendar(shavuot), 2026).find((row) => row.id === "shavuot")

@@ -322,15 +322,11 @@ for (const language of ["en", "es", "he"] as const) {
 		expect(
 			ui.getByText(translate(language, "calendar.events.pesach")),
 		).toBeTruthy();
-		expect(
-			ui.getByText(
-				{
-					en: "April 2 · Aviv 14",
-					es: "2 de abril · Aviv 14",
-					he: "2 באפריל · 14 אביב",
-				}[language],
-			),
-		).toBeTruthy();
+		const biblical = ui.getByText(language === "he" ? "14 אביב" : "Aviv 14");
+		const civil = ui.getByText(
+			{ en: "April 2", es: "2 de abril", he: "2 באפריל" }[language],
+		);
+		expect(biblical.nextElementSibling).toBe(civil);
 		expect(
 			ui.getByText(translate(language, "calendar.awaitingDates")),
 		).toBeTruthy();
@@ -358,7 +354,9 @@ test("opening the calendar prefetches the year so Moadim shows the civil date", 
 	);
 	expect(ui.queryByRole("status")).toBeNull();
 	expect(ui.getByText(translate("en", "calendar.events.pesach"))).toBeTruthy();
-	expect(ui.getByText("April 2 · Aviv 14")).toBeTruthy();
+	expect(ui.getByText("Aviv 14").nextElementSibling).toBe(
+		ui.getByText("April 2"),
+	);
 });
 
 test("day navigation keeps today on the current day and names the weekday beside it", async () => {
