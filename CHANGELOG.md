@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.83.0](https://github.com/jesuisjony/davar/compare/v1.82.0...v1.83.0) (2026-12-26)
+
+
+### Features
+
+* **mobile:** edit Assemblies profiles and show linked identities in Settings ([#693](https://github.com/jesuisjony/davar/issues/693)) ([21f6208](https://github.com/jesuisjony/davar/commit/21f620847519ea002e273987d48d7918b49c48fb))
+
+
+### Bug Fixes
+
+* **web:** center Assemblies onboarding and home ([#688](https://github.com/jesuisjony/davar/issues/688)) ([b41937e](https://github.com/jesuisjony/davar/commit/b41937e640e1b720edbca221d461b6cf5c6ac586))
+
 ## [1.82.0](https://github.com/jesuisjony/davar/compare/v1.81.8...v1.82.0) (2026-12-26)
 
 
