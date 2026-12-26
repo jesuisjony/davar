@@ -644,6 +644,9 @@
         );
         if (!target) return;
         globalThis.__davarReaderFonts = fontsReady;
+        var fallbackReady = fontsReady.then(function () {
+          return new Promise(function (resolve) { setTimeout(resolve, 400); });
+        });
         var handedOff = false;
 
         var slot = {
@@ -658,6 +661,7 @@
             if (first !== "[" && first !== "{") {
               throw new Error("early chapter was not json");
             }
+            slot.payload = JSON.parse(body);
             return body;
           }),
         };
@@ -683,26 +687,27 @@
                 if (first !== "{" && first !== "[") {
                   throw new Error("early translation was not json");
                 }
+                translationSlot.payload = JSON.parse(body);
                 return body;
               }),
             };
             globalThis.__DAVAR_EARLY_TRANSLATION__ = translationSlot;
             // Psalm files count a superscription as a verse, so this line would not match the reader.
-            if (bookId !== "psalms") {
-              translationSlot.promise
-                .then(function (body) {
-                  var text = earlyTranslationText(JSON.parse(body), chapter, target.verse);
-                  if (text) paintEarlyTranslation(text);
-                })
-                .catch(function () {});
-            }
+            Promise.all([translationSlot.promise, fallbackReady])
+              .then(function () {
+                if (handedOff || bookId === "psalms") return;
+                  if (root.childElementCount) return;
+                var text = earlyTranslationText(translationSlot.payload, chapter, target.verse);
+                if (text) paintEarlyTranslation(text);
+              })
+              .catch(function () {});
           }
         }
 
         Promise.all([slot.promise, fontsReady])
-          .then(function (results) {
+          .then(function () {
             if (handedOff) return;
-            var verses = JSON.parse(results[0]);
+            var verses = slot.payload;
             if (!Array.isArray(verses) || verses.length === 0) return;
             var row = verses[0];
             for (var index = 0; index < verses.length; index += 1) {
@@ -777,12 +782,6 @@
         }
         var observer = new MutationObserver(function () {
           if (!root.querySelector(".word-interactive")) return;
-          if (
-            !earlyHidesTranslation(stored) &&
-            !root.querySelector("[data-translation-settled]")
-          ) {
-            return;
-          }
           hideEarlyVerse();
         });
         observer.observe(root, { childList: true, subtree: true });

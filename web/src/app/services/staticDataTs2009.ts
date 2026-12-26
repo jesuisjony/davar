@@ -89,6 +89,7 @@ const normalizePsalmsTs2009VerseMap = (
 };
 
 type EarlyTranslationSlot = {
+	payload?: RawTs2009BookPayload;
 	path: string;
 	promise: Promise<string>;
 };
@@ -108,6 +109,7 @@ const readEarlyTs2009Book = async (
 	const slot = earlyTranslationSlot();
 	if (!slot || slot.path !== `/${ts2009ApiBookPath(fileStem)}`) return null;
 	try {
+		if (slot.payload) return slot.payload;
 		const body = await slot.promise;
 		const first = body.trimStart().charAt(0);
 		if (first !== "{" && first !== "[") return null;
@@ -226,6 +228,13 @@ const earlySlotMatchesBook = (bookId: string): boolean => {
 		(fileStem) => slot.path === `/${ts2009ApiBookPath(fileStem)}`,
 	);
 };
+
+export function peekEarlyTs2009Chapter(bookId: string, chapter: number) {
+	const slot = earlyTranslationSlot();
+	if (!slot?.payload || !earlySlotMatchesBook(bookId)) return null;
+	const record = ts2009ChapterVerseRecord(slot.payload, chapter);
+	return record ? verseMapFromRecord(bookId, chapter, record) : null;
+}
 
 const loadTs2009ChapterFromBookFile = async (
 	bookId: string,

@@ -10,6 +10,7 @@ import { NeumorphCard } from "./components/NeumorphCard";
 import { SandboxBanner } from "./components/SandboxBanner";
 import { Skeleton } from "./components/ui/skeleton";
 import { VerseDisplay } from "./components/VerseDisplay";
+import { useInitialReaderPaint } from "./features/reader/useInitialReaderPaint";
 import { useReaderChrome } from "./features/reader/useReaderChrome";
 import { useReaderPreferences } from "./features/reader/useReaderPreferences";
 import { useReaderRoute } from "./features/reader/useReaderRoute";
@@ -112,6 +113,10 @@ export default function App() {
 		greekAvailable,
 		t,
 	});
+	const showChrome = useInitialReaderPaint(
+		currentScreen !== "verse" ||
+			(Boolean(currentVerseData) && (hebrewOnly || !translationPending)),
+	);
 	const {
 		handleSeferModeChange,
 		handleHebrewOnlyChange,
@@ -240,6 +245,7 @@ export default function App() {
 
 	return (
 		<div
+			data-reader-pending={showChrome ? undefined : ""}
 			className={`min-h-screen ${isScrollNavigationActive ? "flex flex-col" : ""}`}
 			style={{
 				backgroundColor: "var(--background)",
