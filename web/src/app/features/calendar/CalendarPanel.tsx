@@ -9,7 +9,7 @@ import {
 	formatTimeCity,
 	gregorianDateCaption,
 	localSunsetClock,
-	moedRowSubtitle,
+	moedRowDates,
 } from "@davar/shared/calendarPresentation";
 import { calendarIsOutdated } from "@davar/shared/calendarRefresh";
 import {
@@ -60,6 +60,7 @@ function Caption({ children }: { children: ReactNode }) {
 function Row({
 	icon: Icon,
 	title,
+	biblicalDate,
 	subtitle,
 	hint,
 	onClick,
@@ -67,6 +68,7 @@ function Row({
 }: {
 	icon: LucideIcon;
 	title: string;
+	biblicalDate?: string | null;
 	subtitle?: string;
 	hint?: string;
 	onClick?: () => void;
@@ -82,6 +84,7 @@ function Row({
 			/>
 			<span className="flex min-w-0 flex-1 flex-col gap-[3px] text-start">
 				<span className="text-sm font-medium">{title}</span>
+				{biblicalDate ? <span className="text-sm">{biblicalDate}</span> : null}
 				{hint ? <span className="sr-only">{hint}</span> : null}
 				{subtitle ? (
 					<span className="text-xs leading-[18px] text-[var(--text-secondary)]">
@@ -179,17 +182,18 @@ export function CalendarPanel({ language }: { language: AppLanguage }) {
 		</header>
 	);
 
-	const moedRow = (row: (typeof rows)[number]) => (
-		<Row
-			key={row.id}
-			icon={icons[row.icon]}
-			title={t(`calendar.events.${row.id}`)}
-			subtitle={
-				moedRowSubtitle(row.days, language, t) ??
-				t("calendar.awaitingConfirmation")
-			}
-		/>
-	);
+	const moedRow = (row: (typeof rows)[number]) => {
+		const dates = moedRowDates(row, language, t);
+		return (
+			<Row
+				key={row.id}
+				icon={icons[row.icon]}
+				title={t(`calendar.events.${row.id}`)}
+				biblicalDate={dates?.biblical}
+				subtitle={dates?.civil ?? t("calendar.awaitingConfirmation")}
+			/>
+		);
+	};
 	let content: ReactNode;
 	if (!restored) content = <p role="status">{t("calendar.loading")}</p>;
 	else if (view === "city")

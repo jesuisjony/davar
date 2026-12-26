@@ -88,6 +88,7 @@ function Caption({
 function Row({
   icon: Icon,
   title,
+  biblicalDate,
   subtitle,
   accessibilitySubtitle,
   onPress,
@@ -95,6 +96,7 @@ function Row({
 }: {
   icon: LucideIcon;
   title: string;
+  biblicalDate?: string | null;
   subtitle?: string;
   accessibilitySubtitle?: string;
   onPress?: () => void;
@@ -116,6 +118,18 @@ function Row({
         >
           {title}
         </Text>
+        {biblicalDate ? (
+          <Text
+            style={{
+              fontSize: 14,
+              color: colors.textPrimary,
+              textAlign: rtl ? "right" : "left",
+              writingDirection: rtl ? "rtl" : "ltr",
+            }}
+          >
+            {biblicalDate}
+          </Text>
+        ) : null}
         {subtitle ? (
           <Caption accent={Icon === Sunset}>{subtitle}</Caption>
         ) : null}
@@ -141,7 +155,11 @@ function Row({
   return onPress ? (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={[title, accessibilitySubtitle ?? subtitle]
+      accessibilityLabel={[
+        title,
+        biblicalDate,
+        accessibilitySubtitle ?? subtitle,
+      ]
         .filter(Boolean)
         .join(", ")}
       onPress={onPress}
@@ -489,17 +507,18 @@ export default function CalendarScreen() {
         <View>
           {yearRows
             .filter((row) => row.days.length)
-            .map((row) => (
-              <Row
-                key={row.id}
-                icon={moedIcons[row.icon]}
-                title={t(`calendar.events.${row.id}`)}
-                subtitle={
-                  moedRowSubtitle(row.days, language, t) ??
-                  t("calendar.awaitingConfirmation")
-                }
-              />
-            ))}
+            .map((row) => {
+              const dates = moedRowDates(row, language, t);
+              return (
+                <Row
+                  key={row.id}
+                  icon={moedIcons[row.icon]}
+                  title={t(`calendar.events.${row.id}`)}
+                  biblicalDate={dates?.biblical}
+                  subtitle={dates?.civil ?? t("calendar.awaitingConfirmation")}
+                />
+              );
+            })}
         </View>
         {yearRows.some((row) => !row.days.length) ? (
           <View style={{ gap: 6 }}>
