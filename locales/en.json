@@ -251,6 +251,8 @@
       "title": "Leader verification",
       "intro": "Two verified leaders must independently endorse you. A decline requires support.",
       "creationRequirement": "Creation requires endorsement or operator verification.",
+      "empty": "No endorsement requests.",
+      "noLeaders": "No leaders found.",
       "findLabel": "Find a verified leader",
       "find": "Find leader",
       "ask": "Ask {name} to endorse",
@@ -276,6 +278,9 @@
       "linkTelegram": "Link Telegram in your account before sharing your contact.",
       "telegramNotifications": "Telegram notifications",
       "disableTelegramNotifications": "Disable Telegram notifications",
+      "loading": "Loading…",
+      "noNotifications": "No notifications yet.",
+      "unread": "Unread",
       "notifications": "Notifications"
     },
     "notifications": {

@@ -5,6 +5,7 @@ import { telegram } from "@davar/shared/telegram";
 import { PillToggle } from "../../components/PillToggle";
 import {
 	Calendar,
+	ChevronDown,
 	Link2,
 	LockKeyhole,
 	MapPin,
@@ -34,6 +35,8 @@ import {
 	createAssemblyLabel,
 	endorsementStateLabel,
 	hasAssemblyLocation,
+	type ListState,
+	loadList,
 	notificationText,
 	type PinnedAssemblies,
 	unpinnedAssemblies,
@@ -100,9 +103,15 @@ export function AssembliesWorkspace({
 	const [establishedYear, setEstablishedYear] = useState("");
 	const [meeting, setMeeting] = useState("");
 	const [endorser, setEndorser] = useState("");
-	const [leaders, setLeaders] = useState<AssemblyLeader[]>([]);
-	const [endorsements, setEndorsements] = useState<Endorsement[]>([]);
-	const [notifications, setNotifications] = useState<AccountNotification[]>([]);
+	const [leaders, setLeaders] = useState<ListState<AssemblyLeader>>({
+		status: "closed",
+	});
+	const [endorsements, setEndorsements] = useState<ListState<Endorsement>>({
+		status: "closed",
+	});
+	const [notifications, setNotifications] = useState<
+		ListState<AccountNotification>
+	>({ status: "closed" });
 	const [pinned, setPinned] = useState<PinnedAssemblies>({ status: "loading" });
 
 	async function run(action: () => Promise<void>) {
@@ -134,6 +143,65 @@ export function AssembliesWorkspace({
 			{label}
 		</button>
 	);
+
+	function disclosure<T>(
+		label: string,
+		state: ListState<T>,
+		setState: (state: ListState<T>) => void,
+		open: () => Promise<void>,
+	) {
+		const expanded = state.status !== "closed";
+		return (
+			<button
+				type="button"
+				disabled={busy}
+				aria-expanded={expanded}
+				onClick={() => {
+					if (expanded) setState({ status: "closed" });
+					else void open();
+				}}
+				className="qahal-quiet"
+			>
+				{label}
+				<ChevronDown
+					aria-hidden="true"
+					size={16}
+					className={expanded ? "rotate-180" : ""}
+				/>
+			</button>
+		);
+	}
+
+	function listFeedback<T>(state: ListState<T>, empty: string) {
+		if (state.status === "error")
+			return (
+				<p role="alert" className="text-sm text-[var(--destructive)]">
+					{t(state.message)}
+				</p>
+			);
+		if (
+			state.status === "loading" ||
+			(state.status === "ready" && !state.items.length)
+		) {
+			return (
+				<p role="status" className="text-sm text-[var(--text-secondary)]">
+					{state.status === "loading"
+						? t("assemblies.workspace.loading")
+						: empty}
+				</p>
+			);
+		}
+		return null;
+	}
+
+	function refreshEndorsements() {
+		return loadList(setEndorsements, async () => {
+			const result = await productApi.request<{ endorsements: Endorsement[] }>(
+				"/endorsements",
+			);
+			return result.endorsements;
+		});
+	}
 
 	async function save(body: unknown) {
 		onAccount(
@@ -931,17 +999,20 @@ export function AssembliesWorkspace({
 											<input
 												aria-label={t("assemblies.endorsements.findLabel")}
 												value={endorser}
-												onChange={(e) => setEndorser(e.target.value)}
+												onChange={(e) => {
+													setEndorser(e.target.value);
+													setLeaders({ status: "closed" });
+												}}
 												className="qahal-input"
 											/>
 										</span>
 									</label>
 									<button
 										type="button"
-										disabled={busy}
+										disabled={busy || leaders.status === "loading"}
 										onClick={() =>
-											void run(async () =>
-												setLeaders(await assembliesApi.leaders(endorser)),
+											void loadList(setLeaders, () =>
+												assembliesApi.leaders(endorser),
 											)
 										}
 										className="qahal-primary"
@@ -949,129 +1020,135 @@ export function AssembliesWorkspace({
 										{t("assemblies.endorsements.find")}
 									</button>
 								</div>
-								{leaders.map((leader) => (
-									<div key={leader.id} className="mt-2">
-										<button
-											type="button"
-											disabled={busy}
-											onClick={() =>
-												void run(async () => {
-													await productApi.request("/endorsements", {
-														method: "POST",
-														body: { leader_id: leader.id },
-													});
-													setLeaders((rows) =>
-														rows.filter((row) => row.id !== leader.id),
-													);
-												})
-											}
-											className="qahal-quiet"
-										>
-											{leader.name} · {leader.city || ""}
-										</button>
-									</div>
-								))}
-							</details>
-						) : null}
-
-						<div className="flex flex-wrap items-center gap-6">
-							{canSeeEndorsements(account) ? (
-								<button
-									type="button"
-									disabled={busy}
-									onClick={() =>
-										void run(async () =>
-											setEndorsements(
-												(
-													await productApi.request<{
-														endorsements: Endorsement[];
-													}>("/endorsements")
-												).endorsements,
-											),
-										)
-									}
-									className="qahal-quiet"
-								>
-									{t("assemblies.endorsements.requests")}
-								</button>
-							) : null}
-
-							<button
-								type="button"
-								disabled={busy}
-								onClick={() =>
-									void run(async () =>
-										setNotifications(
-											(
-												await productApi.request<{
-													notifications: AccountNotification[];
-												}>("/account/notifications")
-											).notifications,
-										),
-									)
-								}
-								className="qahal-quiet"
-							>
-								{t("assemblies.workspace.notifications")}
-							</button>
-						</div>
-
-						{endorsements.map((item) => (
-							<div key={item.id} className="qahal-fact">
-								<span className="text-[14px]">
-									{item.applicant_name} · {item.leader_name} ·{" "}
-									{t(endorsementStateLabel(item.state))}
-								</span>
-								{item.can_decide ? (
-									<span className="flex items-center gap-4">
-										{(["accepted", "declined"] as const).map((state) => (
+								{listFeedback(leaders, t("assemblies.endorsements.noLeaders"))}
+								{leaders.status === "ready" &&
+									leaders.items.map((leader) => (
+										<div key={leader.id} className="mt-2">
 											<button
-												key={state}
 												type="button"
 												disabled={busy}
 												onClick={() =>
 													void run(async () => {
-														await productApi.request(
-															`/endorsements/${item.id}`,
-															{
-																method: "PATCH",
-																body: { state },
-															},
-														);
-														setEndorsements(
-															(
-																await productApi.request<{
-																	endorsements: Endorsement[];
-																}>("/endorsements")
-															).endorsements,
-														);
-														onAccount(
-															await productApi.request<Account>("/account"),
-														);
+														await productApi.request("/endorsements", {
+															method: "POST",
+															body: { leader_id: leader.id },
+														});
+														setLeaders((current) => {
+															if (current.status !== "ready") return current;
+															const items = current.items.filter(
+																(row) => row.id !== leader.id,
+															);
+															return items.length
+																? { status: "ready", items }
+																: { status: "closed" };
+														});
 													})
 												}
 												className="qahal-quiet"
 											>
-												{t(
-													state === "accepted"
-														? "assemblies.endorsements.accept"
-														: "assemblies.endorsements.decline",
-												)}
+												{leader.name} · {leader.city || ""}
 											</button>
-										))}
-									</span>
-								) : null}
-							</div>
-						))}
+										</div>
+									))}
+							</details>
+						) : null}
 
-						{notifications.map((n) => (
-							<p
-								key={n.id}
-								className="text-[14px] text-[var(--text-secondary)]"
-							>
-								{t(notificationText(n.kind))}
-							</p>
-						))}
+						{canSeeEndorsements(account) ? (
+							<section className="space-y-2">
+								{disclosure(
+									t("assemblies.endorsements.requests"),
+									endorsements,
+									setEndorsements,
+									refreshEndorsements,
+								)}
+								{listFeedback(endorsements, t("assemblies.endorsements.empty"))}
+								{endorsements.status === "ready" &&
+									endorsements.items.map((item) => (
+										<div key={item.id} className="qahal-fact">
+											<span className="text-[14px]">
+												{item.applicant_name} · {item.leader_name} ·{" "}
+												{t(endorsementStateLabel(item.state))}
+											</span>
+											{item.can_decide ? (
+												<span className="flex items-center gap-4">
+													{(["accepted", "declined"] as const).map((state) => (
+														<button
+															key={state}
+															type="button"
+															disabled={busy}
+															onClick={() =>
+																void run(async () => {
+																	await productApi.request(
+																		`/endorsements/${item.id}`,
+																		{
+																			method: "PATCH",
+																			body: { state },
+																		},
+																	);
+																	await refreshEndorsements();
+																	onAccount(
+																		await productApi.request<Account>(
+																			"/account",
+																		),
+																	);
+																})
+															}
+															className="qahal-quiet"
+														>
+															{t(
+																state === "accepted"
+																	? "assemblies.endorsements.accept"
+																	: "assemblies.endorsements.decline",
+															)}
+														</button>
+													))}
+												</span>
+											) : null}
+										</div>
+									))}
+							</section>
+						) : null}
+						<section className="space-y-2">
+							{disclosure(
+								t("assemblies.workspace.notifications"),
+								notifications,
+								setNotifications,
+								() =>
+									loadList(setNotifications, async () => {
+										const result = await productApi.request<{
+											notifications: AccountNotification[];
+										}>("/account/notifications");
+										return result.notifications;
+									}),
+							)}
+							{listFeedback(
+								notifications,
+								t("assemblies.workspace.noNotifications"),
+							)}
+							{notifications.status === "ready" &&
+								notifications.items.map((n) => (
+									<div key={n.id} className="qahal-fact flex-wrap">
+										<p className="flex items-center gap-2 text-sm">
+											{n.read_at === null ? (
+												<span
+													role="img"
+													aria-label={t("assemblies.workspace.unread")}
+													className="size-2 shrink-0 rounded-full bg-[var(--accent)]"
+												/>
+											) : null}
+											{t(notificationText(n.kind))}
+										</p>
+										<time
+											dateTime={n.created_at}
+											className="text-[13px] text-[var(--text-secondary)]"
+										>
+											{new Date(n.created_at).toLocaleDateString(language, {
+												dateStyle: "medium",
+											})}
+										</time>
+									</div>
+								))}
+						</section>
 					</div>
 				) : null}
 				{leaveTarget ? (

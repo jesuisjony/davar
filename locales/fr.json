@@ -251,6 +251,8 @@
       "title": "Vérification des responsables",
       "intro": "Deux responsables vérifiés doivent vous recommander séparément. En cas de refus, contactez l’assistance.",
       "creationRequirement": "Pour créer une assemblée, il faut une recommandation ou une vérification par l’équipe.",
+      "empty": "Aucune demande de recommandation.",
+      "noLeaders": "Aucun responsable trouvé.",
       "findLabel": "Trouver un responsable vérifié",
       "find": "Rechercher un responsable",
       "ask": "Demander une recommandation à {name}",
@@ -276,6 +278,9 @@
       "linkTelegram": "Associez Telegram à votre compte avant de partager votre contact.",
       "telegramNotifications": "Notifications Telegram",
       "disableTelegramNotifications": "Désactiver les notifications Telegram",
+      "loading": "Chargement…",
+      "noNotifications": "Aucune notification pour le moment.",
+      "unread": "Non lue",
       "notifications": "Notifications"
     },
     "notifications": {

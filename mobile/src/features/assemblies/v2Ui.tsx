@@ -360,6 +360,7 @@ export function QuietButton({
 	onPress,
 	disabled = false,
 	centered = false,
+	expanded,
 	testID,
 }: {
 	label: string;
@@ -367,6 +368,7 @@ export function QuietButton({
 	onPress: () => void;
 	disabled?: boolean;
 	centered?: boolean;
+	expanded?: boolean;
 	testID?: string;
 }) {
 	const { colors, rtl } = useProductStyle();
@@ -375,6 +377,7 @@ export function QuietButton({
 			testID={testID}
 			accessibilityRole="button"
 			accessibilityLabel={accessibilityLabel}
+			accessibilityState={{ expanded, disabled }}
 			disabled={disabled}
 			onPress={onPress}
 			style={({ pressed }) => ({

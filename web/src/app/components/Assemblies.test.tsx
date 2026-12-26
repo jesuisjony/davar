@@ -734,6 +734,38 @@ describe("Assemblies leader path and notifications", () => {
 			cleanup();
 		}
 	});
+	async function openMine(account: Account) {
+		const ui = render(workspace(account));
+		fireEvent.click(ui.getByRole("button", { name: "My assemblies" }));
+		await ui.findByText("You have not joined an assembly yet.");
+		return ui;
+	}
+
+	test("endorsement requests open, report an empty list and close", async () => {
+		const ui = await openMine(verified);
+		request.mockResolvedValueOnce({ endorsements: [] } as never);
+		const toggle = ui.getByRole("button", { name: "Endorsement requests" });
+		expect(toggle.getAttribute("aria-expanded")).toBe("false");
+		fireEvent.click(toggle);
+		expect(toggle.getAttribute("aria-expanded")).toBe("true");
+		expect(ui.getByText("Loading…").getAttribute("role")).toBe("status");
+		expect(await ui.findByText("No endorsement requests.")).toBeTruthy();
+		fireEvent.click(toggle);
+		expect(toggle.getAttribute("aria-expanded")).toBe("false");
+		expect(ui.queryByText("No endorsement requests.")).toBeNull();
+	});
+
+	test("an applicant sees when a leader search finds no matches", async () => {
+		const ui = await openMine(applicant);
+		fireEvent.change(ui.getByLabelText("Find a verified leader"), {
+			target: { value: "Missing" },
+		});
+		expect(ui.queryByText("No leaders found.")).toBeNull();
+		request.mockResolvedValueOnce({ leaders: [] } as never);
+		fireEvent.click(ui.getByRole("button", { name: "Find leader" }));
+		expect(await ui.findByText("No leaders found.")).toBeTruthy();
+	});
+
 	test("an applicant finds a verified leader by name and asks for endorsement", async () => {
 		request.mockImplementation(async (path) => {
 			if (path.startsWith("/assemblies/leaders"))
@@ -825,14 +857,38 @@ describe("Assemblies leader path and notifications", () => {
 		});
 		assign.mockRestore();
 	});
-	test("notifications read as sentences instead of raw kinds", async () => {
+	test("notifications open, close and refresh an empty list on reopen", async () => {
+		const ui = await openMine(reader);
+		const toggle = ui.getByRole("button", { name: "Notifications" });
+		expect(toggle.getAttribute("aria-expanded")).toBe("false");
+		request.mockResolvedValueOnce({ notifications: [] } as never);
+		fireEvent.click(toggle);
+		expect(toggle.getAttribute("aria-expanded")).toBe("true");
+		expect(ui.getByText("Loading…").getAttribute("role")).toBe("status");
+		expect(await ui.findByText("No notifications yet.")).toBeTruthy();
+		fireEvent.click(toggle);
+		expect(toggle.getAttribute("aria-expanded")).toBe("false");
+		expect(ui.queryByText("No notifications yet.")).toBeNull();
+
+		request.mockRejectedValueOnce(new Error("offline"));
+		fireEvent.click(toggle);
+		expect(
+			await ui.findByText("Unable to connect. Please try again."),
+		).toBeTruthy();
+		expect(ui.queryByText("No notifications yet.")).toBeNull();
+		expect(ui.queryByText("Loading…")).toBeNull();
+	});
+
+	test("notifications show localized sentences, dates and unread markers", async () => {
+		const created_at = "2026-01-16T12:00:00Z";
+		const read_at = "2026-01-17T12:00:00Z";
 		request.mockImplementation(async (path) => {
 			if (path === "/account/notifications")
 				return {
 					notifications: [
-						{ id: "n1", kind: "join_accepted" },
-						{ id: "n2", kind: "endorsement_requested" },
-						{ id: "n3", kind: "future_kind" },
+						{ id: "n1", kind: "join_accepted", created_at, read_at: null },
+						{ id: "n2", kind: "endorsement_requested", created_at, read_at },
+						{ id: "n3", kind: "future_kind", created_at, read_at },
 					],
 				} as never;
 			return { assemblies: [local], people: [] } as never;
@@ -849,6 +905,13 @@ describe("Assemblies leader path and notifications", () => {
 		expect(ui.getByText("A leader endorsement was requested.")).toBeTruthy();
 		expect(ui.getByText("Your assemblies have an update.")).toBeTruthy();
 		expect(ui.queryByText(/join accepted|_/)).toBeNull();
+		const date = new Date(created_at).toLocaleDateString("en", {
+			dateStyle: "medium",
+		});
+		expect(ui.getAllByText(date)).toHaveLength(3);
+		expect(ui.getByRole("img", { name: "Unread" })).toBeTruthy();
+		fireEvent.click(ui.getByRole("button", { name: "Notifications" }));
+		expect(ui.queryByText("A membership request was accepted.")).toBeNull();
 	});
 });
 
