@@ -74,10 +74,10 @@ export function createCapabilitiesStore(
 	let owner: string | null = null;
 	let version = 0;
 	let pending: Promise<void> | null = null;
-	let state = { capabilities: BOOTSTRAP_CAPABILITIES, ready: false };
+	let state = { capabilities: BOOTSTRAP_CAPABILITIES, ready: false, resolved: false };
 	const listeners = new Set<() => void>();
 	const publish = (capabilities: ProductCapabilities, ready: boolean) => {
-		state = { capabilities, ready };
+		state = { capabilities, ready, resolved: capabilities !== BOOTSTRAP_CAPABILITIES };
 		for (const listener of listeners) listener();
 	};
 	const key = () => capabilitiesCacheKey(api.baseUrl, owner);
@@ -88,18 +88,23 @@ export function createCapabilitiesStore(
 			.then(() => cache.write(target, JSON.stringify(capabilities)))
 			.catch(() => {});
 	};
-	function hydrate() {
-		if (!cache) return;
+	function hydrate(fallback: ProductCapabilities) {
 		const hydrateVersion = version;
-		const apply = (raw: string | null) => {
-			const capabilities = cachedCapabilities(raw);
-			if (capabilities && hydrateVersion === version && !state.ready) publish(capabilities, false);
-		};
+		let raw: string | null | Promise<string | null>;
 		try {
-			const raw = cache.read(key());
-			if (raw instanceof Promise) raw.then(apply, () => {});
-			else apply(raw);
-		} catch {}
+			raw = cache?.read(key()) ?? null;
+		} catch {
+			raw = null;
+		}
+		if (raw instanceof Promise) {
+			publish(fallback, false);
+			raw.then((value) => {
+				const capabilities = cachedCapabilities(value);
+				if (capabilities && hydrateVersion === version && !state.ready) publish(capabilities, false);
+			}, () => {});
+		} else {
+			publish(cachedCapabilities(raw) ?? fallback, false);
+		}
 	}
 	function refresh(): Promise<void> {
 		if (pending) return pending;
@@ -120,7 +125,7 @@ export function createCapabilitiesStore(
 		pending = request;
 		return request;
 	}
-	hydrate();
+	hydrate(BOOTSTRAP_CAPABILITIES);
 	return {
 		getSnapshot: () => state,
 		subscribe: (listener: () => void) => {
@@ -130,11 +135,11 @@ export function createCapabilitiesStore(
 		refresh,
 		setOwner: (next: string | null) => {
 			if (next === owner) return;
+			const fallback = owner === null ? state.capabilities : BOOTSTRAP_CAPABILITIES;
 			owner = next;
 			version++;
 			pending = null;
-			publish(BOOTSTRAP_CAPABILITIES, false);
-			hydrate();
+			hydrate(fallback);
 			void refresh();
 		},
 	};

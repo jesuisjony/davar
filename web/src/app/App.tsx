@@ -10,12 +10,14 @@ import { NeumorphCard } from "./components/NeumorphCard";
 import { SandboxBanner } from "./components/SandboxBanner";
 import { Skeleton } from "./components/ui/skeleton";
 import { VerseDisplay } from "./components/VerseDisplay";
+import { useInitialReaderPaint } from "./features/reader/useInitialReaderPaint";
 import { useReaderChrome } from "./features/reader/useReaderChrome";
 import { useReaderPreferences } from "./features/reader/useReaderPreferences";
 import { useReaderRoute } from "./features/reader/useReaderRoute";
 import { useReadingModes } from "./features/reader/useReadingModes";
 import { useReadingPosition } from "./features/reader/useReadingPosition";
 import { useScreenNavigation } from "./features/reader/useScreenNavigation";
+import { useTranslationAnchor } from "./features/reader/useTranslationAnchor";
 import { useVerseLibrary } from "./features/reader/useVerseLibrary";
 import { useWordSelection } from "./features/reader/useWordSelection";
 import { WordCard } from "./features/reader/WordCard";
@@ -112,6 +114,10 @@ export default function App() {
 		greekAvailable,
 		t,
 	});
+	const showChrome = useInitialReaderPaint(
+		currentScreen !== "verse" ||
+			(Boolean(currentVerseData) && (hebrewOnly || !translationPending)),
+	);
 	const {
 		handleSeferModeChange,
 		handleHebrewOnlyChange,
@@ -238,8 +244,16 @@ export default function App() {
 		triggerScrollJump,
 	});
 
+	const verseContent = useTranslationAnchor(
+		isScrollNavigationActive && currentVerseData && !hebrewOnly
+			? `${currentBook}:${currentChapter}:${currentVerse}:${language}:${isSplitView}`
+			: null,
+		translationPending,
+	);
+
 	return (
 		<div
+			data-reader-pending={showChrome ? undefined : ""}
 			className={`min-h-screen ${isScrollNavigationActive ? "flex flex-col" : ""}`}
 			style={{
 				backgroundColor: "var(--background)",
@@ -385,7 +399,7 @@ export default function App() {
 										: "verse-panel-centered md:col-span-2"
 								} ${scrollJumpActive ? "verse-panel-jump" : ""}`}
 							>
-								<div className="verse-panel-inner relative">
+								<div ref={verseContent} className="verse-panel-inner relative">
 									{currentVerseData ? (
 										<VerseDisplay
 											onCommentary={askAboutVerse}

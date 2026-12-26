@@ -18,6 +18,7 @@ import {
 	getGreekChapterVerses,
 	getVerseCount,
 	peekChapterVerses,
+	peekEarlyEnglishChapter,
 	peekGreekChapterVerses,
 	prefetchChapterResources,
 	prefetchGreekChapter,
@@ -134,13 +135,28 @@ export function useVerseLibrary({
 				besorahTextVersion,
 				sourceFirst: paintSourceFirst,
 			});
+	const [opening] = useState(() => ({
+		identity: chapterIdentity,
+		verses:
+			paintSourceFirst && language === "en"
+				? peekEarlyEnglishChapter(
+						currentBook,
+						currentChapter,
+						besorahTextVersion,
+					)
+				: null,
+	}));
+	const earlyVerses =
+		opening.identity === chapterIdentity && language === "en"
+			? opening.verses
+			: null;
 	const readerChapter = visibleChapter({
 		publishedIdentity,
 		chapterIdentity,
 		publishedVerses: chapterVerses,
 		publishedTranslationPending: translationPending,
 		publishedLoading: isLoading,
-		peekedFull: chapterPreview.full,
+		peekedFull: chapterPreview.full ?? earlyVerses,
 		peekedSource: chapterPreview.source,
 		translationExpected: paintSourceFirst && Boolean(hebrewTranslationLanguage),
 		hasBook: Boolean(currentBook),
@@ -284,7 +300,8 @@ export function useVerseLibrary({
 			};
 			// Hebrew (or Greek) is enough to put the verse on screen. The translation
 			// file is the whole book, so it must not hold the words back.
-			const sourceFirst = !loadingGreekSource && !translationOnly;
+			const sourceFirst =
+				!loadingGreekSource && !translationOnly && !earlyVerses;
 			const identity = readerChapterIdentity(
 				currentBook,
 				currentChapter,
@@ -308,7 +325,7 @@ export function useVerseLibrary({
 						besorahTextVersion,
 						sourceFirst,
 					});
-			if (!preview.full && !preview.source) {
+			if (!preview.full && !preview.source && !earlyVerses) {
 				setIsLoading(true);
 			}
 			try {
@@ -458,7 +475,7 @@ export function useVerseLibrary({
 				});
 			} catch (error) {
 				if (!isCurrentLoad()) return;
-				if (!preview.full && !preview.source) {
+				if (!preview.full && !preview.source && !earlyVerses) {
 					setPublishedIdentity(identity);
 					setChapterVerses([]);
 					setTranslationPending(false);
@@ -480,6 +497,7 @@ export function useVerseLibrary({
 			isMounted = false;
 		};
 	}, [
+		earlyVerses,
 		besorahLanguage,
 		besorahTextVersion,
 		currentBook,

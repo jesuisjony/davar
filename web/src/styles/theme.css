@@ -642,3 +642,8 @@ html:has(.full-chapter-scroll) {
 .verse-panel-split {
   transform: translateX(-8px);
 }
+
+[data-reader-pending] .app-navigation,
+[data-reader-pending] [data-reader-chrome] {
+  visibility: hidden;
+}
