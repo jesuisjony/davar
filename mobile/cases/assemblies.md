@@ -43,6 +43,15 @@ steps:
   - app.press: "#assemblies-section-discover"
   - app.see: { text: "Linked identities", absent: true }
   - app.see: { testId: assemblies-area-row, timeoutMs: 10000 }
+  - app.see: { text: "No assemblies found for this search." }
+  - app.see: { text: "Try a wider area" }
+  - app.see: { text: "Change area" }
+  - app.press: "#assemblies-tab-online"
+  - app.see: { text: "Refresh assemblies" }
+  - app.see: { text: "No assemblies found for this search." }
+  - app.see: { text: "Try a wider area", absent: true }
+  - app.see: { text: "Change area", absent: true }
+  - app.press: "#assemblies-tab-local"
   - app.press: "#assemblies-area-row"
   - app.see: { testId: radius-slider, timeoutMs: 5000 }
   - app.see: { testId: radius-value-text, timeoutMs: 5000 }

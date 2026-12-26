@@ -1051,7 +1051,7 @@ test("Back revisits saved steps and switching from Leader to Starting replaces t
 		fireEvent.click(ui.getByRole("button", { name }));
 	click("Back");
 	expect(
-		ui.getByText("Choose your city. Discovery uses an approximate area."),
+		ui.getByText("Discovery uses an approximate area."),
 	).toBeTruthy();
 	click("Back");
 	expect(
@@ -1060,21 +1060,22 @@ test("Back revisits saved steps and switching from Leader to Starting replaces t
 	for (let question = 7; question > 0; question--) {
 		click("Back");
 		expect(
-			ui.getByText(`Question ${question} of 7 · Progress saved`),
+			ui.getByText(`Question ${question} of 7`),
 		).toBeTruthy();
 	}
 	click("Back");
 	expect(ui.queryByRole("button", { name: "Back" })).toBeNull();
+	expect(ui.queryByText("Choose the path that reflects where you are today.")).toBeNull();
 	click("Starting");
-	await ui.findByText("Question 1 of 2 · Progress saved");
+	await ui.findByText("Question 1 of 2");
 	click("Yes");
-	await ui.findByText("Question 2 of 2 · Progress saved");
+	await ui.findByText("Question 2 of 2");
 	click("Back");
 	expect(
 		ui.getByRole("button", { name: "Yes" }).getAttribute("aria-pressed"),
 	).toBe("true");
 	click("No");
-	await ui.findByText("Question 2 of 2 · Progress saved");
+	await ui.findByText("Question 2 of 2");
 	click("Yes");
 	await ui.findByRole("button", { name: "Female" });
 	expect(current.profile.answers).toEqual({ "1": false, "3": true });
@@ -1103,7 +1104,7 @@ test("Starting onboarding preserves negative answers and progresses through name
 	});
 	fireEvent.click(ui.getByRole("button", { name: "Starting" }));
 	await waitFor(() =>
-		expect(ui.getByText("Question 1 of 2 · Progress saved")).toBeTruthy(),
+		expect(ui.getByText("Question 1 of 2")).toBeTruthy(),
 	);
 	const no = ui.getByRole("button", { name: "No" });
 	fireEvent.click(no);
@@ -1113,7 +1114,7 @@ test("Starting onboarding preserves negative answers and progresses through name
 	expect(yes.hasAttribute("disabled")).toBe(true);
 	fireEvent.click(yes);
 	await waitFor(() =>
-		expect(ui.getByText("Question 2 of 2 · Progress saved")).toBeTruthy(),
+		expect(ui.getByText("Question 2 of 2")).toBeTruthy(),
 	);
 	expect(current.profile.answers?.["1"]).toBe(false);
 	expect(
@@ -1123,13 +1124,14 @@ test("Starting onboarding preserves negative answers and progresses through name
 	await waitFor(() =>
 		expect(ui.getByRole("button", { name: "Male" })).toBeTruthy(),
 	);
+	expect(ui.getByText("Your name").tagName).toBe("H2");
 	fireEvent.change(ui.getByRole("textbox", { name: "Your name" }), {
 		target: { value: "New Reader" },
 	});
 	fireEvent.click(ui.getByRole("button", { name: "Male" }));
 	await waitFor(() =>
 		expect(
-			ui.getByText("Choose your city. Discovery uses an approximate area."),
+			ui.getByText("Discovery uses an approximate area."),
 		).toBeTruthy(),
 	);
 	act(() =>
@@ -1237,7 +1239,7 @@ describe("Hebrew assemblies workspace", () => {
 		);
 		expect(question.textContent).toMatch(hebrew);
 		expect(direction(question)).toBe("rtl");
-		expect(ui.getByText("שאלה 1 מתוך 2 · ההתקדמות נשמרה")).toBeTruthy();
+		expect(ui.getByText("שאלה 1 מתוך 2")).toBeTruthy();
 		expect(
 			ui.getByRole("button", { name: he.assemblies.onboarding.yes }),
 		).toBeTruthy();

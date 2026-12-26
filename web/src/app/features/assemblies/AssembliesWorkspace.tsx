@@ -321,9 +321,11 @@ export function AssembliesWorkspace({
 	);
 
 	const onboarding = !account.onboarding_complete;
+	let width = "max-w-xl";
 	let body: ReactNode = null;
 
 	if (onboarding) {
+		width = "max-w-lg";
 		body = (
 			<AssemblyOnboarding
 				account={account}
@@ -336,6 +338,7 @@ export function AssembliesWorkspace({
 			/>
 		);
 	} else if (managed) {
+		width = "";
 		body = (
 			<AssemblyManagement
 				managed={managed}
@@ -394,7 +397,7 @@ export function AssembliesWorkspace({
 		);
 	} else if (section === "settings") {
 		body = (
-			<section className="space-y-6 max-w-xl pt-4">
+			<section className="space-y-6 pt-4">
 				<SettingsProfile
 					account={account}
 					language={language}
@@ -502,6 +505,7 @@ export function AssembliesWorkspace({
 		const visible = section === "mine" ? pinnedList : discovered;
 		const selectedAssembly =
 			visible.find((a) => a.id === selectedId) ?? visible[0];
+		if (selectedAssembly) width = "";
 		const rail =
 			section === "mine" ? (
 				<>
@@ -708,14 +712,12 @@ export function AssembliesWorkspace({
 							role="status"
 							className="space-y-2 rounded-2xl border border-[var(--border)] px-5 py-7 text-center"
 						>
-							<p className="text-[15px] font-semibold">
-								{kind === "online"
-									? t("assemblies.v2.noOnlineTitle")
-									: t("assemblies.v2.tryWiderArea")}
-							</p>
-							<p className="text-[14px] text-[var(--text-secondary)]">
+							<p className="qahal-row-title">
 								{t("assemblies.discovery.empty")}
 							</p>
+							{kind === "in_person" ? (
+								<p className="qahal-row-meta">{t("assemblies.v2.tryWiderArea")}</p>
+							) : null}
 							{query.trim() ? (
 								<button
 									type="button"
@@ -769,7 +771,7 @@ export function AssembliesWorkspace({
 
 		body = (
 			<>
-				<div className={selectedAssembly ? "qahal-desk" : "max-w-xl pt-4"}>
+				<div className={selectedAssembly ? "qahal-desk" : "pt-4"}>
 					<aside className="qahal-rail">
 						{rail}
 						{canCreateAssembly(account) ? (
@@ -1334,7 +1336,7 @@ export function AssembliesWorkspace({
 
 	return (
 		<div
-			className="space-y-4"
+			className={`mx-auto space-y-4 ${width}`}
 			dir={isRTL ? "rtl" : "ltr"}
 			aria-busy={busy || searching}
 		>

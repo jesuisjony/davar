@@ -87,30 +87,28 @@ export function DiscoveryResults({
 							textAlign: rtl ? "right" : "left",
 						}}
 					>
-						{kind === "online"
-							? t("assemblies.v2.noOnlineTitle")
-							: t("assemblies.v2.tryWiderArea")}
+						{t("assemblies.discovery.empty")}
 					</Text>
-					<Text
-						style={{
-							fontFamily: "Inter_400Regular",
-							fontSize: 14,
-							lineHeight: 20,
-							color: colors.textSecondary,
-							textAlign: rtl ? "right" : "left",
-						}}
-					>
-						{kind === "online"
-							? t("assemblies.v2.noOnlineSubtitle")
-							: t("assemblies.v2.noneInRadius")}
-					</Text>
+					{kind === "in_person" ? (
+						<Text
+							style={{
+								fontFamily: "Inter_400Regular",
+								fontSize: 14,
+								lineHeight: 20,
+								color: colors.textSecondary,
+								textAlign: rtl ? "right" : "left",
+							}}
+						>
+							{t("assemblies.v2.tryWiderArea")}
+						</Text>
+					) : null}
 					{kind === "online" && onRefresh ? (
 						<QuietButton
 							label={t("assemblies.discovery.refresh")}
 							disabled={busy}
 							onPress={onRefresh}
 						/>
-					) : onChangeArea ? (
+					) : kind === "in_person" && onChangeArea ? (
 						<QuietButton
 							label={t("assemblies.v2.changeArea")}
 							disabled={busy}

@@ -709,6 +709,8 @@ function AssembliesContent() {
 									<MapPin size={14} color={colors.textSecondary} />
 									<Text
 										style={{
+											flexShrink: 1,
+											textAlign: rtl ? "right" : "left",
 											fontFamily: "Inter_400Regular",
 											fontSize: 13,
 											color: colors.textSecondary,
