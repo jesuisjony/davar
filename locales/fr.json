@@ -225,8 +225,26 @@
         "eyebrow": "Parcours · Débutant",
         "title": "Continuez à apprendre avant de rejoindre une assemblée"
       },
+      "settings": {
+        "profile": "Profil",
+        "name": "Nom",
+        "city": "Ville",
+        "gender": "Genre",
+        "experience": "Expérience",
+        "birthDate": "Date de naissance",
+        "verified": "Responsable vérifié",
+        "missing": "Non renseigné",
+        "edit": "Modifier",
+        "saved": "Enregistré",
+        "pathNote": "Passer au niveau débutant ou le quitter nécessite de répondre à d’autres questions d’inscription.",
+        "nameTaken": "Nom déjà utilisé",
+        "femaleLeader": "Les responsables doivent être des hommes.",
+        "linked": "Associée",
+        "connect": "Associer",
+        "changeEmail": "Changer d’adresse e-mail"
+      },
       "profile": {
-        "title": "Profil et préférences"
+        "title": "Préférences"
       }
     },
     "endorsements": {

@@ -78,7 +78,6 @@ export function ProductScreen({
 					account={account}
 					onAccount={setAccount}
 					language={language}
-					signIn={signIn}
 					signOut={button(
 						t("settings.account.signOut"),
 						() => void run(() => webSession.logout()),

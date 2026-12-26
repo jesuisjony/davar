@@ -1,5 +1,7 @@
+import { SettingsProfile } from "./SettingsProfile";
+import { ProductSignIn } from "../account/ProductSignIn";
 import { DeleteAccount } from "../account/DeleteAccount";
-import { telegram, visibleProvider } from "@davar/shared/telegram";
+import { telegram } from "@davar/shared/telegram";
 import { PillToggle } from "../../components/PillToggle";
 import {
 	Calendar,
@@ -59,13 +61,11 @@ export function AssembliesWorkspace({
 	account,
 	onAccount,
 	language,
-	signIn,
 	signOut,
 }: {
 	account: Account;
 	onAccount: (a: Account) => void;
 	language: AppLanguage;
-	signIn?: ReactNode;
 	signOut?: ReactNode;
 }) {
 	const { t, isRTL } = useTranslation(language);
@@ -325,11 +325,15 @@ export function AssembliesWorkspace({
 			/>
 		);
 	} else if (section === "settings") {
-		const identities = account.providers.length
-			? account.providers.filter(visibleProvider).join(", ")
-			: t("assemblies.workspace.guest");
 		body = (
 			<section className="space-y-6 max-w-xl pt-4">
+				<SettingsProfile
+					account={account}
+					language={language}
+					onAccount={onAccount}
+					busy={busy}
+					run={run}
+				/>
 				<div>
 					<h2 className="mb-3 text-base font-semibold">
 						{t("assemblies.v2.profile.title")}
@@ -407,13 +411,19 @@ export function AssembliesWorkspace({
 					</div>
 				</div>
 
-				<details className="space-y-3 border-b border-[var(--border)] pb-4">
-					<summary className="cursor-pointer py-2 text-[15px] font-medium marker:text-[var(--accent)]">
+				<div>
+					<h2 className="mb-3 text-base font-semibold">
 						{t("assemblies.workspace.linkedIdentities")}
-					</summary>
-					{identities ? <p>{identities}</p> : null}
-					{signIn}
-				</details>
+					</h2>
+					<ProductSignIn
+						compact
+						account={account}
+						language={language}
+						busy={busy}
+						run={run}
+						onStatus={setError}
+					/>
+				</div>
 				{signOut}
 				<DeleteAccount language={language} disabled={busy} />
 			</section>

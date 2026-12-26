@@ -35,6 +35,7 @@ export type Account = {
 		city?: string;
 		latitude?: number;
 		longitude?: number;
+		birth_date?: string | null;
 		gender?: "male" | "female";
 		answers?: Record<string, boolean>;
 		visibility_reviewed?: boolean;

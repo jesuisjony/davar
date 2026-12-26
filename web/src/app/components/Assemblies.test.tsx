@@ -157,10 +157,71 @@ describe("Assemblies discovery and membership UI", () => {
 		);
 		await ui.findByRole("heading", { name: "Local QA" });
 		fireEvent.click(ui.getByRole("button", { name: "Settings" }));
-		fireEvent.click(ui.getByText("Linked identities"));
-		expect(ui.getByText("email")).toBeTruthy();
+		expect(
+			ui.getByRole("heading", { name: "Linked identities" }).closest("details"),
+		).toBeNull();
+		expect(ui.getByText("Email")).toBeTruthy();
+		expect(ui.getByText("Linked")).toBeTruthy();
+		expect(ui.getByRole("button", { name: "Connect Google" })).toBeTruthy();
 		expect(ui.queryByText(/telegram/i)).toBeNull();
 		expect(ui.queryByLabelText(/telegram/i)).toBeNull();
+	});
+	test("Settings saves name and gender and keeps a rejected path change inline", async () => {
+		let account = reader;
+		const update = (next: Account) => ui.rerender(workspace(next, update));
+		const ui = render(workspace(account, update));
+		fireEvent.click(ui.getByRole("button", { name: "Settings" }));
+		for (const value of [
+			"QA Reader",
+			"Buenos Aires",
+			"Experienced",
+			"Female",
+		]) {
+			expect(ui.getByText(value)).toBeTruthy();
+		}
+		request.mockImplementation(async (path, options) => {
+			if (path === "/account/name-availability")
+				return { available: true } as never;
+			if (path === "/account" && options?.method === "PATCH") {
+				const patch = options.body as Partial<Account>;
+				if (patch.profile?.experience === "leader")
+					throw new ProductApiError("female_leader_forbidden", 400);
+				account = {
+					...account,
+					...patch,
+					profile: { ...account.profile, ...patch.profile },
+				};
+			}
+			return account as never;
+		});
+		function edit(field: string, value: string) {
+			fireEvent.click(ui.getByRole("button", { name: `Edit ${field}` }));
+			fireEvent.change(ui.getByLabelText(field), { target: { value } });
+			fireEvent.click(ui.getByRole("button", { name: "Save" }));
+		}
+		edit("Name", "New Reader");
+		await ui.findByText("New Reader");
+		expect(ui.getByText("Saved").getAttribute("role")).toBe("status");
+		expect(request).toHaveBeenCalledWith("/account/name-availability", {
+			method: "POST",
+			body: { display_name: "New Reader" },
+		});
+		expect(request).toHaveBeenCalledWith("/account", {
+			method: "PATCH",
+			body: { display_name: "New Reader" },
+		});
+		edit("Experience", "leader");
+		expect((await ui.findByRole("alert")).textContent).toContain(
+			"Leaders must be male",
+		);
+		fireEvent.click(ui.getByRole("button", { name: "Cancel" }));
+		edit("Gender", "male");
+		await ui.findByText("Saved");
+		expect(ui.getByText("Male")).toBeTruthy();
+		expect(request).toHaveBeenCalledWith("/account", {
+			method: "PATCH",
+			body: { profile: { gender: "male" } },
+		});
 	});
 	test("nearby visibility changes only name and city sharing", async () => {
 		const ui = render(workspace(reader));
@@ -1336,9 +1397,24 @@ test("opening the email in a fresh tab redeems the invitation and opens assembli
 
 	expect(next.queryByText("Local QA")).toBeNull();
 	expect(next.getByLabelText("Telegram notifications")).toBeTruthy();
-	fireEvent.click(next.getByText("Linked identities"));
-	expect(next.getByText("email")).toBeTruthy();
+	expect(next.getByText("Email")).toBeTruthy();
+	expect(next.queryByLabelText("Email")).toBeNull();
+	const change = next.getByRole("button", { name: "Change email" });
+	await waitFor(() => expect(change.hasAttribute("disabled")).toBe(false));
+	fireEvent.click(change);
 	expect(next.getByLabelText("Email")).toBeTruthy();
+	fireEvent.change(next.getByLabelText("Email"), {
+		target: { value: "new@example.test" },
+	});
+	fireEvent.click(next.getByRole("button", { name: "Send magic link" }));
+	await next.findByText("Check your email for a sign-in link.");
+	expect(request).toHaveBeenCalledWith(
+		"/auth/email/start",
+		expect.objectContaining({
+			method: "POST",
+			body: expect.objectContaining({ link: true, email: "new@example.test" }),
+		}),
+	);
 	expect(next.getByRole("button", { name: "Sign out" })).toBeTruthy();
 	fireEvent.click(next.getByRole("button", { name: "My assemblies" }));
 	expect(next.queryByText("Linked identities")).toBeNull();
