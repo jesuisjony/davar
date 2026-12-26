@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.8](https://github.com/jesuisjony/davar/compare/v1.81.7...v1.81.8) (2026-12-26)
+
+
+### Bug Fixes
+
+* **api:** issue invitations from a laptop with Railway Postgres ([#682](https://github.com/jesuisjony/davar/issues/682)) ([f8698b3](https://github.com/jesuisjony/davar/commit/f8698b3c65d358b112f204403eae7eeec7cec9c7))
+
 ## [1.81.7](https://github.com/jesuisjony/davar/compare/v1.81.6...v1.81.7) (2026-12-26)
 
 
