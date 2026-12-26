@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.82.0](https://github.com/jesuisjony/davar/compare/v1.81.8...v1.82.0) (2026-12-26)
+
+
+### Features
+
+* **assemblies:** edit profiles and link sign-in methods in Settings ([#687](https://github.com/jesuisjony/davar/issues/687)) ([5ccf462](https://github.com/jesuisjony/davar/commit/5ccf4624fd08dc1ceb57f1df2dcd8182d7bb22a0))
+
+
+### Bug Fixes
+
+* **reader:** keep Assemblies visible at sign-in and reveal verse controls together ([#689](https://github.com/jesuisjony/davar/issues/689)) ([7abe315](https://github.com/jesuisjony/davar/commit/7abe3153e6dbd3c2bd4a15e294b14f28fd85003a))
+
 ## [1.81.8](https://github.com/jesuisjony/davar/compare/v1.81.7...v1.81.8) (2026-12-26)
 
 
