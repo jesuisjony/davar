@@ -46,6 +46,7 @@ import {
 } from "../../../../shared/translationConfig";
 import { getSourceChaptersForTranslationChapter } from "../../../../shared/versification";
 import {
+	earlyChapterSlot,
 	fetchJson,
 	resetStaticDataFetchCaches,
 	warmStaticDataVersion,
@@ -58,6 +59,7 @@ import {
 } from "./staticDataLexicon";
 import {
 	fetchCachedTs2009Translation,
+	peekEarlyTs2009Chapter,
 	resetTs2009Caches,
 } from "./staticDataTs2009";
 
@@ -1063,6 +1065,52 @@ export function peekChapterVerses(
 		chapterVerseResults.get(chapterVerseCacheKey(book, chapter, options)) ??
 		null
 	);
+}
+
+export function peekEarlyEnglishChapter(
+	book: string,
+	chapter: number,
+	version: BesorahTextVersion,
+): VerseResponse[] | null {
+	const source = earlyChapterSlot();
+	if (!Array.isArray(source?.payload) || !source.payload.length) return null;
+	const id = book.trim().toLowerCase();
+	const besorah =
+		version === "hutter" ? hutterChapterAssetPath : besorahChapterAssetPath;
+	if (
+		source.path !== `/data/${oeChapterAssetPath(id, chapter)}` &&
+		source.path !== `/data/${besorah(id, chapter)}`
+	)
+		return null;
+	const translations = new Map<number, Map<number, string>>();
+	for (const target of getRequiredTranslationChapters(
+		id,
+		source.payload,
+		"en",
+	)) {
+		const verses = peekEarlyTs2009Chapter(id, target);
+		if (!verses) return null;
+		translations.set(target, verses);
+	}
+	return source.payload.map((row: RawVerse) => {
+		const target = resolveTranslationTarget(id, chapter, row.verse, {
+			language: "en",
+		}).reference;
+		return mapVerse(
+			id,
+			row,
+			chapter,
+			row.verse,
+			undefined,
+			undefined,
+			undefined,
+			undefined,
+			undefined,
+			{ language: "en" },
+			target && translations.get(target.chapter)?.get(target.verse),
+			target && `${target.chapter}-${target.verse}`,
+		);
+	});
 }
 
 export function readyHebrewChapter(

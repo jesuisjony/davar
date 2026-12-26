@@ -38,11 +38,12 @@ const normalizeStaticPath = (path: string): string =>
 	path.startsWith("/") ? path : `/${path}`;
 
 type EarlyChapterSlot = {
+	payload?: unknown;
 	path: string;
 	promise: Promise<string>;
 };
 
-const earlyChapterSlot = (): EarlyChapterSlot | null => {
+export const earlyChapterSlot = (): EarlyChapterSlot | null => {
 	const host = globalThis as typeof globalThis & {
 		__DAVAR_EARLY_CHAPTER__?: EarlyChapterSlot;
 	};

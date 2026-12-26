@@ -361,6 +361,7 @@ export function VerseDisplay({
 						type="button"
 						className="absolute end-0 top-0 rounded-full p-3 text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
 						aria-label={t("commentaryChat.attachVerse")}
+						data-reader-chrome=""
 						onClick={onCommentary}
 					>
 						<Sparkles size={17} aria-hidden="true" />
@@ -406,6 +407,7 @@ export function VerseDisplay({
 				<SwipeIndicator>
 					<div
 						className="text-center leading-relaxed px-4 transition-all duration-500 text-[var(--text-primary)]"
+						data-reader-chrome=""
 						data-translation-settled={translationPending ? undefined : ""}
 						style={{
 							fontFamily: isHebrewOverlay

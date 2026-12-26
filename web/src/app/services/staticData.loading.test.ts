@@ -9,6 +9,7 @@ import {
 	loadGreekLexiconEntry,
 	loadLexiconEntry,
 	peekChapterVerses,
+	peekEarlyEnglishChapter,
 	resetStaticDataCachesForTests,
 } from "./staticData";
 
@@ -399,6 +400,51 @@ describe("chapter and lexicon loaders", () => {
 		expect(requestedPaths().filter((path) => path === shardPath)).toHaveLength(
 			1,
 		);
+	});
+
+	test("the first reader render uses both settled boot responses for the matching chapter", () => {
+		const chapter = [{ chapter: 1, verse: 1, hebrew: "source" }];
+		const translation = {
+			chapters: [{ number: 1, verses: [{ number: 1, text: "translated" }] }],
+		};
+		const host = globalThis as typeof globalThis & {
+			__DAVAR_EARLY_CHAPTER__?: {
+				path: string;
+				promise: Promise<string>;
+				payload: unknown;
+			};
+			__DAVAR_EARLY_TRANSLATION__?: {
+				path: string;
+				promise: Promise<string>;
+				payload?: unknown;
+			};
+		};
+		host.__DAVAR_EARLY_CHAPTER__ = {
+			path: "/data/oe/genesis/1.json",
+			promise: Promise.resolve(JSON.stringify(chapter)),
+			payload: chapter,
+		};
+		host.__DAVAR_EARLY_TRANSLATION__ = {
+			path: "/api/ts2009/bereshit.json",
+			promise: Promise.resolve(JSON.stringify(translation)),
+		};
+		try {
+			expect(peekEarlyEnglishChapter("Genesis", 1, "delitzsch")).toBeNull();
+			host.__DAVAR_EARLY_TRANSLATION__.payload = translation;
+			expect(
+				peekEarlyEnglishChapter("Genesis", 1, "delitzsch")?.[0],
+			).toMatchObject({
+				hebrew: "source",
+				translation: "translated",
+			});
+			expect(peekEarlyEnglishChapter("Genesis", 2, "delitzsch")).toBeNull();
+			host.__DAVAR_EARLY_TRANSLATION__.path = "/api/ts2009/exodus.json";
+			expect(peekEarlyEnglishChapter("Genesis", 1, "delitzsch")).toBeNull();
+			expect(requestedPaths()).toEqual([]);
+		} finally {
+			delete host.__DAVAR_EARLY_CHAPTER__;
+			delete host.__DAVAR_EARLY_TRANSLATION__;
+		}
 	});
 
 	test("reuses the translation body the early boot already fetched", async () => {

@@ -1,3 +1,5 @@
+import { VerseDisplay } from "./VerseDisplay";
+import { translate } from "../hooks/useTranslation";
 import { expect, spyOn, test } from "bun:test";
 import { CLOSED_CAPABILITIES, createCapabilitiesStore } from "@davar/shared/productCapabilities";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -170,5 +172,45 @@ test("French location panels use the available height without a source banner", 
 		}
 	} finally {
 		cleanup();
+	}
+});
+
+test("the navbar and verse action share cached flags on their first render", () => {
+	for (const commentary of [true, false]) {
+		const store = createCapabilitiesStore(productApi, {
+			read: () => JSON.stringify({
+				flags: { commentary, ai_shared_openrouter: true, assemblies: false },
+				ai: { available: true },
+			}),
+			write: () => {},
+		});
+		const snapshot = spyOn(capabilitiesStore, "getSnapshot").mockImplementation(
+			store.getSnapshot,
+		);
+		try {
+			const html = renderToStaticMarkup(
+				<>
+					<NavigationBar {...props} />
+					<VerseDisplay
+						{...props}
+						hebrewText=""
+						translation="Sample translation"
+						verseRef="Genesis 1:1"
+						verseNumber={1}
+						bookName={props.book}
+						bookNameHebrew={props.bookHebrew}
+						words={[]}
+						onWordClick={() => {}}
+						onCommentary={() => {}}
+					/>
+				</>,
+			);
+			expect(html.includes("Commentary")).toBe(commentary);
+			expect(html.includes(translate("en", "commentaryChat.attachVerse"))).toBe(commentary);
+			expect(html).toContain("Sample translation");
+			expect(html).not.toContain("Assemblies");
+		} finally {
+			snapshot.mockRestore();
+		}
 	}
 });

@@ -131,6 +131,7 @@ test("a failed refresh drops previously enabled capabilities", async () => {
 	await store.refresh();
 	expect(store.getSnapshot()).toEqual({
 		capabilities: CLOSED_CAPABILITIES,
+		resolved: true,
 		ready: true,
 	});
 });
@@ -161,7 +162,10 @@ function serverApi(answer: () => Promise<ProductCapabilities>) {
 			baseUrl: apiUrl,
 			authenticated: () => authenticated,
 			request: () => answer(),
-		} as unknown as Pick<ProductClient, "authenticated" | "request" | "baseUrl">,
+		} as unknown as Pick<
+			ProductClient,
+			"authenticated" | "request" | "baseUrl"
+		>,
 	};
 }
 
@@ -169,7 +173,11 @@ test("only Commentary opens before an uncached response and an explicit false cl
 	const { api } = serverApi(async () => CLOSED_CAPABILITIES);
 	const store = createCapabilitiesStore(api, memoryCache());
 	const refresh = store.refresh();
-	expect(store.getSnapshot()).toEqual({ capabilities: bootstrap, ready: false });
+	expect(store.getSnapshot()).toEqual({
+		capabilities: bootstrap,
+		ready: false,
+		resolved: false,
+	});
 	await refresh;
 	expect(store.getSnapshot().capabilities.flags.commentary).toBe(false);
 });
@@ -184,6 +192,7 @@ test("an asynchronous cached disable closes Commentary before refresh", async ()
 	await Promise.resolve();
 	expect(store.getSnapshot()).toEqual({
 		capabilities: CLOSED_CAPABILITIES,
+		resolved: true,
 		ready: false,
 	});
 });
@@ -193,16 +202,19 @@ test("a reload shows cached capabilities before the server answers, then the ser
 		[capabilitiesCacheKey(apiUrl, null)]: enabled,
 	});
 	let answer = (_value: ProductCapabilities) => {};
-	const { api } = serverApi(
-		() => new Promise((resolve) => (answer = resolve)),
-	);
+	const { api } = serverApi(() => new Promise((resolve) => (answer = resolve)));
 	const store = createCapabilitiesStore(api, cache);
-	expect(store.getSnapshot()).toEqual({ capabilities: enabled, ready: false });
+	expect(store.getSnapshot()).toEqual({
+		capabilities: enabled,
+		ready: false,
+		resolved: true,
+	});
 	const refresh = store.refresh();
 	answer(CLOSED_CAPABILITIES);
 	await refresh;
 	expect(store.getSnapshot()).toEqual({
 		capabilities: CLOSED_CAPABILITIES,
+		resolved: true,
 		ready: true,
 	});
 	await Promise.resolve();
@@ -237,10 +249,15 @@ test("switching accounts or signing out only reads that account's own cache", as
 	const store = createCapabilitiesStore(api, cache);
 	expect(store.getSnapshot().capabilities).toEqual(bootstrap);
 	store.setOwner("reader");
-	expect(store.getSnapshot()).toEqual({ capabilities: enabled, ready: false });
+	expect(store.getSnapshot()).toEqual({
+		capabilities: enabled,
+		ready: false,
+		resolved: true,
+	});
 	store.setOwner("other");
 	expect(store.getSnapshot()).toEqual({
 		capabilities: bootstrap,
+		resolved: false,
 		ready: false,
 	});
 	store.setOwner(null);
@@ -269,6 +286,7 @@ test("an asynchronous cache read never overrides a server answer or another acco
 	await Promise.resolve();
 	expect(store.getSnapshot()).toEqual({
 		capabilities: CLOSED_CAPABILITIES,
+		resolved: true,
 		ready: true,
 	});
 
@@ -283,5 +301,40 @@ test("an asynchronous cache read never overrides a server answer or another acco
 	expect(slow.getSnapshot().capabilities).toEqual(bootstrap);
 	writerRead?.(stored);
 	await Promise.resolve();
-	expect(slow.getSnapshot()).toEqual({ capabilities: enabled, ready: false });
+	expect(slow.getSnapshot()).toEqual({
+		capabilities: enabled,
+		ready: false,
+		resolved: true,
+	});
+});
+
+test("sign-in keeps anonymous Assemblies and AI visible until the account disables them", async () => {
+	let response = enabled;
+	const { api, signIn } = serverApi(async () => response);
+	const store = createCapabilitiesStore(api);
+	await store.refresh();
+	response = CLOSED_CAPABILITIES;
+	signIn();
+	store.setOwner("reader");
+	expect(store.getSnapshot().capabilities).toEqual(enabled);
+	expect(store.getSnapshot().ready).toBe(false);
+	expect(store.getSnapshot().resolved).toBe(true);
+	await store.refresh();
+	expect(store.getSnapshot().capabilities).toEqual(CLOSED_CAPABILITIES);
+});
+
+test("sign-in publishes the cached account flags without an intermediate bootstrap", () => {
+	const { api, signIn } = serverApi(async () => enabled);
+	const store = createCapabilitiesStore(
+		api,
+		memoryCache({
+			[capabilitiesCacheKey(apiUrl, null)]: enabled,
+			[capabilitiesCacheKey(apiUrl, "reader")]: CLOSED_CAPABILITIES,
+		}),
+	);
+	const seen: ProductCapabilities[] = [];
+	store.subscribe(() => seen.push(store.getSnapshot().capabilities));
+	signIn();
+	store.setOwner("reader");
+	expect(seen).toEqual([CLOSED_CAPABILITIES]);
 });

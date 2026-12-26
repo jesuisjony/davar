@@ -259,7 +259,7 @@ export function FullChapterView({
 			{shouldShowSefer ? (
 				<div className="px-2">
 					{translationOnly ? (
-						<div className="leading-relaxed" style={{ direction: "ltr" }}>
+						<div data-reader-chrome="" className="leading-relaxed" style={{ direction: "ltr" }}>
 							{verses.map((verse, idx) => (
 								<span key={verse.verse}>
 									<span
@@ -357,7 +357,7 @@ export function FullChapterView({
 							{/* Translation - only show if not Hebrew Only mode */}
 							{!hideTranslationText && (
 								<div
-									className="leading-relaxed"
+									data-reader-chrome="" className="leading-relaxed"
 									style={{
 										fontFamily: isHebrewOverlay
 											? "'Cardo', serif"
