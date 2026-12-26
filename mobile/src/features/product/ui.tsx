@@ -180,7 +180,7 @@ export function Field({
 	multiline?: boolean;
 } & Pick<
 	TextInputProps,
-	"testID" | "placeholder" | "keyboardType" | "autoComplete" | "autoCorrect"
+	"testID" | "placeholder" | "keyboardType" | "autoComplete" | "autoCorrect" | "editable" | "maxLength"
 >) {
 	const { colors, rtl } = useProductStyle();
 	return (
