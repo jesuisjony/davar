@@ -1,13 +1,20 @@
 import { useEffect, useState } from "react";
 import {
 	searchAssemblyCities,
+	type CityChoice,
 	type CitySearch,
 } from "@davar/shared/assemblyCitySearch";
 import { productApi, useSession } from "../account/session";
 import { Action, Copy, Field } from "../product/ui";
 import { assembliesErrorMessage } from "@davar/shared/assembliesPresentation";
 import { useTranslation } from "@/src/i18n/useTranslation";
-export function CityPicker({ onSaved }: { onSaved?: () => void }) {
+export function CityPicker({
+	onSaved,
+	onChoose,
+}: {
+	onSaved?: () => void;
+	onChoose?: (city: CityChoice) => void;
+}) {
 	const { t } = useTranslation();
 	const [query, setQuery] = useState("");
 	const [{ cities, error }, setSearch] = useState<CitySearch>({ cities: [] });
@@ -46,7 +53,7 @@ export function CityPicker({ onSaved }: { onSaved?: () => void }) {
 					key={c.selection}
 					label={c.city + ", " + c.country}
 					disabled={busy}
-					onPress={() => void choose(c.selection)}
+					onPress={() => (onChoose ? onChoose(c) : void choose(c.selection))}
 				/>
 			))}
 		</>

@@ -84,6 +84,7 @@ export function QuietTabs<T extends string>({
 						key={item.key}
 						testID={item.testID}
 						accessibilityRole="tab"
+						accessibilityLabel={item.label}
 						accessibilityState={{ selected }}
 						disabled={disabled}
 						onPress={() => onSelect(item.key)}
@@ -355,6 +356,7 @@ export function PrimaryButton({
 
 export function QuietButton({
 	label,
+	accessibilityLabel = label,
 	onPress,
 	disabled = false,
 	centered = false,
@@ -362,6 +364,7 @@ export function QuietButton({
 	testID,
 }: {
 	label: string;
+	accessibilityLabel?: string;
 	onPress: () => void;
 	disabled?: boolean;
 	centered?: boolean;
@@ -373,7 +376,7 @@ export function QuietButton({
 		<Pressable
 			testID={testID}
 			accessibilityRole="button"
-			accessibilityLabel={label}
+			accessibilityLabel={accessibilityLabel}
 			accessibilityState={{ expanded, disabled }}
 			disabled={disabled}
 			onPress={onPress}

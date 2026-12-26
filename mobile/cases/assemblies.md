@@ -37,7 +37,16 @@ steps:
   - app.see: { text: "Show nearby people my name and city." }
   - app.see: { text: "Share my Telegram contact", absent: true }
   - app.see: { text: "Allow Telegram notifications", absent: true }
-  - app.press: "Linked identities"
+  - app.see: { text: "Profile" }
+  - app.see: { text: "David" }
+  - app.see: { text: "Buenos Aires" }
+  - app.see: { text: "Verified leader" }
+  - app.see: { text: "Not set" }
+  - app.see: { text: "Google" }
+  - app.see: { text: "Connect" }
+  - app.see: { text: "Linked" }
+  - app.see: { testId: sign-in-email, absent: true }
+  - app.press: "Change email"
   - app.see: { testId: sign-in-email }
   - app.see: { text: "Telegram", absent: true }
   - app.press: "#assemblies-section-discover"
