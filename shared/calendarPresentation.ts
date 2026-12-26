@@ -122,16 +122,61 @@ export function readingCalendarPill(
 	return { kind: "status", messageKey: "calendar.awaitingConfirmation" };
 }
 
+const biblicalMonths = [
+	"aviv",
+	"ziv",
+	"third_month",
+	"fourth_month",
+	"fifth_month",
+	"sixth_month",
+	"etanim",
+	"bul",
+	"ninth_month",
+	"tenth_month",
+	"eleventh_month",
+	"twelfth_month",
+];
+
+function deriveShavuotDate(days: readonly CalendarDay[], shavuot: CalendarDay) {
+	let previous: CalendarDay | undefined;
+	for (const day of days) {
+		if (
+			day.civil_date < shavuot.civil_date &&
+			day.month_status === "confirmed" &&
+			(!previous || day.civil_date > previous.civil_date)
+		) {
+			previous = day;
+		}
+	}
+	if (previous?.biblical.day !== 30) return null;
+	const day =
+		(Date.parse(shavuot.civil_date) - Date.parse(previous.civil_date)) /
+		86_400_000;
+	if (!(day >= 1 && day <= 29)) return null;
+	const ordinal = previous.biblical.month_ordinal;
+	return {
+		day,
+		month_id: ordinal ? (biblicalMonths[ordinal] ?? null) : null,
+		month_ordinal: ordinal && ordinal < 12 ? ordinal + 1 : null,
+	};
+}
+
 export function annualMoadim(calendar: CalendarResponse | null, year: number) {
 	if (!calendar) return [];
-	return MOADIM.map((moed) => ({
-		...moed,
-		days: calendar.days.filter(
+	return MOADIM.map((moed) => {
+		const days = calendar.days.filter(
 			(day) =>
 				day.civil_date.startsWith(`${year}-`) &&
 				confirmedMoadim(day).includes(moed.id),
-		),
-	}));
+		);
+		const derived =
+			moed.id === "shavuot" &&
+			days.length === 1 &&
+			days[0].biblical.day === null
+				? deriveShavuotDate(calendar.days, days[0])
+				: null;
+		return { ...moed, days, derived };
+	});
 }
 
 export function dayNavLabel(
@@ -237,14 +282,23 @@ export function formatTimeCity(
 		.join(" · ");
 }
 
+type MoedRow = {
+	days: readonly CalendarDay[];
+	derived?: CalendarDay["biblical"] | null;
+};
+
 function biblicalMoedLabel(
-	days: readonly CalendarDay[],
-	t: (key: string, params?: Record<string, string | number>) => string,
+	{ days, derived }: MoedRow,
+	t: Translate,
 ): string | null {
 	if (days.length === 1) {
-		const day = days[0].biblical.day;
+		const { day, month_id, month_ordinal } = derived ?? days[0].biblical;
 		if (day === null) return null;
-		const month = monthName(days[0].biblical.month_id, t);
+		const month =
+			monthName(month_id, t) ??
+			(derived
+				? t("calendar.monthNumber", { number: month_ordinal ?? "?" })
+				: null);
 		return month
 			? t("calendar.dayWithMonth", { month, day })
 			: t("calendar.day", { day });
@@ -261,17 +315,17 @@ function biblicalMoedLabel(
 	});
 }
 
-export function moedRowSubtitle(
-	days: readonly CalendarDay[],
+export function moedRowDates(
+	row: MoedRow,
 	language: AppLanguage,
-	t: (key: string, params?: Record<string, string | number>) => string,
-): string | null {
+	t: Translate,
+) {
+	const { days } = row;
 	if (!days.length) return null;
 	const first = formatCivilDate(days[0].civil_date, language);
 	const last = formatCivilDate(days[days.length - 1].civil_date, language);
 	const civil = first === last ? first : `${first} \u2013 ${last}`;
-	const biblical = biblicalMoedLabel(days, t);
-	return biblical ? `${civil} \u00b7 ${biblical}` : civil;
+	return { biblical: biblicalMoedLabel(row, t), civil };
 }
 
 export function calendarYear(timezone: string, now = new Date()): number {
