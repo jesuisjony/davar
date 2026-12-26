@@ -169,6 +169,17 @@ bun scripts/control/index.ts import inms
 bun scripts/control/index.ts import inms --fixture path/to/feed.xml
 ```
 
+To mint an Assemblies invitation code from a laptop, run the command for your environment from `api/`.
+
+```sh
+railway run -e staging -s Postgres bun run operator:issue-invitation
+railway run -e production -s Postgres bun run operator:issue-invitation
+```
+
+When `DATABASE_URL` points to a private `*.railway.internal` host, the invitation job uses
+`DATABASE_PUBLIC_URL` if available. An explicit local or public `DATABASE_URL` takes precedence.
+Issuing a code needs no encryption keys. `operator:verify-leader` still needs them to decrypt the leader’s profile.
+
 Both knowledge imports preview changes by default. Set `APPLY=1` to activate the new snapshot.
 `import:writings` replaces all writings and keeps the active articles and transcripts.
 `import:knowledge` refreshes articles and transcripts and keeps the active writings unless you supply `WRITINGS_DIR`.
