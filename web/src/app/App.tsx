@@ -17,6 +17,7 @@ import { useReaderRoute } from "./features/reader/useReaderRoute";
 import { useReadingModes } from "./features/reader/useReadingModes";
 import { useReadingPosition } from "./features/reader/useReadingPosition";
 import { useScreenNavigation } from "./features/reader/useScreenNavigation";
+import { useTranslationAnchor } from "./features/reader/useTranslationAnchor";
 import { useVerseLibrary } from "./features/reader/useVerseLibrary";
 import { useWordSelection } from "./features/reader/useWordSelection";
 import { WordCard } from "./features/reader/WordCard";
@@ -243,6 +244,13 @@ export default function App() {
 		triggerScrollJump,
 	});
 
+	const verseContent = useTranslationAnchor(
+		isScrollNavigationActive && currentVerseData && !hebrewOnly
+			? `${currentBook}:${currentChapter}:${currentVerse}:${language}:${isSplitView}`
+			: null,
+		translationPending,
+	);
+
 	return (
 		<div
 			data-reader-pending={showChrome ? undefined : ""}
@@ -391,7 +399,7 @@ export default function App() {
 										: "verse-panel-centered md:col-span-2"
 								} ${scrollJumpActive ? "verse-panel-jump" : ""}`}
 							>
-								<div className="verse-panel-inner relative">
+								<div ref={verseContent} className="verse-panel-inner relative">
 									{currentVerseData ? (
 										<VerseDisplay
 											onCommentary={askAboutVerse}

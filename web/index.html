@@ -695,8 +695,7 @@
             // Psalm files count a superscription as a verse, so this line would not match the reader.
             Promise.all([translationSlot.promise, fallbackReady])
               .then(function () {
-                if (handedOff || bookId === "psalms") return;
-                  if (root.childElementCount) return;
+                if (handedOff || root.childElementCount || bookId === "psalms") return;
                 var text = earlyTranslationText(translationSlot.payload, chapter, target.verse);
                 if (text) paintEarlyTranslation(text);
               })

@@ -5,7 +5,9 @@ export function useInitialReaderPaint(verseReady: boolean) {
 	const { resolved } = useProductCapabilities();
 	const ready = resolved && verseReady;
 	const [revealed, setRevealed] = useState(
-		() => ready || performance.getEntriesByName("davar-early-translation").length > 0,
+		() =>
+			ready ||
+			performance.getEntriesByName("davar-early-translation").length > 0,
 	);
 	useEffect(() => {
 		if (revealed) return;
