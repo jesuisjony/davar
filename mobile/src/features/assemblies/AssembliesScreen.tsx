@@ -1,4 +1,4 @@
-import { telegram, visibleProvider } from "@davar/shared/telegram";
+import { telegram } from "@davar/shared/telegram";
 import { createAssembliesClient } from "@davar/shared/assembliesClient";
 import { assembliesAccess, destinationById } from "@davar/shared/destinations";
 import { Redirect } from "expo-router";
@@ -54,6 +54,7 @@ import { AssemblyCard } from "./AssemblyCard";
 import { AssemblyManagement, type ManagementTab } from "./AssemblyManagement";
 import { CityPicker } from "./CityPicker";
 import { DiscoveryResults } from "./DiscoveryResults";
+import { SettingsProfile } from "./SettingsProfile";
 import { Onboarding } from "./Onboarding";
 import {
 	BackLink,
@@ -85,7 +86,6 @@ export default function AssembliesScreen() {
 
 function AssembliesContent() {
 	const [section, setSection] = useState<AssemblySection>("mine");
-	const [linking, setLinking] = useState(false);
 	const { colors, rtl } = useProductStyle();
 	const { t } = useTranslation();
 	const searchVersion = useRef(0);
@@ -669,13 +669,9 @@ function AssembliesContent() {
 						</>
 					) : (
 						<>
-							<ListRow
-								leading={<Link2 size={22} color={colors.primaryDeep} />}
-								title={t("assemblies.workspace.linkedIdentities")}
-								meta={account.providers.filter(visibleProvider).join(", ")}
-								onPress={() => setLinking(!linking)}
-							/>
-							{linking ? <SignIn link /> : null}
+							<SettingsHeading label={t("assemblies.v2.settings.profile")} />
+							<SettingsProfile account={account} busy={busy} run={run} />
+							<SettingsHeading label={t("assemblies.v2.profile.title")} />
 							<Card>
 								<ToggleRow
 									title={t("assemblies.workspace.visibleNearby")}
@@ -735,6 +731,8 @@ function AssembliesContent() {
 								) : (
 									<SignIn link telegramNotifications />
 								))}
+							<SettingsHeading label={t("assemblies.workspace.linkedIdentities")} />
+							<SignIn link linkedProviders={account.providers} disabled={busy} />
 							<DeleteAccount disabled={busy} />
 						</>
 					)}
@@ -825,5 +823,22 @@ function AssembliesContent() {
 				</>
 			)}
 		</Page>
+	);
+}
+
+function SettingsHeading({ label }: { label: string }) {
+	const { colors, rtl } = useProductStyle();
+	return (
+		<Text
+			accessibilityRole="header"
+			style={{
+				fontFamily: "Inter_600SemiBold",
+				fontSize: 16,
+				color: colors.textPrimary,
+				textAlign: rtl ? "right" : "left",
+			}}
+		>
+			{label}
+		</Text>
 	);
 }

@@ -1,7 +1,7 @@
 import { visibleProvider } from "@davar/shared/telegram";
 import { CircleCheck } from "lucide-react-native";
 import { authReturnUri } from "@davar/shared/authReturnUri";
-import { Platform, View } from "react-native";
+import { Platform, Text, View } from "react-native";
 import { useEffect, useState } from "react";
 import Svg, { Path } from "react-native-svg";
 import { brands, loadProviders, validEmail, resendLabel, watchResend, resendDeadline } from "@davar/shared/signIn";
@@ -13,23 +13,30 @@ import {
 import { productApi, completeSignIn } from "./session";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { useProductCapabilities } from "../product/useProductCapabilities";
+import { QuietButton } from "../assemblies/v2Ui";
 import { Action, Card, Copy, Field, useProductStyle } from "../product/ui";
 export function SignIn({
-	link = false,
+	disabled = false,
+	linkedProviders,
+	link = !!linkedProviders,
 	telegramNotifications = false,
 }: {
+	disabled?: boolean;
+	linkedProviders?: readonly SignInProvider[];
 	link?: boolean;
 	telegramNotifications?: boolean;
 }) {
 	const [deadline, setDeadline] = useState(0);
 	const [seconds, setSeconds] = useState(0);
 	useEffect(() => watchResend(deadline, setSeconds), [deadline]);
+	const [editingEmail, setEditingEmail] = useState(false);
 	const [email, setEmail] = useState("");
 	const [status, setStatus] = useState("");
-	const [busy, setBusy] = useState(false);
+	const [pending, setPending] = useState(false);
+	const busy = disabled || pending;
 	const { capabilities } = useProductCapabilities();
 	const { t, language } = useTranslation();
-	const { colors } = useProductStyle();
+	const { colors, rtl } = useProductStyle();
 	const [available, setAvailable] = useState<Set<SignInProvider>>();
 	const enabled = capabilities.flags.account_sign_in;
 	useEffect(() => {
@@ -42,7 +49,7 @@ export function SignIn({
 			active = false;
 		};
 	}, [enabled]);
-	if (!enabled) {
+	if (!enabled && !linkedProviders) {
 		return (
 			<Card>
 				<Copy>{t("featureAvailability.signInUnavailable")}</Copy>
@@ -54,9 +61,9 @@ export function SignIn({
 			setStatus(t("settings.account.invalidEmail"));
 			return;
 		}
-		if (busy || (provider === "email" && seconds > 0)) return;
+		if (!enabled || busy || (provider === "email" && seconds > 0)) return;
 		if (provider === "email") setDeadline(0);
-		setBusy(true);
+		setPending(true);
 		setStatus("");
 		try {
 			const returnUri = authReturnUri(
@@ -100,12 +107,59 @@ export function SignIn({
 					: t("settings.account.unavailable"),
 			);
 		} finally {
-			setBusy(false);
+			setPending(false);
 		}
+	}
+	function identity(provider: SignInProvider) {
+		const linked = linkedProviders?.includes(provider);
+		const label =
+			provider === "email"
+				? t("settings.account.emailLabel")
+				: brands[provider].label;
+		const editing = provider === "email" && editingEmail;
+		const action = editing
+			? t("settings.clearStorage.cancel")
+			: linked
+				? t("assemblies.v2.settings.changeEmail")
+				: t("assemblies.v2.settings.connect");
+		return (
+			<View
+				key={provider}
+				style={{
+					flexDirection: rtl ? "row-reverse" : "row",
+					alignItems: "center",
+					flexWrap: "wrap",
+					gap: 10,
+					minHeight: 44,
+				}}
+			>
+				<View style={{ flexGrow: 1 }}>
+					<Copy>{label}</Copy>
+				</View>
+				{linked && (
+					<Text style={{ color: colors.textSecondary, fontSize: 13 }}>
+						{t("assemblies.v2.settings.linked")}
+					</Text>
+				)}
+				{(!linked || provider === "email") && (
+					<QuietButton
+						label={action}
+						accessibilityLabel={linked || editing ? action : `${action} ${label}`}
+						disabled={busy || (!editing && (!enabled || !available?.has(provider)))}
+						onPress={() => {
+							if (provider === "email") {
+								setEditingEmail(!editingEmail);
+								setStatus("");
+							} else void start(provider);
+						}}
+					/>
+				)}
+			</View>
+		);
 	}
 	return (
 		<Card>
-			{!telegramNotifications ? (
+			{!telegramNotifications && !linkedProviders ? (
 				<Copy>
 					{t(
 						link
@@ -115,6 +169,7 @@ export function SignIn({
 				</Copy>
 			) : null}
 			{SIGN_IN_PROVIDERS.filter(visibleProvider).map((provider) => {
+				if (linkedProviders) return identity(provider);
 				if (
 					provider === "email" ||
 					(telegramNotifications && provider !== "telegram")
@@ -147,7 +202,7 @@ export function SignIn({
 					/>
 				);
 			})}
-			{!telegramNotifications ? (
+			{!telegramNotifications && (!linkedProviders || editingEmail) ? (
 				<>
 					<View
 						style={{
@@ -159,6 +214,7 @@ export function SignIn({
 					<Field
 						label={t("settings.account.emailLabel")}
 						testID="sign-in-email"
+						editable={!linkedProviders || !busy}
 						placeholder={t("settings.account.emailPlaceholder")}
 						keyboardType="email-address"
 						autoComplete="email"
@@ -180,7 +236,7 @@ export function SignIn({
 					<Action
 						label={deadline ? resendLabel(language, seconds) : t("settings.account.emailAction")}
 						variant="primary"
-						disabled={busy || seconds > 0 || available?.has("email") === false}
+						disabled={!enabled || busy || seconds > 0 || available?.has("email") === false}
 						onPress={() => void start("email")}
 					/>
 				</>
