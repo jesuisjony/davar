@@ -84,9 +84,9 @@ export function AssemblyOnboarding({
 				className="qahal-option"
 			>
 				<span className="min-w-0 flex-1">
-					<span className="block text-[16px] font-medium">{label}</span>
+					<span className="qahal-row-title block">{label}</span>
 					{description ? (
-						<span className="block text-[13px] text-[var(--text-secondary)] mt-1">
+						<span className="qahal-row-meta block">
 							{description}
 						</span>
 					) : null}
@@ -109,11 +109,8 @@ export function AssemblyOnboarding({
 			leader: "assemblies.onboarding.hints.leader",
 		} as const;
 		body = (
-			<div className="max-w-lg mx-auto space-y-6 py-4">
-				<div className="space-y-2">
-					<h2 className="qahal-title">{t("assemblies.onboarding.pathTitle")}</h2>
-					<p className="qahal-subtitle">{t("assemblies.onboarding.pathIntro")}</p>
-				</div>
+			<>
+				<h2 className="qahal-title">{t("assemblies.onboarding.pathTitle")}</h2>
 				<div>
 					{(["starting", "experienced", "leader"] as const).map((experience) => (
 						<div key={experience}>
@@ -126,12 +123,12 @@ export function AssemblyOnboarding({
 						</div>
 					))}
 				</div>
-			</div>
+			</>
 		);
 	} else if (step === "questions" && next) {
 		body = (
-			<div className="max-w-lg mx-auto space-y-6 py-4">
-				<div className="space-y-2">
+			<>
+				<div className="flex flex-col gap-2">
 					<h2 className="qahal-title grid">
 						{keys.map((key) => (
 							<span
@@ -168,17 +165,14 @@ export function AssemblyOnboarding({
 						}),
 					)}
 				</div>
-			</div>
+			</>
 		);
 	} else if (step === "name") {
 		body = (
-			<div className="max-w-lg mx-auto space-y-6 py-4">
+			<>
 				<h2 className="qahal-title">{t("assemblies.onboarding.nameTitle")}</h2>
-				<label className="block space-y-2">
-					<span className="text-[13px] text-[var(--text-secondary)]">
-						{t("assemblies.onboarding.nameTitle")}
-					</span>
-					<span className="qahal-input-wrap">
+				<div className="flex flex-col gap-2">
+					<label className="qahal-input-wrap">
 						<UserRound size={16} aria-hidden="true" />
 						<input
 							aria-label={t("assemblies.onboarding.nameTitle")}
@@ -186,13 +180,13 @@ export function AssemblyOnboarding({
 							onChange={(e) => setName(e.target.value)}
 							className="qahal-input"
 						/>
-					</span>
-				</label>
-				<p role="status" className="min-h-5 text-sm text-[var(--text-secondary)]">{hint}</p>
-				<p className="text-[13px] text-[var(--text-secondary)]">
-					{t("assemblies.onboarding.genderNote")}
-				</p>
+					</label>
+					<p role="status" className="qahal-row-meta min-h-5">{hint}</p>
+				</div>
 				<div>
+					<p className="qahal-row-meta">
+						{t("assemblies.onboarding.genderNote")}
+					</p>
 					{optionRow(
 						t("assemblies.gender.male"),
 						null,
@@ -208,24 +202,24 @@ export function AssemblyOnboarding({
 						!name.trim() || profile.experience === "leader",
 					)}
 				</div>
-			</div>
+			</>
 		);
 	} else if (step === "city") {
 		body = (
-			<div className="max-w-lg mx-auto space-y-6 py-4">
-				<div className="space-y-2">
+			<>
+				<div className="flex flex-col gap-2">
 					<h2 className="qahal-title">{t("assemblies.onboarding.cityTitle")}</h2>
 					<p className="qahal-subtitle">
 						{t("assemblies.onboarding.cityIntro")}
 					</p>
 				</div>
 				{city(finishCity)}
-			</div>
+			</>
 		);
 	} else if (step === "visibility") {
 		body = (
-			<div className="max-w-lg mx-auto space-y-6 py-4">
-				<div className="space-y-2">
+			<>
+				<div className="flex flex-col gap-2">
 					<h2 className="qahal-title">
 						{t("assemblies.onboarding.visibilityTitle")}
 					</h2>
@@ -250,7 +244,7 @@ export function AssemblyOnboarding({
 				>
 					{t("assemblies.continue")}
 				</button>
-			</div>
+			</>
 		);
 	}
 
@@ -266,7 +260,7 @@ export function AssemblyOnboarding({
 					{t("assemblies.back")}
 				</button>
 			)}
-			{body}
+			<div className="flex flex-col gap-6 py-4">{body}</div>
 		</div>
 	);
 }

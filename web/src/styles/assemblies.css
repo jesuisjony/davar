@@ -243,6 +243,9 @@
 	display: flex;
 	flex-direction: column;
 	gap: 20px;
+}
+
+.qahal-desk > .qahal-rail {
 	padding-inline-end: 36px;
 }
 
@@ -278,7 +281,7 @@
 		grid-template-columns: minmax(0, 1fr);
 		gap: 28px;
 	}
-	.qahal-rail {
+	.qahal-desk > .qahal-rail {
 		padding-inline-end: 0;
 	}
 	.qahal-divider {

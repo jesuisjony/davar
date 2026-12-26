@@ -132,34 +132,31 @@ export function Onboarding() {
 			</Text>
 			{error ? <Copy>{t(error)}</Copy> : null}
 			{step === "experience" ? (
-				<>
-					<StepCaption>{t("assemblies.onboarding.pathIntro")}</StepCaption>
-					<View>
-						<OptionRow
-							title={t("assemblies.onboarding.experience.starting")}
-							description={t("assemblies.onboarding.hints.starting")}
-							selected={choice ? choice === "starting" : profile.experience === "starting"}
-							disabled={busy}
-							onPress={() => void save(qahalPathUpdate(profile, "starting"), "starting")}
-						/>
-						<OptionRow
-							title={t("assemblies.onboarding.experience.experienced")}
-							description={t("assemblies.onboarding.hints.confess")}
-							selected={choice ? choice === "experienced" : profile.experience === "experienced"}
-							disabled={busy}
-							onPress={() =>
-								void save(qahalPathUpdate(profile, "experienced"), "experienced")
-							}
-						/>
-						<OptionRow
-							title={t("assemblies.onboarding.experience.leader")}
-							description={t("assemblies.onboarding.hints.leader")}
-							selected={choice ? choice === "leader" : profile.experience === "leader"}
-							disabled={busy}
-							onPress={() => void save(qahalPathUpdate(profile, "leader"), "leader")}
-						/>
-					</View>
-				</>
+				<View>
+					<OptionRow
+						title={t("assemblies.onboarding.experience.starting")}
+						description={t("assemblies.onboarding.hints.starting")}
+						selected={choice ? choice === "starting" : profile.experience === "starting"}
+						disabled={busy}
+						onPress={() => void save(qahalPathUpdate(profile, "starting"), "starting")}
+					/>
+					<OptionRow
+						title={t("assemblies.onboarding.experience.experienced")}
+						description={t("assemblies.onboarding.hints.confess")}
+						selected={choice ? choice === "experienced" : profile.experience === "experienced"}
+						disabled={busy}
+						onPress={() =>
+							void save(qahalPathUpdate(profile, "experienced"), "experienced")
+						}
+					/>
+					<OptionRow
+						title={t("assemblies.onboarding.experience.leader")}
+						description={t("assemblies.onboarding.hints.leader")}
+						selected={choice ? choice === "leader" : profile.experience === "leader"}
+						disabled={busy}
+						onPress={() => void save(qahalPathUpdate(profile, "leader"), "leader")}
+					/>
+				</View>
 			) : next ? (
 				<>
 					<StepCaption compact>
@@ -197,6 +194,7 @@ export function Onboarding() {
 				<>
 					<V2Input
 						label={t("assemblies.onboarding.nameTitle")}
+						hideLabel
 						value={name}
 						onChange={setName}
 						leading={<UserRound size={16} color={colors.textSecondary} />}
@@ -212,22 +210,24 @@ export function Onboarding() {
 								void save({ display_name: name, profile: { gender: "male" } }, "male")
 							}
 						/>
-						<OptionRow
-							title={t("assemblies.gender.female")}
-							selected={choice ? choice === "female" : profile.gender === "female"}
-							disabled={busy || !name.trim() || profile.experience === "leader"}
-							onPress={() =>
-								void save({
-									display_name: name,
-									profile: { gender: "female" },
-								}, "female")
-							}
-						/>
+						{profile.experience !== "leader" && (
+							<OptionRow
+								title={t("assemblies.gender.female")}
+								selected={choice ? choice === "female" : profile.gender === "female"}
+								disabled={busy || !name.trim()}
+								onPress={() =>
+									void save({
+										display_name: name,
+										profile: { gender: "female" },
+									}, "female")
+								}
+							/>
+						)}
 					</View>
 				</>
 			) : step === "city" ? (
 				<>
-					<StepCaption>{t("assemblies.onboarding.cityPrivacy")}</StepCaption>
+					<StepCaption>{t("assemblies.onboarding.cityIntro")}</StepCaption>
 					<CityPicker onSaved={finishCity} />
 				</>
 			) : (

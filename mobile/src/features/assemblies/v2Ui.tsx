@@ -395,6 +395,7 @@ export function QuietButton({
 
 export function V2Input({
 	label,
+	hideLabel,
 	value,
 	onChange,
 	placeholder,
@@ -403,6 +404,7 @@ export function V2Input({
 	testID,
 }: {
 	label: string;
+	hideLabel?: boolean;
 	value: string;
 	onChange: (value: string) => void;
 	placeholder?: string;
@@ -413,16 +415,18 @@ export function V2Input({
 	const { colors, rtl } = useProductStyle();
 	return (
 		<View style={{ gap: 8 }}>
-			<Text
-				style={{
-					fontFamily: "Inter_400Regular",
-					fontSize: 13,
-					color: colors.textSecondary,
-					textAlign: rtl ? "right" : "left",
-				}}
-			>
-				{label}
-			</Text>
+			{!hideLabel && (
+				<Text
+					style={{
+						fontFamily: "Inter_400Regular",
+						fontSize: 13,
+						color: colors.textSecondary,
+						textAlign: rtl ? "right" : "left",
+					}}
+				>
+					{label}
+				</Text>
+			)}
 			<View
 				style={{
 					flexDirection: rtl ? "row-reverse" : "row",
