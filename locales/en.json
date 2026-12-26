@@ -225,8 +225,26 @@
         "eyebrow": "Path · Starting",
         "title": "Keep learning before joining"
       },
+      "settings": {
+        "profile": "Profile",
+        "name": "Name",
+        "city": "City",
+        "gender": "Gender",
+        "experience": "Experience",
+        "birthDate": "Birth date",
+        "verified": "Verified leader",
+        "missing": "Not set",
+        "edit": "Edit",
+        "saved": "Saved",
+        "pathNote": "Switching to or from Starting requires different onboarding questions.",
+        "nameTaken": "Name already in use",
+        "femaleLeader": "Leaders must be male.",
+        "linked": "Linked",
+        "connect": "Connect",
+        "changeEmail": "Change email"
+      },
       "profile": {
-        "title": "Profile & preferences"
+        "title": "Preferences"
       }
     },
     "endorsements": {

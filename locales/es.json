@@ -225,8 +225,26 @@
         "eyebrow": "Camino · Principiante",
         "title": "Sigue aprendiendo antes de unirte"
       },
+      "settings": {
+        "profile": "Perfil",
+        "name": "Nombre",
+        "city": "Ciudad",
+        "gender": "Género",
+        "experience": "Experiencia",
+        "birthDate": "Fecha de nacimiento",
+        "verified": "Líder verificado",
+        "missing": "Sin definir",
+        "edit": "Editar",
+        "saved": "Guardado",
+        "pathNote": "Cambiar a la etapa inicial o salir de ella requiere responder otras preguntas de registro.",
+        "nameTaken": "Nombre en uso",
+        "femaleLeader": "Los líderes deben ser hombres.",
+        "linked": "Vinculada",
+        "connect": "Conectar",
+        "changeEmail": "Cambiar correo"
+      },
       "profile": {
-        "title": "Perfil y preferencias"
+        "title": "Preferencias"
       }
     },
     "endorsements": {

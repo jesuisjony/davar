@@ -20,17 +20,20 @@ export function ProductSignIn({
 	run,
 	onStatus,
 	onEmailSent,
+	compact = false,
 }: {
 	language: AppLanguage;
 	account: Account | null;
 	busy: boolean;
 	run: (action: () => Promise<void>) => Promise<void>;
+	compact?: boolean;
 	onEmailSent?: () => void;
 	onStatus: (message: string) => void;
 }) {
 	const [deadline, setDeadline] = useState(0);
 	const [seconds, setSeconds] = useState(0);
 	useEffect(() => watchResend(deadline, setSeconds), [deadline]);
+	const [editingEmail, setEditingEmail] = useState(false);
 	const [email, setEmail] = useState("");
 	const [invalid, setInvalid] = useState(false);
 	const errorId = useId();
@@ -49,7 +52,7 @@ export function ProductSignIn({
 		};
 	}, [enabled]);
 
-	if (!enabled) {
+	if (!enabled && !(compact && account)) {
 		return (
 			<NeumorphCard className="p-6">
 				<p>{t("featureAvailability.signInUnavailable")}</p>
@@ -57,7 +60,7 @@ export function ProductSignIn({
 		);
 	}
 
-	const emailDisabled = busy || seconds > 0 || available?.has("email") === false;
+	const emailDisabled = !enabled || busy || seconds > 0 || available?.has("email") === false;
 
 	function start(provider: SignInProvider) {
 		if (provider === "email" && emailDisabled) return;
@@ -94,6 +97,101 @@ export function ProductSignIn({
 	}
 
 	const { field } = productControls(busy);
+	const emailForm = (
+		<form
+			noValidate
+			className="space-y-3"
+			onSubmit={(event) => {
+				event.preventDefault();
+				start("email");
+			}}
+		>
+			{field(
+				t("settings.account.emailLabel"),
+				email,
+				(value) => {
+					setEmail(value);
+					setDeadline(0);
+					setSeconds(0);
+					onStatus("");
+					setInvalid(false);
+				},
+				{
+					type: "email",
+					dir: "ltr",
+					autoComplete: "email",
+					placeholder: t("settings.account.emailPlaceholder"),
+					"aria-invalid": invalid,
+					"aria-describedby": invalid ? errorId : undefined,
+				},
+			)}
+			{invalid && (
+				<p id={errorId} role="alert" className="text-sm font-medium">
+					{t("settings.account.invalidEmail")}
+				</p>
+			)}
+			{deadline > 0 && (
+				<div role="status" className="flex items-center gap-3 rounded-xl bg-emerald-500/10 p-3">
+					<CircleCheck aria-hidden="true" className="shrink-0 text-emerald-600" />
+					<span>{t("settings.account.emailSent")}</span>
+				</div>
+			)}
+			<ProductButton
+				type="submit"
+				variant="primary"
+				disabled={emailDisabled}
+			>
+				{deadline ? resendLabel(language, seconds) : t("settings.account.emailAction")}
+			</ProductButton>
+		</form>
+	);
+
+	if (compact && account) {
+		return (
+			<div className="divide-y divide-[var(--border)] rounded-2xl border border-[var(--border)] px-5">
+				{SIGN_IN_PROVIDERS.filter(visibleProvider).map((id) => {
+					const linked = account.providers.includes(id);
+					const label = id === "email" ? t("settings.account.emailLabel") : brands[id].label;
+					const editing = id === "email" && editingEmail;
+					const action = editing
+						? t("settings.clearStorage.cancel")
+						: linked
+							? t("assemblies.v2.settings.changeEmail")
+							: t("assemblies.v2.settings.connect");
+					return (
+						<div key={id} className="py-3">
+							<div className="flex min-h-8 items-center gap-3">
+								<span className="me-auto">{label}</span>
+								{linked && (
+									<span className="text-sm text-[var(--text-secondary)]">
+										{t("assemblies.v2.settings.linked")}
+									</span>
+								)}
+								{(!linked || id === "email") && (
+									<button
+										type="button"
+										className="text-sm font-medium text-[var(--accent)] hover:underline disabled:opacity-50"
+										aria-label={linked || editing ? action : `${action} ${label}`}
+										disabled={busy || (!editing && (!enabled || !available?.has(id)))}
+										onClick={() => {
+											if (id === "email") {
+												setEditingEmail(!editingEmail);
+												setInvalid(false);
+											} else start(id);
+										}}
+									>
+										{action}
+									</button>
+								)}
+							</div>
+							{editing && emailForm}
+						</div>
+					);
+				})}
+			</div>
+		);
+	}
+
 	return (
 		<NeumorphCard className="p-6">
 			<div
@@ -134,52 +232,7 @@ export function ProductSignIn({
 					})}
 				</div>
 				<hr className="border-[var(--border)]" />
-				<form
-					noValidate
-					className="space-y-3"
-					onSubmit={(event) => {
-						event.preventDefault();
-						start("email");
-					}}
-				>
-					{field(
-						t("settings.account.emailLabel"),
-						email,
-						(value) => {
-							setEmail(value);
-							setDeadline(0);
-							setSeconds(0);
-							onStatus("");
-							setInvalid(false);
-						},
-						{
-							type: "email",
-							dir: "ltr",
-							autoComplete: "email",
-							placeholder: t("settings.account.emailPlaceholder"),
-							"aria-invalid": invalid,
-							"aria-describedby": invalid ? errorId : undefined,
-						},
-					)}
-					{invalid && (
-						<p id={errorId} role="alert" className="text-sm font-medium">
-							{t("settings.account.invalidEmail")}
-						</p>
-					)}
-					{deadline > 0 && (
-						<div role="status" className="flex items-center gap-3 rounded-xl bg-emerald-500/10 p-3">
-							<CircleCheck aria-hidden="true" className="shrink-0 text-emerald-600" />
-							<span>{t("settings.account.emailSent")}</span>
-						</div>
-					)}
-					<ProductButton
-						type="submit"
-						variant="primary"
-						disabled={emailDisabled}
-					>
-						{deadline ? resendLabel(language, seconds) : t("settings.account.emailAction")}
-					</ProductButton>
-				</form>
+				{emailForm}
 			</div>
 		</NeumorphCard>
 	);
