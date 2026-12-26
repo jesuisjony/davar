@@ -42,7 +42,7 @@ import {
   formatTimeCity,
   gregorianDateCaption,
   localSunsetClock,
-  moedRowSubtitle,
+  moedRowDates,
   type CalendarIcon,
 } from "@davar/shared/calendarPresentation";
 import { calendarIsOutdated } from "@davar/shared/calendarRefresh";
