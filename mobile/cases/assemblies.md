@@ -21,6 +21,14 @@ steps:
   - app.press: Back
   - app.deeplink: "davar://auth/callback?code=qa-leader"
   - app.see: { testId: pinned-assembly-palermo, timeoutMs: 10000 }
+  - app.press: Notifications
+  - app.see: { text: "No notifications yet." }
+  - app.press: Notifications
+  - app.see: { text: "No notifications yet.", absent: true }
+  - app.press: Endorsements
+  - app.see: { text: "No endorsement requests." }
+  - app.press: Endorsements
+  - app.see: { text: "No endorsement requests.", absent: true }
   - app.see: { text: "Linked identities", absent: true }
   - app.see: { testId: assemblies-area-row, absent: true }
   - app.press: "#assemblies-section-settings"

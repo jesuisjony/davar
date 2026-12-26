@@ -140,3 +140,24 @@ export function parseEstablishedYear(value: string) {
   const year = Number.parseInt(value.trim(), 10);
   return Number.isFinite(year) ? year : null;
 }
+
+export type ListState<T> =
+  | { status: "closed" }
+  | { status: "loading" }
+  | { status: "error"; message: string }
+  | { status: "ready"; items: T[] };
+
+export async function loadList<T>(
+  setState: (update: (current: ListState<T>) => ListState<T>) => void,
+  fetchItems: () => Promise<T[]>,
+) {
+  const loading: ListState<T> = { status: "loading" };
+  setState(() => loading);
+  let result: ListState<T>;
+  try {
+    result = { status: "ready", items: await fetchItems() };
+  } catch (error) {
+    result = { status: "error", message: assembliesErrorMessage(error) };
+  }
+  setState(current => current === loading ? result : current);
+}

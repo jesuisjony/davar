@@ -12,6 +12,8 @@ import {
 	createAssemblyLabel,
 	endorsementStateLabel,
 	hasAssemblyLocation,
+	type ListState,
+	loadList,
 	notificationText,
 	type PinnedAssemblies,
 	unpinnedAssemblies,
@@ -83,11 +85,39 @@ export default function AssembliesScreen() {
 	);
 }
 
+function ListFeedback({
+	state,
+	empty,
+}: {
+	state: ListState<unknown>;
+	empty: string;
+}) {
+	const { t } = useTranslation();
+	if (state.status === "error")
+		return (
+			<View accessibilityRole="alert">
+				<Copy>{t(state.message)}</Copy>
+			</View>
+		);
+	if (
+		state.status === "closed" ||
+		(state.status === "ready" && state.items.length)
+	)
+		return null;
+	return (
+		<View role="status" accessibilityLiveRegion="polite">
+			<Copy>
+				{state.status === "loading" ? t("assemblies.workspace.loading") : empty}
+			</Copy>
+		</View>
+	);
+}
+
 function AssembliesContent() {
 	const [section, setSection] = useState<AssemblySection>("mine");
 	const [linking, setLinking] = useState(false);
 	const { colors, rtl } = useProductStyle();
-	const { t } = useTranslation();
+	const { t, language } = useTranslation();
 	const searchVersion = useRef(0);
 	const actionPending = useRef(false);
 	const [searching, setSearching] = useState(false);
@@ -111,12 +141,29 @@ function AssembliesContent() {
 	const [establishedYear, setEstablishedYear] = useState("");
 	const [meeting, setMeeting] = useState("");
 	const [endorser, setEndorser] = useState("");
-	const [leaders, setLeaders] = useState<AssemblyLeader[]>([]);
-	const [endorsements, setEndorsements] = useState<Endorsement[]>([]);
-	const [notifications, setNotifications] = useState<AccountNotification[]>([]);
+	const [leaderSearch, setLeaderSearch] = useState<ListState<AssemblyLeader>>({
+		status: "closed",
+	});
+	const [endorsementPanel, setEndorsementPanel] = useState<
+		ListState<Endorsement>
+	>({
+		status: "closed",
+	});
+	const [notifications, setNotifications] = useState<
+		ListState<AccountNotification>
+	>({ status: "closed" });
 	const [error, setError] = useState("");
 	const [busy, setBusy] = useState(false);
 	const [pinned, setPinned] = useState<PinnedAssemblies>({ status: "loading" });
+
+	function loadEndorsements() {
+		return loadList(setEndorsementPanel, async () => {
+			const result = await productApi.request<{ endorsements: Endorsement[] }>(
+				"/endorsements",
+			);
+			return result.endorsements;
+		});
+	}
 
 	async function run(action: () => Promise<void>) {
 		if (actionPending.current) return;
@@ -220,6 +267,9 @@ function AssembliesContent() {
 		setMeeting(detail.meeting_url || "");
 	}
 
+	const leaders = leaderSearch.status === "ready" ? leaderSearch.items : [];
+	const endorsements =
+		endorsementPanel.status === "ready" ? endorsementPanel.items : [];
 	const pageTitle =
 		!account || !account.providers.length
 			? t("tabs.assemblies")
@@ -483,16 +533,23 @@ function AssembliesContent() {
 									<Field
 										label={t("assemblies.endorsements.findLabel")}
 										value={endorser}
-										onChange={setEndorser}
+										onChange={(value) => {
+											setEndorser(value);
+											setLeaderSearch({ status: "closed" });
+										}}
 									/>
 									<Action
 										label={t("assemblies.endorsements.find")}
-										disabled={busy}
+										disabled={busy || leaderSearch.status === "loading"}
 										onPress={() =>
-											void run(async () => {
-												setLeaders(await assembliesApi.leaders(endorser));
-											})
+											void loadList(setLeaderSearch, () =>
+												assembliesApi.leaders(endorser),
+											)
 										}
+									/>
+									<ListFeedback
+										state={leaderSearch}
+										empty={t("assemblies.endorsements.noLeaders")}
 									/>
 									{leaders.map((leader) => (
 										<Action
@@ -507,7 +564,7 @@ function AssembliesContent() {
 														method: "POST",
 														body: { leader_id: leader.id },
 													});
-													setLeaders([]);
+													setLeaderSearch({ status: "closed" });
 												})
 											}
 										/>
@@ -519,20 +576,18 @@ function AssembliesContent() {
 								<QuietButton
 									label={t("assemblies.endorsements.list")}
 									disabled={busy}
+									expanded={endorsementPanel.status !== "closed"}
 									onPress={() =>
-										void run(async () => {
-											setEndorsements(
-												(
-													await productApi.request<{
-														endorsements: typeof endorsements;
-													}>("/endorsements")
-												).endorsements,
-											);
-										})
+										endorsementPanel.status === "closed"
+											? void loadEndorsements()
+											: setEndorsementPanel({ status: "closed" })
 									}
 								/>
 							) : null}
-
+							<ListFeedback
+								state={endorsementPanel}
+								empty={t("assemblies.endorsements.empty")}
+							/>
 							{endorsements.map((item) => (
 								<Card key={item.id}>
 									<Copy>
@@ -561,13 +616,7 @@ function AssembliesContent() {
 																	body: { state },
 																},
 															);
-															setEndorsements(
-																(
-																	await productApi.request<{
-																		endorsements: typeof endorsements;
-																	}>("/endorsements")
-																).endorsements,
-															);
+															await loadEndorsements();
 															await refresh();
 														})
 													}
@@ -580,18 +629,49 @@ function AssembliesContent() {
 							<QuietButton
 								label={t("assemblies.workspace.notifications")}
 								disabled={busy}
-								onPress={() =>
-									void run(async () => {
+								expanded={notifications.status !== "closed"}
+								onPress={() => {
+									if (notifications.status !== "closed") {
+										setNotifications({ status: "closed" });
+										return;
+									}
+									void loadList(setNotifications, async () => {
 										const result = await productApi.request<{
-											notifications: { id: string; kind: string }[];
+											notifications: AccountNotification[];
 										}>("/account/notifications");
-										setNotifications(result.notifications);
-									})
-								}
+										return result.notifications;
+									});
+								}}
 							/>
-							{notifications.map((n) => (
-								<Copy key={n.id}>{t(notificationText(n.kind))}</Copy>
-							))}
+							<ListFeedback
+								state={notifications}
+								empty={t("assemblies.workspace.noNotifications")}
+							/>
+							{notifications.status === "ready" &&
+								notifications.items.map((n) => (
+									<ListRow
+										key={n.id}
+										leading={null}
+										title={t(notificationText(n.kind))}
+										meta={new Date(n.created_at).toLocaleDateString(language, {
+											dateStyle: "medium",
+										})}
+										trailing={
+											n.read_at === null ? (
+												<View
+													accessible
+													accessibilityLabel={t("assemblies.workspace.unread")}
+													style={{
+														height: 8,
+														width: 8,
+														borderRadius: 4,
+														backgroundColor: colors.primaryDeep,
+													}}
+												/>
+											) : null
+										}
+									/>
+								))}
 						</>
 					) : section === "discover" ? (
 						<>

@@ -150,6 +150,10 @@ const server = Bun.serve({
 			const { code } = (await request.json()) as { code: string };
 			return Response.json({ token: code === "qa-member" ? "qa-member-session" : "qa-session-token" });
 		}
+		if (pathname.endsWith("/account/notifications") && request.method === "GET")
+			return Response.json({ notifications: [] });
+		if (pathname.endsWith("/endorsements") && request.method === "GET")
+			return Response.json({ endorsements: [] });
 		if (pathname.endsWith("/account") && request.method === "DELETE") {
 			const authorization = request.headers.get("authorization");
 			if (authorization === "Bearer qa-member-session") return new Response(null, { status: 204 });

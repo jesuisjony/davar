@@ -93,7 +93,12 @@ export type Endorsement = {
 	leader_name: string;
 	can_decide: boolean;
 };
-export type AccountNotification = { id: string; kind: string };
+export type AccountNotification = {
+  id: string;
+  kind: string;
+  created_at: string;
+  read_at: string | null;
+};
 
 export type Article = {
 	id: string;

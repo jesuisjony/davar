@@ -251,6 +251,8 @@
       "title": "Verificación de líder",
       "intro": "Dos líderes verificados deben avalarte de forma independiente. Si uno lo rechaza, tendrás que contactar con soporte.",
       "creationRequirement": "Para crear una asamblea necesitas avales o la verificación de un operador.",
+      "empty": "No hay solicitudes de aval.",
+      "noLeaders": "No se encontraron líderes.",
       "findLabel": "Buscar un líder verificado",
       "find": "Buscar líder",
       "ask": "Pedir a {name} que te avale",
@@ -276,6 +278,9 @@
       "linkTelegram": "Vincula Telegram en tu cuenta antes de compartir tu contacto.",
       "telegramNotifications": "Notificaciones de Telegram",
       "disableTelegramNotifications": "Desactivar notificaciones de Telegram",
+      "loading": "Cargando…",
+      "noNotifications": "Aún no hay notificaciones.",
+      "unread": "Sin leer",
       "notifications": "Notificaciones"
     },
     "notifications": {
