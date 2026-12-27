@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.83.2](https://github.com/jesuisjony/davar/compare/v1.83.1...v1.83.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* **greek:** check the current UBS Spanish dictionary at upstream HEAD ([#698](https://github.com/jesuisjony/davar/issues/698)) ([5ee07cc](https://github.com/jesuisjony/davar/commit/5ee07cc2ac52c392459db461f8518ebf9840690b))
+
 ## [1.83.1](https://github.com/jesuisjony/davar/compare/v1.83.0...v1.83.1) (2026-12-26)
 
 
