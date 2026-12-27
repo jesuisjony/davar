@@ -11,7 +11,9 @@ Repeatable commands:
 from __future__ import annotations
 
 import argparse
+import sys
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 
 from scripts.greek.definitions import build_definitions, coverage_report, write_definitions
 from scripts.greek.fetch import SOURCE_DIR, fetch_all
@@ -162,7 +164,14 @@ def cmd_validate_release(args: argparse.Namespace) -> int:
 
 
 def cmd_upstream(args: argparse.Namespace) -> int:
-    report = check_upstream()
+    try:
+        report = check_upstream()
+    except HTTPError as error:
+        print(f"HTTP {error.code} {error.reason} for {error.url}", file=sys.stderr)
+        return 1
+    except URLError as error:
+        print(f"Upstream fetch failed: {error.reason}", file=sys.stderr)
+        return 1
     write_upstream_report(
         report,
         Path(args.output),

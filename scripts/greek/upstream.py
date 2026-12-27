@@ -13,11 +13,11 @@ from scripts.greek.sources import (
     STEPBIBLE_COMMIT,
     UBS_COMMIT,
     UBS_ES_BLOB_SHA,
-    UBS_ES_PATH,
 )
 from scripts.greek.stable_json import write_json
 
 GITHUB_API = "https://api.github.com"
+UBS_ES_UPSTREAM_PATH = "dictionaries/greek/JSON/UBSGreekNTDic-v1.1-es.JSON"
 
 
 def _request_json(url: str) -> dict:
@@ -69,11 +69,11 @@ def check_upstream() -> dict:
                 "changed": latest_blob != source.blob_sha,
             }
         )
-    ubs_blob = _blob_sha("ubsicap/ubs-open-license", UBS_ES_PATH, ubs_head)
+    ubs_blob = _blob_sha("ubsicap/ubs-open-license", UBS_ES_UPSTREAM_PATH, ubs_head)
     sources.append(
         {
             "key": "ubs-es",
-            "relative_path": UBS_ES_PATH,
+            "relative_path": UBS_ES_UPSTREAM_PATH,
             "recorded_commit": UBS_COMMIT,
             "latest_commit": ubs_head,
             "recorded_blob_sha": UBS_ES_BLOB_SHA,
