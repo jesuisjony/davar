@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "philemon",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:6d78c612ca4dde61",
+      "text_sha256": "93797c0dc7eba28524690f8a57c43348bcf7743a352a5ac32a6e1dcd9f7fb9c2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/philemon/000002.png",
+        "sha256": "2d70b0843871ca9955e34afc739cb9a0b734c00f16048db06316f9243b694e3f"
+      },
+      "rationale": "Opening decorated initial and first line, second word. The vertical stroke between samekh and resh is visible, but its adjacent dot cannot be separated confidently from the ink. A sharper scan is needed to resolve the vowel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:7a45aa530379efca",
+      "text_sha256": "84f8f62aa73ed8d60723d42c7b83dad39926fee298b49527a4d1ee0877fc5011",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/philemon/000002.png",
+        "sha256": "2d70b0843871ca9955e34afc739cb9a0b734c00f16048db06316f9243b694e3f"
+      },
+      "rationale": "First line starts with a taw followed by a broad letter and ends the greeting with a prefixed mem. Check the faint points below the first two letters and the prefix on the second word of line two against a clearer impression before correcting.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:dbc40073b6967005",
+      "text_sha256": "01389a18b9e138b84b404f80cd14ba1bbc8604f1343a129812f58ed7f88e1696",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/philemon/000002.png",
+        "sha256": "2d70b0843871ca9955e34afc739cb9a0b734c00f16048db06316f9243b694e3f"
+      },
+      "rationale": "Line two starts with a short lamed and final kaf group in place of the longer object phrase in the transcript. A sharper impression is needed to distinguish the vowel marks under the final letters of the prayer word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:f390bb6721c491e7",
+      "text_sha256": "d5ed08320615139d07b6e50c5f4758c8390e7f3317f3d381522036f84bf455a2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex",
+      "image": {
+        "path": "hebrew/philemon/000002.png",
+        "sha256": "2d70b0843871ca9955e34afc739cb9a0b734c00f16048db06316f9243b694e3f"
+      },
+      "rationale": "Line three has two horizontal joins around the middle word. The faint points at the end of the love and faith nouns on line one need a clearer impression before the full reading can be assigned.",
+      "disposition": "blocked"
+    }
+  ]
+}
