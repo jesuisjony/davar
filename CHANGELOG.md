@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.83.3](https://github.com/jesuisjony/davar/compare/v1.83.2...v1.83.3) (2026-12-28)
+
+
+### Bug Fixes
+
+* **assemblies:** report meeting link failures on web and mobile ([#702](https://github.com/jesuisjony/davar/issues/702)) ([02f7adc](https://github.com/jesuisjony/davar/commit/02f7adcc5f0e7161a07549338240bcb0e3235ef2))
+
 ## [1.83.2](https://github.com/jesuisjony/davar/compare/v1.83.1...v1.83.2) (2026-12-27)
 
 
