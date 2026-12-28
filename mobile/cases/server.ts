@@ -148,6 +148,7 @@ const server = Bun.serve({
 			return Response.json({ token: "case-guest-token" });
 		if (pathname.endsWith("/auth/exchange") && request.method === "POST") {
 			const { code } = (await request.json()) as { code: string };
+			if (code === "qa-meeting") return Response.json({ token: "qa-meeting-session" });
 			return Response.json({ token: code === "qa-member" ? "qa-member-session" : "qa-session-token" });
 		}
 		if (pathname.endsWith("/account/notifications") && request.method === "GET")
@@ -163,6 +164,8 @@ const server = Bun.serve({
 		}
 		if (pathname.endsWith("/account") && request.method === "GET") {
 			const authorization = request.headers.get("authorization") ?? "";
+			if (authorization === "Bearer qa-meeting-session")
+				return Response.json({ ...qaAccount(), id: "qa-meeting", leader_verified: false, active_assembly_id: "meeting", pending_assembly_ids: [] });
 			if (authorization === "Bearer qa-member-session")
 				return Response.json({ ...qaAccount(), id: "qa-member", leader_verified: false, active_assembly_id: null, pending_assembly_ids: [] });
 			return Response.json(
@@ -253,6 +256,8 @@ const server = Bun.serve({
 				assemblies: [state.palermo, state.pendingAssembly],
 				people: [],
 			});
+		if (pathname.endsWith("/assemblies/meeting") && request.method === "GET")
+			return Response.json({ ...state.palermo, id: "meeting", can_manage: false, meeting_url: "https://meeting.example.test/unavailable" });
 		if (pathname.endsWith("/assemblies/palermo") && request.method === "GET")
 			return Response.json(state.palermo);
 		if (pathname.endsWith("/assemblies/palermo") && request.method === "PATCH") {

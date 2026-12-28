@@ -519,6 +519,31 @@ describe("Assemblies discovery and membership UI", () => {
 });
 
 describe("My assemblies and discovery", () => {
+	test("a failed clipboard write shows an error until the member retries successfully", async () => {
+		request.mockImplementation(async (path) => {
+			if (path === "/assemblies/mine") return mine as never;
+			return { assemblies: [], people: [] } as never;
+		});
+		const write = spyOn(navigator.clipboard, "writeText")
+			.mockRejectedValueOnce(new Error("Denied"))
+			.mockResolvedValue(undefined);
+		try {
+			const ui = render(workspace({ ...reader, active_assembly_id: "mine" }));
+			const button = await ui.findByRole("button", {
+				name: "Copy meeting link",
+			});
+			fireEvent.click(button);
+			expect((await ui.findByRole("alert")).textContent).toBe(
+				"Could not copy the meeting link. Try again.",
+			);
+			expect(write).toHaveBeenCalledWith(mine.meeting_url);
+			fireEvent.click(button);
+			expect(await ui.findByText("Meeting link copied")).toBeTruthy();
+			expect(ui.queryByRole("alert")).toBeNull();
+		} finally {
+			write.mockRestore();
+		}
+	});
 	test("an online member with a city sees their assembly and meeting link without searching", async () => {
 		request.mockImplementation(async (path) => {
 			if (path === "/assemblies/mine") return mine as never;
