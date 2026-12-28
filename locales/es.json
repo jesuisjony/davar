@@ -182,6 +182,8 @@
         "oneAssemblyNote": "Puedes pertenecer a una asamblea a la vez.",
         "pendingSubtitle": "Te avisaremos cuando los líderes respondan.",
         "copyMeetingLink": "Copiar enlace de la reunión",
+        "copyMeetingFailed": "No se pudo copiar el enlace de la reunión. Inténtalo de nuevo.",
+        "openMeetingFailed": "No se pudo abrir el enlace de la reunión. Inténtalo de nuevo.",
         "copiedMeetingLink": "Enlace copiado",
         "viewPrivacyPolicy": "Ver política de privacidad"
       },

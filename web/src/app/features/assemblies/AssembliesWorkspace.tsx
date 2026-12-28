@@ -96,7 +96,10 @@ export function AssembliesWorkspace({
 	const [selectedId, setSelectedId] = useState<string | null>(null);
 	const [leaveTarget, setLeaveTarget] = useState<Assembly | null>(null);
 	const leavingMember = leaveTarget?.member_state === "member";
-	const [copiedId, setCopiedId] = useState<string | null>(null);
+	const [copyResult, setCopyResult] = useState<{
+		id: string;
+		copied: boolean;
+	} | null>(null);
 	const [managed, setManaged] = useState<Assembly | null>(null);
 	const [members, setMembers] = useState<MembershipRequest[]>([]);
 	const [assemblyName, setAssemblyName] = useState("");
@@ -299,9 +302,9 @@ export function AssembliesWorkspace({
 		if (!assembly.meeting_url) return;
 		try {
 			await navigator.clipboard.writeText(assembly.meeting_url);
-			setCopiedId(assembly.id);
+			setCopyResult({ id: assembly.id, copied: true });
 		} catch {
-			return;
+			setCopyResult({ id: assembly.id, copied: false });
 		}
 	}
 
@@ -898,6 +901,15 @@ export function AssembliesWorkspace({
 											</button>
 										) : selectedAssembly.member_state === "member" ? (
 											<>
+												{copyResult?.id === selectedAssembly.id &&
+												!copyResult.copied ? (
+													<p
+														role="alert"
+														className="text-sm text-[var(--destructive)]"
+													>
+														{t("assemblies.v2.detail.copyMeetingFailed")}
+													</p>
+												) : null}
 												{selectedAssembly.meeting_url ? (
 													<button
 														type="button"
@@ -907,7 +919,8 @@ export function AssembliesWorkspace({
 														}
 														className="qahal-primary w-full"
 													>
-														{copiedId === selectedAssembly.id
+														{copyResult?.id === selectedAssembly.id &&
+														copyResult.copied
 															? t("assemblies.v2.detail.copiedMeetingLink")
 															: t("assemblies.v2.detail.copyMeetingLink")}
 													</button>

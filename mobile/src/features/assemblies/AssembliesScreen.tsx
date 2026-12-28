@@ -165,7 +165,7 @@ function AssembliesContent() {
 		});
 	}
 
-	async function run(action: () => Promise<void>) {
+	async function run(action: () => Promise<void>, failureMessage?: string) {
 		if (actionPending.current) return;
 		actionPending.current = true;
 		setBusy(true);
@@ -173,7 +173,7 @@ function AssembliesContent() {
 		try {
 			await action();
 		} catch (e) {
-			setError(assembliesErrorMessage(e));
+			setError(failureMessage ?? assembliesErrorMessage(e));
 		} finally {
 			actionPending.current = false;
 			setBusy(false);
@@ -366,7 +366,9 @@ function AssembliesContent() {
 							account={account}
 							assembly={selected}
 							busy={busy}
-							onMeeting={(url) => void run(() => Linking.openURL(url))}
+							onMeeting={(url) =>
+								void run(() => Linking.openURL(url), "assemblies.v2.detail.openMeetingFailed")
+							}
 							onMembership={(action) =>
 								void run(async () => {
 									await changeMembership(selected, action);

@@ -182,6 +182,8 @@
         "oneAssemblyNote": "אפשר להשתייך לקהילה אחת בכל פעם.",
         "pendingSubtitle": "נעדכן אתכם כשהמנהיגים יגיבו.",
         "copyMeetingLink": "העתקת קישור המפגש",
+        "copyMeetingFailed": "לא ניתן להעתיק את קישור המפגש. נסו שוב.",
+        "openMeetingFailed": "לא ניתן לפתוח את קישור המפגש. נסו שוב.",
         "copiedMeetingLink": "קישור המפגש הועתק",
         "viewPrivacyPolicy": "צפייה במדיניות הפרטיות"
       },

@@ -182,6 +182,8 @@
         "oneAssemblyNote": "Vous ne pouvez appartenir qu’à une assemblée à la fois.",
         "pendingSubtitle": "Nous vous préviendrons dès que les responsables auront répondu.",
         "copyMeetingLink": "Copier le lien de réunion",
+        "copyMeetingFailed": "Impossible de copier le lien de réunion. Réessayez.",
+        "openMeetingFailed": "Impossible d’ouvrir le lien de réunion. Réessayez.",
         "copiedMeetingLink": "Lien de réunion copié",
         "viewPrivacyPolicy": "Voir la politique de confidentialité"
       },

@@ -18,7 +18,12 @@ const {
 } = require("expo-router/build/testing-library/mock-config");
 const React = require("react");
 const viewModule = require("react-native/Libraries/Components/View/View");
-const { Dimensions } = require("react-native");
+const { Dimensions, Linking } = require("react-native");
+const openURL = Linking.openURL.bind(Linking);
+Linking.openURL = (url: string) =>
+  url === "https://meeting.example.test/unavailable"
+    ? Promise.reject(new Error("Cannot open meeting link"))
+    : openURL(url);
 const NativeView = viewModule.default;
 viewModule.default = React.forwardRef(
   (props: { onLayout?: (event: unknown) => void }, ref: unknown) => {
