@@ -35,6 +35,37 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("genesis", 2, 9, 18): ("du bien", "del bien"),
+    ("genesis", 2, 9, 19): ("et du mal", "y del mal"),
+    ("genesis", 2, 17, 3): ("du bien", "del bien"),
+    ("psalms", 80, 16, 2): ("que", "que"),
+    ("psalms", 80, 16, 3): ("a plantée", "plantó"),
+    ("samuel2", 12, 3, 6): ("une agnelle", "una cordera"),
+    ("samuel2", 12, 3, 12): ("et elle grandissait", "y crecía"),
+    ("samuel2", 12, 3, 18): ("elle mangeait", "comía"),
+    ("samuel2", 12, 3, 20): ("elle buvait", "bebía"),
+    ("samuel2", 12, 3, 22): ("elle se couchait", "se acostaba"),
+    ("jeremiah", 9, 9, 12): ("car il n’y a", "porque no hay"),
+    ("jeremiah", 9, 9, 13): ("personne", "nadie"),
+    ("jeremiah", 9, 9, 14): ("qui passe", "que pase"),
+    ("samuel1", 22, 13, 7): ("contre moi", "contra mí"),
+    ("romans", 1, 20, 12): ("le", "el"),
+    ("romans", 1, 20, 14): ("éternel", "eterno"),
+    ("jonah", 1, 5, 14): ("pour alléger", "para aligerar"),
+    ("jonah", 1, 5, 15): ("leur charge", "su carga"),
+    ("leviticus", 13, 20, 5): ("est profonde", "es profunda"),
+    ("isaiah", 29, 1, 9): ("à", "a"),
+    ("chronicles1", 22, 9, 21): ("à", "a"),
+    ("job", 42, 3, 5): ("sans", "sin"),
+    ("daniel", 5, 2, 18): ("dans ces vases", "en esas vasijas"),
+    ("jeremiah", 5, 15, 17): ("dont", "de la que"),
+    ("jeremiah", 5, 15, 18): ("tu ne connais pas", "no conoces"),
+    ("jeremiah", 5, 15, 19): ("la langue", "la lengua"),
+    ("james", 2, 18, 11): ("moi", "me"),
+    ("matthew", 7, 2, 2): ("le même", "el mismo"),
+    ("matthew", 7, 2, 4): ("jugement", "juicio"),
+    ("matthew", 7, 2, 9): ("la même", "la misma"),
+    ("ecclesiastes", 4, 16, 2): ("de fin", "fin"),
     ("exodus", 4, 7, 10): ("et il l’a fait sortir", "y la sacó"),
     ("exodus", 4, 7, 13): ("elle était revenue", "había vuelto"),
     ("ezekiel", 42, 5, 5): ("elles occupaient", "ocupaban"),
@@ -395,6 +426,62 @@ CARDINALS = {
     "thousand": ("mille", "mil"),
 }
 ADJECTIVES = {
+    "secure": (("assuré", "seguro"), ("assurée", "segura")),
+    "straightforward": (("franc", "franco"), ("franche", "franca")),
+    "willing": (("disposé", "dispuesto"), ("disposée", "dispuesta")),
+    "green": (("vert", "verde"), ("verte", "verde")),
+    "worthless": (("méprisable", "despreciable"), ("méprisable", "despreciable")),
+    "miserable": (("misérable", "miserable"), ("misérable", "miserable")),
+    "cunning": (("rusé", "astuto"), ("rusée", "astuta")),
+    "greedy": (("avide", "codicioso"), ("avide", "codiciosa")),
+    "proud": (("orgueilleux", "orgulloso"), ("orgueilleuse", "orgullosa")),
+    "brave": (("courageux", "valiente"), ("courageuse", "valiente")),
+    "sweet": (("doux", "dulce"), ("douce", "dulce")),
+    "smooth": (("lisse", "liso"), ("lisse", "lisa")),
+    "fresh": (("frais", "fresco"), ("fraîche", "fresca")),
+    "genuine": (("authentique", "genuino"), ("authentique", "genuina")),
+    "difficult": (("difficile", "difícil"), ("difficile", "difícil")),
+    "precise": (("précis", "preciso"), ("précise", "precisa")),
+    "fruitless": (("stérile", "estéril"), ("stérile", "estéril")),
+    "useless": (("inutile", "inútil"), ("inutile", "inútil")),
+    "corrupt": (("corrompu", "corrupto"), ("corrompue", "corrupta")),
+    "visible": (("visible", "visible"), ("visible", "visible")),
+    "invisible": (("invisible", "invisible"), ("invisible", "invisible")),
+    "peaceful": (("paisible", "pacífico"), ("paisible", "pacífica")),
+    "mortal": (("mortel", "mortal"), ("mortelle", "mortal")),
+    "immortal": (("immortel", "inmortal"), ("immortelle", "inmortal")),
+    "disobedient": (("désobéissant", "desobediente"), ("désobéissante", "desobediente")),
+    "obedient": (("obéissant", "obediente"), ("obéissante", "obediente")),
+    "thankful": (("reconnaissant", "agradecido"), ("reconnaissante", "agradecida")),
+    "jealous": (("jaloux", "celoso"), ("jalouse", "celosa")),
+    "patient": (("patient", "paciente"), ("patiente", "paciente")),
+    "compassionate": (("compatissant", "compasivo"), ("compatissante", "compasiva")),
+    "narrow": (("étroit", "estrecho"), ("étroite", "estrecha")),
+    "left": (("gauche", "izquierdo"), ("gauche", "izquierda")),
+    "paralytic": (("paralytique", "paralítico"), ("paralytique", "paralítica")),
+    "crippled": (("estropié", "lisiado"), ("estropiée", "lisiada")),
+    "manifest": (("manifeste", "manifiesto"), ("manifeste", "manifiesta")),
+    "approved": (("approuvé", "aprobado"), ("approuvée", "aprobada")),
+    "devout": (("pieux", "piadoso"), ("pieuse", "piadosa")),
+    "earthly": (("terrestre", "terrenal"), ("terrestre", "terrenal")),
+    "sinful": (("pécheur", "pecador"), ("pécheresse", "pecadora")),
+    "private": (("privé", "privado"), ("privée", "privada")),
+    "acceptable": (("acceptable", "aceptable"), ("acceptable", "aceptable")),
+    "secret": (("secret", "secreto"), ("secrète", "secreta")),
+    "elect": (("élu", "elegido"), ("élue", "elegida")),
+    "unbelieving": (("incrédule", "incrédulo"), ("incrédule", "incrédula")),
+    "blameless": (("irréprochable", "intachable"), ("irréprochable", "intachable")),
+    "golden": (("doré", "dorado"), ("dorée", "dorada")),
+    "arrogant": (("arrogant", "arrogante"), ("arrogante", "arrogante")),
+    "slain": (("tué", "muerto"), ("tuée", "muerta")),
+    "joyful": (("joyeux", "alegre"), ("joyeuse", "alegre")),
+    "hard": (("dur", "duro"), ("dure", "dura")),
+    "fortified": (("fortifié", "fortificado"), ("fortifiée", "fortificada")),
+    "former": (("précédent", "anterior"), ("précédente", "anterior")),
+    "lower": (("inférieur", "inferior"), ("inférieure", "inferior")),
+    "upper": (("supérieur", "superior"), ("supérieure", "superior")),
+    "outer": (("extérieur", "exterior"), ("extérieure", "exterior")),
+    "inner": (("intérieur", "interior"), ("intérieure", "interior")),
     "better": (("meilleur", "mejor"), ("meilleure", "mejor")),
     "greater": (("plus grand", "mayor"), ("plus grande", "mayor")),
     "stronger": (("plus fort", "más fuerte"), ("plus forte", "más fuerte")),
@@ -538,8 +625,80 @@ def adjective(morph, sense):
     return fr, es
 
 
+def quantifier(strong, morph, sense):
+    greek = re.fullmatch(r"[AX]-([NGDAV])([SP])([MFN])", morph)
+    if greek:
+        case, number, gender = greek.groups()
+        plural, feminine = number == "P", gender == "F"
+        if strong == "G3956":
+            if sense == "all things are" and gender == "N" and plural:
+                return "toutes choses sont", "todas las cosas son"
+            if plural and sense in {"all", "of all", "to all", "in all", "than all"}:
+                prefix = {
+                    "all": ("", ""), "of all": ("de ", "de "), "to all": ("à ", "a "),
+                    "in all": ("en ", "en "), "than all": ("que ", "que "),
+                }[sense]
+                return prefix[0] + ("toutes" if feminine else "tous"), prefix[1] + ("todas" if feminine else "todos")
+        if strong == "G0243" and plural and sense == "others":
+            return "autres", "otras" if feminine else "otros"
+        if strong == "G5100":
+            if plural and sense in {"some", "certain"}:
+                return ("certaines", "algunas") if feminine else ("certains", "algunos")
+            if not plural and sense in {"certain", "a certain"}:
+                return ("une certaine", "cierta") if feminine else ("un certain", "cierto")
+            if sense == "any" and not plural:
+                return "n’importe laquelle" if feminine else "n’importe lequel", "cualquiera"
+        if strong in {"G1520", "G5100"} and not plural and sense in {"one", "to one", "of one"}:
+            fr, es = ("une", "una") if feminine else ("un", "uno")
+            if sense == "to one" and case == "D":
+                return "à " + fr, "a " + es
+            if sense == "of one" and case == "G":
+                return "d’" + fr, "de " + es
+            if sense == "one":
+                return fr, es
+        if strong == "G1538" and not plural and sense == "each":
+            return ("chacune", "cada una") if feminine else ("chacun", "cada uno")
+    if strong.split("/")[-1] == "H3605" and morph.endswith("Ncmsc"):
+        prefix, _, root = sense.rpartition(" ")
+        if root in {"all", "every"} and prefix in NOUN_PREPOSITIONS:
+            fr, es = NOUN_PREPOSITIONS[prefix]
+            if root == "every":
+                return fr + " chaque", es + " cada"
+            return fr + " tout", es + " todo"
+    if strong == "H3605" and sense == "all of you":
+        return {"HNcmsc/Sp2mp": ("vous tous", "todos vosotros"),
+                "HNcmsc/Sp2fp": ("vous toutes", "todas vosotras")}.get(morph)
+
+
+def determined_adjective(morph, sense):
+    article, _, root = sense.partition(" ")
+    if article not in {"the", "a", "an"}:
+        return
+    if not (form := adjective(morph, root)):
+        return
+    fr, es = form
+    if re.fullmatch(r"H(?:Td/)?A[ao][mf][sp][ac]", morph):
+        feminine, plural = morph[-3] == "f", morph[-2] == "p"
+    elif re.fullmatch(r"A-.[SP][MFN]", morph):
+        feminine, plural = morph[-1] == "F", morph[-2] == "P"
+    else:
+        return
+    if article == "the":
+        det_fr, det_es = ARTICLES["the"][2 * plural + feminine]
+        if not plural and ELISION.match(fr):
+            return "l’" + fr, f"{det_es} {es}"
+    elif not plural:
+        det_fr, det_es = ("une", "una") if feminine else ("un", "un")
+    else:
+        return
+    return f"{det_fr} {fr}", f"{det_es} {es}"
+
+
 def adjective_phrase(morph, sense):
     prefix, _, root = sense.partition(" ")
+    if sense.startswith("will be ") and morph.startswith("HAc") and sense[8:] in CARDINALS:
+        fr, es = CARDINALS[sense[8:]]
+        return "seront " + fr, "serán " + es
     if prefix not in {"is", "are", "was", "were"}:
         return
     if root in CARDINALS and morph.startswith("HAc"):
@@ -572,13 +731,56 @@ def noun_forms():
 
 NOUNS = noun_forms()
 NOUN_GENDERS = {(fr.lower(), es.lower()): gender for gender, fr, es in NOUNS.values()}
-STRESSED_A = {"agua", "alma", "águila", "área", "arma", "ala", "hacha"}
-ELISION = re.compile(r"[aeiouéèêâîôœ]|homme|heure|honneur|huile|hérit|holocauste|humanité|hospitalité", re.I)
+STRESSED_A = {"agua", "arca", "arpa", "alma", "águila", "área", "arma", "ala", "hacha"}
+ELISION = re.compile(r"[aeiouéèêâîôœ]|homme|heure|honneur|huile|hérit|holocauste|humanité|hospitalité|habileté|herbe|hostilité|humain|humanité|humili|humilité|hypocri|hébreu|helléniste", re.I)
 NOUN_PREPOSITIONS = {**PREPOSITIONS, "in": ("dans", "en"), "like": ("comme", "como"), "as": ("comme", "como")}
 NOUN_PHRASE = re.compile(
     r"(?:(of|to|from|in|with|for|like|as|on|against|over|by|before|under|among|toward) )?"
     r"(?:(the|a|an|my|your|his|her|our|their|its) )?([a-z]+(?: [a-z]+)*?)( of)?"
 )
+
+
+def possessive(owner, gender, fr, plural):
+    vowel = ELISION.match(fr)
+    _, masculine, feminine, det = owner
+    if plural:
+        det_fr = {
+            "mon": "mes", "ton": "tes", "son": "ses",
+            "notre": "nos", "votre": "vos", "leur": "leurs",
+        }[masculine]
+    else:
+        det_fr = masculine if vowel or gender[0] == "m" else feminine
+    if gender[1] == "f" and det.endswith("o"):
+        det = det[:-1] + "a"
+    return det_fr, det + ("s" if plural else "")
+
+
+def greek_possessives(words, row):
+    owners = {
+        "P-1GS": "1cs", "P-2GS": "2ms", "P-1GP": "1cp", "P-2GP": "2mp",
+        "P-GSM": "3ms", "P-GSF": "3fs", "P-GPM": "3mp", "P-GPF": "3fp",
+    }
+    for i, gloss in enumerate(row[:-1]):
+        if not gloss or len(gloss) != 1:
+            continue
+        morph = words[i]["morph"]
+        if match := re.fullmatch(r"S-([12])([SP])[NGAD][SP][MFN]", morph):
+            morph = f"P-{match[1]}G{match[2]}"
+        owner = POSSESSIVES.get(owners.get(morph))
+        if morph == "P-GSF" and i and words[i - 1]["morph"] == "PREP" and gloss[0].lower() == "her":
+            gloss.extend(("elle", "ella"))
+            continue
+        if not owner or owner[0] != gloss[0].lower():
+            continue
+        j = i + 1
+        if words[j]["morph"].startswith("T-") and j + 1 < len(row):
+            j += 1
+        noun = row[j]
+        if not words[j]["morph"].startswith("N-") or not noun or len(noun) != 3:
+            continue
+        gender = NOUN_GENDERS.get((noun[1].lower(), noun[2].lower()))
+        if gender:
+            gloss.extend(possessive(owner, gender, noun[1], words[j]["morph"][3] == "P"))
 
 
 def noun_phrase(strong, morph, sense):
@@ -619,18 +821,9 @@ def noun_phrase(strong, morph, sense):
     if construct and prep in {"in", "for", "by", "like"} and not article:
         article = "the"
     if owner:
-        _, masculine, feminine, det = owner
-        if plural:
-            det_fr = {
-                "mon": "mes", "ton": "tes", "son": "ses",
-                "notre": "nos", "votre": "vos", "leur": "leurs",
-            }[masculine]
-        else:
-            det_fr = masculine if vowel or gender[0] == "m" else feminine
-        if gender[1] == "f" and det.endswith("o"):
-            det = det[:-1] + "a"
+        det_fr, det = possessive(owner, gender, fr, plural)
         fr = det_fr + " " + fr
-        es = det + ("s " if plural else " ") + es
+        es = det + " " + es
     elif article == "the":
         fr = ("les " if plural else "l’" if vowel else "la " if gender[0] == "f" else "le ") + fr
         feminine = gender[1] == "f" and es not in STRESSED_A
@@ -774,7 +967,7 @@ def agree_neighbors(words, row):
         if words[i]["strong"] == "G3588" and words[i + 1]["strong"] == "G3759" and left[0].lower() == "the":
             left[1:] = ["le", "el"]
         if words[i]["strong"] == "H3605" and left[0].lower() == "all":
-            if right[1:] == ["habitants de", "habitantes de"]:
+            if tuple(right[1:]) in {("habitants de", "habitantes de"), ("jours de", "días de")}:
                 left[1:] = ["tous les", "todos los"]
             elif right[1:] == ["ses ustensiles", "sus utensilios"]:
                 left[1:] = ["tous", "todos"]
@@ -788,6 +981,16 @@ def agree_neighbors(words, row):
                 es_all = ("todos", "todas") if plural else ("todo", "toda")
                 left[1] = re.sub(r"\b(?:tout|tous|toutes?)$", fr_all[gender[0] == "f"], left[1])
                 left[2] = re.sub(r"\btod[oa]s?$", es_all[gender[1] == "f"], left[2])
+        modifier = re.fullmatch(r"H(?:Td/)?A[ao]([mf])s[ac]", words[i + 1]["morph"])
+        if modifier and re.search(r"N[cg][" + modifier[1] + "b]sa$", words[i]["morph"]):
+            noun = words[i]["strong"].split("/")[-1]
+            sense = re.sub(r"^(?:and )?(?:the |an? )?", "", left[0].lower())
+            head = NOUNS.get((noun, "s", sense))
+            adj = right[0].lower()
+            if head and adj in ADJECTIVES and right[1:] == list(adjective(words[i + 1]["morph"], adj) or ()):
+                genders = head[0]
+                right[1] = ADJECTIVES[adj][genders[0] == "f"][0]
+                right[2] = ADJECTIVES[adj][genders[1] == "f"][1]
         if left[1:] == ["toutes choses", "todas las cosas"] and words[i + 1]["morph"] == "A-NPN":
             if pair := adjective("A-NPF", right[0].lower()):
                 right[1:] = pair
@@ -903,6 +1106,8 @@ def build_book(book, index, entries, counts):
                     or verb_phrase(word["morph"], en.lower())
                     or particle_phrase(*form)
                     or adjective_phrase(word["morph"], en.lower())
+                    or determined_adjective(word["morph"], en.lower())
+                    or quantifier(*form)
                 )
             en = REVIEWED_EN.get(ref, en)
             counts["reviewed_en" if ref in REVIEWED_EN else "step"] += 1
@@ -910,6 +1115,7 @@ def build_book(book, index, entries, counts):
                 reviewed_pairs[pos - 1] = pair
             row.append([en, *pair] if pair else [en])
         if book.get("tagnt"):
+            greek_possessives(verse["words"], row)
             agree_articles(verse["words"], row)
         else:
             for i, (left, right) in enumerate(zip(row, row[1:])):

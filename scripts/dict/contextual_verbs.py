@@ -33,6 +33,12 @@ HABER = ("he", "has", "ha", "hemos", "habéis", "han")
 FUTURE_FR = ("ai", "as", "a", "ons", "ez", "ont")
 FUTURE_ES = ("é", "ás", "á", "emos", "éis", "án")
 PRETERITE = {
+    "leer": ("leí", "leíste", "leyó", "leímos", "leísteis", "leyeron"),
+    "poseer": ("poseí", "poseíste", "poseyó", "poseímos", "poseísteis", "poseyeron"),
+    "desposeer": ("desposeí", "desposeíste", "desposeyó", "desposeímos", "desposeísteis", "desposeyeron"),
+    "ceñir": ("ceñí", "ceñiste", "ciñó", "ceñimos", "ceñisteis", "ciñeron"),
+    "reír": ("reí", "reíste", "rio", "reímos", "reísteis", "rieron"),
+    "ser": ("fui", "fuiste", "fue", "fuimos", "fuisteis", "fueron"),
     "ir": ("fui", "fuiste", "fue", "fuimos", "fuisteis", "fueron"),
     "ver": ("vi", "viste", "vio", "vimos", "visteis", "vieron"),
     "dar": ("di", "diste", "dio", "dimos", "disteis", "dieron"),
@@ -42,10 +48,13 @@ PRETERITE = {
     "creer": ("creí", "creíste", "creyó", "creímos", "creísteis", "creyeron"),
 }
 STRONG_STEMS = {
+    "retener": "retuv", "producir": "produj", "traducir": "traduj", "querer": "quis", "andar": "anduv",
+    "disponer": "dispus", "detener": "detuv", "abstener": "abstuv", "obtener": "obtuv",
     "tener": "tuv", "poner": "pus", "venir": "vin", "decir": "dij", "traer": "traj",
     "bendecir": "bendij", "maldecir": "maldij", "poder": "pud", "mantener": "mantuv", "introducir": "introduj",
 }
 THIRD_PERSON_STEMS = {
+    "vestir": "vist", "pedir": "pid", "gemir": "gim", "arrepentir": "arrepint", "dormir": "durm", "hervir": "hirv",
     "medir": "mid", "advertir": "advirt", "morir": "mur", "servir": "sirv", "repetir": "repit",
     "despedir": "despid", "seguir": "sigu", "perseguir": "persigu", "concebir": "concib",
 }
@@ -104,6 +113,8 @@ def imperfect_fr(stem, ending):
 
 
 def imperfect_es(verb, person):
+    if verb == "ser":
+        return ("era", "eras", "era", "éramos", "erais", "eran")[person]
     if verb == "ir":
         return ("iba", "ibas", "iba", "íbamos", "ibais", "iban")[person]
     if verb.endswith("ar"):
@@ -165,6 +176,38 @@ PRESENT = {
     "find": ("trouve trouves trouve trouvons trouvez trouvent", "encuentro encuentras encuentra encontramos encontráis encuentran"),
     "remain": ("reste restes reste restons restez restent", "permanezco permaneces permanece permanecemos permanecéis permanecen"),
 }
+SUBJUNCTIVE = {
+    "be": ("sois sois soit soyons soyez soient", "sea seas sea seamos seáis sean"),
+    "come": ("vienne viennes vienne venions veniez viennent", "venga vengas venga vengamos vengáis vengan"),
+    "say": ("dise dises dise disions disiez disent", "diga digas diga digamos digáis digan"),
+    "have": ("aie aies ait ayons ayez aient", "tenga tengas tenga tengamos tengáis tengan"),
+    "become": ("devienne deviennes devienne devenions deveniez deviennent", "llegue llegues llegue lleguemos lleguéis lleguen"),
+    "see": ("voie voies voie voyions voyiez voient", "vea veas vea veamos veáis vean"),
+    "eat": ("mange manges mange mangions mangiez mangent", "coma comas coma comamos comáis coman"),
+    "do": ("fasse fasses fasse fassions fassiez fassent", "haga hagas haga hagamos hagáis hagan"),
+    "receive": ("reçoive reçoives reçoive recevions receviez reçoivent", "reciba recibas reciba recibamos recibáis reciban"),
+    "happen": ("arrive arrives arrive arrivions arriviez arrivent", "suceda sucedas suceda sucedamos sucedáis sucedan"),
+    "know": ("sache saches sache sachions sachiez sachent", "sepa sepas sepa sepamos sepáis sepan"),
+    "believe": ("croie croies croie croyions croyiez croient", "crea creas crea creamos creáis crean"),
+    "fall": ("tombe tombes tombe tombions tombiez tombent", "caiga caigas caiga caigamos caigáis caigan"),
+    "love": ("aime aimes aime aimions aimiez aiment", "ame ames ame amemos améis amen"),
+    "give": ("donne donnes donne donnions donniez donnent", "dé des dé demos deis den"),
+    "enter": ("entre entres entre entrions entriez entrent", "entre entres entre entremos entréis entren"),
+    "drink": ("boive boives boive buvions buviez boivent", "beba bebas beba bebamos bebáis beban"),
+    "walk": ("marche marches marche marchions marchiez marchent", "camine camines camine caminemos caminéis caminen"),
+    "kill": ("tue tues tue tuions tuiez tuent", "mate mates mate matemos matéis maten"),
+    "hear": ("entende entendes entende entendions entendiez entendent", "oiga oigas oiga oigamos oigáis oigan"),
+    "live": ("vive vives vive vivions viviez vivent", "viva vivas viva vivamos viváis vivan"),
+    "understand": ("comprenne comprennes comprenne comprenions compreniez comprennent", "comprenda comprendas comprenda comprendamos comprendáis comprendan"),
+    "place": ("place places place placions placiez placent", "coloque coloques coloque coloquemos coloquéis coloquen"),
+    "destroy": ("détruise détruises détruise détruisions détruisiez détruisent", "destruya destruyas destruya destruyamos destruyáis destruyan"),
+    "keep": ("garde gardes garde gardions gardiez gardent", "guarde guardes guarde guardemos guardéis guarden"),
+    "speak": ("parle parles parle parlions parliez parlent", "hable hables hable hablemos habléis hablen"),
+    "take": ("prenne prennes prenne prenions preniez prennent", "tome tomes tome tomemos toméis tomen"),
+    "send": ("envoie envoies envoie envoyions envoyiez envoient", "envíe envíes envíe enviemos enviéis envíen"),
+}
+
+
 THIRD_PERSON = {
     re.sub(r"^\w+", lambda m: m[0] + ("es" if m[0].endswith(("o", "ch", "s")) else "s"), base): BASE[base]
     for base in PRESENT if not base.startswith("be ") and base != "have"
@@ -172,7 +215,10 @@ THIRD_PERSON = {
 THIRD_PERSON["has"] = BASE["have"]
 
 DIRECT_OBJECTS = {
-    "put", "give", "make", "do", "send", "bring", "take", "kill", "eat", "strike",
+    "accept", "baptize", "betray", "cast out", "comfort", "crucify", "crush", "deceive",
+    "deliver up", "deny", "despise", "dispossess", "exalt", "greet", "honor", "invite", "kiss", "lose",
+    "mock", "name", "oppress", "cleanse", "question", "rebuke", "release", "rescue", "slaughter", "spare",
+    "stone", "strengthen", "subdue", "take captive", "tempt", "visit", "worship",    "put", "give", "make", "do", "send", "bring", "take", "kill", "eat", "strike",
     "bring out", "find", "strike down", "serve", "appoint", "bless", "deliver", "see",
     "destroy", "lead", "surround", "throw", "seek", "set", "gather", "cover",
     "send away", "put to death", "bring up", "bring back", "let go", "carry", "capture",
@@ -214,8 +260,9 @@ def conjugate(verb, person, pronoun, tense, negative, obj=None):
             return
         spanish = spanish.removesuffix("se")
         obj = ("me", "te", "se", "nous", "vous", "se")[person], ("me", "te", "se", "nos", "os", "se")[person], False
-    if tense == "present":
-        fr, es = (forms.split()[person] for forms in PRESENT[verb.base])
+    if tense in ("present", "subjunctive"):
+        table = SUBJUNCTIVE if tense == "subjunctive" else PRESENT
+        fr, es = (forms.split()[person] for forms in table[verb.base])
     elif tense in ("will", "shall"):
         fr = verb.fr_future + FUTURE_FR[person]
         es = verb.es_future + FUTURE_ES[person]
@@ -442,8 +489,37 @@ def verb_phrase(morph, sense):
                 es = "u"
             return fr + " " + pair[0], es + " " + pair[1]
         return
+    if form := re.fullmatch(r"V-2?[AP][ADNM]S-([123])([SP])", morph):
+        clause = re.fullmatch(r"(?:(i|you|he|she|it|we|they) )?may (.+)", sense)
+        if clause and clause[2] in SUBJUNCTIVE:
+            if clause[1]:
+                if not (person := subject_form(morph, clause[1])):
+                    return
+            else:
+                person = int(form[1]) - 1 + (3 if form[2] == "P" else 0), ""
+            return conjugate(BASE[clause[2]], *person, "subjunctive", False)
     if sense.startswith("to ") and (v := BASE.get(sense[3:])):
         return v.fr.lstrip("+"), v.es
+    if sense.startswith("to ") and (suffix := re.search(r"V.c/Sp([123])[mfc]([sp])$", morph)):
+        stem, _, target = sense[3:].rpartition(" ")
+        targets = {
+            "1s": ("me",), "1p": ("us",), "2s": ("you",), "2p": ("you",),
+            "3s": ("it", "him", "her"), "3p": ("them",),
+        }
+        if target not in targets[suffix[1] + suffix[2]]:
+            return
+        if stem == "take possession of" and target == "it":
+            return "en prendre possession", "tomar posesión de ello"
+        if stem in DIRECT_OBJECTS and (v := BASE.get(stem)) and (obj := object_pronouns(morph, v, target)):
+            fr, es = obj
+            if target == "it" and morph.endswith("/Sp3fs"):
+                fr, es = "la", "la"
+            if fr in ("le", "la", "me", "te") and v.fr[0] in "aeiouéêâîh":
+                fr = fr[0] + "’"
+            else:
+                fr += " "
+            infinitive, sep, rest = v.es.partition(" ")
+            return fr + v.fr, infinitive + es + sep + rest
     if sense.startswith("having ") and (v := PARTICIPLE.get(sense[7:])):
         if v.fr.startswith("+"):
             if form := re.search(r"-[NAVGD]([SP])([MFN])$", morph):
@@ -458,12 +534,32 @@ def verb_phrase(morph, sense):
         fr = v.fr.replace(v.fr.split()[0], v.fr_participle, 1)
         es = v.es.replace(v.es.split()[0], v.es_participle, 1)
         return "ayant " + fr, "habiendo " + es
+    if form := re.fullmatch(r"V-2?[PAR]PP-[NAVGD]([SP])([MFN])", morph):
+        root = sense.removeprefix("having been ").removeprefix("being ")
+        v = PARTICIPLE.get("said" if root == "spoken" else root)
+        if v and not v.fr.startswith("+") and " " not in v.fr and " " not in v.es and v.base != "be":
+            feminine, plural = form[2] == "F", form[1] == "P"
+            fr = participle(v.fr_participle, feminine, plural)
+            es = v.es_participle[:-1] + ("a" if feminine else "o") + ("s" if plural else "")
+            if sense.startswith("having been "):
+                return "ayant été " + fr, "habiendo sido " + es
+            if sense.startswith("being "):
+                return "étant " + fr, "siendo " + es
+            return fr, es
     if imperative := re.fullmatch(r"(?:V-2?[AP][ADNM]M-2|[HA](?:C/)?V.v2[mfc])([SsPp])", morph):
         if forms := IMPERATIVES.get(sense.removeprefix("do ")):
             return forms[imperative[1].lower() == "p"]
     if clause := CLAUSE.fullmatch(sense):
         subject, tense, negative, root = clause.groups()
-        if tense in ("am", "is", "are", "was", "were") and root in ("afraid", "able"):
+        if tense == "will be" and "be " + root in BASE:
+            root = "be " + root
+            forms = BASE
+            tense = "will"
+        elif tense in ("was", "were") and root in ("willing", "angry", "ashamed"):
+            root = "be " + root
+            forms = BASE
+            tense = "past"
+        elif tense in ("am", "is", "are", "was", "were") and root in ("afraid", "able"):
             root = "be " + root
             forms = BASE
             tense = "imperfect" if tense in ("was", "were") else "present"
@@ -486,7 +582,7 @@ def verb_phrase(morph, sense):
         if not (person := subject_form(morph, subject)):
             return
         if v := forms.get(root):
-            if root == "had" and morph.startswith("V-I"):
+            if root == "was" or (root == "had" and morph.startswith("V-I")):
                 tense = "imperfect"
             return conjugate(v, *person, tense or "past", negative)
         if tense in (None, "will", "shall", "had", "has", "have", "did"):

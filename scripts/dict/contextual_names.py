@@ -33,6 +33,15 @@ PREFIXES = {
 }
 
 
+COPULAS = {
+    "am": ("suis", "soy", "estoy"),
+    "is": ("est", "es", "está"),
+    "are": ("sont", "son", "están"),
+    "was": ("était", "era", "estaba"),
+    "were": ("étaient", "eran", "estaban"),
+}
+
+
 def proper_name(morph):
     return re.search(r"(?:^[AH]|/)Np(?:/Sd)?$|^N-.+-P$", morph)
 
@@ -59,10 +68,18 @@ def name_phrase(strong, morph, en):
     conjunction = prep[:1] == ["and"]
     if conjunction:
         prep.pop(0)
-    if prep and prep[-1] == "the" and usage in {"masculine", "plural"}:
-        prep.pop()
+    copula = COPULAS.get(prep[0]) if prep else None
+    if copula:
+        verb = prep.pop(0)
+        if not prep and (verb == "are" or name == "Yahweh"):
+            return
+    if prep and prep[-1] == "the":
+        if name == "Millo":
+            usage = "masculine"
+        if usage in {"masculine", "plural"}:
+            prep.pop()
     if phrase != en:
-        if prep or not morph.endswith("/Sd"):
+        if prep or copula or not morph.endswith("/Sd"):
             return
         prep.append("towards")
     key = " ".join(prep)
@@ -88,6 +105,12 @@ def name_phrase(strong, morph, en):
     fr = (pf + fr).replace("de le ", "du ").replace("de les ", "des ")
     fr = fr.replace("à le ", "au ").replace("à les ", "aux ")
     es = re.sub(r"\b(de|a) el ", r"\1l ", pe + es)
+    if copula:
+        if key not in {"", "in", "at", "from", "like", "of"}:
+            return
+        vf, identity, location = copula
+        fr = vf + " " + fr
+        es = (location if key in {"in", "at"} else identity) + " " + es
     if conjunction:
         return "et " + fr, ("e " if re.match(r"h?i(?![aeiou])", es, re.I) else "y ") + es
     return fr, es
