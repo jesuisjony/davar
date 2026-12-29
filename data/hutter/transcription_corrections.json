@@ -1597,6 +1597,2096 @@
           "evidence": "The small upper dot beside the waw in the final word is hard to separate from the outline."
         }
       ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 1,
+      "verse": 1,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000002.png",
+      "output_image": "data/hutter/verse_images/titus/001_001_000002.png",
+      "crop_box": {
+        "left": 78,
+        "top": 422,
+        "right": 634,
+        "bottom": 793
+      },
+      "source_image_sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9",
+      "before": "פַּוְלוֹס עֶבֶד אֱלֹהִים וְשָׁלִיחַ יֵשׁוּעַ הַמָּשִׁיחַ כְּאֱמוּנַת בְּחִירֵי אֱלֹהִים וּכְיָדַעַת אֲמֶת אֲשֶׁר הִיא כְּיִרְאַת אֱלֹהִים",
+      "after": "פַּוְלוֹס עֶבֶד אֱלֹהִים וְשָׁלִיחַ יֵשׁוּעַ הַמָּשִׁיחַ כְּאֱמוּנַת בְּחִירֵי אֱלֹהִים וּכְדַעַת אֱמֶת אֲשֶׁר הִיא כְּיִרְאַת אֱלֹהִים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "פַּוְלוֹס עֶבֶד אֱלֹהִים וְשָׁלִיחַ יֵשׁוּעַ הַמָּשִׁיחַ כְּאֱמוּנַת בְּחִירֵי אֱלֹהִים וּכְיָדַעַת אֲמֶת אֲשֶׁר הִיא כְּיִרְאַת אֱלֹהִים",
+          "after": "פַּוְלוֹס עֶבֶד אֱלֹהִים וְשָׁלִיחַ יֵשׁוּעַ הַמָּשִׁיחַ כְּאֱמוּנַת בְּחִירֵי אֱלֹהִים וּכְדַעַת אֱמֶת אֲשֶׁר הִיא כְּיִרְאַת אֱלֹהִים׃",
+          "evidence": "The framed pe starts the first name. On line three the outlined kaf is followed directly by dalet in וכדעת. The two terminal dots are distinct."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small marks over the kaf and beside the adjacent taw need a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 1,
+      "verse": 2,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000002.png",
+      "output_image": "data/hutter/verse_images/titus/001_002_000002.png",
+      "crop_box": {
+        "left": 78,
+        "top": 757,
+        "right": 634,
+        "bottom": 968
+      },
+      "source_image_sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9",
+      "before": "אֶל־תִּקְוַת חַיֵּי עוֹלָם אֲשֶׁר הִבְטִיחַ אֱלֹהֵי אֱמֶת מֵעִתּוֹת מֵעוֹלָם",
+      "after": "אֶל־שֵׂבֶר חַיֵּי עוֹלָם אֲשֶׁר הִגִּיד אֱלֹהֵי אֱמֶת מֵעִתּוֹת מֵעוֹלָם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֶל־תִּקְוַת חַיֵּי עוֹלָם אֲשֶׁר הִבְטִיחַ אֱלֹהֵי אֱמֶת מֵעִתּוֹת מֵעוֹלָם",
+          "after": "אֶל־שֵׂבֶר חַיֵּי עוֹלָם אֲשֶׁר הִגִּיד אֱלֹהֵי אֱמֶת מֵעִתּוֹת מֵעוֹלָם׃",
+          "evidence": "After the opening maqaf the three letters are shin, bet and resh. The second line starts with הגיד and ends with two small dots after מעולם."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A clearer scan is needed for the upper marks over the first two words."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 1,
+      "verse": 3,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000002.png",
+      "output_image": "data/hutter/verse_images/titus/001_003_000002.png",
+      "crop_box": {
+        "left": 78,
+        "top": 932,
+        "right": 634,
+        "bottom": 1278
+      },
+      "source_image_sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9",
+      "before": "וְגִלָּה בְּעִתּוֹ אֶת־דְּבָרוֹ בִּקְרִיאָה אֲשֶׁר הָפְקְדָה בְּיָדִי כְּמִצְוַת אֱלֹהִים מוֹשִׁיעֵנוּ",
+      "after": "וְגִלָּה בְּעִתּוֹ אֶת־דְּבָרוֹ בִּקְרִיאָה אֲשֶׁר הָפְקְדָה בְּיָדִי כְּמִצְוַת מוֹשִׁיעֵנוּ אֱלֹהִים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְגִלָּה בְּעִתּוֹ אֶת־דְּבָרוֹ בִּקְרִיאָה אֲשֶׁר הָפְקְדָה בְּיָדִי כְּמִצְוַת אֱלֹהִים מוֹשִׁיעֵנוּ",
+          "after": "וְגִלָּה בְּעִתּוֹ אֶת־דְּבָרוֹ בִּקְרִיאָה אֲשֶׁר הָפְקְדָה בְּיָדִי כְּמִצְוַת מוֹשִׁיעֵנוּ אֱלֹהִים׃",
+          "evidence": "The first line joins את to דברו. The short third line reads מושיענו then אלהים with a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The pale interior dots in הפקדה on line two need a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 1,
+      "verse": 8,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000004.png",
+      "output_image": "data/hutter/verse_images/titus/001_008_000004.png",
+      "crop_box": {
+        "left": 109,
+        "top": 686,
+        "right": 663,
+        "bottom": 993
+      },
+      "source_image_sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33",
+      "before": "כִּי־אִם אוֹהֵב נָכְרִים אוֹהֵב טוֹב נְבוֹן צַדִּיק קָדוֹשׁ מִתְאַפֵּק",
+      "after": "כִּי־אִם אוֹהֵב הַגֵּרִים אוֹהֵב טוֹב נָבוֹן צַדִּיק קָדוֹשׁ מִתְאַפֵּק׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־אִם אוֹהֵב נָכְרִים אוֹהֵב טוֹב נְבוֹן צַדִּיק קָדוֹשׁ מִתְאַפֵּק",
+          "after": "כִּי־אִם אוֹהֵב הַגֵּרִים אוֹהֵב טוֹב נָבוֹן צַדִּיק קָדוֹשׁ מִתְאַפֵּק׃",
+          "evidence": "The word between the two occurrences of אוהב begins with he and gimel and ends in resh, yod and final mem. The second line has נבון and a double stop after מתאפק."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A clearer impression is needed for the dots around the gimel."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 1,
+      "verse": 11,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000004.png",
+      "output_image": "data/hutter/verse_images/titus/001_011_000004.png",
+      "crop_box": {
+        "left": 109,
+        "top": 1617,
+        "right": 663,
+        "bottom": 2000
+      },
+      "source_image_sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33",
+      "before": "אֲשֶׁר יִשְׁוֶה לָהֶם לַחְסֹם אֲשֶׁר גַּם בָּתִּים כְּלִילִים הוּפְכִים בַּמְלַמְּדֵם אֲשֶׁר לֹא שָׁוָה לְמוֹ לְבִצֵּעַ בֶּצַע",
+      "after": "אֲשֶׁר יִשְׁוֶה לָהֶם לַחְסֹם פִּימוֹ אֲשֶׁר גַּם בָּתִּים כְּלִילִים הוֹפְכִים מְלַמְּדִים אֲשֶׁר לֹא שָׁוָה לָמוֹ לִבְצֵעַ בָּצַע׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר יִשְׁוֶה לָהֶם לַחְסֹם אֲשֶׁר גַּם בָּתִּים כְּלִילִים הוּפְכִים בַּמְלַמְּדֵם אֲשֶׁר לֹא שָׁוָה לְמוֹ לְבִצֵּעַ בֶּצַע",
+          "after": "אֲשֶׁר יִשְׁוֶה לָהֶם לַחְסֹם פִּימוֹ אֲשֶׁר גַּם בָּתִּים כְּלִילִים הוֹפְכִים מְלַמְּדִים אֲשֶׁר לֹא שָׁוָה לָמוֹ לִבְצֵעַ בָּצַע׃",
+          "evidence": "The first line ends with פימו after לחסם. Line three begins with מלמדים and ends with למו. The two forms of בצע occupy the last line with a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A clearer scan is needed for the vowel below the first shin in ישוה."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 1,
+      "verse": 12,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000006.png",
+      "output_image": "data/hutter/verse_images/titus/001_012_000006.png",
+      "crop_box": {
+        "left": 85,
+        "top": 42,
+        "right": 637,
+        "bottom": 361
+      },
+      "source_image_sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f",
+      "before": "אָמַר אִישׁ פִּלְמוֹנִי מֵהֶם נְבִיאָם־קַנְטִים תָּמִיד כּוֹזְבִים בְּהֵמוֹת בְּטָנֵי־רֶכֶל",
+      "after": "אָמַר אִישׁ פִּלְמוֹנִי מֵהֶם וּנְבִיאֵמוֹ קְרֵטִים תָּמִיד כּוֹזְבִים בְּהֵמוֹת רָעוֹת בִּטְנֵי־הָבֶל׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אָמַר אִישׁ פִּלְמוֹנִי מֵהֶם נְבִיאָם־קַנְטִים תָּמִיד כּוֹזְבִים בְּהֵמוֹת בְּטָנֵי־רֶכֶל",
+          "after": "אָמַר אִישׁ פִּלְמוֹנִי מֵהֶם וּנְבִיאֵמוֹ קְרֵטִים תָּמִיד כּוֹזְבִים בְּהֵמוֹת רָעוֹת בִּטְנֵי־הָבֶל׃",
+          "evidence": "Line two separates ונביאמו and קרטים. The last line includes רעות before the joined בטני־הבל and a double stop.",
+          "reviewed_finding_ids": [
+            "hutter:3746de0885fb0027"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed to check the tiny mark above the ayin of רעות."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 1,
+      "verse": 15,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000006.png",
+      "output_image": "data/hutter/verse_images/titus/001_015_000006.png",
+      "crop_box": {
+        "left": 85,
+        "top": 955,
+        "right": 637,
+        "bottom": 1346
+      },
+      "source_image_sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f",
+      "before": "כָּל־דְּבָרִים טְהוֹרִים לִטְהוֹרִים וְלִטְמֵאִים גְּלוּ בַּמְאַמִּינִים אַךְ לֹא טָהוֹר כִּי אִם־טְמֵאִים גַּם טִבְעָם גַּם מַצְפּוּנָם",
+      "after": "כָּל־דְּבָרִים טְהוֹרִים לַטְּהוֹרִים וְלִטְמֵאִים וְלֹא מַאֲמִינִים אֶחָד לֹא טָהוֹר כִּי־אִם טְמֵאִים גַּם שִׂכְלָם גַּם מַדָּעָם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כָּל־דְּבָרִים טְהוֹרִים לִטְהוֹרִים וְלִטְמֵאִים גְּלוּ בַּמְאַמִּינִים אַךְ לֹא טָהוֹר כִּי אִם־טְמֵאִים גַּם טִבְעָם גַּם מַצְפּוּנָם",
+          "after": "כָּל־דְּבָרִים טְהוֹרִים לַטְּהוֹרִים וְלִטְמֵאִים וְלֹא מַאֲמִינִים אֶחָד לֹא טָהוֹר כִּי־אִם טְמֵאִים גַּם שִׂכְלָם גַּם מַדָּעָם׃",
+          "evidence": "Line two reads ולא מאמינים אחד after the first word. Line three joins כי to אם. The last line has שכלם גם מדעם and two heavy dots.",
+          "reviewed_finding_ids": [
+            "hutter:e5ea64de4acb39a4"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small marks above the two occurrences of גם need a clearer impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 2,
+      "verse": 4,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000008.png",
+      "output_image": "data/hutter/verse_images/titus/002_004_000008.png",
+      "crop_box": {
+        "left": 75,
+        "top": 646,
+        "right": 625,
+        "bottom": 906
+      },
+      "source_image_sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e",
+      "before": "אֲשֶׁר יְלַמְּדוּ אֵת הַנְּעָרוֹת לִהְיוֹת חֲכָמוֹת וְחַכְמוֹת לֶאֱהֹב אֵת אִישֵׁיהֶן דֶּרֶךְ לֹו",
+      "after": "אֲשֶׁר תְּלַמֵּדְנָה אֶת־הַנְּעָרוֹת חָכְמָה וּבִינָה לֶאֱהֹב אֶת אִישֵׁיהֶן וּבְנֵיהֶן׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר יְלַמְּדוּ אֵת הַנְּעָרוֹת לִהְיוֹת חֲכָמוֹת וְחַכְמוֹת לֶאֱהֹב אֵת אִישֵׁיהֶן דֶּרֶךְ לֹו",
+          "after": "אֲשֶׁר תְּלַמֵּדְנָה אֶת־הַנְּעָרוֹת חָכְמָה וּבִינָה לֶאֱהֹב אֶת אִישֵׁיהֶן וּבְנֵיהֶן׃",
+          "evidence": "Line one shows תלמדנה and a maqaf before הנערות. The next line starts חכמה ובינה and the isolated final word reads ובניהן with a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small marks above the yod in the last word need a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 2,
+      "verse": 6,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000008.png",
+      "output_image": "data/hutter/verse_images/titus/002_006_000008.png",
+      "crop_box": {
+        "left": 75,
+        "top": 1091,
+        "right": 625,
+        "bottom": 1395
+      },
+      "source_image_sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e",
+      "before": "אֶת הַנְּעָרִים כְּמוֹ כֵּן הַזְכֵּם לַעֲמוֹד לַדְבַּר חָכְמָה",
+      "after": "אֶת־הַנְּעָרוֹת כְּמוֹ כֵן תְּנַחֵם לְלַמֵּד וּלְהָבִין חָכְמָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֶת הַנְּעָרִים כְּמוֹ כֵּן הַזְכֵּם לַעֲמוֹד לַדְבַּר חָכְמָה",
+          "after": "אֶת־הַנְּעָרוֹת כְּמוֹ כֵן תְּנַחֵם לְלַמֵּד וּלְהָבִין חָכְמָה׃",
+          "evidence": "The first line reads את־הנערות, with a final taw, and closes with תנחם. The second reads ללמד ולהבין חכמה followed by a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed for the points under the het in תנחם."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 2,
+      "verse": 9,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000010.png",
+      "output_image": "data/hutter/verse_images/titus/002_009_000010.png",
+      "crop_box": {
+        "left": 74,
+        "top": 58,
+        "right": 642,
+        "bottom": 356
+      },
+      "source_image_sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c",
+      "before": "הָעֲבָדִים יִכְנְעוּ תַּחַת יְדֵי אֲדוֹנֵיהֶם בְּכָל־דְּבָרִים יִמְצְאוּ חֵן בְּעֵינֵיהֶם לֹא יִמְרוּ׃",
+      "after": "הָעֲבָדִים יִכָּנְעוּ תַּחַת יְדֵי אֲדֹנֵיהֶם בְּכָל־דְּבָרִים יִמְצְאוּ חֵן בְּעֵינֵיהֶם לֹא יִמְרוּ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "הָעֲבָדִים יִכְנְעוּ תַּחַת יְדֵי אֲדוֹנֵיהֶם בְּכָל־דְּבָרִים יִמְצְאוּ חֵן בְּעֵינֵיהֶם לֹא יִמְרוּ׃",
+          "after": "הָעֲבָדִים יִכָּנְעוּ תַּחַת יְדֵי אֲדֹנֵיהֶם בְּכָל־דְּבָרִים יִמְצְאוּ חֵן בְּעֵינֵיהֶם לֹא יִמְרוּ׃",
+          "evidence": "Line two starts with אדניהם, with dalet directly before nun, and the following pair has a maqaf. The last line ends with ימרו and two dots.",
+          "reviewed_finding_ids": [
+            "hutter:3b6a9c9eddf22b96"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small lower marks in יכנעו need a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 2,
+      "verse": 11,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000010.png",
+      "output_image": "data/hutter/verse_images/titus/002_011_000010.png",
+      "crop_box": {
+        "left": 74,
+        "top": 576,
+        "right": 642,
+        "bottom": 880
+      },
+      "source_image_sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c",
+      "before": "לְקַוּוֹת אֶל־הַתִּקְוָה הַמְבֹרֶכֶת וּלְהִגָּלוֹת כְּבוֹד הָאֵל הַגָּדוֹל וּמוֹשִׁיעֵנוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+      "after": "כִּי־נִגְלְתָה תְּחִנַּת אֱלֹהִים לְהוֹשִׁיעַ כָּל־בְּנֵי־אָדָם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "לְקַוּוֹת אֶל־הַתִּקְוָה הַמְבֹרֶכֶת וּלְהִגָּלוֹת כְּבוֹד הָאֵל הַגָּדוֹל וּמוֹשִׁיעֵנוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+          "after": "כִּי־נִגְלְתָה תְּחִנַּת אֱלֹהִים לְהוֹשִׁיעַ כָּל־בְּנֵי־אָדָם׃",
+          "evidence": "The two lines under 11 open כי־נגלתה תחנת אלהים. The next line has להושיע and two joins in כל־בני־אדם before the double stop. The longer passage on glory belongs under 13."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The upper marks above the outlined taw and het need a clearer impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 2,
+      "verse": 14,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000010.png",
+      "output_image": "data/hutter/verse_images/titus/002_014_000010.png",
+      "crop_box": {
+        "left": 74,
+        "top": 1396,
+        "right": 642,
+        "bottom": 1720
+      },
+      "source_image_sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c",
+      "before": "אֲשֶׁר נָתַן אֶת־נַפְשׁוֹ עָלֵינוּ לְהוֹשִׁיעֵנוּ מִכָּל־חֲטָאֵינוּ וּלְטָהֵר עַם חָדָשׁ מִקָּרוֹא לְמַעֲשִׂים טוֹבִים׃",
+      "after": "אֲשֶׁר נָתַן אֶת־נַפְשׁוֹ עָלֵינוּ לְהוֹשִׁיעֵנוּ מִכָּל־חַטֹּאתֵינוּ וִיטַהֵר לְנַפְשׁוֹ עַם חָדָשׁ מְקַנֵּא לְמַעֲשִׂים טוֹבִים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר נָתַן אֶת־נַפְשׁוֹ עָלֵינוּ לְהוֹשִׁיעֵנוּ מִכָּל־חֲטָאֵינוּ וּלְטָהֵר עַם חָדָשׁ מִקָּרוֹא לְמַעֲשִׂים טוֹבִים׃",
+          "after": "אֲשֶׁר נָתַן אֶת־נַפְשׁוֹ עָלֵינוּ לְהוֹשִׁיעֵנוּ מִכָּל־חַטֹּאתֵינוּ וִיטַהֵר לְנַפְשׁוֹ עַם חָדָשׁ מְקַנֵּא לְמַעֲשִׂים טוֹבִים׃",
+          "evidence": "Line two shows מכל־חטאתינו ויטהר and the next begins לנפשו. The word after חדש ends in nun and aleph. טובים stands alone before a double stop.",
+          "reviewed_finding_ids": [
+            "hutter:bdb27fbebd8ed28f"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dots below the outlined taw in חטאתינו need a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 2,
+      "verse": 15,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000010.png",
+      "output_image": "data/hutter/verse_images/titus/002_015_000010.png",
+      "crop_box": {
+        "left": 74,
+        "top": 1684,
+        "right": 642,
+        "bottom": 2008
+      },
+      "source_image_sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c",
+      "before": "אֵת־אֵלֶּה דַּבֵּר וַחַזֵּק וְהוֹכַח בְּכָל־גְּבוּרָה וְאִישׁ לֹא יְבוּזֶה לְאִישׁ׃",
+      "after": "אֶת־הָאֵלֶּה דַּבֵּר וְנַחֵם וְהוֹכֵחַ בְּכָל־כֹחַ וּגְבוּרָה וְאִישׁ לֹא יִבְזֶה אוֹתָךְ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֵת־אֵלֶּה דַּבֵּר וַחַזֵּק וְהוֹכַח בְּכָל־גְּבוּרָה וְאִישׁ לֹא יְבוּזֶה לְאִישׁ׃",
+          "after": "אֶת־הָאֵלֶּה דַּבֵּר וְנַחֵם וְהוֹכֵחַ בְּכָל־כֹחַ וּגְבוּרָה וְאִישׁ לֹא יִבְזֶה אוֹתָךְ׃",
+          "evidence": "The first line shows a he after the maqaf and ונחם after דבר. The next line starts בכל־כח וגבורה. The final word reads אותך before a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The lower dots near the long final kaf need a clearer impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 4,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000012.png",
+      "output_image": "data/hutter/verse_images/titus/003_004_000012.png",
+      "crop_box": {
+        "left": 67,
+        "top": 1182,
+        "right": 616,
+        "bottom": 1448
+      },
+      "source_image_sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b",
+      "before": "וּעֵת נִרְאֶה גְּדֹלָה טוּב וְעֶצֶב מוֹשִׁיעֵנוּ אֱלֹהִים",
+      "after": "וְכַאֲשֶׁר נִגְלָה טוֹב וְנֹעַם מוֹשִׁיעֵנוּ אֱלֹהִים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וּעֵת נִרְאֶה גְּדֹלָה טוּב וְעֶצֶב מוֹשִׁיעֵנוּ אֱלֹהִים",
+          "after": "וְכַאֲשֶׁר נִגְלָה טוֹב וְנֹעַם מוֹשִׁיעֵנוּ אֱלֹהִים׃",
+          "evidence": "The opening line reads וכאשר נגלה טוב ונעם. The second ends with אלהים and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The pair of upper marks near the waw of מושיענו needs a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 5,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000012.png",
+      "output_image": "data/hutter/verse_images/titus/003_005_000012.png",
+      "crop_box": {
+        "left": 67,
+        "top": 1412,
+        "right": 616,
+        "bottom": 1768
+      },
+      "source_image_sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b",
+      "before": "לֹא מִמַּעֲשֵׂי הַצְּדָקָה אֲשֶׁר עָשִׂינוּ כִּי־אִם בְּחַנּוּנָתוֹ הוֹשִׁיעֵנוּ בִּרְחִיצַת הַלֵּדָה שְׁנִיָּה וּבְהִתְחַדְּשׁוּת רוּחַ הַקֹּדֶשׁ",
+      "after": "לֹא מִמַּעֲשֵׂי הַצְּדָקָה אֲשֶׁר עָשִׂינוּ אֲנַחְנוּ כִּי־אִם בִּתְחִנָּתוֹ הוֹשִׁיעָנוּ בְּרַחְצַת חֲלִיפַת וְחַדְשַׁת רוּחַ הַקֹּדֶשׁ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "לֹא מִמַּעֲשֵׂי הַצְּדָקָה אֲשֶׁר עָשִׂינוּ כִּי־אִם בְּחַנּוּנָתוֹ הוֹשִׁיעֵנוּ בִּרְחִיצַת הַלֵּדָה שְׁנִיָּה וּבְהִתְחַדְּשׁוּת רוּחַ הַקֹּדֶשׁ",
+          "after": "לֹא מִמַּעֲשֵׂי הַצְּדָקָה אֲשֶׁר עָשִׂינוּ אֲנַחְנוּ כִּי־אִם בִּתְחִנָּתוֹ הוֹשִׁיעָנוּ בְּרַחְצַת חֲלִיפַת וְחַדְשַׁת רוּחַ הַקֹּדֶשׁ׃",
+          "evidence": "The second line has אנחנו before כי־אם and ends בתחנתו. Line three reads הושיענו ברחצת חליפת וחדשת. The last line has רוח הקדש and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A clearer scan is needed for the small signs above the nun of בתחנתו."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 6,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000012.png",
+      "output_image": "data/hutter/verse_images/titus/003_006_000012.png",
+      "crop_box": {
+        "left": 67,
+        "top": 1732,
+        "right": 616,
+        "bottom": 1968
+      },
+      "source_image_sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b",
+      "before": "אֲשֶׁר שָׁפַךְ עָלֵינוּ עַד־יֶתֶר בִּישׁוּעַ מָשִׁיחַ הַמּוֹשִׁיעֵנוּ",
+      "after": "אֲשֶׁר אוֹתָהּ שָׁפַךְ עָלֵינוּ עַל־יֶתֶר בִּישׁוּעַ מָשִׁיחַ הַמּוֹשִׁיעֵנוּ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר שָׁפַךְ עָלֵינוּ עַד־יֶתֶר בִּישׁוּעַ מָשִׁיחַ הַמּוֹשִׁיעֵנוּ",
+          "after": "אֲשֶׁר אוֹתָהּ שָׁפַךְ עָלֵינוּ עַל־יֶתֶר בִּישׁוּעַ מָשִׁיחַ הַמּוֹשִׁיעֵנוּ׃",
+          "evidence": "The first line has אותה before שפך and ends על with a maqaf continuing to יתר. The second line shows a bet before ישוע and a double stop after המושיענו."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the small interior mark in the final he of אותה on a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 7,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000014.png",
+      "output_image": "data/hutter/verse_images/titus/003_007_000014.png",
+      "crop_box": {
+        "left": 27,
+        "top": 172,
+        "right": 679,
+        "bottom": 398
+      },
+      "source_image_sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6",
+      "before": "לְבַעֲבוּר צַדִּיקִים בְּחַסְדּוֹ נִהְיֶה יוֹרְשִׁים כְּשֶׁבֶר חַיֵּי עוֹלָם",
+      "after": "לְמַעַן נִצְדָּקִים בִּתְחִנָּתוֹ נִהְיֶה יוֹרְשִׁים כְּשֵׂבֶר חַיֵּי עוֹלָם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "לְבַעֲבוּר צַדִּיקִים בְּחַסְדּוֹ נִהְיֶה יוֹרְשִׁים כְּשֶׁבֶר חַיֵּי עוֹלָם",
+          "after": "לְמַעַן נִצְדָּקִים בִּתְחִנָּתוֹ נִהְיֶה יוֹרְשִׁים כְּשֵׂבֶר חַיֵּי עוֹלָם׃",
+          "evidence": "The first line opens למען נצדקים בתחנתו, with the same outlined taw and het as in verse five. The second shows כשבר before חיי עולם and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper impression is needed for the upper marks around shin."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 10,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000014.png",
+      "output_image": "data/hutter/verse_images/titus/003_010_000014.png",
+      "crop_box": {
+        "left": 27,
+        "top": 1002,
+        "right": 679,
+        "bottom": 1258
+      },
+      "source_image_sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6",
+      "before": "אִישׁ כֹּפֵר בָּעִקָּר אַחֲרֵי מוּסָר אֶחָד אוֹ שֵׁנִי הִשָּׁמֶר לְךָ מִמֶּנּוּ",
+      "after": "אִישׁ כּוֹפֵר בְּעִקָּר אַחֲרֵי מוּסָר אֶחָד אוֹ שֵׁנִי הִשָּׁמֶר לְךָ מִמֶּנּוּ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אִישׁ כֹּפֵר בָּעִקָּר אַחֲרֵי מוּסָר אֶחָד אוֹ שֵׁנִי הִשָּׁמֶר לְךָ מִמֶּנּוּ",
+          "after": "אִישׁ כּוֹפֵר בְּעִקָּר אַחֲרֵי מוּסָר אֶחָד אוֹ שֵׁנִי הִשָּׁמֶר לְךָ מִמֶּנּוּ׃",
+          "evidence": "The first line prints בעקר without yod and then אחרי. The second includes אחד או שני and the short last line has ממנו and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed to check the small points inside the two mems."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 11,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000014.png",
+      "output_image": "data/hutter/verse_images/titus/003_011_000014.png",
+      "crop_box": {
+        "left": 27,
+        "top": 1222,
+        "right": 679,
+        "bottom": 1438
+      },
+      "source_image_sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6",
+      "before": "יוֹדֵעַ כִּי־נֶהְפַּךְ אִישׁ כָּזֶה וְחוֹטֵא וּבַעֲבוֹן נִשְׁפָּט הוּא",
+      "after": "וְתֵדַע כִּי־נֶהְפַּךְ אִישׁ כָּזֶה וְחוֹטֵא וּבְנַפְשׁוֹ נִשְׁפָּט הוּא׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "יוֹדֵעַ כִּי־נֶהְפַּךְ אִישׁ כָּזֶה וְחוֹטֵא וּבַעֲבוֹן נִשְׁפָּט הוּא",
+          "after": "וְתֵדַע כִּי־נֶהְפַּךְ אִישׁ כָּזֶה וְחוֹטֵא וּבְנַפְשׁוֹ נִשְׁפָּט הוּא׃",
+          "evidence": "The opening is ותדע followed by כי־נהפך. The second line contains ובנפשו before נשפט הוא and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the small upper mark beside the outlined taw in the opening word against a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 13,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000014.png",
+      "output_image": "data/hutter/verse_images/titus/003_013_000014.png",
+      "crop_box": {
+        "left": 27,
+        "top": 1722,
+        "right": 679,
+        "bottom": 1968
+      },
+      "source_image_sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6",
+      "before": "אֶת־זֵינָא מְלַמֵּד הַתּוֹרָה וְאֶת־אַפּוֹלּוֹ בִּדְאָגָה שַׁלַּח פֶּן יֶחְסַר כָּל־דָּבָר",
+      "after": "אֶת־זִינָא מְלַמֵּד הַתּוֹרָה וְאַפָּלֹא בִּדְאָגָה שַׁלַּח פֶּן יֶחְסְרוּ כָּל־דָּבָר׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֶת־זֵינָא מְלַמֵּד הַתּוֹרָה וְאֶת־אַפּוֹלּוֹ בִּדְאָגָה שַׁלַּח פֶּן יֶחְסַר כָּל־דָּבָר",
+          "after": "אֶת־זִינָא מְלַמֵּד הַתּוֹרָה וְאַפָּלֹא בִּדְאָגָה שַׁלַּח פֶּן יֶחְסְרוּ כָּל־דָּבָר׃",
+          "evidence": "The first line joins את to זינא. Line two opens ואפלא and ends with יחסרו including final waw. The last line has כל־דבר and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The upper marks on the lamed and aleph of the second name need a clearer impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "titus",
+      "chapter": 3,
+      "verse": 15,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/titus/000016.png",
+      "output_image": "data/hutter/verse_images/titus/003_015_000016.png",
+      "crop_box": {
+        "left": 90,
+        "top": 474,
+        "right": 732,
+        "bottom": 1044
+      },
+      "source_image_sha256": "157c73b4779c800d6badb24bf3596b6d29ccebbb65c444555df2d5c29bad8131",
+      "before": "שְׁאֵל לְשְׁלוֹמְךָ כֹּלָּם אֲשֶׁר אִתִּי שְׁאַל לִשְׁלוֹם לְאוֹהֲבִינוּ בֶּאֱמוּנָה תְהִי חֶן כֹּלָּכֶם אָמֵן",
+      "after": "שָׁאֲלוּ לִשְׁלוֹמְךָ כֻּלָּם אֲשֶׁר אִתִּי שְׁאַל־לִשְׁלוֹם לַאֲשֶׁר אוֹהֲבֵינוּ בֶּאֱמוּנָה תְּחִנָּה עִם כֻּלְּכֶם אָמֵן׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "שְׁאֵל לְשְׁלוֹמְךָ כֹּלָּם אֲשֶׁר אִתִּי שְׁאַל לִשְׁלוֹם לְאוֹהֲבִינוּ בֶּאֱמוּנָה תְהִי חֶן כֹּלָּכֶם אָמֵן",
+          "after": "שָׁאֲלוּ לִשְׁלוֹמְךָ כֻּלָּם אֲשֶׁר אִתִּי שְׁאַל־לִשְׁלוֹם לַאֲשֶׁר אוֹהֲבֵינוּ בֶּאֱמוּנָה תְּחִנָּה עִם כֻּלְּכֶם אָמֵן׃",
+          "evidence": "Line one opens שאלו לשלומך. The long rule on line two joins שאל to לשלום before לאשר. Line three has תחנה עם and the last line ends אמן with a double stop above the colophon."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small signs above the nun of תחנה need a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 1,
+      "verse": 2,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000002.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/001_002_000002.png",
+      "crop_box": {
+        "left": 59,
+        "top": 757,
+        "right": 616,
+        "bottom": 1078
+      },
+      "source_image_sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e",
+      "before": "חֲנִינָה לָכֶם וְשָׁלוֹם מֵאֱלֹהִים אָבִינוּ וַאֲדוֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+      "after": "תְּחִנָּה לָכֶם וְשָׁלוֹם מֵאֱלֹהִים אָבִינוּ וַאֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "חֲנִינָה לָכֶם וְשָׁלוֹם מֵאֱלֹהִים אָבִינוּ וַאֲדוֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+          "after": "תְּחִנָּה לָכֶם וְשָׁלוֹם מֵאֱלֹהִים אָבִינוּ וַאֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+          "evidence": "The opening letters are taw, het, nun, he. Line two has dalet immediately before nun in the title and ends with two stacked marks."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The upper dot over the dalet needs a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 1,
+      "verse": 5,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000002.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/001_005_000002.png",
+      "crop_box": {
+        "left": 59,
+        "top": 1658,
+        "right": 616,
+        "bottom": 1994
+      },
+      "source_image_sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e",
+      "before": "לְרַאֲיָה צִדְקַת מִשְׁפַּט אֱלֹהִים לְהוֹשִׁיבְכֶם בְּמַלְכוּת אֱלֹהִים אֲשֶׁר גַּם־תֵּעָנוּ בַּעֲבוּרָהּ",
+      "after": "לְרַאֲיָה צִדְקַת וּמִשְׁפַּט אֱלֹהִים לְהַשְׁוֹתְכֶם לְמַלְכוּת אֱלֹהִים אֲשֶׁר עָלֶיהָ גַּם תֵּעָנוּן׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "לְרַאֲיָה צִדְקַת מִשְׁפַּט אֱלֹהִים לְהוֹשִׁיבְכֶם בְּמַלְכוּת אֱלֹהִים אֲשֶׁר גַּם־תֵּעָנוּ בַּעֲבוּרָהּ",
+          "after": "לְרַאֲיָה צִדְקַת וּמִשְׁפַּט אֱלֹהִים לְהַשְׁוֹתְכֶם לְמַלְכוּת אֱלֹהִים אֲשֶׁר עָלֶיהָ גַּם תֵּעָנוּן׃",
+          "evidence": "Line one has a taw at the end of the second word and a waw before mem in the next. Line three begins with the preposition and ends with a descending final nun and two marks."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed for the points below shin and waw on line two."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 1,
+      "verse": 8,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000004.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/001_008_000004.png",
+      "crop_box": {
+        "left": 61,
+        "top": 664,
+        "right": 619,
+        "bottom": 1004
+      },
+      "source_image_sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176",
+      "before": "בִּלְהָבָה אֵשׁ לַעֲשׂוֹת נִקְמוֹת בְּאֲשֶׁר לֹא יָדְעוּ אֱלֹהִים וּבַאֲשֶׁר אֲשֶׁר לֹא שָׁמְעוּ לְבְשׂוֹרַת אֲדוֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+      "after": "בְּלַהֲבַת אֵשׁ לַעֲשׂוֹת נְקָמָה בַּגּוֹיִם אֲשֶׁר לֹא יָדְעוּ אֱלֹהִים וּבְאֵלֶּה אֲשֶׁר לֹא שָׁמְעוּ לִבְשׂוֹרַת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "בִּלְהָבָה אֵשׁ לַעֲשׂוֹת נִקְמוֹת בְּאֲשֶׁר לֹא יָדְעוּ אֱלֹהִים וּבַאֲשֶׁר אֲשֶׁר לֹא שָׁמְעוּ לְבְשׂוֹרַת אֲדוֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+          "after": "בְּלַהֲבַת אֵשׁ לַעֲשׂוֹת נְקָמָה בַּגּוֹיִם אֲשֶׁר לֹא יָדְעוּ אֱלֹהִים וּבְאֵלֶּה אֲשֶׁר לֹא שָׁמְעוּ לִבְשׂוֹרַת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+          "evidence": "The first line ends with a he. The second starts with bet, gimel, waw, yod and final mem, followed by a separate relative pronoun. The final line has dalet next to nun and a double stop at the left."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed for the dots beneath gimel and aleph."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 1,
+      "verse": 10,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000004.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/001_010_000004.png",
+      "crop_box": {
+        "left": 61,
+        "top": 1339,
+        "right": 619,
+        "bottom": 1743
+      },
+      "source_image_sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176",
+      "before": "כַּאֲשֶׁר יָבוֹא לְהִתְכַּבֵּד בִּקְדוֹשָׁיו וּלְהִתְפַּלֵּא בְּכָל־חוֹסֵי בוֹ כִּי הֶאֱמִין עֵדוּתֵנוּ עֲלֵיכֶם בַּיּוֹם הַהוּא",
+      "after": "כַּאֲשֶׁר יָבוֹא לְהִכָּבֵד בִּקְדוֹשָׁיו וּלְהִתְפַּלֵּא בְּכָל־חוֹסֵי בוֹ כִּי־הֶאֱמַן עֵדוּתֵנוּ עֲלֵיכֶם בַּיּוֹם הַהוּא׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כַּאֲשֶׁר יָבוֹא לְהִתְכַּבֵּד בִּקְדוֹשָׁיו וּלְהִתְפַּלֵּא בְּכָל־חוֹסֵי בוֹ כִּי הֶאֱמִין עֵדוּתֵנוּ עֲלֵיכֶם בַּיּוֹם הַהוּא",
+          "after": "כַּאֲשֶׁר יָבוֹא לְהִכָּבֵד בִּקְדוֹשָׁיו וּלְהִתְפַּלֵּא בְּכָל־חוֹסֵי בוֹ כִּי־הֶאֱמַן עֵדוּתֵנוּ עֲלֵיכֶם בַּיּוֹם הַהוּא׃",
+          "evidence": "The third word on line one has he directly before kaf. Line two ends with a connecting stroke after yod and line three opens with he, aleph, mem and final nun."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper impression is needed for the points below that mem."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 1,
+      "verse": 12,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000006.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/001_012_000006.png",
+      "crop_box": {
+        "left": 98,
+        "top": 48,
+        "right": 650,
+        "bottom": 479
+      },
+      "source_image_sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8",
+      "before": "אֲשֶׁר יְכֻבַּד שֵׁם אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ בָּכֶם וְאַתֶּם בּוֹ כַּחֲנוֹת אֱלֹהֵינוּ וַאֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+      "after": "אֲשֶׁר יִכָּבֵד שֵׁם אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ בָּכֶם וְאַתֶּם בּוֹ כִּתְחִנַּת אֱלֹהֵינוּ וַאֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר יְכֻבַּד שֵׁם אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ בָּכֶם וְאַתֶּם בּוֹ כַּחֲנוֹת אֱלֹהֵינוּ וַאֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+          "after": "אֲשֶׁר יִכָּבֵד שֵׁם אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ בָּכֶם וְאַתֶּם בּוֹ כִּתְחִנַּת אֱלֹהֵינוּ וַאֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+          "evidence": "The final word on line two shows a taw immediately after kaf, followed by het, nun and taw. The last line ends with a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points beneath the nun need a clearer impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 1,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000006.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_001_000006.png",
+      "crop_box": {
+        "left": 98,
+        "top": 443,
+        "right": 650,
+        "bottom": 814
+      },
+      "source_image_sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8",
+      "before": "וְנִשְׁאָלִים אֲנַחְנוּ מִמְּכֶם אַחֵינוּ בִּבְיִאַת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ וּבְהִקָּהֲלֵנוּ אֵלָיו",
+      "after": "וְשׁוֹאֲלִים אֲנַחְנוּ מִמְּכֶם אַחֵינוּ בְּבִיאַת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ וּבִקְהִלָּתֵנוּ אֵלָיו׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְנִשְׁאָלִים אֲנַחְנוּ מִמְּכֶם אַחֵינוּ בִּבְיִאַת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ וּבְהִקָּהֲלֵנוּ אֵלָיו",
+          "after": "וְשׁוֹאֲלִים אֲנַחְנוּ מִמְּכֶם אַחֵינוּ בְּבִיאַת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ וּבִקְהִלָּתֵנוּ אֵלָיו׃",
+          "evidence": "The opening word has shin directly after waw. The final line has qof after bet and taw after lamed, then the second word and double stop.",
+          "reviewed_finding_ids": [
+            "hutter:5154d6b52c97f39f"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small marks below qof and he need a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 3,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000006.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_003_000006.png",
+      "crop_box": {
+        "left": 98,
+        "top": 1116,
+        "right": 650,
+        "bottom": 1495
+      },
+      "source_image_sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8",
+      "before": "אִישׁ לֹא יַתְעֶה אֶתְכֶם בְּכָל־דֶּרֶךְ כִּי אִם לֹא תָבוֹא לִפְנֵי הַמְּרוֹדָה בָּרִאשׁוֹנָה וְיִגָּלֶה אִישׁ הַחַטָּאת בֶּן הָאֲבַדּוֹן",
+      "after": "אִישׁ לֹא יְפַתְּכֶם בְּכָל־דֶּרֶךְ אִם לֹא תָבוֹא לְמַעַן הַמַּרְדוּת בָּרִאשׁוֹנָה וְיִגָּלֶה אֱנוֹשׁ הַחַטָּאת בֶּן־הָאֲבַדּוֹן׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אִישׁ לֹא יַתְעֶה אֶתְכֶם בְּכָל־דֶּרֶךְ כִּי אִם לֹא תָבוֹא לִפְנֵי הַמְּרוֹדָה בָּרִאשׁוֹנָה וְיִגָּלֶה אִישׁ הַחַטָּאת בֶּן הָאֲבַדּוֹן",
+          "after": "אִישׁ לֹא יְפַתְּכֶם בְּכָל־דֶּרֶךְ אִם לֹא תָבוֹא לְמַעַן הַמַּרְדוּת בָּרִאשׁוֹנָה וְיִגָּלֶה אֱנוֹשׁ הַחַטָּאת בֶּן־הָאֲבַדּוֹן׃",
+          "evidence": "The first line ends in dalet, resh and final kaf. Line two begins with aleph and final mem, and line three has nun and waw between aleph and shin. The two joined words of line four end with a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed for the points beneath the pe on line one."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 4,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000006.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_004_000006.png",
+      "crop_box": {
+        "left": 98,
+        "top": 1459,
+        "right": 650,
+        "bottom": 2022
+      },
+      "source_image_sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8",
+      "before": "הַמִּתְקוֹמֵם וְיִתְרוֹמֵם עַל כָּל הַנִּקְרָא אֱלֹהִים אוֹ יִרְאַת אֱלֹהִים כִּי אֲשֶׁר יוֹשֵׁב אֶת נַפְשׁוֹ בְּהֵיכַל אֱלֹהִים כְּמוֹרֶה אֱלֹהִים לְהַגִּיד אֶת־עַצְמוֹ כִּי הוּא אֱלֹהִים",
+      "after": "הַמִּתְקוֹמֵם וְהִתְרוֹמֵם עַל־כָּל הַנִּקְרָא אֱלֹהִים אוֹ־יִרְאַת אֱלֹהִים כֵּן אֲשֶׁר יוֹשִׁיב אֶת־נַפְשׁוֹ בְּהֵיכַל אֱלֹהִים כָּמוֹהוּ אֱלֹהִים לְהַגִּיד אֶת־נַפְשׁוֹ כִּי־הוּא אֱלֹהִים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "הַמִּתְקוֹמֵם וְיִתְרוֹמֵם עַל כָּל הַנִּקְרָא אֱלֹהִים אוֹ יִרְאַת אֱלֹהִים כִּי אֲשֶׁר יוֹשֵׁב אֶת נַפְשׁוֹ בְּהֵיכַל אֱלֹהִים כְּמוֹרֶה אֱלֹהִים לְהַגִּיד אֶת־עַצְמוֹ כִּי הוּא אֱלֹהִים",
+          "after": "הַמִּתְקוֹמֵם וְהִתְרוֹמֵם עַל־כָּל הַנִּקְרָא אֱלֹהִים אוֹ־יִרְאַת אֱלֹהִים כֵּן אֲשֶׁר יוֹשִׁיב אֶת־נַפְשׁוֹ בְּהֵיכַל אֱלֹהִים כָּמוֹהוּ אֱלֹהִים לְהַגִּיד אֶת־נַפְשׁוֹ כִּי־הוּא אֱלֹהִים׃",
+          "evidence": "Line three shows final nun after kaf, yod between shin and bet, and a connecting stroke after taw. Lines four and five both contain nun, pe, shin and waw. The final line ends in a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points under the opening verb need a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 5,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000008.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_005_000008.png",
+      "crop_box": {
+        "left": 91,
+        "top": 40,
+        "right": 639,
+        "bottom": 308
+      },
+      "source_image_sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4",
+      "before": "הֲלֹא תִזְכְּרוּ בִּהְיוֹתִי עוֹדְנִי עִמָּכֶם כִּי־אֶת־הָאֵלֶּה דִבַּרְתִּי אֲלֵיכֶם",
+      "after": "הֲלֹא תִזְכְּרוּ בִּהְיוֹתִי עוֹדְנִי עִמָּכֶם כִּי־אֶת־הָאֵלֶּה דִבַּרְתִּי אֲלֵיכֶם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "punctuation",
+          "before": "הֲלֹא תִזְכְּרוּ בִּהְיוֹתִי עוֹדְנִי עִמָּכֶם כִּי־אֶת־הָאֵלֶּה דִבַּרְתִּי אֲלֵיכֶם",
+          "after": "הֲלֹא תִזְכְּרוּ בִּהְיוֹתִי עוֹדְנִי עִמָּכֶם כִּי־אֶת־הָאֵלֶּה דִבַּרְתִּי אֲלֵיכֶם׃",
+          "evidence": "The second line has both joining strokes and a small double stop at its left end."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The two dots below dalet in the penultimate word on line one need a clearer impression to establish the vowel."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 7,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000008.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_007_000008.png",
+      "crop_box": {
+        "left": 91,
+        "top": 547,
+        "right": 639,
+        "bottom": 863
+      },
+      "source_image_sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4",
+      "before": "כִּי־גַם עַתָּה סוֹד הַחַטָּאת פּוֹעֵל פָּעֳלוֹ לְבַדּוֹ הַמַּאַחֵר פֹּעֳל בְּתוֹכוֹ יִשָּׁא",
+      "after": "כִּי־גַם עַתָּ סוֹד הַחַטָּאת פּוֹעֵל פָּעֳלוֹ לְבַדּוֹ הַמְאַחֵר עַתָּ עַד מִתּוֹךְ יִנָּשֵׂא׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־גַם עַתָּה סוֹד הַחַטָּאת פּוֹעֵל פָּעֳלוֹ לְבַדּוֹ הַמַּאַחֵר פֹּעֳל בְּתוֹכוֹ יִשָּׁא",
+          "after": "כִּי־גַם עַתָּ סוֹד הַחַטָּאת פּוֹעֵל פָּעֳלוֹ לְבַדּוֹ הַמְאַחֵר עַתָּ עַד מִתּוֹךְ יִנָּשֵׂא׃",
+          "evidence": "Ayin and taw stand alone after the opening pair and recur at the end of line two. Line three begins with ayin and dalet and ends with yod, nun, shin, aleph and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dots beneath nun and shin merge and need a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 10,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000008.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_010_000008.png",
+      "crop_box": {
+        "left": 91,
+        "top": 1411,
+        "right": 639,
+        "bottom": 1782
+      },
+      "source_image_sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4",
+      "before": "וּבְכָל פִּתּוּיֵי רֶשַׁע לְאוֹבְדִים עַל־אֲשֶׁר אֶת־אַהֲבַת הָאֱמֶת לֹא קִבְּלוּ לְהִוָּשֵׁעַ",
+      "after": "וּבְכָל פִּתְיוּת רִשְׁעָה לָאוֹבְדִים עַל־אֲשֶׁר אֶת־אַהֲבַת אֱמֶת לֹא קִבְּלוּ לְהִוָּשֵׁעָם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וּבְכָל פִּתּוּיֵי רֶשַׁע לְאוֹבְדִים עַל־אֲשֶׁר אֶת־אַהֲבַת הָאֱמֶת לֹא קִבְּלוּ לְהִוָּשֵׁעַ",
+          "after": "וּבְכָל פִּתְיוּת רִשְׁעָה לָאוֹבְדִים עַל־אֲשֶׁר אֶת־אַהֲבַת אֱמֶת לֹא קִבְּלוּ לְהִוָּשֵׁעָם׃",
+          "evidence": "Line one has a final taw in the second word and he after ayin in the third. The second line has aleph, mem and taw without a preceding he. The last word ends in final mem and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A clearer scan is needed for the dots above the second word."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 12,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000010.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_012_000010.png",
+      "crop_box": {
+        "left": 85,
+        "top": 51,
+        "right": 641,
+        "bottom": 358
+      },
+      "source_image_sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f",
+      "before": "אֲשֶׁר יִשָּׁפֵט לִמֵּם שֶׁאֵינָם בֶּאֱמֶת כִּי אִם חָפֵצִים בְּעַוְלָה",
+      "after": "אֲשֶׁר יִשָּׁפְטוּ כֻּלָּם שֶׁאֵינָם מַאֲמִינִים בֶּאֱמֶת כִּי־אִם חָפֵצִים בַּעַוְלָתָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר יִשָּׁפֵט לִמֵּם שֶׁאֵינָם בֶּאֱמֶת כִּי אִם חָפֵצִים בְּעַוְלָה",
+          "after": "אֲשֶׁר יִשָּׁפְטוּ כֻּלָּם שֶׁאֵינָם מַאֲמִינִים בֶּאֱמֶת כִּי־אִם חָפֵצִים בַּעַוְלָתָה׃",
+          "evidence": "The second word ends with waw. Line two opens with mem, aleph, mem, yod, nun, yod and final mem. A long rule connects the last pair there. The last word contains taw before he and precedes a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points beneath taw need a clearer impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 13,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000010.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_013_000010.png",
+      "crop_box": {
+        "left": 85,
+        "top": 322,
+        "right": 641,
+        "bottom": 711
+      },
+      "source_image_sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f",
+      "before": "וַאֲנַחְנוּ חַיָּבִים לְהוֹדוֹת לֵאלֹהִים תָּמִיד עֲלֵיכֶם אַחֵינוּ אֲהוּבֵי אֱלֹהִים כִּי־בָחַר בָּכֶם אֱלֹהִים מֵרֵאשִׁית לִישׁוּעָה בְּמִקְדַּשׁ הָרוּחַ וּבֶאֱמוּנַת הָאֱמֶת",
+      "after": "וְחוֹבִים אֲנַחְנוּ לְהוֹדוֹת לֵאלֹהֵינוּ תָּמִיד עֲלֵיכֶם אַחֵינוּ אֲהוּבֵי אֱלֹהִים כִּי־בָחַר בָּכֶם אֱלֹהִים מֵרֵאשִׁית לִישׁוּעָה בְּמִקְדַּשׁ הָרוּחַ בֶּאֱמוּנַת הָאֱמֶת׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וַאֲנַחְנוּ חַיָּבִים לְהוֹדוֹת לֵאלֹהִים תָּמִיד עֲלֵיכֶם אַחֵינוּ אֲהוּבֵי אֱלֹהִים כִּי־בָחַר בָּכֶם אֱלֹהִים מֵרֵאשִׁית לִישׁוּעָה בְּמִקְדַּשׁ הָרוּחַ וּבֶאֱמוּנַת הָאֱמֶת",
+          "after": "וְחוֹבִים אֲנַחְנוּ לְהוֹדוֹת לֵאלֹהֵינוּ תָּמִיד עֲלֵיכֶם אַחֵינוּ אֲהוּבֵי אֱלֹהִים כִּי־בָחַר בָּכֶם אֱלֹהִים מֵרֵאשִׁית לִישׁוּעָה בְּמִקְדַּשׁ הָרוּחַ בֶּאֱמוּנַת הָאֱמֶת׃",
+          "evidence": "Line one starts with waw and het before the pronoun and ends with nun and waw. The third word on line two also ends in nun and waw. Line five starts with bet and finishes at a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dot over the first word needs a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 14,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000010.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_014_000010.png",
+      "crop_box": {
+        "left": 85,
+        "top": 675,
+        "right": 641,
+        "bottom": 1010
+      },
+      "source_image_sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f",
+      "before": "אֲשֶׁר בָּהּ קָרָא לָכֶם בְּכָשְׁדֵּינוּ לִמְקָנֶה כְּבוֹד אֲדוֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+      "after": "אֲשֶׁר בָּהּ קָרָא לָכֶם בִּבְשׂוֹרָתֵנוּ לְמִקְנַת כְּבוֹד אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר בָּהּ קָרָא לָכֶם בְּכָשְׁדֵּינוּ לִמְקָנֶה כְּבוֹד אֲדוֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ",
+          "after": "אֲשֶׁר בָּהּ קָרָא לָכֶם בִּבְשׂוֹרָתֵנוּ לְמִקְנַת כְּבוֹד אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ׃",
+          "evidence": "The last word on line one starts with two bets before shin and includes a taw before nun. Line two starts with a word ending in taw. The title on the last line has a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed for the faint dots beneath the first two bets."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 2,
+      "verse": 17,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000010.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/002_017_000010.png",
+      "crop_box": {
+        "left": 85,
+        "top": 1676,
+        "right": 641,
+        "bottom": 2015
+      },
+      "source_image_sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f",
+      "before": "הוּא יְנַחֶם אֶת־לִבּוֹתֵיכֶם וִינַצֵּר אֶתְכֶם בְּכָל־דָּבָר וּבְמַעֲשֶׂה טוֹב",
+      "after": "הוּא יְנַחֵם אֶת־לִבּוֹתֵיכֶם וִיחַזֵּק וִיאַמֵּץ אֶתְכֶם בְּכָל־דָּבָר וּמַעֲשֶׂה טוֹב׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "הוּא יְנַחֶם אֶת־לִבּוֹתֵיכֶם וִינַצֵּר אֶתְכֶם בְּכָל־דָּבָר וּבְמַעֲשֶׂה טוֹב",
+          "after": "הוּא יְנַחֵם אֶת־לִבּוֹתֵיכֶם וִיחַזֵּק וִיאַמֵּץ אֶתְכֶם בְּכָל־דָּבָר וּמַעֲשֶׂה טוֹב׃",
+          "evidence": "The first line has waw and taw after the dotted bet in the joined group. Two verbs precede the object on line two. The final line begins with waw immediately followed by mem and ends in a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A clearer scan is needed for the points under het in the first verb on line two."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 1,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000012.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_001_000012.png",
+      "crop_box": {
+        "left": 58,
+        "top": 142,
+        "right": 613,
+        "bottom": 438
+      },
+      "source_image_sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d",
+      "before": "וְהַשְׁאַר הִתְפַּלְּלוּ נָא אַחֵינוּ עָלֵינוּ אֲשֶׁר דְּבַר יְהוָֹה יָרוּץ עַד־מְהֵרָה וִיכַבֵּד כְּמוֹ בָּכֶם אֱלֹהִים",
+      "after": "וְהַנִּשְׁאָר הִתְפַּלְּלוּ נָא אַחֵינוּ עָלֵינוּ אֲשֶׁר דְּבַר יְהוָֹה יָרוּץ עַד־מְהֵרָה וְיִכָּבֵד כְּמוֹ גַּם אֲלֵיכֶם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְהַשְׁאַר הִתְפַּלְּלוּ נָא אַחֵינוּ עָלֵינוּ אֲשֶׁר דְּבַר יְהוָֹה יָרוּץ עַד־מְהֵרָה וִיכַבֵּד כְּמוֹ בָּכֶם אֱלֹהִים",
+          "after": "וְהַנִּשְׁאָר הִתְפַּלְּלוּ נָא אַחֵינוּ עָלֵינוּ אֲשֶׁר דְּבַר יְהוָֹה יָרוּץ עַד־מְהֵרָה וְיִכָּבֵד כְּמוֹ גַּם אֲלֵיכֶם׃",
+          "evidence": "Line one shows nun before shin and the last word ends in nun and waw. Line two ends with a connecting stroke. The last two words are gimel with final mem and the preposition with a plural suffix before a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The upper dot over the divine name needs a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 2,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000012.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_002_000012.png",
+      "crop_box": {
+        "left": 58,
+        "top": 402,
+        "right": 613,
+        "bottom": 668
+      },
+      "source_image_sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d",
+      "before": "וְאֲשֶׁר נִמָּלֵט מֵאֲנָשִׁים הָרָעִים כִּי־אֵינֶנּוּ לְכֻלָּם הָאֱמוּנָה",
+      "after": "וְאֲשֶׁר נִמָּלֵט מֵאַנְשֵׁי בְלִיַּעַל הָרָעִים כִּי־אֵינֶנָּה לְכֻלָּם הָאֱמוּנָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְאֲשֶׁר נִמָּלֵט מֵאֲנָשִׁים הָרָעִים כִּי־אֵינֶנּוּ לְכֻלָּם הָאֱמוּנָה",
+          "after": "וְאֲשֶׁר נִמָּלֵט מֵאַנְשֵׁי בְלִיַּעַל הָרָעִים כִּי־אֵינֶנָּה לְכֻלָּם הָאֱמוּנָה׃",
+          "evidence": "The third word ends in yod and a separate word beginning with bet and lamed completes line one. The word following the long stroke ends with he. A double stop follows the single word on line three.",
+          "reviewed_finding_ids": [
+            "hutter:3b28483555b9262c"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dots below the two nuns need a clearer impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 3,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000012.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_003_000012.png",
+      "crop_box": {
+        "left": 58,
+        "top": 632,
+        "right": 613,
+        "bottom": 848
+      },
+      "source_image_sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d",
+      "before": "וְנֶאֱמָן הוּא יְהוָֹה אֲשֶׁר יְסַעֲדְכֶם וְיִצְרְכֶם מֵרָע",
+      "after": "וְנֶאֱמָן הוּא יְהוָֹה אֲשֶׁר יִסְעַדְכֶם וְיִצָּרְכֶם מֵרָעָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְנֶאֱמָן הוּא יְהוָֹה אֲשֶׁר יְסַעֲדְכֶם וְיִצְרְכֶם מֵרָע",
+          "after": "וְנֶאֱמָן הוּא יְהוָֹה אֲשֶׁר יִסְעַדְכֶם וְיִצָּרְכֶם מֵרָעָה׃",
+          "evidence": "Both readings omit the outlined he following ayin just before the double stop.",
+          "reviewed_finding_ids": [
+            "hutter:45a1f2121c918ec7"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The cluster of dots below nun and aleph in the first word needs a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 4,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000012.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_004_000012.png",
+      "crop_box": {
+        "left": 58,
+        "top": 812,
+        "right": 613,
+        "bottom": 1108
+      },
+      "source_image_sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d",
+      "before": "וּבְטֻחֵנוּ בַיהוָֹה עֲלֵיכֶם כִּי אֶת־אֲשֶׁר צִוִּינוּ לָכֶם גַּם עֹשִׂים אַתֶּם וְגַם תַּעֲשׂוּן",
+      "after": "וּבָטַחְנוּ בַיהוָֹה עֲלֵיכֶם כִּי־אֶת־אֲשֶׁר צִוִּינוּ לָכֶם גַּם עוֹשִׂים אַתֶּם וְגַם תַּעֲשׂוּן׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וּבְטֻחֵנוּ בַיהוָֹה עֲלֵיכֶם כִּי אֶת־אֲשֶׁר צִוִּינוּ לָכֶם גַּם עֹשִׂים אַתֶּם וְגַם תַּעֲשׂוּן",
+          "after": "וּבָטַחְנוּ בַיהוָֹה עֲלֵיכֶם כִּי־אֶת־אֲשֶׁר צִוִּינוּ לָכֶם גַּם עוֹשִׂים אַתֶּם וְגַם תַּעֲשׂוּן׃",
+          "evidence": "The long stroke at the end of line one continues the joined group on line two. A waw stands between ayin and shin in the last word of line two. The descending final nun remains before the double stop on line three."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points below bet and tet at the opening need a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 5,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000012.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_005_000012.png",
+      "crop_box": {
+        "left": 58,
+        "top": 1072,
+        "right": 613,
+        "bottom": 1298
+      },
+      "source_image_sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d",
+      "before": "וַיהוָֹה יַדְבֵּר אֶת־לְבֹבְכֶם לְאַהֲבַת אֱלֹהִים וּלְהוֹקִיר הַמְשִׁיחַ",
+      "after": "וַיהוָֹה יָכִין אֶת־לִבּוֹתֵיכֶם לְאַהֲבַת אֱלֹהִים וּלְתִקְוַת הַמָּשִׁיחַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וַיהוָֹה יַדְבֵּר אֶת־לְבֹבְכֶם לְאַהֲבַת אֱלֹהִים וּלְהוֹקִיר הַמְשִׁיחַ",
+          "after": "וַיהוָֹה יָכִין אֶת־לִבּוֹתֵיכֶם לְאַהֲבַת אֱלֹהִים וּלְתִקְוַת הַמָּשִׁיחַ׃",
+          "evidence": "The second word has kaf and ends in final nun. Waw, taw and yod follow bet in the last word of line one. Line two has taw and qof after the prefixed waw and lamed, and a double stop after the title."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dot under kaf in the short verb needs a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 7,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000012.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_007_000012.png",
+      "crop_box": {
+        "left": 58,
+        "top": 1642,
+        "right": 613,
+        "bottom": 1948
+      },
+      "source_image_sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d",
+      "before": "כִּי־אַתֶּם יְדַעְתֶּם אֵיךְ צָרִיךְ לְהִדַּמּוֹת לָנוּ כִּי־לֹא הִתְהַלַּכְנוּ אָנוּ לִתְרוּעַ",
+      "after": "כִּי־אַתֶּם יְדַעְתֶּם אֵיךְ צָרִיךְ לְהִדַּמּוֹת לָנוּ כִּי־לֹא הִתְהַלַּכְנוּ אִתְּכֶם לְהָרֵעַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־אַתֶּם יְדַעְתֶּם אֵיךְ צָרִיךְ לְהִדַּמּוֹת לָנוּ כִּי־לֹא הִתְהַלַּכְנוּ אָנוּ לִתְרוּעַ",
+          "after": "כִּי־אַתֶּם יְדַעְתֶּם אֵיךְ צָרִיךְ לְהִדַּמּוֹת לָנוּ כִּי־לֹא הִתְהַלַּכְנוּ אִתְּכֶם לְהָרֵעַ׃",
+          "evidence": "The opening pair and the negative pair on line two each have a joining stroke. Line three has aleph, taw, kaf and final mem, followed by lamed, he, resh and ayin and a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The marks beneath resh in that last word need a clearer scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 8,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000014.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_008_000014.png",
+      "crop_box": {
+        "left": 83,
+        "top": 46,
+        "right": 633,
+        "bottom": 386
+      },
+      "source_image_sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed",
+      "before": "כִּי־לֹא חִנָּם אָכַלְנוּ לֶחֶם מֵאִישׁ מֵכֶם כִּי־אִם בַּעֲמַל וִירִיעָה לַיְלָה וְיוֹמָם פָּעַלְנוּ פֶּן־נִכְבַּד עֲלֵיכֶם",
+      "after": "כִּי־לֹא חִנָּם אָכַלְנוּ לֶחֶם מֵאִישׁ מֵכֶם כִּי־אִם בַּעֲמַל וִיגִיעָה יוֹמָם וָלַיְלָה פָּעַלְנוּ פֶּן־נִכְבַּד עֲלֵיכֶם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־לֹא חִנָּם אָכַלְנוּ לֶחֶם מֵאִישׁ מֵכֶם כִּי־אִם בַּעֲמַל וִירִיעָה לַיְלָה וְיוֹמָם פָּעַלְנוּ פֶּן־נִכְבַּד עֲלֵיכֶם",
+          "after": "כִּי־לֹא חִנָּם אָכַלְנוּ לֶחֶם מֵאִישׁ מֵכֶם כִּי־אִם בַּעֲמַל וִיגִיעָה יוֹמָם וָלַיְלָה פָּעַלְנוּ פֶּן־נִכְבַּד עֲלֵיכֶם׃",
+          "evidence": "Line two ends in gimel, yod, ayin and he after the initial waw and yod. Day precedes night on line three. Pe and final nun are joined to the verb, and the final line ends at a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed for the points beneath gimel."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 9,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000014.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_009_000014.png",
+      "crop_box": {
+        "left": 83,
+        "top": 350,
+        "right": 633,
+        "bottom": 628
+      },
+      "source_image_sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed",
+      "before": "כִּי־לֹא כִּי־אֵין לָנוּ שִׁלְטוֹן אִם אָשֶׁר נִשַּׂא אֶת־נַפְשֵׁנוּ לְדֻגְמָה לָכֶם לְהַחֲזִיק בָּהּ לָנוּ",
+      "after": "לֹא כִּי־לֹא יֵשׁ לָנוּ שִׁלְטוֹן כִּי־אִם אֲשֶׁר נָשִׂים אֶת נַפְשֵׁנוּ לִדְמוּת לָכֶם לְהִדַּמּוֹתְכֶם לָנוּ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־לֹא כִּי־אֵין לָנוּ שִׁלְטוֹן אִם אָשֶׁר נִשַּׂא אֶת־נַפְשֵׁנוּ לְדֻגְמָה לָכֶם לְהַחֲזִיק בָּהּ לָנוּ",
+          "after": "לֹא כִּי־לֹא יֵשׁ לָנוּ שִׁלְטוֹן כִּי־אִם אֲשֶׁר נָשִׂים אֶת נַפְשֵׁנוּ לִדְמוּת לָכֶם לְהִדַּמּוֹתְכֶם לָנוּ׃",
+          "evidence": "The line begins with lamed and aleph before the joined negative. Line two has nun, shin, yod and final mem. The long third word on the last line repeats the dalet and mem of the first, followed by a separate final word and double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points under dalet need a clearer scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 11,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000014.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_011_000014.png",
+      "crop_box": {
+        "left": 83,
+        "top": 824,
+        "right": 633,
+        "bottom": 1142
+      },
+      "source_image_sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed",
+      "before": "כִּי־שָׁמַעְנוּ כִּי־יֵשׁ מִתְהַלְּכִים בָּכֶם לֹא בֶהָדָר אֵינָם פֹּעֲלִים כִּי אִם מִתְרַדְּפִים",
+      "after": "כִּי־שָׁמַעְנוּ כִּי־אֲנָשִׁים מִתְהַלְּכִים בָּכֶם לֹא כַּהֹגֶן וְכִי־אֵינָם פּוֹעֲלִים כִּי־אִם מִתְרָאִים וּמִתְרַפִּים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־שָׁמַעְנוּ כִּי־יֵשׁ מִתְהַלְּכִים בָּכֶם לֹא בֶהָדָר אֵינָם פֹּעֲלִים כִּי אִם מִתְרַדְּפִים",
+          "after": "כִּי־שָׁמַעְנוּ כִּי־אֲנָשִׁים מִתְהַלְּכִים בָּכֶם לֹא כַּהֹגֶן וְכִי־אֵינָם פּוֹעֲלִים כִּי־אִם מִתְרָאִים וּמִתְרַפִּים׃",
+          "evidence": "Two joining strokes divide the first line into pairs. A third continues from the end of line two to the negative on line three. Two separate participles straddle the final line break and the second ends with a double stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The marks under resh in both need a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 13,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000014.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_013_000014.png",
+      "crop_box": {
+        "left": 83,
+        "top": 1395,
+        "right": 633,
+        "bottom": 1730
+      },
+      "source_image_sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed",
+      "before": "וְאַתֶּם אַחִים אַל־תִּלְאוּ לַעֲשׂוֹת טוֹב",
+      "after": "וְאַתֶּם אַחֵינוּ אַל־תִּלְאוּ לַעֲשׂוֹת טוֹב׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְאַתֶּם אַחִים אַל־תִּלְאוּ לַעֲשׂוֹת טוֹב",
+          "after": "וְאַתֶּם אַחֵינוּ אַל־תִּלְאוּ לַעֲשׂוֹת טוֹב׃",
+          "evidence": "Line one shows nun and waw after yod in the second word. The negative is joined to the verb and the last word on line two has a double stop.",
+          "reviewed_finding_ids": [
+            "hutter:c94f59b54f628245"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dots under taw in the joined verb need a clearer scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 15,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000016.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_015_000016.png",
+      "crop_box": {
+        "left": 90,
+        "top": 37,
+        "right": 734,
+        "bottom": 363
+      },
+      "source_image_sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490",
+      "before": "אַךְ־לֹא יִהְיֶה לְכֶם כְּאוֹיֵב כִּי אִם יִסְּרוּהוּ כְּאָח",
+      "after": "אַךְ־לֹא יִהְיֶה לָכֶם כְּאוֹיֵב כִּי־אִם יִסְּרוּהוּ כְּאָח׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "punctuation",
+          "before": "אַךְ־לֹא יִהְיֶה לְכֶם כְּאוֹיֵב כִּי אִם יִסְּרוּהוּ כְּאָח",
+          "after": "אַךְ־לֹא יִהְיֶה לָכֶם כְּאוֹיֵב כִּי־אִם יִסְּרוּהוּ כְּאָח׃",
+          "evidence": "Both lines begin with a joined pair. The second line ends with two stacked marks after het."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The short lower stroke beneath kaf in the last word of line one needs a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 16,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000016.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_016_000016.png",
+      "crop_box": {
+        "left": 90,
+        "top": 327,
+        "right": 734,
+        "bottom": 627
+      },
+      "source_image_sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490",
+      "before": "וַאֲדֹנֵי הַשָּׁלוֹם הוּא יִתֵּן לָכֶם אֶת־שְׁלוֹמוֹ בְּכָל־מָקוֹם וּבְכֹל יִהְיֶה עִם כֻּלְּכֶם",
+      "after": "וַאֲדֹנֵי הַשָּׁלוֹם הוּא יִתֵּן לָכֶם אֶת־שְׁלוֹמוֹ בְּכָל־מָקוֹם וּבְכָל דֶּרֶךְ יְהוָֹה עִם כֻּלְּכֶם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וַאֲדֹנֵי הַשָּׁלוֹם הוּא יִתֵּן לָכֶם אֶת־שְׁלוֹמוֹ בְּכָל־מָקוֹם וּבְכֹל יִהְיֶה עִם כֻּלְּכֶם",
+          "after": "וַאֲדֹנֵי הַשָּׁלוֹם הוּא יִתֵּן לָכֶם אֶת־שְׁלוֹמוֹ בְּכָל־מָקוֹם וּבְכָל דֶּרֶךְ יְהוָֹה עִם כֻּלְּכֶם׃",
+          "evidence": "The second line has two joined pairs but no joining stroke at the line break. The last line starts with dalet, resh and final kaf followed by the four letters of the divine name, including waw. Two marks follow final mem."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The upper dot above waw needs a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "thessalonians2",
+      "chapter": 3,
+      "verse": 18,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians2/000016.png",
+      "output_image": "data/hutter/verse_images/thessalonians2/003_018_000016.png",
+      "crop_box": {
+        "left": 90,
+        "top": 888,
+        "right": 734,
+        "bottom": 1278
+      },
+      "source_image_sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490",
+      "before": "הֲיוֹת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ עִם כֻּלְּכֶם אָמֵן",
+      "after": "תְּחִנַּת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ עִם כֻּלְּכֶם אָמֵן׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "הֲיוֹת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ עִם כֻּלְּכֶם אָמֵן",
+          "after": "תְּחִנַּת אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ עִם כֻּלְּכֶם אָמֵן׃",
+          "evidence": "The first word is taw, het, nun and taw, unlike either proposed reading. The second line ends in final nun and two marks above the Spanish text. The separate subscription below the rule is outside the verse."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A sharper scan is needed for the points below het."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 1,
+      "verse": 7,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000004.png",
+      "output_image": "data/hutter/verse_images/peter2/001_007_000004.png",
+      "crop_box": {
+        "left": 101,
+        "top": 382,
+        "right": 662,
+        "bottom": 628
+      },
+      "source_image_sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd",
+      "before": "וּבִיִרְאַת יְהוָֹה אֶת־אַהֲבַת אָח יַאַחֲזוּ אֶת־אַהֲבָה",
+      "after": "וּבְיִרְאַת יְהוָה אֶת־אַחֲוָה וּבְאַחֲוָה אֶת־אַהֲבָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וּבִיִרְאַת יְהוָֹה אֶת־אַהֲבַת אָח יַאַחֲזוּ אֶת־אַהֲבָה",
+          "after": "וּבְיִרְאַת יְהוָה אֶת־אַחֲוָה וּבְאַחֲוָה אֶת־אַהֲבָה׃",
+          "evidence": "Both lines have aleph-taw and a maqaf. The first ends in aleph-het-waw-he, repeated with waw-bet at the start of line two."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points beneath the prefixed bet need a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 1,
+      "verse": 14,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000006.png",
+      "output_image": "data/hutter/verse_images/peter2/001_014_000006.png",
+      "crop_box": {
+        "left": 80,
+        "top": 662,
+        "right": 637,
+        "bottom": 968
+      },
+      "source_image_sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d",
+      "before": "בְּדַעְתִּי כִּי־מְמַהֵר אַנִי לָשִׂים אֶת־מִשְׁכָּנִי מֵעָלָי אִכָּכָה גַּם אֲדֹנִי יֵשׁוּעַ הַמָּשִׁיחַ הִגִּיד לִי",
+      "after": "בְּדַעְתִּי כִּי־מְמַהֵר אֲנִי לָשִׂים אֶת־מִשְׁכָּנִי מֵעָלָי אֵיכָכָה גַּם אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ הִגִּיד לִי׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "בְּדַעְתִּי כִּי־מְמַהֵר אַנִי לָשִׂים אֶת־מִשְׁכָּנִי מֵעָלָי אִכָּכָה גַּם אֲדֹנִי יֵשׁוּעַ הַמָּשִׁיחַ הִגִּיד לִי",
+          "after": "בְּדַעְתִּי כִּי־מְמַהֵר אֲנִי לָשִׂים אֶת־מִשְׁכָּנִי מֵעָלָי אֵיכָכָה גַּם אֲדֹנֵינוּ יֵשׁוּעַ הַמָּשִׁיחַ הִגִּיד לִי׃",
+          "evidence": "The first line has two mems after the join. The second shows aleph-yod followed by two kafs and he, and the title opening line three ends in yod-nun-waw."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "A clearer impression is needed for the points below the paired kafs."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 1,
+      "verse": 18,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000008.png",
+      "output_image": "data/hutter/verse_images/peter2/001_018_000008.png",
+      "crop_box": {
+        "left": 78,
+        "top": 152,
+        "right": 637,
+        "bottom": 408
+      },
+      "source_image_sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66",
+      "before": "וְאַתָּ֥ה נִקּ֖וֹל אָנַ֣חְנוּ שָׁמַ֑עְנוּ כִּ֤י בָ֙א מִשָּׁמַ֔יִם בְּהִֽיּוֹתֵ֥נוּ עִמּ֖וֹ בְּהַ֥ר הַקָּדֽוֹשׁ",
+      "after": "וְאֹתוֹ הַקּוֹל אֲנַחְנוּ שָׁמַעְנוּ כִּי־בָא מִשָּׁמַיִם בִּהְיוֹתֵנוּ עִמּוֹ בְּהַר קָדוֹשׁ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְאַתָּ֥ה נִקּ֖וֹל אָנַ֣חְנוּ שָׁמַ֑עְנוּ כִּ֤י בָ֙א מִשָּׁמַ֔יִם בְּהִֽיּוֹתֵ֥נוּ עִמּ֖וֹ בְּהַ֥ר הַקָּדֽוֹשׁ",
+          "after": "וְאֹתוֹ הַקּוֹל אֲנַחְנוּ שָׁמַעְנוּ כִּי־בָא מִשָּׁמַיִם בִּהְיוֹתֵנוּ עִמּוֹ בְּהַר קָדוֹשׁ׃",
+          "evidence": "The opening word ends in taw-waw. The next starts in he, and the second line begins with joined kaf-yod and bet-aleph. The final word has no prefixed he and ends in shin followed by the stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the faint points under the first word."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 1,
+      "verse": 20,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000008.png",
+      "output_image": "data/hutter/verse_images/peter2/001_020_000008.png",
+      "crop_box": {
+        "left": 78,
+        "top": 832,
+        "right": 637,
+        "bottom": 1108
+      },
+      "source_image_sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66",
+      "before": "וְהָאַ֗ת בְּרֵאשִׁית֙ הַדְּעֻ֔ה כִּ֤י כָל־דְּבַר֙ הַנְּבוּאָ֔ה מַעֲשֵׂ֥ה כִּ֖י אָדָ֥ם לֹ֥א נִגְרָֽה",
+      "after": "וְזֹאת בָּרִאשׁוֹנָה תֵּדְעוּ כִּי־כָל־דְּבַר הַנְּבוּאָה מֵעֲצַת בְּנֵי אָדָם לֹא נִהְיָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְהָאַ֗ת בְּרֵאשִׁית֙ הַדְּעֻ֔ה כִּ֤י כָל־דְּבַר֙ הַנְּבוּאָ֔ה מַעֲשֵׂ֥ה כִּ֖י אָדָ֥ם לֹ֥א נִגְרָֽה",
+          "after": "וְזֹאת בָּרִאשׁוֹנָה תֵּדְעוּ כִּי־כָל־דְּבַר הַנְּבוּאָה מֵעֲצַת בְּנֵי אָדָם לֹא נִהְיָה׃",
+          "evidence": "The first line shows taw-dalet-ayin-waw, then a maqaf after kaf-yod. Line two begins with another join and ends in bet-nun-yod. The last word has two he shapes before the stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Recheck the tiny marks under taw and dalet."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 2,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000010.png",
+      "output_image": "data/hutter/verse_images/peter2/002_002_000010.png",
+      "crop_box": {
+        "left": 101,
+        "top": 27,
+        "right": 646,
+        "bottom": 406
+      },
+      "source_image_sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69",
+      "before": "וְרַבִּים הָלְכוּ אַחֲרֵי זִלּוּתָם אֲשֶׁר בָּם יְגַדֵּף אָחַת מֵאָז",
+      "after": "וְרַבִּים הָלְכוּ אַחֲרֵי זֻלוּתָם אֲשֶׁר בָּם דֶּרֶךְ אֱמֶת מְנֹאָץ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְרַבִּים הָלְכוּ אַחֲרֵי זִלּוּתָם אֲשֶׁר בָּם יְגַדֵּף אָחַת מֵאָז",
+          "after": "וְרַבִּים הָלְכוּ אַחֲרֵי זֻלוּתָם אֲשֶׁר בָּם דֶּרֶךְ אֱמֶת מְנֹאָץ׃",
+          "evidence": "Line one ends in zayin-lamed-waw-taw-final mem. The second has dalet-resh-final kaf, aleph-mem-taw and a final word starting in mem and ending in final tsadi before the stop."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The vowel under the nun in that last word needs a sharper impression."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 3,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000010.png",
+      "output_image": "data/hutter/verse_images/peter2/002_003_000010.png",
+      "crop_box": {
+        "left": 101,
+        "top": 370,
+        "right": 646,
+        "bottom": 742
+      },
+      "source_image_sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69",
+      "before": "וּבְצִעָם בַּעֲלִילוֹת הַדְבָרִים יִסְחֲרוּנְכֶם כִּי תוֹלַעַנִם לֹא הִמְמוֹת וְאֵשׁ לֹא תִכְבֶּה",
+      "after": "וּבְבִצְעָם בַּעֲלִילוֹת הַדְּבָרִים יִסְחֲרוּנְכֶם כִּי־תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וּבְצִעָם בַּעֲלִילוֹת הַדְבָרִים יִסְחֲרוּנְכֶם כִּי תוֹלַעַנִם לֹא הִמְמוֹת וְאֵשׁ לֹא תִכְבֶּה",
+          "after": "וּבְבִצְעָם בַּעֲלִילוֹת הַדְּבָרִים יִסְחֲרוּנְכֶם כִּי־תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה׃",
+          "evidence": "Line one ends its first word in final mem. Line two has a long join to taw-waw-lamed-ayin-taw-final mem. The last line has a final mem after shin and a stop after he."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dot above the shin needs checking."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 5,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000010.png",
+      "output_image": "data/hutter/verse_images/peter2/002_005_000010.png",
+      "crop_box": {
+        "left": 101,
+        "top": 1116,
+        "right": 646,
+        "bottom": 1600
+      },
+      "source_image_sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69",
+      "before": "וְעַל־עוֹלָם הַיָּשְׁן לֹא חָם כִּי אִם נֹחַ אֶת־קוֹרֵא צֶדֶק הַשְּׁמִינִי בְּהָבִיאוֹ אֶת־הַמַּבּוּל עַל אָוֶן הָרְשָׁעִים",
+      "after": "וְעַל־עוֹלָם הָרִאשׁוֹן לֹא חָס כִּי־אִם נֹצֵר אֶת־נֹחַ קוֹרֵא צֶדֶק הַשְּׁמִינִי בְּהָבִיאוֹ אֶת־הַמַּבּוּל מַיִם עַל־אֶרֶץ הָרְשָׁעִים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְעַל־עוֹלָם הַיָּשְׁן לֹא חָם כִּי אִם נֹחַ אֶת־קוֹרֵא צֶדֶק הַשְּׁמִינִי בְּהָבִיאוֹ אֶת־הַמַּבּוּל עַל אָוֶן הָרְשָׁעִים",
+          "after": "וְעַל־עוֹלָם הָרִאשׁוֹן לֹא חָס כִּי־אִם נֹצֵר אֶת־נֹחַ קוֹרֵא צֶדֶק הַשְּׁמִינִי בְּהָבִיאוֹ אֶת־הַמַּבּוּל מַיִם עַל־אֶרֶץ הָרְשָׁעִים׃",
+          "evidence": "The first line has the ordinal with resh-aleph-shin. The second shows nun-tsadi-resh before joined aleph-taw and nun-het. Line four begins with mem-yod-final mem and joins ayin-lamed to the land noun.",
+          "reviewed_finding_ids": [
+            "hutter:5cc9f1fa604262a0"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the small marks under the ordinal."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 11,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000012.png",
+      "output_image": "data/hutter/verse_images/peter2/002_011_000012.png",
+      "crop_box": {
+        "left": 69,
+        "top": 1275,
+        "right": 627,
+        "bottom": 1692
+      },
+      "source_image_sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509",
+      "before": "כִּי אֶת־כָּל־הַמַּלְאָכִים אֲשֶׁר בַּכֹּחַ וּבִגְבוּרָה גְּדוֹלִים מֵהֵמָּה לֹא שָׁא יְיָ הַמִּשְׁפָּט וְהַקְלָלָה אֲשֶׁר עֲלֵיהֶם",
+      "after": "אַף־כִּי־הַמַּלְאָכִים אֲשֶׁר בְּכֹחַ וּגְבוּרָה גְּדוֹלִים מֵהֵמָּה לֹא יִשְׂאוּ מִיהוָה אֶת־מִשְׁפַּט הַקְּלָלָה אֲשֶׁר עֲלֵיהֶם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי אֶת־כָּל־הַמַּלְאָכִים אֲשֶׁר בַּכֹּחַ וּבִגְבוּרָה גְּדוֹלִים מֵהֵמָּה לֹא שָׁא יְיָ הַמִּשְׁפָּט וְהַקְלָלָה אֲשֶׁר עֲלֵיהֶם",
+          "after": "אַף־כִּי־הַמַּלְאָכִים אֲשֶׁר בְּכֹחַ וּגְבוּרָה גְּדוֹלִים מֵהֵמָּה לֹא יִשְׂאוּ מִיהוָה אֶת־מִשְׁפַּט הַקְּלָלָה אֲשֶׁר עֲלֵיהֶם׃",
+          "evidence": "Two joins connect aleph-final pe, kaf-yod and the angels noun. Line one ends with bet-kaf-het. Line three begins with mem before the four-letter name, then joined aleph-taw and the judgment noun."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The vowel below the prefixed mem needs checking."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 13,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000014.png",
+      "output_image": "data/hutter/verse_images/peter2/002_013_000014.png",
+      "crop_box": {
+        "left": 62,
+        "top": 152,
+        "right": 722,
+        "bottom": 638
+      },
+      "source_image_sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c",
+      "before": "לְקָחָת אֶת־שְׂכַר רִשְׁעָה אֲשֶׁר לַחֲשֹׁב חֲשָׁבִים אֶת הַתַּעֲנוּגִים בַּיּוֹם נְאוּמִים וּמוּמִים מִתְעַנְּגִים בַּמִרְמוֹת נֶפֶשׁ בַּאֲכָלָם לֶחֶם לָחֶם בֵּית מִיּוֹג",
+      "after": "לָקַחַת אֶת־שְׂכַר רִשְׁעָה אֲשֶׁר לְחֶפְצָם חוֹשְׁבִים אֶת־עֶדְנַת יְמֵיהֶם מוּמִים וּמְאוּמִים הַמִּתְעַנְּגִים בְּמִרְמוֹת נַפְשָׁם בְּאָכְלָם עִמָּכֶם לֶחֶם בְּבֵית מַרְזֵחַ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "לְקָחָת אֶת־שְׂכַר רִשְׁעָה אֲשֶׁר לַחֲשֹׁב חֲשָׁבִים אֶת הַתַּעֲנוּגִים בַּיּוֹם נְאוּמִים וּמוּמִים מִתְעַנְּגִים בַּמִרְמוֹת נֶפֶשׁ בַּאֲכָלָם לֶחֶם לָחֶם בֵּית מִיּוֹג",
+          "after": "לָקַחַת אֶת־שְׂכַר רִשְׁעָה אֲשֶׁר לְחֶפְצָם חוֹשְׁבִים אֶת־עֶדְנַת יְמֵיהֶם מוּמִים וּמְאוּמִים הַמִּתְעַנְּגִים בְּמִרְמוֹת נַפְשָׁם בְּאָכְלָם עִמָּכֶם לֶחֶם בְּבֵית מַרְזֵחַ׃",
+          "evidence": "Line five has only one לחם between עמכם and בבית. Line two ends in aleph-taw and a maqaf before the pleasure noun. Line four ends in nun-pe-shin-final mem. The final word is mem-resh-zayin-het with a stop.",
+          "reviewed_finding_ids": [
+            "hutter:8b57666a39501cf7"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the small points beneath the first mem on line three."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 15,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000014.png",
+      "output_image": "data/hutter/verse_images/peter2/002_015_000014.png",
+      "crop_box": {
+        "left": 62,
+        "top": 962,
+        "right": 722,
+        "bottom": 1298
+      },
+      "source_image_sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c",
+      "before": "בְּעָזְבָם אֶת־דֶּרֶךְ הַיָּשָׁר תָּעוּ וַיֵּלְכוּ אַחֲרֵי דֶּרֶךְ בִּלְעָם בֶּן־בְּעוֹר אֲשֶׁר אָהַב אֶת־שְׂכַר רִשְׁעָה",
+      "after": "בְּעָזְבָם אֶת־דֶּרֶךְ יְשָׁרָה תָעוּ וְהִתְעוּ הָלְכוּ אַחֲרֵי־דֶרֶךְ בִּלְעָם בֶּן־בְּעוֹר אֲשֶׁר אָהֵב אֶת־שְׂכַר רִשְׁעָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "בְּעָזְבָם אֶת־דֶּרֶךְ הַיָּשָׁר תָּעוּ וַיֵּלְכוּ אַחֲרֵי דֶּרֶךְ בִּלְעָם בֶּן־בְּעוֹר אֲשֶׁר אָהַב אֶת־שְׂכַר רִשְׁעָה",
+          "after": "בְּעָזְבָם אֶת־דֶּרֶךְ יְשָׁרָה תָעוּ וְהִתְעוּ הָלְכוּ אַחֲרֵי־דֶרֶךְ בִּלְעָם בֶּן־בְּעוֹר אֲשֶׁר אָהֵב אֶת־שְׂכַר רִשְׁעָה׃",
+          "evidence": "Line one has yod-shin-resh-he. The verb ending that line recurs with waw-he at the start of line two, where a maqaf follows the preposition. Two more joins occur on line three. The fourth line ends with a double stop.",
+          "reviewed_finding_ids": [
+            "hutter:37fc6f1609984843"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the faint marks under waw-he on line two."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 21,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000016.png",
+      "output_image": "data/hutter/verse_images/peter2/002_021_000016.png",
+      "crop_box": {
+        "left": 94,
+        "top": 1270,
+        "right": 653,
+        "bottom": 1644
+      },
+      "source_image_sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63",
+      "before": "כִּי־טוֹב הָיָה לָהֶם לֹא לָדָעַת אֶת־דֶּרֶךְ הַצֵּדֶק מִדַּעַת גַּם־שִׁבוּ מֵאַחֲרֵי־מִצְוַת הַקּדֶשׁ הַנִּתָּנָה לָהֶם׃",
+      "after": "כִּי־טוֹב הָיָה לָהֶם לֹא לָדַעַת אֶת־דֶּרֶךְ הַצְּדָקָה מִדַּעַת וְלָשׁוּב מֵאַחֲרֵי־מִצְוַת הַקְּדוֹשָׁה הַנְּתֻנָה לָהֶם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־טוֹב הָיָה לָהֶם לֹא לָדָעַת אֶת־דֶּרֶךְ הַצֵּדֶק מִדַּעַת גַּם־שִׁבוּ מֵאַחֲרֵי־מִצְוַת הַקּדֶשׁ הַנִּתָּנָה לָהֶם׃",
+          "after": "כִּי־טוֹב הָיָה לָהֶם לֹא לָדַעַת אֶת־דֶּרֶךְ הַצְּדָקָה מִדַּעַת וְלָשׁוּב מֵאַחֲרֵי־מִצְוַת הַקְּדוֹשָׁה הַנְּתֻנָה לָהֶם׃",
+          "evidence": "Line two has a final he in the righteousness noun and ends with waw-lamed-shin-waw-bet. Line three has a yod before the maqaf and a final he on the holiness adjective."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the small vowel marks beneath the prefixed waw and lamed."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 2,
+      "verse": 22,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000016.png",
+      "output_image": "data/hutter/verse_images/peter2/002_022_000016.png",
+      "crop_box": {
+        "left": 94,
+        "top": 1608,
+        "right": 653,
+        "bottom": 2014
+      },
+      "source_image_sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63",
+      "before": "כִּי־עָנָה לָהֶם כָּר־הַכָּלָב וַאֲמֹר כְּכֶלֶב שָׁב עַל־קִיאוֹ וְהָמְרוּ יִתֶן אֶל־צוֹאָתוֹ׃",
+      "after": "כִּי־קָרָה לָהֶם דְּבַר־מָשָׁל הָאֱמֶת כֶּכֶלֶב שָׁב עַל־קֵאוֹ וַחֲזִיר רָחוּץ אֶל־גִּלְגְּלֵי צֹאֲתוֹ׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־עָנָה לָהֶם כָּר־הַכָּלָב וַאֲמֹר כְּכֶלֶב שָׁב עַל־קִיאוֹ וְהָמְרוּ יִתֶן אֶל־צוֹאָתוֹ׃",
+          "after": "כִּי־קָרָה לָהֶם דְּבַר־מָשָׁל הָאֱמֶת כֶּכֶלֶב שָׁב עַל־קֵאוֹ וַחֲזִיר רָחוּץ אֶל־גִּלְגְּלֵי צֹאֲתוֹ׃",
+          "evidence": "Line one joins the word and proverb nouns. The end of line two shows joined qof-aleph-waw without a yod. The last line repeats gimel-lamed after a maqaf and ends with a stop.",
+          "reviewed_finding_ids": [
+            "hutter:23945474e632d805"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points below that repeated pair need checking."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 3,
+      "verse": 6,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000018.png",
+      "output_image": "data/hutter/verse_images/peter2/003_006_000018.png",
+      "crop_box": {
+        "left": 104,
+        "top": 1732,
+        "right": 674,
+        "bottom": 1968
+      },
+      "source_image_sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75",
+      "before": "אֲשֶׁר עַל־יָדָם הַקָּדֶם הַתֵּבֵל נִשְׁחֲתָה בַּמָּבוּל",
+      "after": "אֲשֶׁר עֲלֵיהֶם מִקֶּדֶם הָאָרֶץ בְּמֵי הַמַּבּוּל נִשְׁחָתָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר עַל־יָדָם הַקָּדֶם הַתֵּבֵל נִשְׁחֲתָה בַּמָּבוּל",
+          "after": "אֲשֶׁר עֲלֵיהֶם מִקֶּדֶם הָאָרֶץ בְּמֵי הַמַּבּוּל נִשְׁחָתָה׃",
+          "evidence": "Line one has ayin-lamed-yod-he-final mem without a join and ends in the land noun. Line two starts with bet-mem-yod, then the flood noun and nun-shin-het-taw-he before a stop.",
+          "reviewed_finding_ids": [
+            "hutter:0aebcddf231f2f64"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The points below the first mem in line two need a sharper scan."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 3,
+      "verse": 13,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000022.png",
+      "output_image": "data/hutter/verse_images/peter2/003_013_000022.png",
+      "crop_box": {
+        "left": 100,
+        "top": 477,
+        "right": 629,
+        "bottom": 789
+      },
+      "source_image_sha256": "dfd2f05af8c467cc77c9da7908e7f8da44d91965c5be99515ef5c0b22e68d5c8",
+      "before": "כִּי־שָׁמַיִם חֲדָשִׁים וְאֶרֶץ חֲדָשָׁה נְדַבְּרוּ בִּמְקוֹם אֲשֶׁר תִּשְׁכֹּן צְדָקָה",
+      "after": "כִּי־שָׁמַיִם חֲדָשִׁים וָאָרֶץ חֲדָשָׁה כִּדְבָרוֹ מְקַוִּים אֲנַחְנוּ בַּאֲשֶׁר תִּשְׁכֹּן צְדָקָה׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־שָׁמַיִם חֲדָשִׁים וְאֶרֶץ חֲדָשָׁה נְדַבְּרוּ בִּמְקוֹם אֲשֶׁר תִּשְׁכֹּן צְדָקָה",
+          "after": "כִּי־שָׁמַיִם חֲדָשִׁים וָאָרֶץ חֲדָשָׁה כִּדְבָרוֹ מְקַוִּים אֲנַחְנוּ בַּאֲשֶׁר תִּשְׁכֹּן צְדָקָה׃",
+          "evidence": "The opening kaf-yod is joined to the heavens noun. The second line includes mem-qof-yod-final mem followed by aleph-nun-het-nun-waw. The last line begins with bet and ends with a stop.",
+          "reviewed_finding_ids": [
+            "hutter:b80c80f906ff7250"
+          ]
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the small marks under qof in the second line."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "peter2",
+      "chapter": 3,
+      "verse": 18,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/peter2/000024.png",
+      "output_image": "data/hutter/verse_images/peter2/003_018_000024.png",
+      "crop_box": {
+        "left": 182,
+        "top": 345,
+        "right": 740,
+        "bottom": 791
+      },
+      "source_image_sha256": "2ce35968c4c72c15c2007b182924c23a6d7f13e68f3f897dd5a3159977a131e8",
+      "before": "פְּרִי וַכְלִי בַּתְּחֻנָּה וּבְדַעַת אֲדוֹנֵינוּ וְגֹאֲלֵנוּ יֵשׁוּעַ הַמְּשִׁיחַ אֲשֶׁר לוֹ הַכָּבוֹד מֵעַתָּה עַד־יוֹם עוֹלָם אָמֵן",
+      "after": "פְּרוּ וּרְבוּ בִּתְחִנָּה וּבְדַעַת אֲדֹנֵינוּ וְגוֹאֲלֵנוּ יֵשׁוּעַ הַמָּשִׁיחַ אֲשֶׁר לוֹ הַכָּבוֹד מֵעַתָּה וְעַד־יוֹם עוֹלָם אָמֵן׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "פְּרִי וַכְלִי בַּתְּחֻנָּה וּבְדַעַת אֲדוֹנֵינוּ וְגֹאֲלֵנוּ יֵשׁוּעַ הַמְּשִׁיחַ אֲשֶׁר לוֹ הַכָּבוֹד מֵעַתָּה עַד־יוֹם עוֹלָם אָמֵן",
+          "after": "פְּרוּ וּרְבוּ בִּתְחִנָּה וּבְדַעַת אֲדֹנֵינוּ וְגוֹאֲלֵנוּ יֵשׁוּעַ הַמָּשִׁיחַ אֲשֶׁר לוֹ הַכָּבוֹד מֵעַתָּה וְעַד־יוֹם עוֹלָם אָמֵן׃",
+          "evidence": "Line one opens with two verbs ending in waw and the third word has taw-het-nun-he after bet. Line three has waw before the joined day expression. The stop after Amen precedes the divider."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "Check the small points beneath the second verb."
+        }
+      ]
     }
   ],
   "representative_reviews": [

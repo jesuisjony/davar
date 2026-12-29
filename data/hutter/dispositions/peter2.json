@@ -16,6 +16,1000 @@
       },
       "rationale": "Check the join after ki before kakhah.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:b072196afe5a4300",
+      "text_sha256": "6fa8f1bfb07b2a19ee64cb95df5087559e536a6ef4f0149bb4265f49ced1f045",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000002.png",
+        "sha256": "2d558ff5f9bcbd6cbaf37e0f96a7db976bd3cb546bc3b9e7cf7ec407f9c61a6e"
+      },
+      "rationale": "The decorated shin opens a four-line block. The third line has a maqaf after aleph-taw, but the left edge cuts through the word after the faith noun. A wider scan is needed to check the missing ends.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:317a58c3ce6aae65",
+      "text_sha256": "077878de572d2a2e44398546c4ef37ec3fdafa70ed7b307f9bd8a1f4a733c087",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000002.png",
+        "sha256": "2d558ff5f9bcbd6cbaf37e0f96a7db976bd3cb546bc3b9e7cf7ec407f9c61a6e"
+      },
+      "rationale": "The second line includes the title after the name and the last line contains only the lordship title and stop. The first two lines run into the left crop. Check their endings on an uncropped page.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:7f993dbd578d696f",
+      "text_sha256": "74ab84af0f08eccf6d2761cfbd98ec492ee9dad4c9d41e6ac05dd463b0aca0db",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000002.png",
+        "sha256": "2d558ff5f9bcbd6cbaf37e0f96a7db976bd3cb546bc3b9e7cf7ec407f9c61a6e"
+      },
+      "rationale": "Line one shows nun-taw-final nun before the object. Line three has a long join after aleph-taw and a clipped word at the left. A complete left margin is needed to settle the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:e1048a75dbacdbc4",
+      "text_sha256": "f05594eddfb88bea5be7610795cb785df260e523d8f603cb6007686984a89615",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000002.png",
+        "sha256": "2d558ff5f9bcbd6cbaf37e0f96a7db976bd3cb546bc3b9e7cf7ec407f9c61a6e"
+      },
+      "rationale": "The opening relative is followed by bet and final mem. The second line has a visible join after aleph-taw, but the end of line one is clipped. Check the promise noun on a wider scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:66396318f4515c96",
+      "text_sha256": "896ca5ee52cc031573358515154d73c301e34f4bb60c4442b10f614c8228dd41",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000002.png",
+        "sha256": "2d558ff5f9bcbd6cbaf37e0f96a7db976bd3cb546bc3b9e7cf7ec407f9c61a6e"
+      },
+      "rationale": "The first two lines have long horizontal joins and the last ends with dalet-ayin-he after a join. The left edge truncates line three. Check that continuation on a complete page.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:1e168e1ae9d407f7",
+      "text_sha256": "8e3fc54b009cdeccc2122861ff33f2a68ba821c1ca79cc0b0d2fe230c2caa58a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000004.png",
+        "sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd"
+      },
+      "rationale": "Line two repeats the dalet-mem group and joins aleph-taw to the fear noun. The small upright before he in each repeated group needs a sharper impression to distinguish yod from waw.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:228d0221a431f81b",
+      "text_sha256": "0c3850b408f26e6355740a2d35b6910104711def977b9e6052f69de1403cf8ad",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000004.png",
+        "sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd"
+      },
+      "rationale": "Both lines have aleph-taw and a maqaf. The first ends in aleph-het-waw-he, repeated with waw-bet at the start of line two. The points beneath the prefixed bet need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:0b5d7179144ca874",
+      "text_sha256": "0c3850b408f26e6355740a2d35b6910104711def977b9e6052f69de1403cf8ad",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000004.png",
+        "sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd"
+      },
+      "rationale": "Both lines have aleph-taw and a maqaf. The first ends in aleph-het-waw-he, repeated with waw-bet at the start of line two. The points beneath the prefixed bet need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:6b04332c8b6a0ee8",
+      "text_sha256": "75749ac5e6077512817b4c3decd99bbd46979aaf023e78a2cecd2ce55de0b7eb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000004.png",
+        "sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd"
+      },
+      "rationale": "Line two begins with the negative and a single verb ending in final mem. The first line ends in a descending final nun. Resolve the tight medial strokes of that verb in a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:08dc60e2a7bc4afa",
+      "text_sha256": "03eea4e00ecdbefcf3f4561a3112b089f9f11481473e8952c14c5c6d02a9454c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000004.png",
+        "sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd"
+      },
+      "rationale": "Line one has a verb between the negative and the word beginning with ayin. A long maqaf follows aleph-taw on line three. Recheck the crowded letters after he-waw-aleph on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:51b35d98382a0bc5",
+      "text_sha256": "3e00662c496c14d0a47f6d3e304db1aecde26bdbb1c730e19084c7160a07a815",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000004.png",
+        "sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd"
+      },
+      "rationale": "The third line encloses two words in parentheses. The fourth joins the demonstrative to the next word, and the final verb occupies a line alone. Its middle consonants need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:ba553b95dfab854b",
+      "text_sha256": "904363fc32bc648a0efd8100ca097222fbcbe12125494d38dbb8428a15537849",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000006.png",
+        "sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d"
+      },
+      "rationale": "The first line ends in a word with two he shapes around zayin and the third starts with a joined kaf-yod group. The internal outlines of the long word ending line three need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:da9ef7827fe886d2",
+      "text_sha256": "267555591b6ffe077217611625810b79dafedda6b4d71fc57a980ee3ee2b6d4a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000006.png",
+        "sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d"
+      },
+      "rationale": "The first line includes a joined kaf-yod and the righteousness noun before the pronoun. Check the two similar letter heads in the last word on line two for dalet versus resh.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:5b9a7af674ee9083",
+      "text_sha256": "09b188cf4d95a6188b36e9145b5368852afc06233c0eb3a8a6a2723a97625bfa",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000006.png",
+        "sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d"
+      },
+      "rationale": "The first line has two mems after the join. The second shows aleph-yod followed by two kafs and he, and the title opening line three ends in yod-nun-waw. A clearer impression is needed for the points below the paired kafs.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:41536ad5c5efc3d9",
+      "text_sha256": "09b188cf4d95a6188b36e9145b5368852afc06233c0eb3a8a6a2723a97625bfa",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000006.png",
+        "sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d"
+      },
+      "rationale": "The first line has two mems after the join. The second shows aleph-yod followed by two kafs and he, and the title opening line three ends in yod-nun-waw. A clearer impression is needed for the points below the paired kafs.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:1e1dae75c83fb475",
+      "text_sha256": "2a1e47907b98517ec2ca943917bf998006135e34c816396fde97e307343d8cdf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000006.png",
+        "sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d"
+      },
+      "rationale": "Line one joins taw-he to lamed-kaf-final mem, and the maqaf after aleph-taw crosses a line break. The two short strokes in the opening verb need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:51a85319e48fc8e6",
+      "text_sha256": "e85bcdde14601ed9260df55c180fd1b757f4782ec6d52a0be3082c40001a2d0b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000006.png",
+        "sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d"
+      },
+      "rationale": "Line three shows kaf-het after the first maqaf, followed by waw-bet. Line four ends with a join. Check the small uprights in the noun ending line one before adopting either transcription.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:86f65853a8e8a1de",
+      "text_sha256": "ec0624e2ad2be08d3c6d9229151590d8c5707646a7d9a03f2546642c46434c16",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000006.png",
+        "sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d"
+      },
+      "rationale": "The first line opens with bet-qof and ends with joined aleph-taw. Line three has qof-waw-lamed followed by kaf-zayin-he. The faint upright in the word before the last on line two needs checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:324b57a380deaf20",
+      "text_sha256": "4887bb7630b34052e8f5e55f7f456fd83ca1866d519a60f6b2f070cf250c929d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000008.png",
+        "sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66"
+      },
+      "rationale": "The opening word ends in taw-waw. The next starts in he, and the second line begins with joined kaf-yod and bet-aleph. The final word has no prefixed he and ends in shin followed by the stop. Check the faint points under the first word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:542c21ae283224e5",
+      "text_sha256": "4887bb7630b34052e8f5e55f7f456fd83ca1866d519a60f6b2f070cf250c929d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000008.png",
+        "sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66"
+      },
+      "rationale": "The opening word ends in taw-waw. The next starts in he, and the second line begins with joined kaf-yod and bet-aleph. The final word has no prefixed he and ends in shin followed by the stop. Check the faint points under the first word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:3d64431ddf081286",
+      "text_sha256": "6f1ae0cee92fe67212a2de894c6ec0d2d328e50c138bc07783033eb42c3d2f4a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000008.png",
+        "sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66"
+      },
+      "rationale": "The first two lines break between a short two-letter word and ayin-mem. Line five joins ayin-dalet to the relative. The two heads at the left of line one need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:153b87d8907328db",
+      "text_sha256": "7803d87218c7b4b37099717ab8e9f2ed135454eb4f53cbc14f9584347f0055a3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000008.png",
+        "sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66"
+      },
+      "rationale": "The first line shows taw-dalet-ayin-waw, then a maqaf after kaf-yod. Line two begins with another join and ends in bet-nun-yod. The last word has two he shapes before the stop. Recheck the tiny marks under taw and dalet.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:3fa04e29b91dee1a",
+      "text_sha256": "7803d87218c7b4b37099717ab8e9f2ed135454eb4f53cbc14f9584347f0055a3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000008.png",
+        "sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66"
+      },
+      "rationale": "The first line shows taw-dalet-ayin-waw, then a maqaf after kaf-yod. Line two begins with another join and ends in bet-nun-yod. The last word has two he shapes before the stop. Recheck the tiny marks under taw and dalet.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:1b4412313aea1bb2",
+      "text_sha256": "fb74028b4b96aae2429a62ad36eb77533501f0a44e1db60ca3dba44890918340",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000008.png",
+        "sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66"
+      },
+      "rationale": "The second line begins with yod-resh-dalet-he and joins kaf-yod to aleph-mem. A second maqaf runs off line three after the construct noun. Check the small marks at the left end of line one for a join.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:894e077d4dcec1f1",
+      "text_sha256": "4e30dfa4aebcd3995ee01acfab5a844888a83de70d22d4d2d92f1d06aad954cd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000008.png",
+        "sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66"
+      },
+      "rationale": "Below the chapter divider the second line ends with a maqaf after the teachers noun. The last line has two joins. The thin vertical between bet and dalet in the destruction noun on line four needs checking on a stronger impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:980a5b0a5c593771",
+      "text_sha256": "8ebe6fbbb939971310a9f8a3cd0b881ed79d67d702cffd488d337474ac1d265f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000010.png",
+        "sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69"
+      },
+      "rationale": "Line one ends in zayin-lamed-waw-taw-final mem. The second has dalet-resh-final kaf, aleph-mem-taw and a final word starting in mem and ending in final tsadi before the stop. The vowel under the nun in that last word needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:97ebf7d36b177c72",
+      "text_sha256": "8ebe6fbbb939971310a9f8a3cd0b881ed79d67d702cffd488d337474ac1d265f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000010.png",
+        "sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69"
+      },
+      "rationale": "Line one ends in zayin-lamed-waw-taw-final mem. The second has dalet-resh-final kaf, aleph-mem-taw and a final word starting in mem and ending in final tsadi before the stop. The vowel under the nun in that last word needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:9e874e0ff4edac8b",
+      "text_sha256": "d982bf33a84503b6c59dc5d4877ec905f5fde51a7973bc27c672e591f410135b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000010.png",
+        "sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69"
+      },
+      "rationale": "Line one ends its first word in final mem. Line two has a long join to taw-waw-lamed-ayin-taw-final mem. The last line has a final mem after shin and a stop after he. The dot above the shin needs checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:8951f4aadba53537",
+      "text_sha256": "d982bf33a84503b6c59dc5d4877ec905f5fde51a7973bc27c672e591f410135b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000010.png",
+        "sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69"
+      },
+      "rationale": "Line one ends its first word in final mem. Line two has a long join to taw-waw-lamed-ayin-taw-final mem. The last line has a final mem after shin and a stop after he. The dot above the shin needs checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:3c09b8cf0b80679e",
+      "text_sha256": "e0b473db4656c1627f0e08eb24ac08a7bdda234f199bc55a595b7d2a630bfe27",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000010.png",
+        "sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69"
+      },
+      "rationale": "Line one starts with waw-aleph-final mem and ends in a join. The first word of line three is joined to the darkness noun. Its central upright and following narrow letter need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:755e4aa956aa073f",
+      "text_sha256": "73ed36d75d22bb30b7dd6df26b28f909c999086ee51599bc939802c58e038956",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000010.png",
+        "sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69"
+      },
+      "rationale": "The first line has the ordinal with resh-aleph-shin. The second shows nun-tsadi-resh before joined aleph-taw and nun-het. Line four begins with mem-yod-final mem and joins ayin-lamed to the land noun. Check the small marks under the ordinal.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:04751c7d0cf4c44d",
+      "text_sha256": "7c00d97f30468cf1c0249ded66c86599ef6e27d2443d8e8b547c5fcdc1488f93",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000010.png",
+        "sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69"
+      },
+      "rationale": "The two cities appear on line one after a long join. Line two repeats a bet-he opening before the joined cities noun. Check the narrow letters between he and resh in the second word of line three.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:3cd9b53678de51ef",
+      "text_sha256": "cea0b96869b057ef224b2b27f9a4e4f6574a45d6ff742abcc2e319be1ae0b7f2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000012.png",
+        "sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509"
+      },
+      "rationale": "The first word ends in taw joined to Lot. The last word starts with yod and ends in he-waw. The narrow upright between lamed and taw in the second word of line two needs a better scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:eca13de958e873b0",
+      "text_sha256": "a966f3a22ce547e734c1f6d20d15eb0f57467cc0ecac1b18f1e22cf78ef1717c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000012.png",
+        "sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509"
+      },
+      "rationale": "Line one has prefixed waw before the joined kaf-yod. The second line ends with a joined word whose middle strokes overprint a stain. Check for a small letter between ayin and taw there.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:47e6a4266faccb7b",
+      "text_sha256": "034fbe67d991d2e0c93db43e20359d6412e7d52a2e14ab026bc326d816acc25b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000012.png",
+        "sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509"
+      },
+      "rationale": "The opening verb starts with waw and the divine name has four letters. A maqaf precedes the plural ending line two. Check for an upright before the last resh in the middle of that line.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:7e961af3328aceb5",
+      "text_sha256": "4dca20b15dc4edce11328d7f72707ae744fa3c13abf226b91678c7c4264c6d7f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000012.png",
+        "sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509"
+      },
+      "rationale": "The first line joins ayin-lamed to yod-taw-resh. A pale break interrupts the ink in the middle of line two after the resh. A cleaner impression is needed to distinguish a join from damage.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:f7f89f0576c55445",
+      "text_sha256": "d4bcefa2d2dd0a4351545e82d05ee2bef9b2d993b4e4b2580409f399fa951780",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000012.png",
+        "sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509"
+      },
+      "rationale": "Two joins connect aleph-final pe, kaf-yod and the angels noun. Line one ends with bet-kaf-het. Line three begins with mem before the four-letter name, then joined aleph-taw and the judgment noun. The vowel below the prefixed mem needs checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:7dd6cf14de17886c",
+      "text_sha256": "d4bcefa2d2dd0a4351545e82d05ee2bef9b2d993b4e4b2580409f399fa951780",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000012.png",
+        "sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509"
+      },
+      "rationale": "Two joins connect aleph-final pe, kaf-yod and the angels noun. Line one ends with bet-kaf-het. Line three begins with mem before the four-letter name, then joined aleph-taw and the judgment noun. The vowel below the prefixed mem needs checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:31510dc6caf08a9f",
+      "text_sha256": "b98172577839aa00aa5213bdbebf7973bf1e1d3686e8189887ea4c9f1ad54752",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000012.png",
+        "sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509"
+      },
+      "rationale": "Line one ends with the land noun and line three joins aleph-taw to the relative. A colored spot covers part of the head of the letter before taw in the second word of line four. Check another impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:59fd139b763025f3",
+      "text_sha256": "4d437b328e39fdce1cc9a0a25fd22e9281ebbfcea9d35995178d5763baf95604",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000014.png",
+        "sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c"
+      },
+      "rationale": "Line five has only one לחם between עמכם and בבית. Line two ends in aleph-taw and a maqaf before the pleasure noun. Line four ends in nun-pe-shin-final mem. The final word is mem-resh-zayin-het with a stop. Check the small points beneath the first mem on line three.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:39cac3425aaf41a2",
+      "text_sha256": "4d437b328e39fdce1cc9a0a25fd22e9281ebbfcea9d35995178d5763baf95604",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000014.png",
+        "sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c"
+      },
+      "rationale": "Line five has only one לחם between עמכם and בבית. Line two ends in aleph-taw and a maqaf before the pleasure noun. Line four ends in nun-pe-shin-final mem. The final word is mem-resh-zayin-het with a stop. Check the small points beneath the first mem on line three.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:831edb02ff20f4ad",
+      "text_sha256": "bb0e1257e790edd61ac700d76b67b6ed9da0b44cc0e03a784ce3865717652bd1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000014.png",
+        "sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c"
+      },
+      "rationale": "Line one has three words and the last includes a distinct pe. Line four has a join after the opening word and another at the line break. The medial letters in the verb after the negative on line two need checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:0e0eab64f9ebc0ab",
+      "text_sha256": "28aa1dd90d7f202aa5160c8b289a4d22fdc8decd937635c6aa23e4a5454149e3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000014.png",
+        "sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c"
+      },
+      "rationale": "Line one has yod-shin-resh-he. The verb ending that line recurs with waw-he at the start of line two, where a maqaf follows the preposition. Two more joins occur on line three. The fourth line ends with a double stop. Check the faint marks under waw-he on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:2c795787f677ecd4",
+      "text_sha256": "28aa1dd90d7f202aa5160c8b289a4d22fdc8decd937635c6aa23e4a5454149e3",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000014.png",
+        "sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c"
+      },
+      "rationale": "Line one has yod-shin-resh-he. The verb ending that line recurs with waw-he at the start of line two, where a maqaf follows the preposition. Two more joins occur on line three. The fourth line ends with a double stop. Check the faint marks under waw-he on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:b720aad3b661c5c7",
+      "text_sha256": "fdf79bed9afb8b910db73c4264dfe534a6591790998604f1301ebc85ea3ce012",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000014.png",
+        "sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c"
+      },
+      "rationale": "Line one ends in a form starting nun-pe-shin. Line two contains the ass noun followed by he-bet-ayin-yod-resh-he. Recheck the pale outlines of the first word on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:7384d8830bd7de70",
+      "text_sha256": "46badcf94c9caf275f4291ba7eb62448c7d8233149b3a0c60757f4ea3314abf7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000014.png",
+        "sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c"
+      },
+      "rationale": "The second line has two successive nuns in its last word. The final line has nun-tsadi-resh between the shadow noun and the last word. Check the crowded letters at the right of line three.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:310be8eba1615570",
+      "text_sha256": "24cadb67624db0aefb8f4a1fb759d2f92d27874900e269bf13a45c71e441e865",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000016.png",
+        "sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63"
+      },
+      "rationale": "The first join leads to he-bet-lamed and the line ends in a descending final nun. The last line starts with ayin-waw-dalet. Recheck the pair of narrow strokes in the verb ending line one.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:fb4b34afc8495143",
+      "text_sha256": "2160ee629906d2ed480d33cace7f3a0c7ffff331ffd488727a581655b8df3065",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000016.png",
+        "sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63"
+      },
+      "rationale": "Line two has a maqaf after the servants noun and another after kaf-yod at the break. The middle verb on line three is faded, especially between nun and the last letter. Check a cleaner impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:ae7b8fa11bb13f6f",
+      "text_sha256": "4eae100a7a1f315cb1ad4741ef50addc871efdfc4716cc3425ebb0bb52bb9639",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000016.png",
+        "sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63"
+      },
+      "rationale": "The opening verb after the joined relative has a zayin. Line four has two plural endings in waw-taw. The verb at the left end of line three needs sharper detail at the paired uprights.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:b96889b750c94381",
+      "text_sha256": "e8e52d179ad8f79a587b1c3ad720d83017cfa644668c5338e6dd8966c3fe4516",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000016.png",
+        "sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63"
+      },
+      "rationale": "Line two has a final he in the righteousness noun and ends with waw-lamed-shin-waw-bet. Line three has a yod before the maqaf and a final he on the holiness adjective. Check the small vowel marks beneath the prefixed waw and lamed.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:44271b5e326a8998",
+      "text_sha256": "e8e52d179ad8f79a587b1c3ad720d83017cfa644668c5338e6dd8966c3fe4516",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000016.png",
+        "sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63"
+      },
+      "rationale": "Line two has a final he in the righteousness noun and ends with waw-lamed-shin-waw-bet. Line three has a yod before the maqaf and a final he on the holiness adjective. Check the small vowel marks beneath the prefixed waw and lamed.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:18724833013a5698",
+      "text_sha256": "9514fce3c919c27e14c093ea5851324e50d4cb364abc89e3539e300e727daea9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000016.png",
+        "sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63"
+      },
+      "rationale": "Line one joins the word and proverb nouns. The end of line two shows joined qof-aleph-waw without a yod. The last line repeats gimel-lamed after a maqaf and ends with a stop. The points below that repeated pair need checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:794cf86ce3974a51",
+      "text_sha256": "f8a7b31dbf95d74b56f221d69611f880dd1c3f8f028890d2b87a510d83481b99",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000018.png",
+        "sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75"
+      },
+      "rationale": "Line one begins with waw-mem-ayin and has a single final bet in the writing verb. Two aleph-taw groups have maqafs. A clearer impression is needed for the two similar letter heads ending line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:907c48bf35af482c",
+      "text_sha256": "d5fab77e12ba904f253ce0539eb2b15c60bbf6aba5c787bd4573689221d3b702",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000018.png",
+        "sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75"
+      },
+      "rationale": "Line two has a maqaf between bet-pe-yod and the prophets noun. The third line has a final mem immediately before the pronoun. Check the small uprights in the title after the last join.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:913af374b0a5df23",
+      "text_sha256": "b9a5f5c225070c18e109b3907b13e869b7680b66013a4362bd27f5acc5d9163a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000018.png",
+        "sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75"
+      },
+      "rationale": "Line one ends with kaf-yod and a maqaf. The final word of line two has two tall lameds, and the last word of line three has waw-taw. Check the first letter of the two-lamed word in a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:5494d3fc49d9237c",
+      "text_sha256": "1839cc18498369775d2e2afd7deb9e7a8ea726f02d440e560cc629684869a42d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000018.png",
+        "sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75"
+      },
+      "rationale": "Line one ends with a join after kaf-yod. Line three begins with a join after ayin-lamed and contains only one standing participle. The last upright of the second word on line one needs checking.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:ca8e109abf50d4b0",
+      "text_sha256": "e73698a32cf3fd86d01a3cfcc0a1653c4437b7ecce7c78b82b61340805a2068e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000018.png",
+        "sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75"
+      },
+      "rationale": "Line two joins kaf-yod to the heavens noun. The third line has two water forms before qof-mem-he. Check the ink fleck between the second water form and qof for punctuation.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:3f8a06d1272b3b34",
+      "text_sha256": "9169a531109e0082381e75c384f4d708a5b3c81f0468635ff35395e09147a672",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000018.png",
+        "sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75"
+      },
+      "rationale": "Line one has ayin-lamed-yod-he-final mem without a join and ends in the land noun. Line two starts with bet-mem-yod, then the flood noun and nun-shin-het-taw-he before a stop. The points below the first mem in line two need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:9f16335e68b948d3",
+      "text_sha256": "e8792962a25439bd6799eda59344557c715fdcf722a5a4f481a2e3d334d6f821",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000020.png",
+        "sha256": "f075773c4619ad3c11a66a6a1deef404f23f7ffd41f1a664e04cd50ed419d3d1"
+      },
+      "rationale": "The first line ends with a bet-prefixed word and the second has two forms ending in tsadi-resh-yod-final mem. Check the initial letter of the short time expression before the last word of line one.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:e43f29610103ada7",
+      "text_sha256": "2b29edb91181577e9d0581b2aef52df464d3bc1d3668279e2617ca3614f66c0f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000020.png",
+        "sha256": "f075773c4619ad3c11a66a6a1deef404f23f7ffd41f1a664e04cd50ed419d3d1"
+      },
+      "rationale": "The first line starts with waw-aleph-het-taw. The second joins kaf-yod to the day noun and the third repeats the years noun. Check kaf versus pe after taw in the verb following the negative.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:6e6334e3f76561fe",
+      "text_sha256": "18ee9ca56a1ff634d01e6b0f8f22eedfeb0a286eb89e7bac901c61e9ed6b9e7e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000020.png",
+        "sha256": "f075773c4619ad3c11a66a6a1deef404f23f7ffd41f1a664e04cd50ed419d3d1"
+      },
+      "rationale": "The second line is enclosed in parentheses. Both the third and fourth lines have joined kaf-yod and aleph-mem. Check whether the short horizontal stroke after the initial negative is a maqaf or part of the mem.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:ce348660e083e041",
+      "text_sha256": "454a356a75cd0d7f4f22af0889f28c4c2e683d0f1ce36e3ac781deae313a942e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000020.png",
+        "sha256": "f075773c4619ad3c11a66a6a1deef404f23f7ffd41f1a664e04cd50ed419d3d1"
+      },
+      "rationale": "The first line has two successive forms of the coming verb. The fourth line extends beyond yod-mem-samekh-waw by two words and line five begins with mem-pe-nun-yod. Check the narrow upright in the last word of line four.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:aac8eb2ae77c1fac",
+      "text_sha256": "91c0793ee3cc316da560e532b8c367fa83b591a54a3a7b5a8b836fb8da2075fd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000020.png",
+        "sha256": "f075773c4619ad3c11a66a6a1deef404f23f7ffd41f1a664e04cd50ed419d3d1"
+      },
+      "rationale": "Line one starts with waw-kaf-yod and two joins. Line two begins with the fire noun followed by aleph-yod-kaf-kaf-he. The short verb after it has tightly printed medial strokes that need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:f804b03985075ec3",
+      "text_sha256": "da3bd587ad623593a0b64a9b2e113e9cce72acded260d0d869d95431a46789c7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000022.png",
+        "sha256": "dfd2f05af8c467cc77c9da7908e7f8da44d91965c5be99515ef5c0b22e68d5c8"
+      },
+      "rationale": "Line one joins aleph-lamed directly to bet-waw-aleph. Line two ends with mem-pe-nun-yod before the fire noun on the next line. Check the first pale outline of the isolated final verb.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:d48b1d5b6f6e2016",
+      "text_sha256": "ea5aa07cb78f2fcc7fbd041abf75d02eb4ec72a82f24ced8fb8ff69c05bf926d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000022.png",
+        "sha256": "dfd2f05af8c467cc77c9da7908e7f8da44d91965c5be99515ef5c0b22e68d5c8"
+      },
+      "rationale": "The opening kaf-yod is joined to the heavens noun. The second line includes mem-qof-yod-final mem followed by aleph-nun-het-nun-waw. The last line begins with bet and ends with a stop. Check the small marks under qof in the second line.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:7681c11916d47aec",
+      "text_sha256": "ad9127fa875b7da789dd0e9906f7f4d5b76292cdfd679c905e40fe160041c717",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000022.png",
+        "sha256": "dfd2f05af8c467cc77c9da7908e7f8da44d91965c5be99515ef5c0b22e68d5c8"
+      },
+      "rationale": "Line one ends with joined aleph-lamed and line two starts with he-aleph-lamed-he. The following verb descends below the line at its left edge. Its medial strokes need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:95eee7cf9c7cd689",
+      "text_sha256": "a34af038735e175b7ad9e693159fbf7de8b668607cf9d7c7a0abab2bac315874",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000022.png",
+        "sha256": "dfd2f05af8c467cc77c9da7908e7f8da44d91965c5be99515ef5c0b22e68d5c8"
+      },
+      "rationale": "The name at the left end of line two contains a waw after lamed. Line three includes the wisdom noun and line four ends with aleph-lamed-yod-kaf-final mem. Check the short verticals in the title on line one.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:b816e49871ffa4e5",
+      "text_sha256": "9489883e48f8a5b9c0dc8d57f08afdda094aa21b008a7c7b8f6d01bbe83789d9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000022.png",
+        "sha256": "dfd2f05af8c467cc77c9da7908e7f8da44d91965c5be99515ef5c0b22e68d5c8"
+      },
+      "rationale": "Line four has a group starting shin and ending aleph-yod. Line five ends in joined aleph-taw followed on line six by kaf-taw-bet-yod-final mem. Resolve the thin letters in the last word of line four on a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:ab5f0269aacf21d6",
+      "text_sha256": "2044ed961ff812fab45df488a7c6305295b2663723d5031577f55cb8dcb2c8c9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000024.png",
+        "sha256": "2ce35968c4c72c15c2007b182924c23a6d7f13e68f3f897dd5a3159977a131e8"
+      },
+      "rationale": "The first line has a long join after kaf-yod. The third begins with separate pe-final nun and a crowded form ending kaf-final mem. Resolve the uprights before aleph in this form on a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:be47ee6dfe1e4434",
+      "text_sha256": "704aa9ebed377a226e363eb462079f07db331cc573fb28c334b432dcd1108da0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000024.png",
+        "sha256": "2ce35968c4c72c15c2007b182924c23a6d7f13e68f3f897dd5a3159977a131e8"
+      },
+      "rationale": "Line one opens with two verbs ending in waw and the third word has taw-het-nun-he after bet. Line three has waw before the joined day expression. The stop after Amen precedes the divider. Check the small points beneath the second verb.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:8e2b9b68513647d6",
+      "text_sha256": "704aa9ebed377a226e363eb462079f07db331cc573fb28c334b432dcd1108da0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter2/000024.png",
+        "sha256": "2ce35968c4c72c15c2007b182924c23a6d7f13e68f3f897dd5a3159977a131e8"
+      },
+      "rationale": "Line one opens with two verbs ending in waw and the third word has taw-het-nun-he after bet. Line three has waw before the joined day expression. The stop after Amen precedes the divider. Check the small points beneath the second verb.",
+      "disposition": "blocked"
     }
   ]
 }
