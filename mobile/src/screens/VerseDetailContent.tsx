@@ -1,5 +1,5 @@
-import type { Glosses } from "@davar/shared/interlinear";
-import { interlinearGlossesPath } from "@davar/shared/staticDataPaths";
+import type { BookGlosses, Glosses } from "@davar/shared/interlinear";
+import { interlinearBookPath, interlinearGlossesPath } from "@davar/shared/staticDataPaths";
 import { type FrenchEdition, requestFrenchBook, frenchVerses, frenchTitle } from "@davar/shared/frenchReader";
 import { staticDataRequest } from "@/src/services/api";
 import { FullChapterView } from "@/src/components/FullChapterView";
@@ -122,7 +122,6 @@ export const VerseDetailContent = () => {
   const interlinear = useAppStore((state) => state.interlinear);
   const [loadedGlosses, setLoadedGlosses] = useState<Glosses>();
   const showGlosses = interlinear && !translationOnly;
-  const glosses = showGlosses ? loadedGlosses : undefined;
   useEffect(() => {
     if (showGlosses && !loadedGlosses) {
       void staticDataRequest<Glosses>(interlinearGlossesPath()).then(
@@ -238,6 +237,29 @@ export const VerseDetailContent = () => {
     [bookId, booksMeta, verse?.bookId],
   );
   const isBesorah = bookMeta?.section === "besorah";
+
+  const glossBook = showGlosses && bookMeta?.id === bookId &&
+    (!isBesorah || verse?.sourceLanguage === "greek") ? bookId : undefined;
+  const [context, setContext] = useState<{ name: string; book: BookGlosses }>();
+  useEffect(() => {
+    if (!glossBook) return;
+    let active = true;
+    void staticDataRequest<BookGlosses>(interlinearBookPath(glossBook)).then(
+      (book) => {
+        if (active) setContext({ name: glossBook, book });
+      },
+      () => {
+        if (active) setContext(undefined);
+      },
+    );
+    return () => {
+      active = false;
+    };
+  }, [glossBook, isConnected]);
+  const glosses = useMemo(() => showGlosses && loadedGlosses ? {
+    fallback: loadedGlosses,
+    book: context && context.name === glossBook ? context.book : undefined,
+  } : undefined, [showGlosses, loadedGlosses, context, glossBook]);
 
   const bookVerses = useMemo(() => chapterVerses, [chapterVerses]);
   const orderedVerses = useMemo(
@@ -924,7 +946,7 @@ export const VerseDetailContent = () => {
                 >
                 <FullChapterView
                   verses={orderedVerses}
-                  locationKey={`${bookId}-${chapter}:${screenWidth}:${hebrewFontScale}:${hebrewOnly}:${translationOnly}:${language}:${besorahLanguage}:${besorahTextVersion}:${showNikud}:${showCantillation}:${Boolean(glosses)}`}
+                  locationKey={`${bookId}-${chapter}:${screenWidth}:${hebrewFontScale}:${hebrewOnly}:${translationOnly}:${language}:${besorahLanguage}:${besorahTextVersion}:${showNikud}:${showCantillation}:${Boolean(glosses)}:${Boolean(glosses?.book)}`}
                   targetId={effectiveVerseId}
                   offsets={chapterScrollOffsets.current}
                   measurements={chapterMeasurements.current}

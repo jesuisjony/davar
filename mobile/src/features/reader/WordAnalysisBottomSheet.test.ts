@@ -56,7 +56,10 @@ mock.module("@/src/services/database", () => ({
 
 const { WordAnalysisBottomSheet } = await import("./WordAnalysisBottomSheet");
 
+const related = { en: "Related:", es: "Relacionado:", fr: "Apparenté :", he: "קשור:" };
+const more = { en: "More information", es: "Más información", fr: "En savoir plus", he: "מידע נוסף" };
 const headings = {
+  he: "גזרון",
   en: "Derivation",
   es: "Derivación",
   fr: "Étymologie / Dérivation",
@@ -66,6 +69,7 @@ for (const [language, source_language, strong, meaning, transliterations, expect
   ["es", "hebrew", "H7225", "Principio"],
   ["en", "greek", "G3056", "Word"],
   ["es", "greek", "G3056", "Palabra"],
+  ["he", "greek", "G3056", "מילה, הדבר"],
   [
     "fr", "hebrew", "H7225", "Commencement",
     { translit_en: "reshit", translit_es: "reshít", translit_he: "ראשית" },
@@ -110,7 +114,8 @@ for (const [language, source_language, strong, meaning, transliterations, expect
       .flatMap((node) => node.children);
     expect(texts).toContain(meaning);
     expect(texts).toContain(headings[language]);
-    expect(texts).toContain(entry.derivation);
+    expect(texts).toContain(entry.derivation.replace(/^Related:/, related[language]));
+    if (strong === "G3056") expect(texts).toContain(more[language]);
     await act(async () => tree.unmount());
     if (expected) expect(texts).toContain(expected);
   });

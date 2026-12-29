@@ -692,13 +692,17 @@
     "appearsCount": "Apparaît {count} fois",
     "appearsIn": "Apparaît dans",
     "showMore": "Afficher {count} de plus",
-    "moreStudy": "Plus",
+    "derivationRelated": "Apparenté :",
+    "derivationFrom": "Issu de :",
+    "derivationRoot": "Racine :",
+    "moreStudy": "En savoir plus",
     "hideStudy": "Réduire",
     "senses": "Sens",
     "fullerMeaning": "Sens détaillé",
     "studyNotes": "Notes d’étude",
     "properName": "Nom propre",
     "definitionNotAvailable": "Définition indisponible",
+    "copyFailed": "Impossible de copier le mot.",
     "copiedToClipboard": "Copié dans le presse-papiers"
   },
   "languages": {

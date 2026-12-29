@@ -78,7 +78,7 @@ for (const [sourceLanguage, strong, expected] of [
 			expect(
 				view.getByRole("heading", { name: "Étymologie / Dérivation" }),
 			).toBeTruthy();
-			expect(view.getByText(entry.derivation)).toBeTruthy();
+			expect(view.getByText(entry.derivation.replace(/^Related:/, "Apparenté :"))).toBeTruthy();
 		} finally {
 			globalThis.fetch = originalFetch;
 			resetStaticDataCachesForTests();
@@ -100,3 +100,26 @@ test("WordCard preserves separators between Greek meanings", () => {
 	);
 	expect(view.getByText("The/this/who")).toBeTruthy();
 });
+
+for (const [language, related, from, root, more] of [
+	["en", "Related:", "From:", "Root:", "More information"],
+	["fr", "Apparenté :", "Issu de :", "Racine :", "En savoir plus"],
+	["es", "Relacionado:", "De:", "Raíz:", "Más información"],
+	["he", "קשור:", "מקור:", "שורש:", "מידע נוסף"],
+] as const) {
+	test(`WordCard localizes study controls and derivation labels in ${language}`, async () => {
+		const props = {
+			word: "ἀρχή",
+			language,
+			meanings: ["ἀρχή"],
+			fullerMeanings: ["ἀρχή"],
+			instances: [],
+			onInstanceClick: mock(),
+		};
+		const view = render(<WordCard {...props} derivation="Related: ἄρχω" />);
+		expect(await view.findByText(`${related} ἄρχω`)).toBeTruthy();
+		expect(view.getByRole("button", { name: more })).toBeTruthy();
+		view.rerender(<WordCard {...props} derivation="From: H1. Root: אב" />);
+		expect(view.getByText(`${from} H1. ${root} אב`)).toBeTruthy();
+	});
+}

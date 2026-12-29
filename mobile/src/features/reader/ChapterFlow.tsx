@@ -1,5 +1,4 @@
-import type { Glosses } from "@davar/shared/interlinear";
-import { InterlinearWord } from "./InterlinearWord";
+import { InterlinearWord, type ReaderGlosses } from "./InterlinearWord";
 import { useCallback } from "react";
 import { Pressable, Text, View, type TextStyle } from "react-native";
 import { getColors, typography } from "@/src/theme";
@@ -13,7 +12,7 @@ import { createStyles } from "@/src/features/reader/verseDetailStyles";
 
 type ChapterFlowProps = {
   flowItems: DisplayVerse[];
-  glosses?: Glosses;
+  glosses?: ReaderGlosses;
   translationOnly: boolean;
   language: AppLanguage;
   styles: ReturnType<typeof createStyles>;
@@ -109,6 +108,7 @@ export const ChapterFlow = ({
           <Pressable key={key} {...props}>
             <InterlinearWord
               glosses={glosses}
+              occurrence={glosses.book?.[`${item.sourceChapter}:${item.sourceVerse}`]?.[index]}
               strong={word.strong}
               language={language}
               scale={scale}
