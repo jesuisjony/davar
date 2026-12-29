@@ -3,7 +3,7 @@ from scripts.romans_inventory import inventory
 
 def test_romans_inventory_keeps_unresolved_passages_separate():
     report = inventory()
-    assert report["inputs"] == "8fcf4337bc664fe5ae56ee2bd11787bfe745a99e08e613d0c88c5a8a493bfeb5"
+    assert report["inputs"] == "f724ddb81313f2dc3df74d369d65ed65c528cfcbeae27fc34a3ce9d00fa436f3"
     assert report["verses"] == 430 and report["tokens"] == 7029
     assert report["identities"] == sum(report["definitionStates"].values()) == 1065
     assert report["definitionStates"] == {"imported": 639, "draft": 426}

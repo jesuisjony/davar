@@ -73,7 +73,7 @@
   "sources": {
     "lexicon": {
       "path": "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/lexicon.json",
-      "sha256": "05f541841c245761e8f8c45f9598675bef745b5d5574b02404e300486e2293ef"
+      "sha256": "7e2c428c3d9c3e89b4c53e2ffec5fe1b544a01dcfd4f6260bbd0e4f1f5e26c7b"
     },
     "sblgnt": {
       "path": "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/books/romans/6.json",

@@ -10,7 +10,7 @@ def test_pinned_packets():
     packets = build()
     raw = json.dumps(packets, sort_keys=True, ensure_ascii=False) + "\n"
     assert hashlib.sha256(raw.encode()).hexdigest() == (
-        "83f0e968bb832562d487d1992fd1f1512f9f1f42ab9975942acf7899cb965e39")
+        "4dcf91cedc3f55b3d6bb0b01c2494fe2cb710b363379637b7088162258a101d1")
     assert [p["passage"] for p in packets] == ["Rom.6.1", "Rom.6.14", "Rom.6.15"]
     for packet in packets:
         assert all(d["status"] == "draft" and d["source"] == "openrouter-tbesg"

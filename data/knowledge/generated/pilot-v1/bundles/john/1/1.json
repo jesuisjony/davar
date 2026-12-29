@@ -23,7 +23,7 @@
     }
   ],
   "diagnostics": [],
-  "input_manifest_digest": "0f1abb012bb88d217ce7584402950e440b9a41744aadbfe22429957c542c5f81",
+  "input_manifest_digest": "f57a27ec81794f3c517f4210e07d221fb2a9743c859dd8946fdca36fb3c8c3b1",
   "records": {
     "concepts": [],
     "editions": [
@@ -356,7 +356,7 @@
         "path": "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/lexicon.json",
         "repository": "https://github.com/jhonnyisaacc/davar",
         "revision": "ff2e1ad93eb2cea7407d5e93e14b5a532d16f602",
-        "sha256": "05f541841c245761e8f8c45f9598675bef745b5d5574b02404e300486e2293ef",
+        "sha256": "7e2c428c3d9c3e89b4c53e2ffec5fe1b544a01dcfd4f6260bbd0e4f1f5e26c7b",
         "visibility": "public"
       },
       {

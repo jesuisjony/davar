@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "bundles/daniel/7/13.json",
-      "sha256": "68b458e3f946b41aa141b8b663abe90640cf267f2299ca9d36ca5479a6610fb5"
+      "sha256": "617510f4afe50a8122bc7316217577f18e0bb27c3b1f5a2134f616b2ad26fb8b"
     },
     {
       "path": "bundles/john/1/1.json",
-      "sha256": "e531bba9c0ec51f3da5beab667441f44506636e20306c12d62523e8c2e49c437"
+      "sha256": "6c108544a38da61237efc050b576ff2c0530cf5dcccd2bd76195319789378bc3"
     },
     {
       "path": "bundles/john/1/51.json",
-      "sha256": "7978d1cb7eccc973be9f7efb840c0f842bf0eb6609135fe0ecdfccdea9782af0"
+      "sha256": "761358e022b3b4e6b85c06309266f2048cbe4e83cdf7ce16c911e6f0fe3e957a"
     },
     {
       "path": "records/records.json",
-      "sha256": "b2e39269c6eb1fbbb0b39700f8c73341845a8182279ef2c1d08d06620a3cee88"
+      "sha256": "953651664e03a3cab34119ac4351df300c1d30c34908298c543f780626112783"
     }
   ],
   "generator_version": "1.0.0",
-  "input_manifest_digest": "0f1abb012bb88d217ce7584402950e440b9a41744aadbfe22429957c542c5f81",
+  "input_manifest_digest": "f57a27ec81794f3c517f4210e07d221fb2a9743c859dd8946fdca36fb3c8c3b1",
   "inputs": [
     {
       "id": "greek-lexicon",
@@ -27,7 +27,7 @@
       "path": "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/lexicon.json",
       "repository": "https://github.com/jhonnyisaacc/davar",
       "revision": "ff2e1ad93eb2cea7407d5e93e14b5a532d16f602",
-      "sha256": "05f541841c245761e8f8c45f9598675bef745b5d5574b02404e300486e2293ef"
+      "sha256": "7e2c428c3d9c3e89b4c53e2ffec5fe1b544a01dcfd4f6260bbd0e4f1f5e26c7b"
     },
     {
       "id": "oe",
