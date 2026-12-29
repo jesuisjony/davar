@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 
 STEPBIBLE_REPO = "https://github.com/STEPBible/STEPBible-Data"
 STEPBIBLE_COMMIT = "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c"
@@ -18,10 +19,11 @@ class OfficialSource:
     relative_path: str
     blob_sha: str
     filename: str
+    raw_base: str = RAW_BASE
 
     @property
     def url(self) -> str:
-        return RAW_BASE + self.relative_path.replace(" ", "%20")
+        return self.raw_base + self.relative_path.replace(" ", "%20")
 
 
 TAGNT_MAT_JHN = OfficialSource(
@@ -57,10 +59,13 @@ TAGNT_SOURCES = (TAGNT_MAT_JHN, TAGNT_ACT_REV)
 ALL_SOURCES = (*TAGNT_SOURCES, TBESG)
 
 UBS_REPO = "https://github.com/ubsicap/ubs-open-license"
-UBS_COMMIT = "3a6edd8212df2e1189037ad39687726990c80d56"
-UBS_ES_PATH = "dictionaries/greek/JSON/UBSGreekNTDic-v1.0-es.JSON"
-UBS_ES_BLOB_SHA = "285c436f3fff645d23d8edff64d21564612a19b1"
-UBS_ES_URL = (
-    f"https://raw.githubusercontent.com/ubsicap/ubs-open-license/{UBS_COMMIT}/"
-    f"{UBS_ES_PATH}"
+UBS_COMMIT = "cead258c2b143966d9890bbe8e38d375b5fff6a7"
+UBS_ES_PATH = "dictionaries/greek/JSON/UBSGreekNTDic-v1.1-es.JSON"
+UBS_ES_BLOB_SHA = "1c8d179c6f0e5bf174e992f5b6713d41b722abce"
+UBS_ES = OfficialSource(
+    key="ubs-es",
+    relative_path=UBS_ES_PATH,
+    blob_sha=UBS_ES_BLOB_SHA,
+    filename=Path(UBS_ES_PATH).name,
+    raw_base=f"https://raw.githubusercontent.com/ubsicap/ubs-open-license/{UBS_COMMIT}/",
 )

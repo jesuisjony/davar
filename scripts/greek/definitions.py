@@ -12,7 +12,7 @@ from scripts.greek.parse_ubs import (
     sense_evidence,
     senses_for_lemma,
 )
-from scripts.greek.sources import STEPBIBLE_COMMIT, UBS_COMMIT
+from scripts.greek.sources import STEPBIBLE_COMMIT, UBS_COMMIT, UBS_ES
 from scripts.greek.stable_json import write_json
 
 EN_LICENSE = "CC-BY-4.0"
@@ -231,7 +231,7 @@ def write_definitions(store: dict, output_dir: Path) -> Path:
 
 English short meanings and fuller definitions are TBESG (CC BY 4.0), stored once per dStrong sense. They are not occurrence-specific translations (`occurrence_translation` is always null).
 
-Spanish text is taken from UBSGreekNTDic-v1.0-es.JSON only when the Greek lemma matches and sense evidence exists. Unverified UBS rows are leftovers. Leftover Spanish and all Hebrew entries are `draft` until a reviewer approves them. OpenRouter fills those drafts from TBESG English (`openrouter-tbesg`) without replacing UBS.
+Spanish text is taken from {UBS_ES.filename} only when the Greek lemma matches and sense evidence exists. Unverified UBS rows are leftovers. Leftover Spanish and all Hebrew entries are `draft` until a reviewer approves them. OpenRouter fills those drafts from TBESG English (`openrouter-tbesg`) without replacing UBS.
 
 UBS adaptations remain CC BY-SA 4.0.
 
