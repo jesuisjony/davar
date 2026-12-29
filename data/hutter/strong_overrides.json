@@ -1618,13 +1618,6 @@
     "reason": "Image-confirmed Hutter spelling of Jambres with conjunction in 2 Timothy 3:8."
   },
   {
-    "forms": ["וּנְרֵיא"],
-    "strong": "Hc/D0227",
-    "prefixes": ["Hc"],
-    "references": [{"book": "romans", "chapter": 16, "verse": 15}],
-    "reason": "Image-confirmed Hutter spelling of Nereus with conjunction in Romans 16:15; the Mark occurrence is a distinct verbal form."
-  },
-  {
     "forms": ["חוֹבְתָם"],
     "strong": "H2326",
     "prefixes": [],
@@ -1813,13 +1806,6 @@
     "prefixes": [],
     "references": [{"book": "john1", "chapter": 4, "verse": 15}],
     "reason": "Image-confirmed Hutter form of יָדָה, confess, in 1 John 4:15; Matthew 16:24 instead says deny himself and was corrected."
-  },
-  {
-    "forms": ["יִרְוֶה"],
-    "strong": "H7301",
-    "prefixes": [],
-    "references": [{"book": "romans", "chapter": 15, "verse": 32}],
-    "reason": "Image-confirmed form of רָוָה in Romans 15:32; 1 Timothy 2:10 instead prints יראת יהוה and was corrected."
   },
   {
     "forms": ["כִּתְיָמָה"],
@@ -3425,11 +3411,6 @@
     "reason": "Image-confirmed suffixed plural of מַחְסוֹר, your lack."
   },
   {
-    "forms": ["וְכָמוֹהֶן"], "strong": "Hc/Hk/H3644", "prefixes": ["Hc", "Hk"],
-    "references": [{"book": "romans", "chapter": 1, "verse": 27}],
-    "reason": "Image-confirmed suffixed כְּמוֹ with conjunction, and likewise them."
-  },
-  {
     "forms": ["מִבְחַרְכֶם"], "strong": "Hm/H977", "prefixes": ["Hm"],
     "references": [{"book": "thessalonians1", "chapter": 1, "verse": 4}],
     "reason": "Image-confirmed suffixed form of בָּחַר with preposition, your election or choosing."
@@ -3718,11 +3699,6 @@
     "forms": ["נִכְלָא"], "strong": "H3607", "prefixes": [],
     "references": [{"book": "acts", "chapter": 28, "verse": 31}],
     "reason": "Image-confirmed passive inflection of כָּלָא, restrained or hindered."
-  },
-  {
-    "forms": ["עוֹשֶׂהוּ"], "strong": "H6213", "prefixes": [],
-    "references": [{"book": "romans", "chapter": 7, "verse": 20}],
-    "reason": "Image-confirmed suffixed participle of עָשָׂה, doing it."
   },
   {
     "forms": ["וּבִבְרָכוֹתָם"], "strong": "Hc/Hb/H1293", "prefixes": ["Hc", "Hb"],
