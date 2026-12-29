@@ -2460,21 +2460,760 @@
     }
   },
   "matthew": {
+    "000002.png": {
+      "content_y": [436, 2041],
+      "cut_lines": [617, 879, 1137, 1399, 1643, 1866],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 1:1 to 1:7."
+    },
+    "000004.png": {
+      "content_y": [141, 2014],
+      "cut_lines": [386, 647, 890, 1111, 1357, 1599, 1836],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 1:8 to 1:15."
+    },
+    "000006.png": {
+      "content_y": [154, 2031],
+      "cut_lines": [421, 871, 1214, 1449, 1861],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 1:16 to 1:21."
+    },
+    "000008.png": {
+      "content_y": [147, 2023],
+      "cut_lines": [407, 669, 929, 1266, 1587, 1899],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 1:22 to 2:3."
+    },
+    "000010.png": {
+      "content_y": [137, 2007],
+      "cut_lines": [397, 584, 880, 1150, 1491, 1889],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 2:4 to 2:10."
+    },
+    "000012.png": {
+      "content_y": [153, 1954],
+      "cut_lines": [583, 870, 1456, 1721],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 2:11 to 2:15."
+    },
+    "000014.png": {
+      "content_y": [157, 2020],
+      "cut_lines": [694, 917, 1286, 1543, 1884],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 2:16 to 2:21."
+    },
+    "000016.png": {
+      "content_y": [156, 1980],
+      "cut_lines": [544, 969, 1177, 1380, 1746],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 2:22 to 3:4."
+    },
+    "000018.png": {
+      "content_y": [141, 1946],
+      "cut_lines": [330, 511, 853, 950, 1344, 1663],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 3:5 to 3:11."
+    },
+    "000020.png": {
+      "content_y": [146, 2019],
+      "cut_lines": [477, 723, 916, 1190, 1546, 1894],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 3:12 to 4:1."
+    },
+    "000022.png": {
+      "content_y": [143, 1986],
+      "cut_lines": [363, 634, 944, 1214, 1594, 1800],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 4:2 to 4:8."
+    },
+    "000024.png": {
+      "content_y": [144, 1983],
+      "cut_lines": [340, 664, 844, 1034, 1323, 1527, 1797],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 4:9 to 4:16."
+    },
+    "000026.png": {
+      "content_y": [159, 1986],
+      "cut_lines": [414, 810, 996, 1174, 1577, 1747],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 4:17 to 4:23."
+    },
+    "000028.png": {
+      "content_y": [143, 2021],
+      "cut_lines": [560, 950, 1153, 1334, 1523, 1700, 1894],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 4:24 to 5:6."
+    },
+    "000030.png": {
+      "content_y": [149, 2016],
+      "cut_lines": [286, 474, 660, 880, 1154, 1480, 1837],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 5:7 to 5:14."
+    },
+    "000032.png": {
+      "content_y": [144, 2026],
+      "cut_lines": [391, 701, 1001, 1309, 1801],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 5:15 to 5:20."
+    },
+    "000034.png": {
+      "content_y": [147, 2054],
+      "cut_lines": [367, 857, 1069, 1364, 1714, 1937],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 5:21 to 5:27."
+    },
+    "000036.png": {
+      "content_y": [153, 1987],
+      "cut_lines": [416, 826, 1184, 1379, 1793],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 5:28 to 5:33."
+    },
+    "000038.png": {
+      "content_y": [149, 2020],
+      "cut_lines": [410, 663, 906, 1150, 1336, 1657, 1899],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 5:34 to 5:41."
+    },
+    "000040.png": {
+      "content_y": [140, 2029],
+      "cut_lines": [371, 543, 890, 1236, 1547, 1866],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 5:42 to 5:48."
+    },
     "000042.png": {
-      "content_y": [200, 2089],
-      "cut_lines": [762, 1015, 1283, 1615, 1890]
+      "content_y": [143, 1999],
+      "cut_lines": [476, 889, 1110, 1333, 1760],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 6:1 to 6:6."
+    },
+    "000044.png": {
+      "content_y": [137, 2026],
+      "cut_lines": [364, 613, 784, 946, 1084, 1307, 1610, 1854],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 6:7 to 6:15."
+    },
+    "000046.png": {
+      "content_y": [140, 2024],
+      "cut_lines": [551, 740, 1060, 1386, 1713, 1894],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 6:16 to 6:22."
+    },
+    "000048.png": {
+      "content_y": [140, 2016],
+      "cut_lines": [403, 841, 1247, 1627, 1837],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 6:23 to 6:28."
+    },
+    "000050.png": {
+      "content_y": [141, 2019],
+      "cut_lines": [366, 669, 897, 1153, 1401, 1727, 1846],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 6:29 to 7:2."
+    },
+    "000052.png": {
+      "content_y": [144, 2004],
+      "cut_lines": [423, 699, 976, 1397, 1599, 1821],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 7:3 to 7:9."
+    },
+    "000054.png": {
+      "content_y": [141, 2000],
+      "cut_lines": [243, 600, 954, 1280, 1554, 1820],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 7:10 to 7:16."
+    },
+    "000056.png": {
+      "content_y": [140, 1997],
+      "cut_lines": [390, 669, 906, 1044, 1421, 1811],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 7:17 to 7:23."
+    },
+    "000058.png": {
+      "content_y": [146, 1987],
+      "cut_lines": [506, 861, 1223, 1531, 1806],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 7:24 to 7:29."
+    },
+    "000060.png": {
+      "content_y": [146, 1974],
+      "cut_lines": [331, 567, 829, 1219, 1456, 1634, 1786],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 8:1 to 8:8."
+    },
+    "000062.png": {
+      "content_y": [147, 2006],
+      "cut_lines": [599, 947, 1310, 1583, 1877],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 8:9 to 8:14."
+    },
+    "000064.png": {
+      "content_y": [141, 1980],
+      "cut_lines": [323, 663, 986, 1237, 1437, 1791],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 8:15 to 8:21."
+    },
+    "000066.png": {
+      "content_y": [140, 1933],
+      "cut_lines": [373, 551, 820, 1064, 1383, 1644],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 8:22 to 8:28."
+    },
+    "000068.png": {
+      "content_y": [137, 2006],
+      "cut_lines": [417, 597, 876, 1230, 1511, 1881],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 8:29 to 9:1."
+    },
+    "000070.png": {
+      "content_y": [136, 1977],
+      "cut_lines": [563, 773, 1037, 1304, 1669, 1794],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 9:2 to 9:8."
+    },
+    "000072.png": {
+      "content_y": [146, 1974],
+      "cut_lines": [507, 856, 1127, 1393, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 9:9 to 9:14."
+    },
+    "000074.png": {
+      "content_y": [156, 2003],
+      "cut_lines": [544, 964, 1439, 1873],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 9:15 to 9:19."
+    },
+    "000076.png": {
+      "content_y": [137, 1990],
+      "cut_lines": [456, 639, 910, 1170, 1414, 1654, 1813],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 9:20 to 9:27."
+    },
+    "000078.png": {
+      "content_y": [149, 1993],
+      "cut_lines": [491, 727, 1027, 1250, 1473, 1843],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 9:28 to 9:34."
+    },
+    "000080.png": {
+      "content_y": [144, 1966],
+      "cut_lines": [520, 856, 1063, 1331, 1723],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 9:35 to 10:2."
+    },
+    "000082.png": {
+      "content_y": [139, 1997],
+      "cut_lines": [403, 583, 949, 1143, 1333, 1614, 1810],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 10:3 to 10:10."
+    },
+    "000084.png": {
+      "content_y": [147, 2021],
+      "cut_lines": [404, 550, 844, 1210, 1489, 1787],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 10:11 to 10:17."
+    },
+    "000086.png": {
+      "content_y": [141, 2024],
+      "cut_lines": [406, 733, 997, 1266, 1544, 1900],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 10:18 to 10:24."
+    },
+    "000088.png": {
+      "content_y": [147, 2017],
+      "cut_lines": [496, 777, 1027, 1450, 1710, 1891],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 10:25 to 10:31."
+    },
+    "000090.png": {
+      "content_y": [143, 2001],
+      "cut_lines": [410, 669, 940, 1204, 1327, 1641, 1830],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 10:32 to 10:39."
+    },
+    "000092.png": {
+      "content_y": [137, 2027],
+      "cut_lines": [383, 721, 1176, 1447, 1676, 1856],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 10:40 to 11:4."
+    },
+    "000094.png": {
+      "content_y": [147, 1947],
+      "cut_lines": [437, 567, 884, 1213, 1457, 1719],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 11:5 to 11:11."
+    },
+    "000096.png": {
+      "content_y": [147, 1966],
+      "cut_lines": [426, 611, 821, 940, 1280, 1477, 1679],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 11:12 to 11:19."
+    },
+    "000098.png": {
+      "content_y": [160, 1971],
+      "cut_lines": [451, 820, 1081, 1520, 1734],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 11:20 to 11:25."
+    },
+    "000100.png": {
+      "content_y": [149, 1977],
+      "cut_lines": [326, 689, 890, 1173, 1459, 1746],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 11:26 to 12:2."
+    },
+    "000102.png": {
+      "content_y": [139, 2023],
+      "cut_lines": [376, 719, 1043, 1229, 1460, 1634, 1794],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 12:3 to 12:10."
+    },
+    "000104.png": {
+      "content_y": [137, 1954],
+      "cut_lines": [477, 740, 1013, 1213, 1427, 1571, 1771],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 12:11 to 12:18."
+    },
+    "000106.png": {
+      "content_y": [143, 1947],
+      "cut_lines": [366, 679, 814, 1169, 1393, 1700],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 12:19 to 12:25."
+    },
+    "000108.png": {
+      "content_y": [149, 1990],
+      "cut_lines": [377, 670, 931, 1239, 1399, 1713],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 12:26 to 12:32."
+    },
+    "000110.png": {
+      "content_y": [149, 1997],
+      "cut_lines": [423, 691, 964, 1306, 1494, 1763],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 12:33 to 12:39."
+    },
+    "000112.png": {
+      "content_y": [147, 1957],
+      "cut_lines": [490, 833, 1176, 1420, 1677],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 12:40 to 12:45."
+    },
+    "000114.png": {
+      "content_y": [150, 1979],
+      "cut_lines": [440, 713, 943, 1149, 1529, 1734],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 12:46 to 13:2."
+    },
+    "000116.png": {
+      "content_y": [153, 2003],
+      "cut_lines": [429, 649, 981, 1180, 1359, 1633, 1829],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:3 to 13:10."
+    },
+    "000118.png": {
+      "content_y": [136, 2010],
+      "cut_lines": [433, 796, 1139, 1457, 1874],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:11 to 13:16."
+    },
+    "000120.png": {
+      "content_y": [137, 1969],
+      "cut_lines": [544, 734, 1089, 1346, 1673],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:17 to 13:22."
+    },
+    "000122.png": {
+      "content_y": [153, 2011],
+      "cut_lines": [497, 790, 1046, 1259, 1551, 1827],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:23 to 13:29."
+    },
+    "000124.png": {
+      "content_y": [147, 2007],
+      "cut_lines": [637, 993, 1384, 1820],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:30 to 13:34."
+    },
+    "000126.png": {
+      "content_y": [146, 1980],
+      "cut_lines": [443, 804, 1006, 1279, 1554, 1797],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:35 to 13:41."
+    },
+    "000128.png": {
+      "content_y": [147, 1986],
+      "cut_lines": [341, 610, 1007, 1253, 1490, 1746],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:42 to 13:48."
+    },
+    "000130.png": {
+      "content_y": [150, 1976],
+      "cut_lines": [394, 641, 830, 1237, 1446, 1794],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:49 to 13:55."
+    },
+    "000132.png": {
+      "content_y": [143, 2009],
+      "cut_lines": [333, 604, 880, 1061, 1384, 1707, 1883],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 13:56 to 14:5."
+    },
+    "000134.png": {
+      "content_y": [153, 1967],
+      "cut_lines": [406, 644, 906, 1120, 1286, 1469, 1729],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 14:6 to 14:13."
+    },
+    "000136.png": {
+      "content_y": [134, 2030],
+      "cut_lines": [396, 817, 1061, 1236, 1381, 1854],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 14:14 to 14:20."
+    },
+    "000138.png": {
+      "content_y": [139, 2044],
+      "cut_lines": [313, 619, 879, 1133, 1350, 1656, 1873],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 14:21 to 14:28."
+    },
+    "000140.png": {
+      "content_y": [147, 1986],
+      "cut_lines": [387, 644, 911, 1094, 1351, 1486, 1809],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 14:29 to 14:36."
     },
     "000142.png": {
-      "content_y": [200, 2089],
-      "cut_lines": [597, 806, 1021, 1198, 1457, 1677, 1875]
+      "content_y": [140, 2049],
+      "cut_lines": [376, 683, 1019, 1191, 1447, 1699, 1866],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 15:1 to 15:8."
+    },
+    "000144.png": {
+      "content_y": [151, 2004],
+      "cut_lines": [350, 550, 830, 1099, 1376, 1643, 1831],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 15:9 to 15:16."
+    },
+    "000146.png": {
+      "content_y": [150, 1989],
+      "cut_lines": [390, 590, 861, 1179, 1386, 1749],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 15:17 to 15:23."
+    },
+    "000148.png": {
+      "content_y": [144, 1941],
+      "cut_lines": [399, 577, 790, 1073, 1427, 1694],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 15:24 to 15:30."
+    },
+    "000150.png": {
+      "content_y": [143, 1969],
+      "cut_lines": [544, 1030, 1294, 1543, 1734],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 15:31 to 15:36."
+    },
+    "000152.png": {
+      "content_y": [144, 2014],
+      "cut_lines": [381, 563, 821, 1141, 1399, 1790],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 15:37 to 16:4."
+    },
+    "000154.png": {
+      "content_y": [141, 1979],
+      "cut_lines": [324, 560, 746, 1001, 1259, 1491, 1804],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 16:5 to 16:12."
+    },
+    "000156.png": {
+      "content_y": [144, 1974],
+      "cut_lines": [474, 767, 907, 1071, 1397, 1700],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 16:13 to 16:19."
+    },
+    "000158.png": {
+      "content_y": [141, 2016],
+      "cut_lines": [326, 804, 1074, 1469, 1786],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 16:20 to 16:25."
+    },
+    "000160.png": {
+      "content_y": [150, 2004],
+      "cut_lines": [503, 809, 1276, 1594, 1880],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 16:26 to 17:3."
+    },
+    "000162.png": {
+      "content_y": [156, 1974],
+      "cut_lines": [563, 926, 1104, 1289, 1477, 1794],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 17:4 to 17:10."
+    },
+    "000164.png": {
+      "content_y": [154, 1926],
+      "cut_lines": [366, 746, 956, 1167, 1487, 1694],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 17:11 to 17:17."
+    },
+    "000166.png": {
+      "content_y": [150, 2017],
+      "cut_lines": [341, 611, 1150, 1330, 1597, 1786],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 17:18 to 17:24."
+    },
+    "000168.png": {
+      "content_y": [146, 1989],
+      "cut_lines": [574, 819, 1356, 1623, 1816],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 17:25 to 18:3."
+    },
+    "000170.png": {
+      "content_y": [154, 1957],
+      "cut_lines": [413, 603, 964, 1289, 1679],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 18:4 to 18:9."
+    },
+    "000172.png": {
+      "content_y": [154, 1964],
+      "cut_lines": [533, 747, 1194, 1489, 1781],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 18:10 to 18:15."
+    },
+    "000174.png": {
+      "content_y": [144, 2046],
+      "cut_lines": [451, 747, 1104, 1419, 1641, 1883],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 18:16 to 18:22."
+    },
+    "000176.png": {
+      "content_y": [139, 2006],
+      "cut_lines": [400, 644, 953, 1206, 1444, 1829],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 18:23 to 18:29."
+    },
+    "000178.png": {
+      "content_y": [144, 2007],
+      "cut_lines": [384, 644, 961, 1210, 1464, 1784],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 18:30 to 19:1."
+    },
+    "000180.png": {
+      "content_y": [154, 1966],
+      "cut_lines": [340, 626, 903, 1189, 1473, 1730],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 19:2 to 19:8."
+    },
+    "000182.png": {
+      "content_y": [149, 1977],
+      "cut_lines": [501, 737, 989, 1486, 1746],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 19:9 to 19:14."
+    },
+    "000184.png": {
+      "content_y": [149, 2047],
+      "cut_lines": [320, 550, 856, 1107, 1287, 1519, 1871],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 19:15 to 19:22."
+    },
+    "000186.png": {
+      "content_y": [143, 1931],
+      "cut_lines": [397, 710, 967, 1283, 1543],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 19:23 to 19:28."
+    },
+    "000188.png": {
+      "content_y": [151, 2011],
+      "cut_lines": [621, 957, 1283, 1466, 1653, 1893],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 19:29 to 20:5."
+    },
+    "000190.png": {
+      "content_y": [157, 2017],
+      "cut_lines": [466, 774, 1151, 1373, 1626, 1794],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 20:6 to 20:12."
+    },
+    "000192.png": {
+      "content_y": [149, 1973],
+      "cut_lines": [440, 651, 924, 1214, 1479, 1796],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 20:13 to 20:19."
+    },
+    "000194.png": {
+      "content_y": [144, 1966],
+      "cut_lines": [409, 724, 1129, 1559, 1734],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 20:20 to 20:25."
+    },
+    "000196.png": {
+      "content_y": [141, 2014],
+      "cut_lines": [409, 604, 870, 1061, 1416, 1697, 1890],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 20:26 to 20:33."
+    },
+    "000198.png": {
+      "content_y": [143, 2001],
+      "cut_lines": [487, 821, 1153, 1400, 1606, 1879],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 20:34 to 21:6."
+    },
+    "000200.png": {
+      "content_y": [146, 1944],
+      "cut_lines": [431, 784, 1164, 1440, 1654],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 21:7 to 21:12."
+    },
+    "000202.png": {
+      "content_y": [141, 1964],
+      "cut_lines": [409, 590, 997, 1323, 1499, 1677],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 21:13 to 21:19."
+    },
+    "000204.png": {
+      "content_y": [154, 1980],
+      "cut_lines": [334, 787, 964, 1387, 1701],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 21:20 to 21:25."
+    },
+    "000206.png": {
+      "content_y": [154, 1996],
+      "cut_lines": [380, 681, 936, 1109, 1337, 1721],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 21:26 to 21:32."
+    },
+    "000208.png": {
+      "content_y": [153, 2020],
+      "cut_lines": [557, 841, 1109, 1359, 1570, 1896],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 21:33 to 21:39."
+    },
+    "000210.png": {
+      "content_y": [143, 2009],
+      "cut_lines": [333, 654, 1081, 1356, 1613, 1889],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 21:40 to 21:46."
     },
     "000212.png": {
-      "content_y": [200, 2069],
-      "cut_lines": [691, 947, 1077, 1244, 1430, 1670, 1815]
+      "content_y": [141, 1984],
+      "cut_lines": [323, 504, 683, 1076, 1314, 1493, 1807],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 22:1 to 22:8."
+    },
+    "000214.png": {
+      "content_y": [141, 2000],
+      "cut_lines": [381, 759, 1027, 1297, 1677, 1876],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 22:9 to 22:15."
+    },
+    "000216.png": {
+      "content_y": [151, 2020],
+      "cut_lines": [660, 894, 1074, 1251, 1427, 1684, 1849],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 22:16 to 22:23."
+    },
+    "000218.png": {
+      "content_y": [149, 2009],
+      "cut_lines": [469, 724, 910, 1077, 1263, 1577, 1840],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 22:24 to 22:31."
+    },
+    "000220.png": {
+      "content_y": [154, 2027],
+      "cut_lines": [469, 660, 890, 1070, 1253, 1514, 1681, 1853],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 22:32 to 22:40."
+    },
+    "000222.png": {
+      "content_y": [149, 2003],
+      "cut_lines": [324, 553, 739, 953, 1120, 1486, 1649, 1829],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 22:41 to 23:3."
+    },
+    "000224.png": {
+      "content_y": [147, 2007],
+      "cut_lines": [457, 774, 1007, 1186, 1450, 1713, 1890],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 23:4 to 23:11."
+    },
+    "000226.png": {
+      "content_y": [144, 2033],
+      "cut_lines": [334, 731, 1126, 1519, 1857],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 23:12 to 23:17."
+    },
+    "000228.png": {
+      "content_y": [143, 1999],
+      "cut_lines": [423, 700, 903, 1117, 1373, 1877],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 23:18 to 23:24."
+    },
+    "000230.png": {
+      "content_y": [146, 1984],
+      "cut_lines": [499, 763, 1190, 1469, 1810],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 23:25 to 23:30."
+    },
+    "000232.png": {
+      "content_y": [144, 2003],
+      "cut_lines": [367, 521, 681, 1087, 1510, 1669],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 23:31 to 23:37."
+    },
+    "000234.png": {
+      "content_y": [146, 1983],
+      "cut_lines": [317, 689, 971, 1297, 1657, 1857],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 23:38 to 24:5."
+    },
+    "000236.png": {
+      "content_y": [159, 2000],
+      "cut_lines": [514, 813, 943, 1240, 1463, 1681, 1871],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 24:6 to 24:13."
+    },
+    "000238.png": {
+      "content_y": [153, 1980],
+      "cut_lines": [433, 756, 974, 1180, 1373, 1586, 1793],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 24:14 to 24:21."
+    },
+    "000240.png": {
+      "content_y": [153, 1970],
+      "cut_lines": [410, 639, 974, 1071, 1300, 1557, 1743],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 24:22 to 24:29."
+    },
+    "000242.png": {
+      "content_y": [151, 2029],
+      "cut_lines": [579, 893, 1156, 1380, 1627, 1800],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 24:30 to 24:36."
+    },
+    "000244.png": {
+      "content_y": [144, 1999],
+      "cut_lines": [324, 660, 919, 1099, 1330, 1510, 1826],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 24:37 to 24:44."
+    },
+    "000246.png": {
+      "content_y": [146, 1980],
+      "cut_lines": [429, 613, 811, 994, 1194, 1444, 1800],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 24:45 to 25:1."
+    },
+    "000248.png": {
+      "content_y": [149, 1996],
+      "cut_lines": [341, 524, 709, 904, 1094, 1276, 1534, 1810],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 25:2 to 25:10."
+    },
+    "000250.png": {
+      "content_y": [149, 2004],
+      "cut_lines": [343, 556, 823, 1061, 1403, 1676, 1876],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 25:11 to 25:18."
+    },
+    "000252.png": {
+      "content_y": [156, 2007],
+      "cut_lines": [384, 767, 1074, 1407, 1721],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 25:19 to 25:24."
+    },
+    "000254.png": {
+      "content_y": [150, 1969],
+      "cut_lines": [356, 709, 997, 1197, 1494, 1781],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 25:25 to 25:31."
+    },
+    "000256.png": {
+      "content_y": [149, 1997],
+      "cut_lines": [480, 673, 1044, 1333, 1586, 1867],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 25:32 to 25:38."
+    },
+    "000258.png": {
+      "content_y": [141, 1933],
+      "cut_lines": [373, 751, 1150, 1376, 1687],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 25:39 to 25:44."
+    },
+    "000260.png": {
+      "content_y": [149, 2016],
+      "cut_lines": [470, 741, 980, 1191, 1494, 1680, 1886],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 25:45 to 26:6."
+    },
+    "000262.png": {
+      "content_y": [146, 1986],
+      "cut_lines": [416, 597, 781, 1027, 1259, 1449, 1804],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:7 to 26:14."
+    },
+    "000264.png": {
+      "content_y": [143, 2051],
+      "cut_lines": [400, 579, 921, 1240, 1464, 1646, 1873],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:15 to 26:22."
+    },
+    "000266.png": {
+      "content_y": [147, 1979],
+      "cut_lines": [341, 731, 987, 1310, 1490, 1749],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:23 to 26:29."
+    },
+    "000268.png": {
+      "content_y": [154, 1957],
+      "cut_lines": [339, 656, 847, 1114, 1433, 1710],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:30 to 26:36."
+    },
+    "000270.png": {
+      "content_y": [147, 2014],
+      "cut_lines": [389, 636, 994, 1314, 1577, 1891],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:37 to 26:43."
+    },
+    "000272.png": {
+      "content_y": [147, 1980],
+      "cut_lines": [397, 756, 940, 1351, 1596, 1796],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:44 to 26:50."
+    },
+    "000274.png": {
+      "content_y": [149, 2001],
+      "cut_lines": [461, 721, 981, 1161, 1571, 1829],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:51 to 26:57."
+    },
+    "000276.png": {
+      "content_y": [156, 1993],
+      "cut_lines": [464, 741, 994, 1227, 1454, 1761],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:58 to 26:64."
+    },
+    "000278.png": {
+      "content_y": [151, 2021],
+      "cut_lines": [500, 669, 921, 1131, 1403, 1584, 1840],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:65 to 26:72."
+    },
+    "000280.png": {
+      "content_y": [154, 2004],
+      "cut_lines": [460, 716, 1097, 1361, 1539, 1829],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 26:73 to 27:4."
+    },
+    "000282.png": {
+      "content_y": [147, 1970],
+      "cut_lines": [350, 711, 939, 1151, 1523, 1721],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:5 to 27:11."
+    },
+    "000284.png": {
+      "content_y": [144, 2017],
+      "cut_lines": [311, 490, 667, 891, 1063, 1346, 1496, 1843],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:12 to 27:20."
+    },
+    "000286.png": {
+      "content_y": [146, 2051],
+      "cut_lines": [447, 683, 920, 1317, 1487, 1701, 1933],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:21 to 27:28."
+    },
+    "000288.png": {
+      "content_y": [149, 2061],
+      "cut_lines": [487, 666, 921, 1154, 1390, 1627, 1996],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:29 to 27:36."
+    },
+    "000290.png": {
+      "content_y": [147, 2021],
+      "cut_lines": [377, 563, 741, 1066, 1341, 1656, 1893],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:37 to 27:44."
+    },
+    "000292.png": {
+      "content_y": [143, 2014],
+      "cut_lines": [384, 720, 957, 1221, 1403, 1581, 1840],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:45 to 27:52."
+    },
+    "000294.png": {
+      "content_y": [149, 2024],
+      "cut_lines": [414, 824, 1093, 1363, 1639, 1896],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:53 to 27:59."
+    },
+    "000296.png": {
+      "content_y": [153, 2054],
+      "cut_lines": [403, 627, 939, 1193, 1660, 1879],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 27:60 to 27:66."
     },
     "000298.png": {
-      "content_y": [200, 2066],
-      "cut_lines": [685, 939, 1169, 1397, 1566, 1761]
+      "content_y": [141, 1989],
+      "cut_lines": [454, 813, 1013, 1211, 1487, 1753],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 28:1 to 28:7."
+    },
+    "000300.png": {
+      "content_y": [134, 2004],
+      "cut_lines": [436, 761, 1047, 1404, 1607, 1826],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 28:8 to 28:14."
+    },
+    "000302.png": {
+      "content_y": [144, 1689],
+      "cut_lines": [471, 706, 887, 1196, 1447],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Matthew 28:15 to 28:20."
     }
   },
   "peter1": {

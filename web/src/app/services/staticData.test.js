@@ -79,9 +79,10 @@ describe("static data integrity", () => {
 			translit_es: "sefer",
 		});
 		expect(hutterChapter[0].words[1]).toMatchObject({
-			text: "הַתּוֹלְדוֹת",
-			translit_en: "hatoledot",
-			translit_es: "hatoledot",
+			text: "תּוֹלְדוֹת",
+			strong: "H8435",
+			translit_en: "toledot",
+			translit_es: "toledot",
 		});
 		expect(
 			hutterChapter

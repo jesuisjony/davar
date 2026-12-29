@@ -511,7 +511,6 @@
       {"book": "acts", "chapter": 1, "verse": 21},
       {"book": "luke", "chapter": 24, "verse": 29},
       {"book": "matthew", "chapter": 1, "verse": 23},
-      {"book": "matthew", "chapter": 20, "verse": 12},
       {"book": "thessalonians2", "chapter": 1, "verse": 7}
     ],
     "reason": "The remaining occurrences use the preposition with a first-person plural suffix."
@@ -735,15 +734,6 @@
     "strong": "H7651",
     "prefixes": [],
     "reason": "Image-confirmed cardinal seven in Matthew 18:22 and Revelation 4:5; apparent occurrences in Acts 3:20 and Matthew 21:33 were transcription errors."
-  },
-  {
-    "forms": ["שֶׁל"],
-    "strong": "D0219",
-    "prefixes": [],
-    "references": [
-      {"book": "matthew", "chapter": 21, "verse": 33}
-    ],
-    "reason": "Image-confirmed post-biblical possessive preposition של in Matthew 21:33; three apparent occurrences elsewhere were transcription errors."
   },
   {
     "forms": ["יֻצַּר"],
@@ -1043,15 +1033,6 @@
     "prefixes": [],
     "references": [{"book": "peter1", "chapter": 3, "verse": 14}],
     "reason": "Image-confirmed plural form of חָתַת in 1 Peter 3:14; Romans 5:20 was an OCR substitution."
-  },
-  {
-    "forms": ["תֹּעִים"],
-    "strong": "H8582",
-    "prefixes": [],
-    "references": [
-      {"book": "matthew", "chapter": 22, "verse": 29}
-    ],
-    "reason": "Matthew 22:29 retains the plural participle of תָּעָה."
   },
   {
     "forms": ["אוֹחֲזֵי", "אוֹחֲזֵי־"],
@@ -1369,13 +1350,6 @@
     "reason": "Image-confirmed feminine plural of קָרוֹב with conjunction and article in Hebrews 6:9 and Mark 1:38."
   },
   {
-    "forms": ["וְחֹם"],
-    "strong": "Hc/H2527",
-    "prefixes": ["Hc"],
-    "references": [{"book": "matthew", "chapter": 20, "verse": 12}],
-    "reason": "Image-confirmed noun חֹם with conjunction in Matthew 20:12; Matthew 21:25 instead prints והם and was corrected."
-  },
-  {
     "forms": ["וּבְאַכַאיָה"],
     "strong": "Hc/Hb/D0223",
     "prefixes": ["Hc", "Hb"],
@@ -1542,13 +1516,6 @@
     "reason": "Image-confirmed suffixed forms of חָפַשׁ, our freedom or made us free, in Galatians 2:4 and 5:1."
   },
   {
-    "forms": ["חִתּוּנָה"],
-    "strong": "H2861",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 22, "verse": 11}],
-    "reason": "Image-confirmed noun חֲתֻנָּה in Matthew 22:11; 2 Thessalonians 1:2 instead prints חנינה and was corrected."
-  },
-  {
     "forms": ["וּמִתְחַנְּנִים", "וּמַתְחַנְּנִים"],
     "strong": "Hc/H2603",
     "prefixes": ["Hc"],
@@ -1674,20 +1641,6 @@
     "prefixes": [],
     "references": [{"book": "philippians", "chapter": 4, "verse": 7}],
     "reason": "Image-confirmed form of נָצַר, guard, in Philippians 4:7; Revelation 13:18 uses a different verb."
-  },
-  {
-    "forms": ["יָרֻק"],
-    "strong": "H7324",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 9, "verse": 17}],
-    "reason": "Image-confirmed passive form of רִיק, be poured out, in Matthew 9:17."
-  },
-  {
-    "forms": ["יָרֹק"],
-    "strong": "H3418",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 24, "verse": 32}],
-    "reason": "Image-confirmed adjective יָרֹק describing the fig branch in Matthew 24:32."
   },
   {
     "forms": ["לִזְכֵּׂר", "לִזְכֹּר"],
@@ -2115,13 +2068,6 @@
     "strong": "D0058",
     "prefixes": [],
     "reason": "Image-confirmed suffixed imperative of Hutter צלב in Mark 15:13 and 15:14."
-  },
-  {
-    "forms": ["קֹצֵר"],
-    "strong": "H7114",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 25, "verse": 25}],
-    "reason": "Image-confirmed participle of קָצַר in Matthew 25:25; Mark 8:3 was an OCR substitution."
   },
   {
     "forms": ["פֹעֵל", "פֹּעֵל", "פָּעַלְנוּ"],
@@ -3158,11 +3104,6 @@
     "reason": "Image-confirmed suffixed plural of כָּבַד, honor them, in 1 Timothy 6:1."
   },
   {
-    "forms": ["הוּגְשׁוּ"], "strong": "H5066", "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 19, "verse": 13}],
-    "reason": "Image-confirmed passive plural of נָגַשׁ, were brought; the previous הוּשׁ transcription dropped two printed letters."
-  },
-  {
     "forms": ["וּבְנוֹ"], "strong": "Hc/H1121", "prefixes": ["Hc"],
     "references": [{"book": "john", "chapter": 4, "verse": 46}],
     "reason": "Image-confirmed conjunction plus suffixed בֵּן, and his son; distinct from pointed בָּנוּ, in us."
@@ -3223,11 +3164,6 @@
     "reason": "Image-confirmed reflexive form of הָפַךְ, turn back."
   },
   {
-    "forms": ["לִלְווֹת"], "strong": "Hl/H3867", "prefixes": ["Hl"],
-    "references": [{"book": "matthew", "chapter": 5, "verse": 42}],
-    "reason": "Image-confirmed infinitive of לָוָה, borrow or receive as a loan."
-  },
-  {
     "forms": ["בִּשְׁלֹט"], "strong": "Hb/H7980", "prefixes": ["Hb"],
     "references": [{"book": "luke", "chapter": 2, "verse": 2}],
     "reason": "Image-confirmed infinitive of שָׁלַט with preposition, while governing."
@@ -3271,11 +3207,6 @@
     "forms": ["קִנְיַנְכֶם"], "strong": "H7075", "prefixes": [],
     "references": [{"book": "luke", "chapter": 12, "verse": 33}],
     "reason": "Image-confirmed suffixed קִנְיָן, your possessions."
-  },
-  {
-    "forms": ["לָאוֹצָרוֹתֵיהֶם"], "strong": "Hl/H214", "prefixes": ["Hl"],
-    "references": [{"book": "matthew", "chapter": 6, "verse": 26}],
-    "reason": "Image-confirmed suffixed plural of אוֹצָר with preposition, into their storehouses."
   },
   {
     "forms": ["בִּגְזֵירוֹתֵיכֶם"], "strong": "Hb/D0261", "prefixes": ["Hb"],
@@ -3331,16 +3262,6 @@
     "forms": ["הָעֲדוֹתֵיהֶם"], "strong": "Hd/H5712", "prefixes": ["Hd"],
     "references": [{"book": "luke", "chapter": 13, "verse": 10}],
     "reason": "The image and synagogue context confirm suffixed עֵדָה, their assemblies, rather than testimony."
-  },
-  {
-    "forms": ["כְנֵסוֹתֵיהֶם"], "strong": "H3664", "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 13, "verse": 54}],
-    "reason": "Image and synagogue context confirm the suffixed assembly noun derived from כָּנַס."
-  },
-  {
-    "forms": ["קֵיסַרִיָּה"], "strong": "D0283", "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 16, "verse": 13}],
-    "reason": "Image-confirmed Caesarea in the place name Caesarea Philippi."
   },
   {
     "forms": ["מְאֹדְכֶם"], "strong": "H3966", "prefixes": [],
@@ -3421,11 +3342,6 @@
     "forms": ["מִזְרֵהוּ"], "strong": "H4214", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 3, "verse": 12}],
     "reason": "Image-confirmed suffixed form of מִזְרֶה, his winnowing fan."
-  },
-  {
-    "forms": ["לַקַּדְמוֹנִים"], "strong": "Hl/H6931", "prefixes": ["Hl"],
-    "references": [{"book": "matthew", "chapter": 5, "verse": 38}],
-    "reason": "Image-confirmed plural of קַדְמוֹנִי with preposition, to the ancients."
   },
   {
     "forms": ["כֹּחוֹתָיו"], "strong": "H3581", "prefixes": [],
