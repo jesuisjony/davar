@@ -1,6 +1,7 @@
 import copy
 import hashlib
 import json
+import re
 
 import pytest
 
@@ -147,6 +148,7 @@ def test_page_queue_mapping_tracks_reviewed_text_and_pointing_status():
         ("ephesians", 5, 6), ("galatians", 4, 19),
         ("john3", 1, 4), ("john3", 1, 7), ("john3", 1, 14), ("john3", 1, 15),
         ("philemon", 1, 10), ("philemon", 1, 11), ("philemon", 1, 24),
+        ("titus", 2, 11), ("thessalonians2", 3, 16), ("peter2", 2, 13),
     }
     for row in rows:
         mapping = read(ROOT / f"data/hutter/strong_mappings/{row['book']}.json")
@@ -155,6 +157,13 @@ def test_page_queue_mapping_tracks_reviewed_text_and_pointing_status():
         assert verse["hebrew"] == row["after"]
         assert verse["transcription_review"]["status"] == row["review_status"]
         assert verse["transcription_review"]["source_image_sha256"] == row["source_image_sha256"]
+
+
+def test_titus_2_11_keeps_the_printed_lines_separate_from_verse_13():
+    source = dict(verses(read(ROOT / SOURCE / "titus.json")))
+    points = re.compile(r"[\u05b0-\u05bc\u05c1\u05c2]")
+    assert points.sub("", source[2, 11]["text_nikud"]) == "כי־נגלתה תחנת אלהים להושיע כל־בני־אדם׃"
+    assert "כבוד" in points.sub("", source[2, 13]["text_nikud"])
 
 
 def test_page_lexical_reviews_require_confirmed_unique_readings():

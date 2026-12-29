@@ -1,0 +1,945 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "titus",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:1cbca3271ee229c6",
+      "text_sha256": "442d1dd5c2bf3a9122b446572c473ff56bfa4402eb823223f1f13bf9dd78b975",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "The framed pe starts the first name. On line three the outlined kaf is followed directly by dalet in וכדעת. The two terminal dots are distinct. The small marks over the kaf and beside the adjacent taw need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:5122b0a4bfcb8e5b",
+      "text_sha256": "442d1dd5c2bf3a9122b446572c473ff56bfa4402eb823223f1f13bf9dd78b975",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "The framed pe starts the first name. On line three the outlined kaf is followed directly by dalet in וכדעת. The two terminal dots are distinct. The small marks over the kaf and beside the adjacent taw need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:ad4c39b10ff774e7",
+      "text_sha256": "b42c05f07624e104da496a75f47abe120ef7996387607a3ce85ad6baf686f5bf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "After the opening maqaf the three letters are shin, bet and resh. The second line starts with הגיד and ends with two small dots after מעולם. A clearer scan is needed for the upper marks over the first two words.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:8a7ce69399e4a9bb",
+      "text_sha256": "b42c05f07624e104da496a75f47abe120ef7996387607a3ce85ad6baf686f5bf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "After the opening maqaf the three letters are shin, bet and resh. The second line starts with הגיד and ends with two small dots after מעולם. A clearer scan is needed for the upper marks over the first two words.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:672a232c0fe29b9f",
+      "text_sha256": "1ece9ea45a8fbc8c56fa4147943f3c493c06130d215ac012eace4b17df907783",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "The first line joins את to דברו. The short third line reads מושיענו then אלהים with a double stop. The pale interior dots in הפקדה on line two need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:a06e31b9fbcb511f",
+      "text_sha256": "1ece9ea45a8fbc8c56fa4147943f3c493c06130d215ac012eace4b17df907783",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "The first line joins את to דברו. The short third line reads מושיענו then אלהים with a double stop. The pale interior dots in הפקדה on line two need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:5db0cc9ed0574845",
+      "text_sha256": "eaf3fee53b8294bbfc607efac7cb1204e6bec45cdb6b273c3f0dcf622b779cd3",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "Four Hebrew lines end with a double stop. The outlined prefix of the last word appears wider than a waw. A sharper scan is needed to distinguish it from the adjacent mem and check the point below it.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:8344887a0d0330d7",
+      "text_sha256": "5028eced14870941d81971972b31c3db903ff8feddf514c50d8466199cc45ed3",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000002.png",
+        "sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9"
+      },
+      "rationale": "Line two joins מה to נשאר with a rule. At the left edge of line three two short strokes follow the waw in the word before צויתיך. A sharper scan is needed to reconcile these with the earlier correction.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:86aaa9f1c43d2d9e",
+      "text_sha256": "8940994b4fb381485ec56d7ebdeae175019eb6a74d32edbc70ab224bb3b416e0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "The rule after יש and the isolated final ומורה are visible. The word ending line two reads נאמנים. A clearer impression is needed to distinguish the crowded vertical strokes in the third line after לא.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:9ca193a68651e7e2",
+      "text_sha256": "533b942571cdab53301d93e6378b988b53f12fede91554256bfa811a559047dd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "Line one has a trailing rule after בלי and the next line starts with מום. The fourth line includes וסבא. A sharper scan is needed for the short vertical strokes in the word before להיות and the consonant following the first maqaf.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:318bbe1c605147e0",
+      "text_sha256": "e48923245dbdf5c3ebebd880a61f6fe264b19f2278d26bbb494275a5420d0ccc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "The word between the two occurrences of אוהב begins with he and gimel and ends in resh, yod and final mem. The second line has נבון and a double stop after מתאפק. A clearer impression is needed for the dots around the gimel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:1c818d95e82e1100",
+      "text_sha256": "e48923245dbdf5c3ebebd880a61f6fe264b19f2278d26bbb494275a5420d0ccc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "The word between the two occurrences of אוהב begins with he and gimel and ends in resh, yod and final mem. The second line has נבון and a double stop after מתאפק. A clearer impression is needed for the dots around the gimel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:398f23cd4fd29ceb",
+      "text_sha256": "34071b29ea7e4cd7a9c1f457525bc4524753412d54e0bcecf44ed2b145809420",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "The first line closes with היא. Line three has להשיב דבר and the fourth starts with את and a maqaf. Check the faint vertical strokes in the last word of line two and the ending after the maqaf on a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:b6f89ada0941ceea",
+      "text_sha256": "f0781da3e927ca028ecbbe81169265d65b7187a6268f3d3059d68b2c56996a5e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "The opening line contains two horizontal joins and line three shows על joined to צדיק. The last line has two words before the stop. A sharper impression is needed to separate the short strokes after בני and identify the first word of the last line.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:c5959e99e60091fc",
+      "text_sha256": "edd29d251039ecde91ab7d7b0ba9680d9b2aaa37624ae1ef37ad8e5f0d13e5fd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "The first line ends with פימו after לחסם. Line three begins with מלמדים and ends with למו. The two forms of בצע occupy the last line with a double stop. A clearer scan is needed for the vowel below the first shin in ישוה.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:de7a17ddad27052a",
+      "text_sha256": "edd29d251039ecde91ab7d7b0ba9680d9b2aaa37624ae1ef37ad8e5f0d13e5fd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000004.png",
+        "sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33"
+      },
+      "rationale": "The first line ends with פימו after לחסם. Line three begins with מלמדים and ends with למו. The two forms of בצע occupy the last line with a double stop. A clearer scan is needed for the vowel below the first shin in ישוה.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:ecdf87f58dcd9dce",
+      "text_sha256": "b02d5e6010714cf350d9897e85b9508f0e822c775f70d4363c5c5a0aac0b3b13",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "Line two separates ונביאמו and קרטים. The last line includes רעות before the joined בטני־הבל and a double stop. A sharper scan is needed to check the tiny mark above the ayin of רעות.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:a74c7189ab2820c2",
+      "text_sha256": "b02d5e6010714cf350d9897e85b9508f0e822c775f70d4363c5c5a0aac0b3b13",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "Line two separates ונביאמו and קרטים. The last line includes רעות before the joined בטני־הבל and a double stop. A sharper scan is needed to check the tiny mark above the ayin of רעות.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:a64c25c40cf2be4a",
+      "text_sha256": "2029d6c4b2eee4ca6ea7c19665e35a5c8bec3ea7630142242e00eb24aa6144d9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "Line two starts with a prefixed waw and contains הוכיחמו. The last line starts with להיותם. Check the raised final stroke at the left edge of line two on a clearer impression before deciding the spelling of בקשי.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:b2860fa28098b0f4",
+      "text_sha256": "af4789058469b2d7fca3c3e71671ab141b4e830272004c131097d2400f0719ae",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "The first line starts with פן and a joining rule. Line two shows ואל joined to מצות. A clearer scan is needed to resolve the tiny letter before the taw in the first line and the internal strokes of the word after פן.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:e33ed82f038581d6",
+      "text_sha256": "4f28d76a620e7c9dc92ca7b1370fea69e3b633d3578a61dcde7aee96df99a8f6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "Line two reads ולא מאמינים אחד after the first word. Line three joins כי to אם. The last line has שכלם גם מדעם and two heavy dots. The small marks above the two occurrences of גם need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:680dd058249c43ba",
+      "text_sha256": "4f28d76a620e7c9dc92ca7b1370fea69e3b633d3578a61dcde7aee96df99a8f6",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "Line two reads ולא מאמינים אחד after the first word. Line three joins כי to אם. The last line has שכלם גם מדעם and two heavy dots. The small marks above the two occurrences of גם need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:c6b4d1432a65fce3",
+      "text_sha256": "7379393b01e7af035207c60068ec8906fbb6c8f6b83bc737cd892e5a3c791ec7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "Line one joins כי to the next word. Line three has שנואים and ends in ומורים. A sharper scan is needed to distinguish the short ending after dalet and ayin on line one and the outlined letters opening line four.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:cb7dc59e42594da3",
+      "text_sha256": "b67496c407480365c0ebd016a4c91ca6834945d3596a55b801f10dd6ac55f081",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000006.png",
+        "sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f"
+      },
+      "rationale": "Under the chapter bet the first line contains a rule after מה. שלמה stands alone beside the stop. A sharper impression is needed to identify the final outline of the opening word and the letter immediately after the rule.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:c6d0c1acff45c24c",
+      "text_sha256": "87a61539803430dc92339b037eeb63b07e2b3d46d2cdf8eda90cb5a7f9a363aa",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "The first line opens with a prefixed he and has final mem on להיותם. Line two ends with שלמים. The outlined middle strokes in the last word of line one and the points below the dalet at the end of line three need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:34d57e980d1f229f",
+      "text_sha256": "4b3aac9603042f652a67af53ca2e94d3b294c518acf5a8df3adf2fa42bb4c0af",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "Line one begins זקנות and ends בהדרה. Line two ends זוללות and the third starts וסובאות with a visible join between כי and אם. Check the short horizontal stroke touching the waw before כן and the crowded final two dots against a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:21168f3ad19991d3",
+      "text_sha256": "40a941f4d93276e209c82b33d79622f0e71349fe1bda8e76c9637cbf0de2300a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "Line one shows תלמדנה and a maqaf before הנערות. The next line starts חכמה ובינה and the isolated final word reads ובניהן with a double stop. The small marks above the yod in the last word need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:b3ef3e034de53b6c",
+      "text_sha256": "40a941f4d93276e209c82b33d79622f0e71349fe1bda8e76c9637cbf0de2300a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "Line one shows תלמדנה and a maqaf before הנערות. The next line starts חכמה ובינה and the isolated final word reads ובניהן with a double stop. The small marks above the yod in the last word need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:65bbc9922f05f7c7",
+      "text_sha256": "7aed42f1c658b16372c5220ccf237aa93a32d2e1d15ffa0ef32223567d1cd9ec",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "The top line has נשי חיל and line three joins אל to אישיהן. The final line contains פן ינאץ before דבר אלהים. A sharper scan is needed to separate the outlines between טובות and the end of line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:94441a1e893c23a8",
+      "text_sha256": "508ff53cb47ae9c56d7485c9ee4a00dceb5f027583f62dc5af212f2de5f2c944",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "The first line reads את־הנערות, with a final taw, and closes with תנחם. The second reads ללמד ולהבין חכמה followed by a double stop. A sharper scan is needed for the points under the het in תנחם.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:2ca0be51a6d0be30",
+      "text_sha256": "508ff53cb47ae9c56d7485c9ee4a00dceb5f027583f62dc5af212f2de5f2c944",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "The first line reads את־הנערות, with a final taw, and closes with תנחם. The second reads ללמד ולהבין חכמה followed by a double stop. A sharper scan is needed for the points under the het in תנחם.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:f728ceb40a209332",
+      "text_sha256": "f0afea4d9bca94de2e58575de48db3c6637fd97f781c3fe29d73852299859561",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "The first line has two joins, ובכל־דברים and את־נפשך. Line three ends with ובלתי. The faint vertical strokes and adjacent points of the isolated fourth line need a clearer scan before restoring the ending.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:5ace8ec2d800e360",
+      "text_sha256": "cfc4fc7a7031ce549b84fed51f7405f0416ac17ed12f794ff62efe51a60ab266",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000008.png",
+        "sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e"
+      },
+      "rationale": "The first line shows חובה with bet, and line two starts with יכלם. The last word is עלינו before a double stop. A clearer impression is needed to distinguish bet from kaf in the first word of line three.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:bdd36a4ca3cd08d3",
+      "text_sha256": "26685e3e8f8ac49bedf2679e10795ba6cab0401544e646182df0cd66d8cb598c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "Line two starts with אדניהם, with dalet directly before nun, and the following pair has a maqaf. The last line ends with ימרו and two dots. The small lower marks in יכנעו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:b58ae8ca28e030a0",
+      "text_sha256": "26685e3e8f8ac49bedf2679e10795ba6cab0401544e646182df0cd66d8cb598c",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "Line two starts with אדניהם, with dalet directly before nun, and the following pair has a maqaf. The last line ends with ימרו and two dots. The small lower marks in יכנעו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:2e85c774a3e7f22d",
+      "text_sha256": "13451ccab89424d5de958a3be898176a34ecada101026016000dc63c8cdafdb9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "The first line begins ולא and ends in כל with a rule continuing to אמונה on the next line. Line three has את followed by a maqaf. Check the consonants after that join and the two short strokes after טובה against a sharper copy.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:d9cf6a737f42492f",
+      "text_sha256": "e0d8f8a07e41f3d20561f03615d37c3d6f07d924a074dddc29b819dcb06b25bc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "The two lines under 11 open כי־נגלתה תחנת אלהים. The next line has להושיע and two joins in כל־בני־אדם before the double stop. The longer passage on glory belongs under 13. The upper marks above the outlined taw and het need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:d29be9c6ad97f600",
+      "text_sha256": "e0d8f8a07e41f3d20561f03615d37c3d6f07d924a074dddc29b819dcb06b25bc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "The two lines under 11 open כי־נגלתה תחנת אלהים. The next line has להושיע and two joins in כל־בני־אדם before the double stop. The longer passage on glory belongs under 13. The upper marks above the outlined taw and het need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:0d9538026807b6c0",
+      "text_sha256": "cce5dc4cfd935578b87f678a0235f6be342f5ed18e4d6232673d1f1129cd1b7c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "Line two ends בתבונה. Line three contains וביראת followed by the four letters of the divine name. The small adjacent strokes after aleph at the start of line two need a sharper scan before restoring that word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:dca544c5e1f569f7",
+      "text_sha256": "1431f4dfd5aee54a80c30012abfe29495c38006678ec39a18796f71ed01a7a74",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "Line one reads אל־אשר השבר after the opening word. Line two contains כבוד אלהים הגדול. The single narrow outlined stroke beside the qoph in the opening word needs a sharper impression to establish the number of waws.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:9321c320a559ba50",
+      "text_sha256": "885fbd14c3caf044a279503e4230d0b5b35f80fec99efb5635ba0703b0c4d2e4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "Line two shows מכל־חטאתינו ויטהר and the next begins לנפשו. The word after חדש ends in nun and aleph. טובים stands alone before a double stop. The dots below the outlined taw in חטאתינו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:c0a8b68f0c908c32",
+      "text_sha256": "885fbd14c3caf044a279503e4230d0b5b35f80fec99efb5635ba0703b0c4d2e4",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "Line two shows מכל־חטאתינו ויטהר and the next begins לנפשו. The word after חדש ends in nun and aleph. טובים stands alone before a double stop. The dots below the outlined taw in חטאתינו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:bc554fa334787d6d",
+      "text_sha256": "08b0768555766279fa6898bae7a9da0c01540017c85e14c9dd171de9a47fbd9c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "The first line shows a he after the maqaf and ונחם after דבר. The next line starts בכל־כח וגבורה. The final word reads אותך before a double stop. The lower dots near the long final kaf need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:14544f2933db484a",
+      "text_sha256": "08b0768555766279fa6898bae7a9da0c01540017c85e14c9dd171de9a47fbd9c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000010.png",
+        "sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c"
+      },
+      "rationale": "The first line shows a he after the maqaf and ונחם after דבר. The next line starts בכל־כח וגבורה. The final word reads אותך before a double stop. The lower dots near the long final kaf need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:baa01c4d7d03a363",
+      "text_sha256": "d7bb1f754c4e0f104abeec27a88e2ba7d7d0f2c4eb7147aeab4e2b7df881a85b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The first line ends תחת and the second begins שלטונות וממשלות. טוב has its own line above the Spanish. A sharper impression is needed to distinguish the short strokes between lamed and qoph in the last word of line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:8f81946b488b5b4d",
+      "text_sha256": "946654e515c3f4ea47533027c5eddcd6bd8322b8ca737570d7a2b84074f9776c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The first line starts לאיש לא לגדף and ends לריב. Line three shows כל joined to חסד. A clearer scan is needed to establish the spelling between the opening ולא and כי־אם on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:b58c7163816ce12e",
+      "text_sha256": "21fa64734baef46205390766630c23d25628b01491063f6e1f9dff8db79185d3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "Five lines extend to איש את־רעהו. The first line has כעת before גם אנחנו and the fourth contains בשנאה. The faint strokes in the last word of line four and the first word of line five need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:3c08743a2df79f37",
+      "text_sha256": "890182704b60f0b89d2ec766827fc2eff19351ac249c80fc10fa2dc9d059ee3b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The opening line reads וכאשר נגלה טוב ונעם. The second ends with אלהים and a double stop. The pair of upper marks near the waw of מושיענו needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:db3981c00cb9fdc5",
+      "text_sha256": "890182704b60f0b89d2ec766827fc2eff19351ac249c80fc10fa2dc9d059ee3b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The opening line reads וכאשר נגלה טוב ונעם. The second ends with אלהים and a double stop. The pair of upper marks near the waw of מושיענו needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:fef15c2f7295218a",
+      "text_sha256": "780913b33ed332647ac69a76455c5a1148f020ae7a5a49130a5c1c04b1e17744",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The second line has אנחנו before כי־אם and ends בתחנתו. Line three reads הושיענו ברחצת חליפת וחדשת. The last line has רוח הקדש and a double stop. A clearer scan is needed for the small signs above the nun of בתחנתו.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:bf57dd4305edeeae",
+      "text_sha256": "780913b33ed332647ac69a76455c5a1148f020ae7a5a49130a5c1c04b1e17744",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The second line has אנחנו before כי־אם and ends בתחנתו. Line three reads הושיענו ברחצת חליפת וחדשת. The last line has רוח הקדש and a double stop. A clearer scan is needed for the small signs above the nun of בתחנתו.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:464ef2c08016e5f8",
+      "text_sha256": "d094d3c1a46d29d838959665cc0816e7e54a42a3c17e9e79fb4e93584a00636b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The first line has אותה before שפך and ends על with a maqaf continuing to יתר. The second line shows a bet before ישוע and a double stop after המושיענו. Check the small interior mark in the final he of אותה on a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:88a7fcd297764490",
+      "text_sha256": "d094d3c1a46d29d838959665cc0816e7e54a42a3c17e9e79fb4e93584a00636b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000012.png",
+        "sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b"
+      },
+      "rationale": "The first line has אותה before שפך and ends על with a maqaf continuing to יתר. The second line shows a bet before ישוע and a double stop after המושיענו. Check the small interior mark in the final he of אותה on a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:98c5613b60cb5b79",
+      "text_sha256": "027d43d156a30436b9656be988fda6a0258f49abca09e111c1b2d86cc1d32308",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first line opens למען נצדקים בתחנתו, with the same outlined taw and het as in verse five. The second shows כשבר before חיי עולם and a double stop. A sharper impression is needed for the upper marks around shin.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:6130b05a97ffdecd",
+      "text_sha256": "027d43d156a30436b9656be988fda6a0258f49abca09e111c1b2d86cc1d32308",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first line opens למען נצדקים בתחנתו, with the same outlined taw and het as in verse five. The second shows כשבר before חיי עולם and a double stop. A sharper impression is needed for the upper marks around shin.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:871f03bbd43041d8",
+      "text_sha256": "552c1a61072648240fba0ccd1c31f2e6ef69915e10ee8630a4225f30764b5542",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The join on line one leads to האלה. The fifth line ends with לבני אדם and a stop. A sharper scan is needed for the medial strokes after lamed at the start of line three and the two adjacent outlined letters at the end of line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:d332cb76b735c0f7",
+      "text_sha256": "81f8619910db22a76c96113903ccd620858fe3bc51f82aa2f7b69584e6f34881",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first and second lines end in rules after ודברי and על. Line three includes לך מהן. A clearer impression is needed to identify the opening letters of line one and the internal strokes of the last word on line four.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:53601ee8ed117c8d",
+      "text_sha256": "dabce2777efcfe00ef944638cc233cb594b8e16d73b0e7e71ac4ccf031bd8d7a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first line prints בעקר without yod and then אחרי. The second includes אחד או שני and the short last line has ממנו and a double stop. A sharper scan is needed to check the small points inside the two mems.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:91f483a4d398d31d",
+      "text_sha256": "dabce2777efcfe00ef944638cc233cb594b8e16d73b0e7e71ac4ccf031bd8d7a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first line prints בעקר without yod and then אחרי. The second includes אחד או שני and the short last line has ממנו and a double stop. A sharper scan is needed to check the small points inside the two mems.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:3237f6045c77e0cc",
+      "text_sha256": "733237bb711b1a021fd0dd9faf25839679b907688409a2d03b91ce5a8e0521de",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The opening is ותדע followed by כי־נהפך. The second line contains ובנפשו before נשפט הוא and a double stop. Check the small upper mark beside the outlined taw in the opening word against a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:504a2ebdb9e21efa",
+      "text_sha256": "733237bb711b1a021fd0dd9faf25839679b907688409a2d03b91ce5a8e0521de",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The opening is ותדע followed by כי־נהפך. The second line contains ובנפשו before נשפט הוא and a double stop. Check the small upper mark beside the outlined taw in the opening word against a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:233b4303cf3d50ea",
+      "text_sha256": "50e8ccb136ccb3e6b2eb176b8fa7888a9d0ad8b2e9d18cb5d96774cd6f9a9981",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first line ends with את and a rule before the name on line two. Line three closes with כי־שמה. A sharper scan is needed to distinguish the narrow strokes before qoph in the second name and the final letter of the place name.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:759915664ce4d93b",
+      "text_sha256": "730aa62cab14788c12b0300095fad6a801e428f64707ad4dba751308c187de28",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first line joins את to זינא. Line two opens ואפלא and ends with יחסרו including final waw. The last line has כל־דבר and a double stop. The upper marks on the lamed and aleph of the second name need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:ec380268f8ade4b2",
+      "text_sha256": "730aa62cab14788c12b0300095fad6a801e428f64707ad4dba751308c187de28",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000014.png",
+        "sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6"
+      },
+      "rationale": "The first line joins את to זינא. Line two opens ואפלא and ends with יחסרו including final waw. The last line has כל־דבר and a double stop. The upper marks on the lamed and aleph of the second name need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:f9a2f50ce1898b87",
+      "text_sha256": "a2ed6b526523e7cf88c018e3885e4f0f16b8ebb5f4010773deb62186bcfcc35c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000016.png",
+        "sha256": "157c73b4779c800d6badb24bf3596b6d29ccebbb65c444555df2d5c29bad8131"
+      },
+      "rationale": "Line one has גם directly after וילמדו. The third line has two joins, one after פן and one continuing to פרי on line four. A clearer impression is needed for the narrow outlined letter after lamed at the start of line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:a06168272f1e3f61",
+      "text_sha256": "5f17ad9771b68ff100b632c76887e4c4695681b82a332af3a1dcada36113ca81",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000016.png",
+        "sha256": "157c73b4779c800d6badb24bf3596b6d29ccebbb65c444555df2d5c29bad8131"
+      },
+      "rationale": "Line one opens שאלו לשלומך. The long rule on line two joins שאל to לשלום before לאשר. Line three has תחנה עם and the last line ends אמן with a double stop above the colophon. The small signs above the nun of תחנה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:216bc5562d4d27a2",
+      "text_sha256": "5f17ad9771b68ff100b632c76887e4c4695681b82a332af3a1dcada36113ca81",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/titus/000016.png",
+        "sha256": "157c73b4779c800d6badb24bf3596b6d29ccebbb65c444555df2d5c29bad8131"
+      },
+      "rationale": "Line one opens שאלו לשלומך. The long rule on line two joins שאל to לשלום before לאשר. Line three has תחנה עם and the last line ends אמן with a double stop above the colophon. The small signs above the nun of תחנה need a sharper scan.",
+      "disposition": "blocked"
+    }
+  ]
+}

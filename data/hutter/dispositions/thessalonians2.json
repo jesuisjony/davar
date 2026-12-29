@@ -1,0 +1,1043 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "thessalonians2",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:623053cd8417613d",
+      "text_sha256": "5c674692098bbecfb5872493faf190a166f61db9f856b019a80633c9ebaf6d1f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000002.png",
+        "sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e"
+      },
+      "rationale": "The framed pe continues with waw, lamed, waw, samekh. Line two puts the congregation before the place name. A sharper scan is needed for the narrow strokes in the second and third names and the points under the framed initial.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:47efdf0314a4116b",
+      "text_sha256": "e1eda5196c5b7048535c3ffeb2473f3b18b965ab80d361cdfd11c0a5b583688d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000002.png",
+        "sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e"
+      },
+      "rationale": "The opening letters are taw, het, nun, he. Line two has dalet immediately before nun in the title and ends with two stacked marks. The upper dot over the dalet needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:400fadac10a54a38",
+      "text_sha256": "e1eda5196c5b7048535c3ffeb2473f3b18b965ab80d361cdfd11c0a5b583688d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000002.png",
+        "sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e"
+      },
+      "rationale": "The opening letters are taw, het, nun, he. Line two has dalet immediately before nun in the title and ends with two stacked marks. The upper dot over the dalet needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:b2926be6848c2c5e",
+      "text_sha256": "c2ba9ca3c13d3983e83e6841943479c680c2bd880b6d70e9d863c7d118227c4b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000002.png",
+        "sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e"
+      },
+      "rationale": "The repeated word for man straddles lines four and five. Line two ends in a long stroke after kaf and yod. A clearer impression is needed for the first letter of line three and the small marks beneath the next word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:e9a216e913fe29ef",
+      "text_sha256": "1ef32ea25ab6ba2d2e7c829e266379c42bc0c2994f44589c849c6552282fcadd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000002.png",
+        "sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e"
+      },
+      "rationale": "The final line has two kaf-lamed pairs before taw and final mem. Lines two and three end in connecting strokes. The initial of the first word of line three has a dark interior and needs a sharper scan to distinguish he from taw.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:decee2493e21a1e6",
+      "text_sha256": "a9e068528f63e97149bfdd1a49e63f0a919ec57e5a8d56cc0b96e8a19fbf7aa9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000002.png",
+        "sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e"
+      },
+      "rationale": "Line one has a taw at the end of the second word and a waw before mem in the next. Line three begins with the preposition and ends with a descending final nun and two marks. A sharper scan is needed for the points below shin and waw on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:286f7e816d574662",
+      "text_sha256": "a9e068528f63e97149bfdd1a49e63f0a919ec57e5a8d56cc0b96e8a19fbf7aa9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000002.png",
+        "sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e"
+      },
+      "rationale": "Line one has a taw at the end of the second word and a waw before mem in the next. Line three begins with the preposition and ends with a descending final nun and two marks. A sharper scan is needed for the points below shin and waw on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:78ff059ac87b28bb",
+      "text_sha256": "c40f1d6333389bf242c5353fbe38ac1b981904920bdca8c6b10f3a5d0bac6331",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The opening kaf, mem and waw differ from the staged opening. The last line begins with shin and ends its first word in taw. A clearer scan is needed to separate the two short downstrokes after tsadi on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:d20c94992f772d54",
+      "text_sha256": "1891c56991e9b4576c592a175e1431331b9eeeddc139043227d22b9a46e5d43c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The third line encloses the title in parentheses and ends with a horizontal stroke after taw. A sharper impression is needed for the crowded opening letters on line two and the marks below the first noun on line one.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:49345f617736f012",
+      "text_sha256": "558baf8ba4ece4a55a816c77a9cc4823640240b0f1519cee464ed873cd578a67",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The first line ends with a he. The second starts with bet, gimel, waw, yod and final mem, followed by a separate relative pronoun. The final line has dalet next to nun and a double stop at the left. A sharper scan is needed for the dots beneath gimel and aleph.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:e5a1bc9abd8eb93c",
+      "text_sha256": "558baf8ba4ece4a55a816c77a9cc4823640240b0f1519cee464ed873cd578a67",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The first line ends with a he. The second starts with bet, gimel, waw, yod and final mem, followed by a separate relative pronoun. The final line has dalet next to nun and a double stop at the left. A sharper scan is needed for the dots beneath gimel and aleph.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:4fd2941603bd10f3",
+      "text_sha256": "60ea993549e09e515cc141330ca7e7edbd5762d8269f53651907289b5a62fc18",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The second word ends with final mem. The word after it ends in a short vertical stroke, unlike the descending nun in the staged reading. A clearer impression is needed for that ending and the middle letters of the second word on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:a64d45fd190d6baa",
+      "text_sha256": "ea4a05d162488e87435317e98a73f0cd18011fed3a3b6884ac8eea5fcb2ed6ed",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The third word on line one has he directly before kaf. Line two ends with a connecting stroke after yod and line three opens with he, aleph, mem and final nun. A sharper impression is needed for the points below that mem.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:8f4f1cd8900f2d5a",
+      "text_sha256": "ea4a05d162488e87435317e98a73f0cd18011fed3a3b6884ac8eea5fcb2ed6ed",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The third word on line one has he directly before kaf. Line two ends with a connecting stroke after yod and line three opens with he, aleph, mem and final nun. A sharper impression is needed for the points below that mem.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:1488737442f89391",
+      "text_sha256": "11936db17acd5d39c762b9f43b0593b87606e76fe6c92322ba3368725512555d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000004.png",
+        "sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176"
+      },
+      "rationale": "The five Hebrew lines include the opening prayer missing from the short alternate reading. The third line ends in two connecting strokes separated by kaf and lamed. The outlines after shin on line two need a clearer impression before repairing the verb.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:7e9efb92409b3115",
+      "text_sha256": "7ff142c0dd740c884604058b406fb87711dd26f620b480d036edb0c3a781a924",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "The final word on line two shows a taw immediately after kaf, followed by het, nun and taw. The last line ends with a double stop. The points beneath the nun need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:687597f085ffffd2",
+      "text_sha256": "7ff142c0dd740c884604058b406fb87711dd26f620b480d036edb0c3a781a924",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "The final word on line two shows a taw immediately after kaf, followed by het, nun and taw. The last line ends with a double stop. The points beneath the nun need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:96745010731d3c92",
+      "text_sha256": "51d55ea99171c8c419a5d76e68a97596fac42fb906ce02ae9283204284f014dd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "The opening word has shin directly after waw. The final line has qof after bet and taw after lamed, then the second word and double stop. The small marks below qof and he need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:12943656ee182623",
+      "text_sha256": "51d55ea99171c8c419a5d76e68a97596fac42fb906ce02ae9283204284f014dd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "The opening word has shin directly after waw. The final line has qof after bet and taw after lamed, then the second word and double stop. The small marks below qof and he need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:e4aa741b7dfc5710",
+      "text_sha256": "aa8d74e484a5acf6956487408a5a05ea554274633b8d3d050b9a7edefd37097f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "The first word is pe and final nun joined to the second word. The last line starts with bet, waw, aleph. A sharper scan is needed to distinguish the adjacent roof strokes in the second word of line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:bb130f2ea0d75a55",
+      "text_sha256": "e0082f9a5545e3af01ae22688a601ac1d606423faad286971808bae8f9737b9a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "The first line ends in dalet, resh and final kaf. Line two begins with aleph and final mem, and line three has nun and waw between aleph and shin. The two joined words of line four end with a double stop. A sharper scan is needed for the points beneath the pe on line one.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:c888ebbc9499cc0e",
+      "text_sha256": "e0082f9a5545e3af01ae22688a601ac1d606423faad286971808bae8f9737b9a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "The first line ends in dalet, resh and final kaf. Line two begins with aleph and final mem, and line three has nun and waw between aleph and shin. The two joined words of line four end with a double stop. A sharper scan is needed for the points beneath the pe on line one.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:7ce6ccf8aee6b497",
+      "text_sha256": "a49c9c970e9beec6167280056a3f9b1de5e55b1f45bbad287c53994e37c18b2e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "Line three shows final nun after kaf, yod between shin and bet, and a connecting stroke after taw. Lines four and five both contain nun, pe, shin and waw. The final line ends in a double stop. The points under the opening verb need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:e03f5d317bb4fb4c",
+      "text_sha256": "a49c9c970e9beec6167280056a3f9b1de5e55b1f45bbad287c53994e37c18b2e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000006.png",
+        "sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8"
+      },
+      "rationale": "Line three shows final nun after kaf, yod between shin and bet, and a connecting stroke after taw. Lines four and five both contain nun, pe, shin and waw. The final line ends in a double stop. The points under the opening verb need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:ad3f92292f604016",
+      "text_sha256": "b57a4bf3ff10a8efa0a42860f103c4aab61dcd162784dd0434397b4c09ad04ea",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "The second line has both joining strokes and a small double stop at its left end. The two dots below dalet in the penultimate word on line one need a clearer impression to establish the vowel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:13dabddfbd6375e7",
+      "text_sha256": "b57a4bf3ff10a8efa0a42860f103c4aab61dcd162784dd0434397b4c09ad04ea",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "The second line has both joining strokes and a small double stop at its left end. The two dots below dalet in the penultimate word on line one need a clearer impression to establish the vowel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:9007a3265f0ac821",
+      "text_sha256": "d7471d42c74c334aa9768ec4bae38756c9894835aa49f437d62f1af8ddb6cbb8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "Two long strokes flank mem and he on line one. The final word on line two has ayin immediately after bet. A sharper scan is needed to distinguish the narrow final letter after het in the third word of line one.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:3734e7bd950d4723",
+      "text_sha256": "33d5c93c6b5f0a8f0595788d443e43aa983eae9df23ec4e4da4f1952d324826c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "Ayin and taw stand alone after the opening pair and recur at the end of line two. Line three begins with ayin and dalet and ends with yod, nun, shin, aleph and a double stop. The dots beneath nun and shin merge and need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:8076ea5ffd995989",
+      "text_sha256": "33d5c93c6b5f0a8f0595788d443e43aa983eae9df23ec4e4da4f1952d324826c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "Ayin and taw stand alone after the opening pair and recur at the end of line two. Line three begins with ayin and dalet and ends with yod, nun, shin, aleph and a double stop. The dots beneath nun and shin merge and need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:f7667c0f159e4748",
+      "text_sha256": "35e4c4b4bef094cb3e87e9085fbfd674af33af89232b23e623639c11af6498ec",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "The last word on line one has a waw on each side of taw. The first word on line three has a descending stroke at its left edge. A sharper scan is needed to distinguish its final letter and the short stroke before it.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:f65fff2e849d704e",
+      "text_sha256": "4291878bd7341d79eeae4a5ceffbc3f0b35a8dee35dae352ff8ef79a6d1dfcc6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "The fourth word of line one ends in shin, unlike either proposed ending. The second line has a connecting stroke after lamed and two marks after resh. A clearer scan is needed to distinguish the stem immediately after kaf in the fourth word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:27ccf575895f1aff",
+      "text_sha256": "d912c0ba13f900ca051359b21180ce815c0e8903256e61003e81f8a63a124336",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "Line one has a final taw in the second word and he after ayin in the third. The second line has aleph, mem and taw without a preceding he. The last word ends in final mem and a double stop. A clearer scan is needed for the dots above the second word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:ae6a1e42d875a067",
+      "text_sha256": "d912c0ba13f900ca051359b21180ce815c0e8903256e61003e81f8a63a124336",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "Line one has a final taw in the second word and he after ayin in the third. The second line has aleph, mem and taw without a preceding he. The last word ends in final mem and a double stop. A clearer scan is needed for the dots above the second word.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:d0a0a7cc5cc0e924",
+      "text_sha256": "68f90f9934df13c62fa93fa50a3a0914f744088d7f2bc1220841133ecf44b90d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000008.png",
+        "sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4"
+      },
+      "rationale": "Lamed, he and final mem intervene before the last word of line one. The joined group on line two ends in shin, followed by a word ending in taw. A sharper impression is needed to distinguish the first letter after the joining stroke.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:db45b097d3aa7506",
+      "text_sha256": "fe4c5d89ea41847b64859bc2610f5422aab0fb94aceaa17d563d02c93f1a411b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The second word ends with waw. Line two opens with mem, aleph, mem, yod, nun, yod and final mem. A long rule connects the last pair there. The last word contains taw before he and precedes a double stop. The points beneath taw need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:a5edea6d859f9a0e",
+      "text_sha256": "fe4c5d89ea41847b64859bc2610f5422aab0fb94aceaa17d563d02c93f1a411b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The second word ends with waw. Line two opens with mem, aleph, mem, yod, nun, yod and final mem. A long rule connects the last pair there. The last word contains taw before he and precedes a double stop. The points beneath taw need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:97b5fdd6c81deaf3",
+      "text_sha256": "27146490427103a077124b0150df89700d750f70b9713742c21e0ac8d09c9163",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "Line one starts with waw and het before the pronoun and ends with nun and waw. The third word on line two also ends in nun and waw. Line five starts with bet and finishes at a double stop. The dot over the first word needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:eb2c1a1a24e735a7",
+      "text_sha256": "27146490427103a077124b0150df89700d750f70b9713742c21e0ac8d09c9163",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "Line one starts with waw and het before the pronoun and ends with nun and waw. The third word on line two also ends in nun and waw. Line five starts with bet and finishes at a double stop. The dot over the first word needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:996ffb77a749ac4b",
+      "text_sha256": "31624d4ef05ed4ec122518ba95c9e284a8e4fa7ee0d6218c1c2297ba39358626",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The last word on line one starts with two bets before shin and includes a taw before nun. Line two starts with a word ending in taw. The title on the last line has a double stop. A sharper scan is needed for the faint dots beneath the first two bets.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:0d44e33044a4a2a5",
+      "text_sha256": "31624d4ef05ed4ec122518ba95c9e284a8e4fa7ee0d6218c1c2297ba39358626",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The last word on line one starts with two bets before shin and includes a taw before nun. Line two starts with a word ending in taw. The title on the last line has a double stop. A sharper scan is needed for the faint dots beneath the first two bets.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:f511a00f8599dded",
+      "text_sha256": "695844b26d0cc3fceafcd2b46b085e9c08484830170a1fba35d146ee570c5792",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The opening joined pair ends in final nun. The last line begins with waw, aleph and final mem, then has a connecting stroke after aleph and waw. A sharper scan is needed to distinguish the outlined letters after the joining stroke on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:8f2f143b97480887",
+      "text_sha256": "2022f1e70aabab04885f47419cb857f75defa27029bd0e6ea3f2d2d7661e4469",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The second line ends with aleph, taw, kaf and final mem. The third line ends with a connecting stroke after taw. The final word starts with bet and taw, unlike either proposed reading. The first letter and its upper point on that line need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:66feaa75c3ecc01f",
+      "text_sha256": "90fa173350cb48b1f424bcf924c33f1c50b476c0a56f095216b4b57e78e9a241",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The first line has waw and taw after the dotted bet in the joined group. Two verbs precede the object on line two. The final line begins with waw immediately followed by mem and ends in a double stop. A clearer scan is needed for the points under het in the first verb on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:59d673018c6a2ced",
+      "text_sha256": "90fa173350cb48b1f424bcf924c33f1c50b476c0a56f095216b4b57e78e9a241",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000010.png",
+        "sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f"
+      },
+      "rationale": "The first line has waw and taw after the dotted bet in the joined group. Two verbs precede the object on line two. The final line begins with waw immediately followed by mem and ends in a double stop. A clearer scan is needed for the points under het in the first verb on line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:73aa1b55d6e110cb",
+      "text_sha256": "242756eaa65fe235b3ee79c7f3b91156a9f8ab034954814e937c447eae300636",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "Line one shows nun before shin and the last word ends in nun and waw. Line two ends with a connecting stroke. The last two words are gimel with final mem and the preposition with a plural suffix before a double stop. The upper dot over the divine name needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:801836f6f1ab0f47",
+      "text_sha256": "242756eaa65fe235b3ee79c7f3b91156a9f8ab034954814e937c447eae300636",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "Line one shows nun before shin and the last word ends in nun and waw. Line two ends with a connecting stroke. The last two words are gimel with final mem and the preposition with a plural suffix before a double stop. The upper dot over the divine name needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:dd556a27e9b11182",
+      "text_sha256": "1b8a11ebdffca2a356a9b89b4f59b7e3756054edc5810e99f260c0a1f082f61e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The third word ends in yod and a separate word beginning with bet and lamed completes line one. The word following the long stroke ends with he. A double stop follows the single word on line three. The dots below the two nuns need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:0cfedfd4add02df3",
+      "text_sha256": "1b8a11ebdffca2a356a9b89b4f59b7e3756054edc5810e99f260c0a1f082f61e",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The third word ends in yod and a separate word beginning with bet and lamed completes line one. The word following the long stroke ends with he. A double stop follows the single word on line three. The dots below the two nuns need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:a8b0764c3abf5313",
+      "text_sha256": "32248dabf0f1febbeeeadd8e90915cdacb092100d12a598f0c97d9cf458d0bc9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "Both readings omit the outlined he following ayin just before the double stop. The cluster of dots below nun and aleph in the first word needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:d9387a336773b6b4",
+      "text_sha256": "32248dabf0f1febbeeeadd8e90915cdacb092100d12a598f0c97d9cf458d0bc9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "Both readings omit the outlined he following ayin just before the double stop. The cluster of dots below nun and aleph in the first word needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:8b197444eb3dad29",
+      "text_sha256": "bd4765da5708ea20c4f8cee8d77f351605fda6a2126bbb98f54182ccac14274b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The long stroke at the end of line one continues the joined group on line two. A waw stands between ayin and shin in the last word of line two. The descending final nun remains before the double stop on line three. The points below bet and tet at the opening need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:bc98f94a7ea00ae3",
+      "text_sha256": "bd4765da5708ea20c4f8cee8d77f351605fda6a2126bbb98f54182ccac14274b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The long stroke at the end of line one continues the joined group on line two. A waw stands between ayin and shin in the last word of line two. The descending final nun remains before the double stop on line three. The points below bet and tet at the opening need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:1a4b08c331a08fb3",
+      "text_sha256": "355dcf2bf48a06eb4acb5d65f8a3a3549c9cef5f1f172345911f6e8040cbf174",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The second word has kaf and ends in final nun. Waw, taw and yod follow bet in the last word of line one. Line two has taw and qof after the prefixed waw and lamed, and a double stop after the title. The dot under kaf in the short verb needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:2ebdf6ed4a202d97",
+      "text_sha256": "355dcf2bf48a06eb4acb5d65f8a3a3549c9cef5f1f172345911f6e8040cbf174",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The second word has kaf and ends in final nun. Waw, taw and yod follow bet in the last word of line one. Line two has taw and qof after the prefixed waw and lamed, and a double stop after the title. The dot under kaf in the short verb needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:e287e85bfa664530",
+      "text_sha256": "6d9fab086f975d99237afdd53a6351a346c44bca279fa1a1f1086fb17782e20c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "Line three opens with lamed and samekh. The fourth line shows kaf, he, gimel and final nun before the negative. The outlined letters between het and final he in the first word of line five need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:8806ba7ed5614f49",
+      "text_sha256": "11687a8fead58df42e74a88c7a32a5c0485cde86d340ca9172f627f23cf45d5d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The opening pair and the negative pair on line two each have a joining stroke. Line three has aleph, taw, kaf and final mem, followed by lamed, he, resh and ayin and a double stop. The marks beneath resh in that last word need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:2315349fb7f8af7d",
+      "text_sha256": "11687a8fead58df42e74a88c7a32a5c0485cde86d340ca9172f627f23cf45d5d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000012.png",
+        "sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d"
+      },
+      "rationale": "The opening pair and the negative pair on line two each have a joining stroke. Line three has aleph, taw, kaf and final mem, followed by lamed, he, resh and ayin and a double stop. The marks beneath resh in that last word need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:cca3f8ededcbaf90",
+      "text_sha256": "963c27ef7a9073548e46b58fa46a3608f69f15e1cada96699bfe507f1d83717c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "Line two ends in gimel, yod, ayin and he after the initial waw and yod. Day precedes night on line three. Pe and final nun are joined to the verb, and the final line ends at a double stop. A sharper scan is needed for the points beneath gimel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:0a121168298700f1",
+      "text_sha256": "963c27ef7a9073548e46b58fa46a3608f69f15e1cada96699bfe507f1d83717c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "Line two ends in gimel, yod, ayin and he after the initial waw and yod. Day precedes night on line three. Pe and final nun are joined to the verb, and the final line ends at a double stop. A sharper scan is needed for the points beneath gimel.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:359e2d23dd608a99",
+      "text_sha256": "1fdf3ae2adc9543833f5ccac10c1d9cf1e642c7464c306728c147644b02a8756",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "The line begins with lamed and aleph before the joined negative. Line two has nun, shin, yod and final mem. The long third word on the last line repeats the dalet and mem of the first, followed by a separate final word and double stop. The points under dalet need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:d857e67b79581a84",
+      "text_sha256": "1fdf3ae2adc9543833f5ccac10c1d9cf1e642c7464c306728c147644b02a8756",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "The line begins with lamed and aleph before the joined negative. Line two has nun, shin, yod and final mem. The long third word on the last line repeats the dalet and mem of the first, followed by a separate final word and double stop. The points under dalet need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:ba49ab6f1b018e2a",
+      "text_sha256": "e324454f49f325250760a31a1096b398206514b2480d4426829cf8ba78510570",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "The second word of line one begins with bet, he and yod. Line two has a joining stroke between the conditional words. A clearer impression is needed to count the short vertical strokes after tsadi at the start of line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:98b77d1c1d763eb0",
+      "text_sha256": "98f719379af80eb621d5de61890738e24303f0ca11e99882e244efc2e49e7669",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "Two joining strokes divide the first line into pairs. A third continues from the end of line two to the negative on line three. Two separate participles straddle the final line break and the second ends with a double stop. The marks under resh in both need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:2697e17b0c5103ab",
+      "text_sha256": "98f719379af80eb621d5de61890738e24303f0ca11e99882e244efc2e49e7669",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "Two joining strokes divide the first line into pairs. A third continues from the end of line two to the negative on line three. Two separate participles straddle the final line break and the second ends with a double stop. The marks under resh in both need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:85999d1874681818",
+      "text_sha256": "c0ce08fcff2c4b63fd5b6795ea919ff6d6f99ca4b8c7d76b996494426cccec58",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "The first line ends in a separate word beginning with mem and gimel. Both of the last two lines end with descending final nun. The second line starts with several thin outlined letters that need a sharper impression before restoring the verb.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:68930e5937b5a70a",
+      "text_sha256": "584a5997ee9c049c5cf881d67415915964c6f2159c7159450ad55320131c3de1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "Line one shows nun and waw after yod in the second word. The negative is joined to the verb and the last word on line two has a double stop. The dots under taw in the joined verb need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:2230bb896e737bf9",
+      "text_sha256": "db63468eaa8ea034bc526ed3c58987553efdc4666fb0a997ebdf40e75b1eab2b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000014.png",
+        "sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed"
+      },
+      "rationale": "The first line ends in a lamed-prefixed word. The last line has aleph and taw before waw in its second word. A brown stain obscures the middle of the first word on line two. A cleaner scan is needed there.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:ce912b4a16cd441d",
+      "text_sha256": "25d2950ec91ba57fdb66a959481c1fadddd02826a525376aefb40087d79c45c2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000016.png",
+        "sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490"
+      },
+      "rationale": "Both lines begin with a joined pair. The second line ends with two stacked marks after het. The short lower stroke beneath kaf in the last word of line one needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:e78c8ad947f3bc62",
+      "text_sha256": "25d2950ec91ba57fdb66a959481c1fadddd02826a525376aefb40087d79c45c2",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000016.png",
+        "sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490"
+      },
+      "rationale": "Both lines begin with a joined pair. The second line ends with two stacked marks after het. The short lower stroke beneath kaf in the last word of line one needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:0fc356f0fcb69559",
+      "text_sha256": "6e7e3791d6ffa60f44a92cc1af67ff242e95008cd6b04b82d600a6db5d40992f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000016.png",
+        "sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490"
+      },
+      "rationale": "The second line has two joined pairs but no joining stroke at the line break. The last line starts with dalet, resh and final kaf followed by the four letters of the divine name, including waw. Two marks follow final mem. The upper dot above waw needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:6dcc6ba2cc1134e6",
+      "text_sha256": "6e7e3791d6ffa60f44a92cc1af67ff242e95008cd6b04b82d600a6db5d40992f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000016.png",
+        "sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490"
+      },
+      "rationale": "The second line has two joined pairs but no joining stroke at the line break. The last line starts with dalet, resh and final kaf followed by the four letters of the divine name, including waw. Two marks follow final mem. The upper dot above waw needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:a371557b70acaf5a",
+      "text_sha256": "cd370666bf9b6024c9be23c6ecfbbe12e1965f007fa5932ea6c9aba03ebf38ea",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000016.png",
+        "sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490"
+      },
+      "rationale": "The word for hand recurs at the start of line two, joined to the name. Line four includes kaf before yod. Ink loss has broken the outlines of two letters in the first word of line three. A cleaner scan is needed to read them.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:2c80ae8334832728",
+      "text_sha256": "affea419175aed14209a92e1225a13798d434fca17ddb7090582b310e2cbab9f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000016.png",
+        "sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490"
+      },
+      "rationale": "The first word is taw, het, nun and taw, unlike either proposed reading. The second line ends in final nun and two marks above the Spanish text. The separate subscription below the rule is outside the verse. A sharper scan is needed for the points below het.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:1126baa141d12020",
+      "text_sha256": "affea419175aed14209a92e1225a13798d434fca17ddb7090582b310e2cbab9f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians2/000016.png",
+        "sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490"
+      },
+      "rationale": "The first word is taw, het, nun and taw, unlike either proposed reading. The second line ends in final nun and two marks above the Spanish text. The separate subscription below the rule is outside the verse. A sharper scan is needed for the points below het.",
+      "disposition": "blocked"
+    }
+  ]
+}
