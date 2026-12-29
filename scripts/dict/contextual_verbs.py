@@ -1126,10 +1126,10 @@ def revise_verbs(words, row):
             gloss[2] = gloss[2].replace("cesad", "cerrad" if "mouth" in previous else "silenciad")
         elif strong == "H7665" and morph == "HVNp3ms" and sense == "it is broken":
             gloss[2] = "se ha roto"
-        elif strong == "H1961" and morph == "HR/Vqc" and sense == "to be" and following:
+        elif strong == "H1961" and morph == "HR/Vqc" and sense == "to be" and following and following[0].split(" ")[0] in {"on", "in", "with"}:
             if following[0] == "on":
                 gloss[1:] = "pour être", "para estar"
-            elif following[0].split(" ")[0] in {"in", "with"}:
+            else:
                 gloss[2] = "estar"
         elif strong == "H995" and morph == "HVhrmsa" and sense == "understanding" and i and row[i - 1] and len(row[i - 1]) == 3:
             if previous[-1].endswith((" man", " person", " son")):

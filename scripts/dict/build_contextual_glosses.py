@@ -1192,6 +1192,9 @@ def agree_greek_passive(words, row, i):
     start = i + 1
     if start < len(row) and words[start]["morph"].startswith("T-NS"):
         start += 1
+    if start < len(row) and words[start]["morph"].startswith("N-NS"):
+        if any(w["morph"].startswith("N-NS") for w in words[max(0, i - 4):i]):
+            return
     for j in (start, *range(i - 1, max(-1, i - 7), -1)):
         if j >= len(row):
             continue
@@ -1277,9 +1280,11 @@ def agree_neighbors(words, row):
                     prefix = ("est ", "es ")[lang]
                     if left[lang + 1] == prefix + base[lang]:
                         left[lang + 1] = prefix + adjective_form(adj, False, gender == "f")[lang]
-        if words[i]["strong"].split("/")[-1] == "H3605" and left[0].lower().endswith("all"):
+        if words[i]["strong"].split("/")[-1] == "H3605" and left[0].lower().endswith("all") and not left[2].endswith("en total"):
             if tuple(right[1:]) == ("habitants de", "habitantes de") and left[0] == "all":
                 left[1:] = ["tous les", "todos los"]
+            elif left[1:] == ["le tout", "el todo"] and right[0].startswith(("were ", "are ")):
+                left[1:] = ["tous", "todos"]
             elif right[0].endswith(" of") and re.fullmatch(r"HNc[mfb]pc", words[i + 1]["morph"]):
                 if head := hebrew_head(words[i + 1], right):
                     fr = "toutes les" if head[0][0] == "f" else "tous les"

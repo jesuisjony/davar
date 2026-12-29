@@ -31,6 +31,10 @@ def test_split_adverb_keeps_both_indices():
 @pytest.mark.parametrize(
     "book,verse,index,expected",
     [
+        ("colossians", "3:4", 3, ["may be revealed", "soit révélé", "sea revelado"]),
+        ("revelation", "8:11", 5, ["is named", "est nommé", "es nombrado"]),
+        ("genesis", "10:8", 6, ["to be", "à être", "a ser"]),
+        ("chronicles2", "28:6", 10, ["all", "tous", "todos"]),
         ("isaiah", "55:12", 10, ["and all", "et tous les", "y todos los"]),
         ("psalms", "33:4", 1, ["is upright", "est intègre", "es recta"]),
         ("ephesians", "6:19", 5, ["may be given", "soit donnée", "sea dada"]),
