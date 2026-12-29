@@ -366,12 +366,17 @@ def test_continued_image_review_maps_verified_inflections_and_nt_terms() -> None
         assert mapped_words(book, chapter, verse)[text] == strong
 
 
+def test_colossians_2_5_keeps_the_printed_form_without_the_old_ocr_mapping() -> None:
+    words = mapped_words("colossians", 2, 5)
+    assert "סִדְרְכֶם" not in words
+    assert words["מַעֲרַכְתְּכֶם"] is None
+
+
 def test_substantial_image_review_maps_verified_suffix_forms() -> None:
     cases = [
         ("acts", 14, 5, "נַגִּידֵיהֶם", "H5057"),
         ("acts", 25, 7, "לְהַרְאוֹתָֽן", "Hl/H7200"),
         ("acts", 26, 31, "בְּיֵינוֹתָם", "H996"),
-        ("colossians", 2, 5, "סִדְרְכֶם", "H5468"),
         ("corinthians1", 6, 15, "גְוִיּוֹתֵיכֶם", "H1472"),
         ("corinthians2", 8, 2, "מִסְכְּנוּתָם", "H4542"),
         ("hebrews", 7, 6, "מֵתּוֹלְדוֹתָם", "Hm/H8435"),
@@ -422,7 +427,7 @@ def test_scan_review_repairs_hutter_transcriptions_and_maps_restored_forms() -> 
         ("revelation", 17, 4, "וְאַרְגָּמָן", "Hc/H713"),
         ("romans", 1, 18, "רִשְׁעָה", "H7564"),
         ("romans", 9, 5, "וְהַמָּשִׁיחַ", "Hc/Hd/H4899"),
-        ("thessalonians1", 1, 5, "בְּשׂוֹרָתֵנוּ", "Hb/H1309"),
+        ("thessalonians1", 1, 5, "בְּשׂוֹרָתֵנוּ", "H1309"),
     ]
 
     for book, chapter, verse, text, strong in cases:
@@ -467,7 +472,7 @@ def test_expanded_clause_review_maps_image_confirmed_inflections_and_names() -> 
         ("timothy1", 5, 17, "הַיֹּגְעִים", "Hd/H3021"),
         ("timothy2", 2, 12, "נִתְעוֹדֵד", "H5749"),
         ("timothy2", 2, 12, "נְכַחֵשׁ", "H3584"),
-        ("timothy2", 2, 12, "יְכַחֲשֵׁנוּ", "H3584"),
+        ("timothy2", 2, 12, "יְכַחֲשֵׁנוּ׃", "H3584"),
     ]
 
     for book, chapter, verse, text, strong in cases:

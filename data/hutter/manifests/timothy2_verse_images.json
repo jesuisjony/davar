@@ -14,9 +14,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_001_000002.png",
       "crop_box": {
         "left": 69,
-        "top": 457,
+        "top": 432,
         "right": 634,
-        "bottom": 743
+        "bottom": 741
       },
       "status": "cropped",
       "notes": [
@@ -31,7 +31,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:475-1980",
-        "cut_lines:725,1057,1332,1644"
+        "cut_lines:725,1057,1332,1644",
+        "manual_cut_override:723,988,1330,1574"
       ]
     },
     {
@@ -43,9 +44,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_002_000002.png",
       "crop_box": {
         "left": 69,
-        "top": 707,
+        "top": 705,
         "right": 634,
-        "bottom": 1075
+        "bottom": 1006
       },
       "status": "cropped",
       "notes": [
@@ -60,7 +61,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:475-1980",
-        "cut_lines:725,1057,1332,1644"
+        "cut_lines:725,1057,1332,1644",
+        "manual_cut_override:723,988,1330,1574"
       ]
     },
     {
@@ -72,9 +74,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_003_000002.png",
       "crop_box": {
         "left": 69,
-        "top": 1039,
+        "top": 970,
         "right": 634,
-        "bottom": 1350
+        "bottom": 1348
       },
       "status": "cropped",
       "notes": [
@@ -89,7 +91,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:475-1980",
-        "cut_lines:725,1057,1332,1644"
+        "cut_lines:725,1057,1332,1644",
+        "manual_cut_override:723,988,1330,1574"
       ]
     },
     {
@@ -101,9 +104,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_004_000002.png",
       "crop_box": {
         "left": 69,
-        "top": 1314,
+        "top": 1312,
         "right": 634,
-        "bottom": 1662
+        "bottom": 1592
       },
       "status": "cropped",
       "notes": [
@@ -118,7 +121,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:475-1980",
-        "cut_lines:725,1057,1332,1644"
+        "cut_lines:725,1057,1332,1644",
+        "manual_cut_override:723,988,1330,1574"
       ]
     },
     {
@@ -130,9 +134,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_005_000002.png",
       "crop_box": {
         "left": 69,
-        "top": 1626,
+        "top": 1556,
         "right": 634,
-        "bottom": 1998
+        "bottom": 1968
       },
       "status": "cropped",
       "notes": [
@@ -147,7 +151,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:475-1980",
-        "cut_lines:725,1057,1332,1644"
+        "cut_lines:725,1057,1332,1644",
+        "manual_cut_override:723,988,1330,1574"
       ]
     },
     {
@@ -299,9 +304,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_011_000006.png",
       "crop_box": {
         "left": 86,
-        "top": 43,
+        "top": 127,
         "right": 768,
-        "bottom": 369
+        "bottom": 368
       },
       "status": "cropped",
       "notes": [
@@ -315,7 +320,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:61-1987",
-        "cut_lines:351,614,912,1196,1459,1722"
+        "cut_lines:351,614,912,1196,1459,1722",
+        "manual_cut_override:350,730,1004,1196,1459,1722"
       ]
     },
     {
@@ -327,9 +333,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_012_000006.png",
       "crop_box": {
         "left": 86,
-        "top": 333,
+        "top": 332,
         "right": 768,
-        "bottom": 632
+        "bottom": 748
       },
       "status": "cropped",
       "notes": [
@@ -343,7 +349,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:61-1987",
-        "cut_lines:351,614,912,1196,1459,1722"
+        "cut_lines:351,614,912,1196,1459,1722",
+        "manual_cut_override:350,730,1004,1196,1459,1722"
       ]
     },
     {
@@ -355,9 +362,9 @@
       "output_image": "data/hutter/verse_images/timothy2/001_013_000006.png",
       "crop_box": {
         "left": 86,
-        "top": 596,
+        "top": 712,
         "right": 768,
-        "bottom": 930
+        "bottom": 1022
       },
       "status": "cropped",
       "notes": [
@@ -371,7 +378,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:61-1987",
-        "cut_lines:351,614,912,1196,1459,1722"
+        "cut_lines:351,614,912,1196,1459,1722",
+        "manual_cut_override:350,730,1004,1196,1459,1722"
       ]
     },
     {
@@ -383,7 +391,7 @@
       "output_image": "data/hutter/verse_images/timothy2/001_014_000006.png",
       "crop_box": {
         "left": 86,
-        "top": 894,
+        "top": 986,
         "right": 768,
         "bottom": 1214
       },
@@ -399,7 +407,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:61-1987",
-        "cut_lines:351,614,912,1196,1459,1722"
+        "cut_lines:351,614,912,1196,1459,1722",
+        "manual_cut_override:350,730,1004,1196,1459,1722"
       ]
     },
     {
@@ -427,7 +436,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:61-1987",
-        "cut_lines:351,614,912,1196,1459,1722"
+        "cut_lines:351,614,912,1196,1459,1722",
+        "manual_cut_override:350,730,1004,1196,1459,1722"
       ]
     },
     {
@@ -455,7 +465,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:61-1987",
-        "cut_lines:351,614,912,1196,1459,1722"
+        "cut_lines:351,614,912,1196,1459,1722",
+        "manual_cut_override:350,730,1004,1196,1459,1722"
       ]
     },
     {
@@ -469,7 +480,7 @@
         "left": 86,
         "top": 1704,
         "right": 768,
-        "bottom": 2005
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -483,7 +494,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:61-1987",
-        "cut_lines:351,614,912,1196,1459,1722"
+        "cut_lines:351,614,912,1196,1459,1722",
+        "manual_cut_override:350,730,1004,1196,1459,1722"
       ]
     },
     {
@@ -495,7 +507,7 @@
       "output_image": "data/hutter/verse_images/timothy2/001_018_000008.png",
       "crop_box": {
         "left": 100,
-        "top": 152,
+        "top": 132,
         "right": 652,
         "bottom": 458
       },
@@ -514,7 +526,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -545,7 +557,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -559,7 +571,7 @@
         "left": 100,
         "top": 632,
         "right": 652,
-        "bottom": 958
+        "bottom": 968
       },
       "status": "cropped",
       "notes": [
@@ -576,7 +588,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -588,7 +600,7 @@
       "output_image": "data/hutter/verse_images/timothy2/002_003_000008.png",
       "crop_box": {
         "left": 100,
-        "top": 922,
+        "top": 932,
         "right": 652,
         "bottom": 1178
       },
@@ -607,7 +619,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -638,7 +650,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -652,7 +664,7 @@
         "left": 100,
         "top": 1372,
         "right": 652,
-        "bottom": 1598
+        "bottom": 1588
       },
       "status": "cropped",
       "notes": [
@@ -669,7 +681,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -681,7 +693,7 @@
       "output_image": "data/hutter/verse_images/timothy2/002_006_000008.png",
       "crop_box": {
         "left": 100,
-        "top": 1562,
+        "top": 1552,
         "right": 652,
         "bottom": 1738
       },
@@ -700,7 +712,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -731,7 +743,7 @@
         "whitespace_threshold:17",
         "content_y:47-1967",
         "cut_lines:265,487,723,953,1279,1510,1732",
-        "manual_cut_override:440,650,940,1160,1390,1580,1720"
+        "manual_cut_override:440,650,950,1160,1390,1570,1720"
       ]
     },
     {
@@ -1755,9 +1767,9 @@
       "output_image": "data/hutter/verse_images/timothy2/003_016_000020.png",
       "crop_box": {
         "left": 111,
-        "top": 31,
+        "top": 127,
         "right": 665,
-        "bottom": 383
+        "bottom": 468
       },
       "status": "cropped",
       "notes": [
@@ -1773,7 +1785,8 @@
         "dark_threshold:160",
         "whitespace_threshold:19",
         "content_y:49-1971",
-        "cut_lines:365,698,1003,1338,1691"
+        "cut_lines:365,698,1003,1338,1691",
+        "manual_cut_override:450,698,1003,1280,1691"
       ]
     },
     {
@@ -1785,7 +1798,7 @@
       "output_image": "data/hutter/verse_images/timothy2/003_017_000020.png",
       "crop_box": {
         "left": 111,
-        "top": 347,
+        "top": 432,
         "right": 665,
         "bottom": 716
       },
@@ -1803,7 +1816,8 @@
         "dark_threshold:160",
         "whitespace_threshold:19",
         "content_y:49-1971",
-        "cut_lines:365,698,1003,1338,1691"
+        "cut_lines:365,698,1003,1338,1691",
+        "manual_cut_override:450,698,1003,1280,1691"
       ]
     },
     {
@@ -1833,7 +1847,8 @@
         "dark_threshold:160",
         "whitespace_threshold:19",
         "content_y:49-1971",
-        "cut_lines:365,698,1003,1338,1691"
+        "cut_lines:365,698,1003,1338,1691",
+        "manual_cut_override:450,698,1003,1280,1691"
       ]
     },
     {
@@ -1847,7 +1862,7 @@
         "left": 111,
         "top": 985,
         "right": 665,
-        "bottom": 1356
+        "bottom": 1298
       },
       "status": "cropped",
       "notes": [
@@ -1863,7 +1878,8 @@
         "dark_threshold:160",
         "whitespace_threshold:19",
         "content_y:49-1971",
-        "cut_lines:365,698,1003,1338,1691"
+        "cut_lines:365,698,1003,1338,1691",
+        "manual_cut_override:450,698,1003,1280,1691"
       ]
     },
     {
@@ -1875,7 +1891,7 @@
       "output_image": "data/hutter/verse_images/timothy2/004_003_000020.png",
       "crop_box": {
         "left": 111,
-        "top": 1320,
+        "top": 1262,
         "right": 665,
         "bottom": 1709
       },
@@ -1893,7 +1909,8 @@
         "dark_threshold:160",
         "whitespace_threshold:19",
         "content_y:49-1971",
-        "cut_lines:365,698,1003,1338,1691"
+        "cut_lines:365,698,1003,1338,1691",
+        "manual_cut_override:450,698,1003,1280,1691"
       ]
     },
     {
@@ -1907,7 +1924,7 @@
         "left": 111,
         "top": 1673,
         "right": 665,
-        "bottom": 1989
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -1923,7 +1940,8 @@
         "dark_threshold:160",
         "whitespace_threshold:19",
         "content_y:49-1971",
-        "cut_lines:365,698,1003,1338,1691"
+        "cut_lines:365,698,1003,1338,1691",
+        "manual_cut_override:450,698,1003,1280,1691"
       ]
     },
     {
@@ -2362,7 +2380,7 @@
       "output_image": "data/hutter/verse_images/timothy2/004_020_000026.png",
       "crop_box": {
         "left": 179,
-        "top": 61,
+        "top": 142,
         "right": 733,
         "bottom": 433
       },
@@ -2380,7 +2398,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:79-1180",
-        "cut_lines:415,851"
+        "cut_lines:415,851",
+        "manual_cut_override:415,730"
       ]
     },
     {
@@ -2394,7 +2413,7 @@
         "left": 179,
         "top": 397,
         "right": 733,
-        "bottom": 869
+        "bottom": 748
       },
       "status": "cropped",
       "notes": [
@@ -2410,7 +2429,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:79-1180",
-        "cut_lines:415,851"
+        "cut_lines:415,851",
+        "manual_cut_override:415,730"
       ]
     },
     {
@@ -2422,9 +2442,9 @@
       "output_image": "data/hutter/verse_images/timothy2/004_022_000026.png",
       "crop_box": {
         "left": 179,
-        "top": 833,
+        "top": 712,
         "right": 733,
-        "bottom": 1198
+        "bottom": 968
       },
       "status": "cropped",
       "notes": [
@@ -2440,7 +2460,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:79-1180",
-        "cut_lines:415,851"
+        "cut_lines:415,851",
+        "manual_cut_override:415,730"
       ]
     }
   ]

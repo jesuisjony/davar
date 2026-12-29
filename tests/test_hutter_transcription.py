@@ -166,6 +166,28 @@ def test_titus_2_11_keeps_the_printed_lines_separate_from_verse_13():
     assert "כבוד" in points.sub("", source[2, 13]["text_nikud"])
 
 
+def test_page_queue_repairs_locate_the_reviewed_verse_in_the_manifest():
+    rows = read(ROOT / LEDGER)["corrections"]
+    governing = {(r["book"], r["chapter"], r["verse"]): r for r in rows}
+    crops = {}
+    for (book, chapter, verse), row in governing.items():
+        if row.get("issue") != 157:
+            continue
+        if book not in crops:
+            entries = read(ROOT / f"data/hutter/manifests/{book}_verse_images.json")["entries"]
+            crops[book] = {(e["chapter"], e["verse"], e["source_image"]): e for e in entries}
+        crop = crops[book][chapter, verse, row["source_image"]]
+        assert crop["output_image"] == row["output_image"]
+        assert crop["crop_box"] == row["crop_box"]
+
+
+def test_colossians_preserves_printed_repetitions_only():
+    source = dict(verses(read(ROOT / SOURCE / "colossians.json")))
+    points = re.compile(r"[\u05b0-\u05bc\u05c1\u05c2]")
+    assert points.sub("", source[1, 1]["text_nikud"]).split().count("שליח") == 1
+    assert "מוסד מוסד" in points.sub("", source[1, 23]["text_nikud"])
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 

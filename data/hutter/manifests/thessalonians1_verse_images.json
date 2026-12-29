@@ -131,9 +131,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/001_005_000004.png",
       "crop_box": {
         "left": 107,
-        "top": 40,
+        "top": 132,
         "right": 652,
-        "bottom": 444
+        "bottom": 583
       },
       "status": "cropped",
       "notes": [
@@ -147,7 +147,8 @@
         "dark_threshold:160",
         "whitespace_threshold:20",
         "content_y:58-1989",
-        "cut_lines:426,784,1111,1571"
+        "cut_lines:426,784,1111,1571",
+        "manual_cut_override:565,912,1111,1571"
       ]
     },
     {
@@ -159,9 +160,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/001_006_000004.png",
       "crop_box": {
         "left": 107,
-        "top": 408,
+        "top": 547,
         "right": 652,
-        "bottom": 802
+        "bottom": 930
       },
       "status": "cropped",
       "notes": [
@@ -175,7 +176,8 @@
         "dark_threshold:160",
         "whitespace_threshold:20",
         "content_y:58-1989",
-        "cut_lines:426,784,1111,1571"
+        "cut_lines:426,784,1111,1571",
+        "manual_cut_override:565,912,1111,1571"
       ]
     },
     {
@@ -187,7 +189,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/001_007_000004.png",
       "crop_box": {
         "left": 107,
-        "top": 766,
+        "top": 894,
         "right": 652,
         "bottom": 1129
       },
@@ -203,7 +205,8 @@
         "dark_threshold:160",
         "whitespace_threshold:20",
         "content_y:58-1989",
-        "cut_lines:426,784,1111,1571"
+        "cut_lines:426,784,1111,1571",
+        "manual_cut_override:565,912,1111,1571"
       ]
     },
     {
@@ -231,7 +234,8 @@
         "dark_threshold:160",
         "whitespace_threshold:20",
         "content_y:58-1989",
-        "cut_lines:426,784,1111,1571"
+        "cut_lines:426,784,1111,1571",
+        "manual_cut_override:565,912,1111,1571"
       ]
     },
     {
@@ -245,7 +249,7 @@
         "left": 107,
         "top": 1553,
         "right": 652,
-        "bottom": 2007
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -259,7 +263,8 @@
         "dark_threshold:160",
         "whitespace_threshold:20",
         "content_y:58-1989",
-        "cut_lines:426,784,1111,1571"
+        "cut_lines:426,784,1111,1571",
+        "manual_cut_override:565,912,1111,1571"
       ]
     },
     {
@@ -271,7 +276,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/001_010_000006.png",
       "crop_box": {
         "left": 70,
-        "top": 41,
+        "top": 127,
         "right": 624,
         "bottom": 441
       },
@@ -289,7 +294,8 @@
         "dark_threshold:160",
         "whitespace_threshold:22",
         "content_y:59-1992",
-        "cut_lines:423,700,1061,1374,1678"
+        "cut_lines:423,700,1061,1374,1678",
+        "manual_cut_override:423,700,1061,1265,1678"
       ]
     },
     {
@@ -319,7 +325,8 @@
         "dark_threshold:160",
         "whitespace_threshold:22",
         "content_y:59-1992",
-        "cut_lines:423,700,1061,1374,1678"
+        "cut_lines:423,700,1061,1374,1678",
+        "manual_cut_override:423,700,1061,1265,1678"
       ]
     },
     {
@@ -349,7 +356,8 @@
         "dark_threshold:160",
         "whitespace_threshold:22",
         "content_y:59-1992",
-        "cut_lines:423,700,1061,1374,1678"
+        "cut_lines:423,700,1061,1374,1678",
+        "manual_cut_override:423,700,1061,1265,1678"
       ]
     },
     {
@@ -363,7 +371,7 @@
         "left": 70,
         "top": 1043,
         "right": 624,
-        "bottom": 1392
+        "bottom": 1283
       },
       "status": "cropped",
       "notes": [
@@ -379,7 +387,8 @@
         "dark_threshold:160",
         "whitespace_threshold:22",
         "content_y:59-1992",
-        "cut_lines:423,700,1061,1374,1678"
+        "cut_lines:423,700,1061,1374,1678",
+        "manual_cut_override:423,700,1061,1265,1678"
       ]
     },
     {
@@ -391,7 +400,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/002_004_000006.png",
       "crop_box": {
         "left": 70,
-        "top": 1356,
+        "top": 1247,
         "right": 624,
         "bottom": 1696
       },
@@ -409,7 +418,8 @@
         "dark_threshold:160",
         "whitespace_threshold:22",
         "content_y:59-1992",
-        "cut_lines:423,700,1061,1374,1678"
+        "cut_lines:423,700,1061,1374,1678",
+        "manual_cut_override:423,700,1061,1265,1678"
       ]
     },
     {
@@ -423,7 +433,7 @@
         "left": 70,
         "top": 1660,
         "right": 624,
-        "bottom": 2010
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -439,7 +449,8 @@
         "dark_threshold:160",
         "whitespace_threshold:22",
         "content_y:59-1992",
-        "cut_lines:423,700,1061,1374,1678"
+        "cut_lines:423,700,1061,1374,1678",
+        "manual_cut_override:423,700,1061,1265,1678"
       ]
     },
     {
@@ -731,9 +742,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/002_016_000012.png",
       "crop_box": {
         "left": 65,
-        "top": 61,
+        "top": 137,
         "right": 624,
-        "bottom": 463
+        "bottom": 573
       },
       "status": "cropped",
       "notes": [
@@ -749,7 +760,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:79-2002",
-        "cut_lines:445,772,1078,1392,1677"
+        "cut_lines:445,772,1078,1392,1677",
+        "manual_cut_override:555,884,1175,1500,1677"
       ]
     },
     {
@@ -761,9 +773,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/002_017_000012.png",
       "crop_box": {
         "left": 65,
-        "top": 427,
+        "top": 537,
         "right": 624,
-        "bottom": 790
+        "bottom": 902
       },
       "status": "cropped",
       "notes": [
@@ -779,7 +791,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:79-2002",
-        "cut_lines:445,772,1078,1392,1677"
+        "cut_lines:445,772,1078,1392,1677",
+        "manual_cut_override:555,884,1175,1500,1677"
       ]
     },
     {
@@ -791,9 +804,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/002_018_000012.png",
       "crop_box": {
         "left": 65,
-        "top": 754,
+        "top": 866,
         "right": 624,
-        "bottom": 1096
+        "bottom": 1193
       },
       "status": "cropped",
       "notes": [
@@ -809,7 +822,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:79-2002",
-        "cut_lines:445,772,1078,1392,1677"
+        "cut_lines:445,772,1078,1392,1677",
+        "manual_cut_override:555,884,1175,1500,1677"
       ]
     },
     {
@@ -821,9 +835,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/002_019_000012.png",
       "crop_box": {
         "left": 65,
-        "top": 1060,
+        "top": 1157,
         "right": 624,
-        "bottom": 1410
+        "bottom": 1518
       },
       "status": "cropped",
       "notes": [
@@ -839,7 +853,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:79-2002",
-        "cut_lines:445,772,1078,1392,1677"
+        "cut_lines:445,772,1078,1392,1677",
+        "manual_cut_override:555,884,1175,1500,1677"
       ]
     },
     {
@@ -851,7 +866,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/002_020_000012.png",
       "crop_box": {
         "left": 65,
-        "top": 1374,
+        "top": 1482,
         "right": 624,
         "bottom": 1695
       },
@@ -869,7 +884,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:79-2002",
-        "cut_lines:445,772,1078,1392,1677"
+        "cut_lines:445,772,1078,1392,1677",
+        "manual_cut_override:555,884,1175,1500,1677"
       ]
     },
     {
@@ -883,7 +899,7 @@
         "left": 65,
         "top": 1659,
         "right": 624,
-        "bottom": 2020
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -899,7 +915,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:79-2002",
-        "cut_lines:445,772,1078,1392,1677"
+        "cut_lines:445,772,1078,1392,1677",
+        "manual_cut_override:555,884,1175,1500,1677"
       ]
     },
     {
@@ -911,9 +928,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_002_000014.png",
       "crop_box": {
         "left": 66,
-        "top": 58,
+        "top": 142,
         "right": 616,
-        "bottom": 415
+        "bottom": 525
       },
       "status": "cropped",
       "notes": [
@@ -927,7 +944,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:76-2012",
-        "cut_lines:397,783,1223,1574"
+        "cut_lines:397,783,1223,1574",
+        "manual_cut_override:507,783,1100,1440"
       ]
     },
     {
@@ -939,7 +957,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_003_000014.png",
       "crop_box": {
         "left": 66,
-        "top": 379,
+        "top": 489,
         "right": 616,
         "bottom": 801
       },
@@ -955,7 +973,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:76-2012",
-        "cut_lines:397,783,1223,1574"
+        "cut_lines:397,783,1223,1574",
+        "manual_cut_override:507,783,1100,1440"
       ]
     },
     {
@@ -969,7 +988,7 @@
         "left": 66,
         "top": 765,
         "right": 616,
-        "bottom": 1241
+        "bottom": 1118
       },
       "status": "cropped",
       "notes": [
@@ -983,7 +1002,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:76-2012",
-        "cut_lines:397,783,1223,1574"
+        "cut_lines:397,783,1223,1574",
+        "manual_cut_override:507,783,1100,1440"
       ]
     },
     {
@@ -995,9 +1015,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_005_000014.png",
       "crop_box": {
         "left": 66,
-        "top": 1205,
+        "top": 1082,
         "right": 616,
-        "bottom": 1592
+        "bottom": 1458
       },
       "status": "cropped",
       "notes": [
@@ -1011,7 +1031,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:76-2012",
-        "cut_lines:397,783,1223,1574"
+        "cut_lines:397,783,1223,1574",
+        "manual_cut_override:507,783,1100,1440"
       ]
     },
     {
@@ -1023,9 +1044,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_006_000014.png",
       "crop_box": {
         "left": 66,
-        "top": 1556,
+        "top": 1422,
         "right": 616,
-        "bottom": 2030
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -1039,7 +1060,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:76-2012",
-        "cut_lines:397,783,1223,1574"
+        "cut_lines:397,783,1223,1574",
+        "manual_cut_override:507,783,1100,1440"
       ]
     },
     {
@@ -1051,9 +1073,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_007_000016.png",
       "crop_box": {
         "left": 117,
-        "top": 56,
+        "top": 142,
         "right": 680,
-        "bottom": 382
+        "bottom": 468
       },
       "status": "cropped",
       "notes": [
@@ -1067,7 +1089,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:74-2009",
-        "cut_lines:364,660,969,1328,1675"
+        "cut_lines:364,660,969,1328,1675",
+        "manual_cut_override:450,660,969,1328,1600"
       ]
     },
     {
@@ -1079,7 +1102,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_008_000016.png",
       "crop_box": {
         "left": 117,
-        "top": 346,
+        "top": 432,
         "right": 680,
         "bottom": 678
       },
@@ -1095,7 +1118,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:74-2009",
-        "cut_lines:364,660,969,1328,1675"
+        "cut_lines:364,660,969,1328,1675",
+        "manual_cut_override:450,660,969,1328,1600"
       ]
     },
     {
@@ -1123,7 +1147,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:74-2009",
-        "cut_lines:364,660,969,1328,1675"
+        "cut_lines:364,660,969,1328,1675",
+        "manual_cut_override:450,660,969,1328,1600"
       ]
     },
     {
@@ -1151,7 +1176,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:74-2009",
-        "cut_lines:364,660,969,1328,1675"
+        "cut_lines:364,660,969,1328,1675",
+        "manual_cut_override:450,660,969,1328,1600"
       ]
     },
     {
@@ -1165,7 +1191,7 @@
         "left": 117,
         "top": 1310,
         "right": 680,
-        "bottom": 1693
+        "bottom": 1618
       },
       "status": "cropped",
       "notes": [
@@ -1179,7 +1205,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:74-2009",
-        "cut_lines:364,660,969,1328,1675"
+        "cut_lines:364,660,969,1328,1675",
+        "manual_cut_override:450,660,969,1328,1600"
       ]
     },
     {
@@ -1191,9 +1218,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_012_000016.png",
       "crop_box": {
         "left": 117,
-        "top": 1657,
+        "top": 1582,
         "right": 680,
-        "bottom": 2027
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -1207,7 +1234,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:74-2009",
-        "cut_lines:364,660,969,1328,1675"
+        "cut_lines:364,660,969,1328,1675",
+        "manual_cut_override:450,660,969,1328,1600"
       ]
     },
     {
@@ -1219,9 +1247,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/003_013_000018.png",
       "crop_box": {
         "left": 104,
-        "top": 53,
+        "top": 137,
         "right": 672,
-        "bottom": 425
+        "bottom": 528
       },
       "status": "cropped",
       "notes": [
@@ -1237,7 +1265,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:71-2001",
-        "cut_lines:407,705,1026,1364,1706"
+        "cut_lines:407,705,1026,1364,1706",
+        "manual_cut_override:510,1026,1220,1450,1706"
       ]
     },
     {
@@ -1249,37 +1278,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/004_001_000018.png",
       "crop_box": {
         "left": 104,
-        "top": 389,
-        "right": 672,
-        "bottom": 723
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:3:13,4:1,4:2,4:3,4:4,4:5",
-        "page_contains_last_verse:3:13",
-        "image_size:930x2102",
-        "image_luma_mean:201.4",
-        "image_dark_ratio:0.1562",
-        "image_warmth:38.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:110-666",
-        "analysis_x:149-627",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:71-2001",
-        "cut_lines:407,705,1026,1364,1706"
-      ]
-    },
-    {
-      "book": "thessalonians1",
-      "chapter": 4,
-      "verse": 2,
-      "source_file": "000018.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000018.png",
-      "output_image": "data/hutter/verse_images/thessalonians1/004_002_000018.png",
-      "crop_box": {
-        "left": 104,
-        "top": 687,
+        "top": 492,
         "right": 672,
         "bottom": 1044
       },
@@ -1297,21 +1296,22 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:71-2001",
-        "cut_lines:407,705,1026,1364,1706"
+        "cut_lines:407,705,1026,1364,1706",
+        "manual_cut_override:510,1026,1220,1450,1706"
       ]
     },
     {
       "book": "thessalonians1",
       "chapter": 4,
-      "verse": 3,
+      "verse": 2,
       "source_file": "000018.png",
       "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000018.png",
-      "output_image": "data/hutter/verse_images/thessalonians1/004_003_000018.png",
+      "output_image": "data/hutter/verse_images/thessalonians1/004_002_000018.png",
       "crop_box": {
         "left": 104,
         "top": 1008,
         "right": 672,
-        "bottom": 1382
+        "bottom": 1238
       },
       "status": "cropped",
       "notes": [
@@ -1327,7 +1327,39 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:71-2001",
-        "cut_lines:407,705,1026,1364,1706"
+        "cut_lines:407,705,1026,1364,1706",
+        "manual_cut_override:510,1026,1220,1450,1706"
+      ]
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 4,
+      "verse": 3,
+      "source_file": "000018.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000018.png",
+      "output_image": "data/hutter/verse_images/thessalonians1/004_003_000018.png",
+      "crop_box": {
+        "left": 104,
+        "top": 1202,
+        "right": 672,
+        "bottom": 1468
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:3:13,4:1,4:2,4:3,4:4,4:5",
+        "page_contains_last_verse:3:13",
+        "image_size:930x2102",
+        "image_luma_mean:201.4",
+        "image_dark_ratio:0.1562",
+        "image_warmth:38.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:110-666",
+        "analysis_x:149-627",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:71-2001",
+        "cut_lines:407,705,1026,1364,1706",
+        "manual_cut_override:510,1026,1220,1450,1706"
       ]
     },
     {
@@ -1339,7 +1371,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/004_004_000018.png",
       "crop_box": {
         "left": 104,
-        "top": 1346,
+        "top": 1432,
         "right": 672,
         "bottom": 1724
       },
@@ -1357,7 +1389,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:71-2001",
-        "cut_lines:407,705,1026,1364,1706"
+        "cut_lines:407,705,1026,1364,1706",
+        "manual_cut_override:510,1026,1220,1450,1706"
       ]
     },
     {
@@ -1371,7 +1404,7 @@
         "left": 104,
         "top": 1688,
         "right": 672,
-        "bottom": 2019
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -1387,7 +1420,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:71-2001",
-        "cut_lines:407,705,1026,1364,1706"
+        "cut_lines:407,705,1026,1364,1706",
+        "manual_cut_override:510,1026,1220,1450,1706"
       ]
     },
     {
@@ -2159,9 +2193,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/005_014_000028.png",
       "crop_box": {
         "left": 66,
-        "top": 43,
+        "top": 137,
         "right": 613,
-        "bottom": 296
+        "bottom": 566
       },
       "status": "cropped",
       "notes": [
@@ -2175,7 +2209,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {
@@ -2187,9 +2222,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/005_015_000028.png",
       "crop_box": {
         "left": 66,
-        "top": 260,
+        "top": 530,
         "right": 613,
-        "bottom": 488
+        "bottom": 888
       },
       "status": "cropped",
       "notes": [
@@ -2203,7 +2238,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {
@@ -2215,9 +2251,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/005_016_000028.png",
       "crop_box": {
         "left": 66,
-        "top": 452,
+        "top": 852,
         "right": 613,
-        "bottom": 687
+        "bottom": 965
       },
       "status": "cropped",
       "notes": [
@@ -2231,7 +2267,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {
@@ -2243,35 +2280,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/005_017_000028.png",
       "crop_box": {
         "left": 66,
-        "top": 651,
-        "right": 613,
-        "bottom": 878
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:195.7",
-        "image_dark_ratio:0.1573",
-        "image_warmth:35.3",
-        "image_quality:yellowed_scan",
-        "hebrew_column:72-607",
-        "analysis_x:109-518",
-        "dark_threshold:160",
-        "whitespace_threshold:23",
-        "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
-      ]
-    },
-    {
-      "book": "thessalonians1",
-      "chapter": 5,
-      "verse": 18,
-      "source_file": "000028.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000028.png",
-      "output_image": "data/hutter/verse_images/thessalonians1/005_018_000028.png",
-      "crop_box": {
-        "left": 66,
-        "top": 842,
+        "top": 929,
         "right": 613,
         "bottom": 1047
       },
@@ -2287,21 +2296,22 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {
       "book": "thessalonians1",
       "chapter": 5,
-      "verse": 19,
+      "verse": 18,
       "source_file": "000028.png",
       "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000028.png",
-      "output_image": "data/hutter/verse_images/thessalonians1/005_019_000028.png",
+      "output_image": "data/hutter/verse_images/thessalonians1/005_018_000028.png",
       "crop_box": {
         "left": 66,
         "top": 1011,
         "right": 613,
-        "bottom": 1244
+        "bottom": 1268
       },
       "status": "cropped",
       "notes": [
@@ -2315,7 +2325,37 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
+      ]
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 19,
+      "source_file": "000028.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000028.png",
+      "output_image": "data/hutter/verse_images/thessalonians1/005_019_000028.png",
+      "crop_box": {
+        "left": 66,
+        "top": 1232,
+        "right": 613,
+        "bottom": 1346
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:195.7",
+        "image_dark_ratio:0.1573",
+        "image_warmth:35.3",
+        "image_quality:yellowed_scan",
+        "hebrew_column:72-607",
+        "analysis_x:109-518",
+        "dark_threshold:160",
+        "whitespace_threshold:23",
+        "content_y:61-2002",
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {
@@ -2327,7 +2367,7 @@
       "output_image": "data/hutter/verse_images/thessalonians1/005_020_000028.png",
       "crop_box": {
         "left": 66,
-        "top": 1208,
+        "top": 1310,
         "right": 613,
         "bottom": 1420
       },
@@ -2343,7 +2383,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {
@@ -2356,6 +2397,35 @@
       "crop_box": {
         "left": 66,
         "top": 1384,
+        "right": 613,
+        "bottom": 1536
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:195.7",
+        "image_dark_ratio:0.1573",
+        "image_warmth:35.3",
+        "image_quality:yellowed_scan",
+        "hebrew_column:72-607",
+        "analysis_x:109-518",
+        "dark_threshold:160",
+        "whitespace_threshold:23",
+        "content_y:61-2002",
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
+      ]
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 22,
+      "source_file": "000028.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000028.png",
+      "output_image": "data/hutter/verse_images/thessalonians1/005_022_000028.png",
+      "crop_box": {
+        "left": 66,
+        "top": 1500,
         "right": 613,
         "bottom": 1618
       },
@@ -2371,35 +2441,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
-      ]
-    },
-    {
-      "book": "thessalonians1",
-      "chapter": 5,
-      "verse": 22,
-      "source_file": "000028.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/thessalonians1/000028.png",
-      "output_image": "data/hutter/verse_images/thessalonians1/005_022_000028.png",
-      "crop_box": {
-        "left": 66,
-        "top": 1582,
-        "right": 613,
-        "bottom": 1840
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:195.7",
-        "image_dark_ratio:0.1573",
-        "image_warmth:35.3",
-        "image_quality:yellowed_scan",
-        "hebrew_column:72-607",
-        "analysis_x:109-518",
-        "dark_threshold:160",
-        "whitespace_threshold:23",
-        "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {
@@ -2411,9 +2454,9 @@
       "output_image": "data/hutter/verse_images/thessalonians1/005_023_000028.png",
       "crop_box": {
         "left": 66,
-        "top": 1804,
+        "top": 1582,
         "right": 613,
-        "bottom": 2020
+        "bottom": 1968
       },
       "status": "cropped",
       "notes": [
@@ -2427,7 +2470,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:61-2002",
-        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822"
+        "cut_lines:278,470,669,860,1029,1226,1402,1600,1822",
+        "manual_cut_override:548,870,947,1029,1250,1328,1402,1518,1600"
       ]
     },
     {

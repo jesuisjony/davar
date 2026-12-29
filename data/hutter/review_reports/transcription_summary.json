@@ -2,10 +2,10 @@
   "baseline_ref": "2fdb23cad",
   "books_image_reviewed": 27,
   "corrected_verses_by_review_status": {
-    "image_confirmed": 28,
-    "letters_confirmed": 92
+    "image_confirmed": 27,
+    "letters_confirmed": 355
   },
-  "crop_pages_corrected": 6,
+  "crop_pages_corrected": 28,
   "before": {
     "totals": {
       "hebrew_letters": 418576,
@@ -26,16 +26,16 @@
   },
   "after": {
     "totals": {
-      "hebrew_letters": 418821,
-      "non_nfc_verses": 324,
-      "tokens": 107781,
+      "hebrew_letters": 419179,
+      "non_nfc_verses": 322,
+      "tokens": 107849,
       "verses": 7943
     },
     "finding_counts": {
       "multi_page_extraction_review": 2,
-      "ocr_disagreement": 7467,
-      "pointing_punctuation_or_segmentation_disagreement": 424,
-      "pointing_unverified": 92,
+      "ocr_disagreement": 7425,
+      "pointing_punctuation_or_segmentation_disagreement": 457,
+      "pointing_unverified": 355,
       "possible_duplicated_verse": 2,
       "possible_duplicated_word": 180
     }
@@ -64,27 +64,27 @@
   },
   "mapping_after": {
     "book_count": 27,
-    "word_count": 107781,
-    "mapped_count": 106312,
-    "unresolved_count": 1469,
-    "coverage": 0.9863705105723644,
+    "word_count": 107849,
+    "mapped_count": 106329,
+    "unresolved_count": 1520,
+    "coverage": 0.9859062207345455,
     "mapping_method_counts": {
       "aligned_custom_name": 3,
-      "aligned_spelling_variant": 3142,
-      "attested_pointed_surface": 74557,
-      "attested_prefixed_form": 9178,
-      "attested_surface": 8672,
-      "contextual_custom_variant": 38,
-      "exact_custom_lemma": 2160,
-      "lexicon_lemma": 2124,
-      "manual_override": 2960,
-      "morphology_api_override": 2538,
-      "ocr_crosscheck": 577,
-      "same_verse_spelling": 164,
-      "unresolved": 1469,
-      "verse_context_custom": 199
+      "aligned_spelling_variant": 3113,
+      "attested_pointed_surface": 74860,
+      "attested_prefixed_form": 9058,
+      "attested_surface": 8631,
+      "contextual_custom_variant": 54,
+      "exact_custom_lemma": 2162,
+      "lexicon_lemma": 2102,
+      "manual_override": 2947,
+      "morphology_api_override": 2449,
+      "ocr_crosscheck": 566,
+      "same_verse_spelling": 161,
+      "unresolved": 1520,
+      "verse_context_custom": 223
     }
   },
-  "static_and_offline_verified_verses": 120,
+  "static_and_offline_verified_verses": 382,
   "transcription_accuracy": "Not measured: samples are selected for review and are not a representative gold corpus."
 }
