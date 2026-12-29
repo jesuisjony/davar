@@ -251,7 +251,8 @@ export function WordCard({
 		contextualGloss,
 	);
 	const senses = definitions.filter((value) => !isLongDefinition(value));
-	const gloss = contextualGloss ?? (verse && !isLoading ? senses[0] : undefined);
+	const gloss =
+		contextualGloss ?? (verse && !isLoading ? senses[0] : undefined);
 	const fullerMeaningItems = toMeaningItems(
 		orderedSenses([
 			...definitions.filter(isLongDefinition),
@@ -684,6 +685,10 @@ export function WordCard({
 														key={item.key}
 														style={{
 															whiteSpace: "pre-wrap",
+															unicodeBidi:
+																isRTL && sourceLanguage === "greek"
+																	? "plaintext"
+																	: undefined,
 															fontSize: "15px",
 															opacity: 0.85,
 															textAlign: "start",
@@ -754,7 +759,11 @@ export function WordCard({
 							{prefixItems.map((prefixItem, index) => {
 								const prefixId = prefixItem.value;
 								const entry = prefixEntries[prefixId];
-								const meanings = prefixMeanings(prefixId, language, entry?.meanings);
+								const meanings = prefixMeanings(
+									prefixId,
+									language,
+									entry?.meanings,
+								);
 								const translit =
 									language === "es"
 										? entry?.transliteration_es

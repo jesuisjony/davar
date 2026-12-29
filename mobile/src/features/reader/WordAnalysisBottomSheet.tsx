@@ -266,7 +266,6 @@ const createStyles = (
       fontSize: baseHebrewSize,
       color: colors.textHebrew,
       textAlign: "center",
-      writingDirection: "rtl",
       lineHeight: baseHebrewLineHeight,
     },
     hebrewQumran: {
@@ -1209,7 +1208,16 @@ const WordAnalysisBottomSheetComponent = (
                 onPress={handleCopyWord}
                 style={styles.headerWordPressable}
               >
-                <Text style={[styles.hebrew, isQumranTab && styles.hebrewQumran]}>
+                <Text
+                  style={[
+                    styles.hebrew,
+                    isQumranTab && styles.hebrewQumran,
+                    {
+                      writingDirection:
+                        word.source_language === "greek" ? "ltr" : "rtl",
+                    },
+                  ]}
+                >
                   {prefixSegments.prefixes.length > 0 && !isQumranTab ? (
                     <Text style={{ color: colors.textHebrew }}>
                       {`${prefixSegments.prefixes.join("")}${prefixSegments.root}`}

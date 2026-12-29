@@ -188,6 +188,23 @@ def test_colossians_preserves_printed_repetitions_only():
     assert "מוסד מוסד" in points.sub("", source[1, 23]["text_nikud"])
 
 
+def test_four_letters_preserve_printed_repetitions_and_verse_boundaries():
+    points = re.compile(r"[\u05b0-\u05bc\u05c1\u05c2]")
+
+    def text(book, chapter, verse):
+        source = dict(verses(read(ROOT / SOURCE / f"{book}.json")))
+        return points.sub("", source[chapter, verse]["text_nikud"])
+
+    assert "עמו ובחשך נתהלך נכזב" in text("john1", 1, 6)
+    assert text("philippians", 4, 15).endswith("כי־אם אתם לבדכם׃")
+    assert text("philippians", 4, 16).startswith("כי־גם בתסלוניקי")
+    assert "איש איש" in text("philippians", 2, 4)
+    assert "כן כן ואין אין" in text("james", 5, 12)
+    assert "ומטר ומטר" in text("james", 5, 17)
+    assert "אבן אבן" in text("peter1", 2, 6)
+    assert "מוסד מוסד" in text("peter1", 2, 6)
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
