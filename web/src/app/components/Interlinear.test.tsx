@@ -123,3 +123,11 @@ for (const book of ["genesis", "john"] as const) {
 		expect(loads).toBe(1);
 	});
 }
+
+test("a contextual gloss overrides only the available language at this position", () => {
+	const entries = { G1510: { en: "to be", fr: "être", es: "ser" } };
+	expect(resolveGloss(entries, "G1510", "fr", ["was", "était"])).toBe("était");
+	expect(resolveGloss(entries, "G1510", "es", ["was", "était"])).toBe("ser");
+	expect(resolveGloss(entries, "G1510", "he", ["was"])).toBe("was");
+	expect(resolveGloss(entries, "G1510", "en", null)).toBe("to be");
+});
