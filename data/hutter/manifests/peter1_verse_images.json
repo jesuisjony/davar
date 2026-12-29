@@ -14,7 +14,7 @@
       "output_image": "data/hutter/verse_images/peter1/001_001_000002.png",
       "crop_box": {
         "left": 79,
-        "top": 500,
+        "top": 427,
         "right": 636,
         "bottom": 767
       },
@@ -31,7 +31,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:518-2011",
-        "cut_lines:749,1079,1410,1665"
+        "cut_lines:749,1079,1410,1665",
+        "manual_cut_override:749,1079,1410,1665"
       ]
     },
     {
@@ -60,7 +61,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:518-2011",
-        "cut_lines:749,1079,1410,1665"
+        "cut_lines:749,1079,1410,1665",
+        "manual_cut_override:749,1079,1410,1665"
       ]
     },
     {
@@ -89,7 +91,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:518-2011",
-        "cut_lines:749,1079,1410,1665"
+        "cut_lines:749,1079,1410,1665",
+        "manual_cut_override:749,1079,1410,1665"
       ]
     },
     {
@@ -118,7 +121,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:518-2011",
-        "cut_lines:749,1079,1410,1665"
+        "cut_lines:749,1079,1410,1665",
+        "manual_cut_override:749,1079,1410,1665"
       ]
     },
     {
@@ -147,7 +151,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:518-2011",
-        "cut_lines:749,1079,1410,1665"
+        "cut_lines:749,1079,1410,1665",
+        "manual_cut_override:749,1079,1410,1665"
       ]
     },
     {

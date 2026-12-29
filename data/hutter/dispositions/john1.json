@@ -16,6 +16,2638 @@
       },
       "rationale": "Check both joins following ki.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:3d839d862f8098be",
+      "text_sha256": "de28e6870190abb58ce2eed13ff6acd755fce5caca4235c574a06928d6a3b8ed",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads היה מראשת אשר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:45f0e33c4e6dee84",
+      "text_sha256": "d54a149514d00b32aefb91e158d22c6900a2ad0d1e1a91837551509d2c1be0d7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads אשר היתה את־האב ונגלה לנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:df95c146b4fa95a2",
+      "text_sha256": "d54a149514d00b32aefb91e158d22c6900a2ad0d1e1a91837551509d2c1be0d7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads אשר היתה את־האב ונגלה לנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:1d94b9848080963f",
+      "text_sha256": "cf39b63e3d5ad0914b1d6fb972355b4f40c5a25eddec8a7804e2f6768fc388e3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads לכם תהי־חברה עמנו וחברתנו עם האב ועם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:cdb9cd5219dcef1f",
+      "text_sha256": "cf39b63e3d5ad0914b1d6fb972355b4f40c5a25eddec8a7804e2f6768fc388e3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads לכם תהי־חברה עמנו וחברתנו עם האב ועם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:9425da9e0b5365df",
+      "text_sha256": "d732cd660ee0f9cee7b36e8a93f2bfd7cb89bcbffc16c8a8bdac4458778e0381",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads אשר תמלא שמחתכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:4bb2c3181795a154",
+      "text_sha256": "d732cd660ee0f9cee7b36e8a93f2bfd7cb89bcbffc16c8a8bdac4458778e0381",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads אשר תמלא שמחתכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:f6ffc8675e3d9197",
+      "text_sha256": "ecdbd7cb3ace4f7b9eba8db194446c74c7c580fbdf5a131560f86d352476d5a9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads אתכם כי־אלהים אור. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:f13b533df59e1d31",
+      "text_sha256": "ecdbd7cb3ace4f7b9eba8db194446c74c7c580fbdf5a131560f86d352476d5a9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000002.png",
+        "sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61"
+      },
+      "rationale": "The print reads אתכם כי־אלהים אור. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:b1b8e467ff1c2558",
+      "text_sha256": "5ef4640de2a25a19646750ef18a823a4eec7a9638a7c09fb6f28123876406e4e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads לנו עמו ובחשך נתהלך נכזב ולא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:0344af41721f2b51",
+      "text_sha256": "5ef4640de2a25a19646750ef18a823a4eec7a9638a7c09fb6f28123876406e4e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads לנו עמו ובחשך נתהלך נכזב ולא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:f20f54851012bf6e",
+      "text_sha256": "092d095b9f42462f404e40a39452cb4d2349bc0d4c8f9e06610f72619eeb673d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads באור כמוהו יש־באור אז־יש־לנו חברה בינינו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:36e357ede022b52c",
+      "text_sha256": "092d095b9f42462f404e40a39452cb4d2349bc0d4c8f9e06610f72619eeb673d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads באור כמוהו יש־באור אז־יש־לנו חברה בינינו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:fe55b6d6ad141e4f",
+      "text_sha256": "33c3976256864ba738f02c2357ac49f7fa4970bf4a7991f7e12c6c9e46455388",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads נאמר כי־לא יש־לנו חטאה נתעה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:b287cb8b7ed15e5d",
+      "text_sha256": "33c3976256864ba738f02c2357ac49f7fa4970bf4a7991f7e12c6c9e46455388",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads נאמר כי־לא יש־לנו חטאה נתעה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:77bac4e924ebdec1",
+      "text_sha256": "96e931dbf32519262fffe1a81d1bf9948d2663c83acc52c141e91537b12cdcc4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads לנו את־החטאים ויטהרנו מכל־רשעה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:08f505c5156a9afd",
+      "text_sha256": "96e931dbf32519262fffe1a81d1bf9948d2663c83acc52c141e91537b12cdcc4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads לנו את־החטאים ויטהרנו מכל־רשעה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:aae4e4f96525e350",
+      "text_sha256": "b1a895ef6639d82a7e41e282b8b54ded61a1658c5cdcc18b0788f4c947cee97f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads איננו בנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:10dd37b11a9cfa08",
+      "text_sha256": "a55665c40137ee020804479401856ba4736c61ed58c218a4647c0cbd5792e535",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads אליכם פן תחטאו ואם תחטא איש. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:4541f7fef0c4fc7e",
+      "text_sha256": "a55665c40137ee020804479401856ba4736c61ed58c218a4647c0cbd5792e535",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000004.png",
+        "sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc"
+      },
+      "rationale": "The print reads אליכם פן תחטאו ואם תחטא איש. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:5f4aad2329788626",
+      "text_sha256": "39b14904abefb9ac6ae9800c5a7ed9623b860e6e374009b05aec02f052a0e6d0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads והוא הוה כפר על־חטאתינו ולא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:4934abd98a4998d7",
+      "text_sha256": "39b14904abefb9ac6ae9800c5a7ed9623b860e6e374009b05aec02f052a0e6d0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads והוא הוה כפר על־חטאתינו ולא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:23bf0d38615903ff",
+      "text_sha256": "57aaaea9137d0f0a70e09a69450cca1126ab16224876e0bc558545e956ecb013",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads ובזאת ידעים אנחנו כי־ידענוהו אם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:a5d5666b0252bb1f",
+      "text_sha256": "57aaaea9137d0f0a70e09a69450cca1126ab16224876e0bc558545e956ecb013",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads ובזאת ידעים אנחנו כי־ידענוהו אם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:c8a475c69a1329a1",
+      "text_sha256": "d940f9e5129bc354272cd646b4929cd772246b1ff9e241b4c10a9360cc02ae3f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads הוא ובאיש ההוא לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:9f0b612726debe2a",
+      "text_sha256": "d940f9e5129bc354272cd646b4929cd772246b1ff9e241b4c10a9360cc02ae3f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads הוא ובאיש ההוא לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:7e8feed3e2409d43",
+      "text_sha256": "c86b54187c8cb6a20c68448616aacc841fbbf6cc75335411ea3a654a8910c7b6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads אנחנו כי־בו הוים אנחנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:60a3605367b1034a",
+      "text_sha256": "c86b54187c8cb6a20c68448616aacc841fbbf6cc75335411ea3a654a8910c7b6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads אנחנו כי־בו הוים אנחנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:a348400dcf39566d",
+      "text_sha256": "88454a5ff75f23671ac31827856afa2265ca15524aa49ff62a922797d1d98712",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads בדרכיו במסלתיו בעקבותיו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:5e1adaec241ba744",
+      "text_sha256": "88454a5ff75f23671ac31827856afa2265ca15524aa49ff62a922797d1d98712",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads בדרכיו במסלתיו בעקבותיו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:2b1b323c81eead9f",
+      "text_sha256": "3085c8fb8ab08cc3f607292b73bd9881907a1dcf7a1a760d3cef4f3a84af97ef",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000009.png",
+        "sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0"
+      },
+      "rationale": "The print reads לכם מראשית המצוה הישנה יש־הדבר אשר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:4dac066e95f5b451",
+      "text_sha256": "d59c9b982115380f9318c351047146dd222a20b6776ea56452d910d06f531cee",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads כותב אני אליכם שהיא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:4c55897f5b6d8489",
+      "text_sha256": "d59c9b982115380f9318c351047146dd222a20b6776ea56452d910d06f531cee",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads כותב אני אליכם שהיא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:fb46a154b3a94a59",
+      "text_sha256": "5d163a981dae60246c72abcb0a75afcac44ea19ef0ad33ffc8f46697edb35cc0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads האמר כי־הוא באור. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:2807fd0e9c709eaf",
+      "text_sha256": "5d163a981dae60246c72abcb0a75afcac44ea19ef0ad33ffc8f46697edb35cc0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads האמר כי־הוא באור. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:4ba7246f365c7efd",
+      "text_sha256": "78b5443a3c4f698ae0341f06fd0ec5f2fd1ab92d948457b0c45bf2a498553264",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads האוהב את אחיו מעודד באור. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:57746616b660f6e7",
+      "text_sha256": "78b5443a3c4f698ae0341f06fd0ec5f2fd1ab92d948457b0c45bf2a498553264",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads האוהב את אחיו מעודד באור. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:ed443c1d799c6d4a",
+      "text_sha256": "4ba1daaf02df0d4a7d4d5bd5a5523c7f43a0fab18dc8e57068e5036e76e5cdaf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads ולא יודע איכה הולך. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:ce9c6092449efd80",
+      "text_sha256": "4ba1daaf02df0d4a7d4d5bd5a5523c7f43a0fab18dc8e57068e5036e76e5cdaf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads ולא יודע איכה הולך. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:93bdea901d215261",
+      "text_sha256": "940889dbaf9e595b44cc73190188b34089db88866a8b33f1f2bfadba0e74f66a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads אליכם הבנים כי־נשאו לכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:477175e4e60d3995",
+      "text_sha256": "940889dbaf9e595b44cc73190188b34089db88866a8b33f1f2bfadba0e74f66a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads אליכם הבנים כי־נשאו לכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:d661eff50a147303",
+      "text_sha256": "71cb38a9ba7f161dd4e4c1cedfa6109e516b46905c109afaa0304e60bd76111e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads היה מראשית כותב. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:bb1ac10248651e1b",
+      "text_sha256": "71cb38a9ba7f161dd4e4c1cedfa6109e516b46905c109afaa0304e60bd76111e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000011.png",
+        "sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745"
+      },
+      "rationale": "The print reads היה מראשית כותב. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:2979e35216c1c2ed",
+      "text_sha256": "b398f01ce694cbd768993ec2920749873c2a735cdecee4c06c7174a038b9b7ad",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The print reads אשר מראשית כתבתי אליכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:88edfcc5d91dd2e4",
+      "text_sha256": "b398f01ce694cbd768993ec2920749873c2a735cdecee4c06c7174a038b9b7ad",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The print reads אשר מראשית כתבתי אליכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:081180869bd5d1a6",
+      "text_sha256": "7e2ff79528a703485685a6a8ed252a4a48f683e81509a4a28c263d71cc003994",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The print reads את־העולם ולא את־דברי־העולם אם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:cb4528b323318513",
+      "text_sha256": "be5b711f0ddb7c7ae783aa95c8ae8e35ab5e1909eae7f065b929a00d010e39f3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The print reads כי־אם מן העולם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:948f26f0c2b7a1b5",
+      "text_sha256": "be5b711f0ddb7c7ae783aa95c8ae8e35ab5e1909eae7f065b929a00d010e39f3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The print reads כי־אם מן העולם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:70f1c92acdffd0c7",
+      "text_sha256": "88a57cd9d99bca4f378f61a6ff48834557565e9005489c31e53ccc4f4d6388d4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The print reads ותאותו והעושה את רצון. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:25442ecd6f07a2f2",
+      "text_sha256": "88a57cd9d99bca4f378f61a6ff48834557565e9005489c31e53ccc4f4d6388d4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The print reads ותאותו והעושה את רצון. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:3e07a53d6d60ee13",
+      "text_sha256": "38ba0cd697bbb35c8de22ab74961a953c648fe2311605e6df9ff4c7c340160e9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000013.png",
+        "sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621"
+      },
+      "rationale": "The first line reads בני עת קץ. The letters before יודעים on line four need a clearer impression. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:5cc7e54d80d68dab",
+      "text_sha256": "cc1e563659c405498fb4efb20e3c69c2d81561bce1f76d6c52bb722fa8548331",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads ואם היו ממנו באמת קמו עמנו כי־אם אשר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:2b8a79f72f001f0b",
+      "text_sha256": "cc1e563659c405498fb4efb20e3c69c2d81561bce1f76d6c52bb722fa8548331",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads ואם היו ממנו באמת קמו עמנו כי־אם אשר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:ce321ced79235085",
+      "text_sha256": "b87af8d204831ce835f5030f557a77ebb8ee6ef4da34ccdcf84116491c8bda7f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads ואתם לקחתם את. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:27d85e44bdcc4644",
+      "text_sha256": "b87af8d204831ce835f5030f557a77ebb8ee6ef4da34ccdcf84116491c8bda7f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads ואתם לקחתם את. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:d1d7a0a475230781",
+      "text_sha256": "5bc8f2f922ec1be83b73f629a6473fb30d35d5265a5f0b7cba6fd374b47d18e8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads את־אמת כי־אם כי־ידעתוה וכי־כל־כזב מאמת איננו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:8eb97be9b8b2f91d",
+      "text_sha256": "5bc8f2f922ec1be83b73f629a6473fb30d35d5265a5f0b7cba6fd374b47d18e8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads את־אמת כי־אם כי־ידעתוה וכי־כל־כזב מאמת איננו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:6ae019acc42fce90",
+      "text_sha256": "f6e08aafb5bd654125ccdc605b15d077ab4ed9a794ead6d4e9daff501b0a09cc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads הכוזב הלא המכחש כי־ישוע איננו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:1bf929d1f6ed3341",
+      "text_sha256": "f6e08aafb5bd654125ccdc605b15d077ab4ed9a794ead6d4e9daff501b0a09cc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads הכוזב הלא המכחש כי־ישוע איננו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:2d214087f3d2243a",
+      "text_sha256": "2ac79cb3af8cd0d7aaa18931a01a9488a95edf5c29f43391379905710ec2bf81",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads מכחש את־הבן לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:8a5c7980ef9cf533",
+      "text_sha256": "2ac79cb3af8cd0d7aaa18931a01a9488a95edf5c29f43391379905710ec2bf81",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads מכחש את־הבן לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 24,
+      "finding_id": "hutter:373b0c7697d3ed80",
+      "text_sha256": "946446c95b8a6fe291a1b8da09e40c8a4b12f7ec15707f8d283804eb9dac991c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads אשר מראשית שמעתם גם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 24,
+      "finding_id": "hutter:cac5b3e9e0c34731",
+      "text_sha256": "946446c95b8a6fe291a1b8da09e40c8a4b12f7ec15707f8d283804eb9dac991c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000015.png",
+        "sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9"
+      },
+      "rationale": "The print reads אשר מראשית שמעתם גם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 25,
+      "finding_id": "hutter:ac5fa8ab1d898891",
+      "text_sha256": "1a360845f00e5ec1373ad06f408a8de348a1c2e44a2a708926374d72ac2cd4f2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads חיי עולם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 25,
+      "finding_id": "hutter:f1f21024ed6a5c02",
+      "text_sha256": "1a360845f00e5ec1373ad06f408a8de348a1c2e44a2a708926374d72ac2cd4f2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads חיי עולם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 26,
+      "finding_id": "hutter:57442f8b373e3871",
+      "text_sha256": "25a00e1bfa54d058d0c3496ede166fbf99735b68f64ba6f1feb398c2ae00ac81",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads אליכם על־מתעיכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 26,
+      "finding_id": "hutter:8de336d0c6419f46",
+      "text_sha256": "25a00e1bfa54d058d0c3496ede166fbf99735b68f64ba6f1feb398c2ae00ac81",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads אליכם על־מתעיכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 27,
+      "finding_id": "hutter:fbe0baa0bae536f1",
+      "text_sha256": "035719477805f980f49fa4cd5db7da29a65e3efefee825055d234fa1261c8898",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads ילמדכם כי־אם איך המשחה הזאת מלמדה אתכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 27,
+      "finding_id": "hutter:7021e38785915524",
+      "text_sha256": "035719477805f980f49fa4cd5db7da29a65e3efefee825055d234fa1261c8898",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads ילמדכם כי־אם איך המשחה הזאת מלמדה אתכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 28,
+      "finding_id": "hutter:384160882db73339",
+      "text_sha256": "c844c67e1b1fd85ada747ce839b11ad07349e7d66da4aadd3c9e2a078c8f1b36",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads אשר אם יגלה תהי לנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 28,
+      "finding_id": "hutter:992e5747729529c8",
+      "text_sha256": "c844c67e1b1fd85ada747ce839b11ad07349e7d66da4aadd3c9e2a078c8f1b36",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads אשר אם יגלה תהי לנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 29,
+      "finding_id": "hutter:503a810104f47307",
+      "text_sha256": "faac9e7eacddcffa371412a9871c660076d54dc7e5caff4f0c04d7ffe2764115",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads הוא דעו כי־כל־העושה את־צדקה נולד. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 29,
+      "finding_id": "hutter:2c80802d83a97370",
+      "text_sha256": "faac9e7eacddcffa371412a9871c660076d54dc7e5caff4f0c04d7ffe2764115",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads הוא דעו כי־כל־העושה את־צדקה נולד. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:a02d77c4fe5c4fdb",
+      "text_sha256": "d2364c52bcfa3a1185d97c9af9a3e590ef0ea012084f0b957d2c119d87f8278d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000017.png",
+        "sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7"
+      },
+      "rationale": "The print reads חזו כמה אהבה נתן לנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:d974235863917b18",
+      "text_sha256": "7fcbfd128d0d52b2b7f34698d2bbf9c0a0e8850c29b80f69ce855ab042a8310a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads נהיה כי־נביטהו מפנים אל־פנים כמהו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:cfe42f501473c466",
+      "text_sha256": "7fcbfd128d0d52b2b7f34698d2bbf9c0a0e8850c29b80f69ce855ab042a8310a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads נהיה כי־נביטהו מפנים אל־פנים כמהו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:34fa72d792cf8573",
+      "text_sha256": "5978a1c7d2aa5007d030a64c4587b7f6174853b50eb098572935740f599dd88a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads וכל־אשר יש־לו התקוה כזאת אליו מקדיש את־נפשו כמו אשר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:f06e5894522ff979",
+      "text_sha256": "5978a1c7d2aa5007d030a64c4587b7f6174853b50eb098572935740f599dd88a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads וכל־אשר יש־לו התקוה כזאת אליו מקדיש את־נפשו כמו אשר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:306876d04230c7a5",
+      "text_sha256": "0ceafa5ad2a13a5f2866dead25af7b684d06ef445fe5583f2ad53af52e49ef35",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads כל־אשר עושה את־החטאה גם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:07c9a356d8ddd81b",
+      "text_sha256": "0ceafa5ad2a13a5f2866dead25af7b684d06ef445fe5583f2ad53af52e49ef35",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads כל־אשר עושה את־החטאה גם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:fa6d12903e41d410",
+      "text_sha256": "6dd1492208170f3b9a41c63183ea6afadad4181c1cf03603c6e4b72189a09053",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads את־חטאתינו וחטאה איננו בו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:26355a9c3a136b1b",
+      "text_sha256": "6dd1492208170f3b9a41c63183ea6afadad4181c1cf03603c6e4b72189a09053",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads את־חטאתינו וחטאה איננו בו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:3b0033ee3cde0178",
+      "text_sha256": "146c46f124b10d8bf769a99f763e56d6f955051f898da8bbc09582638d08e209",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads כל־אשר עומד. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:486180ec3268c95b",
+      "text_sha256": "146c46f124b10d8bf769a99f763e56d6f955051f898da8bbc09582638d08e209",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads כל־אשר עומד. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:9cdf27ed5214a1a7",
+      "text_sha256": "1541af83fef418b1d9d1c60e39b911faa1e613d7dcfc82d8dcdb96adcc56b815",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads לא יתעה אתכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:ad3e81fe370ad08b",
+      "text_sha256": "1541af83fef418b1d9d1c60e39b911faa1e613d7dcfc82d8dcdb96adcc56b815",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads לא יתעה אתכם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:703165c427f04cd3",
+      "text_sha256": "5fe71e13c56f7760169e1813b35d0de76e5067b3d6948d89d44e642bf6739f5a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads העושה חטאה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:ed851bb0fe2836b0",
+      "text_sha256": "5fe71e13c56f7760169e1813b35d0de76e5067b3d6948d89d44e642bf6739f5a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000019.png",
+        "sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb"
+      },
+      "rationale": "The print reads העושה חטאה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:00a3735e0eb85500",
+      "text_sha256": "51d9968ca82d79c50dfebcb1b009cf8b18011218bf5dcef4b49fc3a881a2b630",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads לא עושה כי־זרעו מעודד בו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:e126bc11ee0adcff",
+      "text_sha256": "51d9968ca82d79c50dfebcb1b009cf8b18011218bf5dcef4b49fc3a881a2b630",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads לא עושה כי־זרעו מעודד בו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:d545bb1f673579ed",
+      "text_sha256": "371643a688e8aade99bb43e45af835bd4fb67259cccfb08e695c41225d19ea30",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads בזאת נגלים בני־אלהים מבני השטן. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:d31cf7e0a364a615",
+      "text_sha256": "371643a688e8aade99bb43e45af835bd4fb67259cccfb08e695c41225d19ea30",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads בזאת נגלים בני־אלהים מבני השטן. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:82a90a4fcf6029f8",
+      "text_sha256": "d43e29c7562c7c09923a0580a1239b18ddd4d6bcdd7e185f8458476cb1b3450c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads היא הבשורה אשר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:d20ad99e65036bf1",
+      "text_sha256": "897cc9e897a3eeef707df1b801e1b607566fdad80e3cefe75ac4bf506e042cb0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads אשר מרע היה והרג את־אחיו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:2c2fd992abf29783",
+      "text_sha256": "7c653698a8a1e148a415745eacfde7f713643d65846c79d79cdeb989776bbe2e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads אם ישנאכם העולם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:cc4b9691f2177aef",
+      "text_sha256": "d17d02d7a0e4c47b75177acf595540fece82605b393b2b29b6e81545bda7bf66",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The second line reads אל־החיים כי־אוהבים אנחנו. The verb following ידענו remains indistinct. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:e54a441c769d2a1a",
+      "text_sha256": "b8c1e797dc30e4bf346d97fa35397b227bbccd86c25bf72109f89d93d5cb9a53",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000021.png",
+        "sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398"
+      },
+      "rationale": "The print reads הוא וידעתם כי־כל־מרצח לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:08e7cc3fd6d13393",
+      "text_sha256": "389938fa3ccbdb2032cfed098d93ce1b887b0934920c3c7eb22f377f04205894",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads לשום את־נפשותינו על־אחינו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:2cddd95cce73b26a",
+      "text_sha256": "3d3121e9bde2d149f46c8897b5c169aeabb37d3887fa985be19584bbb9e4eb58",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads הוא ויסגור את־רחמיו ממנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:c65378e206f4d9b2",
+      "text_sha256": "3d3121e9bde2d149f46c8897b5c169aeabb37d3887fa985be19584bbb9e4eb58",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads הוא ויסגור את־רחמיו ממנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:13e6dc2a06b51361",
+      "text_sha256": "9289a2a0b65e5022dbb6cb41cee0faf1d8d724d3599492e1000d1ff6d98d059c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads בדבר ולא בלשון כי־אם במעשה ובאמת. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:76fa648ec69cb9e6",
+      "text_sha256": "19b80ed432a9622e1c367888594115f044a9e0cd27a935cc3408ad038f77365c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads אנחנו ולפניו נבטיח את לבבנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:4029573544bd9a54",
+      "text_sha256": "19b80ed432a9622e1c367888594115f044a9e0cd27a935cc3408ad038f77365c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads אנחנו ולפניו נבטיח את לבבנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:67cf4a4ae1649d14",
+      "text_sha256": "e4d96758211c824183e9c740c5717fc0177bdeed604ebf44654e087449a211e0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads לבבנו יחב אותנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:ec89a1e92a4f7210",
+      "text_sha256": "e4d96758211c824183e9c740c5717fc0177bdeed604ebf44654e087449a211e0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads לבבנו יחב אותנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:8d70519f8a90ff14",
+      "text_sha256": "840df48054128dbc9ff4ddb26f7e8901b71927a22f0305fc7dc91a5935c6edb8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads אותנו בטחון נבטח אל־אלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:e64f20d7de333249",
+      "text_sha256": "840df48054128dbc9ff4ddb26f7e8901b71927a22f0305fc7dc91a5935c6edb8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads אותנו בטחון נבטח אל־אלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:824bed8f201623ed",
+      "text_sha256": "a8296041f416dd8ef46b29c451f3d93476d95155935cdce053d6213b326edbab",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads נשאל נקח ממנו כי־את־מצותיו שומרים והרצוי לפניו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:7f88e7a5701bf295",
+      "text_sha256": "a8296041f416dd8ef46b29c451f3d93476d95155935cdce053d6213b326edbab",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000023.png",
+        "sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295"
+      },
+      "rationale": "The print reads נשאל נקח ממנו כי־את־מצותיו שומרים והרצוי לפניו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 23,
+      "finding_id": "hutter:6bc2a65c5d756282",
+      "text_sha256": "b4cceab944a8c28a214cf675807046f63e06f9626f265d830454889e7000e2f4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads צוה אותנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 23,
+      "finding_id": "hutter:81a643a8b6a7a91b",
+      "text_sha256": "b4cceab944a8c28a214cf675807046f63e06f9626f265d830454889e7000e2f4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads צוה אותנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 24,
+      "finding_id": "hutter:c881d6853e7997b8",
+      "text_sha256": "9f446fa04ec3fb7f1e4f1c7eb4f6e8ee3345cc1f20152ce152b45ae15aa6b89e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads ובזאת יודעים אנחנו כי־מעודד בנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 24,
+      "finding_id": "hutter:95a8f7b518d95315",
+      "text_sha256": "9f446fa04ec3fb7f1e4f1c7eb4f6e8ee3345cc1f20152ce152b45ae15aa6b89e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads ובזאת יודעים אנחנו כי־מעודד בנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:e28d3dde80afc737",
+      "text_sha256": "dd12dc79c7fc4cefa26e876569b602640f6e865f30b320c4eaf2a4e98fd3f3d6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads בבשר מאלהים הוא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:15fa0511859be85c",
+      "text_sha256": "dd12dc79c7fc4cefa26e876569b602640f6e865f30b320c4eaf2a4e98fd3f3d6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads בבשר מאלהים הוא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:de888c36a19b3264",
+      "text_sha256": "d2c29c742877efc49ef9c3a6c6dd243207db42c9db8f3fd88c1a4b4d5271136b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads שמעתם כי־תבוא וכעת בעולם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:d4a643977808ed1c",
+      "text_sha256": "d2c29c742877efc49ef9c3a6c6dd243207db42c9db8f3fd88c1a4b4d5271136b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000025.png",
+        "sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950"
+      },
+      "rationale": "The print reads שמעתם כי־תבוא וכעת בעולם. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:1397142a9f3ce2c2",
+      "text_sha256": "aad60b89d5311efe6509e4954806f6026dd63cf7cbd12d7c2a711db9f9912577",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads מאלהים הויים בני. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:95eb111cfdb51687",
+      "text_sha256": "aad60b89d5311efe6509e4954806f6026dd63cf7cbd12d7c2a711db9f9912577",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads מאלהים הויים בני. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:ab23f35e25b57926",
+      "text_sha256": "e70b059be5d993711dca8417f8d085970b32d2d5296a94946d9c2c3980de1b5c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads אלה מעולם המה על־כן מעולם מדברים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:0d9c50210cf40b2f",
+      "text_sha256": "e70b059be5d993711dca8417f8d085970b32d2d5296a94946d9c2c3980de1b5c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads אלה מעולם המה על־כן מעולם מדברים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:a68c0971dec09987",
+      "text_sha256": "7f6eeeb0f999f720dac86e51baff19d58ea2d5134362477b5de3de0b93483b15",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads מאלהים הויים אשר יודע את־אלהים שומע. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:a8688dcb89bd6f1a",
+      "text_sha256": "7f6eeeb0f999f720dac86e51baff19d58ea2d5134362477b5de3de0b93483b15",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads מאלהים הויים אשר יודע את־אלהים שומע. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:299812c1293b4c0a",
+      "text_sha256": "f857f48d425720f9e86d9a904b7fc0a126e0ff50710b3badd593d61b6741e9f3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads אהובי נאהב נא איש. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:0c274192d904c298",
+      "text_sha256": "f857f48d425720f9e86d9a904b7fc0a126e0ff50710b3badd593d61b6741e9f3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads אהובי נאהב נא איש. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:8f56df65c496dad5",
+      "text_sha256": "ddea8b826760b5516d1fa867da2b47d6e5ff8d29562313dd67f3dc243ec78485",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads אוהב את רעהו לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:a50d53d09e1338c3",
+      "text_sha256": "ddea8b826760b5516d1fa867da2b47d6e5ff8d29562313dd67f3dc243ec78485",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads אוהב את רעהו לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:251e5eba7bea62e9",
+      "text_sha256": "d7f4b7e68ed0d330641918649d4fc0564019e91cbb277ee9f5a2b684647edd5e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads בזאת נגלתה אהבת. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:35f37494fe5e31dd",
+      "text_sha256": "d7f4b7e68ed0d330641918649d4fc0564019e91cbb277ee9f5a2b684647edd5e",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads בזאת נגלתה אהבת. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:578c731c2a12ad07",
+      "text_sha256": "7daac2a1041cd1385dd134218fc5a208c6ac85f7535109781de6a261adedc687",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads את־אלהים כי־אם כי־הוא אהבנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:09aa0768b9776f03",
+      "text_sha256": "7daac2a1041cd1385dd134218fc5a208c6ac85f7535109781de6a261adedc687",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000027.png",
+        "sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f"
+      },
+      "rationale": "The print reads את־אלהים כי־אם כי־הוא אהבנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:2ecc9341dae61ecc",
+      "text_sha256": "55ee683093fa72f1296f04aff876e99fea4ca2b317c576adf930a1956f652f89",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads אלהים גם־אנחנו חובים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:11f63c69e9881a81",
+      "text_sha256": "1260a2420d28db21099c0d999da558532d3ce8b748edbb459209bfac0239549c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads את־אלהים איש. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:460d9a8b8864f51a",
+      "text_sha256": "04628f8d573882692d1391ca4b761639ba7286a087e3cbd6a5bb27e16040c552",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads בנו כי־מרוחו נתן לנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:0147ca79edde7626",
+      "text_sha256": "04628f8d573882692d1391ca4b761639ba7286a087e3cbd6a5bb27e16040c552",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads בנו כי־מרוחו נתן לנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:e0cb61f082b44ab2",
+      "text_sha256": "585c147d848dfba298f9f45fb125458420ddb13f6725e4fe2e4b275c868043cf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads ומעידים כי־האב שלח. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:090ef19f412d5d89",
+      "text_sha256": "02c51e04d59f4746ecfeadb508669d38bd7722c202453b2b9e260c1cd4f65436",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads והוא באלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:06e0df5515b4b22f",
+      "text_sha256": "02c51e04d59f4746ecfeadb508669d38bd7722c202453b2b9e260c1cd4f65436",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads והוא באלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:4465b123306dfcb5",
+      "text_sha256": "e3b7d9ee0f0ee7c3601a586f459078b56d82efb04fbe24a7db3d79c8fefced29",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads ואנחנו האמנו וידענו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:c70d9ba703354268",
+      "text_sha256": "e3b7d9ee0f0ee7c3601a586f459078b56d82efb04fbe24a7db3d79c8fefced29",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads ואנחנו האמנו וידענו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:6a360a67f9cd22c2",
+      "text_sha256": "5bdbee9fc31d48c54bc6f7d8dfc6c0ce01e4efee16af78ed6d794d2dc022f29f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads דין כי־כמוהו הוה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:bd7c8e723ba848a7",
+      "text_sha256": "5bdbee9fc31d48c54bc6f7d8dfc6c0ce01e4efee16af78ed6d794d2dc022f29f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000029.png",
+        "sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade"
+      },
+      "rationale": "The print reads דין כי־כמוהו הוה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:3e4c697b5ed56b68",
+      "text_sha256": "02ff6cba941fcad8aab876e0b34b1537258d0854baa0b220b4ce5e178f8a7236",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads ויראה איננה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:cf6e80b4b66a8a1e",
+      "text_sha256": "02ff6cba941fcad8aab876e0b34b1537258d0854baa0b220b4ce5e178f8a7236",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads ויראה איננה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:45e8ef559eb64edd",
+      "text_sha256": "0e4ef47b6f04ccba8dd47d217ee0b55d1d12e73bb0e6105f233b5f1b676b2bcc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads אוהבים אותו כי־הוא בראשונה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:ccb9f3b5880e8bdf",
+      "text_sha256": "0e4ef47b6f04ccba8dd47d217ee0b55d1d12e73bb0e6105f233b5f1b676b2bcc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads אוהבים אותו כי־הוא בראשונה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 20,
+      "finding_id": "hutter:8a8a067e16d5e682",
+      "text_sha256": "ffc0767bf351ba144a5d5a47b3303b5580db1b975ef762d1b4f8b9788f354b05",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads אם איש יאמר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 20,
+      "finding_id": "hutter:28867a8c376af145",
+      "text_sha256": "ffc0767bf351ba144a5d5a47b3303b5580db1b975ef762d1b4f8b9788f354b05",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads אם איש יאמר. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:26b09888386a9394",
+      "text_sha256": "0fda3877d2d91acae358a8bff9fd0989bb136a5c4e219739c192cf271f731372",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads גם יאהב את־אחיו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:9348b1b002d695e9",
+      "text_sha256": "0fda3877d2d91acae358a8bff9fd0989bb136a5c4e219739c192cf271f731372",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads גם יאהב את־אחיו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:8490cf6830e5ebf4",
+      "text_sha256": "aa3b341496e5de94e6a56adca80484f16f977accdfd767c9e4c747ad0ee5b5ab",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads המשיח נולד מאלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:064f51fb2747c238",
+      "text_sha256": "aa3b341496e5de94e6a56adca80484f16f977accdfd767c9e4c747ad0ee5b5ab",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads המשיח נולד מאלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:a1d1528d3e51d407",
+      "text_sha256": "c55bffee2dd9fcfe1e592557d8ffe92d7bda1767db6bbb5f8fe397f67829fd56",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads ידענו כי־נאהב את־בני אלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:d9c75d778206853d",
+      "text_sha256": "c55bffee2dd9fcfe1e592557d8ffe92d7bda1767db6bbb5f8fe397f67829fd56",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000031.png",
+        "sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6"
+      },
+      "rationale": "The print reads ידענו כי־נאהב את־בני אלהים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:cdd793d0955b3e90",
+      "text_sha256": "e66dc7f10b9ce1c42fafd624d2f0c31d28f1db6202bbaf09c99e409382712959",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads אין כבדות הנה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:5020c5c7a6fb6b4f",
+      "text_sha256": "e66dc7f10b9ce1c42fafd624d2f0c31d28f1db6202bbaf09c99e409382712959",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads אין כבדות הנה. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:375c98c5813ba423",
+      "text_sha256": "815f176bfd67d96b3ca97db49886953b7a585baf0f69513c407a974125632646",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads מאלהים גבר על־העולם והנצח הגובר על־העולם היא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:f0a8231ced5c715d",
+      "text_sha256": "815f176bfd67d96b3ca97db49886953b7a585baf0f69513c407a974125632646",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads מאלהים גבר על־העולם והנצח הגובר על־העולם היא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:33cf30013d64347e",
+      "text_sha256": "55749c7fb79ddee8bfe9252ac989a8d047faf96caddf852481c865c6cab41cb6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads הוא הגובר על־העולם הלא המאמין. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:2a129d25172a4603",
+      "text_sha256": "55749c7fb79ddee8bfe9252ac989a8d047faf96caddf852481c865c6cab41cb6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads הוא הגובר על־העולם הלא המאמין. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:ac9ab49a2ce35d1d",
+      "text_sha256": "00234bad311cef28b4a9b3e801ecb36a210a57c9bcce0faea42ea2c636cee67b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads במים (ורוח) ודם ישוע. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:da16a718f6826950",
+      "text_sha256": "00234bad311cef28b4a9b3e801ecb36a210a57c9bcce0faea42ea2c636cee67b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads במים (ורוח) ודם ישוע. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:aa52fa43a0d02192",
+      "text_sha256": "d0164b970d6301c61174b96717795f5dfcc94a709a8e89c02fe7c1bcfbadddd7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads (כי־שלושה הוים המעידים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:4489be80d8b77296",
+      "text_sha256": "d0164b970d6301c61174b96717795f5dfcc94a709a8e89c02fe7c1bcfbadddd7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads (כי־שלושה הוים המעידים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:933aa1c5cc310f09",
+      "text_sha256": "605dbd747096169f89c21d3a01bfa6f6672106504491970f8836a03eacd3cac6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads ושלוש הות המעידות בארץ. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:02a58de9968937fb",
+      "text_sha256": "605dbd747096169f89c21d3a01bfa6f6672106504491970f8836a03eacd3cac6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000033.png",
+        "sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec"
+      },
+      "rationale": "The print reads ושלוש הות המעידות בארץ. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:a6f33acab9b24c30",
+      "text_sha256": "b050ab66ac96bcb5dc1c29e5874fac11f532c22db34281c199b9297871c7536c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads אשר העידנה על־בנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:73ca438a851e637e",
+      "text_sha256": "b050ab66ac96bcb5dc1c29e5874fac11f532c22db34281c199b9297871c7536c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads אשר העידנה על־בנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:5c0847d2be6b0795",
+      "text_sha256": "544d1a254c11530dd0c6be1735e0ff0bb739c616670df952b0f3a0a61417540b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads המאמין בבן־אלהים יש־לו עדות בנפשו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:98abe33f43bd19f2",
+      "text_sha256": "c079b3342b992afc1aa32c81c4447113ce39bf1f6bd55e69eb793ebd2410e32c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads היא העדות כי־האלהים נתן. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:d854a5bb9f28a1d8",
+      "text_sha256": "c079b3342b992afc1aa32c81c4447113ce39bf1f6bd55e69eb793ebd2410e32c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads היא העדות כי־האלהים נתן. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:03b408c501149888",
+      "text_sha256": "92cc4afc5244dd147fb8c8fd31f9eaa483356787eb15cc8df37c33a29455fb3c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads החיים ואשר לא יש לו בן־אלהים גם לא יהיו לו החיים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:2af868ed378fb6a8",
+      "text_sha256": "92cc4afc5244dd147fb8c8fd31f9eaa483356787eb15cc8df37c33a29455fb3c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads החיים ואשר לא יש לו בן־אלהים גם לא יהיו לו החיים. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:a0b32ca4f6e007b1",
+      "text_sha256": "f080858cd315bd4c112ac2bebc61b956f1a1f31446963efa4d0760455a3e301d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads את האלה כתבתי. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:4836ac86bb78dd3c",
+      "text_sha256": "f080858cd315bd4c112ac2bebc61b956f1a1f31446963efa4d0760455a3e301d",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads את האלה כתבתי. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:a7c87188e634416f",
+      "text_sha256": "3060498a15543cd7d3bbac76ec7293d7cf68e696eaf17ea6a89195f62b2023e0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads הבטחון אשר יש־לנו אליו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:1062d13b7c7fab63",
+      "text_sha256": "3060498a15543cd7d3bbac76ec7293d7cf68e696eaf17ea6a89195f62b2023e0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000035.png",
+        "sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748"
+      },
+      "rationale": "The print reads הבטחון אשר יש־לנו אליו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:997e284f58b2e9ca",
+      "text_sha256": "e3466aa12531c8e405a19194d2665b454acb97e147d45393b1ccab62ac449445",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads ממנו את־כל־משאלות לבנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:8f575034fd057fb1",
+      "text_sha256": "e3466aa12531c8e405a19194d2665b454acb97e147d45393b1ccab62ac449445",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads ממנו את־כל־משאלות לבנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:8a39a31740dc0b42",
+      "text_sha256": "1b94464391b14ed00110a27238b0b8f54914f56634be86ce426174e13cbea83f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads למות ועליה אינני אומר לשאול. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:c50a4a49fae8b111",
+      "text_sha256": "1b94464391b14ed00110a27238b0b8f54914f56634be86ce426174e13cbea83f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads למות ועליה אינני אומר לשאול. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:7e77b7acf7c0a5ba",
+      "text_sha256": "dd93f92cd91257c70fccd2fc85510c8f273595db92e5dceaefd2d4f7b3825059",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads כל־עולה חטאה היא ויש חטאה לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:6a537404b3f17a81",
+      "text_sha256": "dd93f92cd91257c70fccd2fc85510c8f273595db92e5dceaefd2d4f7b3825059",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads כל־עולה חטאה היא ויש חטאה לא. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:7e6631ce58497dbc",
+      "text_sha256": "2b7e3544a358edaa8bcd75c93c9a2bd469120d530f42db8ae3a2b0db32a6cd8b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads את־נפשו והשטן הרע איננו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:b08e6569a56c247c",
+      "text_sha256": "2b7e3544a358edaa8bcd75c93c9a2bd469120d530f42db8ae3a2b0db32a6cd8b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads את־נפשו והשטן הרע איננו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:00dee406ca7281de",
+      "text_sha256": "384188e9e2cd1cda84a2a6075ecd6d8a0e8718f359ad4d30e3f279125099b8c2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000037.png",
+        "sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb"
+      },
+      "rationale": "The print reads ידענו כי־מאלהים אנחנו. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:01287302d5c4dc71",
+      "text_sha256": "a5ac76d3337dc9ad719378cdd68d38656f9ebf89940a0e3ce79f8c0ccb018f5a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000039.png",
+        "sha256": "d744a4ca47f830f418d0f7b497f2ed8b6ac0dd7683d1946ef4569f7a52749a2c"
+      },
+      "rationale": "The print reads נדע את אלהי אמת והויים אנחנו באמת. The fine points remain unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:3e127f4b7b0bf3ee",
+      "text_sha256": "a5ac76d3337dc9ad719378cdd68d38656f9ebf89940a0e3ce79f8c0ccb018f5a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john1/000039.png",
+        "sha256": "d744a4ca47f830f418d0f7b497f2ed8b6ac0dd7683d1946ef4569f7a52749a2c"
+      },
+      "rationale": "The print reads נדע את אלהי אמת והויים אנחנו באמת. The fine points remain unverified.",
+      "disposition": "blocked"
     }
   ]
 }

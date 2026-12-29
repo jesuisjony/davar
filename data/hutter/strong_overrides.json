@@ -507,6 +507,14 @@
     "forms": ["אִתָּנוּ", "אַתָּנוּ"],
     "strong": "H854",
     "prefixes": [],
+    "references": [
+      {"book": "acts", "chapter": 1, "verse": 21},
+      {"book": "corinthians1", "chapter": 1, "verse": 18},
+      {"book": "luke", "chapter": 24, "verse": 29},
+      {"book": "matthew", "chapter": 1, "verse": 23},
+      {"book": "matthew", "chapter": 20, "verse": 12},
+      {"book": "thessalonians2", "chapter": 1, "verse": 7}
+    ],
     "reason": "Image-reviewed Hutter spelling in 1 Corinthians 1:18; similar OCR confusions with אוֹתָנוּ and אַתֶּם were corrected in their source verses."
   },
   {
@@ -955,10 +963,9 @@
     "strong": "H6466",
     "prefixes": [],
     "references": [
-      {"book": "james", "chapter": 5, "verse": 17},
       {"book": "john", "chapter": 6, "verse": 28}
     ],
-    "reason": "Image-confirmed derived forms of פָּעַל in James 5:17 and John 6:28; Matthew 25:15 instead prints ויסע."
+    "reason": "Image-confirmed derived form of פָּעַל in John 6:28; Matthew 25:15 instead prints ויסע."
   },
   {
     "forms": ["פִּעֳלִים", "פֹּעֲלִים"],
@@ -3215,11 +3222,6 @@
     "reason": "Image-confirmed form of יָכֹל, be able, in 1 Corinthians 10:13."
   },
   {
-    "forms": ["תְּכַלּוּ"], "strong": "H3615", "prefixes": [],
-    "references": [{"book": "james", "chapter": 4, "verse": 3}],
-    "reason": "Image-confirmed form of כָּלָה, consume or spend, in James 4:3."
-  },
-  {
     "forms": ["תָּמְמוּ", "תָּמֵמוּ"], "strong": "H8552", "prefixes": [],
     "reason": "Image-confirmed plural forms of תָּמַם, be completed."
   },
@@ -3339,11 +3341,6 @@
     "reason": "Image-confirmed form of שָׁקַד, keep watch or remain awake."
   },
   {
-    "forms": ["נִשְׁמוֹר"], "strong": "H8104", "prefixes": [],
-    "references": [{"book": "john1", "chapter": 5, "verse": 2}],
-    "reason": "Image-confirmed first-person plural form of שָׁמַר, keep or observe."
-  },
-  {
     "forms": ["לְרָגְמֵם"], "strong": "Hl/H7275", "prefixes": ["Hl"],
     "references": [{"book": "john", "chapter": 11, "verse": 8}],
     "reason": "Image-confirmed suffixed infinitive of רָגַם, stone them."
@@ -3397,11 +3394,6 @@
     "forms": ["נוֹצָב"], "strong": "H5324", "prefixes": [],
     "references": [{"book": "luke", "chapter": 1, "verse": 21}],
     "reason": "Image-confirmed participial form of נָצַב, standing or waiting."
-  },
-  {
-    "forms": ["כּוֹזֵב"], "strong": "H3576", "prefixes": [],
-    "references": [{"book": "john1", "chapter": 4, "verse": 20}],
-    "reason": "Image-confirmed participle of כָּזַב, a liar."
   },
   {
     "forms": ["מוּשָׂם"], "strong": "H7760", "prefixes": [],
@@ -3484,11 +3476,6 @@
     "reason": "Image-confirmed suffixed form of נֶפֶשׁ, herself or her soul."
   },
   {
-    "forms": ["יִשְׁפְּרוּ"], "strong": "H8232", "prefixes": [],
-    "references": [{"book": "philippians", "chapter": 1, "verse": 22}],
-    "reason": "Image-confirmed form of שְׁפַר, prosper or turn out well."
-  },
-  {
     "forms": ["בְּתַלְמוּדְכֶם"], "strong": "Hb/D0220", "prefixes": ["Hb"],
     "references": [{"book": "acts", "chapter": 5, "verse": 28}],
     "reason": "Image-confirmed suffixed form of Hutter's תַּלְמוּד, by your teaching."
@@ -3532,16 +3519,6 @@
     "forms": ["הֲלִיכוֹתָם"], "strong": "H1978", "prefixes": [],
     "references": [{"book": "hebrews", "chapter": 13, "verse": 7}],
     "reason": "Image-confirmed suffixed plural of הָלִיךְ, their conduct or way of life."
-  },
-  {
-    "forms": ["בְּתוֹכֵיכֶם"], "strong": "Hb/H8432", "prefixes": ["Hb"],
-    "references": [{"book": "james", "chapter": 4, "verse": 1}],
-    "reason": "Image-confirmed suffixed תָּוֶךְ with preposition, within you."
-  },
-  {
-    "forms": ["בִּגְאוֹתְכֶם"], "strong": "Hb/H1348", "prefixes": ["Hb"],
-    "references": [{"book": "james", "chapter": 4, "verse": 16}],
-    "reason": "Image-confirmed suffixed גֵּאוּת with preposition, in your arrogance."
   },
   {
     "forms": ["קִנְיַנְכֶם"], "strong": "H7075", "prefixes": [],
@@ -3872,11 +3849,6 @@
     "forms": ["צִלְקוֹן"], "strong": "D0233", "prefixes": [],
     "references": [{"book": "mark", "chapter": 6, "verse": 8}],
     "reason": "Image-confirmed Hutter spelling variant of צִקְלוֹן, a travel bag."
-  },
-  {
-    "forms": ["תַּנְחִילוּ"], "strong": "H5157", "prefixes": [],
-    "references": [{"book": "peter1", "chapter": 3, "verse": 9}],
-    "reason": "Image-confirmed inflection of נָחַל, you will inherit."
   },
   {
     "forms": ["לְבִלְתִּיכֶם"], "strong": "Hl/H1115", "prefixes": ["Hl"],

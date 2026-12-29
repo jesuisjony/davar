@@ -222,6 +222,38 @@
       "cut_lines": [372, 675, 1028, 1349, 1525]
     }
   },
+  "james": {
+    "000008.png": {
+      "content_y": [150, 1920],
+      "cut_lines": [360, 615, 842, 1200, 1540],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000010.png": {
+      "content_y": [165, 1940],
+      "cut_lines": [430, 755, 1130, 1310, 1680],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000012.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [340, 620, 880, 1140, 1440, 1640],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000014.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [418, 640, 940, 1140, 1450, 1700],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000022.png": {
+      "content_y": [170, 1940],
+      "cut_lines": [418, 615, 760, 1180, 1340, 1640],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000034.png": {
+      "content_y": [155, 725],
+      "cut_lines": [365],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    }
+  },
   "john": {
     "000114.png": {
       "content_y": [140, 2100],
@@ -245,6 +277,26 @@
     }
   },
   "john1": {
+    "000011.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [550, 765, 970, 1320, 1545],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000015.png": {
+      "content_y": [150, 1920],
+      "cut_lines": [505, 680, 985, 1290, 1540],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000031.png": {
+      "content_y": [165, 1940],
+      "cut_lines": [480, 650, 1050, 1310, 1670],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000035.png": {
+      "content_y": [160, 1940],
+      "cut_lines": [480, 870, 1100, 1340, 1660],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
     "000009.png": {
       "content_y": [160, 1940],
       "cut_lines": [430, 620, 880, 1210, 1470]
@@ -336,6 +388,11 @@
     }
   },
   "peter1": {
+    "000002.png": {
+      "content_y": [445, 2011],
+      "cut_lines": [749, 1079, 1410, 1665],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
     "000006.png": {
       "content_y": [170, 1900],
       "cut_lines": [680, 1060, 1360, 1670]
@@ -412,6 +469,16 @@
     }
   },
   "philippians": {
+    "000010.png": {
+      "content_y": [160, 1940],
+      "cut_lines": [700, 1010, 1285, 1540],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
+    "000024.png": {
+      "content_y": [165, 1970],
+      "cut_lines": [510, 870, 1150, 1440, 1620],
+      "review_note": "Codex-reviewed against the numbered 1599 page for #157. Keep the Hebrew lines with their printed verse number."
+    },
     "000002.png": {
       "content_y": [430, 1860],
       "cut_lines": [790, 1000, 1180, 1400, 1590]

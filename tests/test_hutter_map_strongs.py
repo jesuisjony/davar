@@ -405,7 +405,7 @@ def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
         ("luke", 19, 8, "רְכוּשִׁי", "H7399"),
         ("matthew", 3, 12, "מִזְרֵהוּ", "H4214"),
         ("matthew", 28, 19, "וְטָבְלוּ", "Hc/H2881"),
-        ("philippians", 1, 3, "זִכְרְכֶם", "H2143"),
+        ("philippians", 1, 3, "זִכְרְכֶם׃", "H2143"),
         ("revelation", 18, 11, "מִקְחוֹתָם", "H4727"),
     ]
 
@@ -448,8 +448,8 @@ def test_continued_scan_review_maps_restored_words_and_clauses() -> None:
         ("mark", 16, 16, "יִשָּׁפֵט", "H8199"),
         ("matthew", 19, 10, "הָאָדָם", "Hd/H120"),
         ("matthew", 26, 63, "בֶּן־", "H1121"),
-        ("peter1", 1, 3, "הֶחֱזִיר", "Hd/H2386"),
-        ("peter1", 1, 3, "אוֹתָנוּ", "H853"),
+        ("peter1", 1, 3, "הֶחֱלִיף", None),
+        ("peter1", 1, 3, "אֹתָנוּ", "H853"),
         ("romans", 11, 36, "הַכָּבוֹד", "Hd/H3519"),
     ]
 
@@ -465,8 +465,8 @@ def test_expanded_clause_review_maps_image_confirmed_inflections_and_names() -> 
         ("galatians", 6, 14, "הוּקַעְתִּי", "H3363"),
         ("jude", 1, 6, "הָאֹפֶל", "Hd/H652"),
         ("jude", 1, 6, "נְצָרָם", "H5341"),
-        ("peter1", 1, 1, "כַּפָּדוֹקְיָא", "D0284"),
-        ("philippians", 4, 1, "וַעֲטָרָתִי", "Hc/H5850"),
+        ("peter1", 1, 1, "כַּפְתּוֹר", "H3731"),
+        ("philippians", 4, 1, "וַעֲטַרְתִּי", "Hc/H5850"),
         ("revelation", 14, 8, "הַתַּעֲנוּגוֹת", "Hd/H8588"),
         ("romans", 16, 18, "וּבִבְרָכוֹתָם", "Hc/Hb/H1293"),
         ("timothy1", 5, 17, "הַיֹּגְעִים", "Hd/H3021"),
@@ -490,7 +490,7 @@ def test_scan_review_maps_verified_hutter_inflections() -> None:
         ("john", 19, 19, "כְּתוֹבֶת", "H3793"),
         ("mark", 4, 7, "וַיְּחַנְּקוּהוּ", "Hc/H2614"),
         ("mark", 6, 8, "צִלְקוֹן", "D0233"),
-        ("peter1", 3, 9, "תַּנְחִילוּ", "H5157"),
+        ("peter1", 3, 9, "תִּנְחֲלוּ", "H5157"),
         ("philemon", 1, 20, "רַחֲמַי", "H7356"),
         ("revelation", 3, 19, "קְנָא", "H7065"),
         ("romans", 7, 20, "עוֹשֶׂהוּ", "H6213"),
@@ -498,6 +498,18 @@ def test_scan_review_maps_verified_hutter_inflections() -> None:
 
     for book, chapter, verse, text, strong in cases:
         assert mapped_words(book, chapter, verse)[text] == strong
+
+
+def test_first_peter_rejects_superseded_ocr_forms_and_their_mappings() -> None:
+    places = mapped_words("peter1", 1, 1)
+    assert "כַּפָּדוֹקְיָא" not in places
+    assert "D0284" not in places.values()
+    blessing = mapped_words("peter1", 1, 3)
+    assert "הֶחֱזִיר" not in blessing
+    assert "Hd/H2386" not in blessing.values()
+    assert "אוֹתָנוּ" not in blessing
+    assert "H854" not in blessing.values()
+    assert "תַּנְחִילוּ" not in mapped_words("peter1", 3, 9)
 
 
 def test_image_review_corrects_second_peter_hearts_transcription() -> None:
