@@ -463,3 +463,30 @@ test("blank study notes do not offer an empty disclosure", () => {
 	);
 	expect(view.queryByText("More information")).toBeNull();
 });
+
+test("an untranslated Qumran variant does not borrow Masoretic metadata", () => {
+	const view = render(
+		<WordCard
+			word="ראשית"
+			strongNumber="H7225"
+			transliteration="reshiyt"
+			language="en"
+			readingMode="interlinear"
+			meanings={["beginning"]}
+			hasQumranVariant
+			showQumran
+			qumranWord="דבר"
+			qumranStrong="H1697"
+			qumranMeanings={["—"]}
+			instances={[{ verse: "gen 1:1", text: "" }]}
+			onInstanceClick={mock()}
+		/>,
+	);
+	expect(view.getByText("Definition unavailable")).toBeTruthy();
+	expect(view.queryByText("reshiyt")).toBeNull();
+	expect(view.queryByText("Instances")).toBeNull();
+	fireEvent.click(view.getByRole("button", { name: "Masoretic" }));
+	expect(view.getByText("reshiyt")).toBeTruthy();
+	fireEvent.click(view.getByText("Instances"));
+	expect(view.getByText("Gen 1:1")).toBeTruthy();
+});
