@@ -133,6 +133,8 @@ for (const [language, source_language, strong, meaning, transliterations, expect
     expect(texts).toContain(occurrences[language]);
     expect({ en, es, fr, he }[language].navigation.instances).toBe(occurrences[language]);
     if (strong === "H7225") {
+      const labels = { en, es, fr, he }[language].wordCard;
+      expect(texts.slice(texts.indexOf(labels.preposition), texts.indexOf(labels.root))).not.toContain(strong);
       expect(texts).toContain({ en: "Because of", es: "A causa de", fr: "À cause de" }[language]);
       expect(entry.derivation).toBe("from the same as H7218");
       expect(texts).toContain({
@@ -343,5 +345,93 @@ test("normal card switches between Qumran, Masoretic and instances", async () =>
   expect(texts()).toContain("Gén 1:1");
   await press("Qumrán");
   expect(texts()).toContain("Variante");
+  await act(async () => tree.unmount());
+});
+
+test("interlinear fallback details expand on the Masoretic tab only", async () => {
+  state.language = "es";
+  const detail = "Una explicación detallada de esta palabra en el texto. ".repeat(15).trim();
+  for (const path of [lexiconEntryAssetPath("H1697"), "dict/words.json", "dict/roots.json", "dict/custom_definitions.json"]) {
+    shards.set(path, {});
+  }
+  let tree!: ReactTestRenderer;
+  await act(async () => {
+    tree = create(createElement(WordAnalysisBottomSheet, {
+      readingMode: "interlinear",
+      word: {
+        position: 0,
+        text: "דבר",
+        strong: "H1697",
+        dssWord: "דברים",
+        dssCommentaryEs: "Variante",
+        translit_es: "davar",
+        meanings: ["Palabra", detail],
+      },
+    }));
+  });
+  shards.clear();
+  await Promise.all(requests.splice(0));
+  const texts = () => tree.root.findAllByType("span").map(node => node.children.join(""));
+  const press = (label: string) => act(async () => tree.root.findByProps({ children: label }).parent!.props.onPress());
+  expect(texts()).toContain("Variante");
+  expect(texts()).not.toContain(more.es);
+  expect(texts()).not.toContain("davar");
+  await press("Masorético");
+  expect(texts()).toContain("Palabra");
+  expect(texts()).toContain("davar");
+  await press(more.es);
+  const preview = texts().find(text => text.startsWith("Una explicación"));
+  expect(preview?.endsWith("…")).toBe(true);
+  expect(preview?.length).toBeLessThanOrEqual(600);
+  await press("Ver más");
+  expect(texts()).toContain(detail);
+  await press("Qumrán");
+  expect(texts()).toContain("Variante");
+  expect(texts()).not.toContain(detail);
+  expect(texts()).not.toContain(more.es);
+  await act(async () => tree.unmount());
+});
+
+test("Hebrew normal header keeps the normalized dictionary transliteration", async () => {
+  state.language = "he";
+  const path = lexiconEntryAssetPath("H7225");
+  const { H7225 } = await asset(path);
+  shards.set(path, { H7225: { ...H7225, occurrences_count: 0 } });
+  let tree!: ReactTestRenderer;
+  await act(async () => {
+    tree = create(createElement(WordAnalysisBottomSheet, {
+      word: { position: 0, text: "ראשית", strong: "H7225", dssWord: "דבר" },
+    }));
+  });
+  shards.clear();
+  await Promise.all(requests.splice(0));
+  expect(tree.root.findAllByProps({ children: "reshiyt" })).toHaveLength(0);
+  await act(async () => tree.root.findByProps({ children: he.wordCard.masoretic }).parent!.props.onPress());
+  const header = tree.root.findByProps({ testID: "word-card-header" })
+    .findAllByType("span").map(node => node.children.join(""));
+  expect(header.slice(1, 3)).toEqual(["H7225", "reshiyt"]);
+  await act(async () => tree.unmount());
+});
+
+test("empty dictionary instances preserve the references on the selected word", async () => {
+  state.language = "en";
+  shards.set(lexiconEntryAssetPath("H7225"), {
+    H7225: { strong_number: "H7225", definitions: [], occurrences_count: 0, instances: [] },
+  });
+  let tree!: ReactTestRenderer;
+  await act(async () => {
+    tree = create(createElement(WordAnalysisBottomSheet, {
+      word: {
+        position: 0,
+        text: "ראשית",
+        strong: "H7225",
+        instances: [{ verse: "Genesis 1:1", text: "ראשית" }],
+      },
+    }));
+  });
+  shards.clear();
+  await Promise.all(requests.splice(0));
+  await act(async () => tree.root.findByProps({ children: "Instances" }).parent!.props.onPress());
+  expect(tree.root.findAllByType("span").map(node => node.children.join(""))).toContain("Gen 1:1");
   await act(async () => tree.unmount());
 });
