@@ -380,3 +380,129 @@ def particle_phrase(strong, morph, sense):
     key = person + (gender if person == "3" else "") + number
     if key in PRONOUNS:
         return pronoun_phrase(key, gender == "f", sense)
+
+
+OBJECT_VERBS = {
+    "H157", "H398", "H559", "H977", "H1129", "H1288", "H1540", "H1696",
+    "H2372", "H2672", "H3045", "H3423", "H3559", "H3772", "H3789", "H3947",
+    "H4390", "H4672", "H5046", "H5087", "H5157", "H5193", "H5221", "H5375",
+    "H5414", "H5647", "H5800", "H6213", "H6299", "H6680", "H6942", "H7069",
+    "H7126", "H7200", "H7408", "H7592", "H7665", "H7760", "H7971", "H8085",
+    "H8130", "H8210",
+}
+NEUTER_PARTICIPLES = {
+    "having taken place": ("a eu lieu", "ocurrió"),
+    "having happened": ("s’est passé", "sucedió"),
+    "having come to pass": ("s’est produit", "ocurrió"),
+    "having been spoken": ("a été dit", "se dijo"),
+    "spoken": ("a été dit", "se dijo"),
+    "said": ("a été dit", "se dijo"),
+    "written": ("est écrit", "está escrito"),
+    "having been sown": ("a été semé", "se sembró"),
+    "remaining": ("reste", "queda"),
+}
+
+
+def revise_relative(words, row, strongs, i):
+    j = i + 1
+    if j < len(row) and words[j]["morph"] == "HTn":
+        j += 1
+    if j >= len(row) or not row[j]:
+        return
+    subject = words[j]["morph"].startswith(("HPp", "HNp"))
+    verb = j + int(subject)
+    if verb >= len(row) or strongs[verb] not in OBJECT_VERBS:
+        return
+    if not re.match(r"HV[qph][ipqr]", words[verb]["morph"]):
+        return
+    if verb + 1 < len(row) and words[verb + 1]["morph"] == "HTo":
+        return
+    relative = "qu’" if len(row[j]) == 3 and re.match("[aeiouéèêî]", row[j][1], re.I) else "que"
+    action = row[verb]
+    if strongs[verb] == "H1696" and action and len(action) == 3 and "parl" in action[1]:
+        if i and strongs[i - 1] == "H1697":
+            action[1] = action[1].replace("parla", "prononça").replace("parl", "prononc")
+            action[2] = action[2].replace("habl", "pronunci")
+        else:
+            relative = "dont"
+            if "habl" in action[2] and row[i][2] == "lo que":
+                row[i][2] = "de lo que"
+    row[i][1] = row[i][1].removesuffix("qui") + relative
+
+
+def revise_particles(words, row):
+    strongs = [word["strong"].split("/")[-1] for word in words]
+    for i, gloss in enumerate(row):
+        if not gloss or len(gloss) != 3:
+            continue
+        en, fr, es = gloss
+        sense = en.lower()
+        strong = strongs[i]
+        morph = words[i]["morph"]
+        following = row[i + 1] if i + 1 < len(row) else None
+        if strong == "H1121" and sense == "o children":
+            gloss[2] = "oh hijos"
+        if sense == "anything" and es == "cualquier cosa" and any(g and g[0] in {"not", "and not"} for g in row[max(0, i - 4):i]):
+            gloss[2] = "nada"
+        if strong == "H5750" and sense == "again" and i >= 2 and row[i - 2] and row[i - 2][1:] in (["pas", "no"], ["et pas", "y no"]):
+            row[i - 2][1] = row[i - 2][1].replace("pas", "ne…")
+            gloss[1:] = ["plus", "más"]
+        if strong == "G0846" and morph.startswith("P-D") and i:
+            if strongs[i - 1] == "G0611" and sense in {"him", "her", "them", "to him", "to her", "to them"}:
+                gloss[1:] = ("leur", "les") if morph[3] == "P" else ("lui", "le")
+            elif sense == "to it" and strongs[i - 1] == "G1325" and morph == "P-DSN":
+                gloss[1:] = "lui", "le"
+        elif strong == "G3588" and sense == "who" and morph[3:4] == "P":
+            gloss[2] = "que"
+        elif strong == "G0846" and morph.startswith("P-A") and i and words[i - 1]["morph"].startswith("V-"):
+            if sense in {"him", "her", "them"}:
+                if morph[3] == "P":
+                    gloss[1:] = ["les", "las" if morph[4] == "F" else "los"]
+                else:
+                    gloss[1:] = ["la", "la"] if morph[4] == "F" else ["le", "lo"]
+        elif strong == "G3739" and morph.startswith("R-A") and sense == "which":
+            if not i or words[i - 1]["morph"] != "PREP":
+                gloss[1:] = ["que", "que"]
+        elif strong in {"H575", "G4219"} and sense == "when":
+            gloss[2] = "cuándo"
+        elif strong == "H575" and sense == "where" and following and following[0] != "and where":
+            gloss[2] = "dónde"
+        elif strong in {"H4100", "G5101"} and fr == "quoi" and following and len(following) == 3:
+            if re.search(r"-(je|tu|il|elle|on|nous|vous|ils|elles|ce)\b", following[1]):
+                gloss[1] = "qu’" if re.match("[aeiouéèêî]", following[1]) else "que"
+        elif strong == "H834" and sense in {"which", "that which"} and fr.endswith("qui"):
+            revise_relative(words, row, strongs, i)
+        elif strong == "G3588" and morph in {"T-ASN", "T-NSN"} and sense == "that":
+            if following and len(following) == 3 and words[i + 1]["morph"].startswith("V-"):
+                if pair := NEUTER_PARTICIPLES.get(following[0].lower()):
+                    gloss[1:] = ["ce qui", "lo que"]
+                    following[1:] = pair
+        elif strong == "G1519" and strongs[i + 1:i + 3] == ["G3588", "G0165H"]:
+            gloss[1:] = ["pour", "por"]
+            age = row[i + 2]
+            if age and len(age) == 3 and age[0] == "age" and following and len(following) == 3:
+                gloss[2] = "para"
+                following[1:] = ["l’", "la"]
+                age[1:] = ["éternité", "eternidad"]
+        elif strong == "H5439" and morph.endswith("Ncbpc") and fr.endswith("autour"):
+            gloss[1:] = [fr + " de", es + " de"]
+        elif strong == "H996" and sense.startswith("and between"):
+            previous = next((row[j] for j in range(i - 1, max(-1, i - 8), -1) if strongs[j] == "H996"), None)
+            if previous and len(previous) == 3 and "entre" in previous[1].split():
+                previous[2] = previous[2].replace("entre mí", "entre yo").replace("entre ti", "entre tú")
+                gloss[1] = fr.replace("et entre", "et")
+                gloss[2] = {"y entre ti": "y tú", "y entre mí": "y yo"}.get(es, es.replace("y entre", "y"))
+        elif i and strongs[i - 1] == "H7812" and row[i - 1] and len(row[i - 1]) == 3 and "prostern" in row[i - 1][1]:
+            if sense.startswith("to ") and sense not in {"to his face", "to footstool of", "to mountain of"}:
+                gloss[1] = re.sub(r"^(à|au|aux) ", lambda m: {"à": "devant ", "au": "devant le ", "aux": "devant les "}[m[1]], fr)
+                gloss[2] = re.sub(r"^a(l?) ", lambda m: "ante el " if m[1] else "ante ", es)
+        elif strong in {"H413", "H5921", "G4314"} and fr in {"vers", "et vers"} and sense in {"to", "and to", "unto"}:
+            verb = next((
+                strongs[j] for j in range(i - 1, max(-1, i - 9), -1)
+                if re.match(r"(?:[HA](?:C/)?V|V-)", words[j]["morph"])
+            ), None)
+            if verb in {"H559", "H1696", "G2036", "G3004G", "G2980"}:
+                gloss[1] = fr.replace("vers", "à")
+            elif verb in {"H6908", "H6950", "H622"} and following:
+                if following[0].lower() in {"david", "jeremiah", "ezra", "the king", "my lord"}:
+                    gloss[1:] = ["autour de", "en torno a"]

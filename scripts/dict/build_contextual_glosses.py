@@ -8,9 +8,9 @@ from urllib.parse import quote
 from urllib.request import urlopen
 
 from scripts.books import load_books
-from scripts.dict.contextual_particles import particle_phrase
+from scripts.dict.contextual_particles import particle_phrase, revise_particles
 from scripts.dict.contextual_names import joined_name, name_phrase
-from scripts.dict.contextual_verbs import verb_phrase
+from scripts.dict.contextual_verbs import revise_verbs, verb_phrase
 from scripts.greek.parse_tagnt import parse_tagnt_line
 
 DATA = Path(__file__).resolve().parents[2] / "data"
@@ -35,6 +35,29 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("judges", 9, 24, 2): ("violence faite aux", "violencia contra los"),
+    ("ezekiel", 44, 10, 7): ("quand s’égara", "cuando se extravió"),
+    ("deuteronomy", 21, 16, 16): ("de préférence", "con preferencia"),
+    ("deuteronomy", 21, 16, 17): ("au", "al"),
+    ("genesis", 33, 14, 9): ("au rythme de", "al paso de"),
+    ("genesis", 33, 14, 13): ("et au rythme de", "y al paso de"),
+    ("amos", 3, 7, 7): ("si", "si"),
+    ("amos", 3, 7, 8): ("ce n’est que", "no es que"),
+    ("leviticus", 13, 30, 10): ("et il s’y trouve", "y hay en ella"),
+    ("genesis", 7, 17, 12): ("et elle s’éleva", "y se elevó"),
+    ("job", 32, 21, 6): ("et envers", "y a"),
+    ("hosea", 9, 6, 4): ("à cause de la dévastation", "a causa de la devastación"),
+    ("samuel2", 14, 25, 14): ("ne… pas", "no"),
+    ("samuel2", 14, 25, 15): ("il y avait", "había"),
+    ("numbers", 17, 28, 9): ("allons-nous tous périr", "vamos todos a morir"),
+    ("psalms", 42, 4, 1): ("ont été", "han sido"),
+    ("psalms", 42, 4, 2): ("pour moi", "para mí"),
+    ("daniel", 2, 42, 9): ("en", "en"),
+    ("daniel", 2, 42, 10): ("partie", "parte"),
+    ("daniel", 10, 21, 14): ("si", "si"),
+    ("daniel", 10, 21, 15): ("ce n’est", "no es"),
+    ("romans", 12, 9, 2): ("amour", "amor"),
+    ("romans", 12, 9, 3): ("soit sincère", "sea sincero"),
     ("leviticus", 25, 35, 2): ("il s’appauvrit", "se empobrece"),
     ("jeremiah", 16, 2, 6): ("tu auras", "tendrás"),
     ("jeremiah", 16, 2, 7): ("pour toi", "para ti"),
@@ -641,6 +664,10 @@ def adjective(morph, sense):
         return
     if sense in {"many", "numerous"} and not plural:
         return
+    return adjective_form(sense, plural, feminine)
+
+
+def adjective_form(sense, plural, feminine):
     fr, es = ADJECTIVES[sense][feminine]
     if plural:
         if not fr.endswith(("x", "s")):
@@ -1050,12 +1077,120 @@ def dictionary_phrase(strong, morph, sense, entries):
             return "la " + fr, "la " + es
 
 
+def negative_existence(left, right):
+    en, fr, es = right
+    if en == "is one":
+        left[1] = left[1].removesuffix(" pas")
+        right[1:] = ["personne", "nadie"]
+    elif en == "is like it":
+        left[1] = left[1].removesuffix(" pas")
+        right[1:] = ["rien de tel", "nada igual"]
+    elif fr.startswith(("est comme ", "comme ")) and es.startswith(("es como ", "como ")):
+        left[1] = left[1].removesuffix(" pas")
+        right[1:] = ["personne " + fr.removeprefix("est "), "nadie " + es.removeprefix("es ")]
+    elif en == "is a heart":
+        right[1:] = ["de discernement", "entendimiento"]
+    elif en == "is still more":
+        right[1:] = ["d’autre", "más"]
+    elif en == "is good":
+        left[1] = left[1].removesuffix(" pas")
+        right[1:] = ["rien de bon", "nada bueno"]
+    elif en == "is one who calls":
+        left[1] = left[1].removesuffix(" pas")
+        right[1:] = ["personne qui appelle", "quien llame"]
+    elif fr.startswith("est ") and es.startswith("es ") and not en.startswith(("is the ", "is with ")):
+        noun = re.sub(r"^est (?:une? )?", "", fr)
+        right[1] = ("d’" if ELISION.match(noun) else "de ") + noun
+        right[2] = re.sub(r"^es (?:una? )?", "", es)
+
+
+def hebrew_expression(first, second, left, right):
+    if left[0] == "men of" and right[0] == "number":
+        left[1:] = ["des hommes en", "hombres en"]
+        right[1:] = ["petit nombre", "escaso número"]
+    elif left[0] == "to house of" and right[0].endswith((" ancestors", " fathers")):
+        left[1:] = ["selon la maison de", "según la casa de"]
+    elif left[0] == "to" and right[0] == "river of" and first == "H413":
+        left[1:] = ["près du", "junto al"]
+    elif left[0] == "and you" and right[0] == "if" and left[1] == "et tu":
+        left[1] = "et toi"
+    elif left[0] == "was over" and right[0] in {"the overseers", "the army", "the house", "the work"}:
+        left[1:] = ["était à la tête de", "estaba al frente de"]
+    elif first == "H5921" and second == "H3588" and left[0] == "on" and right[0] == "for":
+        left[1:] = ["du fait", "debido a"]
+        right[1:] = ["que", "que"]
+    elif (first, second) == ("H310", "H3651") and right[0] == "thus":
+        if left[0] == "from after":
+            left[1:] = ["après", "después de"]
+        right[1:] = ["cela", "esto"]
+    elif first == second == "H1755" and right[0] in {"and a generation", "and generation", "generation", "to generation"}:
+        if left[0] in {"in a generation", "to a generation", "from generation", "is to a generation"}:
+            left[1:] = ["est de génération", "es de generación"] if left[0].startswith("is ") else ["de génération", "de generación"]
+            right[1:] = ["en génération", "en generación"]
+    elif first == "H369" and left[1].endswith("il n’y a pas") and left[2].endswith("no hay"):
+        negative_existence(left, right)
+
+
+def hebrew_head(word, gloss):
+    if not gloss or len(gloss) != 3:
+        return
+    noun = re.search(r"N[cg]([mfb])([sp])[ac](?:/Sp...)?$", word["morph"])
+    if not noun:
+        return
+    sense = re.sub(r"^(?:and )?(?:is |are |was |were )?", "", gloss[0].lower())
+    phrase = NOUN_PHRASE.fullmatch(sense)
+    if not phrase:
+        return
+    form = NOUNS.get((word["strong"].split("/")[-1], noun[2], phrase[3]))
+    if form and all(value.lower().removesuffix(" de").endswith(root.lower()) for value, root in zip(gloss[1:], form[1:])):
+        return form
+
+
+def agree_passive(words, row, i):
+    verb = row[i]
+    if not verb or len(verb) != 3 or not verb[0].startswith("it "):
+        return
+    if not re.fullmatch(r"il (?:est|fut|sera) \w+", verb[1]) or not re.fullmatch(r"(?:es|fue|será) \w+o", verb[2]):
+        return
+    previous = i - 1
+    if i >= 2 and words[previous]["morph"] == "HNp" and words[i - 2]["morph"].endswith("sc"):
+        previous -= 1
+    for j in (previous, i + 1):
+        if j < 0 or j >= len(row) or not re.fullmatch(r"H(?:C/)?(?:Td/)?Nc[fb]s[ac]", words[j]["morph"]):
+            continue
+        head = hebrew_head(words[j], row[j])
+        if head:
+            if head[0][0] == "f":
+                verb[1] = "elle" + verb[1][2:] + "e"
+            if head[0][1] == "f":
+                verb[2] = verb[2][:-1] + "a"
+            return
+
+
 def agree_neighbors(words, row):
+    for i, word in enumerate(words):
+        if re.fullmatch(r"HV[NPu][pi]3fs", word["morph"]):
+            agree_passive(words, row, i)
+        if word["morph"] != "HR/Ncmpc" or i + 1 >= len(row) or words[i + 1]["morph"] != "HNp":
+            continue
+        gloss = row[i]
+        if gloss and len(gloss) == 3 and gloss[0] in {"of descendants of", "of sons of", "of kings of"}:
+            if pair := noun_phrase(word["strong"].split("/")[-1], word["morph"], "of the " + gloss[0][3:]):
+                gloss[1:] = pair
     for i, (left, right) in enumerate(zip(row, row[1:])):
         if not left or not right or len(left) != 3 or len(right) != 3:
             continue
+        if right[0] == "one" and words[i + 1]["morph"].startswith("HTd/Ac"):
+            if head := hebrew_head(words[i], left):
+                right[1:] = ["une" if head[0][0] == "f" else "un", "una" if head[0][1] == "f" else "un"]
+        if words[i]["strong"].startswith("H"):
+            hebrew_expression(words[i]["strong"].split("/")[-1], words[i + 1]["strong"].split("/")[-1], left, right)
         if left[0].lower() in {"at the time", "and at the time"} and "moment" in left[1] and right[0] == "that":
             right[1:] = ["celui-là", "ese"]
+        if right[0].startswith("was ") and words[i + 1]["morph"].startswith("HAc"):
+            if any(g and g[0].endswith(("length of", "breadth of", "height of", "width of", "depth of")) for g in row[max(0, i - 5):i + 1]):
+                right[1] = right[1].replace("était ", "était de ", 1)
+                right[2] = right[2].replace("era ", "era de ", 1)
         if words[i]["strong"] == "G4100" and right[0] == "on":
             right[1:] = ["en", "en"]
         if right[0] == "and its daughters" and left[0][0].isupper():
@@ -1075,26 +1210,41 @@ def agree_neighbors(words, row):
                 left[1:] = ["tous les", "todos los"]
             elif right[1:] == ["ses ustensiles", "sus utensilios"]:
                 left[1:] = ["tous", "todos"]
-        if words[i]["strong"].split("/")[-1] == "H3605" and right[0].lower().startswith("the "):
-            fr = re.sub(r"^(le |la |les |l’)", "", right[1].lower())
-            es = re.sub(r"^(el |la |los |las )", "", right[2].lower())
+        if words[i]["strong"].split("/")[-1] == "H3605" and re.match(r"^(?:the|my|your|his|her|our|their|its) ", right[0].lower()):
+            fr = re.sub(r"^(?:l’|\w+ )", "", right[1].lower())
+            es = re.sub(r"^\w+ ", "", right[2].lower())
             gender = NOUN_GENDERS.get((fr, es))
             if gender and re.search(r"\ball$", left[0].lower()):
-                plural = right[1].startswith("les ")
+                plural = right[1].startswith(("les ", "mes ", "tes ", "ses ", "nos ", "vos ", "leurs "))
                 fr_all = ("tous", "toutes") if plural else ("tout", "toute")
                 es_all = ("todos", "todas") if plural else ("todo", "toda")
                 left[1] = re.sub(r"\b(?:tout|tous|toutes?)$", fr_all[gender[0] == "f"], left[1])
                 left[2] = re.sub(r"\btod[oa]s?$", es_all[gender[1] == "f"], left[2])
-        modifier = re.fullmatch(r"H(?:Td/)?A[ao]([mf])s[ac]", words[i + 1]["morph"])
-        if modifier and re.search(r"N[cg][" + modifier[1] + "b]sa$", words[i]["morph"]):
-            noun = words[i]["strong"].split("/")[-1]
-            sense = re.sub(r"^(?:and )?(?:the |an? )?", "", left[0].lower())
-            head = NOUNS.get((noun, "s", sense))
+        morph = words[i + 1]["morph"]
+        modifier = re.fullmatch(r"H(?:Td/)?A[aoc]([mf])([sp])[ac]", morph)
+        if modifier and re.search(r"N[cg][" + modifier[1] + "b]" + modifier[2] + "a$", words[i]["morph"]):
+            head = hebrew_head(words[i], left)
             adj = right[0].lower()
-            if head and adj in ADJECTIVES and right[1:] == list(adjective(words[i + 1]["morph"], adj) or ()):
-                genders = head[0]
-                right[1] = ADJECTIVES[adj][genders[0] == "f"][0]
-                right[2] = ADJECTIVES[adj][genders[1] == "f"][1]
+            if head and adj == "one" and re.search(r"\ban? ", left[0].lower()):
+                right[1:] = ["seule" if head[0][0] == "f" else "seul", "sola" if head[0][1] == "f" else "solo"]
+            elif head and adj in ADJECTIVES and right[1:] == list(adjective(morph, adj) or ()):
+                for lang, gender in enumerate(head[0]):
+                    right[lang + 1] = adjective_form(adj, modifier[2] == "p", gender == "f")[lang]
+        if morph.startswith("HTd/Pp3") and right[0] == "that":
+            if head := hebrew_head(words[i], left):
+                gender, fr, _ = head
+                if morph.endswith("s"):
+                    right[1:] = ["celle-là" if gender[0] == "f" else "celui-là", "esa" if gender[1] == "f" else "ese"]
+                else:
+                    right[1:] = ["celles-là" if gender[0] == "f" else "ceux-là", "esas" if gender[1] == "f" else "esos"]
+        if morph.startswith("HTd/Pdx") and right[0] in {"this", "these"}:
+            if head := hebrew_head(words[i], left):
+                gender, fr, _ = head
+                if right[0] == "these":
+                    right[1:] = ["ces", "estas" if gender[1] == "f" else "estos"]
+                else:
+                    right[1:] = ["cette" if gender[0] == "f" else "cet" if ELISION.match(fr) else "ce",
+                                 "esta" if gender[1] == "f" else "este"]
         if left[1:] == ["toutes choses", "todas las cosas"] and words[i + 1]["morph"] == "A-NPN":
             if pair := adjective("A-NPF", right[0].lower()):
                 right[1:] = pair
@@ -1109,13 +1259,21 @@ def agree_articles(words, row):
             continue
         forms = ARTICLES.get(article[0].lower())
         head = words[i + 1]
+        if i and article[0] == "the" and head["morph"] == "PREP" and words[i - 1]["morph"].startswith("N-" + word["morph"][2:5]):
+            if i >= 2 and row[i - 2] and row[i - 2][0] == "the" and len(row[i - 2]) == 3:
+                article[1:] = row[i - 2][1:]
         if not forms or not head["morph"].startswith("N-" + word["morph"][2:4]):
             continue
-        if len(noun) != 3:
-            continue
-        fr = re.sub(r"^(de |d’|à |du |au |la |le |une? )", "", noun[1].lower())
-        es = re.sub(r"^(de |a |del |al |la |el |una? )", "", noun[2].lower())
-        gender = NOUN_GENDERS.get((fr, es))
+        if len(noun) == 3:
+            fr = re.sub(r"^(de |d’|à |du |au |la |le |une? )", "", noun[1].lower())
+            es = re.sub(r"^(de |a |del |al |la |el |una? )", "", noun[2].lower())
+            gender = NOUN_GENDERS.get((fr, es))
+        else:
+            root = re.sub(r"^(let |of |to )| (?:be|is|are|was|were)$", "", noun[0].lower())
+            form = NOUNS.get((head["strong"], head["morph"][3].lower(), root))
+            if not form:
+                continue
+            gender, fr, es = form
         if not gender:
             continue
         sense = article[0].lower()
@@ -1244,6 +1402,8 @@ def build_book(book, index, entries, counts):
                     reviewed_pairs[i] = tuple(left[1:])
                     reviewed_pairs[i + 1] = tuple(right[1:])
         agree_neighbors(verse["words"], row)
+        revise_particles(verse["words"], row)
+        revise_verbs(verse["words"], row)
         for i, gloss in enumerate(row):
             if gloss and len(gloss) == 3:
                 reviewed = reviewed_pairs.get(i) == tuple(gloss[1:])

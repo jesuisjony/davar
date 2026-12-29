@@ -152,3 +152,29 @@ def test_qere_preserves_written_slot_and_following_words():
 def test_contextual_agreement(book, verse, index, expected):
     rows = json.loads((INTERLINEAR / f"books/{book}.json").read_bytes())
     assert rows[verse][index][1:] == expected
+
+
+@pytest.mark.parametrize(
+    "book,verse,index,expected",
+    [
+        ("genesis", "32:12", 11, ["he should come", "il vienne", "venga"]),
+        ("isaiah", "58:7", 9, ["you will see", "tu vois", "ves"]),
+        ("psalms", "13:3", 1, ["when", "quand", "cuándo"]),
+        ("exodus", "34:1", 20, ["which", "que", "que"]),
+        ("samuel2", "13:1", 2, ["thus", "cela", "esto"]),
+        ("exodus", "9:14", 16, ["is like me", "personne comme moi", "nadie como yo"]),
+        ("joshua", "4:6", 12, ["these", "ces", "estas"]),
+        ("joshua", "23:14", 32, ["one", "seule", "sola"]),
+        ("deuteronomy", "2:20", 2, ["it was regarded", "il fut considéré", "fue considerada"]),
+        ("jeremiah", "26:16", 6, ["and to", "et à", "y a"]),
+        ("matthew", "20:18", 9, ["will be betrayed", "sera livré", "será entregado"]),
+        ("luke", "23:47", 4, ["that", "ce qui", "lo que"]),
+        ("romans", "11:36", 14, ["to", "pour", "por"]),
+        ("romans", "12:9", 0, ["the", "l’", "el"]),
+        ("romans", "12:9", 1, ["Let love be", "amour", "amor"]),
+        ("romans", "12:9", 2, ["unfeigned", "soit sincère", "sea sincero"]),
+    ],
+)
+def test_gloss_in_clause(book, verse, index, expected):
+    rows = json.loads((INTERLINEAR / f"books/{book}.json").read_bytes())
+    assert rows[verse][index] == expected
