@@ -1,0 +1,2 @@
+round	hypothesis	change	before	after	tests	verdict
+10	Case and local context clarify determiners and verb senses	#765 a7425825d	19/200	23/200	verify passed	merged, stop after three rounds
