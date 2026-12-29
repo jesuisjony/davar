@@ -26,3 +26,7 @@ The audit compares every English gloss, row length, null and slot against df5a24
 Seed 3797664979 was drawn after merge. A fresh Codex reviewer read 134 OT and 66 NT targets in verse context. A pair fails if either language is wrong, misleading, ungrammatical or missing a required inflection. Interlinear word order, contractions, explicit articles, minor stylistic differences and correct alternate readings are allowed. Errors confined to neighboring slots do not count. The target allows at most four flags.
 
 Codex flagged [13 of 200 pairs](3797664979/review-summary.md) (6.5%), including nine OT and four NT. The sample missed the 2% target. None of the 26 edited positions appeared in the draw. The difference from 23/200 in the preceding sample cannot be attributed to these edits.
+
+## Release
+
+[Release #770](https://github.com/jesuisjony/davar/pull/770) merged automatically as 52471149605f57d632810d7953950f8ffe91b210. GitHub recorded [production status](https://github.com/jesuisjony/davar/actions/runs/52608225786) for deployment 8941571733. The workflow records status only. A separate [live comparison](production.txt) confirmed matching bytes for John, Mark, Genesis and Romans against that revision of origin/main.
