@@ -35,6 +35,14 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("judges", 9, 24, 2): ("violence faite aux", "violencia contra los"),
+    ("ezekiel", 44, 10, 7): ("quand s’égara", "cuando se extravió"),
+    ("deuteronomy", 21, 16, 16): ("de préférence", "con preferencia"),
+    ("deuteronomy", 21, 16, 17): ("au", "al"),
+    ("genesis", 33, 14, 9): ("au rythme de", "al paso de"),
+    ("genesis", 33, 14, 13): ("et au rythme de", "y al paso de"),
+    ("amos", 3, 7, 7): ("si", "si"),
+    ("amos", 3, 7, 8): ("ce n’est que", "no es que"),
     ("leviticus", 13, 30, 10): ("et il s’y trouve", "y hay en ella"),
     ("genesis", 7, 17, 12): ("et elle s’éleva", "y se elevó"),
     ("job", 32, 21, 6): ("et envers", "y a"),
@@ -1097,7 +1105,14 @@ def negative_existence(left, right):
 
 
 def hebrew_expression(first, second, left, right):
-    if left[0] == "and you" and right[0] == "if" and left[1] == "et tu":
+    if left[0] == "men of" and right[0] == "number":
+        left[1:] = ["des hommes en", "hombres en"]
+        right[1:] = ["petit nombre", "escaso número"]
+    elif left[0] == "to house of" and right[0].endswith((" ancestors", " fathers")):
+        left[1:] = ["selon la maison de", "según la casa de"]
+    elif left[0] == "to" and right[0] == "river of" and first == "H413":
+        left[1:] = ["près du", "junto al"]
+    elif left[0] == "and you" and right[0] == "if" and left[1] == "et tu":
         left[1] = "et toi"
     elif left[0] == "was over" and right[0] in {"the overseers", "the army", "the house", "the work"}:
         left[1:] = ["était à la tête de", "estaba al frente de"]
@@ -1165,10 +1180,17 @@ def agree_neighbors(words, row):
     for i, (left, right) in enumerate(zip(row, row[1:])):
         if not left or not right or len(left) != 3 or len(right) != 3:
             continue
+        if right[0] == "one" and words[i + 1]["morph"].startswith("HTd/Ac"):
+            if head := hebrew_head(words[i], left):
+                right[1:] = ["une" if head[0][0] == "f" else "un", "una" if head[0][1] == "f" else "un"]
         if words[i]["strong"].startswith("H"):
             hebrew_expression(words[i]["strong"].split("/")[-1], words[i + 1]["strong"].split("/")[-1], left, right)
         if left[0].lower() in {"at the time", "and at the time"} and "moment" in left[1] and right[0] == "that":
             right[1:] = ["celui-là", "ese"]
+        if right[0].startswith("was ") and words[i + 1]["morph"].startswith("HAc"):
+            if any(g and g[0].endswith(("length of", "breadth of", "height of", "width of", "depth of")) for g in row[max(0, i - 5):i + 1]):
+                right[1] = right[1].replace("était ", "était de ", 1)
+                right[2] = right[2].replace("era ", "era de ", 1)
         if words[i]["strong"] == "G4100" and right[0] == "on":
             right[1:] = ["en", "en"]
         if right[0] == "and its daughters" and left[0][0].isupper():
@@ -1237,6 +1259,9 @@ def agree_articles(words, row):
             continue
         forms = ARTICLES.get(article[0].lower())
         head = words[i + 1]
+        if i and article[0] == "the" and head["morph"] == "PREP" and words[i - 1]["morph"].startswith("N-" + word["morph"][2:5]):
+            if i >= 2 and row[i - 2] and row[i - 2][0] == "the" and len(row[i - 2]) == 3:
+                article[1:] = row[i - 2][1:]
         if not forms or not head["morph"].startswith("N-" + word["morph"][2:4]):
             continue
         if len(noun) == 3:

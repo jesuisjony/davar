@@ -440,10 +440,21 @@ def revise_particles(words, row):
         strong = strongs[i]
         morph = words[i]["morph"]
         following = row[i + 1] if i + 1 < len(row) else None
+        if strong == "H1121" and sense == "o children":
+            gloss[2] = "oh hijos"
+        if sense == "anything" and es == "cualquier cosa" and any(g and g[0] in {"not", "and not"} for g in row[max(0, i - 4):i]):
+            gloss[2] = "nada"
         if strong == "H5750" and sense == "again" and i >= 2 and row[i - 2] and row[i - 2][1:] in (["pas", "no"], ["et pas", "y no"]):
             row[i - 2][1] = row[i - 2][1].replace("pas", "ne…")
             gloss[1:] = ["plus", "más"]
-        if strong == "G0846" and morph.startswith("P-A") and i and words[i - 1]["morph"].startswith("V-"):
+        if strong == "G0846" and morph.startswith("P-D") and i:
+            if strongs[i - 1] == "G0611" and sense in {"him", "her", "them", "to him", "to her", "to them"}:
+                gloss[1:] = ("leur", "les") if morph[3] == "P" else ("lui", "le")
+            elif sense == "to it" and strongs[i - 1] == "G1325" and morph == "P-DSN":
+                gloss[1:] = "lui", "le"
+        elif strong == "G3588" and sense == "who" and morph[3:4] == "P":
+            gloss[2] = "que"
+        elif strong == "G0846" and morph.startswith("P-A") and i and words[i - 1]["morph"].startswith("V-"):
             if sense in {"him", "her", "them"}:
                 if morph[3] == "P":
                     gloss[1:] = ["les", "las" if morph[4] == "F" else "los"]
