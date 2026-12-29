@@ -1032,13 +1032,6 @@
     "reason": "Image-confirmed construct and suffixed forms of עָזַר, helpers or fellow workers."
   },
   {
-    "forms": ["הוֹדָאָה", "בְּהוֹדָאָתְךָ"],
-    "strong": "H3034",
-    "prefixes": [],
-    "references": [{"book": "timothy1", "chapter": 6, "verse": 12}],
-    "reason": "Image-confirmed Hutter noun הודאה, confession or profession, derived from ידה in 1 Timothy 6:12."
-  },
-  {
     "forms": ["וְיַסְּרוּ"],
     "strong": "Hc/H3256",
     "prefixes": ["Hc"],
@@ -1481,13 +1474,6 @@
     "strong": "Hc/H559",
     "prefixes": ["Hc"],
     "reason": "Image-confirmed feminine plural imperative forms of אָמַר with conjunction in Mark 16:7 and Matthew 28:7."
-  },
-  {
-    "forms": ["הַנֶּן"],
-    "strong": "H2007",
-    "prefixes": [],
-    "references": [{"book": "timothy1", "chapter": 5, "verse": 16}],
-    "reason": "Image-confirmed feminine plural pronoun הֵנָּה in 1 Timothy 5:16; Mark 5:19 was an OCR substitution."
   },
   {
     "forms": ["וַיְגַדֵּפוּ", "וַיְגַדְּפוּ"],
@@ -2217,13 +2203,6 @@
     "reason": "Image-confirmed forms of קָרָה in Acts 20:19 and 1 Corinthians 10:11."
   },
   {
-    "forms": ["עוֹשֶׁר"],
-    "strong": "H6239",
-    "prefixes": [],
-    "references": [{"book": "ephesians", "chapter": 1, "verse": 18}],
-    "reason": "Image-confirmed noun riches in Ephesians 1:18; Acts 27:22 was an OCR substitution."
-  },
-  {
     "forms": ["סָפֵק"],
     "strong": "D0232",
     "prefixes": [],
@@ -2290,13 +2269,6 @@
     "prefixes": [],
     "references": [{"book": "ephesians", "chapter": 5, "verse": 11}],
     "reason": "Image-confirmed plural of פְּעֻלָּה in Ephesians 5:11; Galatians 5:20 was an OCR substitution."
-  },
-  {
-    "forms": ["פָּעַלַת"],
-    "strong": "H6466",
-    "prefixes": [],
-    "references": [{"book": "ephesians", "chapter": 3, "verse": 20}],
-    "reason": "Image-confirmed feminine form of פָּעַל in Ephesians 3:20; 1 Timothy 5:18 was an OCR substitution."
   },
   {
     "forms": ["אָבוּנֵט"], "strong": "H73", "prefixes": [],
@@ -3331,11 +3303,6 @@
     "reason": "Image-confirmed infinitive of חָרַף, remain through the harvest or winter season."
   },
   {
-    "forms": ["לִנְהוֹג"], "strong": "Hl/H5090", "prefixes": ["Hl"],
-    "references": [{"book": "timothy1", "chapter": 3, "verse": 5}],
-    "reason": "Image-confirmed infinitive of נָהַג, lead or manage a household."
-  },
-  {
     "forms": ["הָשְׁקַדְתָ"], "strong": "H8245", "prefixes": [],
     "references": [{"book": "revelation", "chapter": 3, "verse": 3}],
     "reason": "Image-confirmed form of שָׁקַד, keep watch or remain awake."
@@ -3399,11 +3366,6 @@
     "forms": ["מוּשָׂם"], "strong": "H7760", "prefixes": [],
     "references": [{"book": "john", "chapter": 20, "verse": 6}],
     "reason": "Image-confirmed passive form of שׂוּם, placed or lying."
-  },
-  {
-    "forms": ["סִבֶל"], "strong": "H5445", "prefixes": [],
-    "references": [{"book": "galatians", "chapter": 6, "verse": 17}],
-    "reason": "Image-confirmed form of סָבַל, bear or carry."
   },
   {
     "forms": ["יִתְהַפֵּךְ"], "strong": "H2015", "prefixes": [],
@@ -3906,11 +3868,6 @@
     "reason": "Image-confirmed passive plural of חָשַׁךְ with article, darkened."
   },
   {
-    "forms": ["בְּעָרְלַת"], "strong": "Hb/H6190", "prefixes": ["Hb"],
-    "references": [{"book": "ephesians", "chapter": 4, "verse": 18}],
-    "reason": "Image-confirmed construct of עָרְלָה with preposition, in the uncircumcision or hardness."
-  },
-  {
     "forms": ["נִתְעוֹדֵד"], "strong": "H5749", "prefixes": [],
     "references": [{"book": "timothy2", "chapter": 2, "verse": 12}],
     "reason": "Image-confirmed reflexive inflection of עוּד, endure or hold firm."
@@ -3969,11 +3926,6 @@
     "forms": ["שִׁפְּטוּהוּ"], "strong": "H8199", "prefixes": [],
     "references": [{"book": "john", "chapter": 18, "verse": 31}],
     "reason": "Image-confirmed suffixed imperative of שָׁפַט, judge him."
-  },
-  {
-    "forms": ["תַּקְצִיפוּ"], "strong": "H7107", "prefixes": [],
-    "references": [{"book": "ephesians", "chapter": 6, "verse": 4}],
-    "reason": "Image-confirmed inflection of קָצַף, provoke to anger."
   },
   {
     "forms": ["רַבּוּ"], "strong": "H7235", "prefixes": [],

@@ -189,6 +189,3674 @@
       "rationale": "The second Hebrew line has lamed-bet-dalet rather than two words after the negation and a yod between he and waw.",
       "disposition": "corrected",
       "correction": 48
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:2a78f2653be9c690",
+      "text_sha256": "7a3db41f7d75e3b88cf978957eadc07e9f71c0475a29c1268a38ebe43015ef32",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The last line separates ההקים from אותו after האב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:fc19d7852845a434",
+      "text_sha256": "7a3db41f7d75e3b88cf978957eadc07e9f71c0475a29c1268a38ebe43015ef32",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The last line separates ההקים from אותו after האב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:b114e892190a7d81",
+      "text_sha256": "a074b7284d7018a5ff2f1f7f86d41a919eff4e0843ac2924ee754c95e9900b39",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The opening separates וכל from אחי and גלטיה occupies the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:aaa8dabc7635f2a5",
+      "text_sha256": "a074b7284d7018a5ff2f1f7f86d41a919eff4e0843ac2924ee754c95e9900b39",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The opening separates וכל from אחי and גלטיה occupies the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:6c74955c9a952e9f",
+      "text_sha256": "dd860c85ef7aaafd357fa13fcdbeb13ac7d499ba739a51ed50b89d821fc7927c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The initial tav precedes חנה. The second line begins with אבי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:45c3e8c450635a93",
+      "text_sha256": "dd860c85ef7aaafd357fa13fcdbeb13ac7d499ba739a51ed50b89d821fc7927c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The initial tav precedes חנה. The second line begins with אבי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:78515595b164757b",
+      "text_sha256": "b757711df2fc7c1faf9185b261d270279a0de78bfef2af50f9af29d4e1b978e5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The opening lacks a waw. להצילנו begins the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:a75d31beb375bdc0",
+      "text_sha256": "b757711df2fc7c1faf9185b261d270279a0de78bfef2af50f9af29d4e1b978e5",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The opening lacks a waw. להצילנו begins the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:bd6f36ac745aa811",
+      "text_sha256": "7c551410d678c4517f11e93cf9b68801661065b449ed42589b93a39528fb136f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "לעולמי precedes the line break and עולמים follows it. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:96755198dbbf09de",
+      "text_sha256": "7c551410d678c4517f11e93cf9b68801661065b449ed42589b93a39528fb136f",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "לעולמי precedes the line break and עולמים follows it. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:849a855dfd55ac86",
+      "text_sha256": "cba30a483eab5126e0770d279ecc63591bfaa92a125258526ca76b7703d80d6b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The first line joins כי־כרגע before תשובו. The final line has אל־בשורה אחרת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:feedd482c56398f4",
+      "text_sha256": "cba30a483eab5126e0770d279ecc63591bfaa92a125258526ca76b7703d80d6b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000002.png",
+        "sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616"
+      },
+      "rationale": "The first line joins כי־כרגע before תשובו. The final line has אל־בשורה אחרת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:782cdfec35a03349",
+      "text_sha256": "98f56fd055d7447dcc566bd9573a1e1528a7a888a9e70f3f06b3d0572906e3ec",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "The third line reads אתכם וחפצים להפך and ends in את with a join. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:de91c268746cfe21",
+      "text_sha256": "98f56fd055d7447dcc566bd9573a1e1528a7a888a9e70f3f06b3d0572906e3ec",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "The third line reads אתכם וחפצים להפך and ends in את with a join. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:e8193bdba5f3485f",
+      "text_sha256": "1e7ea541ade1f317903cfff3839a90c522669c9f269fc6b2933b276c5be1f015",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "או־מלאך ends the first line and יחרם is one word. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:4e423597508bb3c9",
+      "text_sha256": "1e7ea541ade1f317903cfff3839a90c522669c9f269fc6b2933b276c5be1f015",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "או־מלאך ends the first line and יחרם is one word. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:098cea1df1cffd6f",
+      "text_sha256": "07767d40172a6525e1ca1e3b5d27c895517ccbb9b1b6ce373aa599c1710ef1df",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "The second line begins with אוסיף and הוא stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:0ff283b7d5edda6d",
+      "text_sha256": "07767d40172a6525e1ca1e3b5d27c895517ccbb9b1b6ce373aa599c1710ef1df",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "The second line begins with אוסיף and הוא stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:9efec3ef878a0e4f",
+      "text_sha256": "47bedfe2bddd3d6fdf70ada76c76f575dff551d839b60de6ee8ea97421709fb5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "מעט follows אם and האנשים occurs on three consecutive lines. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:62fc2fa6ee15a664",
+      "text_sha256": "47bedfe2bddd3d6fdf70ada76c76f575dff551d839b60de6ee8ea97421709fb5",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "מעט follows אם and האנשים occurs on three consecutive lines. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:af0327b90a428595",
+      "text_sha256": "a842f4766795b165be83ef0acb31a94084b9613f83c261a342c7ca7f03d5a08e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "The second line ends with בעצת before האנשים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:44b8f6d6bacf25bc",
+      "text_sha256": "a842f4766795b165be83ef0acb31a94084b9613f83c261a342c7ca7f03d5a08e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "The second line ends with בעצת before האנשים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:f79c8b6d468dc96b",
+      "text_sha256": "c2d0c6d73e600266bd5afdc05790a9b40c9edaaf512f0c05ffe545e06f18b030",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000004.png",
+        "sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb"
+      },
+      "rationale": "אני follows כי and the second line joins כי־אם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:871efa9dfaffcd10",
+      "text_sha256": "3a5f2eab1403516d7ca377677728916140e1e7f350f56282c1e364a3d8cd4cd0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The fourth line begins with waw below אלהים. The second line joins כי־על־יתר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:f89a6243c00b9b0b",
+      "text_sha256": "3a5f2eab1403516d7ca377677728916140e1e7f350f56282c1e364a3d8cd4cd0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The fourth line begins with waw below אלהים. The second line joins כי־על־יתר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:9ee6232f42f761ec",
+      "text_sha256": "cec9d43d7c2a88121d3da2044817082e785e5acce5a3446f11aebb546a6bd3e7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The last line reads אבותינו below במסרת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:c270f779ab8d6467",
+      "text_sha256": "cec9d43d7c2a88121d3da2044817082e785e5acce5a3446f11aebb546a6bd3e7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The last line reads אבותינו below במסרת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:e2591d84de06a52a",
+      "text_sha256": "692e11c5c0e80427039e051c013d96728bdea4dc185d9ffee79a18841f0874d2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The short final line starts with בת and follows ויקראני. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:b3404b00837a9d55",
+      "text_sha256": "692e11c5c0e80427039e051c013d96728bdea4dc185d9ffee79a18841f0874d2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The short final line starts with בת and follows ויקראני. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:b04c73f5e0680efd",
+      "text_sha256": "191588b0c5b229810f6c579899f1a7b521c411ddec3f81fd6143f31f8818c07e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The second line ends with גליתי and the third begins עצתי לבשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:af1bf874c578dee5",
+      "text_sha256": "191588b0c5b229810f6c579899f1a7b521c411ddec3f81fd6143f31f8818c07e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The second line ends with גליתי and the third begins עצתי לבשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:09ec5ec98596e80f",
+      "text_sha256": "c596ba512a8263258c63c568e68986567ea63902e5724c3726a389cbe4d38765",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "ואוסיף precedes לשוב בדמשק across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:b29a5bf8204e31c4",
+      "text_sha256": "c596ba512a8263258c63c568e68986567ea63902e5724c3726a389cbe4d38765",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "ואוסיף precedes לשוב בדמשק across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:e462b04b1e19de44",
+      "text_sha256": "1f2f9566cd3ae1858cec77477a0dd63732a4e831a7f1c04bf90aa649a0245972",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The second line ends with את־כיפה. The next starts with ועמדתי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:9b702e142362b011",
+      "text_sha256": "1f2f9566cd3ae1858cec77477a0dd63732a4e831a7f1c04bf90aa649a0245972",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "The second line ends with את־כיפה. The next starts with ועמדתי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:938d041b352476af",
+      "text_sha256": "66d7c6f018339288af6acc0378b99aff7c17907fac3c72b1a16b3e40809dc55e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "אחד is visible between לא and ראיתי on the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:be785703732acffc",
+      "text_sha256": "66d7c6f018339288af6acc0378b99aff7c17907fac3c72b1a16b3e40809dc55e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000006.png",
+        "sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980"
+      },
+      "rationale": "אחד is visible between לא and ראיתי on the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:7d1a29e898772f89",
+      "text_sha256": "e8ee4eb345c95a5a3efacf5560bec2229a0a3579b788b0190ea5931f74884f48",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "כתב precedes אני. The final line joins כי־אינני. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:1fb2921ffea7133c",
+      "text_sha256": "c464f1a4bbd87b9e47dd3679bbac67576fb1ddaea1596903a697dd400faffcf0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "בנופות lies between באתי and ארם. וקילקיא is alone below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:d437e202cfdbaef5",
+      "text_sha256": "edeca512a883a3981303faee5f61e0802039a4bfdde1ab266d1ec1a9df50b9a5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "בפנים precedes לקהלות and יהודה begins the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:1d516ba5c69c6e47",
+      "text_sha256": "edeca512a883a3981303faee5f61e0802039a4bfdde1ab266d1ec1a9df50b9a5",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "בפנים precedes לקהלות and יהודה begins the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:e3502b06c924ffe0",
+      "text_sha256": "9bdf953bdae87eff95c81cb6a9b64228df327718e18d5de054841047d3007d67",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "The first line ends in כי with a join. מעתה follows מלפנים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:1dad6d77df3ea83d",
+      "text_sha256": "9bdf953bdae87eff95c81cb6a9b64228df327718e18d5de054841047d3007d67",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "The first line ends in כי with a join. מעתה follows מלפנים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:cde5a0fdce7c8f08",
+      "text_sha256": "baf113d9878c3f3d801f35a9dd50ef0d72ed1381eec04054a75483bd482d2d9f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "The single line joins את־האלהים after בי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:2f36b38f2a25f178",
+      "text_sha256": "6bddb3b87204ef87c022bfb3376b45154265c8c3567e8dcaebe5bd83d23f2538",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "The opening reads וכן and the last line has אתי alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:6d6815015d8bc7c7",
+      "text_sha256": "6bddb3b87204ef87c022bfb3376b45154265c8c3567e8dcaebe5bd83d23f2538",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "The opening reads וכן and the last line has אתי alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:9843b120bb9c5a70",
+      "text_sha256": "e0914456f949f36c4e02220a858a80e7971b34c93a1815167c94f6eb7618892c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "לשוא ends the third line and רצתי begins the fourth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:c12f78baf0219b2f",
+      "text_sha256": "e0914456f949f36c4e02220a858a80e7971b34c93a1815167c94f6eb7618892c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000008.png",
+        "sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd"
+      },
+      "rationale": "לשוא ends the third line and רצתי begins the fourth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:e155382e2bf24567",
+      "text_sha256": "c782c503c38b8b74377c5d5b044527b1341b729fe7db832ea825f36276f7cf38",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "אף precedes כי־יוני. The last word is להמול. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:bb684b9ce86dce6d",
+      "text_sha256": "c782c503c38b8b74377c5d5b044527b1341b729fe7db832ea825f36276f7cf38",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "אף precedes כי־יוני. The last word is להמול. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:46cf5c3f46c9775d",
+      "text_sha256": "c6e17855205c0faf906696c0ccef11d15f02184b0eee505cb4bb12f215607145",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "The first line ends in שקרים and אותנו is alone on the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:982e70bebaa3e3c3",
+      "text_sha256": "c6e17855205c0faf906696c0ccef11d15f02184b0eee505cb4bb12f215607145",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "The first line ends in שקרים and אותנו is alone on the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:38f07ae36199d5db",
+      "text_sha256": "4ce2f7da650c54e5d15fa0f95f4118fa6d65f320c3346f0758c441e7f99ed527",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "למלא precedes השעה and the closing word is עמכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:60656f11a3eec886",
+      "text_sha256": "4ce2f7da650c54e5d15fa0f95f4118fa6d65f320c3346f0758c441e7f99ed527",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "למלא precedes השעה and the closing word is עמכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:7d99b1093d73b5e1",
+      "text_sha256": "8af826d6d6d8b4cd7937ec6f2976c44be423e3d4f76ccadc973d4e400ba85391",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "The fourth line ends with ומקח before שחד and the last reads הוסיפו לי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:16d2913d485349cb",
+      "text_sha256": "8af826d6d6d8b4cd7937ec6f2976c44be423e3d4f76ccadc973d4e400ba85391",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "The fourth line ends with ומקח before שחד and the last reads הוסיפו לי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:e26ed9b7610bac1a",
+      "text_sha256": "14ed33fb695e910990b402fb86473cf28423a6e0ed90f461a1653b2f2fdf8f76",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "כי with a join follows בראותם and precedes הפקדה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:4729874741fdb0d0",
+      "text_sha256": "14ed33fb695e910990b402fb86473cf28423a6e0ed90f461a1653b2f2fdf8f76",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "כי with a join follows בראותם and precedes הפקדה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:a9312cc601f091f8",
+      "text_sha256": "b0a6e84d592172ed9a97c24f5269226c1e4db46e570aa296fee5f5d529465a9a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "למלאכת begins the second line. פעל occurs twice. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:5ac3376cf7d4cfc9",
+      "text_sha256": "b0a6e84d592172ed9a97c24f5269226c1e4db46e570aa296fee5f5d529465a9a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000010.png",
+        "sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd"
+      },
+      "rationale": "למלאכת begins the second line. פעל occurs twice. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:08a752918b2c4f30",
+      "text_sha256": "2caed3b7b4c5026d12b603c0237cd43b5b18a5f11ea1a495d0822b788dc4ce71",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "התחנה precedes הנתנה and the last line includes הגוים והמה את־המילה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:3972cb6d3cdcc939",
+      "text_sha256": "2caed3b7b4c5026d12b603c0237cd43b5b18a5f11ea1a495d0822b788dc4ce71",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "התחנה precedes הנתנה and the last line includes הגוים והמה את־המילה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:73340bb2728804cb",
+      "text_sha256": "c97f1d3f61364351da1d13e8bec7230d7767a39a4bbca2cd84e68b0afd2b1b99",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "ברוח precedes נדבה on the second line. לעשותה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:734445391756daf7",
+      "text_sha256": "c97f1d3f61364351da1d13e8bec7230d7767a39a4bbca2cd84e68b0afd2b1b99",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "ברוח precedes נדבה on the second line. לעשותה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:8491db1706116592",
+      "text_sha256": "8edeb895feea4efb3da13e2a8c2239709c3c102a4000145758c46046567dae35",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "The second line ends in כי with a join before מכשול. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:3b60e5e0bc0678fd",
+      "text_sha256": "8edeb895feea4efb3da13e2a8c2239709c3c102a4000145758c46046567dae35",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "The second line ends in כי with a join before מכשול. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:3861f20fa0830eda",
+      "text_sha256": "c0598572c6c8be434513c6ba34837f281ec541f23e7aa1df270b933d421870d1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "The third line ends in והתפרד above את־נפשו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:58c734f9fbd7bd9d",
+      "text_sha256": "c0598572c6c8be434513c6ba34837f281ec541f23e7aa1df270b933d421870d1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "The third line ends in והתפרד above את־נפשו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:f374bcf414b631d1",
+      "text_sha256": "8abeb36216932888f8ac37904d47f6ad8488b64c3d9ce67c35108e4084e820c2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "גם precedes ברנבא and בחנפתם stands alone below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:161708cb3f86df38",
+      "text_sha256": "8abeb36216932888f8ac37904d47f6ad8488b64c3d9ce67c35108e4084e820c2",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000012.png",
+        "sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a"
+      },
+      "rationale": "גם precedes ברנבא and בחנפתם stands alone below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:6517a0ce982df9f5",
+      "text_sha256": "22470605161f8cc84b2b4ee5d3fd52db9dd57154fd24830b46cfb9c7bd663847",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "ומה־תגש precedes את־הגוים and ליהד on the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:ac6b8de26966627c",
+      "text_sha256": "22470605161f8cc84b2b4ee5d3fd52db9dd57154fd24830b46cfb9c7bd663847",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "ומה־תגש precedes את־הגוים and ליהד on the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:531968324a7b8bc1",
+      "text_sha256": "60d9e5b930255385e9ec4addf861a571e20835fea8a180aee6be5f47fbeeb882",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "מטבע follows אנחנו and חטאים מגוים occupies the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:982c79eab25781de",
+      "text_sha256": "4f253eb967685af029b79dedefe660469f275f2a901459d46585371609984f28",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "ממעשי begins line two and ends the next to last line. The final pair is כל־בשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:4bab2c191434a6e2",
+      "text_sha256": "4f253eb967685af029b79dedefe660469f275f2a901459d46585371609984f28",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "ממעשי begins line two and ends the next to last line. The final pair is כל־בשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:e644ba64610fcb70",
+      "text_sha256": "62997cc24f12a02db86267a26967eed8190ba95f7fbbf428479a3e49c08262ba",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "The final line reads חטאת הוא חלילה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:fe21b97a197dbd4e",
+      "text_sha256": "62997cc24f12a02db86267a26967eed8190ba95f7fbbf428479a3e49c08262ba",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "The final line reads חטאת הוא חלילה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:1ea920814038b863",
+      "text_sha256": "42bc7e70da4b0a8a22ad6251f32850f2709287715b15c11100f8127d2f0a0ca4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "The line break joins על to נפשי and the closing words are עברתי את־המצוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:9ee129f0ddb3ea25",
+      "text_sha256": "42bc7e70da4b0a8a22ad6251f32850f2709287715b15c11100f8127d2f0a0ca4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000014.png",
+        "sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220"
+      },
+      "rationale": "The line break joins על to נפשי and the closing words are עברתי את־המצוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:dea34de1f89a84f7",
+      "text_sha256": "5c478ed334264c65c0d2ca91e087684c389206c94f93a9030c8eb5586daa8aad",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "כי־אני begins the verse and עם precedes המשיח on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:a218ebc17031d3fa",
+      "text_sha256": "5c478ed334264c65c0d2ca91e087684c389206c94f93a9030c8eb5586daa8aad",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "כי־אני begins the verse and עם precedes המשיח on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:f22129cbf3de1742",
+      "text_sha256": "80def688cf29f658d5a563be431d518570147fd8785b500b21497fa79cee1c2b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "בן־אלהים occurs above אשר אהבני and the final line reads נפשו עלי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:9bce943003818432",
+      "text_sha256": "80def688cf29f658d5a563be431d518570147fd8785b500b21497fa79cee1c2b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "בן־אלהים occurs above אשר אהבני and the final line reads נפשו עלי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:415227a1b60618c7",
+      "text_sha256": "3e92951bb370479ee901f0889ad1f082c360ab118d26b4ffa0a5b547499e528c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "את־תחנת ends the first line. היא precedes אז below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:76f2429952e7d515",
+      "text_sha256": "3e92951bb370479ee901f0889ad1f082c360ab118d26b4ffa0a5b547499e528c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "את־תחנת ends the first line. היא precedes אז below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:ab7299daf00f6259",
+      "text_sha256": "509414bdbab8db0ef771e0897ba5ae821ad99cec281156e318ced994b2235178",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "The second line ends מי־טח. The next line ends מהשכיל and the following word ends in כם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:1ee0d72865fa27ed",
+      "text_sha256": "509414bdbab8db0ef771e0897ba5ae821ad99cec281156e318ced994b2235178",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "The second line ends מי־טח. The next line ends מהשכיל and the following word ends in כם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:f733cc3b9b766888",
+      "text_sha256": "0e6b76f4a9429d67c483928f4b7b65623e3a0e0b9ed1f2cf4f3e163f0b3b9d89",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "The final line reads את־הרוח או־משמעת האמונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:69c0a4a59ffb085f",
+      "text_sha256": "0e6b76f4a9429d67c483928f4b7b65623e3a0e0b9ed1f2cf4f3e163f0b3b9d89",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "The final line reads את־הרוח או־משמעת האמונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:2e13d1669d46e571",
+      "text_sha256": "b3906de6d55aeeccaa23ffb14704b4d0b860179a1773d96259d1b78c3609ac14",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000016.png",
+        "sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4"
+      },
+      "rationale": "מתחל begins the second line and לכלות precedes בבשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:4ad2b0453485d543",
+      "text_sha256": "c16c4bfe60396377b4f27fe44f19c37531790e0c488c3e9778dac249c7a2f877",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "חנם appears twice with אם and גם between them. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:da8000847aee6dfd",
+      "text_sha256": "c16c4bfe60396377b4f27fe44f19c37531790e0c488c3e9778dac249c7a2f877",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "חנם appears twice with אם and גם between them. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:b2e73d42f2322ec7",
+      "text_sha256": "fa8fd0aeb24708d0f4c29c4a0aad27774201897291f9ec142f38425d1b468127",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "The third line ends משמעת and the last reads האמונה הוא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:c921c6b3eca5c731",
+      "text_sha256": "fa8fd0aeb24708d0f4c29c4a0aad27774201897291f9ec142f38425d1b468127",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "The third line ends משמעת and the last reads האמונה הוא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:dad3319295defa60",
+      "text_sha256": "034137590025ca9dca896d9ff1fc623b8ac47ca8308b46c840278c0e788e0c89",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "כמו precedes אברהם and the final line ends לו צדקה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:8ccb8732406c87c3",
+      "text_sha256": "034137590025ca9dca896d9ff1fc623b8ac47ca8308b46c840278c0e788e0c89",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "כמו precedes אברהם and the final line ends לו צדקה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:ec5c8e32ae428240",
+      "text_sha256": "ec89a60b075fca346987b5868952365f81e568be690a232e76b463da952e9d9c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "The first line ends מאמונה and אלה הם starts the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:709d3916fbbcd196",
+      "text_sha256": "ec89a60b075fca346987b5868952365f81e568be690a232e76b463da952e9d9c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "The first line ends מאמונה and אלה הם starts the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:c13f289e6f88a300",
+      "text_sha256": "9a1c2096c2dc9f1ca98fcd3e1fb46e12e25ab9e98e5cab36d7fecb353857b67d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "וכי־ראה opens the verse and צדיק begins the next line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:2bd49be41256d61b",
+      "text_sha256": "9a1c2096c2dc9f1ca98fcd3e1fb46e12e25ab9e98e5cab36d7fecb353857b67d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "וכי־ראה opens the verse and צדיק begins the next line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:5418caf7ec9435d0",
+      "text_sha256": "b5c018a7183dea8892585eb41352e48c5953da8d1796bed790c092d2a09bb755",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "מאמונה precedes המה and the next line ends אברהם המאמין. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:5de6887cb4812e8e",
+      "text_sha256": "b5c018a7183dea8892585eb41352e48c5953da8d1796bed790c092d2a09bb755",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "מאמונה precedes המה and the next line ends אברהם המאמין. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:003f41b32a5c138a",
+      "text_sha256": "d054d5835548a0ccd81de91b647b4d51af17a50c6de69fc3377e042def1d141a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "המה היו precedes תחת האלה. בכלם and הכתבים are separate words. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:0722b0d2398f538a",
+      "text_sha256": "d054d5835548a0ccd81de91b647b4d51af17a50c6de69fc3377e042def1d141a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000018.png",
+        "sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8"
+      },
+      "rationale": "המה היו precedes תחת האלה. בכלם and הכתבים are separate words. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:55c66c42fd1f8765",
+      "text_sha256": "bbd5adbb9c6d498610c09d6401d9c39e23c32e7194e7d28270547af878644504",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "איש לא אחד spans the opening and the next line ends בגלוי הוא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:92a564da734369eb",
+      "text_sha256": "bbd5adbb9c6d498610c09d6401d9c39e23c32e7194e7d28270547af878644504",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "איש לא אחד spans the opening and the next line ends בגלוי הוא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:a9cfb027c6208901",
+      "text_sha256": "1fd6ad68d245b45464a3f7ddd59707b447e77a42bb37c3fa419118abd09431e8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "איננה מאמונה ends the opening line. אדם follows אותם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:91f95a8642e9504f",
+      "text_sha256": "1fd6ad68d245b45464a3f7ddd59707b447e77a42bb37c3fa419118abd09431e8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "איננה מאמונה ends the opening line. אדם follows אותם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:f5a904b529f16b71",
+      "text_sha256": "0595276968fed252210d0c6c69997feaf7cd23548b4061dedc42dbda03615f15",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "The second line joins ויהי to עלינו and the final line is על־העץ. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:1b97800264bfee28",
+      "text_sha256": "0595276968fed252210d0c6c69997feaf7cd23548b4061dedc42dbda03615f15",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "The second line joins ויהי to עלינו and the final line is על־העץ. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:412bb5eb307c59f2",
+      "text_sha256": "e312ec2e07a9fca8108e94f45ac3783785c126253cdcc90c966a7251fca83937",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "ברכת ends the first line and את־שבעת appears before הרוח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:3c06e57b67c84732",
+      "text_sha256": "e312ec2e07a9fca8108e94f45ac3783785c126253cdcc90c966a7251fca83937",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "ברכת ends the first line and את־שבעת appears before הרוח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:c6fbdd33ced977a5",
+      "text_sha256": "a41e7ef8ca5e1172f57978337fcbf5e30c3b147f932fb232170c9f387b6b6990",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "ברית precedes צמיתת. The last word ends in final pe. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:e748f0be2eb21a85",
+      "text_sha256": "a41e7ef8ca5e1172f57978337fcbf5e30c3b147f932fb232170c9f387b6b6990",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "ברית precedes צמיתת. The last word ends in final pe. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:70e9137654d5bbac",
+      "text_sha256": "934358e2e9c039dc6d294d49a829de70413e0b2cbfb41c736c6f251a75e0809a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "The printed numeral starts ולאברהם נאמרו השבועות. ולזרעך is on the fourth line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:0df4a99f8ff85e3b",
+      "text_sha256": "934358e2e9c039dc6d294d49a829de70413e0b2cbfb41c736c6f251a75e0809a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000020.png",
+        "sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804"
+      },
+      "rationale": "The printed numeral starts ולאברהם נאמרו השבועות. ולזרעך is on the fourth line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:2de124219d6a742c",
+      "text_sha256": "5f31535b4e9194874402c6243a59e9b1d0c18617d218aa39481f61f75f481179",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "The first line joins כי־את. The last line is השבועה after להניא את. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:2d52768089797407",
+      "text_sha256": "5f31535b4e9194874402c6243a59e9b1d0c18617d218aa39481f61f75f481179",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "The first line joins כי־את. The last line is השבועה after להניא את. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:2b808966b126792c",
+      "text_sha256": "7d5cbf702fa8371c26f9db20dd0fafc1fbccb8ff048a71591a613872c96465d7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "מתורה follows ואם. The third line starts ולאברהם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:991e875393c96889",
+      "text_sha256": "7d5cbf702fa8371c26f9db20dd0fafc1fbccb8ff048a71591a613872c96465d7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "מתורה follows ואם. The third line starts ולאברהם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:7ae733401692d7d7",
+      "text_sha256": "1c440a39c8c795ede51c479bc5938aef5e12196a7cb80589993c683dd07f7d1d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "The last line reads הותנה במלאכים ביד האמצעי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:bf7d800b915f19c4",
+      "text_sha256": "1c440a39c8c795ede51c479bc5938aef5e12196a7cb80589993c683dd07f7d1d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "The last line reads הותנה במלאכים ביד האמצעי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:48339b975cab311e",
+      "text_sha256": "11bbb47c8bc2edd5a16c1452421ea1668f3ec938850a75ce3f6a68e4aa6f8709",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "תוכל לחיות appears between אשר and אז. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:328f255fa288d501",
+      "text_sha256": "11bbb47c8bc2edd5a16c1452421ea1668f3ec938850a75ce3f6a68e4aa6f8709",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000022.png",
+        "sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8"
+      },
+      "rationale": "תוכל לחיות appears between אשר and אז. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:0f9e0ce232cee30b",
+      "text_sha256": "1c7e8dbc7fb65cd2ff2a96d82919776f42f9a66b0062eb08c487999a2c0ad5a2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "The first line ends with את and a join. למאמינים forms the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:03b836fc50f8603e",
+      "text_sha256": "1c7e8dbc7fb65cd2ff2a96d82919776f42f9a66b0062eb08c487999a2c0ad5a2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "The first line ends with את and a join. למאמינים forms the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 23,
+      "finding_id": "hutter:94ae91f5401eed75",
+      "text_sha256": "a1d159527df9fca409811349b07fe4e3578d912a45a6d12a7422bcb614f67866",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "נצורים וסגורים precedes אנחנו. The final word is להגלות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 25,
+      "finding_id": "hutter:5541271e837ae7d5",
+      "text_sha256": "1bb4de0b0089975071dd23338a58c222641dbe1f9c53bac83fd28d3c4b2a3cd1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "עוד ends the first line and לא begins the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 25,
+      "finding_id": "hutter:86b8feb76d7ae158",
+      "text_sha256": "1bb4de0b0089975071dd23338a58c222641dbe1f9c53bac83fd28d3c4b2a3cd1",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "עוד ends the first line and לא begins the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 26,
+      "finding_id": "hutter:d06a4f44c8def21b",
+      "text_sha256": "2aeab095e82941f760bd4cc3682a0bbf20c407f7a9ec80cc32e3d6232770583d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "בני אלהים precedes אתם above באמונה בישוע המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 27,
+      "finding_id": "hutter:1155bd3ead2ff760",
+      "text_sha256": "294b4890ffbda73b4365a0f9ef8b1796ff624f16d1f94db09f3856588f2a7fbe",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "נטבלתם begins the lower line followed by את־המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 28,
+      "finding_id": "hutter:16474a7497d8ce42",
+      "text_sha256": "eb4c8782e28bc8649dd9967bb14f564885c419758b2cb5ae07d4f445e8b7d1cd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "Three pairs of איננו and ואיננו precede כי כלכם אחד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 28,
+      "finding_id": "hutter:3250ea54e27e9380",
+      "text_sha256": "eb4c8782e28bc8649dd9967bb14f564885c419758b2cb5ae07d4f445e8b7d1cd",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000024.png",
+        "sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3"
+      },
+      "rationale": "Three pairs of איננו and ואיננו precede כי כלכם אחד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 29,
+      "finding_id": "hutter:a5320b4b3a332e9c",
+      "text_sha256": "f8dc19d05f72dfd489f1b462088164869ae625b02e5ff15556d69929d1111bdb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "גם לזרע starts line two and יורשי־הנחלה closes the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 29,
+      "finding_id": "hutter:a90bd979f9c26d80",
+      "text_sha256": "f8dc19d05f72dfd489f1b462088164869ae625b02e5ff15556d69929d1111bdb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "גם לזרע starts line two and יורשי־הנחלה closes the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:03c59e92696a0faf",
+      "text_sha256": "ec477930dc199a3fe72400904876f8200d9b5aa48d53ff07f7b52242ab2e1f6b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "עתות precedes היורש and אדון־כל is joined. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:b27f26ad26d0e844",
+      "text_sha256": "ec477930dc199a3fe72400904876f8200d9b5aa48d53ff07f7b52242ab2e1f6b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "עתות precedes היורש and אדון־כל is joined. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:b5fd4b0034415d20",
+      "text_sha256": "a9b53b6a2116eee6eb2e5513cdd6f01f02196b69be287a4ac4ab81ef4db2aca8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The lower line contains ובעלי־הבתים and ends האב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:e98e012ed2e45264",
+      "text_sha256": "a9b53b6a2116eee6eb2e5513cdd6f01f02196b69be287a4ac4ab81ef4db2aca8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The lower line contains ובעלי־הבתים and ends האב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:a837af24ab2517b6",
+      "text_sha256": "a2597a30128f1be01920b3dc679a0886dbe5d0b33a434ca89e32b02ddf912a50",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The last line reads היינו עובדים עבודת עבודה with both related forms distinct. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:c7534c7b8a4f594d",
+      "text_sha256": "a2597a30128f1be01920b3dc679a0886dbe5d0b33a434ca89e32b02ddf912a50",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The last line reads היינו עובדים עבודת עבודה with both related forms distinct. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:323c2cb30e419608",
+      "text_sha256": "7b710cea7058c7a93107656f18c9318fb8ff62d914076d53c050ca5d956c0b85",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The line ends in אז with a join before שלח. הנולד follows את־בנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:aa0ad89cdd4862bd",
+      "text_sha256": "7b710cea7058c7a93107656f18c9318fb8ff62d914076d53c050ca5d956c0b85",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The line ends in אז with a join before שלח. הנולד follows את־בנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:46e81362f0e8b77b",
+      "text_sha256": "9aed7662a34cbf6ef056bc14417ee384c6526145c6dbb60fea3953919d5eea05",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The middle line ends ומקח above הבנים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:44d30441ad9b5650",
+      "text_sha256": "9aed7662a34cbf6ef056bc14417ee384c6526145c6dbb60fea3953919d5eea05",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "The middle line ends ומקח above הבנים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:470633d121230584",
+      "text_sha256": "3746412a6f0d59879dd42170a65da8ffb3b02600c220e07d04e432e450bf17fd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "אבא אבינו follows הצועקה in the bottom line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:b1aef092cef659cc",
+      "text_sha256": "3746412a6f0d59879dd42170a65da8ffb3b02600c220e07d04e432e450bf17fd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000026.png",
+        "sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6"
+      },
+      "rationale": "אבא אבינו follows הצועקה in the bottom line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:f38d6be38d9ad1d1",
+      "text_sha256": "f0021869d2ad31281d48a721f3b1f16a3baa0f0fa565ab58d23115e345406536",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "בן occurs on both sides of ואם and במשיח stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:f939c45c96816ee1",
+      "text_sha256": "f0021869d2ad31281d48a721f3b1f16a3baa0f0fa565ab58d23115e345406536",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "בן occurs on both sides of ואם and במשיח stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:5c9718efe8faa392",
+      "text_sha256": "3347fd57202a1f799aa4057e93d39d9eec9909429a11af0765415d0f1ada53eb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "The second line joins את־אשר. The final line reads באמת אינם אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:2c54def2fa5b3c56",
+      "text_sha256": "3347fd57202a1f799aa4057e93d39d9eec9909429a11af0765415d0f1ada53eb",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "The second line joins את־אשר. The final line reads באמת אינם אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:3feed158684e5175",
+      "text_sha256": "ec76acfed9b838866f4fee699c9bc10776a538998e23943cf57250d0d523aa08",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "תתאוו עוד כמו בראשנה follows אשר. The final line reads לעבדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:1277af4ee29e6e70",
+      "text_sha256": "ec76acfed9b838866f4fee699c9bc10776a538998e23943cf57250d0d523aa08",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "תתאוו עוד כמו בראשנה follows אשר. The final line reads לעבדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:265cd7ec7d92b902",
+      "text_sha256": "cd8d976a6d4f187c7153602cf824dc82ca551095ae41b8dcb2e9a66295884f29",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "The first line joins כי־את־ימים and the next reads ושנים שומרים אתם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:425ed9589291769f",
+      "text_sha256": "32704411789ebd37dd3468bcb9cfa5de1a054a66ed2489bd82026141f9d9aaf1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "פן precedes חנם. יגעתי בכם is on the lower line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:c7fd15988bdf8896",
+      "text_sha256": "32704411789ebd37dd3468bcb9cfa5de1a054a66ed2489bd82026141f9d9aaf1",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "פן precedes חנם. יגעתי בכם is on the lower line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:8eabba7fc9a17856",
+      "text_sha256": "8781e701a3d6c1164204f013f54bef20ebf0611f58388edd764f676d229dc863",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "The first line joins כי־גם. The last ends הרעתם לי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:b811bc2f64740f23",
+      "text_sha256": "8781e701a3d6c1164204f013f54bef20ebf0611f58388edd764f676d229dc863",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "The first line joins כי־גם. The last ends הרעתם לי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:b86608e3c55864b8",
+      "text_sha256": "bfa4de178d2084e6b6d93d5f019a3d109555791dc72307551fb840b25f73da5d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "The second line reads בשרתי אתכם מקדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:ee7402854180cbe4",
+      "text_sha256": "bfa4de178d2084e6b6d93d5f019a3d109555791dc72307551fb840b25f73da5d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000028.png",
+        "sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21"
+      },
+      "rationale": "The second line reads בשרתי אתכם מקדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:be8935a3e3e1104c",
+      "text_sha256": "b10aa9bb7b7bf774a5772932b1bf2776eef7d45da23c8310ee975558e1aca312",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "ואת־התורה follows להיות and the last line is אינכם שומעים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:6ba01876e37195b1",
+      "text_sha256": "b10aa9bb7b7bf774a5772932b1bf2776eef7d45da23c8310ee975558e1aca312",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "ואת־התורה follows להיות and the last line is אינכם שומעים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 22,
+      "finding_id": "hutter:2bcff16dc812f4f0",
+      "text_sha256": "7d1d6457d09be872f34746060aae9493d1cd721a4f7f71981c97268dfcefb6c1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "שני ends the first line and the next includes אחד מן־האמה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 23,
+      "finding_id": "hutter:b30d19ffd02b1cfd",
+      "text_sha256": "0d62bcd01bdc2ed5a35d13c13bfab8b47b679bfe54b094683da9560ec9c943e5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "The first line ends כבשר and the next begins נולד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 23,
+      "finding_id": "hutter:fcd717ac8bbbd1a1",
+      "text_sha256": "0d62bcd01bdc2ed5a35d13c13bfab8b47b679bfe54b094683da9560ec9c943e5",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "The first line ends כבשר and the next begins נולד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 24,
+      "finding_id": "hutter:28748049d3399da2",
+      "text_sha256": "e9c58571dde4243b25ff8fd33a1d1e1ad754e0dccb7165651dd74aaef22b3bda",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "The second line begins כי־שתי בריתות. הגר stands alone at the end. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 25,
+      "finding_id": "hutter:66771bbbabe6faaf",
+      "text_sha256": "cf2e5c5096e65a1a5299282e61a8249eff1711e517643e6b0e9138758b952840",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "ומגיע היום precedes לירושלם and את־בניה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 25,
+      "finding_id": "hutter:3e6e9830d4235275",
+      "text_sha256": "cf2e5c5096e65a1a5299282e61a8249eff1711e517643e6b0e9138758b952840",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "ומגיע היום precedes לירושלם and את־בניה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 26,
+      "finding_id": "hutter:2aaadd4a264f0cce",
+      "text_sha256": "8d04d286423c632e2abb5cefaafe3062be11cd1113b77ef47535b089a139e34a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "חפשה היא אשר היא אם repeats היא in the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 26,
+      "finding_id": "hutter:9db5cf6ad6b7031c",
+      "text_sha256": "8d04d286423c632e2abb5cefaafe3062be11cd1113b77ef47535b089a139e34a",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000032.png",
+        "sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc"
+      },
+      "rationale": "חפשה היא אשר היא אם repeats היא in the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 27,
+      "finding_id": "hutter:90bcbe4b5f636630",
+      "text_sha256": "57e16d917c6fb03d01d7b08fb41f5f46ac1477a662ea7e567ba3bf3f8608997c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "מבני ends with a join above בעולה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 27,
+      "finding_id": "hutter:0f5b410f62344085",
+      "text_sha256": "57e16d917c6fb03d01d7b08fb41f5f46ac1477a662ea7e567ba3bf3f8608997c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "מבני ends with a join above בעולה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 28,
+      "finding_id": "hutter:7a870b406d05b65f",
+      "text_sha256": "cb6d24d040dcae3654df660f6074ae5a6791a447a8e15b36ef5fbba0418cd11a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "כיצחק precedes בני and the lower line ends היינו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 28,
+      "finding_id": "hutter:fd67ae2ca2f39167",
+      "text_sha256": "cb6d24d040dcae3654df660f6074ae5a6791a447a8e15b36ef5fbba0418cd11a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "כיצחק precedes בני and the lower line ends היינו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 29,
+      "finding_id": "hutter:afd092a2accfef53",
+      "text_sha256": "9cb55f755044d27c68f9bbc241826f825dfa700ee404b688110c35b2e67e1867",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "אז־אשר is joined and the last line reads ככה גם היום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 29,
+      "finding_id": "hutter:31aaf8484bb5c404",
+      "text_sha256": "9cb55f755044d27c68f9bbc241826f825dfa700ee404b688110c35b2e67e1867",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "אז־אשר is joined and the last line reads ככה גם היום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 30,
+      "finding_id": "hutter:9c682de3deae2ce9",
+      "text_sha256": "23ad97eab1afa3be05968ee22c289331e4d6af49a7d868d6c4be3a3901557794",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "הזאת occurs after האמה and again after בן־האמה. The last line begins עם־יצחק. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 30,
+      "finding_id": "hutter:3e932236c38ec66a",
+      "text_sha256": "23ad97eab1afa3be05968ee22c289331e4d6af49a7d868d6c4be3a3901557794",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "הזאת occurs after האמה and again after בן־האמה. The last line begins עם־יצחק. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 31,
+      "finding_id": "hutter:11eb2cdbae1514fe",
+      "text_sha256": "25a116454d73e9bbaac6631c6326b056a0f58452fea998ba9326bb1d869b4f0b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "The lower line joins כי־אם between האמה and בני הגבירה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:56a69e03c3a1f036",
+      "text_sha256": "0af956bd7640c35de86da24ed104654b88a5248b06d369da22b4261283ef0e73",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "להביא precedes את צואריכם and a join connects בעל to העבדה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:86ec526cafaa6835",
+      "text_sha256": "0af956bd7640c35de86da24ed104654b88a5248b06d369da22b4261283ef0e73",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000034.png",
+        "sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b"
+      },
+      "rationale": "להביא precedes את צואריכם and a join connects בעל to העבדה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:120d196569b10f6c",
+      "text_sha256": "4a5a63e280de4e707e1304066dfe007f143f946c1e9f44f46d7867eeeefdb092",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The second line joins כי־אז־המשיח and לכם stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:8b27c2dbae7ffbc4",
+      "text_sha256": "4a5a63e280de4e707e1304066dfe007f143f946c1e9f44f46d7867eeeefdb092",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The second line joins כי־אז־המשיח and לכם stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:16509dedb32afc25",
+      "text_sha256": "ec9ca0400a71438db7fb983429bc795f0e0dd67aaee53c23711064274bbe290e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "לכל־אדם and כל־התורה end successive lines before לעשותה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:6eb3d9f9e8fe3834",
+      "text_sha256": "b372fbc294c6beb98feae44485d46865d2bca08268b1f92c4fb91b60465a596a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The final line has המשיח נבל נפלתם and the preceding line ends ומתחנת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:813d1997ee9ad19b",
+      "text_sha256": "b372fbc294c6beb98feae44485d46865d2bca08268b1f92c4fb91b60465a596a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The final line has המשיח נבל נפלתם and the preceding line ends ומתחנת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:a9a80f0254299efa",
+      "text_sha256": "b7114ee5ea0210dfa84becd6621d7f525619852e0755e13d6d24db5f44a88872",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "מאמונה precedes את and the last word is לקחנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:95f68fefaa0ffe35",
+      "text_sha256": "b7114ee5ea0210dfa84becd6621d7f525619852e0755e13d6d24db5f44a88872",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "מאמונה precedes את and the last word is לקחנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:3c0ff1f4b41fecaa",
+      "text_sha256": "5c9565fc498db0ef3257de6c7852505b561304e9c28d0254d5ec7dc6c5a524a8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The second line reads מגביר המולה ואיננה הערלה. The third line ends פועלה and the fourth starts פעלה before באהבה. Both forms are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:c6b48b59a6736a44",
+      "text_sha256": "5c9565fc498db0ef3257de6c7852505b561304e9c28d0254d5ec7dc6c5a524a8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The second line reads מגביר המולה ואיננה הערלה. The third line ends פועלה and the fourth starts פעלה before באהבה. Both forms are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:ed2db1fbe42ffb98",
+      "text_sha256": "e90ae29914c940d3da6d5bd06ffed298441e4ba42ff86090f0bf74292115a9c7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The lower line reads אתכם מהאמין באמת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:56cc9bf57f1158bb",
+      "text_sha256": "e90ae29914c940d3da6d5bd06ffed298441e4ba42ff86090f0bf74292115a9c7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The lower line reads אתכם מהאמין באמת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:5dd5bb89fca4819e",
+      "text_sha256": "f72b397eb62d5383637d4cb6922d86bdf439beebb8d261dceb8a157096233105",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "איננה מאשר ends line one and קראכם stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:2fd3b0b320fcec44",
+      "text_sha256": "f72b397eb62d5383637d4cb6922d86bdf439beebb8d261dceb8a157096233105",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "איננה מאשר ends line one and קראכם stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:95f902954fefb2d6",
+      "text_sha256": "f6c821dbb63e5f3069f27a83a65f1d164bcd7f304693025257d3e151d5f75e0b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The join after כל extends to עריסה on the lower line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:09991ee7418c9857",
+      "text_sha256": "f6c821dbb63e5f3069f27a83a65f1d164bcd7f304693025257d3e151d5f75e0b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000036.png",
+        "sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb"
+      },
+      "rationale": "The join after כל extends to עריסה on the lower line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:8dd772341e7f5449",
+      "text_sha256": "615062775c53bc07fe1d4e4c829976e0e4b20f5430ca37debc441458694f4165",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "The third line has יעכרכם before יסבל. The last ends מי־יהי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:d8d114a7f5b28457",
+      "text_sha256": "615062775c53bc07fe1d4e4c829976e0e4b20f5430ca37debc441458694f4165",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "The third line has יעכרכם before יסבל. The last ends מי־יהי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:a3dd585d6b89c137",
+      "text_sha256": "a6772dba0ab5a34296aa060c2ab401375ec15ad2200f3743b0d873256674f9d3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "מה־עוד is joined and the last line ends מכשול הצלב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:fe2be930e4e7cdd6",
+      "text_sha256": "a6772dba0ab5a34296aa060c2ab401375ec15ad2200f3743b0d873256674f9d3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "מה־עוד is joined and the last line ends מכשול הצלב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:23e93af7d6137511",
+      "text_sha256": "a00496ee95891f346cc2ddc69577e000dd4faff2864c45df1085cbb7b3e9f4c8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "מנגד precedes עיני. The second line joins כל־אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:bfc84a875a89ecf2",
+      "text_sha256": "a00496ee95891f346cc2ddc69577e000dd4faff2864c45df1085cbb7b3e9f4c8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "מנגד precedes עיני. The second line joins כל־אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:a8ef51ba1943cc5f",
+      "text_sha256": "9abe10a6dbe4a39316f16a25e9f45aff98bcf7ee3c5a8659418604acac2dd1f8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "The fourth line reads כי אם איש איש באהבה עבדו. Both copies of איש are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:655a561fee0f1273",
+      "text_sha256": "9abe10a6dbe4a39316f16a25e9f45aff98bcf7ee3c5a8659418604acac2dd1f8",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "The fourth line reads כי אם איש איש באהבה עבדו. Both copies of איש are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:4d108447213a3b1f",
+      "text_sha256": "9abe10a6dbe4a39316f16a25e9f45aff98bcf7ee3c5a8659418604acac2dd1f8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "The fourth line reads כי אם איש איש באהבה עבדו. Both copies of איש are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:f413d8e1a0be7f83",
+      "text_sha256": "3636c031aec77dd1be52b004926c473aa6c835616593f94e57706072fc7c6f19",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "תאהב precedes את־רעך and the last line reads כמו את־נפשך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:0f550502003a8454",
+      "text_sha256": "3636c031aec77dd1be52b004926c473aa6c835616593f94e57706072fc7c6f19",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "תאהב precedes את־רעך and the last line reads כמו את־נפשך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:f165660cd99767db",
+      "text_sha256": "a61c52ee42f7989b15fefccc0bc63e47515dca7218a4ba0b33774fb687b9fcd2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "איש ends both of the first two lines. The final line starts מרעהו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:6462b1211311e0c6",
+      "text_sha256": "a61c52ee42f7989b15fefccc0bc63e47515dca7218a4ba0b33774fb687b9fcd2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000038.png",
+        "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
+      },
+      "rationale": "איש ends both of the first two lines. The final line starts מרעהו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:1f2060ad5d5dda47",
+      "text_sha256": "91369660990b81943a06e5cb1341c26938bc35e347bf97f92670c23b393c5faa",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "התהלכו ends in waw. The final word תשלמון has a final nun. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:419621d8842f8b4d",
+      "text_sha256": "91369660990b81943a06e5cb1341c26938bc35e347bf97f92670c23b393c5faa",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "התהלכו ends in waw. The final word תשלמון has a final nun. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:af874212a7774057",
+      "text_sha256": "174f4e505b8bb663b5e7297ff3c55e8e0c241b758223e947c253c97f60f1cbbf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "אשר לא תאבו precedes לעשות and תעשום stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:0a11ae78fff7be73",
+      "text_sha256": "174f4e505b8bb663b5e7297ff3c55e8e0c241b758223e947c253c97f60f1cbbf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "אשר לא תאבו precedes לעשות and תעשום stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:4c41f78b72f4228a",
+      "text_sha256": "f718201fc5a17bdb3df35cf79249369b321732c0e15d22451f3fdc63e36ad0e8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "תוליך follows ואם and the last line ends תחת התורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:1051974db2071fa7",
+      "text_sha256": "f718201fc5a17bdb3df35cf79249369b321732c0e15d22451f3fdc63e36ad0e8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "תוליך follows ואם and the last line ends תחת התורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:1b0180944641c1e0",
+      "text_sha256": "d96b5fb5a7b7da329e0429d6a59f263d566b46d3f907cf41103f2a72fed6281b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "היו precedes מעשי and the lower line ends טמאה פש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:1ca6a1c945470c0a",
+      "text_sha256": "d96b5fb5a7b7da329e0429d6a59f263d566b46d3f907cf41103f2a72fed6281b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "היו precedes מעשי and the lower line ends טמאה פש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:8c1981c5e6d9bb21",
+      "text_sha256": "6fc3ec743a9f8e03ee4ab93ff8a2c17fac69b5c26cf34fee8cfde9ddee24b1bb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "The lower line reads פלגות חברות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:ed45caeb3fecb1d7",
+      "text_sha256": "6fc3ec743a9f8e03ee4ab93ff8a2c17fac69b5c26cf34fee8cfde9ddee24b1bb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "The lower line reads פלגות חברות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:343ab82e0442761a",
+      "text_sha256": "718215b3c2cc82415d7f29cbea90aad49c156b94dcaeb1cd5a6e658f27c9fa9b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "The third line ends כמו הקדמתי once. The fourth joins כל־פועלי־הדברים and יירשו stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:0a5299208d521a0f",
+      "text_sha256": "718215b3c2cc82415d7f29cbea90aad49c156b94dcaeb1cd5a6e658f27c9fa9b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000040.png",
+        "sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f"
+      },
+      "rationale": "The third line ends כמו הקדמתי once. The fourth joins כל־פועלי־הדברים and יירשו stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 22,
+      "finding_id": "hutter:e6bd4ac2d8d6ed4f",
+      "text_sha256": "acae6ea2e07f50b5b452f9f9acbf7e0b4d75e4e68f40419af58ac4d1006c9ffc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "כי־פרי precedes הרוח and נעם stands alone below טוב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 22,
+      "finding_id": "hutter:70df940078d90afa",
+      "text_sha256": "acae6ea2e07f50b5b452f9f9acbf7e0b4d75e4e68f40419af58ac4d1006c9ffc",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "כי־פרי precedes הרוח and נעם stands alone below טוב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:33277c1d21a41f77",
+      "text_sha256": "a1d89a1fcf6ee6a8f95febe488c862dc87f1d43f4d718aa8622244b90a61ff80",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "Two forms beginning ענו follow אמונה. The last line reads התורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:a998ff21251a15bb",
+      "text_sha256": "a1d89a1fcf6ee6a8f95febe488c862dc87f1d43f4d718aa8622244b90a61ff80",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "Two forms beginning ענו follow אמונה. The last line reads התורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:f6de67ba5b83c282",
+      "text_sha256": "c59465a40e78b8bf45cbbf8dee49f4466f6fcfbfcf6ac6ee4918aa2d526f3ecf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "A long join connects את to בעותיהם after בשרם. The last word starts ומא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:e704a419474b225a",
+      "text_sha256": "c59465a40e78b8bf45cbbf8dee49f4466f6fcfbfcf6ac6ee4918aa2d526f3ecf",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "A long join connects את to בעותיהם after בשרם. The last word starts ומא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:48f6d55cf2bdc71f",
+      "text_sha256": "dfeda0a3c49fc286a651ec41a97cf1cff1fab327f44cab922f9b21bb4e6d8908",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "ברוח appears twice with גם between the two instances. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:f8ec076bacbe24a7",
+      "text_sha256": "dfeda0a3c49fc286a651ec41a97cf1cff1fab327f44cab922f9b21bb4e6d8908",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "ברוח appears twice with גם between the two instances. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 26,
+      "finding_id": "hutter:b44ea25da9d5c66e",
+      "text_sha256": "5b457cbe5b777df666a05f39d3d2ddf2dd5bee2eb812ca2938da6bf37ca968f7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "אל־נהי opens the verse and the lower line ends איש את־אחיו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 26,
+      "finding_id": "hutter:b8c5b0e5a5669d59",
+      "text_sha256": "5b457cbe5b777df666a05f39d3d2ddf2dd5bee2eb812ca2938da6bf37ca968f7",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "אל־נהי opens the verse and the lower line ends איש את־אחיו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:5b6ed49b98037451",
+      "text_sha256": "fb08c18847ad3484fa58e1a816d2decdccd5481b0aa995fccd8b7dd1b1447fa6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "התקינו starts the third line and the final one reads לך פן גם את תנסה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:dc1f4570fce2b151",
+      "text_sha256": "fb08c18847ad3484fa58e1a816d2decdccd5481b0aa995fccd8b7dd1b1447fa6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000042.png",
+        "sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb"
+      },
+      "rationale": "התקינו starts the third line and the final one reads לך פן גם את תנסה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 2,
+      "finding_id": "hutter:58f1ca88521ff357",
+      "text_sha256": "0a936425af88bde961530f10b9bc8b3c311eb844293fd86d0c5d9062f4024868",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "וככה begins the second line followed by תמלאו את־תורת המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 2,
+      "finding_id": "hutter:e1780aad11cb8c65",
+      "text_sha256": "0a936425af88bde961530f10b9bc8b3c311eb844293fd86d0c5d9062f4024868",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "וככה begins the second line followed by תמלאו את־תורת המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 3,
+      "finding_id": "hutter:b0be9d7c9536093f",
+      "text_sha256": "d657aaab3ecea0fe4a9769a7d22d4c97e6bb3dbf2a08d77747326b85c8a1f6f2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "מתחשב follows איש and the last line reads מפתה את־נפשו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 3,
+      "finding_id": "hutter:94bcee5b68d4ad16",
+      "text_sha256": "d657aaab3ecea0fe4a9769a7d22d4c97e6bb3dbf2a08d77747326b85c8a1f6f2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "מתחשב follows איש and the last line reads מפתה את־נפשו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 4,
+      "finding_id": "hutter:2e17b987c02d51a1",
+      "text_sha256": "c44a98a6bd8eb3d42e688f514e76e8c4f6a3b9e38b214cad06360693d6e46bb8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "בנפשו occurs twice across the first line break with ואז between. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 4,
+      "finding_id": "hutter:e21316838f88210f",
+      "text_sha256": "c44a98a6bd8eb3d42e688f514e76e8c4f6a3b9e38b214cad06360693d6e46bb8",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "בנפשו occurs twice across the first line break with ואז between. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 5,
+      "finding_id": "hutter:2503c9ce25d95d19",
+      "text_sha256": "f964afcfc307edc4602b2ee951951c64571875e0a27db3833632b8f9c1228dc3",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "The first line ends with את and a join to סבלו below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 6,
+      "finding_id": "hutter:a1b78afd9a0898e7",
+      "text_sha256": "b19e905a42769d80d9bf86e737e97ebac9eb246af9fe5c026408f1089de4dd12",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "מכל ends the opening line and is joined to טובתו below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 6,
+      "finding_id": "hutter:c8b504728fbe7d2e",
+      "text_sha256": "b19e905a42769d80d9bf86e737e97ebac9eb246af9fe5c026408f1089de4dd12",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "מכל ends the opening line and is joined to טובתו below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 7,
+      "finding_id": "hutter:83edc7d10edc01e4",
+      "text_sha256": "5fc4e0e0803002ffea4a1937425e369897c20718eb55906d2a2cf002591248d4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "אל־תטעו opens the verse and the lower line reads אותו יקצר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 7,
+      "finding_id": "hutter:513816df4093c031",
+      "text_sha256": "5fc4e0e0803002ffea4a1937425e369897c20718eb55906d2a2cf002591248d4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "אל־תטעו opens the verse and the lower line reads אותו יקצר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 8,
+      "finding_id": "hutter:896f7456750ac4bb",
+      "text_sha256": "c0cd9e1ac4a94dc0916b02e0641fff33e5198a514b160a86dd4bddb6fc87e638",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "The second line has את־האבדה and ends ברוח מרוח with a clear mem. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 8,
+      "finding_id": "hutter:d5e637b9450bcd2a",
+      "text_sha256": "c0cd9e1ac4a94dc0916b02e0641fff33e5198a514b160a86dd4bddb6fc87e638",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "The second line has את־האבדה and ends ברוח מרוח with a clear mem. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 9,
+      "finding_id": "hutter:d883905d4572886f",
+      "text_sha256": "2457e85dba8fb5628a4a63cb6d152b9d49b627dd4672d09936d659d43834aa52",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "The second line has לא ניגע ולא and the final word ניעף stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 9,
+      "finding_id": "hutter:d8099340e7716a3b",
+      "text_sha256": "2457e85dba8fb5628a4a63cb6d152b9d49b627dd4672d09936d659d43834aa52",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000044.png",
+        "sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348"
+      },
+      "rationale": "The second line has לא ניגע ולא and the final word ניעף stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 10,
+      "finding_id": "hutter:295a46369d0bfdb3",
+      "text_sha256": "17c7160a0325680a10257222604a0adab144d9d566a12c18753f6bad7f3e7b2d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "אל־בית precedes האמונה on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 10,
+      "finding_id": "hutter:e9e9d6d5f919d18c",
+      "text_sha256": "17c7160a0325680a10257222604a0adab144d9d566a12c18753f6bad7f3e7b2d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "אל־בית precedes האמונה on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 11,
+      "finding_id": "hutter:59d51594a1b7b84f",
+      "text_sha256": "941377fefc5bd2c8bd5900cf833480f482bc00b7914eac1783134e14d39d12e5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "ספרים precedes כתבתי and the last line is אליכם בידי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 12,
+      "finding_id": "hutter:ad8474f724abce2d",
+      "text_sha256": "0a318315af6c87e068d58a7843498dca170d234928402fd19a61fda9db586607",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "בלבד פן begins the third line and תרדפון stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 12,
+      "finding_id": "hutter:3d0ec38619e98cf3",
+      "text_sha256": "0a318315af6c87e068d58a7843498dca170d234928402fd19a61fda9db586607",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "בלבד פן begins the third line and תרדפון stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 14,
+      "finding_id": "hutter:6aa3fbfdfbb834fa",
+      "text_sha256": "5365e511ccfc5a58f0d81a931bc7370f1fc1154a65555068073ba5542ed23d1f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "אפס begins the second line and ואני הוקעתי לעולם closes the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 14,
+      "finding_id": "hutter:6e78f6a7c7294300",
+      "text_sha256": "5365e511ccfc5a58f0d81a931bc7370f1fc1154a65555068073ba5542ed23d1f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "אפס begins the second line and ואני הוקעתי לעולם closes the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 15,
+      "finding_id": "hutter:f52202aefd563dbe",
+      "text_sha256": "f020c563fe7df793bb0fd588087fa5ce7ba214257f62dfee8ca719ef1fef6946",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "The second line ends וגם איננה. The final pair is בריאה חדשה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 15,
+      "finding_id": "hutter:562567b0dcaf245f",
+      "text_sha256": "f020c563fe7df793bb0fd588087fa5ce7ba214257f62dfee8ca719ef1fef6946",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000046.png",
+        "sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6"
+      },
+      "rationale": "The second line ends וגם איננה. The final pair is בריאה חדשה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 16,
+      "finding_id": "hutter:13c561903ff1c944",
+      "text_sha256": "04cb283eba7bde7da0f2afea9d027e109e6817e5682205318bc09d01c808788c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000048.png",
+        "sha256": "2ddecbc6ee6b8e6402b427fd1b6c4c7f9d9a82bf896c243bc935a573b81f175e"
+      },
+      "rationale": "וכמה begins the verse and the last line reads ישראל אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 16,
+      "finding_id": "hutter:3faaad8dd9fabc56",
+      "text_sha256": "04cb283eba7bde7da0f2afea9d027e109e6817e5682205318bc09d01c808788c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000048.png",
+        "sha256": "2ddecbc6ee6b8e6402b427fd1b6c4c7f9d9a82bf896c243bc935a573b81f175e"
+      },
+      "rationale": "וכמה begins the verse and the last line reads ישראל אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 17,
+      "finding_id": "hutter:dc5e4dbae6002b1a",
+      "text_sha256": "6085d837eff123d1e78dbcf118e8236e44ae29413a5561ad9dad158ae92bc273",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000048.png",
+        "sha256": "2ddecbc6ee6b8e6402b427fd1b6c4c7f9d9a82bf896c243bc935a573b81f175e"
+      },
+      "rationale": "The second line ends את with a join and the next starts רשמי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 18,
+      "finding_id": "hutter:45a6bae5c3452a4e",
+      "text_sha256": "0721ef6ef6c7513043a3181e0636e09456fcca53608d2d0d4a51f4829c8385c3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000048.png",
+        "sha256": "2ddecbc6ee6b8e6402b427fd1b6c4c7f9d9a82bf896c243bc935a573b81f175e"
+      },
+      "rationale": "תחנת precedes אדנינו and the lower line joins תהי־עם before רוחכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 18,
+      "finding_id": "hutter:82b7932d096f5295",
+      "text_sha256": "0721ef6ef6c7513043a3181e0636e09456fcca53608d2d0d4a51f4829c8385c3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/galatians/000048.png",
+        "sha256": "2ddecbc6ee6b8e6402b427fd1b6c4c7f9d9a82bf896c243bc935a573b81f175e"
+      },
+      "rationale": "תחנת precedes אדנינו and the lower line joins תהי־עם before רוחכם. The pointing remains unverified.",
+      "disposition": "blocked"
     }
   ]
 }

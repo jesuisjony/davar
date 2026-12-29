@@ -32,7 +32,7 @@
         "whitespace_threshold:24",
         "content_y:446-2012",
         "cut_lines:737,978,1243,1492,1736",
-        "manual_cut_override:720,890,1230,1510,1770"
+        "manual_cut_override:720,890,1229,1465,1717"
       ]
     },
     {
@@ -62,7 +62,7 @@
         "whitespace_threshold:24",
         "content_y:446-2012",
         "cut_lines:737,978,1243,1492,1736",
-        "manual_cut_override:720,890,1230,1510,1770"
+        "manual_cut_override:720,890,1229,1465,1717"
       ]
     },
     {
@@ -76,7 +76,7 @@
         "left": 76,
         "top": 872,
         "right": 632,
-        "bottom": 1248
+        "bottom": 1247
       },
       "status": "cropped",
       "notes": [
@@ -92,7 +92,7 @@
         "whitespace_threshold:24",
         "content_y:446-2012",
         "cut_lines:737,978,1243,1492,1736",
-        "manual_cut_override:720,890,1230,1510,1770"
+        "manual_cut_override:720,890,1229,1465,1717"
       ]
     },
     {
@@ -104,9 +104,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_004_000002.png",
       "crop_box": {
         "left": 76,
-        "top": 1212,
+        "top": 1211,
         "right": 632,
-        "bottom": 1528
+        "bottom": 1483
       },
       "status": "cropped",
       "notes": [
@@ -122,7 +122,7 @@
         "whitespace_threshold:24",
         "content_y:446-2012",
         "cut_lines:737,978,1243,1492,1736",
-        "manual_cut_override:720,890,1230,1510,1770"
+        "manual_cut_override:720,890,1229,1465,1717"
       ]
     },
     {
@@ -134,9 +134,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_005_000002.png",
       "crop_box": {
         "left": 76,
-        "top": 1492,
+        "top": 1447,
         "right": 632,
-        "bottom": 1788
+        "bottom": 1735
       },
       "status": "cropped",
       "notes": [
@@ -152,7 +152,7 @@
         "whitespace_threshold:24",
         "content_y:446-2012",
         "cut_lines:737,978,1243,1492,1736",
-        "manual_cut_override:720,890,1230,1510,1770"
+        "manual_cut_override:720,890,1229,1465,1717"
       ]
     },
     {
@@ -164,9 +164,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_006_000002.png",
       "crop_box": {
         "left": 76,
-        "top": 1752,
+        "top": 1699,
         "right": 632,
-        "bottom": 2030
+        "bottom": 1963
       },
       "status": "cropped",
       "notes": [
@@ -182,7 +182,7 @@
         "whitespace_threshold:24",
         "content_y:446-2012",
         "cut_lines:737,978,1243,1492,1736",
-        "manual_cut_override:720,890,1230,1510,1770"
+        "manual_cut_override:720,890,1229,1465,1717"
       ]
     },
     {
@@ -362,9 +362,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_013_000006.png",
       "crop_box": {
         "left": 104,
-        "top": 44,
+        "top": 127,
         "right": 657,
-        "bottom": 419
+        "bottom": 418
       },
       "status": "cropped",
       "notes": [
@@ -378,7 +378,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:62-2001",
-        "cut_lines:401,683,1004,1306,1672"
+        "cut_lines:401,683,1004,1306,1672",
+        "manual_cut_override:400,682,1004,1282,1575"
       ]
     },
     {
@@ -390,9 +391,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_014_000006.png",
       "crop_box": {
         "left": 104,
-        "top": 383,
+        "top": 382,
         "right": 657,
-        "bottom": 701
+        "bottom": 700
       },
       "status": "cropped",
       "notes": [
@@ -406,7 +407,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:62-2001",
-        "cut_lines:401,683,1004,1306,1672"
+        "cut_lines:401,683,1004,1306,1672",
+        "manual_cut_override:400,682,1004,1282,1575"
       ]
     },
     {
@@ -418,7 +420,7 @@
       "output_image": "data/hutter/verse_images/ephesians/001_015_000006.png",
       "crop_box": {
         "left": 104,
-        "top": 665,
+        "top": 664,
         "right": 657,
         "bottom": 1022
       },
@@ -434,7 +436,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:62-2001",
-        "cut_lines:401,683,1004,1306,1672"
+        "cut_lines:401,683,1004,1306,1672",
+        "manual_cut_override:400,682,1004,1282,1575"
       ]
     },
     {
@@ -448,7 +451,7 @@
         "left": 104,
         "top": 986,
         "right": 657,
-        "bottom": 1324
+        "bottom": 1300
       },
       "status": "cropped",
       "notes": [
@@ -462,7 +465,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:62-2001",
-        "cut_lines:401,683,1004,1306,1672"
+        "cut_lines:401,683,1004,1306,1672",
+        "manual_cut_override:400,682,1004,1282,1575"
       ]
     },
     {
@@ -474,9 +478,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_017_000006.png",
       "crop_box": {
         "left": 104,
-        "top": 1288,
+        "top": 1264,
         "right": 657,
-        "bottom": 1690
+        "bottom": 1593
       },
       "status": "cropped",
       "notes": [
@@ -490,7 +494,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:62-2001",
-        "cut_lines:401,683,1004,1306,1672"
+        "cut_lines:401,683,1004,1306,1672",
+        "manual_cut_override:400,682,1004,1282,1575"
       ]
     },
     {
@@ -502,9 +507,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_018_000006.png",
       "crop_box": {
         "left": 104,
-        "top": 1654,
+        "top": 1557,
         "right": 657,
-        "bottom": 2019
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -518,7 +523,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:62-2001",
-        "cut_lines:401,683,1004,1306,1672"
+        "cut_lines:401,683,1004,1306,1672",
+        "manual_cut_override:400,682,1004,1282,1575"
       ]
     },
     {
@@ -530,7 +536,7 @@
       "output_image": "data/hutter/verse_images/ephesians/001_019_000008.png",
       "crop_box": {
         "left": 83,
-        "top": 46,
+        "top": 127,
         "right": 640,
         "bottom": 372
       },
@@ -548,7 +554,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1980",
-        "cut_lines:354,697,969,1310,1664"
+        "cut_lines:354,697,969,1310,1664",
+        "manual_cut_override:354,696,1012,1380,1664"
       ]
     },
     {
@@ -562,7 +569,7 @@
         "left": 83,
         "top": 336,
         "right": 640,
-        "bottom": 715
+        "bottom": 714
       },
       "status": "cropped",
       "notes": [
@@ -578,7 +585,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1980",
-        "cut_lines:354,697,969,1310,1664"
+        "cut_lines:354,697,969,1310,1664",
+        "manual_cut_override:354,696,1012,1380,1664"
       ]
     },
     {
@@ -590,9 +598,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_021_000008.png",
       "crop_box": {
         "left": 83,
-        "top": 679,
+        "top": 678,
         "right": 640,
-        "bottom": 987
+        "bottom": 1030
       },
       "status": "cropped",
       "notes": [
@@ -608,7 +616,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1980",
-        "cut_lines:354,697,969,1310,1664"
+        "cut_lines:354,697,969,1310,1664",
+        "manual_cut_override:354,696,1012,1380,1664"
       ]
     },
     {
@@ -620,9 +629,9 @@
       "output_image": "data/hutter/verse_images/ephesians/001_022_000008.png",
       "crop_box": {
         "left": 83,
-        "top": 951,
+        "top": 994,
         "right": 640,
-        "bottom": 1328
+        "bottom": 1398
       },
       "status": "cropped",
       "notes": [
@@ -638,7 +647,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1980",
-        "cut_lines:354,697,969,1310,1664"
+        "cut_lines:354,697,969,1310,1664",
+        "manual_cut_override:354,696,1012,1380,1664"
       ]
     },
     {
@@ -650,7 +660,7 @@
       "output_image": "data/hutter/verse_images/ephesians/001_023_000008.png",
       "crop_box": {
         "left": 83,
-        "top": 1292,
+        "top": 1362,
         "right": 640,
         "bottom": 1682
       },
@@ -668,7 +678,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1980",
-        "cut_lines:354,697,969,1310,1664"
+        "cut_lines:354,697,969,1310,1664",
+        "manual_cut_override:354,696,1012,1380,1664"
       ]
     },
     {
@@ -682,7 +693,7 @@
         "left": 83,
         "top": 1646,
         "right": 640,
-        "bottom": 1998
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -698,7 +709,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1980",
-        "cut_lines:354,697,969,1310,1664"
+        "cut_lines:354,697,969,1310,1664",
+        "manual_cut_override:354,696,1012,1380,1664"
       ]
     },
     {
@@ -710,9 +722,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_002_000010.png",
       "crop_box": {
         "left": 111,
-        "top": 36,
+        "top": 127,
         "right": 665,
-        "bottom": 399
+        "bottom": 435
       },
       "status": "cropped",
       "notes": [
@@ -726,7 +738,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:54-1986",
-        "cut_lines:381,713,1028,1321,1609"
+        "cut_lines:381,713,1028,1321,1609",
+        "manual_cut_override:417,855,1119,1362,1575"
       ]
     },
     {
@@ -738,9 +751,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_003_000010.png",
       "crop_box": {
         "left": 111,
-        "top": 363,
+        "top": 399,
         "right": 665,
-        "bottom": 731
+        "bottom": 873
       },
       "status": "cropped",
       "notes": [
@@ -754,7 +767,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:54-1986",
-        "cut_lines:381,713,1028,1321,1609"
+        "cut_lines:381,713,1028,1321,1609",
+        "manual_cut_override:417,855,1119,1362,1575"
       ]
     },
     {
@@ -766,9 +780,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_004_000010.png",
       "crop_box": {
         "left": 111,
-        "top": 695,
+        "top": 837,
         "right": 665,
-        "bottom": 1046
+        "bottom": 1137
       },
       "status": "cropped",
       "notes": [
@@ -782,7 +796,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:54-1986",
-        "cut_lines:381,713,1028,1321,1609"
+        "cut_lines:381,713,1028,1321,1609",
+        "manual_cut_override:417,855,1119,1362,1575"
       ]
     },
     {
@@ -794,9 +809,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_005_000010.png",
       "crop_box": {
         "left": 111,
-        "top": 1010,
+        "top": 1101,
         "right": 665,
-        "bottom": 1339
+        "bottom": 1380
       },
       "status": "cropped",
       "notes": [
@@ -810,7 +825,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:54-1986",
-        "cut_lines:381,713,1028,1321,1609"
+        "cut_lines:381,713,1028,1321,1609",
+        "manual_cut_override:417,855,1119,1362,1575"
       ]
     },
     {
@@ -822,9 +838,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_006_000010.png",
       "crop_box": {
         "left": 111,
-        "top": 1303,
+        "top": 1344,
         "right": 665,
-        "bottom": 1627
+        "bottom": 1593
       },
       "status": "cropped",
       "notes": [
@@ -838,7 +854,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:54-1986",
-        "cut_lines:381,713,1028,1321,1609"
+        "cut_lines:381,713,1028,1321,1609",
+        "manual_cut_override:417,855,1119,1362,1575"
       ]
     },
     {
@@ -850,9 +867,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_007_000010.png",
       "crop_box": {
         "left": 111,
-        "top": 1591,
+        "top": 1557,
         "right": 665,
-        "bottom": 2004
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -866,7 +883,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:54-1986",
-        "cut_lines:381,713,1028,1321,1609"
+        "cut_lines:381,713,1028,1321,1609",
+        "manual_cut_override:417,855,1119,1362,1575"
       ]
     },
     {
@@ -878,93 +896,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_008_000012.png",
       "crop_box": {
         "left": 78,
-        "top": 38,
+        "top": 127,
         "right": 627,
-        "bottom": 335
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:202.0",
-        "image_dark_ratio:0.1701",
-        "image_warmth:35.8",
-        "image_quality:yellowed_scan",
-        "hebrew_column:84-621",
-        "analysis_x:121-518",
-        "dark_threshold:160",
-        "whitespace_threshold:21",
-        "content_y:56-1993",
-        "cut_lines:317,613,897,1150,1444,1677"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 2,
-      "verse": 9,
-      "source_file": "000012.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
-      "output_image": "data/hutter/verse_images/ephesians/002_009_000012.png",
-      "crop_box": {
-        "left": 78,
-        "top": 299,
-        "right": 627,
-        "bottom": 631
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:202.0",
-        "image_dark_ratio:0.1701",
-        "image_warmth:35.8",
-        "image_quality:yellowed_scan",
-        "hebrew_column:84-621",
-        "analysis_x:121-518",
-        "dark_threshold:160",
-        "whitespace_threshold:21",
-        "content_y:56-1993",
-        "cut_lines:317,613,897,1150,1444,1677"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 2,
-      "verse": 10,
-      "source_file": "000012.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
-      "output_image": "data/hutter/verse_images/ephesians/002_010_000012.png",
-      "crop_box": {
-        "left": 78,
-        "top": 595,
-        "right": 627,
-        "bottom": 915
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:202.0",
-        "image_dark_ratio:0.1701",
-        "image_warmth:35.8",
-        "image_quality:yellowed_scan",
-        "hebrew_column:84-621",
-        "analysis_x:121-518",
-        "dark_threshold:160",
-        "whitespace_threshold:21",
-        "content_y:56-1993",
-        "cut_lines:317,613,897,1150,1444,1677"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 2,
-      "verse": 11,
-      "source_file": "000012.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
-      "output_image": "data/hutter/verse_images/ephesians/002_011_000012.png",
-      "crop_box": {
-        "left": 78,
-        "top": 879,
-        "right": 627,
-        "bottom": 1168
+        "bottom": 349
       },
       "status": "cropped",
       "notes": [
@@ -979,6 +913,94 @@
         "whitespace_threshold:21",
         "content_y:56-1993",
         "cut_lines:317,613,897,1150,1444,1677",
+        "manual_cut_override:331,493,749,1065,1380,1646"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 2,
+      "verse": 9,
+      "source_file": "000012.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
+      "output_image": "data/hutter/verse_images/ephesians/002_009_000012.png",
+      "crop_box": {
+        "left": 78,
+        "top": 313,
+        "right": 627,
+        "bottom": 511
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:202.0",
+        "image_dark_ratio:0.1701",
+        "image_warmth:35.8",
+        "image_quality:yellowed_scan",
+        "hebrew_column:84-621",
+        "analysis_x:121-518",
+        "dark_threshold:160",
+        "whitespace_threshold:21",
+        "content_y:56-1993",
+        "cut_lines:317,613,897,1150,1444,1677",
+        "manual_cut_override:331,493,749,1065,1380,1646"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 2,
+      "verse": 10,
+      "source_file": "000012.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
+      "output_image": "data/hutter/verse_images/ephesians/002_010_000012.png",
+      "crop_box": {
+        "left": 78,
+        "top": 475,
+        "right": 627,
+        "bottom": 767
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:202.0",
+        "image_dark_ratio:0.1701",
+        "image_warmth:35.8",
+        "image_quality:yellowed_scan",
+        "hebrew_column:84-621",
+        "analysis_x:121-518",
+        "dark_threshold:160",
+        "whitespace_threshold:21",
+        "content_y:56-1993",
+        "cut_lines:317,613,897,1150,1444,1677",
+        "manual_cut_override:331,493,749,1065,1380,1646"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 2,
+      "verse": 11,
+      "source_file": "000012.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
+      "output_image": "data/hutter/verse_images/ephesians/002_011_000012.png",
+      "crop_box": {
+        "left": 78,
+        "top": 731,
+        "right": 627,
+        "bottom": 1083
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:202.0",
+        "image_dark_ratio:0.1701",
+        "image_warmth:35.8",
+        "image_quality:yellowed_scan",
+        "hebrew_column:84-621",
+        "analysis_x:121-518",
+        "dark_threshold:160",
+        "whitespace_threshold:21",
+        "content_y:56-1993",
+        "cut_lines:317,613,897,1150,1444,1677",
+        "manual_cut_override:331,493,749,1065,1380,1646",
         "וְנִקְרָאתֶם - slight fading on third letter"
       ]
     },
@@ -991,37 +1013,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_012_000012.png",
       "crop_box": {
         "left": 78,
-        "top": 1132,
+        "top": 1047,
         "right": 627,
-        "bottom": 1462
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:202.0",
-        "image_dark_ratio:0.1701",
-        "image_warmth:35.8",
-        "image_quality:yellowed_scan",
-        "hebrew_column:84-621",
-        "analysis_x:121-518",
-        "dark_threshold:160",
-        "whitespace_threshold:21",
-        "content_y:56-1993",
-        "cut_lines:317,613,897,1150,1444,1677"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 2,
-      "verse": 13,
-      "source_file": "000012.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
-      "output_image": "data/hutter/verse_images/ephesians/002_013_000012.png",
-      "crop_box": {
-        "left": 78,
-        "top": 1426,
-        "right": 627,
-        "bottom": 1695
+        "bottom": 1398
       },
       "status": "cropped",
       "notes": [
@@ -1036,6 +1030,36 @@
         "whitespace_threshold:21",
         "content_y:56-1993",
         "cut_lines:317,613,897,1150,1444,1677",
+        "manual_cut_override:331,493,749,1065,1380,1646"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 2,
+      "verse": 13,
+      "source_file": "000012.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000012.png",
+      "output_image": "data/hutter/verse_images/ephesians/002_013_000012.png",
+      "crop_box": {
+        "left": 78,
+        "top": 1362,
+        "right": 627,
+        "bottom": 1664
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:202.0",
+        "image_dark_ratio:0.1701",
+        "image_warmth:35.8",
+        "image_quality:yellowed_scan",
+        "hebrew_column:84-621",
+        "analysis_x:121-518",
+        "dark_threshold:160",
+        "whitespace_threshold:21",
+        "content_y:56-1993",
+        "cut_lines:317,613,897,1150,1444,1677",
+        "manual_cut_override:331,493,749,1065,1380,1646",
         "נַגְרֵיהֶם - unusual vocalization, transcribed as visible"
       ]
     },
@@ -1048,9 +1072,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_014_000012.png",
       "crop_box": {
         "left": 78,
-        "top": 1659,
+        "top": 1628,
         "right": 627,
-        "bottom": 2011
+        "bottom": 1963
       },
       "status": "cropped",
       "notes": [
@@ -1065,6 +1089,7 @@
         "whitespace_threshold:21",
         "content_y:56-1993",
         "cut_lines:317,613,897,1150,1444,1677",
+        "manual_cut_override:331,493,749,1065,1380,1646",
         "טֶל - unusual form, transcribed as visible",
         "צַלְצוּ - transcribed as visible"
       ]
@@ -1078,7 +1103,7 @@
       "output_image": "data/hutter/verse_images/ephesians/002_015_000014.png",
       "crop_box": {
         "left": 102,
-        "top": 40,
+        "top": 127,
         "right": 652,
         "bottom": 393
       },
@@ -1095,7 +1120,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1109,7 +1135,7 @@
         "left": 102,
         "top": 357,
         "right": 652,
-        "bottom": 618
+        "bottom": 700
       },
       "status": "cropped",
       "notes": [
@@ -1124,7 +1150,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1136,9 +1163,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_017_000014.png",
       "crop_box": {
         "left": 102,
-        "top": 582,
+        "top": 664,
         "right": 652,
-        "bottom": 783
+        "bottom": 870
       },
       "status": "cropped",
       "notes": [
@@ -1153,7 +1180,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1165,9 +1193,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_018_000014.png",
       "crop_box": {
         "left": 102,
-        "top": 747,
+        "top": 834,
         "right": 652,
-        "bottom": 1058
+        "bottom": 1034
       },
       "status": "cropped",
       "notes": [
@@ -1182,7 +1210,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1194,9 +1223,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_019_000014.png",
       "crop_box": {
         "left": 102,
-        "top": 1022,
+        "top": 998,
         "right": 652,
-        "bottom": 1292
+        "bottom": 1263
       },
       "status": "cropped",
       "notes": [
@@ -1211,7 +1240,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1223,9 +1253,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_020_000014.png",
       "crop_box": {
         "left": 102,
-        "top": 1256,
+        "top": 1227,
         "right": 652,
-        "bottom": 1534
+        "bottom": 1503
       },
       "status": "cropped",
       "notes": [
@@ -1240,7 +1270,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1252,9 +1283,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_021_000014.png",
       "crop_box": {
         "left": 102,
-        "top": 1498,
+        "top": 1467,
         "right": 652,
-        "bottom": 1751
+        "bottom": 1728
       },
       "status": "cropped",
       "notes": [
@@ -1269,7 +1300,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1281,9 +1313,9 @@
       "output_image": "data/hutter/verse_images/ephesians/002_022_000014.png",
       "crop_box": {
         "left": 102,
-        "top": 1715,
+        "top": 1692,
         "right": 652,
-        "bottom": 2012
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -1298,7 +1330,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:58-1994",
-        "cut_lines:375,600,765,1040,1274,1516,1733"
+        "cut_lines:375,600,765,1040,1274,1516,1733",
+        "manual_cut_override:375,682,852,1016,1245,1485,1710"
       ]
     },
     {
@@ -1490,9 +1523,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_007_000018.png",
       "crop_box": {
         "left": 97,
-        "top": 60,
+        "top": 127,
         "right": 647,
-        "bottom": 353
+        "bottom": 399
       },
       "status": "cropped",
       "notes": [
@@ -1506,7 +1539,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:78-2002",
-        "cut_lines:335,629,897,1217,1450,1742"
+        "cut_lines:335,629,897,1217,1450,1742",
+        "manual_cut_override:381,690,994,1305,1485,1665"
       ]
     },
     {
@@ -1518,9 +1552,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_008_000018.png",
       "crop_box": {
         "left": 97,
-        "top": 317,
+        "top": 363,
         "right": 647,
-        "bottom": 647
+        "bottom": 708
       },
       "status": "cropped",
       "notes": [
@@ -1534,7 +1568,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:78-2002",
-        "cut_lines:335,629,897,1217,1450,1742"
+        "cut_lines:335,629,897,1217,1450,1742",
+        "manual_cut_override:381,690,994,1305,1485,1665"
       ]
     },
     {
@@ -1546,9 +1581,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_009_000018.png",
       "crop_box": {
         "left": 97,
-        "top": 611,
+        "top": 672,
         "right": 647,
-        "bottom": 915
+        "bottom": 1012
       },
       "status": "cropped",
       "notes": [
@@ -1562,7 +1597,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:78-2002",
-        "cut_lines:335,629,897,1217,1450,1742"
+        "cut_lines:335,629,897,1217,1450,1742",
+        "manual_cut_override:381,690,994,1305,1485,1665"
       ]
     },
     {
@@ -1574,9 +1610,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_010_000018.png",
       "crop_box": {
         "left": 97,
-        "top": 879,
+        "top": 976,
         "right": 647,
-        "bottom": 1235
+        "bottom": 1323
       },
       "status": "cropped",
       "notes": [
@@ -1590,7 +1626,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:78-2002",
-        "cut_lines:335,629,897,1217,1450,1742"
+        "cut_lines:335,629,897,1217,1450,1742",
+        "manual_cut_override:381,690,994,1305,1485,1665"
       ]
     },
     {
@@ -1602,9 +1639,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_011_000018.png",
       "crop_box": {
         "left": 97,
-        "top": 1199,
+        "top": 1287,
         "right": 647,
-        "bottom": 1468
+        "bottom": 1503
       },
       "status": "cropped",
       "notes": [
@@ -1618,7 +1655,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:78-2002",
-        "cut_lines:335,629,897,1217,1450,1742"
+        "cut_lines:335,629,897,1217,1450,1742",
+        "manual_cut_override:381,690,994,1305,1485,1665"
       ]
     },
     {
@@ -1630,9 +1668,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_012_000018.png",
       "crop_box": {
         "left": 97,
-        "top": 1432,
+        "top": 1467,
         "right": 647,
-        "bottom": 1760
+        "bottom": 1683
       },
       "status": "cropped",
       "notes": [
@@ -1646,7 +1684,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:78-2002",
-        "cut_lines:335,629,897,1217,1450,1742"
+        "cut_lines:335,629,897,1217,1450,1742",
+        "manual_cut_override:381,690,994,1305,1485,1665"
       ]
     },
     {
@@ -1658,9 +1697,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_013_000018.png",
       "crop_box": {
         "left": 97,
-        "top": 1724,
+        "top": 1647,
         "right": 647,
-        "bottom": 2020
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -1674,7 +1713,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:78-2002",
-        "cut_lines:335,629,897,1217,1450,1742"
+        "cut_lines:335,629,897,1217,1450,1742",
+        "manual_cut_override:381,690,994,1305,1485,1665"
       ]
     },
     {
@@ -1686,177 +1726,9 @@
       "output_image": "data/hutter/verse_images/ephesians/003_014_000020.png",
       "crop_box": {
         "left": 114,
-        "top": 49,
+        "top": 127,
         "right": 670,
-        "bottom": 375
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:930x2102",
-        "image_luma_mean:202.6",
-        "image_dark_ratio:0.1467",
-        "image_warmth:42.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:120-664",
-        "analysis_x:158-626",
-        "dark_threshold:160",
-        "whitespace_threshold:17",
-        "content_y:67-1986",
-        "cut_lines:357,606,918,1175,1490,1741"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 3,
-      "verse": 15,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
-      "output_image": "data/hutter/verse_images/ephesians/003_015_000020.png",
-      "crop_box": {
-        "left": 114,
-        "top": 339,
-        "right": 670,
-        "bottom": 624
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:930x2102",
-        "image_luma_mean:202.6",
-        "image_dark_ratio:0.1467",
-        "image_warmth:42.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:120-664",
-        "analysis_x:158-626",
-        "dark_threshold:160",
-        "whitespace_threshold:17",
-        "content_y:67-1986",
-        "cut_lines:357,606,918,1175,1490,1741"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 3,
-      "verse": 16,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
-      "output_image": "data/hutter/verse_images/ephesians/003_016_000020.png",
-      "crop_box": {
-        "left": 114,
-        "top": 588,
-        "right": 670,
-        "bottom": 936
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:930x2102",
-        "image_luma_mean:202.6",
-        "image_dark_ratio:0.1467",
-        "image_warmth:42.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:120-664",
-        "analysis_x:158-626",
-        "dark_threshold:160",
-        "whitespace_threshold:17",
-        "content_y:67-1986",
-        "cut_lines:357,606,918,1175,1490,1741"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 3,
-      "verse": 17,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
-      "output_image": "data/hutter/verse_images/ephesians/003_017_000020.png",
-      "crop_box": {
-        "left": 114,
-        "top": 900,
-        "right": 670,
-        "bottom": 1193
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:930x2102",
-        "image_luma_mean:202.6",
-        "image_dark_ratio:0.1467",
-        "image_warmth:42.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:120-664",
-        "analysis_x:158-626",
-        "dark_threshold:160",
-        "whitespace_threshold:17",
-        "content_y:67-1986",
-        "cut_lines:357,606,918,1175,1490,1741"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 3,
-      "verse": 18,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
-      "output_image": "data/hutter/verse_images/ephesians/003_018_000020.png",
-      "crop_box": {
-        "left": 114,
-        "top": 1157,
-        "right": 670,
-        "bottom": 1508
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:930x2102",
-        "image_luma_mean:202.6",
-        "image_dark_ratio:0.1467",
-        "image_warmth:42.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:120-664",
-        "analysis_x:158-626",
-        "dark_threshold:160",
-        "whitespace_threshold:17",
-        "content_y:67-1986",
-        "cut_lines:357,606,918,1175,1490,1741"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 3,
-      "verse": 19,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
-      "output_image": "data/hutter/verse_images/ephesians/003_019_000020.png",
-      "crop_box": {
-        "left": 114,
-        "top": 1472,
-        "right": 670,
-        "bottom": 1759
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:930x2102",
-        "image_luma_mean:202.6",
-        "image_dark_ratio:0.1467",
-        "image_warmth:42.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:120-664",
-        "analysis_x:158-626",
-        "dark_threshold:160",
-        "whitespace_threshold:17",
-        "content_y:67-1986",
-        "cut_lines:357,606,918,1175,1490,1741"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 3,
-      "verse": 20,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
-      "output_image": "data/hutter/verse_images/ephesians/003_020_000020.png",
-      "crop_box": {
-        "left": 114,
-        "top": 1723,
-        "right": 670,
-        "bottom": 2004
+        "bottom": 348
       },
       "status": "cropped",
       "notes": [
@@ -1871,6 +1743,181 @@
         "whitespace_threshold:17",
         "content_y:67-1986",
         "cut_lines:357,606,918,1175,1490,1741",
+        "manual_cut_override:330,522,753,1028,1286,1542"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 3,
+      "verse": 15,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
+      "output_image": "data/hutter/verse_images/ephesians/003_015_000020.png",
+      "crop_box": {
+        "left": 114,
+        "top": 312,
+        "right": 670,
+        "bottom": 540
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:930x2102",
+        "image_luma_mean:202.6",
+        "image_dark_ratio:0.1467",
+        "image_warmth:42.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:120-664",
+        "analysis_x:158-626",
+        "dark_threshold:160",
+        "whitespace_threshold:17",
+        "content_y:67-1986",
+        "cut_lines:357,606,918,1175,1490,1741",
+        "manual_cut_override:330,522,753,1028,1286,1542"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 3,
+      "verse": 16,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
+      "output_image": "data/hutter/verse_images/ephesians/003_016_000020.png",
+      "crop_box": {
+        "left": 114,
+        "top": 504,
+        "right": 670,
+        "bottom": 771
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:930x2102",
+        "image_luma_mean:202.6",
+        "image_dark_ratio:0.1467",
+        "image_warmth:42.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:120-664",
+        "analysis_x:158-626",
+        "dark_threshold:160",
+        "whitespace_threshold:17",
+        "content_y:67-1986",
+        "cut_lines:357,606,918,1175,1490,1741",
+        "manual_cut_override:330,522,753,1028,1286,1542"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 3,
+      "verse": 17,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
+      "output_image": "data/hutter/verse_images/ephesians/003_017_000020.png",
+      "crop_box": {
+        "left": 114,
+        "top": 735,
+        "right": 670,
+        "bottom": 1046
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:930x2102",
+        "image_luma_mean:202.6",
+        "image_dark_ratio:0.1467",
+        "image_warmth:42.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:120-664",
+        "analysis_x:158-626",
+        "dark_threshold:160",
+        "whitespace_threshold:17",
+        "content_y:67-1986",
+        "cut_lines:357,606,918,1175,1490,1741",
+        "manual_cut_override:330,522,753,1028,1286,1542"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 3,
+      "verse": 18,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
+      "output_image": "data/hutter/verse_images/ephesians/003_018_000020.png",
+      "crop_box": {
+        "left": 114,
+        "top": 1010,
+        "right": 670,
+        "bottom": 1304
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:930x2102",
+        "image_luma_mean:202.6",
+        "image_dark_ratio:0.1467",
+        "image_warmth:42.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:120-664",
+        "analysis_x:158-626",
+        "dark_threshold:160",
+        "whitespace_threshold:17",
+        "content_y:67-1986",
+        "cut_lines:357,606,918,1175,1490,1741",
+        "manual_cut_override:330,522,753,1028,1286,1542"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 3,
+      "verse": 19,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
+      "output_image": "data/hutter/verse_images/ephesians/003_019_000020.png",
+      "crop_box": {
+        "left": 114,
+        "top": 1268,
+        "right": 670,
+        "bottom": 1560
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:930x2102",
+        "image_luma_mean:202.6",
+        "image_dark_ratio:0.1467",
+        "image_warmth:42.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:120-664",
+        "analysis_x:158-626",
+        "dark_threshold:160",
+        "whitespace_threshold:17",
+        "content_y:67-1986",
+        "cut_lines:357,606,918,1175,1490,1741",
+        "manual_cut_override:330,522,753,1028,1286,1542"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 3,
+      "verse": 20,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000020.png",
+      "output_image": "data/hutter/verse_images/ephesians/003_020_000020.png",
+      "crop_box": {
+        "left": 114,
+        "top": 1524,
+        "right": 670,
+        "bottom": 1938
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:930x2102",
+        "image_luma_mean:202.6",
+        "image_dark_ratio:0.1467",
+        "image_warmth:42.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:120-664",
+        "analysis_x:158-626",
+        "dark_threshold:160",
+        "whitespace_threshold:17",
+        "content_y:67-1986",
+        "cut_lines:357,606,918,1175,1490,1741",
+        "manual_cut_override:330,522,753,1028,1286,1542",
         "Verse 20 has complex word boundaries - some compound forms may need verification"
       ]
     },
@@ -1882,10 +1929,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000022.png",
       "output_image": "data/hutter/verse_images/ephesians/003_021_000022.png",
       "crop_box": {
-        "left": 107,
-        "top": 43,
-        "right": 661,
-        "bottom": 361
+        "left": 75,
+        "top": 127,
+        "right": 693,
+        "bottom": 452
       },
       "status": "cropped",
       "notes": [
@@ -1897,11 +1944,12 @@
         "image_warmth:43.1",
         "image_quality:yellowed_scan",
         "hebrew_column:113-655",
-        "analysis_x:151-617",
+        "analysis_x:124-644",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:15",
         "content_y:61-1989",
-        "cut_lines:343,658,929,1142,1385,1668"
+        "cut_lines:343,659,928,1143,1385,1668",
+        "manual_cut_override:434,699,982,1180,1448,1635"
       ]
     },
     {
@@ -1912,10 +1960,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000022.png",
       "output_image": "data/hutter/verse_images/ephesians/004_001_000022.png",
       "crop_box": {
-        "left": 107,
-        "top": 325,
-        "right": 661,
-        "bottom": 676
+        "left": 75,
+        "top": 416,
+        "right": 693,
+        "bottom": 717
       },
       "status": "cropped",
       "notes": [
@@ -1927,11 +1975,12 @@
         "image_warmth:43.1",
         "image_quality:yellowed_scan",
         "hebrew_column:113-655",
-        "analysis_x:151-617",
+        "analysis_x:124-644",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:15",
         "content_y:61-1989",
-        "cut_lines:343,658,929,1142,1385,1668"
+        "cut_lines:343,659,928,1143,1385,1668",
+        "manual_cut_override:434,699,982,1180,1448,1635"
       ]
     },
     {
@@ -1942,10 +1991,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000022.png",
       "output_image": "data/hutter/verse_images/ephesians/004_002_000022.png",
       "crop_box": {
-        "left": 107,
-        "top": 640,
-        "right": 661,
-        "bottom": 947
+        "left": 75,
+        "top": 681,
+        "right": 693,
+        "bottom": 1000
       },
       "status": "cropped",
       "notes": [
@@ -1957,11 +2006,12 @@
         "image_warmth:43.1",
         "image_quality:yellowed_scan",
         "hebrew_column:113-655",
-        "analysis_x:151-617",
+        "analysis_x:124-644",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:15",
         "content_y:61-1989",
-        "cut_lines:343,658,929,1142,1385,1668"
+        "cut_lines:343,659,928,1143,1385,1668",
+        "manual_cut_override:434,699,982,1180,1448,1635"
       ]
     },
     {
@@ -1972,10 +2022,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000022.png",
       "output_image": "data/hutter/verse_images/ephesians/004_003_000022.png",
       "crop_box": {
-        "left": 107,
-        "top": 911,
-        "right": 661,
-        "bottom": 1160
+        "left": 75,
+        "top": 964,
+        "right": 693,
+        "bottom": 1198
       },
       "status": "cropped",
       "notes": [
@@ -1987,11 +2037,12 @@
         "image_warmth:43.1",
         "image_quality:yellowed_scan",
         "hebrew_column:113-655",
-        "analysis_x:151-617",
+        "analysis_x:124-644",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:15",
         "content_y:61-1989",
-        "cut_lines:343,658,929,1142,1385,1668"
+        "cut_lines:343,659,928,1143,1385,1668",
+        "manual_cut_override:434,699,982,1180,1448,1635"
       ]
     },
     {
@@ -2002,10 +2053,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000022.png",
       "output_image": "data/hutter/verse_images/ephesians/004_004_000022.png",
       "crop_box": {
-        "left": 107,
-        "top": 1124,
-        "right": 661,
-        "bottom": 1403
+        "left": 75,
+        "top": 1162,
+        "right": 693,
+        "bottom": 1466
       },
       "status": "cropped",
       "notes": [
@@ -2017,11 +2068,12 @@
         "image_warmth:43.1",
         "image_quality:yellowed_scan",
         "hebrew_column:113-655",
-        "analysis_x:151-617",
+        "analysis_x:124-644",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:15",
         "content_y:61-1989",
-        "cut_lines:343,658,929,1142,1385,1668"
+        "cut_lines:343,659,928,1143,1385,1668",
+        "manual_cut_override:434,699,982,1180,1448,1635"
       ]
     },
     {
@@ -2032,10 +2084,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000022.png",
       "output_image": "data/hutter/verse_images/ephesians/004_005_000022.png",
       "crop_box": {
-        "left": 107,
-        "top": 1367,
-        "right": 661,
-        "bottom": 1686
+        "left": 75,
+        "top": 1430,
+        "right": 693,
+        "bottom": 1653
       },
       "status": "cropped",
       "notes": [
@@ -2047,11 +2099,12 @@
         "image_warmth:43.1",
         "image_quality:yellowed_scan",
         "hebrew_column:113-655",
-        "analysis_x:151-617",
+        "analysis_x:124-644",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:15",
         "content_y:61-1989",
-        "cut_lines:343,658,929,1142,1385,1668"
+        "cut_lines:343,659,928,1143,1385,1668",
+        "manual_cut_override:434,699,982,1180,1448,1635"
       ]
     },
     {
@@ -2062,10 +2115,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000022.png",
       "output_image": "data/hutter/verse_images/ephesians/004_006_000022.png",
       "crop_box": {
-        "left": 107,
-        "top": 1650,
-        "right": 661,
-        "bottom": 2007
+        "left": 75,
+        "top": 1617,
+        "right": 693,
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -2077,11 +2130,12 @@
         "image_warmth:43.1",
         "image_quality:yellowed_scan",
         "hebrew_column:113-655",
-        "analysis_x:151-617",
+        "analysis_x:124-644",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:15",
         "content_y:61-1989",
-        "cut_lines:343,658,929,1142,1385,1668"
+        "cut_lines:343,659,928,1143,1385,1668",
+        "manual_cut_override:434,699,982,1180,1448,1635"
       ]
     },
     {
@@ -2093,9 +2147,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_007_000024.png",
       "crop_box": {
         "left": 83,
-        "top": 45,
+        "top": 127,
         "right": 632,
-        "bottom": 366
+        "bottom": 340
       },
       "status": "cropped",
       "notes": [
@@ -2109,7 +2163,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:63-1986",
-        "cut_lines:348,572,820,1137,1492,1746"
+        "cut_lines:348,572,820,1137,1492,1746",
+        "manual_cut_override:322,556,791,1043,1348,1537"
       ]
     },
     {
@@ -2121,9 +2176,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_008_000024.png",
       "crop_box": {
         "left": 83,
-        "top": 330,
+        "top": 304,
         "right": 632,
-        "bottom": 590
+        "bottom": 574
       },
       "status": "cropped",
       "notes": [
@@ -2137,7 +2192,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:63-1986",
-        "cut_lines:348,572,820,1137,1492,1746"
+        "cut_lines:348,572,820,1137,1492,1746",
+        "manual_cut_override:322,556,791,1043,1348,1537"
       ]
     },
     {
@@ -2149,9 +2205,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_009_000024.png",
       "crop_box": {
         "left": 83,
-        "top": 554,
+        "top": 538,
         "right": 632,
-        "bottom": 838
+        "bottom": 809
       },
       "status": "cropped",
       "notes": [
@@ -2165,7 +2221,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:63-1986",
-        "cut_lines:348,572,820,1137,1492,1746"
+        "cut_lines:348,572,820,1137,1492,1746",
+        "manual_cut_override:322,556,791,1043,1348,1537"
       ]
     },
     {
@@ -2177,9 +2234,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_010_000024.png",
       "crop_box": {
         "left": 83,
-        "top": 802,
+        "top": 773,
         "right": 632,
-        "bottom": 1155
+        "bottom": 1061
       },
       "status": "cropped",
       "notes": [
@@ -2193,7 +2250,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:63-1986",
-        "cut_lines:348,572,820,1137,1492,1746"
+        "cut_lines:348,572,820,1137,1492,1746",
+        "manual_cut_override:322,556,791,1043,1348,1537"
       ]
     },
     {
@@ -2205,9 +2263,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_011_000024.png",
       "crop_box": {
         "left": 83,
-        "top": 1119,
+        "top": 1025,
         "right": 632,
-        "bottom": 1510
+        "bottom": 1366
       },
       "status": "cropped",
       "notes": [
@@ -2221,7 +2279,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:63-1986",
-        "cut_lines:348,572,820,1137,1492,1746"
+        "cut_lines:348,572,820,1137,1492,1746",
+        "manual_cut_override:322,556,791,1043,1348,1537"
       ]
     },
     {
@@ -2233,9 +2292,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_012_000024.png",
       "crop_box": {
         "left": 83,
-        "top": 1474,
+        "top": 1330,
         "right": 632,
-        "bottom": 1764
+        "bottom": 1555
       },
       "status": "cropped",
       "notes": [
@@ -2249,7 +2308,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:63-1986",
-        "cut_lines:348,572,820,1137,1492,1746"
+        "cut_lines:348,572,820,1137,1492,1746",
+        "manual_cut_override:322,556,791,1043,1348,1537"
       ]
     },
     {
@@ -2261,9 +2321,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_013_000024.png",
       "crop_box": {
         "left": 83,
-        "top": 1728,
+        "top": 1519,
         "right": 632,
-        "bottom": 2004
+        "bottom": 1963
       },
       "status": "cropped",
       "notes": [
@@ -2277,7 +2337,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:63-1986",
-        "cut_lines:348,572,820,1137,1492,1746"
+        "cut_lines:348,572,820,1137,1492,1746",
+        "manual_cut_override:322,556,791,1043,1348,1537"
       ]
     },
     {
@@ -2429,9 +2490,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_019_000028.png",
       "crop_box": {
         "left": 57,
-        "top": 132,
+        "top": 127,
         "right": 610,
-        "bottom": 448
+        "bottom": 447
       },
       "status": "cropped",
       "notes": [
@@ -2446,7 +2507,7 @@
         "whitespace_threshold:12",
         "content_y:52-2000",
         "cut_lines:341,572,840,1126,1468,1753",
-        "manual_cut_override:430,625,830,1120,1240,1560"
+        "manual_cut_override:429,625,829,1083,1249,1533"
       ]
     },
     {
@@ -2458,7 +2519,7 @@
       "output_image": "data/hutter/verse_images/ephesians/004_020_000028.png",
       "crop_box": {
         "left": 57,
-        "top": 412,
+        "top": 411,
         "right": 610,
         "bottom": 643
       },
@@ -2475,7 +2536,7 @@
         "whitespace_threshold:12",
         "content_y:52-2000",
         "cut_lines:341,572,840,1126,1468,1753",
-        "manual_cut_override:430,625,830,1120,1240,1560"
+        "manual_cut_override:429,625,829,1083,1249,1533"
       ]
     },
     {
@@ -2489,7 +2550,7 @@
         "left": 57,
         "top": 607,
         "right": 610,
-        "bottom": 848
+        "bottom": 847
       },
       "status": "cropped",
       "notes": [
@@ -2504,7 +2565,7 @@
         "whitespace_threshold:12",
         "content_y:52-2000",
         "cut_lines:341,572,840,1126,1468,1753",
-        "manual_cut_override:430,625,830,1120,1240,1560"
+        "manual_cut_override:429,625,829,1083,1249,1533"
       ]
     },
     {
@@ -2516,9 +2577,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_022_000028.png",
       "crop_box": {
         "left": 57,
-        "top": 812,
+        "top": 811,
         "right": 610,
-        "bottom": 1138
+        "bottom": 1101
       },
       "status": "cropped",
       "notes": [
@@ -2533,7 +2594,7 @@
         "whitespace_threshold:12",
         "content_y:52-2000",
         "cut_lines:341,572,840,1126,1468,1753",
-        "manual_cut_override:430,625,830,1120,1240,1560"
+        "manual_cut_override:429,625,829,1083,1249,1533"
       ]
     },
     {
@@ -2545,9 +2606,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_023_000028.png",
       "crop_box": {
         "left": 57,
-        "top": 1102,
+        "top": 1065,
         "right": 610,
-        "bottom": 1258
+        "bottom": 1267
       },
       "status": "cropped",
       "notes": [
@@ -2562,7 +2623,7 @@
         "whitespace_threshold:12",
         "content_y:52-2000",
         "cut_lines:341,572,840,1126,1468,1753",
-        "manual_cut_override:430,625,830,1120,1240,1560"
+        "manual_cut_override:429,625,829,1083,1249,1533"
       ]
     },
     {
@@ -2574,9 +2635,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_024_000028.png",
       "crop_box": {
         "left": 57,
-        "top": 1222,
+        "top": 1231,
         "right": 610,
-        "bottom": 1578
+        "bottom": 1551
       },
       "status": "cropped",
       "notes": [
@@ -2591,7 +2652,7 @@
         "whitespace_threshold:12",
         "content_y:52-2000",
         "cut_lines:341,572,840,1126,1468,1753",
-        "manual_cut_override:430,625,830,1120,1240,1560"
+        "manual_cut_override:429,625,829,1083,1249,1533"
       ]
     },
     {
@@ -2603,9 +2664,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_025_000028.png",
       "crop_box": {
         "left": 57,
-        "top": 1542,
+        "top": 1515,
         "right": 610,
-        "bottom": 1918
+        "bottom": 1963
       },
       "status": "cropped",
       "notes": [
@@ -2620,7 +2681,7 @@
         "whitespace_threshold:12",
         "content_y:52-2000",
         "cut_lines:341,572,840,1126,1468,1753",
-        "manual_cut_override:430,625,830,1120,1240,1560"
+        "manual_cut_override:429,625,829,1083,1249,1533"
       ]
     },
     {
@@ -2632,9 +2693,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_026_000030.png",
       "crop_box": {
         "left": 100,
-        "top": 132,
+        "top": 127,
         "right": 655,
-        "bottom": 368
+        "bottom": 348
       },
       "status": "cropped",
       "notes": [
@@ -2650,7 +2711,7 @@
         "whitespace_threshold:12",
         "content_y:64-1997",
         "cut_lines:354,689,970,1218,1482,1749",
-        "manual_cut_override:350,450,770,1040,1305,1580"
+        "manual_cut_override:330,450,770,1012,1270,1545"
       ]
     },
     {
@@ -2662,7 +2723,7 @@
       "output_image": "data/hutter/verse_images/ephesians/004_027_000030.png",
       "crop_box": {
         "left": 100,
-        "top": 332,
+        "top": 312,
         "right": 655,
         "bottom": 468
       },
@@ -2680,7 +2741,7 @@
         "whitespace_threshold:12",
         "content_y:64-1997",
         "cut_lines:354,689,970,1218,1482,1749",
-        "manual_cut_override:350,450,770,1040,1305,1580"
+        "manual_cut_override:330,450,770,1012,1270,1545"
       ]
     },
     {
@@ -2710,7 +2771,7 @@
         "whitespace_threshold:12",
         "content_y:64-1997",
         "cut_lines:354,689,970,1218,1482,1749",
-        "manual_cut_override:350,450,770,1040,1305,1580"
+        "manual_cut_override:330,450,770,1012,1270,1545"
       ]
     },
     {
@@ -2724,7 +2785,7 @@
         "left": 100,
         "top": 752,
         "right": 655,
-        "bottom": 1058
+        "bottom": 1030
       },
       "status": "cropped",
       "notes": [
@@ -2740,7 +2801,7 @@
         "whitespace_threshold:12",
         "content_y:64-1997",
         "cut_lines:354,689,970,1218,1482,1749",
-        "manual_cut_override:350,450,770,1040,1305,1580"
+        "manual_cut_override:330,450,770,1012,1270,1545"
       ]
     },
     {
@@ -2752,9 +2813,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_030_000030.png",
       "crop_box": {
         "left": 100,
-        "top": 1022,
+        "top": 994,
         "right": 655,
-        "bottom": 1323
+        "bottom": 1288
       },
       "status": "cropped",
       "notes": [
@@ -2770,7 +2831,7 @@
         "whitespace_threshold:12",
         "content_y:64-1997",
         "cut_lines:354,689,970,1218,1482,1749",
-        "manual_cut_override:350,450,770,1040,1305,1580"
+        "manual_cut_override:330,450,770,1012,1270,1545"
       ]
     },
     {
@@ -2782,9 +2843,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_031_000030.png",
       "crop_box": {
         "left": 100,
-        "top": 1287,
+        "top": 1252,
         "right": 655,
-        "bottom": 1598
+        "bottom": 1563
       },
       "status": "cropped",
       "notes": [
@@ -2800,7 +2861,7 @@
         "whitespace_threshold:12",
         "content_y:64-1997",
         "cut_lines:354,689,970,1218,1482,1749",
-        "manual_cut_override:350,450,770,1040,1305,1580"
+        "manual_cut_override:330,450,770,1012,1270,1545"
       ]
     },
     {
@@ -2812,9 +2873,9 @@
       "output_image": "data/hutter/verse_images/ephesians/004_032_000030.png",
       "crop_box": {
         "left": 100,
-        "top": 1562,
+        "top": 1527,
         "right": 655,
-        "bottom": 1928
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -2830,7 +2891,7 @@
         "whitespace_threshold:12",
         "content_y:64-1997",
         "cut_lines:354,689,970,1218,1482,1749",
-        "manual_cut_override:350,450,770,1040,1305,1580",
+        "manual_cut_override:330,450,770,1012,1270,1545",
         "Verse 32: The final word 'חַפְנֵי' appears unclear - possible reading 'חֶפְנִי' or 'חַפְנִי'. Marking as uncertain."
       ]
     },
@@ -2843,9 +2904,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_001_000032.png",
       "crop_box": {
         "left": 89,
-        "top": 350,
+        "top": 127,
         "right": 646,
-        "bottom": 589
+        "bottom": 348
       },
       "status": "cropped",
       "notes": [
@@ -2860,7 +2921,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:368-1983",
-        "cut_lines:571,835,1003,1202,1532,1786"
+        "cut_lines:571,835,1003,1202,1532,1786",
+        "manual_cut_override:330,630,890,1148,1532,1786"
       ]
     },
     {
@@ -2872,9 +2934,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_002_000032.png",
       "crop_box": {
         "left": 89,
-        "top": 553,
+        "top": 312,
         "right": 646,
-        "bottom": 853
+        "bottom": 648
       },
       "status": "cropped",
       "notes": [
@@ -2889,7 +2951,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:368-1983",
-        "cut_lines:571,835,1003,1202,1532,1786"
+        "cut_lines:571,835,1003,1202,1532,1786",
+        "manual_cut_override:330,630,890,1148,1532,1786"
       ]
     },
     {
@@ -2901,9 +2964,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_003_000032.png",
       "crop_box": {
         "left": 89,
-        "top": 817,
+        "top": 612,
         "right": 646,
-        "bottom": 1021
+        "bottom": 908
       },
       "status": "cropped",
       "notes": [
@@ -2918,7 +2981,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:368-1983",
-        "cut_lines:571,835,1003,1202,1532,1786"
+        "cut_lines:571,835,1003,1202,1532,1786",
+        "manual_cut_override:330,630,890,1148,1532,1786"
       ]
     },
     {
@@ -2930,9 +2994,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_004_000032.png",
       "crop_box": {
         "left": 89,
-        "top": 985,
+        "top": 872,
         "right": 646,
-        "bottom": 1220
+        "bottom": 1166
       },
       "status": "cropped",
       "notes": [
@@ -2947,7 +3011,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:368-1983",
-        "cut_lines:571,835,1003,1202,1532,1786"
+        "cut_lines:571,835,1003,1202,1532,1786",
+        "manual_cut_override:330,630,890,1148,1532,1786"
       ]
     },
     {
@@ -2959,7 +3024,7 @@
       "output_image": "data/hutter/verse_images/ephesians/005_005_000032.png",
       "crop_box": {
         "left": 89,
-        "top": 1184,
+        "top": 1130,
         "right": 646,
         "bottom": 1550
       },
@@ -2976,7 +3041,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:368-1983",
-        "cut_lines:571,835,1003,1202,1532,1786"
+        "cut_lines:571,835,1003,1202,1532,1786",
+        "manual_cut_override:330,630,890,1148,1532,1786"
       ]
     },
     {
@@ -3005,7 +3071,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:368-1983",
-        "cut_lines:571,835,1003,1202,1532,1786"
+        "cut_lines:571,835,1003,1202,1532,1786",
+        "manual_cut_override:330,630,890,1148,1532,1786"
       ]
     },
     {
@@ -3019,7 +3086,7 @@
         "left": 89,
         "top": 1768,
         "right": 646,
-        "bottom": 2001
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -3034,7 +3101,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:368-1983",
-        "cut_lines:571,835,1003,1202,1532,1786"
+        "cut_lines:571,835,1003,1202,1532,1786",
+        "manual_cut_override:330,630,890,1148,1532,1786"
       ]
     },
     {
@@ -3045,10 +3113,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_008_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 29,
-        "right": 620,
-        "bottom": 333
+        "left": 61,
+        "top": 127,
+        "right": 652,
+        "bottom": 373
       },
       "status": "cropped",
       "notes": [
@@ -3058,11 +3126,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3073,10 +3142,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_009_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 297,
-        "right": 620,
-        "bottom": 554
+        "left": 61,
+        "top": 337,
+        "right": 652,
+        "bottom": 590
       },
       "status": "cropped",
       "notes": [
@@ -3086,11 +3155,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3101,10 +3171,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_010_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 518,
-        "right": 620,
-        "bottom": 792
+        "left": 61,
+        "top": 554,
+        "right": 652,
+        "bottom": 767
       },
       "status": "cropped",
       "notes": [
@@ -3114,11 +3184,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3129,10 +3200,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_011_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 756,
-        "right": 620,
-        "bottom": 984
+        "left": 61,
+        "top": 731,
+        "right": 652,
+        "bottom": 959
       },
       "status": "cropped",
       "notes": [
@@ -3142,11 +3213,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3157,10 +3229,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_012_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 948,
-        "right": 620,
-        "bottom": 1293
+        "left": 61,
+        "top": 923,
+        "right": 652,
+        "bottom": 1155
       },
       "status": "cropped",
       "notes": [
@@ -3170,11 +3242,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3185,10 +3258,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_013_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 1257,
-        "right": 620,
-        "bottom": 1492
+        "left": 61,
+        "top": 1119,
+        "right": 652,
+        "bottom": 1385
       },
       "status": "cropped",
       "notes": [
@@ -3198,11 +3271,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3213,10 +3287,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_014_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 1456,
-        "right": 620,
-        "bottom": 1692
+        "left": 61,
+        "top": 1349,
+        "right": 652,
+        "bottom": 1640
       },
       "status": "cropped",
       "notes": [
@@ -3226,11 +3300,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3241,10 +3316,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000034.png",
       "output_image": "data/hutter/verse_images/ephesians/005_015_000034.png",
       "crop_box": {
-        "left": 93,
-        "top": 1656,
-        "right": 620,
-        "bottom": 1991
+        "left": 61,
+        "top": 1604,
+        "right": 652,
+        "bottom": 1963
       },
       "status": "cropped",
       "notes": [
@@ -3254,11 +3329,12 @@
         "image_warmth:41.5",
         "image_quality:yellowed_scan",
         "hebrew_column:99-614",
-        "analysis_x:135-518",
+        "analysis_x:108-518",
         "dark_threshold:160",
-        "whitespace_threshold:12",
+        "whitespace_threshold:13",
         "content_y:47-1973",
-        "cut_lines:315,536,774,966,1275,1474,1674"
+        "cut_lines:315,536,774,966,1275,1474,1675",
+        "manual_cut_override:355,572,749,941,1137,1367,1622"
       ]
     },
     {
@@ -3270,9 +3346,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_016_000036.png",
       "crop_box": {
         "left": 120,
-        "top": 36,
+        "top": 127,
         "right": 677,
-        "bottom": 383
+        "bottom": 358
       },
       "status": "cropped",
       "notes": [
@@ -3286,7 +3362,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1985",
-        "cut_lines:365,630,900,1189,1479,1743"
+        "cut_lines:365,630,900,1189,1479,1743",
+        "manual_cut_override:340,599,872,1142,1430,1640"
       ]
     },
     {
@@ -3298,9 +3375,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_017_000036.png",
       "crop_box": {
         "left": 120,
-        "top": 347,
+        "top": 322,
         "right": 677,
-        "bottom": 648
+        "bottom": 617
       },
       "status": "cropped",
       "notes": [
@@ -3314,7 +3391,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1985",
-        "cut_lines:365,630,900,1189,1479,1743"
+        "cut_lines:365,630,900,1189,1479,1743",
+        "manual_cut_override:340,599,872,1142,1430,1640"
       ]
     },
     {
@@ -3326,9 +3404,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_018_000036.png",
       "crop_box": {
         "left": 120,
-        "top": 612,
+        "top": 581,
         "right": 677,
-        "bottom": 918
+        "bottom": 890
       },
       "status": "cropped",
       "notes": [
@@ -3342,7 +3420,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1985",
-        "cut_lines:365,630,900,1189,1479,1743"
+        "cut_lines:365,630,900,1189,1479,1743",
+        "manual_cut_override:340,599,872,1142,1430,1640"
       ]
     },
     {
@@ -3354,9 +3433,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_019_000036.png",
       "crop_box": {
         "left": 120,
-        "top": 882,
+        "top": 854,
         "right": 677,
-        "bottom": 1207
+        "bottom": 1160
       },
       "status": "cropped",
       "notes": [
@@ -3370,7 +3449,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1985",
-        "cut_lines:365,630,900,1189,1479,1743"
+        "cut_lines:365,630,900,1189,1479,1743",
+        "manual_cut_override:340,599,872,1142,1430,1640"
       ]
     },
     {
@@ -3382,9 +3462,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_020_000036.png",
       "crop_box": {
         "left": 120,
-        "top": 1171,
+        "top": 1124,
         "right": 677,
-        "bottom": 1497
+        "bottom": 1448
       },
       "status": "cropped",
       "notes": [
@@ -3398,7 +3478,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1985",
-        "cut_lines:365,630,900,1189,1479,1743"
+        "cut_lines:365,630,900,1189,1479,1743",
+        "manual_cut_override:340,599,872,1142,1430,1640"
       ]
     },
     {
@@ -3410,9 +3491,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_021_000036.png",
       "crop_box": {
         "left": 120,
-        "top": 1461,
+        "top": 1412,
         "right": 677,
-        "bottom": 1761
+        "bottom": 1658
       },
       "status": "cropped",
       "notes": [
@@ -3426,7 +3507,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1985",
-        "cut_lines:365,630,900,1189,1479,1743"
+        "cut_lines:365,630,900,1189,1479,1743",
+        "manual_cut_override:340,599,872,1142,1430,1640"
       ]
     },
     {
@@ -3438,9 +3520,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_022_000036.png",
       "crop_box": {
         "left": 120,
-        "top": 1725,
+        "top": 1622,
         "right": 677,
-        "bottom": 2003
+        "bottom": 1979
       },
       "status": "cropped",
       "notes": [
@@ -3454,7 +3536,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1985",
-        "cut_lines:365,630,900,1189,1479,1743"
+        "cut_lines:365,630,900,1189,1479,1743",
+        "manual_cut_override:340,599,872,1142,1430,1640"
       ]
     },
     {
@@ -3466,9 +3549,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_023_000038.png",
       "crop_box": {
         "left": 110,
-        "top": 46,
+        "top": 127,
         "right": 662,
-        "bottom": 348
+        "bottom": 394
       },
       "status": "cropped",
       "notes": [
@@ -3482,7 +3565,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:64-1998",
-        "cut_lines:330,574,873,1122,1447,1736"
+        "cut_lines:330,574,873,1122,1447,1736",
+        "manual_cut_override:376,621,858,1032,1365,1635"
       ]
     },
     {
@@ -3494,9 +3578,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_024_000038.png",
       "crop_box": {
         "left": 110,
-        "top": 312,
+        "top": 358,
         "right": 662,
-        "bottom": 592
+        "bottom": 639
       },
       "status": "cropped",
       "notes": [
@@ -3510,7 +3594,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:64-1998",
-        "cut_lines:330,574,873,1122,1447,1736"
+        "cut_lines:330,574,873,1122,1447,1736",
+        "manual_cut_override:376,621,858,1032,1365,1635"
       ]
     },
     {
@@ -3522,9 +3607,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_025_000038.png",
       "crop_box": {
         "left": 110,
-        "top": 556,
+        "top": 603,
         "right": 662,
-        "bottom": 891
+        "bottom": 876
       },
       "status": "cropped",
       "notes": [
@@ -3538,7 +3623,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:64-1998",
-        "cut_lines:330,574,873,1122,1447,1736"
+        "cut_lines:330,574,873,1122,1447,1736",
+        "manual_cut_override:376,621,858,1032,1365,1635"
       ]
     },
     {
@@ -3550,9 +3636,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_026_000038.png",
       "crop_box": {
         "left": 110,
-        "top": 855,
+        "top": 840,
         "right": 662,
-        "bottom": 1140
+        "bottom": 1050
       },
       "status": "cropped",
       "notes": [
@@ -3566,7 +3652,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:64-1998",
-        "cut_lines:330,574,873,1122,1447,1736"
+        "cut_lines:330,574,873,1122,1447,1736",
+        "manual_cut_override:376,621,858,1032,1365,1635"
       ]
     },
     {
@@ -3578,9 +3665,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_027_000038.png",
       "crop_box": {
         "left": 110,
-        "top": 1104,
+        "top": 1014,
         "right": 662,
-        "bottom": 1465
+        "bottom": 1383
       },
       "status": "cropped",
       "notes": [
@@ -3594,7 +3681,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:64-1998",
-        "cut_lines:330,574,873,1122,1447,1736"
+        "cut_lines:330,574,873,1122,1447,1736",
+        "manual_cut_override:376,621,858,1032,1365,1635"
       ]
     },
     {
@@ -3606,9 +3694,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_028_000038.png",
       "crop_box": {
         "left": 110,
-        "top": 1429,
+        "top": 1347,
         "right": 662,
-        "bottom": 1754
+        "bottom": 1653
       },
       "status": "cropped",
       "notes": [
@@ -3622,7 +3710,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:64-1998",
-        "cut_lines:330,574,873,1122,1447,1736"
+        "cut_lines:330,574,873,1122,1447,1736",
+        "manual_cut_override:376,621,858,1032,1365,1635"
       ]
     },
     {
@@ -3634,9 +3723,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_029_000038.png",
       "crop_box": {
         "left": 110,
-        "top": 1718,
+        "top": 1617,
         "right": 662,
-        "bottom": 2016
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -3650,7 +3739,8 @@
         "dark_threshold:160",
         "whitespace_threshold:33",
         "content_y:64-1998",
-        "cut_lines:330,574,873,1122,1447,1736"
+        "cut_lines:330,574,873,1122,1447,1736",
+        "manual_cut_override:376,621,858,1032,1365,1635"
       ]
     },
     {
@@ -3662,69 +3752,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_030_000040.png",
       "crop_box": {
         "left": 124,
-        "top": 33,
+        "top": 127,
         "right": 677,
-        "bottom": 364
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:5:30,5:31,5:32,5:33,6:1,6:2,6:3",
-        "page_contains_last_verse:5:33",
-        "image_size:950x2102",
-        "image_luma_mean:201.9",
-        "image_dark_ratio:0.1408",
-        "image_warmth:38.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:130-671",
-        "analysis_x:168-633",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:51-1989",
-        "cut_lines:346,608,854,1185,1457,1700"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 5,
-      "verse": 31,
-      "source_file": "000040.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000040.png",
-      "output_image": "data/hutter/verse_images/ephesians/005_031_000040.png",
-      "crop_box": {
-        "left": 124,
-        "top": 328,
-        "right": 677,
-        "bottom": 626
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:5:30,5:31,5:32,5:33,6:1,6:2,6:3",
-        "page_contains_last_verse:5:33",
-        "image_size:950x2102",
-        "image_luma_mean:201.9",
-        "image_dark_ratio:0.1408",
-        "image_warmth:38.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:130-671",
-        "analysis_x:168-633",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:51-1989",
-        "cut_lines:346,608,854,1185,1457,1700"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 5,
-      "verse": 32,
-      "source_file": "000040.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000040.png",
-      "output_image": "data/hutter/verse_images/ephesians/005_032_000040.png",
-      "crop_box": {
-        "left": 124,
-        "top": 590,
-        "right": 677,
-        "bottom": 872
+        "bottom": 340
       },
       "status": "cropped",
       "notes": [
@@ -3741,6 +3771,69 @@
         "whitespace_threshold:12",
         "content_y:51-1989",
         "cut_lines:346,608,854,1185,1457,1700",
+        "manual_cut_override:322,567,827,1195,1433,1670"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 5,
+      "verse": 31,
+      "source_file": "000040.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000040.png",
+      "output_image": "data/hutter/verse_images/ephesians/005_031_000040.png",
+      "crop_box": {
+        "left": 124,
+        "top": 304,
+        "right": 677,
+        "bottom": 585
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:5:30,5:31,5:32,5:33,6:1,6:2,6:3",
+        "page_contains_last_verse:5:33",
+        "image_size:950x2102",
+        "image_luma_mean:201.9",
+        "image_dark_ratio:0.1408",
+        "image_warmth:38.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:130-671",
+        "analysis_x:168-633",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:51-1989",
+        "cut_lines:346,608,854,1185,1457,1700",
+        "manual_cut_override:322,567,827,1195,1433,1670"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 5,
+      "verse": 32,
+      "source_file": "000040.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000040.png",
+      "output_image": "data/hutter/verse_images/ephesians/005_032_000040.png",
+      "crop_box": {
+        "left": 124,
+        "top": 549,
+        "right": 677,
+        "bottom": 845
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:5:30,5:31,5:32,5:33,6:1,6:2,6:3",
+        "page_contains_last_verse:5:33",
+        "image_size:950x2102",
+        "image_luma_mean:201.9",
+        "image_dark_ratio:0.1408",
+        "image_warmth:38.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:130-671",
+        "analysis_x:168-633",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:51-1989",
+        "cut_lines:346,608,854,1185,1457,1700",
+        "manual_cut_override:322,567,827,1195,1433,1670",
         "Verse 32: 'סוֹד' or 'סוֹר' - first word unclear",
         "Verse 32: 'וְסִתֶר' - vocalization of Samekh unclear",
         "Verse 32: 'דֵין אֲמַר' - possible auxiliary letters or composite marking"
@@ -3755,9 +3848,9 @@
       "output_image": "data/hutter/verse_images/ephesians/005_033_000040.png",
       "crop_box": {
         "left": 124,
-        "top": 836,
+        "top": 809,
         "right": 677,
-        "bottom": 1203
+        "bottom": 1213
       },
       "status": "cropped",
       "notes": [
@@ -3774,6 +3867,7 @@
         "whitespace_threshold:12",
         "content_y:51-1989",
         "cut_lines:346,608,854,1185,1457,1700",
+        "manual_cut_override:322,567,827,1195,1433,1670",
         "Verse 33: 'תֵיקוּ' - unusual form, possibly 'יֵאֱהַב' or variant spelling"
       ]
     },
@@ -3786,39 +3880,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_001_000040.png",
       "crop_box": {
         "left": 124,
-        "top": 1167,
+        "top": 1177,
         "right": 677,
-        "bottom": 1475
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:5:30,5:31,5:32,5:33,6:1,6:2,6:3",
-        "page_contains_last_verse:5:33",
-        "image_size:950x2102",
-        "image_luma_mean:201.9",
-        "image_dark_ratio:0.1408",
-        "image_warmth:38.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:130-671",
-        "analysis_x:168-633",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:51-1989",
-        "cut_lines:346,608,854,1185,1457,1700"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 6,
-      "verse": 2,
-      "source_file": "000040.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000040.png",
-      "output_image": "data/hutter/verse_images/ephesians/006_002_000040.png",
-      "crop_box": {
-        "left": 124,
-        "top": 1439,
-        "right": 677,
-        "bottom": 1718
+        "bottom": 1451
       },
       "status": "cropped",
       "notes": [
@@ -3835,21 +3899,21 @@
         "whitespace_threshold:12",
         "content_y:51-1989",
         "cut_lines:346,608,854,1185,1457,1700",
-        "Verse 2: 'חֲדֻשָׁה' - possibly 'הַדָּשָׁה' or variant form, unclear vocalization"
+        "manual_cut_override:322,567,827,1195,1433,1670"
       ]
     },
     {
       "book": "ephesians",
       "chapter": 6,
-      "verse": 3,
+      "verse": 2,
       "source_file": "000040.png",
       "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000040.png",
-      "output_image": "data/hutter/verse_images/ephesians/006_003_000040.png",
+      "output_image": "data/hutter/verse_images/ephesians/006_002_000040.png",
       "crop_box": {
         "left": 124,
-        "top": 1682,
+        "top": 1415,
         "right": 677,
-        "bottom": 2007
+        "bottom": 1688
       },
       "status": "cropped",
       "notes": [
@@ -3865,7 +3929,40 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:51-1989",
-        "cut_lines:346,608,854,1185,1457,1700"
+        "cut_lines:346,608,854,1185,1457,1700",
+        "manual_cut_override:322,567,827,1195,1433,1670",
+        "Verse 2: 'חֲדֻשָׁה' - possibly 'הַדָּשָׁה' or variant form, unclear vocalization"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 6,
+      "verse": 3,
+      "source_file": "000040.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000040.png",
+      "output_image": "data/hutter/verse_images/ephesians/006_003_000040.png",
+      "crop_box": {
+        "left": 124,
+        "top": 1652,
+        "right": 677,
+        "bottom": 1979
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:5:30,5:31,5:32,5:33,6:1,6:2,6:3",
+        "page_contains_last_verse:5:33",
+        "image_size:950x2102",
+        "image_luma_mean:201.9",
+        "image_dark_ratio:0.1408",
+        "image_warmth:38.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:130-671",
+        "analysis_x:168-633",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:51-1989",
+        "cut_lines:346,608,854,1185,1457,1700",
+        "manual_cut_override:322,567,827,1195,1433,1670"
       ]
     },
     {
@@ -4045,9 +4142,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_010_000044.png",
       "crop_box": {
         "left": 65,
-        "top": 31,
+        "top": 127,
         "right": 621,
-        "bottom": 347
+        "bottom": 316
       },
       "status": "cropped",
       "notes": [
@@ -4061,7 +4158,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:49-1979",
-        "cut_lines:329,581,843,1140,1392,1642"
+        "cut_lines:329,581,843,1140,1392,1642",
+        "manual_cut_override:298,539,930,1242,1434,1604"
       ]
     },
     {
@@ -4073,9 +4171,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_011_000044.png",
       "crop_box": {
         "left": 65,
-        "top": 311,
+        "top": 280,
         "right": 621,
-        "bottom": 599
+        "bottom": 557
       },
       "status": "cropped",
       "notes": [
@@ -4089,7 +4187,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:49-1979",
-        "cut_lines:329,581,843,1140,1392,1642"
+        "cut_lines:329,581,843,1140,1392,1642",
+        "manual_cut_override:298,539,930,1242,1434,1604"
       ]
     },
     {
@@ -4101,9 +4200,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_012_000044.png",
       "crop_box": {
         "left": 65,
-        "top": 563,
+        "top": 521,
         "right": 621,
-        "bottom": 861
+        "bottom": 948
       },
       "status": "cropped",
       "notes": [
@@ -4117,7 +4216,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:49-1979",
-        "cut_lines:329,581,843,1140,1392,1642"
+        "cut_lines:329,581,843,1140,1392,1642",
+        "manual_cut_override:298,539,930,1242,1434,1604"
       ]
     },
     {
@@ -4129,9 +4229,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_013_000044.png",
       "crop_box": {
         "left": 65,
-        "top": 825,
+        "top": 912,
         "right": 621,
-        "bottom": 1158
+        "bottom": 1260
       },
       "status": "cropped",
       "notes": [
@@ -4145,7 +4245,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:49-1979",
-        "cut_lines:329,581,843,1140,1392,1642"
+        "cut_lines:329,581,843,1140,1392,1642",
+        "manual_cut_override:298,539,930,1242,1434,1604"
       ]
     },
     {
@@ -4157,9 +4258,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_014_000044.png",
       "crop_box": {
         "left": 65,
-        "top": 1122,
+        "top": 1224,
         "right": 621,
-        "bottom": 1410
+        "bottom": 1452
       },
       "status": "cropped",
       "notes": [
@@ -4173,7 +4274,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:49-1979",
-        "cut_lines:329,581,843,1140,1392,1642"
+        "cut_lines:329,581,843,1140,1392,1642",
+        "manual_cut_override:298,539,930,1242,1434,1604"
       ]
     },
     {
@@ -4185,9 +4287,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_015_000044.png",
       "crop_box": {
         "left": 65,
-        "top": 1374,
+        "top": 1416,
         "right": 621,
-        "bottom": 1660
+        "bottom": 1622
       },
       "status": "cropped",
       "notes": [
@@ -4201,7 +4303,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:49-1979",
-        "cut_lines:329,581,843,1140,1392,1642"
+        "cut_lines:329,581,843,1140,1392,1642",
+        "manual_cut_override:298,539,930,1242,1434,1604"
       ]
     },
     {
@@ -4213,9 +4316,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_016_000044.png",
       "crop_box": {
         "left": 65,
-        "top": 1624,
+        "top": 1586,
         "right": 621,
-        "bottom": 1997
+        "bottom": 1963
       },
       "status": "cropped",
       "notes": [
@@ -4229,7 +4332,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:49-1979",
-        "cut_lines:329,581,843,1140,1392,1642"
+        "cut_lines:329,581,843,1140,1392,1642",
+        "manual_cut_override:298,539,930,1242,1434,1604"
       ]
     },
     {
@@ -4241,93 +4345,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_017_000046.png",
       "crop_box": {
         "left": 86,
-        "top": 34,
+        "top": 127,
         "right": 637,
-        "bottom": 407
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:198.6",
-        "image_dark_ratio:0.1685",
-        "image_warmth:40.6",
-        "image_quality:yellowed_scan",
-        "hebrew_column:92-631",
-        "analysis_x:130-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:52-1955",
-        "cut_lines:389,723,1024,1275,1602"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 6,
-      "verse": 18,
-      "source_file": "000046.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000046.png",
-      "output_image": "data/hutter/verse_images/ephesians/006_018_000046.png",
-      "crop_box": {
-        "left": 86,
-        "top": 371,
-        "right": 637,
-        "bottom": 741
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:198.6",
-        "image_dark_ratio:0.1685",
-        "image_warmth:40.6",
-        "image_quality:yellowed_scan",
-        "hebrew_column:92-631",
-        "analysis_x:130-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:52-1955",
-        "cut_lines:389,723,1024,1275,1602"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 6,
-      "verse": 19,
-      "source_file": "000046.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000046.png",
-      "output_image": "data/hutter/verse_images/ephesians/006_019_000046.png",
-      "crop_box": {
-        "left": 86,
-        "top": 705,
-        "right": 637,
-        "bottom": 1042
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:740x2200",
-        "image_luma_mean:198.6",
-        "image_dark_ratio:0.1685",
-        "image_warmth:40.6",
-        "image_quality:yellowed_scan",
-        "hebrew_column:92-631",
-        "analysis_x:130-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:52-1955",
-        "cut_lines:389,723,1024,1275,1602"
-      ]
-    },
-    {
-      "book": "ephesians",
-      "chapter": 6,
-      "verse": 20,
-      "source_file": "000046.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000046.png",
-      "output_image": "data/hutter/verse_images/ephesians/006_020_000046.png",
-      "crop_box": {
-        "left": 86,
-        "top": 1006,
-        "right": 637,
-        "bottom": 1293
+        "bottom": 376
       },
       "status": "cropped",
       "notes": [
@@ -4342,6 +4362,94 @@
         "whitespace_threshold:12",
         "content_y:52-1955",
         "cut_lines:389,723,1024,1275,1602",
+        "manual_cut_override:358,681,967,1241,1561"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 6,
+      "verse": 18,
+      "source_file": "000046.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000046.png",
+      "output_image": "data/hutter/verse_images/ephesians/006_018_000046.png",
+      "crop_box": {
+        "left": 86,
+        "top": 340,
+        "right": 637,
+        "bottom": 699
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:198.6",
+        "image_dark_ratio:0.1685",
+        "image_warmth:40.6",
+        "image_quality:yellowed_scan",
+        "hebrew_column:92-631",
+        "analysis_x:130-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:52-1955",
+        "cut_lines:389,723,1024,1275,1602",
+        "manual_cut_override:358,681,967,1241,1561"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 6,
+      "verse": 19,
+      "source_file": "000046.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000046.png",
+      "output_image": "data/hutter/verse_images/ephesians/006_019_000046.png",
+      "crop_box": {
+        "left": 86,
+        "top": 663,
+        "right": 637,
+        "bottom": 985
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:198.6",
+        "image_dark_ratio:0.1685",
+        "image_warmth:40.6",
+        "image_quality:yellowed_scan",
+        "hebrew_column:92-631",
+        "analysis_x:130-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:52-1955",
+        "cut_lines:389,723,1024,1275,1602",
+        "manual_cut_override:358,681,967,1241,1561"
+      ]
+    },
+    {
+      "book": "ephesians",
+      "chapter": 6,
+      "verse": 20,
+      "source_file": "000046.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/ephesians/000046.png",
+      "output_image": "data/hutter/verse_images/ephesians/006_020_000046.png",
+      "crop_box": {
+        "left": 86,
+        "top": 949,
+        "right": 637,
+        "bottom": 1259
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:740x2200",
+        "image_luma_mean:198.6",
+        "image_dark_ratio:0.1685",
+        "image_warmth:40.6",
+        "image_quality:yellowed_scan",
+        "hebrew_column:92-631",
+        "analysis_x:130-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:52-1955",
+        "cut_lines:389,723,1024,1275,1602",
+        "manual_cut_override:358,681,967,1241,1561",
         "Verse 20: 'בָּאוֹפְטִים' - uncertain if this is the correct reading; possible non-standard form or transliteration"
       ]
     },
@@ -4354,9 +4462,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_021_000046.png",
       "crop_box": {
         "left": 86,
-        "top": 1257,
+        "top": 1223,
         "right": 637,
-        "bottom": 1620
+        "bottom": 1579
       },
       "status": "cropped",
       "notes": [
@@ -4370,7 +4478,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:52-1955",
-        "cut_lines:389,723,1024,1275,1602"
+        "cut_lines:389,723,1024,1275,1602",
+        "manual_cut_override:358,681,967,1241,1561"
       ]
     },
     {
@@ -4382,9 +4491,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_022_000046.png",
       "crop_box": {
         "left": 86,
-        "top": 1584,
+        "top": 1543,
         "right": 637,
-        "bottom": 1973
+        "bottom": 1963
       },
       "status": "cropped",
       "notes": [
@@ -4398,7 +4507,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:52-1955",
-        "cut_lines:389,723,1024,1275,1602"
+        "cut_lines:389,723,1024,1275,1602",
+        "manual_cut_override:358,681,967,1241,1561"
       ]
     },
     {
@@ -4410,9 +4520,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_023_000048.png",
       "crop_box": {
         "left": 173,
-        "top": 43,
+        "top": 127,
         "right": 728,
-        "bottom": 408
+        "bottom": 386
       },
       "status": "cropped",
       "notes": [
@@ -4428,7 +4538,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:61-771",
-        "cut_lines:390"
+        "cut_lines:390",
+        "manual_cut_override:368"
       ]
     },
     {
@@ -4440,9 +4551,9 @@
       "output_image": "data/hutter/verse_images/ephesians/006_024_000048.png",
       "crop_box": {
         "left": 173,
-        "top": 372,
+        "top": 350,
         "right": 728,
-        "bottom": 789
+        "bottom": 666
       },
       "status": "cropped",
       "notes": [
@@ -4458,7 +4569,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:61-771",
-        "cut_lines:390"
+        "cut_lines:390",
+        "manual_cut_override:368"
       ]
     }
   ]

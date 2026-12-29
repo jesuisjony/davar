@@ -173,31 +173,220 @@
   },
   "ephesians": {
     "000002.png": {
-      "content_y": [410, 2012],
-      "cut_lines": [720, 890, 1230, 1510, 1770]
+      "content_y": [410, 1945],
+      "cut_lines": [720, 890, 1229, 1465, 1717],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
     },
     "000016.png": {
       "content_y": [150, 1910],
       "cut_lines": [380, 620, 930, 1245, 1590]
     },
     "000028.png": {
-      "content_y": [150, 1900],
-      "cut_lines": [430, 625, 830, 1120, 1240, 1560]
+      "content_y": [145, 1945],
+      "cut_lines": [429, 625, 829, 1083, 1249, 1533],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
     },
     "000030.png": {
-      "content_y": [150, 1910],
-      "cut_lines": [350, 450, 770, 1040, 1305, 1580]
+      "content_y": [145, 1920],
+      "cut_lines": [330, 450, 770, 1012, 1270, 1545],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000006.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [400, 682, 1004, 1282, 1575],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000008.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [354, 696, 1012, 1380, 1664],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000010.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [417, 855, 1119, 1362, 1575],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000012.png": {
+      "content_y": [145, 1945],
+      "cut_lines": [331, 493, 749, 1065, 1380, 1646],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000014.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [375, 682, 852, 1016, 1245, 1485, 1710],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000018.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [381, 690, 994, 1305, 1485, 1665],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000020.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [330, 522, 753, 1028, 1286, 1542],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000022.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [434, 699, 982, 1180, 1448, 1635],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000024.png": {
+      "content_y": [145, 1945],
+      "cut_lines": [322, 556, 791, 1043, 1348, 1537],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000032.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [330, 630, 890, 1148, 1532, 1786],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000034.png": {
+      "content_y": [145, 1945],
+      "cut_lines": [355, 572, 749, 941, 1137, 1367, 1622],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000036.png": {
+      "content_y": [145, 1961],
+      "cut_lines": [340, 599, 872, 1142, 1430, 1640],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000038.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [376, 621, 858, 1032, 1365, 1635],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000040.png": {
+      "content_y": [145, 1961],
+      "cut_lines": [322, 567, 827, 1195, 1433, 1670],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000044.png": {
+      "content_y": [145, 1945],
+      "cut_lines": [298, 539, 930, 1242, 1434, 1604],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000046.png": {
+      "content_y": [145, 1945],
+      "cut_lines": [358, 681, 967, 1241, 1561],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The previous cuts included adjacent text or clipped a verse."
+    },
+    "000048.png": {
+      "content_y": [145, 648],
+      "cut_lines": [368],
+      "review_note": "Printed labels on the 1599 page separate the Hebrew lines at the revised cuts. The final verse ends before the colophon."
     }
   },
   "galatians": {
     "000042.png": {
       "content_y": [52, 1997],
-      "cut_lines": [331, 716, 1040, 1160, 1455]
+      "cut_lines": [331, 716, 945, 1160, 1455],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 5:22 to 6:1."
     },
     "000018.png": {
       "content_y": [155, 1930],
       "cut_lines": [340, 650, 820, 1000, 1320, 1500],
       "review_note": "Printed verse labels and full page boundaries inspected for issue #155; previous equal-height crops clipped or selected wrong verses."
+    },
+    "000002.png": {
+      "content_y": [427, 1979],
+      "cut_lines": [642, 932, 1120, 1380, 1570],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 1:1 to 1:6."
+    },
+    "000004.png": {
+      "content_y": [59, 1997],
+      "cut_lines": [370, 735, 1054, 1430, 1697],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 1:7 to 1:12."
+    },
+    "000006.png": {
+      "content_y": [59, 1987],
+      "cut_lines": [425, 710, 970, 1152, 1436, 1726],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 1:13 to 1:19."
+    },
+    "000008.png": {
+      "content_y": [67, 1997],
+      "cut_lines": [360, 535, 730, 1030, 1186, 1520],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 1:20 to 2:2."
+    },
+    "000010.png": {
+      "content_y": [55, 1986],
+      "cut_lines": [348, 693, 968, 1370, 1666],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 2:3 to 2:8."
+    },
+    "000012.png": {
+      "content_y": [64, 1984],
+      "cut_lines": [580, 853, 1200, 1604],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 2:9 to 2:13."
+    },
+    "000014.png": {
+      "content_y": [64, 2002],
+      "cut_lines": [570, 798, 1260, 1552],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 2:14 to 2:18."
+    },
+    "000016.png": {
+      "content_y": [77, 2010],
+      "cut_lines": [426, 730, 1037, 1460, 1696],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 2:19 to 3:3."
+    },
+    "000020.png": {
+      "content_y": [69, 1880],
+      "cut_lines": [400, 704, 1057, 1280, 1550],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 3:11 to 3:16."
+    },
+    "000022.png": {
+      "content_y": [68, 1991],
+      "cut_lines": [560, 849, 1270, 1510],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 3:17 to 3:21."
+    },
+    "000024.png": {
+      "content_y": [56, 1980],
+      "cut_lines": [460, 720, 960, 1181, 1360, 1550],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 3:22 to 3:28."
+    },
+    "000026.png": {
+      "content_y": [62, 1999],
+      "cut_lines": [410, 700, 890, 1173, 1400, 1640],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 3:29 to 4:6."
+    },
+    "000028.png": {
+      "content_y": [65, 1994],
+      "cut_lines": [370, 625, 1050, 1260, 1465, 1729],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 4:7 to 4:13."
+    },
+    "000032.png": {
+      "content_y": [64, 1991],
+      "cut_lines": [340, 635, 940, 1340, 1642],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 4:21 to 4:26."
+    },
+    "000034.png": {
+      "content_y": [54, 1977],
+      "cut_lines": [430, 680, 960, 1319, 1530],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 4:27 to 5:1."
+    },
+    "000036.png": {
+      "content_y": [55, 1974],
+      "cut_lines": [327, 583, 855, 1047, 1380, 1590, 1731],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 5:2 to 5:9."
+    },
+    "000038.png": {
+      "content_y": [50, 1980],
+      "cut_lines": [370, 720, 979, 1368, 1615],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 5:10 to 5:15."
+    },
+    "000040.png": {
+      "content_y": [61, 1860],
+      "cut_lines": [365, 730, 955, 1160, 1440],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 5:16 to 5:21."
+    },
+    "000044.png": {
+      "content_y": [57, 1998],
+      "cut_lines": [280, 523, 762, 988, 1130, 1400, 1698],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 6:2 to 6:9."
+    },
+    "000046.png": {
+      "content_y": [59, 1890],
+      "cut_lines": [346, 635, 985, 1321, 1664],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Galatians 6:10 to 6:15."
     }
   },
   "hebrews": {
@@ -600,8 +789,44 @@
       "cut_lines": [410, 570, 730, 1030, 1240, 1680]
     },
     "000032.png": {
-      "content_y": [170, 1930],
-      "cut_lines": [390, 570, 930, 1240, 1540]
+      "content_y": [150, 1930],
+      "cut_lines": [375, 550, 920, 1220, 1530],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000010.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [420, 700, 920, 1250, 1500],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000020.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [375, 645, 825, 1070, 1200, 1470, 1650],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000022.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [375, 770, 1045, 1240, 1430],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000026.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [307, 640, 970, 1121, 1470, 1710],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000028.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [377, 540, 865, 1170, 1415, 1685],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000030.png": {
+      "content_y": [140, 1930],
+      "cut_lines": [425, 800, 1080, 1420, 1743],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000034.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [505, 770, 1090, 1540],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
     }
   },
   "timothy2": {

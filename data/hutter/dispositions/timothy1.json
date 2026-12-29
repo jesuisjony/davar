@@ -1,0 +1,3073 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "timothy1",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:e6b8d1ebbb38b8c2",
+      "text_sha256": "d481ef3ebf6241ab3c195d2a8f4b5a57dfee32cbe61df47981dd72500e785dd0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "Framed pe opens פולוס. The parentheses enclose האב and שברנו stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:900e747f6eeaa704",
+      "text_sha256": "d481ef3ebf6241ab3c195d2a8f4b5a57dfee32cbe61df47981dd72500e785dd0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "Framed pe opens פולוס. The parentheses enclose האב and שברנו stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:e94e0c156f7064ca",
+      "text_sha256": "870dc495dd00827acbabf3537dfa53965acc28eb6d7c8b8913893ba77e769bed",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "The name finishes אוס. תחנה precedes רחמים and וישוע has a prefixed vav. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:57676856df24a0e7",
+      "text_sha256": "870dc495dd00827acbabf3537dfa53965acc28eb6d7c8b8913893ba77e769bed",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "The name finishes אוס. תחנה precedes רחמים and וישוע has a prefixed vav. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:789f804d5b72f436",
+      "text_sha256": "3281777780caa7744dcb92e0bbf3c907962d28f7ea31b809ddf9629cb8518f6c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "Line one ends ממך לעודד. Line three reads פן איש מאומה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:8c99e2f3f4a8e6f3",
+      "text_sha256": "3281777780caa7744dcb92e0bbf3c907962d28f7ea31b809ddf9629cb8518f6c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "Line one ends ממך לעודד. Line three reads פן איש מאומה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:4d56dc6b622ef459",
+      "text_sha256": "e24ddd54f5fa7e3378dd1292165d750e2814e0f71eb66b9636b0d9b6022cab60",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "The first line ends ולספרי and the third starts יולידו יותר ממבנה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:71312a4ad3f51dc8",
+      "text_sha256": "e24ddd54f5fa7e3378dd1292165d750e2814e0f71eb66b9636b0d9b6022cab60",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "The first line ends ולספרי and the third starts יולידו יותר ממבנה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:8efe54a93f380688",
+      "text_sha256": "b5959803c8ec2543d24ab012cf4cc08bfd24a1018ce8dd744ec5c3dd3fc81edc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "מבר לבב opens line two. בלתי חנפה occupies the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:8a7bfe0c4083adfe",
+      "text_sha256": "b5959803c8ec2543d24ab012cf4cc08bfd24a1018ce8dd744ec5c3dd3fc81edc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000002.png",
+        "sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219"
+      },
+      "rationale": "מבר לבב opens line two. בלתי חנפה occupies the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:a782d25e2fae4038",
+      "text_sha256": "165383076643b29c47c685980309dcc7e19474b2117bca11e0f53fbc9f2c58d0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "תעו has three letters. The second line begins ויטו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:db5362be3d6ca5c9",
+      "text_sha256": "165383076643b29c47c685980309dcc7e19474b2117bca11e0f53fbc9f2c58d0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "תעו has three letters. The second line begins ויטו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:e924d527c7eac686",
+      "text_sha256": "28830cc8a510598d6eacf7619b135f54bfe0f544f686dc2c845f6b71908ba1a9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The opening ends ם in חפצם and מה joins directly to מדברים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:01721ef068a03655",
+      "text_sha256": "28830cc8a510598d6eacf7619b135f54bfe0f544f686dc2c845f6b71908ba1a9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The opening ends ם in חפצם and מה joins directly to מדברים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:ad98e238899e800a",
+      "text_sha256": "70bafabda93f1749b5774ed546a189ee36dfa5ee51d54babef8c35eeccca7dcb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The final word repeats תורה with a kaf prefix. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:55e5b73a11dc7b23",
+      "text_sha256": "70bafabda93f1749b5774ed546a189ee36dfa5ee51d54babef8c35eeccca7dcb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The final word repeats תורה with a kaf prefix. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:4d1bc1fdad2115c5",
+      "text_sha256": "eaae30ceb4bb47dfd1615cf41d117e6f11edf9e8a97ca15edcd8b1a95ae68863",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The last line distinguishes אבות from אמות after the two forms of למכי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:6fef7578dcd7152b",
+      "text_sha256": "eaae30ceb4bb47dfd1615cf41d117e6f11edf9e8a97ca15edcd8b1a95ae68863",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The last line distinguishes אבות from אמות after the two forms of למכי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:f072a42deacd536c",
+      "text_sha256": "fe8595c5dcec025cd517ea9906870f49844d982f3b4dcdbead388a0c8126b843",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "חורים begins line two and הרפואה follows תורת on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:d02fc6dbb245c976",
+      "text_sha256": "fe8595c5dcec025cd517ea9906870f49844d982f3b4dcdbead388a0c8126b843",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "חורים begins line two and הרפואה follows תורת on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:3b6214c6d39bbe01",
+      "text_sha256": "e9a905e378fb9f32e4f9d6dd59dce2a1f1a55f052e11acdd7a4ca0b1c11b7368",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The opening ends tav and ההפקדה immediately precedes לי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:ae2b792851af84c7",
+      "text_sha256": "e9a905e378fb9f32e4f9d6dd59dce2a1f1a55f052e11acdd7a4ca0b1c11b7368",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The opening ends tav and ההפקדה immediately precedes לי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:4dc84f868ff9d06d",
+      "text_sha256": "70db0728961cd40de5e268cd8bc10fca36b752d22c72e1c2480043463317ff14",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The opening reads ומודה אני למאזרני and the last word ends ו in בכהונתו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:ce9010b7e17d0b54",
+      "text_sha256": "70db0728961cd40de5e268cd8bc10fca36b752d22c72e1c2480043463317ff14",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000004.png",
+        "sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30"
+      },
+      "rationale": "The opening reads ומודה אני למאזרני and the last word ends ו in בכהונתו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:db1caf796f035a12",
+      "text_sha256": "daefd06ad7dd63fc4ebc25b48770f48583d80622c8337e39e1ee25c065aa1260",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "מלפנים precedes מחרף. The third line ends בבלי־דעת before האמונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:dabb23905dc0d6a3",
+      "text_sha256": "daefd06ad7dd63fc4ebc25b48770f48583d80622c8337e39e1ee25c065aa1260",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "מלפנים precedes מחרף. The third line ends בבלי־דעת before האמונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:7a245c46ccfc84e0",
+      "text_sha256": "ccbc0ce7671d367860dff076cb2fe4e408419102435954a32b50e6508c9df5fa",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "תחנת stands between והותירה and אדנינו. ואהבה has no bet. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:694a42e20f2bd96f",
+      "text_sha256": "ccbc0ce7671d367860dff076cb2fe4e408419102435954a32b50e6508c9df5fa",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "תחנת stands between והותירה and אדנינו. ואהבה has no bet. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:e15a727208f0968c",
+      "text_sha256": "5808aaa43b5da085094227486a1715b868d9fbde99fdc28450df559950fc1ba8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "The first line closes ורחוק מפנינים and the last reads הוא אנכי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:d4009f061b8ce2ff",
+      "text_sha256": "5808aaa43b5da085094227486a1715b868d9fbde99fdc28450df559950fc1ba8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "The first line closes ורחוק מפנינים and the last reads הוא אנכי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:082d5bd1f85269ba",
+      "text_sha256": "40b3a827cfcce7e66180124043a299cc251789f811b318f7a74bc8c8425c289c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "The first line ends רחמתי. ארך אפים opens the third and לחיי precedes עולם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:c44ba930b77d29d9",
+      "text_sha256": "40b3a827cfcce7e66180124043a299cc251789f811b318f7a74bc8c8425c289c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "The first line ends רחמתי. ארך אפים opens the third and לחיי precedes עולם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:09ef04e54f2f0d5c",
+      "text_sha256": "0e4a0234f1aa3ead2d5ce9bd5ddc856e9409de4680fde9a10e7b05e8875e2a8a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "The four printed מבלי forms remain. The fourth line closes כבוד הדר והוד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:f3f50cb3b92f5f1f",
+      "text_sha256": "0e4a0234f1aa3ead2d5ce9bd5ddc856e9409de4680fde9a10e7b05e8875e2a8a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000006.png",
+        "sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468"
+      },
+      "rationale": "The four printed מבלי forms remain. The fourth line closes כבוד הדר והוד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:6d6f9c64cada409a",
+      "text_sha256": "56349a88bf5cdb5efd8f1f200d3820ce4fac0fc93d19ef07859b59f6c00447b6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The name begins tet after בני. הראשונות opens line three. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:fff616ea37e82ad2",
+      "text_sha256": "56349a88bf5cdb5efd8f1f200d3820ce4fac0fc93d19ef07859b59f6c00447b6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The name begins tet after בני. הראשונות opens line three. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:93ebc5c54d3a4a3d",
+      "text_sha256": "d21ebf4d7247af6a2f0f48c3870d7f723ed6f5dc1e774b959792c9f1d1e11894",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "ומדע precedes טוב. בדי ends the second line and ריק stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:ee72f69fbb3d16c5",
+      "text_sha256": "d21ebf4d7247af6a2f0f48c3870d7f723ed6f5dc1e774b959792c9f1d1e11894",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "ומדע precedes טוב. בדי ends the second line and ריק stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:fa621c852aa18886",
+      "text_sha256": "f94429634b154006cdbae8d66632771045c9035a1bc44e768ee8df394e3fea1a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The first line ends ואלכסנדרוס and the final line reads לא לגדף. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:1f5609debbc0328c",
+      "text_sha256": "f94429634b154006cdbae8d66632771045c9035a1bc44e768ee8df394e3fea1a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The first line ends ואלכסנדרוס and the final line reads לא לגדף. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:244762e9e161593a",
+      "text_sha256": "5ff201064e469baed46483e6a12af151d28061856efeb2030f06b3d227e9b625",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "מקדמת precedes כל and תחנונים ends the next line. תודות follows שאלות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:4496dfbc1da902fd",
+      "text_sha256": "5ff201064e469baed46483e6a12af151d28061856efeb2030f06b3d227e9b625",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "מקדמת precedes כל and תחנונים ends the next line. תודות follows שאלות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:2c33dde0095d52fe",
+      "text_sha256": "34a3c340af261cdd0670de42d5ce828380fad9fbba4a5db163c29943769b1383",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The second line starts בגאות נצבים and the fourth starts יראת יהוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:f7df6b2d34f76e66",
+      "text_sha256": "34a3c340af261cdd0670de42d5ce828380fad9fbba4a5db163c29943769b1383",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The second line starts בגאות נצבים and the fourth starts יראת יהוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:c1e1f5028394492c",
+      "text_sha256": "759b223016f09e059be7cd1caa891c4e3ea043064eb832d3f2f8d68a44d24683",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The second line reads אלהי ישועתנו with a tav before נו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:fe5f418052fbff2a",
+      "text_sha256": "759b223016f09e059be7cd1caa891c4e3ea043064eb832d3f2f8d68a44d24683",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000008.png",
+        "sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b"
+      },
+      "rationale": "The second line reads אלהי ישועתנו with a tav before נו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:88691c3438dfed33",
+      "text_sha256": "0dec4953e3e2b5eab39ff5b87ab9b603fd70109f5a98f1d82bc051f7ed61949e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "The first line ends את־כל and אל־דעת precedes האמת. The letters agree with the current reading. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:b08753153c767e6e",
+      "text_sha256": "05a849211f8adf3912d4a14b10e5b0d94bc0f024ba5549ac4242d3d45ee53574",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "The opening bar joins כי to אלהים. The third line has separate bars in בני־אדם and בן־האדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:b4a4ad2cd43facd6",
+      "text_sha256": "05a849211f8adf3912d4a14b10e5b0d94bc0f024ba5549ac4242d3d45ee53574",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "The opening bar joins כי to אלהים. The third line has separate bars in בני־אדם and בן־האדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:f3d0ab712ba3511d",
+      "text_sha256": "104b3751362ae939a96b3a0f1f10377db66c6867072a68304a708509c2b2d01a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "אשם follows שם with an initial aleph and the next word ends in vav. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:c5a059d28c7ac581",
+      "text_sha256": "104b3751362ae939a96b3a0f1f10377db66c6867072a68304a708509c2b2d01a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "אשם follows שם with an initial aleph and the next word ends in vav. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:b167de9c92fee275",
+      "text_sha256": "0ee0cbfd7139106ea3daee69e072645497a5a269eef564ff338fcda41d8cf408",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "The first line has אליה and the parentheses span את־אמת through כוזב. למלמד follows the closing parenthesis. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:51771396dd20eec4",
+      "text_sha256": "0ee0cbfd7139106ea3daee69e072645497a5a269eef564ff338fcda41d8cf408",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "The first line has אליה and the parentheses span את־אמת through כוזב. למלמד follows the closing parenthesis. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:47d658a71f86e1f6",
+      "text_sha256": "278042afd45fdb31710e785375c8653b3cf0d2a85a4bd7da0f2844fb8ca66858",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "וחפץ ends in final tsadi. The third line starts מבלי חרון. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:c1366ea4a3265e3e",
+      "text_sha256": "278042afd45fdb31710e785375c8653b3cf0d2a85a4bd7da0f2844fb8ca66858",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "וחפץ ends in final tsadi. The third line starts מבלי חרון. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:e21ea03ab8f64bf8",
+      "text_sha256": "cc47af551593d160cebe2a1133b3d018d5e810ccdf9c0895151814259b6019ab",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "The fourth line starts זהב and has two further או forms. יפים stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:afb27cd605f7aa56",
+      "text_sha256": "cc47af551593d160cebe2a1133b3d018d5e810ccdf9c0895151814259b6019ab",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000010.png",
+        "sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d"
+      },
+      "rationale": "The fourth line starts זהב and has two further או forms. יפים stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:c66d13c77a40f827",
+      "text_sha256": "0df53f0b91a85217f3d9d347eb21c9363271d4a21a16da4e010781c0d4d44d72",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The opening bar leads to אם. The second line begins המאמירות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:db5b77b5efb48701",
+      "text_sha256": "0df53f0b91a85217f3d9d347eb21c9363271d4a21a16da4e010781c0d4d44d72",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The opening bar leads to אם. The second line begins המאמירות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:656ae1321c8bbe80",
+      "text_sha256": "4b80af0610757108185a20830cec9d4af3d16aa5d0f06cf042603b2d15afb680",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "בדמיה is distinct from ודממה on the next line. The final letters agree. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:2632aae588ef49f3",
+      "text_sha256": "2870b71925846855fcb7fcfa902fd3848330393a1c3bd6b6c14d736145e17b75",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "מניח precedes ללמד. The final line reads להיותה בדמיה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:870733a7fca6498a",
+      "text_sha256": "2870b71925846855fcb7fcfa902fd3848330393a1c3bd6b6c14d736145e17b75",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "מניח precedes ללמד. The final line reads להיותה בדמיה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:01d3803f11f64475",
+      "text_sha256": "9be67f5be8dd62aee4022b8448878ee455fae9c50a26f6cc0273ac7b7810b477",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The third word starts nun in נוצר before ואחריו חוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:79ba900c759d9cbb",
+      "text_sha256": "9be67f5be8dd62aee4022b8448878ee455fae9c50a26f6cc0273ac7b7810b477",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The third word starts nun in נוצר before ואחריו חוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:ee0a397a507f5787",
+      "text_sha256": "00d42883595894bfb62e9db8f09aa2fb86b99fd906db42d949cb8b47b4195720",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The first line has נשא, the second השא and the last את־המצוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:2dafedb4ccb7ba54",
+      "text_sha256": "00d42883595894bfb62e9db8f09aa2fb86b99fd906db42d949cb8b47b4195720",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The first line has נשא, the second השא and the last את־המצוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:15a4ad5dfa88c44d",
+      "text_sha256": "eea26baffbce2053f5ff1914d198a8fb6265e6bcef6034c6102510b2b7b5cdbb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "ותושע בלדת opens the verse. ובקדש ends line two and טהרה ends in he. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:c49680f05268100e",
+      "text_sha256": "eea26baffbce2053f5ff1914d198a8fb6265e6bcef6034c6102510b2b7b5cdbb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "ותושע בלדת opens the verse. ובקדש ends line two and טהרה ends in he. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:b25de9c4acdc3689",
+      "text_sha256": "b9a35c0efbd7ef6e63486502edf17eb21d964404176549e255af6f62be520a92",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The first line ends ישה with final he. Both לכהנה and ולפקדה appear. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:527a38e103b3e636",
+      "text_sha256": "b9a35c0efbd7ef6e63486502edf17eb21d964404176549e255af6f62be520a92",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The first line ends ישה with final he. Both לכהנה and ולפקדה appear. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:20535ca0c33af623",
+      "text_sha256": "ba2d0fd03ab3ec8e834e61229ee6098291a6e3f788606094fba14fdce1239aed",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000012.png",
+        "sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58"
+      },
+      "rationale": "The opening reads וישוה לכהן להיותו בלי כל־ and the last line reads ומורה. The letters agree. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:29829f4e08135e5c",
+      "text_sha256": "535ae593c553e3d777ee11af4df2c957d9f4758b5137fc4d132680179cad0f23",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "Line two prints בצע בצע twice with different points. ענו מצניע לכת follows and the last line ends וזהב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:f04ff94cf2ee2255",
+      "text_sha256": "535ae593c553e3d777ee11af4df2c957d9f4758b5137fc4d132680179cad0f23",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "Line two prints בצע בצע twice with different points. ענו מצניע לכת follows and the last line ends וזהב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:a52e5d6af49bfcb0",
+      "text_sha256": "535ae593c553e3d777ee11af4df2c957d9f4758b5137fc4d132680179cad0f23",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "Line two prints בצע בצע twice with different points. ענו מצניע לכת follows and the last line ends וזהב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:d6a0e4e95403d524",
+      "text_sha256": "334c310beab8193a59b7e58a21b1089106e9d0ca26983953b5fd89c3f85ef973",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "בחכמה follows ביתו and לבב ובר ידים fills the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:f21c5f37cd0c3cbd",
+      "text_sha256": "334c310beab8193a59b7e58a21b1089106e9d0ca26983953b5fd89c3f85ef973",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "בחכמה follows ביתו and לבב ובר ידים fills the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:64dc66338e653fd9",
+      "text_sha256": "3b18be50e4ba4e44e52fdca7208a1d3ec18dc6d9a4b512e48377980325c03a65",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The first line ends לנהג ביתו and ידאג closes the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:32d6472ef8b806e9",
+      "text_sha256": "3b18be50e4ba4e44e52fdca7208a1d3ec18dc6d9a4b512e48377980325c03a65",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The first line ends לנהג ביתו and ידאג closes the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:ad46f64508b3d0e3",
+      "text_sha256": "58522a9b19b42122bf0e94b2c40a04f1fc35c2c58f324ddb3e26e6cd2c3a9e98",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The first line ends פן רם and the second starts לבו ויפול. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:62362b0d9fd4ddc9",
+      "text_sha256": "58522a9b19b42122bf0e94b2c40a04f1fc35c2c58f324ddb3e26e6cd2c3a9e98",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The first line ends פן רם and the second starts לבו ויפול. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:6aea7b874f176e8e",
+      "text_sha256": "8e4da5552124a993caf0431b6d330d14e49202492741a3472d1ce7d64242648b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "מאלה begins the second line and יפול ובמוקש השטן fills the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:d35fa818c7afb82a",
+      "text_sha256": "8e4da5552124a993caf0431b6d330d14e49202492741a3472d1ce7d64242648b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "מאלה begins the second line and יפול ובמוקש השטן fills the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:a3af604fcfeea8b3",
+      "text_sha256": "db6e0a67b5592c727ba7bc5a276a3e98b0955e4b3ce296865b446d900c35c340",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The first line has גם־כן זכים. Both או tokens occur between זוללים and שכורים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:4cd979a47a35428c",
+      "text_sha256": "db6e0a67b5592c727ba7bc5a276a3e98b0955e4b3ce296865b446d900c35c340",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The first line has גם־כן זכים. Both או tokens occur between זוללים and שכורים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:c8771fc5b6374279",
+      "text_sha256": "720581c45c5db779df1b5ebd4456b75ffebe2088ba5d04bc7c2123b5a0daecc9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "A bar joins ויהי־להם. The second line reads במדע טהור. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:89a1d161e6a263a4",
+      "text_sha256": "720581c45c5db779df1b5ebd4456b75ffebe2088ba5d04bc7c2123b5a0daecc9",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "A bar joins ויהי־להם. The second line reads במדע טהור. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:16a0d653ad528a36",
+      "text_sha256": "7e40872a1c78dc4776849d41f3ae57142866c06a0ce71341b1a5e4402c74195f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The two bars connect בלי־כל־מום before וחובה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:b0e314890ff0a48f",
+      "text_sha256": "7e40872a1c78dc4776849d41f3ae57142866c06a0ce71341b1a5e4402c74195f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000014.png",
+        "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
+      },
+      "rationale": "The two bars connect בלי־כל־מום before וחובה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:583a39756f5c78f7",
+      "text_sha256": "138c252eea8832ae716eaa75653a2e418e1d450b1e3c21e1d0b6bd47b1d4521c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "הנשים begins with he. The second line starts לא מכלימות and ends נאמנות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:c9a753ddb5da781b",
+      "text_sha256": "138c252eea8832ae716eaa75653a2e418e1d450b1e3c21e1d0b6bd47b1d4521c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "הנשים begins with he. The second line starts לא מכלימות and ends נאמנות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:e82b70e9c08dd4e0",
+      "text_sha256": "325fcb5352680d475c99d2fcf6d103d72bd8eaf2086a70d292ca0e9592fb073d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "The first line prints לאיש איש before תהי. The second includes לאשת חיקו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:ce5c2af13beaf5a5",
+      "text_sha256": "325fcb5352680d475c99d2fcf6d103d72bd8eaf2086a70d292ca0e9592fb073d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "The first line prints לאיש איש before תהי. The second includes לאשת חיקו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:6ac404454e407da4",
+      "text_sha256": "8866eb4d9068efd0ba6a9eda9760122464d7ab8284f71f9247d5ffaf8b52c458",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "מיטיבים comes before לשרת. The third line starts רבה באמונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:aa64499b56d48db5",
+      "text_sha256": "8866eb4d9068efd0ba6a9eda9760122464d7ab8284f71f9247d5ffaf8b52c458",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "מיטיבים comes before לשרת. The third line starts רבה באמונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:a905b42ba7397470",
+      "text_sha256": "497db949d03b145aeb14e1934d9c35de19dbc0a36d68c58dbd1cea6e4789c8b4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "The bar precedes האלה. ומשבר אני opens the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:0d4f0e7b64c91ff5",
+      "text_sha256": "497db949d03b145aeb14e1934d9c35de19dbc0a36d68c58dbd1cea6e4789c8b4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "The bar precedes האלה. ומשבר אני opens the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:bfc40c731cdb930d",
+      "text_sha256": "02757949d5ad5b25837985a6d2b52d0bf5384d5dde3b1ef79b0cee8efc050679",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "Line one ends תדע. The second line includes ישה לך להתהפך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:d655efa3ae8ffddd",
+      "text_sha256": "02757949d5ad5b25837985a6d2b52d0bf5384d5dde3b1ef79b0cee8efc050679",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "Line one ends תדע. The second line includes ישה לך להתהפך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:f2dee9ba10e143e5",
+      "text_sha256": "4c1994b07a5f369838f4fe8f22a4d306697adabb49d3335d1015b36598242a23",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "The first two lines span יראת יהוה. נצדק starts line three and לקח בכבוד fills the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:a5fb844c7ba3d8fc",
+      "text_sha256": "4c1994b07a5f369838f4fe8f22a4d306697adabb49d3335d1015b36598242a23",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000016.png",
+        "sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5"
+      },
+      "rationale": "The first two lines span יראת יהוה. נצדק starts line three and לקח בכבוד fills the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:38263d034a57e877",
+      "text_sha256": "dd2bfb3c743812805c2fd478e49c77f74044f807cf3c9b2b7ebea2ffc3bbd3eb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "Line one has אמנם אומרה. מאמונה begins the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:90620b1513bff70a",
+      "text_sha256": "dd2bfb3c743812805c2fd478e49c77f74044f807cf3c9b2b7ebea2ffc3bbd3eb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "Line one has אמנם אומרה. מאמונה begins the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:7ecece7b88309b77",
+      "text_sha256": "4b8329e2116a083b1ba3bca49beb0ed24f23ee59ff91b5dff76895f2468de59f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "The first line ends להכוות and the second reads את־מדע נפשם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:bc16e3721bacd80a",
+      "text_sha256": "4b8329e2116a083b1ba3bca49beb0ed24f23ee59ff91b5dff76895f2468de59f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "The first line ends להכוות and the second reads את־מדע נפשם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:6c5dc77893f5c69a",
+      "text_sha256": "2ffcf2dde7f0f948ecb2c1c9a40b614e2c8918cf642c621c0aac96f406c36c12",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "מלקחת follows יכלאו and the third line opens לקחתם. עם תודה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:f5716f795991e5aa",
+      "text_sha256": "2ffcf2dde7f0f948ecb2c1c9a40b614e2c8918cf642c621c0aac96f406c36c12",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "מלקחת follows יכלאו and the third line opens לקחתם. עם תודה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:ae5121f9feb57254",
+      "text_sha256": "9d28fce31fe69f561e14a3e909bc0c79c32cd310665064ebcc0c1e600b2e6c31",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "Both bars precede בריאת and the third line ends תודה תלקח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:03e3f2d282eff609",
+      "text_sha256": "9d28fce31fe69f561e14a3e909bc0c79c32cd310665064ebcc0c1e600b2e6c31",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "Both bars precede בריאת and the third line ends תודה תלקח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:da28642f3220a7ab",
+      "text_sha256": "b7f17813b628d6d59ac99567a2664045eec7694c6a8a6707d59f195ec82589d3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "נקדשה ends in he. The second line contains ובברכה with two bets. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:f7afe5cb5ae40221",
+      "text_sha256": "b7f17813b628d6d59ac99567a2664045eec7694c6a8a6707d59f195ec82589d3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "נקדשה ends in he. The second line contains ובברכה with two bets. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:7f222fa97e6adee9",
+      "text_sha256": "cea6b22ca44eeada84c8eb720ffe52169fb3095472e1c96e06d15f58984c18fc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "The first line reads את־האלה אם תורה את־ and האחים opens the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:b1301b690529538a",
+      "text_sha256": "cea6b22ca44eeada84c8eb720ffe52169fb3095472e1c96e06d15f58984c18fc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000018.png",
+        "sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb"
+      },
+      "rationale": "The first line reads את־האלה אם תורה את־ and האחים opens the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:583b41db634af557",
+      "text_sha256": "56c316c79ac898c5fd0fc798aecbd7168194bc9a90be1955fbb1b0754087e108",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The first line ends שנינות and the next begins הזקנות אך. ליראת יהוה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:571e555a58190a17",
+      "text_sha256": "56c316c79ac898c5fd0fc798aecbd7168194bc9a90be1955fbb1b0754087e108",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The first line ends שנינות and the next begins הזקנות אך. ליראת יהוה stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:14fab176230af9c7",
+      "text_sha256": "2a254143ef60483440b911ea632265aa20a04dd826af2f1e951b6c96ca44b581",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The third line shows ויש־לה. The fourth completes the verse with בעולם הזה ובעולם הבא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:1a41bdbe8238d540",
+      "text_sha256": "2a254143ef60483440b911ea632265aa20a04dd826af2f1e951b6c96ca44b581",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The third line shows ויש־לה. The fourth completes the verse with בעולם הזה ובעולם הבא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:f3d6917248720b20",
+      "text_sha256": "403bfc9e2c9b2ed501f2f78b79a7c69f075e3117d64f3271550f884b60f2d349",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The second line starts שברנו and ends מושיע. המאמינים ends the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:194e4001de3ffcbf",
+      "text_sha256": "403bfc9e2c9b2ed501f2f78b79a7c69f075e3117d64f3271550f884b60f2d349",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The second line starts שברנו and ends מושיע. המאמינים ends the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:ebab9135529de6bd",
+      "text_sha256": "c6d32b68458463436d697484095ca7515276fa3fd80a9ae4c76314d5119b8f1c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "A vav follows mem at the end of ולמדמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:3491ad0b0e92ee12",
+      "text_sha256": "c6d32b68458463436d697484095ca7515276fa3fd80a9ae4c76314d5119b8f1c",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "A vav follows mem at the end of ולמדמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:1bf3b093f182002b",
+      "text_sha256": "80dc6a3c47372fa300ed2c296883fa7b5f738f0cb2570815cad90feb0183ef51",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The second line closes דמות הנאמנים and the last reads באמונה בבר תם וישר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:6c745a846a46076d",
+      "text_sha256": "80dc6a3c47372fa300ed2c296883fa7b5f738f0cb2570815cad90feb0183ef51",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The second line closes דמות הנאמנים and the last reads באמונה בבר תם וישר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:20e843ea6245c370",
+      "text_sha256": "aef98e965541b371a5caebc0b3e038676d788c08b0273f7d5f0cf3afd7f8f77a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The first line ends במקרא. בנחמה ובלמוד appears below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:6b4b0984d6738cae",
+      "text_sha256": "aef98e965541b371a5caebc0b3e038676d788c08b0273f7d5f0cf3afd7f8f77a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The first line ends במקרא. בנחמה ובלמוד appears below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:ee32efeabcde2527",
+      "text_sha256": "8cdcfbb28e8db9bcfe607d3ae7d13a060b49b8f416e309905deeef93625ec5e3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The second line reads אשר בך הנתנה לך בנבואה. The last ends ידים בכהונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:5e9474c7158e24e1",
+      "text_sha256": "8cdcfbb28e8db9bcfe607d3ae7d13a060b49b8f416e309905deeef93625ec5e3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000020.png",
+        "sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f"
+      },
+      "rationale": "The second line reads אשר בך הנתנה לך בנבואה. The last ends ידים בכהונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:3c5bc56e8f7d9b48",
+      "text_sha256": "d360a20e67acdab15568ad1aeccb9d6267c81fb8e18cc09b816586dda67c56b2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "ותחיה follows תהגה and the last line ends לכלם צעדך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:13cef4571d319a5e",
+      "text_sha256": "d360a20e67acdab15568ad1aeccb9d6267c81fb8e18cc09b816586dda67c56b2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "ותחיה follows תהגה and the last line ends לכלם צעדך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:fef047e82534656e",
+      "text_sha256": "d3548eac415e50a5850d84d9721f7c19c58e8b178a87ddd56c4edbc20cdbc4b1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "The last line reads שומעיך with a vav. Both forms of נפשך agree. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:d1f32ac3c85c0d80",
+      "text_sha256": "8be692584ee581799aff126589e30d8158f1a18ade82d16c59383a5e33964102",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "The first line has תגער בו כי־ and the second ends את־הנערים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:4dcee68d4be583db",
+      "text_sha256": "8be692584ee581799aff126589e30d8158f1a18ade82d16c59383a5e33964102",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "The first line has תגער בו כי־ and the second ends את־הנערים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:33a10d41d34542e0",
+      "text_sha256": "5fa0f9f1984971fc940c4f887dc6392d66bc5067550aa54e0a802faa5035a084",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "נערות ends line one. The closing phrase is בכל־תם לבב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:88b5ea973aa04267",
+      "text_sha256": "5fa0f9f1984971fc940c4f887dc6392d66bc5067550aa54e0a802faa5035a084",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "נערות ends line one. The closing phrase is בכל־תם לבב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:57bbb352c8a93c1c",
+      "text_sha256": "d73a31230aec5c67cb6aa3e2fd4ac42addfa94810e70ddd38adcd21aebef6b37",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "כבד has no final he. Both occurrences of אלמנות are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:9ee6cfc19871132f",
+      "text_sha256": "f74ca833418198f90a80b9175ea5c02ac0acdf17c8b67f8b7f082c84b8c08a41",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "The opening ואם לאשה אלמנה היו and the two occurrences of בנים belong to verse four. ולשלם שלומים precedes ליולדיהן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:0f2b3fbb9ff5f8c5",
+      "text_sha256": "f74ca833418198f90a80b9175ea5c02ac0acdf17c8b67f8b7f082c84b8c08a41",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000022.png",
+        "sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925"
+      },
+      "rationale": "The opening ואם לאשה אלמנה היו and the two occurrences of בנים belong to verse four. ולשלם שלומים precedes ליולדיהן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:949e788569564343",
+      "text_sha256": "a876ee28ceb0e5c00e1d925a107b93ac14c10fcdd95453918aaaa375b67b85af",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "ויחידה begins the second line. בתפלות ותהלות precedes יומם ולילה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:507b29f348d30cd4",
+      "text_sha256": "a876ee28ceb0e5c00e1d925a107b93ac14c10fcdd95453918aaaa375b67b85af",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "ויחידה begins the second line. בתפלות ותהלות precedes יומם ולילה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:863cc257f78313c6",
+      "text_sha256": "f5c619036d979c5b26207738f7b6d78c83c36bd9eda6d050a17361369aa51e8e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "מפנקה has a final he. The second כי joins to חיה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:269ab413df3b3c08",
+      "text_sha256": "f5c619036d979c5b26207738f7b6d78c83c36bd9eda6d050a17361369aa51e8e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "מפנקה has a final he. The second כי joins to חיה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:2a6b7404659161c8",
+      "text_sha256": "4e8ea015ded27d81ca7f18977ad5c035fdb35439a6777d415f3092403c207313",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "אותן follows צוה and the bar after בלי continues to מום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:934491e334e955c8",
+      "text_sha256": "4e8ea015ded27d81ca7f18977ad5c035fdb35439a6777d415f3092403c207313",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "אותן follows צוה and the bar after בלי continues to מום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:2fda946764e7d6b1",
+      "text_sha256": "1e46c776eae5b53ea99ea1df93d24ccc111ff9f004b4b480590842e822dde29b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "The first line ends ויותר. The third starts אמונה והרע and the last reads לא מאמינים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:9feef6b3c319758b",
+      "text_sha256": "1e46c776eae5b53ea99ea1df93d24ccc111ff9f004b4b480590842e822dde29b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "The first line ends ויותר. The third starts אמונה והרע and the last reads לא מאמינים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:04897bab14b111f0",
+      "text_sha256": "fa43fa531277d56af9cf72019d1abb2a62b00153101bc13539a54e2c4cb1684d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "בת ends the first line. The last word ends resh in תבחר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:8212052fb0ce9da5",
+      "text_sha256": "f6a3eb078cfaacb58438f0b25307be53b1fdc4e35deb6b5d17f30f69dd4aeb46",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "The bars before גדלה, קבל, רחצה, עזרה and רדפה mark five separate כי clauses. לעשוקים follows עזרה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:a43320a5df035764",
+      "text_sha256": "f6a3eb078cfaacb58438f0b25307be53b1fdc4e35deb6b5d17f30f69dd4aeb46",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "The bars before גדלה, קבל, רחצה, עזרה and רדפה mark five separate כי clauses. לעשוקים follows עזרה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:69f07acde2eb453d",
+      "text_sha256": "7b8fe873d01bbc45fb45dc2f083a8f6f6a08aeb99e6b16b4dd910c64a48af422",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "השמר לך ends line one and אז־תבקשנה להבעל fills the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:a65fae220cdf9ef4",
+      "text_sha256": "7b8fe873d01bbc45fb45dc2f083a8f6f6a08aeb99e6b16b4dd910c64a48af422",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000024.png",
+        "sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e"
+      },
+      "rationale": "השמר לך ends line one and אז־תבקשנה להבעל fills the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:6768793408aea0f4",
+      "text_sha256": "6a21e3f909885cabb44307c79228a9a9e906c9ad4fbbf590d1b0a9206a096afc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The first bar joins ויש to להן. The second line ends הראשונה בגדו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:d9f3f62e714bf8ac",
+      "text_sha256": "6a21e3f909885cabb44307c79228a9a9e906c9ad4fbbf590d1b0a9206a096afc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The first bar joins ויש to להן. The second line ends הראשונה בגדו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:db55787aa724c6c0",
+      "text_sha256": "9e77a018686d0c5c843d07b0e78963b14025bd6135a390866f14c0c375702e80",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The second line has מביתה לביתה and בשפלות ידים repeats in line three. The last line ends אשר לא שוות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:81588e43ba36cb6d",
+      "text_sha256": "9e77a018686d0c5c843d07b0e78963b14025bd6135a390866f14c0c375702e80",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The second line has מביתה לביתה and בשפלות ידים repeats in line three. The last line ends אשר לא שוות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:67b5e6eab10c81de",
+      "text_sha256": "b32c4392733fa46eb30d7638c1cadf575b8ad8cbbac2c55b9597284a99c5580e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The first line ends תבעלנה and the next begins הנערות תלדנה. ולחרף stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:f1bdf64780d37e93",
+      "text_sha256": "b32c4392733fa46eb30d7638c1cadf575b8ad8cbbac2c55b9597284a99c5580e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The first line ends תבעלנה and the next begins הנערות תלדנה. ולחרף stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:4f90b4dc387ac986",
+      "text_sha256": "39aec7acaf8501fe0f8a4f3b25f9c5847f2440c0965959ab202974be110b5a5b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "מעט follows the opening bar and the first line ends מהנה סרו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:c3b0e4d05f8af172",
+      "text_sha256": "39aec7acaf8501fe0f8a4f3b25f9c5847f2440c0965959ab202974be110b5a5b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "מעט follows the opening bar and the first line ends מהנה סרו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:4a95c36165b1ace7",
+      "text_sha256": "4b3f6948ceb89995114f0708f3975554862a0df93acd4addf7b517557d158fab",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The first line ends או־לאשה. יכלכל אותנה opens line three and העדה begins line four. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:7e3228f3306f796a",
+      "text_sha256": "4b3f6948ceb89995114f0708f3975554862a0df93acd4addf7b517557d158fab",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The first line ends או־לאשה. יכלכל אותנה opens line three and העדה begins line four. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:863de67384153dbb",
+      "text_sha256": "5b6ed6fe78d889e74260a407fe2e017e41084669da102937e2d3a79d4f6839c4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The second line has להכבד before ועל־ and the last line starts היגעים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:707f1c600f109d62",
+      "text_sha256": "5b6ed6fe78d889e74260a407fe2e017e41084669da102937e2d3a79d4f6839c4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "The second line has להכבד before ועל־ and the last line starts היגעים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:e4b2368ef53ef7a5",
+      "text_sha256": "17fce033a7bbbe65b48b95d50fa314a25a14abcb2b85cb27ff255f8fe2dbae52",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "After בדישו the page reads לא תלין פעלת and continues שכיר אתך עד־בקר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:d295a61ce2813ade",
+      "text_sha256": "17fce033a7bbbe65b48b95d50fa314a25a14abcb2b85cb27ff255f8fe2dbae52",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000026.png",
+        "sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72"
+      },
+      "rationale": "After בדישו the page reads לא תלין פעלת and continues שכיר אתך עד־בקר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:620a6df681118ef1",
+      "text_sha256": "fda759e71fed8a37620aa16da7abf2e5f8776f4c545eaf873c3b987db764412c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The first line has שטנה ודבר־. The third line prints בפי twice around שנים או. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:a11537b5fc7c22fc",
+      "text_sha256": "fda759e71fed8a37620aa16da7abf2e5f8776f4c545eaf873c3b987db764412c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The first line has שטנה ודבר־. The third line prints בפי twice around שנים או. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:8fd21f087264c73f",
+      "text_sha256": "c61c7eafd5b122056c453d718f3e37bbae345dca11bee8a22e39188047090e5c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The opening bar joins את to חטאים. The second line ends in final nun. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:3fadad5996771d63",
+      "text_sha256": "c61c7eafd5b122056c453d718f3e37bbae345dca11bee8a22e39188047090e5c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The opening bar joins את to חטאים. The second line ends in final nun. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:0856a8ff92c9cde4",
+      "text_sha256": "bf1e1413a723f148ed69850372e5584e3bd2ff39a79888c3c3d5248d58688348",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The first line opens ומעיד אנכי and the last reads ולא לנטות ימין או־שמאל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:694ef359e1285634",
+      "text_sha256": "bf1e1413a723f148ed69850372e5584e3bd2ff39a79888c3c3d5248d58688348",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The first line opens ומעיד אנכי and the last reads ולא לנטות ימין או־שמאל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 22,
+      "finding_id": "hutter:09f7a306539c183b",
+      "text_sha256": "6fe34157fb08d08b4644c048ea90e3bfe2fa34889d508b3d0cc019556ebbba33",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The opening prints את־ידים מהרה and the last line contains יצרוך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 22,
+      "finding_id": "hutter:9c83d54e24ada3d2",
+      "text_sha256": "6fe34157fb08d08b4644c048ea90e3bfe2fa34889d508b3d0cc019556ebbba33",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The opening prints את־ידים מהרה and the last line contains יצרוך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:8ea7337466ef455d",
+      "text_sha256": "99d36a14d2d2b9cc71a8c35320707440cfe8c5ff617c1c8f8f7fde804c1208da",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The opening ends with two dalets in תעודד. The third line begins מחלה מעיך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:7706e9c674d8933c",
+      "text_sha256": "99d36a14d2d2b9cc71a8c35320707440cfe8c5ff617c1c8f8f7fde804c1208da",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The opening ends with two dalets in תעודד. The third line begins מחלה מעיך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:9b0d5b4f2006ef10",
+      "text_sha256": "88a9fb4fbb2bc697401868bcb9918c1a2563c1dda6141de496ffebd276ca056e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "Line one ends אדם שחטאתם. והיו precedes חטאת אחרות across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:0d7632776d4c523f",
+      "text_sha256": "88a9fb4fbb2bc697401868bcb9918c1a2563c1dda6141de496ffebd276ca056e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "Line one ends אדם שחטאתם. והיו precedes חטאת אחרות across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:84b847d12634bc12",
+      "text_sha256": "09aee240b4761a190c005eb486ae926b3a7784466474f7bc7a06588d9f2350b4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The page has הנודעים and then נודעים. Only one להתחבא appears. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:e7702cb04afaed10",
+      "text_sha256": "09aee240b4761a190c005eb486ae926b3a7784466474f7bc7a06588d9f2350b4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000028.png",
+        "sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3"
+      },
+      "rationale": "The page has הנודעים and then נודעים. Only one להתחבא appears. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:fcaa3622e613ab41",
+      "text_sha256": "68c77ca530114f22c2c59e9b9a554fcd9d458d05c8c9547213258e3fe709c200",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "Above the numeral two, the opening has היו and the fourth line reads שם אלהים ותורת הבשורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:98b5bd8a978e65a2",
+      "text_sha256": "68c77ca530114f22c2c59e9b9a554fcd9d458d05c8c9547213258e3fe709c200",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "Above the numeral two, the opening has היו and the fourth line reads שם אלהים ותורת הבשורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 2,
+      "finding_id": "hutter:5a8a2ab8f65d358b",
+      "text_sha256": "797cad9db7a143a6f4306bfec176a2ec5c656cb4a3763febb64d2509c4a3fb51",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "ואשר יש־להם starts verse two. נאמנים opens the second line and את־האלה למד ונחם closes the sixth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 2,
+      "finding_id": "hutter:cc210cd1b62c3843",
+      "text_sha256": "797cad9db7a143a6f4306bfec176a2ec5c656cb4a3763febb64d2509c4a3fb51",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "ואשר יש־להם starts verse two. נאמנים opens the second line and את־האלה למד ונחם closes the sixth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 3,
+      "finding_id": "hutter:78477b063121e586",
+      "text_sha256": "a9fb94fb62acf182f40cd54db000513b917b14cd0eebe27aece893b918a58553",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "Line one has ילמד דברים אחרים. ואמת precedes דברי across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 3,
+      "finding_id": "hutter:c92fc100cecaf1db",
+      "text_sha256": "a9fb94fb62acf182f40cd54db000513b917b14cd0eebe27aece893b918a58553",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "Line one has ילמד דברים אחרים. ואמת precedes דברי across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 4,
+      "finding_id": "hutter:3fca464d22e4d9e1",
+      "text_sha256": "d39f43778190dee2251e3732c06b6e33d0be3182fcf16a87a7302673be045da7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "The first line has מתרומם ומאומה. The last reads מזמות רעות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 4,
+      "finding_id": "hutter:f234352b6baa0399",
+      "text_sha256": "d39f43778190dee2251e3732c06b6e33d0be3182fcf16a87a7302673be045da7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "The first line has מתרומם ומאומה. The last reads מזמות רעות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 5,
+      "finding_id": "hutter:c537b167f3e7859f",
+      "text_sha256": "1ab53e3241f15056ca5df4e3cedddaae976cc9135f621042f563988f39851589",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "The second line ends שכלם וחסרו. The fourth has או־לבצע לכן and the fifth סורה מאשר כאלה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 5,
+      "finding_id": "hutter:5a4bcd616999c189",
+      "text_sha256": "1ab53e3241f15056ca5df4e3cedddaae976cc9135f621042f563988f39851589",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "The second line ends שכלם וחסרו. The fourth has או־לבצע לכן and the fifth סורה מאשר כאלה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 6,
+      "finding_id": "hutter:610ed34cc7cadcd1",
+      "text_sha256": "d556c3fc9232feaeb96c6b28e33b0a197bb30408d7ef7ad21c903d6a5fc621b4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "The numeral six precedes כי־יראת יהוה את־דיה. מדהבה starts the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 6,
+      "finding_id": "hutter:b03fc4c1dcef4459",
+      "text_sha256": "d556c3fc9232feaeb96c6b28e33b0a197bb30408d7ef7ad21c903d6a5fc621b4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000030.png",
+        "sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67"
+      },
+      "rationale": "The numeral six precedes כי־יראת יהוה את־דיה. מדהבה starts the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 7,
+      "finding_id": "hutter:d36275e70552320b",
+      "text_sha256": "0d38ce01a763b0e7411f23f90f08404b228a8cac98bc5b7fd62c677ec4c03333",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "כי־מאומה appears twice. The second line begins הוה לכן בגלוי and the last starts נוכל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 7,
+      "finding_id": "hutter:05e51e77e7862f76",
+      "text_sha256": "0d38ce01a763b0e7411f23f90f08404b228a8cac98bc5b7fd62c677ec4c03333",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "כי־מאומה appears twice. The second line begins הוה לכן בגלוי and the last starts נוכל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 8,
+      "finding_id": "hutter:ab4486e50769ab00",
+      "text_sha256": "53fdc382eb7dab36e2c4d3ccd94f139c687d06cf7fdfc2d56bb0e48f8c73e0d4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The two forms אכל לאכל appear together. Two kafs and two lameds follow nun in נכלכל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 8,
+      "finding_id": "hutter:c4254164098d99b1",
+      "text_sha256": "53fdc382eb7dab36e2c4d3ccd94f139c687d06cf7fdfc2d56bb0e48f8c73e0d4",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The two forms אכל לאכל appear together. Two kafs and two lameds follow nun in נכלכל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 9,
+      "finding_id": "hutter:86194da06a5b2096",
+      "text_sha256": "bdeb97e1ff4712dd7a94f9d5b49578f87911c9552ea6de735e545482e23c9f77",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The third line starts כסילים והבלים. את־ at the line end leads to בני־אדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 9,
+      "finding_id": "hutter:032b4f9e386bf743",
+      "text_sha256": "bdeb97e1ff4712dd7a94f9d5b49578f87911c9552ea6de735e545482e23c9f77",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The third line starts כסילים והבלים. את־ at the line end leads to בני־אדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 10,
+      "finding_id": "hutter:10b1eda85ea1d04c",
+      "text_sha256": "df2b18dbb05cef43a4c198a81e966c45818d6c41bb995c09cabb9d0a0deb98f7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The first line ends אהוב. The third line reads מאמונה והעלו על־נפשם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 10,
+      "finding_id": "hutter:d5221cda4d3219ac",
+      "text_sha256": "df2b18dbb05cef43a4c198a81e966c45818d6c41bb995c09cabb9d0a0deb98f7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The first line ends אהוב. The third line reads מאמונה והעלו על־נפשם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 11,
+      "finding_id": "hutter:edc1f1b857d360c2",
+      "text_sha256": "7b156d5eab883fa4d91962edd0c7ddcf8a07374a80b32e4ce54249e7bf71c449",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "רדף follows מפניהם. יראת יהוה begins the third line and the last reads דמיה ענוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 11,
+      "finding_id": "hutter:bb61b64f09096500",
+      "text_sha256": "7b156d5eab883fa4d91962edd0c7ddcf8a07374a80b32e4ce54249e7bf71c449",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "רדף follows מפניהם. יראת יהוה begins the third line and the last reads דמיה ענוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 12,
+      "finding_id": "hutter:e4833b574dd8791f",
+      "text_sha256": "9bfc90242a77b5396427a7743546f11d084fbd6cca0f3f4737bd11107dfe0fc0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The second line prints מלחמת twice. The fourth begins אלהים נקראת and ends תודה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 12,
+      "finding_id": "hutter:2c0442bb78a5e9ae",
+      "text_sha256": "9bfc90242a77b5396427a7743546f11d084fbd6cca0f3f4737bd11107dfe0fc0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000032.png",
+        "sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0"
+      },
+      "rationale": "The second line prints מלחמת twice. The fourth begins אלהים נקראת and ends תודה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 13,
+      "finding_id": "hutter:2a5b57a5e486cfe7",
+      "text_sha256": "deb152632060b1bb3c341bbe672830d5273935309a7b19cc0b595a6838542451",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The opening has a prefixed vav. תחת precedes פונטיאוס and the last line reads טובה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 13,
+      "finding_id": "hutter:bc7bdf240574a368",
+      "text_sha256": "deb152632060b1bb3c341bbe672830d5273935309a7b19cc0b595a6838542451",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The opening has a prefixed vav. תחת precedes פונטיאוס and the last line reads טובה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 14,
+      "finding_id": "hutter:f682e4261147afd2",
+      "text_sha256": "6d9fd1514e80a9d811589ea3246b3c271d566ab1f23e3869d89367e71ee006c8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The first line ends בלתי. The second starts חובה ובבלי־כל and ends עד־הגלות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 14,
+      "finding_id": "hutter:eba9fb7de7051ce3",
+      "text_sha256": "6d9fd1514e80a9d811589ea3246b3c271d566ab1f23e3869d89367e71ee006c8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The first line ends בלתי. The second starts חובה ובבלי־כל and ends עד־הגלות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 15,
+      "finding_id": "hutter:04b3c8deddb3c791",
+      "text_sha256": "e3ee21723be14b33b1f0aa1d4f08871f4b32f0c75c453c6e6193ad0ce365e4a3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The first line ends בעתותיו יגיד. The third ends המלך מלכים ואדון and אדנים stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 15,
+      "finding_id": "hutter:69be81bd35be70c4",
+      "text_sha256": "e3ee21723be14b33b1f0aa1d4f08871f4b32f0c75c453c6e6193ad0ce365e4a3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The first line ends בעתותיו יגיד. The third ends המלך מלכים ואדון and אדנים stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 16,
+      "finding_id": "hutter:3c0a1994e871d346",
+      "text_sha256": "ee43be5cd7b16cf1a87ae0c34108755f9160f55733de0726dbe6097629d35915",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The third line starts אליו ומאורו and the last ends לנצח אמן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 16,
+      "finding_id": "hutter:a8d8a5d7460e3dd5",
+      "text_sha256": "ee43be5cd7b16cf1a87ae0c34108755f9160f55733de0726dbe6097629d35915",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The third line starts אליו ומאורו and the last ends לנצח אמן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 17,
+      "finding_id": "hutter:d33389c0f3077b20",
+      "text_sha256": "394e85d43716d886e967e8f0721158aa1fe9804f4430f496af04ab58c58c111f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The first word in line two is תצוה. Line three ends כי־אם and line four starts באל־חי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 17,
+      "finding_id": "hutter:dac1f8e6a211e1a9",
+      "text_sha256": "394e85d43716d886e967e8f0721158aa1fe9804f4430f496af04ab58c58c111f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000034.png",
+        "sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10"
+      },
+      "rationale": "The first word in line two is תצוה. Line three ends כי־אם and line four starts באל־חי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 18,
+      "finding_id": "hutter:a26a8455eb38ebb7",
+      "text_sha256": "4de2dc7877a9eb24bc3bccd268abaf63a0a9d8532015233256c478d7cc68bb4f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "The second line ends נדב and the last reads אותם לבם להביא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 18,
+      "finding_id": "hutter:62af86cc6d58dfaa",
+      "text_sha256": "4de2dc7877a9eb24bc3bccd268abaf63a0a9d8532015233256c478d7cc68bb4f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "The second line ends נדב and the last reads אותם לבם להביא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 19,
+      "finding_id": "hutter:cacfb15709b30a54",
+      "text_sha256": "dc87b9ef7edeaca29c7281767bd939d4c360f3a8ea8128654c58b41e1f313917",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "The second word ends in final nun. חיי follows the bar after את. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 19,
+      "finding_id": "hutter:fcf846398d33937a",
+      "text_sha256": "dc87b9ef7edeaca29c7281767bd939d4c360f3a8ea8128654c58b41e1f313917",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "The second word ends in final nun. חיי follows the bar after את. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 20,
+      "finding_id": "hutter:2d2e477c09d20437",
+      "text_sha256": "c925fc2486e1c25d5b05749c23577f0d3b4736593458b4a32018ebf92f1f50f1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "The second line ends אתך נצור and the third reads לשונך מרע ושפתיך מדבר. The last line ends דעת שקר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 20,
+      "finding_id": "hutter:463fde65fde162f7",
+      "text_sha256": "c925fc2486e1c25d5b05749c23577f0d3b4736593458b4a32018ebf92f1f50f1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "The second line ends אתך נצור and the third reads לשונך מרע ושפתיך מדבר. The last line ends דעת שקר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 21,
+      "finding_id": "hutter:c6d84290e425cff1",
+      "text_sha256": "7a69a6500e11540d1aa9a8f2fb4dbbcf4b25a63c66d86e8dea961c504044d5b6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "נפלו ends line one. The second ends עמך אמן above the separate colophon. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 21,
+      "finding_id": "hutter:a963e3ec38c512fb",
+      "text_sha256": "7a69a6500e11540d1aa9a8f2fb4dbbcf4b25a63c66d86e8dea961c504044d5b6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/timothy1/000036.png",
+        "sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da"
+      },
+      "rationale": "נפלו ends line one. The second ends עמך אמן above the separate colophon. The pointing remains unverified.",
+      "disposition": "blocked"
+    }
+  ]
+}

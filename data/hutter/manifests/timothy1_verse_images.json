@@ -682,9 +682,9 @@
       "output_image": "data/hutter/verse_images/timothy1/002_004_000010.png",
       "crop_box": {
         "left": 120,
-        "top": 39,
+        "top": 132,
         "right": 661,
-        "bottom": 346
+        "bottom": 438
       },
       "status": "cropped",
       "notes": [
@@ -698,7 +698,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:57-1982",
-        "cut_lines:328,649,949,1264,1635"
+        "cut_lines:328,649,949,1264,1635",
+        "manual_cut_override:420,700,920,1250,1500"
       ]
     },
     {
@@ -710,9 +711,9 @@
       "output_image": "data/hutter/verse_images/timothy1/002_005_000010.png",
       "crop_box": {
         "left": 120,
-        "top": 310,
+        "top": 402,
         "right": 661,
-        "bottom": 667
+        "bottom": 718
       },
       "status": "cropped",
       "notes": [
@@ -726,7 +727,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:57-1982",
-        "cut_lines:328,649,949,1264,1635"
+        "cut_lines:328,649,949,1264,1635",
+        "manual_cut_override:420,700,920,1250,1500"
       ]
     },
     {
@@ -738,9 +740,9 @@
       "output_image": "data/hutter/verse_images/timothy1/002_006_000010.png",
       "crop_box": {
         "left": 120,
-        "top": 631,
+        "top": 682,
         "right": 661,
-        "bottom": 967
+        "bottom": 938
       },
       "status": "cropped",
       "notes": [
@@ -754,7 +756,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:57-1982",
-        "cut_lines:328,649,949,1264,1635"
+        "cut_lines:328,649,949,1264,1635",
+        "manual_cut_override:420,700,920,1250,1500"
       ]
     },
     {
@@ -766,9 +769,9 @@
       "output_image": "data/hutter/verse_images/timothy1/002_007_000010.png",
       "crop_box": {
         "left": 120,
-        "top": 931,
+        "top": 902,
         "right": 661,
-        "bottom": 1282
+        "bottom": 1268
       },
       "status": "cropped",
       "notes": [
@@ -782,7 +785,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:57-1982",
-        "cut_lines:328,649,949,1264,1635"
+        "cut_lines:328,649,949,1264,1635",
+        "manual_cut_override:420,700,920,1250,1500"
       ]
     },
     {
@@ -794,9 +798,9 @@
       "output_image": "data/hutter/verse_images/timothy1/002_008_000010.png",
       "crop_box": {
         "left": 120,
-        "top": 1246,
+        "top": 1232,
         "right": 661,
-        "bottom": 1653
+        "bottom": 1518
       },
       "status": "cropped",
       "notes": [
@@ -810,7 +814,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:57-1982",
-        "cut_lines:328,649,949,1264,1635"
+        "cut_lines:328,649,949,1264,1635",
+        "manual_cut_override:420,700,920,1250,1500"
       ]
     },
     {
@@ -822,9 +827,9 @@
       "output_image": "data/hutter/verse_images/timothy1/002_009_000010.png",
       "crop_box": {
         "left": 120,
-        "top": 1617,
+        "top": 1482,
         "right": 661,
-        "bottom": 2000
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -838,7 +843,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:57-1982",
-        "cut_lines:328,649,949,1264,1635"
+        "cut_lines:328,649,949,1264,1635",
+        "manual_cut_override:420,700,920,1250,1500"
       ]
     },
     {
@@ -1690,9 +1696,9 @@
       "output_image": "data/hutter/verse_images/timothy1/004_007_000020.png",
       "crop_box": {
         "left": 83,
-        "top": 52,
+        "top": 132,
         "right": 809,
-        "bottom": 342
+        "bottom": 393
       },
       "status": "cropped",
       "notes": [
@@ -1707,6 +1713,7 @@
         "whitespace_threshold:34",
         "content_y:70-1987",
         "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650",
         "Word 3: 'בְּהַל' - uncertain vocalization",
         "Word 9: 'תַּקַע' - unusual form, possibly damaged",
         "Word 10: 'אַתְ־אַכְּשַׁרְיֵר' - complex compound with makaf, uncertain reading"
@@ -1721,65 +1728,9 @@
       "output_image": "data/hutter/verse_images/timothy1/004_008_000020.png",
       "crop_box": {
         "left": 83,
-        "top": 306,
+        "top": 357,
         "right": 809,
-        "bottom": 559
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:981x2102",
-        "image_luma_mean:199.0",
-        "image_dark_ratio:0.1710",
-        "image_warmth:38.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:89-803",
-        "analysis_x:141-686",
-        "dark_threshold:160",
-        "whitespace_threshold:34",
-        "content_y:70-1987",
-        "cut_lines:324,541,785,949,1209,1498,1667"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 4,
-      "verse": 9,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
-      "output_image": "data/hutter/verse_images/timothy1/004_009_000020.png",
-      "crop_box": {
-        "left": 83,
-        "top": 523,
-        "right": 809,
-        "bottom": 803
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:981x2102",
-        "image_luma_mean:199.0",
-        "image_dark_ratio:0.1710",
-        "image_warmth:38.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:89-803",
-        "analysis_x:141-686",
-        "dark_threshold:160",
-        "whitespace_threshold:34",
-        "content_y:70-1987",
-        "cut_lines:324,541,785,949,1209,1498,1667"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 4,
-      "verse": 10,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
-      "output_image": "data/hutter/verse_images/timothy1/004_010_000020.png",
-      "crop_box": {
-        "left": 83,
-        "top": 767,
-        "right": 809,
-        "bottom": 967
+        "bottom": 663
       },
       "status": "cropped",
       "notes": [
@@ -1794,6 +1745,65 @@
         "whitespace_threshold:34",
         "content_y:70-1987",
         "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 4,
+      "verse": 9,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
+      "output_image": "data/hutter/verse_images/timothy1/004_009_000020.png",
+      "crop_box": {
+        "left": 83,
+        "top": 627,
+        "right": 809,
+        "bottom": 843
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:981x2102",
+        "image_luma_mean:199.0",
+        "image_dark_ratio:0.1710",
+        "image_warmth:38.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:89-803",
+        "analysis_x:141-686",
+        "dark_threshold:160",
+        "whitespace_threshold:34",
+        "content_y:70-1987",
+        "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 4,
+      "verse": 10,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
+      "output_image": "data/hutter/verse_images/timothy1/004_010_000020.png",
+      "crop_box": {
+        "left": 83,
+        "top": 807,
+        "right": 809,
+        "bottom": 1088
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:981x2102",
+        "image_luma_mean:199.0",
+        "image_dark_ratio:0.1710",
+        "image_warmth:38.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:89-803",
+        "analysis_x:141-686",
+        "dark_threshold:160",
+        "whitespace_threshold:34",
+        "content_y:70-1987",
+        "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650",
         "Word 3: 'יַעַגְנוּ' - uncertain vocalization, possibly יַעֲגֵנוּ",
         "Word 7: 'מָלִישַׁע' - unusual form"
       ]
@@ -1807,37 +1817,9 @@
       "output_image": "data/hutter/verse_images/timothy1/004_011_000020.png",
       "crop_box": {
         "left": 83,
-        "top": 931,
+        "top": 1052,
         "right": 809,
-        "bottom": 1227
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:981x2102",
-        "image_luma_mean:199.0",
-        "image_dark_ratio:0.1710",
-        "image_warmth:38.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:89-803",
-        "analysis_x:141-686",
-        "dark_threshold:160",
-        "whitespace_threshold:34",
-        "content_y:70-1987",
-        "cut_lines:324,541,785,949,1209,1498,1667"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 4,
-      "verse": 12,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
-      "output_image": "data/hutter/verse_images/timothy1/004_012_000020.png",
-      "crop_box": {
-        "left": 83,
-        "top": 1191,
-        "right": 809,
-        "bottom": 1516
+        "bottom": 1218
       },
       "status": "cropped",
       "notes": [
@@ -1852,6 +1834,36 @@
         "whitespace_threshold:34",
         "content_y:70-1987",
         "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 4,
+      "verse": 12,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
+      "output_image": "data/hutter/verse_images/timothy1/004_012_000020.png",
+      "crop_box": {
+        "left": 83,
+        "top": 1182,
+        "right": 809,
+        "bottom": 1488
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:981x2102",
+        "image_luma_mean:199.0",
+        "image_dark_ratio:0.1710",
+        "image_warmth:38.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:89-803",
+        "analysis_x:141-686",
+        "dark_threshold:160",
+        "whitespace_threshold:34",
+        "content_y:70-1987",
+        "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650",
         "Word 11: 'בַּאֱשֹׁנוֹ' - uncertain reading, possibly scribal variant"
       ]
     },
@@ -1864,37 +1876,9 @@
       "output_image": "data/hutter/verse_images/timothy1/004_013_000020.png",
       "crop_box": {
         "left": 83,
-        "top": 1480,
+        "top": 1452,
         "right": 809,
-        "bottom": 1685
-      },
-      "status": "cropped",
-      "notes": [
-        "image_size:981x2102",
-        "image_luma_mean:199.0",
-        "image_dark_ratio:0.1710",
-        "image_warmth:38.4",
-        "image_quality:yellowed_scan",
-        "hebrew_column:89-803",
-        "analysis_x:141-686",
-        "dark_threshold:160",
-        "whitespace_threshold:34",
-        "content_y:70-1987",
-        "cut_lines:324,541,785,949,1209,1498,1667"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 4,
-      "verse": 14,
-      "source_file": "000020.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
-      "output_image": "data/hutter/verse_images/timothy1/004_014_000020.png",
-      "crop_box": {
-        "left": 83,
-        "top": 1649,
-        "right": 809,
-        "bottom": 2005
+        "bottom": 1668
       },
       "status": "cropped",
       "notes": [
@@ -1909,6 +1893,36 @@
         "whitespace_threshold:34",
         "content_y:70-1987",
         "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 4,
+      "verse": 14,
+      "source_file": "000020.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000020.png",
+      "output_image": "data/hutter/verse_images/timothy1/004_014_000020.png",
+      "crop_box": {
+        "left": 83,
+        "top": 1632,
+        "right": 809,
+        "bottom": 1948
+      },
+      "status": "cropped",
+      "notes": [
+        "image_size:981x2102",
+        "image_luma_mean:199.0",
+        "image_dark_ratio:0.1710",
+        "image_warmth:38.4",
+        "image_quality:yellowed_scan",
+        "hebrew_column:89-803",
+        "analysis_x:141-686",
+        "dark_threshold:160",
+        "whitespace_threshold:34",
+        "content_y:70-1987",
+        "cut_lines:324,541,785,949,1209,1498,1667",
+        "manual_cut_override:375,645,825,1070,1200,1470,1650",
         "Word 14: 'בְּדַרְגָּא' - final letter uncertain, possibly ה"
       ]
     },
@@ -1921,159 +1935,9 @@
       "output_image": "data/hutter/verse_images/timothy1/004_015_000022.png",
       "crop_box": {
         "left": 82,
-        "top": 44,
+        "top": 132,
         "right": 634,
-        "bottom": 405
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
-        "page_contains_last_verse:4:16",
-        "image_size:740x2200",
-        "image_luma_mean:197.1",
-        "image_dark_ratio:0.1531",
-        "image_warmth:44.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:88-628",
-        "analysis_x:126-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:62-1994",
-        "cut_lines:387,738,1058,1376,1679"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 4,
-      "verse": 16,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
-      "output_image": "data/hutter/verse_images/timothy1/004_016_000022.png",
-      "crop_box": {
-        "left": 82,
-        "top": 369,
-        "right": 634,
-        "bottom": 756
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
-        "page_contains_last_verse:4:16",
-        "image_size:740x2200",
-        "image_luma_mean:197.1",
-        "image_dark_ratio:0.1531",
-        "image_warmth:44.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:88-628",
-        "analysis_x:126-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:62-1994",
-        "cut_lines:387,738,1058,1376,1679"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 5,
-      "verse": 1,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
-      "output_image": "data/hutter/verse_images/timothy1/005_001_000022.png",
-      "crop_box": {
-        "left": 82,
-        "top": 720,
-        "right": 634,
-        "bottom": 1076
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
-        "page_contains_last_verse:4:16",
-        "image_size:740x2200",
-        "image_luma_mean:197.1",
-        "image_dark_ratio:0.1531",
-        "image_warmth:44.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:88-628",
-        "analysis_x:126-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:62-1994",
-        "cut_lines:387,738,1058,1376,1679"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 5,
-      "verse": 2,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
-      "output_image": "data/hutter/verse_images/timothy1/005_002_000022.png",
-      "crop_box": {
-        "left": 82,
-        "top": 1040,
-        "right": 634,
-        "bottom": 1394
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
-        "page_contains_last_verse:4:16",
-        "image_size:740x2200",
-        "image_luma_mean:197.1",
-        "image_dark_ratio:0.1531",
-        "image_warmth:44.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:88-628",
-        "analysis_x:126-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:62-1994",
-        "cut_lines:387,738,1058,1376,1679"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 5,
-      "verse": 3,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
-      "output_image": "data/hutter/verse_images/timothy1/005_003_000022.png",
-      "crop_box": {
-        "left": 82,
-        "top": 1358,
-        "right": 634,
-        "bottom": 1697
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
-        "page_contains_last_verse:4:16",
-        "image_size:740x2200",
-        "image_luma_mean:197.1",
-        "image_dark_ratio:0.1531",
-        "image_warmth:44.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:88-628",
-        "analysis_x:126-518",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:62-1994",
-        "cut_lines:387,738,1058,1376,1679"
-      ]
-    },
-    {
-      "book": "timothy1",
-      "chapter": 5,
-      "verse": 4,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
-      "output_image": "data/hutter/verse_images/timothy1/005_004_000022.png",
-      "crop_box": {
-        "left": 82,
-        "top": 1661,
-        "right": 634,
-        "bottom": 2012
+        "bottom": 393
       },
       "status": "cropped",
       "notes": [
@@ -2090,6 +1954,162 @@
         "whitespace_threshold:12",
         "content_y:62-1994",
         "cut_lines:387,738,1058,1376,1679",
+        "manual_cut_override:375,770,1045,1240,1430"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 4,
+      "verse": 16,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
+      "output_image": "data/hutter/verse_images/timothy1/004_016_000022.png",
+      "crop_box": {
+        "left": 82,
+        "top": 357,
+        "right": 634,
+        "bottom": 788
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
+        "page_contains_last_verse:4:16",
+        "image_size:740x2200",
+        "image_luma_mean:197.1",
+        "image_dark_ratio:0.1531",
+        "image_warmth:44.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:88-628",
+        "analysis_x:126-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:62-1994",
+        "cut_lines:387,738,1058,1376,1679",
+        "manual_cut_override:375,770,1045,1240,1430"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 5,
+      "verse": 1,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
+      "output_image": "data/hutter/verse_images/timothy1/005_001_000022.png",
+      "crop_box": {
+        "left": 82,
+        "top": 752,
+        "right": 634,
+        "bottom": 1063
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
+        "page_contains_last_verse:4:16",
+        "image_size:740x2200",
+        "image_luma_mean:197.1",
+        "image_dark_ratio:0.1531",
+        "image_warmth:44.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:88-628",
+        "analysis_x:126-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:62-1994",
+        "cut_lines:387,738,1058,1376,1679",
+        "manual_cut_override:375,770,1045,1240,1430"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 5,
+      "verse": 2,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
+      "output_image": "data/hutter/verse_images/timothy1/005_002_000022.png",
+      "crop_box": {
+        "left": 82,
+        "top": 1027,
+        "right": 634,
+        "bottom": 1258
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
+        "page_contains_last_verse:4:16",
+        "image_size:740x2200",
+        "image_luma_mean:197.1",
+        "image_dark_ratio:0.1531",
+        "image_warmth:44.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:88-628",
+        "analysis_x:126-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:62-1994",
+        "cut_lines:387,738,1058,1376,1679",
+        "manual_cut_override:375,770,1045,1240,1430"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 5,
+      "verse": 3,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
+      "output_image": "data/hutter/verse_images/timothy1/005_003_000022.png",
+      "crop_box": {
+        "left": 82,
+        "top": 1222,
+        "right": 634,
+        "bottom": 1448
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
+        "page_contains_last_verse:4:16",
+        "image_size:740x2200",
+        "image_luma_mean:197.1",
+        "image_dark_ratio:0.1531",
+        "image_warmth:44.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:88-628",
+        "analysis_x:126-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:62-1994",
+        "cut_lines:387,738,1058,1376,1679",
+        "manual_cut_override:375,770,1045,1240,1430"
+      ]
+    },
+    {
+      "book": "timothy1",
+      "chapter": 5,
+      "verse": 4,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000022.png",
+      "output_image": "data/hutter/verse_images/timothy1/005_004_000022.png",
+      "crop_box": {
+        "left": 82,
+        "top": 1412,
+        "right": 634,
+        "bottom": 1948
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:4:15,4:16,5:1,5:2,5:3,5:4",
+        "page_contains_last_verse:4:16",
+        "image_size:740x2200",
+        "image_luma_mean:197.1",
+        "image_dark_ratio:0.1531",
+        "image_warmth:44.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:88-628",
+        "analysis_x:126-518",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:62-1994",
+        "cut_lines:387,738,1058,1376,1679",
+        "manual_cut_override:375,770,1045,1240,1430",
         "כָּרֵאשׁוֹנָה - unusual spelling, transcribed as visible"
       ]
     },
@@ -2304,9 +2324,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000026.png",
       "output_image": "data/hutter/verse_images/timothy1/005_012_000026.png",
       "crop_box": {
-        "left": 89,
-        "top": 45,
-        "right": 638,
+        "left": 57,
+        "top": 132,
+        "right": 670,
         "bottom": 325
       },
       "status": "cropped",
@@ -2317,11 +2337,12 @@
         "image_warmth:41.6",
         "image_quality:yellowed_scan",
         "hebrew_column:95-632",
-        "analysis_x:132-595",
+        "analysis_x:106-621",
         "dark_threshold:160",
-        "whitespace_threshold:25",
+        "whitespace_threshold:29",
         "content_y:63-2000",
-        "cut_lines:307,602,879,1121,1470,1720"
+        "cut_lines:307,654,921,1200,1471,1720",
+        "manual_cut_override:307,640,970,1121,1470,1710"
       ]
     },
     {
@@ -2332,10 +2353,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000026.png",
       "output_image": "data/hutter/verse_images/timothy1/005_013_000026.png",
       "crop_box": {
-        "left": 89,
+        "left": 57,
         "top": 289,
-        "right": 638,
-        "bottom": 620
+        "right": 670,
+        "bottom": 658
       },
       "status": "cropped",
       "notes": [
@@ -2345,11 +2366,12 @@
         "image_warmth:41.6",
         "image_quality:yellowed_scan",
         "hebrew_column:95-632",
-        "analysis_x:132-595",
+        "analysis_x:106-621",
         "dark_threshold:160",
-        "whitespace_threshold:25",
+        "whitespace_threshold:29",
         "content_y:63-2000",
-        "cut_lines:307,602,879,1121,1470,1720"
+        "cut_lines:307,654,921,1200,1471,1720",
+        "manual_cut_override:307,640,970,1121,1470,1710"
       ]
     },
     {
@@ -2360,10 +2382,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000026.png",
       "output_image": "data/hutter/verse_images/timothy1/005_014_000026.png",
       "crop_box": {
-        "left": 89,
-        "top": 584,
-        "right": 638,
-        "bottom": 897
+        "left": 57,
+        "top": 622,
+        "right": 670,
+        "bottom": 988
       },
       "status": "cropped",
       "notes": [
@@ -2373,11 +2395,12 @@
         "image_warmth:41.6",
         "image_quality:yellowed_scan",
         "hebrew_column:95-632",
-        "analysis_x:132-595",
+        "analysis_x:106-621",
         "dark_threshold:160",
-        "whitespace_threshold:25",
+        "whitespace_threshold:29",
         "content_y:63-2000",
-        "cut_lines:307,602,879,1121,1470,1720"
+        "cut_lines:307,654,921,1200,1471,1720",
+        "manual_cut_override:307,640,970,1121,1470,1710"
       ]
     },
     {
@@ -2388,9 +2411,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000026.png",
       "output_image": "data/hutter/verse_images/timothy1/005_015_000026.png",
       "crop_box": {
-        "left": 89,
-        "top": 861,
-        "right": 638,
+        "left": 57,
+        "top": 952,
+        "right": 670,
         "bottom": 1139
       },
       "status": "cropped",
@@ -2401,11 +2424,12 @@
         "image_warmth:41.6",
         "image_quality:yellowed_scan",
         "hebrew_column:95-632",
-        "analysis_x:132-595",
+        "analysis_x:106-621",
         "dark_threshold:160",
-        "whitespace_threshold:25",
+        "whitespace_threshold:29",
         "content_y:63-2000",
-        "cut_lines:307,602,879,1121,1470,1720"
+        "cut_lines:307,654,921,1200,1471,1720",
+        "manual_cut_override:307,640,970,1121,1470,1710"
       ]
     },
     {
@@ -2416,9 +2440,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000026.png",
       "output_image": "data/hutter/verse_images/timothy1/005_016_000026.png",
       "crop_box": {
-        "left": 89,
+        "left": 57,
         "top": 1103,
-        "right": 638,
+        "right": 670,
         "bottom": 1488
       },
       "status": "cropped",
@@ -2429,11 +2453,12 @@
         "image_warmth:41.6",
         "image_quality:yellowed_scan",
         "hebrew_column:95-632",
-        "analysis_x:132-595",
+        "analysis_x:106-621",
         "dark_threshold:160",
-        "whitespace_threshold:25",
+        "whitespace_threshold:29",
         "content_y:63-2000",
-        "cut_lines:307,602,879,1121,1470,1720"
+        "cut_lines:307,654,921,1200,1471,1720",
+        "manual_cut_override:307,640,970,1121,1470,1710"
       ]
     },
     {
@@ -2444,10 +2469,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000026.png",
       "output_image": "data/hutter/verse_images/timothy1/005_017_000026.png",
       "crop_box": {
-        "left": 89,
+        "left": 57,
         "top": 1452,
-        "right": 638,
-        "bottom": 1738
+        "right": 670,
+        "bottom": 1728
       },
       "status": "cropped",
       "notes": [
@@ -2457,11 +2482,12 @@
         "image_warmth:41.6",
         "image_quality:yellowed_scan",
         "hebrew_column:95-632",
-        "analysis_x:132-595",
+        "analysis_x:106-621",
         "dark_threshold:160",
-        "whitespace_threshold:25",
+        "whitespace_threshold:29",
         "content_y:63-2000",
-        "cut_lines:307,602,879,1121,1470,1720"
+        "cut_lines:307,654,921,1200,1471,1720",
+        "manual_cut_override:307,640,970,1121,1470,1710"
       ]
     },
     {
@@ -2472,10 +2498,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000026.png",
       "output_image": "data/hutter/verse_images/timothy1/005_018_000026.png",
       "crop_box": {
-        "left": 89,
-        "top": 1702,
-        "right": 638,
-        "bottom": 2018
+        "left": 57,
+        "top": 1692,
+        "right": 670,
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -2485,11 +2511,12 @@
         "image_warmth:41.6",
         "image_quality:yellowed_scan",
         "hebrew_column:95-632",
-        "analysis_x:132-595",
+        "analysis_x:106-621",
         "dark_threshold:160",
-        "whitespace_threshold:25",
+        "whitespace_threshold:29",
         "content_y:63-2000",
-        "cut_lines:307,602,879,1121,1470,1720"
+        "cut_lines:307,654,921,1200,1471,1720",
+        "manual_cut_override:307,640,970,1121,1470,1710"
       ]
     },
     {
@@ -2501,9 +2528,9 @@
       "output_image": "data/hutter/verse_images/timothy1/005_019_000028.png",
       "crop_box": {
         "left": 74,
-        "top": 39,
+        "top": 132,
         "right": 627,
-        "bottom": 356
+        "bottom": 395
       },
       "status": "cropped",
       "notes": [
@@ -2518,7 +2545,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:57-1993",
-        "cut_lines:338,610,898,1170,1439,1685"
+        "cut_lines:338,610,898,1170,1439,1685",
+        "manual_cut_override:377,540,865,1170,1415,1685"
       ]
     },
     {
@@ -2530,9 +2558,9 @@
       "output_image": "data/hutter/verse_images/timothy1/005_020_000028.png",
       "crop_box": {
         "left": 74,
-        "top": 320,
+        "top": 359,
         "right": 627,
-        "bottom": 628
+        "bottom": 558
       },
       "status": "cropped",
       "notes": [
@@ -2547,7 +2575,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:57-1993",
-        "cut_lines:338,610,898,1170,1439,1685"
+        "cut_lines:338,610,898,1170,1439,1685",
+        "manual_cut_override:377,540,865,1170,1415,1685"
       ]
     },
     {
@@ -2559,9 +2588,9 @@
       "output_image": "data/hutter/verse_images/timothy1/005_021_000028.png",
       "crop_box": {
         "left": 74,
-        "top": 592,
+        "top": 522,
         "right": 627,
-        "bottom": 916
+        "bottom": 883
       },
       "status": "cropped",
       "notes": [
@@ -2576,7 +2605,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:57-1993",
-        "cut_lines:338,610,898,1170,1439,1685"
+        "cut_lines:338,610,898,1170,1439,1685",
+        "manual_cut_override:377,540,865,1170,1415,1685"
       ]
     },
     {
@@ -2588,7 +2618,7 @@
       "output_image": "data/hutter/verse_images/timothy1/005_022_000028.png",
       "crop_box": {
         "left": 74,
-        "top": 880,
+        "top": 847,
         "right": 627,
         "bottom": 1188
       },
@@ -2605,7 +2635,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:57-1993",
-        "cut_lines:338,610,898,1170,1439,1685"
+        "cut_lines:338,610,898,1170,1439,1685",
+        "manual_cut_override:377,540,865,1170,1415,1685"
       ]
     },
     {
@@ -2619,7 +2650,7 @@
         "left": 74,
         "top": 1152,
         "right": 627,
-        "bottom": 1457
+        "bottom": 1433
       },
       "status": "cropped",
       "notes": [
@@ -2634,7 +2665,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:57-1993",
-        "cut_lines:338,610,898,1170,1439,1685"
+        "cut_lines:338,610,898,1170,1439,1685",
+        "manual_cut_override:377,540,865,1170,1415,1685"
       ]
     },
     {
@@ -2646,7 +2678,7 @@
       "output_image": "data/hutter/verse_images/timothy1/005_024_000028.png",
       "crop_box": {
         "left": 74,
-        "top": 1421,
+        "top": 1397,
         "right": 627,
         "bottom": 1703
       },
@@ -2663,7 +2695,8 @@
         "dark_threshold:160",
         "whitespace_threshold:26",
         "content_y:57-1993",
-        "cut_lines:338,610,898,1170,1439,1685"
+        "cut_lines:338,610,898,1170,1439,1685",
+        "manual_cut_override:377,540,865,1170,1415,1685"
       ]
     },
     {
@@ -2677,7 +2710,7 @@
         "left": 74,
         "top": 1667,
         "right": 627,
-        "bottom": 2011
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -2693,6 +2726,7 @@
         "whitespace_threshold:26",
         "content_y:57-1993",
         "cut_lines:338,610,898,1170,1439,1685",
+        "manual_cut_override:377,540,865,1170,1415,1685",
         "הֲרֵי - letter Resh vs Dalet unclear in printing"
       ]
     },
@@ -2705,9 +2739,9 @@
       "output_image": "data/hutter/verse_images/timothy1/006_001_000030.png",
       "crop_box": {
         "left": 99,
-        "top": 441,
+        "top": 122,
         "right": 650,
-        "bottom": 719
+        "bottom": 443
       },
       "status": "cropped",
       "notes": [
@@ -2722,7 +2756,8 @@
         "dark_threshold:160",
         "whitespace_threshold:30",
         "content_y:459-1977",
-        "cut_lines:701,941,1209,1503,1743"
+        "cut_lines:701,941,1209,1503,1743",
+        "manual_cut_override:425,800,1080,1420,1743"
       ]
     },
     {
@@ -2734,9 +2769,9 @@
       "output_image": "data/hutter/verse_images/timothy1/006_002_000030.png",
       "crop_box": {
         "left": 99,
-        "top": 683,
+        "top": 407,
         "right": 650,
-        "bottom": 959
+        "bottom": 818
       },
       "status": "cropped",
       "notes": [
@@ -2751,7 +2786,8 @@
         "dark_threshold:160",
         "whitespace_threshold:30",
         "content_y:459-1977",
-        "cut_lines:701,941,1209,1503,1743"
+        "cut_lines:701,941,1209,1503,1743",
+        "manual_cut_override:425,800,1080,1420,1743"
       ]
     },
     {
@@ -2763,9 +2799,9 @@
       "output_image": "data/hutter/verse_images/timothy1/006_003_000030.png",
       "crop_box": {
         "left": 99,
-        "top": 923,
+        "top": 782,
         "right": 650,
-        "bottom": 1227
+        "bottom": 1098
       },
       "status": "cropped",
       "notes": [
@@ -2780,7 +2816,8 @@
         "dark_threshold:160",
         "whitespace_threshold:30",
         "content_y:459-1977",
-        "cut_lines:701,941,1209,1503,1743"
+        "cut_lines:701,941,1209,1503,1743",
+        "manual_cut_override:425,800,1080,1420,1743"
       ]
     },
     {
@@ -2792,9 +2829,9 @@
       "output_image": "data/hutter/verse_images/timothy1/006_004_000030.png",
       "crop_box": {
         "left": 99,
-        "top": 1191,
+        "top": 1062,
         "right": 650,
-        "bottom": 1521
+        "bottom": 1438
       },
       "status": "cropped",
       "notes": [
@@ -2809,7 +2846,8 @@
         "dark_threshold:160",
         "whitespace_threshold:30",
         "content_y:459-1977",
-        "cut_lines:701,941,1209,1503,1743"
+        "cut_lines:701,941,1209,1503,1743",
+        "manual_cut_override:425,800,1080,1420,1743"
       ]
     },
     {
@@ -2821,7 +2859,7 @@
       "output_image": "data/hutter/verse_images/timothy1/006_005_000030.png",
       "crop_box": {
         "left": 99,
-        "top": 1485,
+        "top": 1402,
         "right": 650,
         "bottom": 1761
       },
@@ -2838,7 +2876,8 @@
         "dark_threshold:160",
         "whitespace_threshold:30",
         "content_y:459-1977",
-        "cut_lines:701,941,1209,1503,1743"
+        "cut_lines:701,941,1209,1503,1743",
+        "manual_cut_override:425,800,1080,1420,1743"
       ]
     },
     {
@@ -2852,7 +2891,7 @@
         "left": 99,
         "top": 1725,
         "right": 650,
-        "bottom": 1995
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -2867,7 +2906,8 @@
         "dark_threshold:160",
         "whitespace_threshold:30",
         "content_y:459-1977",
-        "cut_lines:701,941,1209,1503,1743"
+        "cut_lines:701,941,1209,1503,1743",
+        "manual_cut_override:425,800,1080,1420,1743"
       ]
     },
     {
@@ -2878,10 +2918,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000032.png",
       "output_image": "data/hutter/verse_images/timothy1/006_007_000032.png",
       "crop_box": {
-        "left": 109,
-        "top": 152,
-        "right": 646,
-        "bottom": 408
+        "left": 77,
+        "top": 132,
+        "right": 678,
+        "bottom": 393
       },
       "status": "cropped",
       "notes": [
@@ -2891,12 +2931,12 @@
         "image_warmth:44.7",
         "image_quality:yellowed_scan",
         "hebrew_column:115-640",
-        "analysis_x:151-604",
+        "analysis_x:125-630",
         "dark_threshold:160",
-        "whitespace_threshold:28",
-        "content_y:55-1982",
-        "cut_lines:382,687,1008,1355,1648",
-        "manual_cut_override:390,570,930,1240,1540"
+        "whitespace_threshold:31",
+        "content_y:54-1982",
+        "cut_lines:383,687,1008,1354,1650",
+        "manual_cut_override:375,550,920,1220,1530"
       ]
     },
     {
@@ -2907,10 +2947,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000032.png",
       "output_image": "data/hutter/verse_images/timothy1/006_008_000032.png",
       "crop_box": {
-        "left": 109,
-        "top": 372,
-        "right": 646,
-        "bottom": 588
+        "left": 77,
+        "top": 357,
+        "right": 678,
+        "bottom": 568
       },
       "status": "cropped",
       "notes": [
@@ -2920,12 +2960,12 @@
         "image_warmth:44.7",
         "image_quality:yellowed_scan",
         "hebrew_column:115-640",
-        "analysis_x:151-604",
+        "analysis_x:125-630",
         "dark_threshold:160",
-        "whitespace_threshold:28",
-        "content_y:55-1982",
-        "cut_lines:382,687,1008,1355,1648",
-        "manual_cut_override:390,570,930,1240,1540"
+        "whitespace_threshold:31",
+        "content_y:54-1982",
+        "cut_lines:383,687,1008,1354,1650",
+        "manual_cut_override:375,550,920,1220,1530"
       ]
     },
     {
@@ -2936,10 +2976,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000032.png",
       "output_image": "data/hutter/verse_images/timothy1/006_009_000032.png",
       "crop_box": {
-        "left": 109,
-        "top": 552,
-        "right": 646,
-        "bottom": 948
+        "left": 77,
+        "top": 532,
+        "right": 678,
+        "bottom": 938
       },
       "status": "cropped",
       "notes": [
@@ -2949,12 +2989,12 @@
         "image_warmth:44.7",
         "image_quality:yellowed_scan",
         "hebrew_column:115-640",
-        "analysis_x:151-604",
+        "analysis_x:125-630",
         "dark_threshold:160",
-        "whitespace_threshold:28",
-        "content_y:55-1982",
-        "cut_lines:382,687,1008,1355,1648",
-        "manual_cut_override:390,570,930,1240,1540"
+        "whitespace_threshold:31",
+        "content_y:54-1982",
+        "cut_lines:383,687,1008,1354,1650",
+        "manual_cut_override:375,550,920,1220,1530"
       ]
     },
     {
@@ -2965,10 +3005,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000032.png",
       "output_image": "data/hutter/verse_images/timothy1/006_010_000032.png",
       "crop_box": {
-        "left": 109,
-        "top": 912,
-        "right": 646,
-        "bottom": 1258
+        "left": 77,
+        "top": 902,
+        "right": 678,
+        "bottom": 1238
       },
       "status": "cropped",
       "notes": [
@@ -2978,12 +3018,12 @@
         "image_warmth:44.7",
         "image_quality:yellowed_scan",
         "hebrew_column:115-640",
-        "analysis_x:151-604",
+        "analysis_x:125-630",
         "dark_threshold:160",
-        "whitespace_threshold:28",
-        "content_y:55-1982",
-        "cut_lines:382,687,1008,1355,1648",
-        "manual_cut_override:390,570,930,1240,1540"
+        "whitespace_threshold:31",
+        "content_y:54-1982",
+        "cut_lines:383,687,1008,1354,1650",
+        "manual_cut_override:375,550,920,1220,1530"
       ]
     },
     {
@@ -2994,10 +3034,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000032.png",
       "output_image": "data/hutter/verse_images/timothy1/006_011_000032.png",
       "crop_box": {
-        "left": 109,
-        "top": 1222,
-        "right": 646,
-        "bottom": 1558
+        "left": 77,
+        "top": 1202,
+        "right": 678,
+        "bottom": 1548
       },
       "status": "cropped",
       "notes": [
@@ -3007,12 +3047,12 @@
         "image_warmth:44.7",
         "image_quality:yellowed_scan",
         "hebrew_column:115-640",
-        "analysis_x:151-604",
+        "analysis_x:125-630",
         "dark_threshold:160",
-        "whitespace_threshold:28",
-        "content_y:55-1982",
-        "cut_lines:382,687,1008,1355,1648",
-        "manual_cut_override:390,570,930,1240,1540"
+        "whitespace_threshold:31",
+        "content_y:54-1982",
+        "cut_lines:383,687,1008,1354,1650",
+        "manual_cut_override:375,550,920,1220,1530"
       ]
     },
     {
@@ -3023,9 +3063,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000032.png",
       "output_image": "data/hutter/verse_images/timothy1/006_012_000032.png",
       "crop_box": {
-        "left": 109,
-        "top": 1522,
-        "right": 646,
+        "left": 77,
+        "top": 1512,
+        "right": 678,
         "bottom": 1948
       },
       "status": "cropped",
@@ -3036,12 +3076,12 @@
         "image_warmth:44.7",
         "image_quality:yellowed_scan",
         "hebrew_column:115-640",
-        "analysis_x:151-604",
+        "analysis_x:125-630",
         "dark_threshold:160",
-        "whitespace_threshold:28",
-        "content_y:55-1982",
-        "cut_lines:382,687,1008,1355,1648",
-        "manual_cut_override:390,570,930,1240,1540"
+        "whitespace_threshold:31",
+        "content_y:54-1982",
+        "cut_lines:383,687,1008,1354,1650",
+        "manual_cut_override:375,550,920,1220,1530"
       ]
     },
     {
@@ -3052,10 +3092,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000034.png",
       "output_image": "data/hutter/verse_images/timothy1/006_013_000034.png",
       "crop_box": {
-        "left": 71,
-        "top": 43,
-        "right": 622,
-        "bottom": 441
+        "left": 39,
+        "top": 132,
+        "right": 654,
+        "bottom": 523
       },
       "status": "cropped",
       "notes": [
@@ -3065,11 +3105,12 @@
         "image_warmth:40.2",
         "image_quality:yellowed_scan",
         "hebrew_column:77-616",
-        "analysis_x:115-518",
+        "analysis_x:88-518",
         "dark_threshold:160",
-        "whitespace_threshold:20",
+        "whitespace_threshold:23",
         "content_y:61-1991",
-        "cut_lines:423,800,1229,1553"
+        "cut_lines:423,801,1177,1555",
+        "manual_cut_override:505,770,1090,1540"
       ]
     },
     {
@@ -3080,10 +3121,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000034.png",
       "output_image": "data/hutter/verse_images/timothy1/006_014_000034.png",
       "crop_box": {
-        "left": 71,
-        "top": 405,
-        "right": 622,
-        "bottom": 818
+        "left": 39,
+        "top": 487,
+        "right": 654,
+        "bottom": 788
       },
       "status": "cropped",
       "notes": [
@@ -3093,11 +3134,12 @@
         "image_warmth:40.2",
         "image_quality:yellowed_scan",
         "hebrew_column:77-616",
-        "analysis_x:115-518",
+        "analysis_x:88-518",
         "dark_threshold:160",
-        "whitespace_threshold:20",
+        "whitespace_threshold:23",
         "content_y:61-1991",
-        "cut_lines:423,800,1229,1553"
+        "cut_lines:423,801,1177,1555",
+        "manual_cut_override:505,770,1090,1540"
       ]
     },
     {
@@ -3108,10 +3150,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000034.png",
       "output_image": "data/hutter/verse_images/timothy1/006_015_000034.png",
       "crop_box": {
-        "left": 71,
-        "top": 782,
-        "right": 622,
-        "bottom": 1247
+        "left": 39,
+        "top": 752,
+        "right": 654,
+        "bottom": 1108
       },
       "status": "cropped",
       "notes": [
@@ -3121,11 +3163,12 @@
         "image_warmth:40.2",
         "image_quality:yellowed_scan",
         "hebrew_column:77-616",
-        "analysis_x:115-518",
+        "analysis_x:88-518",
         "dark_threshold:160",
-        "whitespace_threshold:20",
+        "whitespace_threshold:23",
         "content_y:61-1991",
-        "cut_lines:423,800,1229,1553"
+        "cut_lines:423,801,1177,1555",
+        "manual_cut_override:505,770,1090,1540"
       ]
     },
     {
@@ -3136,10 +3179,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000034.png",
       "output_image": "data/hutter/verse_images/timothy1/006_016_000034.png",
       "crop_box": {
-        "left": 71,
-        "top": 1211,
-        "right": 622,
-        "bottom": 1571
+        "left": 39,
+        "top": 1072,
+        "right": 654,
+        "bottom": 1558
       },
       "status": "cropped",
       "notes": [
@@ -3149,11 +3192,12 @@
         "image_warmth:40.2",
         "image_quality:yellowed_scan",
         "hebrew_column:77-616",
-        "analysis_x:115-518",
+        "analysis_x:88-518",
         "dark_threshold:160",
-        "whitespace_threshold:20",
+        "whitespace_threshold:23",
         "content_y:61-1991",
-        "cut_lines:423,800,1229,1553"
+        "cut_lines:423,801,1177,1555",
+        "manual_cut_override:505,770,1090,1540"
       ]
     },
     {
@@ -3164,10 +3208,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/timothy1/000034.png",
       "output_image": "data/hutter/verse_images/timothy1/006_017_000034.png",
       "crop_box": {
-        "left": 71,
-        "top": 1535,
-        "right": 622,
-        "bottom": 2009
+        "left": 39,
+        "top": 1522,
+        "right": 654,
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -3177,11 +3221,12 @@
         "image_warmth:40.2",
         "image_quality:yellowed_scan",
         "hebrew_column:77-616",
-        "analysis_x:115-518",
+        "analysis_x:88-518",
         "dark_threshold:160",
-        "whitespace_threshold:20",
+        "whitespace_threshold:23",
         "content_y:61-1991",
-        "cut_lines:423,800,1229,1553"
+        "cut_lines:423,801,1177,1555",
+        "manual_cut_override:505,770,1090,1540"
       ]
     },
     {
