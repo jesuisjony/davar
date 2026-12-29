@@ -114,7 +114,17 @@ for (const [language, source_language, strong, meaning, transliterations, expect
       .flatMap((node) => node.children);
     expect(texts).toContain(meaning);
     expect(texts).toContain(headings[language]);
-    expect(texts).toContain(entry.derivation.replace(/^Related:/, related[language]));
+    if (strong === "H7225") {
+      expect(entry.derivation).toBe("from the same as H7218");
+      expect(texts).toContain({
+        en: "from the same as H7218",
+        es: "Del mismo origen que H7218",
+        fr: "De la même origine que H7218",
+      }[language]);
+      if (language !== "en") expect(texts).not.toContain(entry.derivation);
+    } else {
+      expect(texts).toContain(entry.derivation.replace(/^Related:/, related[language]));
+    }
     if (strong === "G3056") expect(texts).toContain(more[language]);
     await act(async () => tree.unmount());
     if (expected) expect(texts).toContain(expected);
