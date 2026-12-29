@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "jude",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:8faf4979e07e9f41",
+      "text_sha256": "5e6742503d6dc24919dd34e73b1419a12c17176ad9ccf558b93b2549abc2cd61",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000002.png",
+        "sha256": "96652d8bafb538083d3f51646963fc413d4c60f9f2e325913ffcca8b22c93a4f"
+      },
+      "rationale": "The first line starts inside a decorated box. Line four has a preservation verb before the closing pronoun. The middle stroke of that verb is broken. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:f22eaa0fbd5db4ae",
+      "text_sha256": "b76d5cb02c8c9aa5e2437ba5cb1de91e1b0a15a42388f93f338a09084ea274e3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000002.png",
+        "sha256": "96652d8bafb538083d3f51646963fc413d4c60f9f2e325913ffcca8b22c93a4f"
+      },
+      "rationale": "The second line consists of one word and the double stop. The first letter on that line has an indistinct lower stroke. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:1ed236c9683e5d72",
+      "text_sha256": "a77d0ade53023ade64fa381de11fd77a828e850c0377bdff08ac40b677bd92cc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000002.png",
+        "sha256": "96652d8bafb538083d3f51646963fc413d4c60f9f2e325913ffcca8b22c93a4f"
+      },
+      "rationale": "The third line starts with the continuation of the joined phrase above it. Thin letters in the middle of that line overlap at the baseline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:bb33d126e5eec9b9",
+      "text_sha256": "6dbf1efad6015b76cb9fa91633707c673a0f83d1990855b43672c310e405e6ae",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000002.png",
+        "sha256": "96652d8bafb538083d3f51646963fc413d4c60f9f2e325913ffcca8b22c93a4f"
+      },
+      "rationale": "Line three has a joined object marker after the verb. The last letters at the left edge of line four have incomplete verticals. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:74837acbb1fc8cc1",
+      "text_sha256": "fd0251f97df630b5db9daaea716f01ddd0e95634a4bc6e0ab31cdc569ad73822",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000004.png",
+        "sha256": "3b889d586e83e0276e05c83c00361d24fab4ebafb43f90bfdce1ac6d68e9ddaf"
+      },
+      "rationale": "Line three includes a parenthesis after the joined divine name. The points inside the name in parentheses run against the heavy strokes. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:31ab6254098efb9f",
+      "text_sha256": "3afe2d52d62d1a8e502957f06797d36ea0a2bc9759435e8fa89d3a386e01287b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000004.png",
+        "sha256": "3b889d586e83e0276e05c83c00361d24fab4ebafb43f90bfdce1ac6d68e9ddaf"
+      },
+      "rationale": "A join follows the object marker on line one. The middle letters of the noun after the next object marker on line two have broken outlines. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:bc95c506e1d3d04d",
+      "text_sha256": "d4dbb3aa42435748f3ec325845dd73cd708994f26e38a34b191cb689258a2ed2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000004.png",
+        "sha256": "3b889d586e83e0276e05c83c00361d24fab4ebafb43f90bfdce1ac6d68e9ddaf"
+      },
+      "rationale": "The first line joins ki to the city name. The final letters of the long word after asher on line two are faint near the foot. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:f9f436ac20683059",
+      "text_sha256": "187cead6071b30402d1aceb41c350b655158e73225d18afaf9cac568e6975c47",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000004.png",
+        "sha256": "3b889d586e83e0276e05c83c00361d24fab4ebafb43f90bfdce1ac6d68e9ddaf"
+      },
+      "rationale": "The second line joins the object marker to the flesh noun. The short word starting that line has incomplete verticals. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:1d2b250648feba99",
+      "text_sha256": "e1024659d7961fceb4b7fefafb2985d9529a8dc3b5af19f62d1cc6081a1120c7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000004.png",
+        "sha256": "3b889d586e83e0276e05c83c00361d24fab4ebafb43f90bfdce1ac6d68e9ddaf"
+      },
+      "rationale": "The last line ends with the article and the adversary noun. The middle strokes of the verb before the preposition on line two are indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:753b2197f241dde7",
+      "text_sha256": "7a214cdf333390b5d31ca5c98d9048b4eb479be97f5921627a909878860619f1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000006.png",
+        "sha256": "a4a14cab72b1edc8b721ed48950a959c401078c0d0bcdc2a7861c3560b2b61fb"
+      },
+      "rationale": "The first line joins the object marker to asher. The final letter of the word before the comparison on line two is faint at the baseline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:0169e74c69e67965",
+      "text_sha256": "830a8ec91993b60d978e57b72b825673f6ce137a9de14acf93d2bcf94e4ecb70",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000006.png",
+        "sha256": "a4a14cab72b1edc8b721ed48950a959c401078c0d0bcdc2a7861c3560b2b61fb"
+      },
+      "rationale": "The first line joins ki to the road phrase. The two similar forms before the name on line two have thin interior strokes that disappear into the background. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:c18c9ceac988176b",
+      "text_sha256": "41a4f62e85d39d28054bbfc169d57826fe82e2f5c464d73dcf09d71120cac308",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000006.png",
+        "sha256": "a4a14cab72b1edc8b721ed48950a959c401078c0d0bcdc2a7861c3560b2b61fb"
+      },
+      "rationale": "Line three ends with a join continued by the water noun. The middle of the following long word on line four is obscured by show-through. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:5b2469cc91fc854a",
+      "text_sha256": "153bea39cdb1c6280c4f3bdaec828bc9555925c0417bb47f9022d990aaa691cf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000006.png",
+        "sha256": "a4a14cab72b1edc8b721ed48950a959c401078c0d0bcdc2a7861c3560b2b61fb"
+      },
+      "rationale": "A long rule separates the opening noun from the sea noun. The leading outlined letter on the second line has a broken right edge. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:a2b420ce012b0b2c",
+      "text_sha256": "c4388b1165ffefcef41f9a3b41ab802299964b7f83f852d0e5e0aab38ba99f3f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000006.png",
+        "sha256": "a4a14cab72b1edc8b721ed48950a959c401078c0d0bcdc2a7861c3560b2b61fb"
+      },
+      "rationale": "Line one joins the preposition to the demonstrative. The first letter of the following name has an incomplete upper corner. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:8f5817c49c67a8d5",
+      "text_sha256": "d9f3fb32fc335e02b80fee6b3eb1d52685a7dccfcf73a7004f3c1f00560aaee4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000008.png",
+        "sha256": "5c8008e66eecc426267d8c71d51874cb33b20d4b4b4b7c1e9d0dfa46031279d6"
+      },
+      "rationale": "Line three begins with kol joined to the deeds noun. Line four has two successive joins. The lower dots in the first noun after these joins are faint. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:4af4a6add2af1219",
+      "text_sha256": "c529fdccd36fc74715615712fb4c69d1cf4e2e59acc9eed1e323ef0b3cf0b6e7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000008.png",
+        "sha256": "5c8008e66eecc426267d8c71d51874cb33b20d4b4b4b7c1e9d0dfa46031279d6"
+      },
+      "rationale": "Line one ends with a broken word continued at the right of line two. The strokes next to the break are lost against the background. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:fba412b3d5d27677",
+      "text_sha256": "5c9fc21744a14064f4247839f78abe2280e6d745c9b8c6372d3a3f7502ef9303",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000008.png",
+        "sha256": "5c8008e66eecc426267d8c71d51874cb33b20d4b4b4b7c1e9d0dfa46031279d6"
+      },
+      "rationale": "Line one prints a remembrance verb before the words noun. The first letters of the title on line three are faint and the points touch the outlines. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:f5e8b0a349325a04",
+      "text_sha256": "7d2fb6fbc9af3f96feffa2df14d9c9cb4e1e8b2be6bc018ff950a8a8b342e9b2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000008.png",
+        "sha256": "5c8008e66eecc426267d8c71d51874cb33b20d4b4b4b7c1e9d0dfa46031279d6"
+      },
+      "rationale": "The time expression continues across the first line break. The narrow strokes in the walking verb at the end of line two are interrupted. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:914e228a77bb4596",
+      "text_sha256": "ba7bf1e861c179dedd15b175d6746de0d5ce3580667c47d9b2782137f627601f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000008.png",
+        "sha256": "5c8008e66eecc426267d8c71d51874cb33b20d4b4b4b7c1e9d0dfa46031279d6"
+      },
+      "rationale": "The second line has a horizontal join before the souls noun. The narrow letters at the start of this line have incomplete outlines. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:fef0746e2e90a94f",
+      "text_sha256": "3dd5d905dbf213a62ada107afa63198198068026d9140381876a6de80d6aa445",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000008.png",
+        "sha256": "5c8008e66eecc426267d8c71d51874cb33b20d4b4b4b7c1e9d0dfa46031279d6"
+      },
+      "rationale": "The object marker crosses the first line break. The second line joins the preposition to the faith noun. Its internal points merge with the thin outlines. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:68c5b33d1c106d6d",
+      "text_sha256": "635456d9f5b21b4edad9f0436d2336ec650065dbdf61f4c6ff446aa8d9512c1b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000010.png",
+        "sha256": "6f8b07309284a1c62060661f44e18c7b3a2af77f73e0ddd6240cf954794cf621"
+      },
+      "rationale": "A join follows the object marker on line one. Line two has another join before the mercy noun. The lower dots under the second word of that line are crowded. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:f675c5b94ad9c95e",
+      "text_sha256": "2fe60e75d9447738603a77f2e07e8b5e86ed86eccce9001127f17bbdcefeafc9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000010.png",
+        "sha256": "6f8b07309284a1c62060661f44e18c7b3a2af77f73e0ddd6240cf954794cf621"
+      },
+      "rationale": "The middle pair on line one has a long join. The first word on line one has a thin initial stroke and a broken outline above the following point. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:e63207ebda04289b",
+      "text_sha256": "c9752fff92fe69fd3853a1ca32632d2786b033fd7c08680c2fb28435adcb38c1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000010.png",
+        "sha256": "6f8b07309284a1c62060661f44e18c7b3a2af77f73e0ddd6240cf954794cf621"
+      },
+      "rationale": "Line two ends with a join to the garment noun. Its middle verb has a narrow outlined letter with an indistinct lower edge. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:a29b0f8942aeb035",
+      "text_sha256": "240e503d1b2baaf89911e90807794afe35d64a81826eb55ba1f2f89265bf2b0c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000010.png",
+        "sha256": "6f8b07309284a1c62060661f44e18c7b3a2af77f73e0ddd6240cf954794cf621"
+      },
+      "rationale": "The parenthetical phrase starts on line four and closes after the double stop on line five. The internal marks of the first word within the parentheses are faint. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:c8d08f8203524633",
+      "text_sha256": "17f7b67da8cc20322cc99f1a074f90ddee45574ac22521ecf6e456dd11e5c90c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/jude/000010.png",
+        "sha256": "6f8b07309284a1c62060661f44e18c7b3a2af77f73e0ddd6240cf954794cf621"
+      },
+      "rationale": "The last two lines have separate joins after kol. The narrow outlined letters in the first parenthesis at the start of line three have lost their lower contours. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    }
+  ]
+}

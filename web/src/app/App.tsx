@@ -51,6 +51,8 @@ export default function App() {
 		besorahTextVersion,
 		besorahLanguage,
 		setBesorahLanguage,
+		interlinear,
+		setInterlinear,
 		greekAvailable,
 		t,
 		showQumran,
@@ -319,6 +321,8 @@ export default function App() {
 							onLanguageChange={setLanguage}
 							besorahLanguage={besorahLanguage}
 							onBesorahLanguageChange={setBesorahLanguage}
+							interlinear={interlinear}
+							onInterlinearChange={setInterlinear}
 							greekAvailable={greekAvailable}
 							besorahTextVersion={besorahTextVersion}
 							onBesorahTextVersionChange={handleBesorahTextVersionChange}
@@ -359,6 +363,8 @@ export default function App() {
 							onLanguageChange: setLanguage,
 							besorahLanguage,
 							onBesorahLanguageChange: setBesorahLanguage,
+							interlinear,
+							onInterlinearChange: setInterlinear,
 							greekAvailable,
 							besorahTextVersion,
 							onBesorahTextVersionChange: handleBesorahTextVersionChange,
@@ -402,6 +408,7 @@ export default function App() {
 								<div ref={verseContent} className="verse-panel-inner relative">
 									{currentVerseData ? (
 										<VerseDisplay
+											interlinear={interlinear}
 											onCommentary={askAboutVerse}
 											hebrewText={
 												currentVerseData.source_language === "greek"
@@ -645,6 +652,7 @@ export default function App() {
 														senseMeanings={wordSenseMeanings}
 														fullerMeanings={wordFullerMeanings}
 														studyMeanings={wordStudyMeanings}
+														derivation={wordAnalysisForCard?.derivation}
 														root={wordAnalysisForCard?.root}
 														rootTransliteration={
 															language === "en"
@@ -834,6 +842,7 @@ export default function App() {
 								senseMeanings={selectedWordSenseMeanings}
 								fullerMeanings={selectedWordFullerMeanings}
 								studyMeanings={selectedWordStudyMeanings}
+								derivation={selectedWordAnalysis?.derivation}
 								root={selectedWordAnalysis?.root}
 								rootTransliteration={
 									language === "en"

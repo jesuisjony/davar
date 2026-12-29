@@ -1,5 +1,5 @@
 interface OnboardingWordHintProps {
-	word: string;
+	word: React.ReactNode;
 	isActive: boolean;
 	isPressed?: boolean;
 	onClick: () => void;

@@ -1,3 +1,4 @@
+import type { useInterlinear } from "../features/reader/useInterlinear";
 import { useTranslation } from "../hooks/useTranslation";
 import type { VerseResponse, WordResponse } from "../services/verseService";
 import {
@@ -24,6 +25,7 @@ interface FullChapterViewProps {
 	language: "en" | "es" | "he" | "fr";
 	hebrewOnly: boolean;
 	translationOnly?: boolean;
+	renderInterlinear?: ReturnType<typeof useInterlinear>;
 	seferMode?: boolean;
 	onWordClick: (
 		word: WordResponse,
@@ -44,6 +46,7 @@ export function FullChapterView({
 	language,
 	hebrewOnly,
 	translationOnly = false,
+	renderInterlinear,
 	seferMode = false,
 	onWordClick,
 	onWordHover,
@@ -156,6 +159,7 @@ export function FullChapterView({
 			{
 				text: string;
 				span: number;
+				strong?: string;
 			}
 		>();
 		verse.dss?.forEach((variant) => {
@@ -167,6 +171,7 @@ export function FullChapterView({
 				return;
 			dssMap.set(variant.position, {
 				text: variant.dss_word,
+				strong: variant.dss_strong,
 				span: countMasoreticVariantSpan(variant.masoretic_word),
 			});
 		});
@@ -210,6 +215,11 @@ export function FullChapterView({
 				displayText = removeSofPasukForDisplay(displayText);
 			}
 
+			const wordContent = renderInterlinear?.(
+				displayText,
+				variantEntry ? variantEntry.strong : word.strong ?? word.lemma,
+			) ?? displayText;
+
 			// Always compare against the original Masoretic word text, not the
 			// display text which may be a DSS variant.
 			const normalizedWord = normalizeForMatch(word.text);
@@ -245,7 +255,7 @@ export function FullChapterView({
 								: undefined
 						}
 					>
-						{displayText}
+						{wordContent}
 					</button>
 					{wordIdx < verse.words.length - 1 && " "}
 				</span>

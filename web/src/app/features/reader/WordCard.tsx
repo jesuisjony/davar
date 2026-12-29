@@ -48,6 +48,7 @@ interface WordCardProps {
 	studyMeanings?: string[];
 	/** @deprecated Prefer sense/fuller/study; kept for older callers. */
 	secondaryMeanings?: string[];
+	derivation?: string;
 	root?: string;
 	rootTransliteration?: string;
 	rootMeaning?: string;
@@ -132,6 +133,7 @@ export function WordCard({
 	fullerMeanings = [],
 	studyMeanings = [],
 	secondaryMeanings = [],
+	derivation,
 	root,
 	rootTransliteration,
 	rootMeaning,
@@ -706,7 +708,7 @@ export function WordCard({
 														whiteSpace: "normal",
 													}}
 												>
-													{formatMeaning(item.value).replace(/\//g, "")}
+													{formatMeaning(item.value)}
 												</span>
 											))}
 										</div>
@@ -726,7 +728,7 @@ export function WordCard({
 														color: "var(--text-primary)",
 													}}
 												>
-													{formatMeaning(item.value).replace(/\//g, "")}
+													{formatMeaning(item.value)}
 												</span>
 											))}
 										</div>
@@ -774,10 +776,7 @@ export function WordCard({
 																		textAlign: "start",
 																	}}
 																>
-																	{formatMeaning(item.value).replace(
-																		/\//g,
-																		"",
-																	)}
+																	{formatMeaning(item.value)}
 																</div>
 															))}
 														</div>
@@ -803,10 +802,7 @@ export function WordCard({
 																		textAlign: "start",
 																	}}
 																>
-																	{formatMeaning(item.value).replace(
-																		/\//g,
-																		"",
-																	)}
+																	{formatMeaning(item.value)}
 																</div>
 															))}
 														</div>
@@ -907,7 +903,7 @@ export function WordCard({
 															color: "var(--text-primary)",
 														}}
 													>
-														{formatMeaning(item.value).replace(/\//g, "")}
+														{formatMeaning(item.value)}
 													</span>
 												))}
 											</div>
@@ -918,9 +914,18 @@ export function WordCard({
 						</div>
 					) : null}
 
-					{/* Root Section */}
-					{/* Root Section — always show; if no root, show ALREADY ROOT */}
-					{sourceLanguage !== "greek" && (
+					{derivation?.trim() && (
+						<section className="space-y-2 pb-6">
+							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
+								{t("wordCard.derivation")}
+							</h3>
+							<p dir="auto" className="text-[15px] leading-relaxed">
+								{derivation}
+							</p>
+						</section>
+					)}
+
+					{(hasRootInfo || (sourceLanguage !== "greek" && !derivation)) && (
 					<div className="pb-6">
 						<h3
 							className="mb-4"
@@ -933,7 +938,7 @@ export function WordCard({
 								textTransform: "uppercase",
 							}}
 						>
-							{t("wordCard.root")}
+							{t(hasRootInfo && !derivation ? "wordCard.derivation" : "wordCard.root")}
 						</h3>
 						<div className="space-y-2">
 							{hasRootInfo ? (
@@ -1108,7 +1113,7 @@ export function WordCard({
 												whiteSpace: "normal",
 											}}
 										>
-											{formatMeaning(item.value).replace(/\//g, "")}
+											{formatMeaning(item.value)}
 										</span>
 									))}
 								</div>

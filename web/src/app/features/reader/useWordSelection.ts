@@ -462,7 +462,7 @@ export function useWordSelection({
 						? await loadGreekLexiconEntry(strongPart, language)
 						: await loadLexiconEntry(
 								strongPart,
-								language === "es" ? "es" : "en",
+								language === "he" ? "en" : language,
 							);
 				if (!isCurrentRequest()) {
 					return;
@@ -545,7 +545,7 @@ export function useWordSelection({
 			try {
 				const analysis = await loadLexiconEntry(
 					strongPart,
-					language === "es" ? "es" : "en",
+					language === "he" ? "en" : language,
 				);
 				if (!isCurrentRequest()) {
 					return;

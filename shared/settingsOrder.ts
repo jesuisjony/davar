@@ -20,6 +20,7 @@ export type SharedSettingId =
 	| "theme"
 	| "language"
 	| "besorahLanguage"
+	| "interlinear"
 	| "besorahTextVersion"
 	| "calendarDayPill"
 	| "fullChapter"
@@ -31,6 +32,7 @@ export const SHARED_SETTINGS_ORDER: readonly SharedSettingId[] = [
 	"theme",
 	"language",
 	"besorahLanguage",
+	"interlinear",
 	"besorahTextVersion",
 	"calendarDayPill",
 	"fullChapter",

@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "john2",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:260d286318a382a8",
+      "text_sha256": "117f16a718c7f53b3356317148f76eb851703183eca3b72e66a857ddaebfa164",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "A framed he opens the first line. The dark lower edge of the initial obscures its point. The last line joins kol to the following participle. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:e4f664d6356eaa88",
+      "text_sha256": "117f16a718c7f53b3356317148f76eb851703183eca3b72e66a857ddaebfa164",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "A framed he opens the first line. The dark lower edge of the initial obscures its point. The last line joins kol to the following participle. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:09692870c9bc1fa5",
+      "text_sha256": "1a4d3ac06b6e886643ec0b110e035c5e3b5b3d6fb6b24981ef2590d19c969fb5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "The first line ends with a final taw after dalet. The small upper point in that outlined word is hard to distinguish from the background lettering. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:bd3f53b8de377d4f",
+      "text_sha256": "61cb123c86aef82d3c13b7cf4b1716e199eb2e6b3b89370de988d713c88f0977",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "A long rule joins the opening pair. The dots under the thin strokes of the second divine title on line two bleed into the outline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:1330c5c6ed40bcda",
+      "text_sha256": "61cb123c86aef82d3c13b7cf4b1716e199eb2e6b3b89370de988d713c88f0977",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "A long rule joins the opening pair. The dots under the thin strokes of the second divine title on line two bleed into the outline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:6b741ff77dccf557",
+      "text_sha256": "2b19f393faee70601a3ff870161029e961ec5d99a61a50932a992635c64c1839",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "Line three ends with a join after min. The point beside the narrow yod in the first word of line two meets the descending stroke. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:6713a80ef9f9eef9",
+      "text_sha256": "2b19f393faee70601a3ff870161029e961ec5d99a61a50932a992635c64c1839",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "Line three ends with a join after min. The point beside the narrow yod in the first word of line two meets the descending stroke. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:62031cb0658118e0",
+      "text_sha256": "c58248bed3a2c02cd062ebc6328042add162dd28aaad8d12fbab4ad7eb8e9405",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "The object marker at the left of line two carries a join across the line break. The dots under the middle of the preceding address are crowded against the descender. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:6de5eee9ff0a1257",
+      "text_sha256": "c58248bed3a2c02cd062ebc6328042add162dd28aaad8d12fbab4ad7eb8e9405",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000002.png",
+        "sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02"
+      },
+      "rationale": "The object marker at the left of line two carries a join across the line break. The dots under the middle of the preceding address are crowded against the descender. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:3540a468aab08228",
+      "text_sha256": "bbb476bcb6a493fa252ef5a5b49ae983abf2aa4536838eacda16310c7d69f50c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "Line three prints kaf and final mem at the end of the comparison. The dots under the adjacent outlined strokes in the first word of line two are indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:14875f71e3b648c2",
+      "text_sha256": "bbb476bcb6a493fa252ef5a5b49ae983abf2aa4536838eacda16310c7d69f50c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "Line three prints kaf and final mem at the end of the comparison. The dots under the adjacent outlined strokes in the first word of line two are indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:0f5dd5d7c9404510",
+      "text_sha256": "0c913fd1318f8d6b104e6672fe1298d56e9d5383a8232356e6509317d9f89b4c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The opening join reaches the mem. The internal point of the outlined taw in the confession verb on line two cannot be separated from the broken type. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:ae108459ef532d57",
+      "text_sha256": "0c913fd1318f8d6b104e6672fe1298d56e9d5383a8232356e6509317d9f89b4c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The opening join reaches the mem. The internal point of the outlined taw in the confession verb on line two cannot be separated from the broken type. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:0d397fe3b301a5b2",
+      "text_sha256": "b06bb38abd6611d5d6936de8e2647b819aa60eee2465fb3785d912033f0dcfb1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "A horizontal stroke carries mah across the first line break. The upper dot by the narrow stroke of the opening verb blends with the head of the letter. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:bde7fde81fd82635",
+      "text_sha256": "b06bb38abd6611d5d6936de8e2647b819aa60eee2465fb3785d912033f0dcfb1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "A horizontal stroke carries mah across the first line break. The upper dot by the narrow stroke of the opening verb blends with the head of the letter. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:89e9d9278dcbfc08",
+      "text_sha256": "66f762da91eb27c23a9e401dadcb28f509f1d21d7736e0d44a64642f292e3e0a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The repeated form ends with two dalets on lines one and three. The lower points at the second dalet of the first occurrence meet the background impression. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:830a27f3a4c87992",
+      "text_sha256": "66f762da91eb27c23a9e401dadcb28f509f1d21d7736e0d44a64642f292e3e0a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The repeated form ends with two dalets on lines one and three. The lower points at the second dalet of the first occurrence meet the background impression. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:8949dc8f62241e11",
+      "text_sha256": "9383d419b457e8c8a4229896a35ac7d26db08d9fb6b9b88e5abf9df6a4df7c3b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The object marker joins the teaching noun on line two. The point inside the thin initial taw of the taking verb on line three merges with the outline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:294aea19f38bf9d0",
+      "text_sha256": "9383d419b457e8c8a4229896a35ac7d26db08d9fb6b9b88e5abf9df6a4df7c3b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The object marker joins the teaching noun on line two. The point inside the thin initial taw of the taking verb on line three merges with the outline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:41db04e711394fba",
+      "text_sha256": "bf05eb9e2cc47987d85c55615a380001f8b2f80266f789d7591164eda93bbc1f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The parenthesis starts after the evil deeds on line two. The last line prints the four-letter name without clearly recoverable vowel marks. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:32059f19b42e5603",
+      "text_sha256": "bf05eb9e2cc47987d85c55615a380001f8b2f80266f789d7591164eda93bbc1f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000004.png",
+        "sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee"
+      },
+      "rationale": "The parenthesis starts after the evil deeds on line two. The last line prints the four-letter name without clearly recoverable vowel marks. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:5d7ac1eb5df50e3f",
+      "text_sha256": "3a3c42590c81ff49b3767b03a1a8cfc2add41d2fdebebee5383ae343e1fe8986",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000006.png",
+        "sha256": "9c528a98e90fd1acb0bf984a2a8cbaae313abd4fd39f1cbcfdda9ee9337d6f53"
+      },
+      "rationale": "The join after ki crosses the second line break. Reverse printing shows through the thin strokes and points of the opening word on line one. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:1a76758ee00dba02",
+      "text_sha256": "3a3c42590c81ff49b3767b03a1a8cfc2add41d2fdebebee5383ae343e1fe8986",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000006.png",
+        "sha256": "9c528a98e90fd1acb0bf984a2a8cbaae313abd4fd39f1cbcfdda9ee9337d6f53"
+      },
+      "rationale": "The join after ki crosses the second line break. Reverse printing shows through the thin strokes and points of the opening word on line one. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:808c2c6c842bf1a7",
+      "text_sha256": "359c419a94048230d817b8d6a2a911b33955d2be8a6e7252622683622aa31041",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000006.png",
+        "sha256": "9c528a98e90fd1acb0bf984a2a8cbaae313abd4fd39f1cbcfdda9ee9337d6f53"
+      },
+      "rationale": "Line two ends in amen and a double stop. The faint dots by the final kaf of the sister noun on line one overlap the reverse impression. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:d5413299217830c4",
+      "text_sha256": "359c419a94048230d817b8d6a2a911b33955d2be8a6e7252622683622aa31041",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john2/000006.png",
+        "sha256": "9c528a98e90fd1acb0bf984a2a8cbaae313abd4fd39f1cbcfdda9ee9337d6f53"
+      },
+      "rationale": "Line two ends in amen and a double stop. The faint dots by the final kaf of the sister noun on line one overlap the reverse impression. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+import { afterEach, expect, mock, test } from "bun:test";
+import { join } from "node:path";
+import { greekChapterPath } from "@davar/shared/greekBesorah";
+import { interlinearGlossesPath } from "@davar/shared/staticDataPaths";
+import { resolveGloss } from "../services/interlinear";
+import { resetStaticDataFetchCaches } from "../services/staticDataFetch";
+import type { VerseResponse } from "../services/verseService";
+import { installTestDom } from "../testDom";
+import { VerseDisplay } from "./VerseDisplay";
+
+installTestDom("http://localhost:5300/genesis/1/1");
+const { act, cleanup, fireEvent, render } = await import(
+	"@testing-library/react"
+);
+const originalFetch = globalThis.fetch;
+afterEach(() => {
+	cleanup();
+	globalThis.fetch = originalFetch;
+	resetStaticDataFetchCaches();
+});
+
+test("glosses handle prefixes, padded Strong's numbers and missing translations", () => {
+	const entries = {
+		H7225: { en: "beginning", fr: "commencement" },
+		H430: { en: "God", es: " " },
+		G0746: { es: "principio" },
+		G20447: { en: "stoppage" },
+	};
+	expect(resolveGloss(entries, "Hb/H7225", "fr")).toBe("commencement");
+	expect(resolveGloss(entries, "Hb/H7225", "he")).toBe("beginning");
+	expect(resolveGloss(entries, " h0430 ", "es")).toBe("God");
+	expect(resolveGloss(entries, "g746", "es")).toBe("principio");
+	expect(resolveGloss(entries, "G20447", "fr")).toBe("stoppage");
+	expect(resolveGloss(entries, "Hb", "en")).toBeUndefined();
+});
+
+const asset = (path: string) =>
+	Bun.file(join(import.meta.dir, "../../../public/data", path)).json();
+
+for (const book of ["genesis", "john"] as const) {
+	test(`${book} 1:1 pairs every word with a clickable localized gloss in verse and chapter mode`, async () => {
+		const greek = book === "john";
+		const source: VerseResponse = greek
+			? (await asset(greekChapterPath(book, 1))).verses[0]
+			: (await asset("oe/genesis/1.json"))[0];
+		const glosses = await asset(interlinearGlossesPath());
+		let loads = 0;
+		globalThis.fetch = Object.assign(
+			async (input: RequestInfo | URL) => {
+				if (String(input).includes(interlinearGlossesPath())) {
+					loads++;
+					return Response.json(glosses);
+				}
+				return Response.json({});
+			},
+			{ preconnect: originalFetch.preconnect },
+		);
+		const onWordClick = mock();
+		const words = source.words.map((word, position) => ({ ...word, position }));
+		const sourceLanguage: "greek" | "hebrew" = greek ? "greek" : "hebrew";
+		const props = {
+			book,
+			bookName: book,
+			bookNameHebrew: "",
+			chapter: 1,
+			verseNumber: 1,
+			verseRef: `${book} 1:1`,
+			hebrewText: source.text ?? source.hebrew,
+			translation: "",
+			words,
+			sourceLanguage,
+			onWordClick,
+			chapterVerses: [{ ...source, words, source_language: sourceLanguage }],
+		};
+		const view = render(<VerseDisplay {...props} language="en" />);
+		const originals = Array.from(
+			view.container.querySelectorAll("button"),
+			(button) => button.textContent,
+		);
+		view.rerender(
+			<VerseDisplay {...props} language="en" interlinear translationOnly />,
+		);
+		await act(async () => {});
+		expect(view.container.querySelector("button")).toBeNull();
+		expect(loads).toBe(0);
+		for (const showFullChapter of [false, true]) {
+			for (const language of ["en", "es", "fr"] as const) {
+				view.rerender(
+					<VerseDisplay
+						{...props}
+						language={language}
+						interlinear
+						showOnboardingHint
+						showFullChapter={showFullChapter}
+					/>,
+				);
+				await view.findAllByText(
+					greek ? glosses.G1722[language] : glosses.H7225[language],
+				);
+				const buttons = view.container.querySelectorAll("button");
+				expect(buttons.length).toBe(words.length);
+				for (const [index, word] of words.entries()) {
+					const gloss = buttons[index].querySelector('[dir="ltr"]');
+					expect(gloss?.textContent).toBe(
+						glosses[word.strong?.split("/").at(-1) ?? ""][language],
+					);
+					if (!gloss) throw new Error("Missing gloss");
+					expect(gloss.previousElementSibling?.textContent).toBe(
+						originals[index],
+					);
+					fireEvent.click(gloss);
+					expect(onWordClick).toHaveBeenLastCalledWith(word, {
+						chapter: 1,
+						verse: 1,
+					});
+				}
+			}
+		}
+		view.rerender(<VerseDisplay {...props} language="en" />);
+		expect(view.container.querySelector("button")?.textContent).toBe(
+			originals[0],
+		);
+		expect(loads).toBe(1);
+	});
+}

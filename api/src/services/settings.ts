@@ -6,6 +6,7 @@ export const SETTING_KEYS = [
 	"hebrewFontScale",
 	"besorahTextVersion",
 	"besorahLanguage",
+	"interlinear",
 	"showQumran",
 	"showFullChapter",
 	"seferMode",
@@ -22,7 +23,7 @@ export function validSetting(key: string, value: unknown): boolean {
 		case "themeMode":
 			return value === "light" || value === "dark";
 		case "language":
-			return value === "en" || value === "es" || value === "he";
+			return value === "en" || value === "es" || value === "he" || value === "fr";
 		case "besorahTextVersion":
 			return value === "delitzsch" || value === "hutter";
 		case "besorahLanguage":

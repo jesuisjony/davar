@@ -175,6 +175,20 @@ describe("account", () => {
 		).toBe("1990-05-20");
 	});
 
+	test("French readers can save Interlinear and reload it from their account", async () => {
+		const { app } = makeTestContext();
+		const headers = await authHeaders(await identifiedUser());
+		const settings = { language: "fr", interlinear: true };
+		const saved = await app.request("/api/v1/account/settings", {
+			method: "PATCH",
+			headers,
+			body: JSON.stringify({ settings, version: 0 }),
+		});
+		expect(saved.status).toBe(200);
+		const account = await app.request("/api/v1/account", { headers });
+		expect(await account.json()).toMatchObject({ settings });
+	});
+
 	test("settings keep versions and text-mode dependencies", async () => {
 		const { app } = makeTestContext();
 		const userId = await identifiedUser();
