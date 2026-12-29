@@ -32,3 +32,7 @@ The audit compares each cell with 524711496 and draws 200 pairs uniformly withou
 [Review results](1165729930/review-summary.md) for seed 1165729930 show 15 flags in 200 pairs (7.5%). This exceeds the target of at most four flags. The OT contributed nine flags in 134 pairs and the NT six in 66. Only item 62, Judges 10:9 at index 9, differed from the starting build. It passed.
 
 A perfect correction of 670 errors would reduce the corpus rate by at most 0.17 percentage points. The difference between the two samples cannot establish a regression or an improvement. At the baseline point estimate, reaching 2% would require roughly 18,100 net corrections. Two more rounds at this size would still fall well short. A wider pass would need to validate agreement against translated nouns, including nonadjacent modifiers, and evaluate preposition and pronoun roles across the corpus.
+
+## Production
+
+[Release 1.92.3](https://github.com/jesuisjony/davar/pull/773) merged automatically as 223350d72c1898e35f1df7cd45a5afcb5cca5868. [GitHub recorded success](https://github.com/jesuisjony/davar/actions/runs/52620374422) for deployment 8943079801. The [live comparison](production.txt) confirms byte-identical John, Mark, Genesis and Romans JSON on davar.bible and origin/main. French and Spanish interlinear glosses rendered at 1280×900 and 390×844 for John 1:1, Mark 11:2, Genesis 1:10 and Romans 8:28.
