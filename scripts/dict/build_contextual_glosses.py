@@ -35,6 +35,15 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("psalms", 42, 9, 10): ("au Dieu de", "al Dios de"),
+    ("psalms", 78, 60, 6): ("parmi les hommes", "entre los hombres"),
+    ("genesis", 47, 17, 17): ("avec de la nourriture", "con comida"),
+    ("joshua", 15, 21, 3): ("à l’extrémité", "en el extremo"),
+    ("matthew", 27, 4, 6): ("eux", "ellos"),
+    ("revelation", 12, 4, 7): ("tiers", "tercio"),
+    ("hebrews", 2, 14, 13): ("aux", "de las"),
+    ("hebrews", 2, 14, 14): ("mêmes choses", "mismas cosas"),
+    ("leviticus", 4, 27, 9): ("un", "uno"),
     ("esther", 1, 12, 14): ("brûlait", "ardía"),
     ("exodus", 30, 13, 9): ("selon le sicle de", "según el siclo de"),
     ("timothy1", 3, 8, 7): ("au vin", "al vino"),
@@ -631,7 +640,8 @@ def noun_phrase(strong, morph, sense):
             fr = "d’" + fr[3:]
         elif pf == "de" and not article and vowel:
             fr = "d’" + fr[3:]
-        es = es.replace("de el ", "del ").replace("a el ", "al ")
+        es = re.sub(r"^de el ", "del ", es)
+        es = re.sub(r"^a el ", "al ", es)
     if construct:
         return fr + " de", es + " de"
     return fr, es
