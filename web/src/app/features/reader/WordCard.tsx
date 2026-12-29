@@ -409,9 +409,17 @@ function WordCardContent({
 	const activeStrongNumber = isQumranTab
 		? displayedData.qumranStrong
 		: (strongNumber ?? entry?.strong);
+	const qumranSenses = isQumranTab
+		? orderedSenses(displayedData.qumranMeanings ?? [])
+		: [];
+	const masoreticTransliteration =
+		displayedData.transliteration ?? entry?.transliteration;
 	const activeTransliteration = isQumranTab
-		? (displayedData.qumranTransliteration ?? displayedData.transliteration)
-		: (displayedData.transliteration ?? entry?.transliteration);
+		? (displayedData.qumranTransliteration ??
+			(activeStrongNumber && activeStrongNumber === strongNumber
+				? masoreticTransliteration
+				: undefined))
+		: masoreticTransliteration;
 	const compactHeader = interlinear && !isQumranTab;
 	const lemma =
 		entry?.lemma &&
@@ -1146,14 +1154,14 @@ function WordCardContent({
 						>
 							{isQumranLoading ? (
 								t("wordCard.loadingDefinitions")
-							) : displayedData.qumranMeanings?.length ? (
+							) : qumranSenses.length ? (
 								<ol className="mx-auto w-fit list-decimal space-y-2 ps-6 text-start text-[15px]">
-									{orderedSenses(displayedData.qumranMeanings).map((sense) => (
+									{qumranSenses.map((sense) => (
 										<li key={sense}>{formatMeaning(sense)}</li>
 									))}
 								</ol>
 							) : (
-								t("wordCard.noMeanings")
+								labels.empty
 							)}
 						</div>
 					</div>
@@ -1276,7 +1284,7 @@ function WordCardContent({
 					</div>
 				</div>
 			) : null}
-			{interlinear ? (
+			{interlinear && !isQumranTab ? (
 				<details className="space-y-4 text-center pb-6">
 					<summary className="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
 						{t("wordCard.instances")}
