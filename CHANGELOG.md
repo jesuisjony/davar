@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.92.2](https://github.com/jesuisjony/davar/compare/v1.92.1...v1.92.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **interlinear:** replay reviewed French and Spanish model glosses ([#769](https://github.com/jesuisjony/davar/issues/769)) ([4811555](https://github.com/jesuisjony/davar/commit/4811555b086785f4dc947499aff08824b068714e))
+
 ## [1.92.1](https://github.com/jesuisjony/davar/compare/v1.92.0...v1.92.1) (2026-12-29)
 
 
