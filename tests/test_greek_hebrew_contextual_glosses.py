@@ -134,3 +134,18 @@ def test_qere_preserves_written_slot_and_following_words():
     assert verse[11] is None
     assert verse[12] == ["his tent", "sa tente", "su tienda"]
     assert [token[0] for token in verse[13:17]] == ["at the beginning", "between", "Beth-", "el"]
+
+
+@pytest.mark.parametrize(
+    "book,verse,index,expected",
+    [
+        ("jeremiah", "7:31", 4, ["est dans la vallée de", "está en el valle de"]),
+        ("kings2", "16:3", 1, ["dans le chemin de", "en el camino de"]),
+        ("kings2", "3:25", 22, ["et ils l’ont entourée", "y la rodearon"]),
+        ("romans", "3:24", 3, ["sa", "su"]),
+        ("timothy1", "4:7", 2, ["profanes", "profanos"]),
+    ],
+)
+def test_contextual_agreement(book, verse, index, expected):
+    rows = json.loads((INTERLINEAR / f"books/{book}.json").read_bytes())
+    assert rows[verse][index][1:] == expected
