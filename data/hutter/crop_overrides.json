@@ -390,25 +390,249 @@
     }
   },
   "hebrews": {
+    "000002.png": {
+      "content_y": [457, 2019],
+      "cut_lines": [810, 966, 1397, 1618],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 1:1 to 1:5."
+    },
+    "000004.png": {
+      "content_y": [62, 1993],
+      "cut_lines": [353, 661, 937, 1235, 1459, 1652],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 1:6 to 1:12."
+    },
+    "000006.png": {
+      "content_y": [48, 1978],
+      "cut_lines": [444, 806, 1183, 1450],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 1:13 to 2:3."
+    },
+    "000008.png": {
+      "content_y": [59, 1979],
+      "cut_lines": [423, 664, 899, 1165, 1538],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 2:4 to 2:9."
+    },
+    "000010.png": {
+      "content_y": [66, 1999],
+      "cut_lines": [580, 751, 1039, 1270, 1685],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 2:10 to 2:15."
+    },
+    "000012.png": {
+      "content_y": [54, 1985],
+      "cut_lines": [417, 780, 1007, 1402, 1600],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 2:16 to 3:3."
+    },
     "000014.png": {
       "content_y": [48, 2018],
       "cut_lines": [392, 621, 956, 1188, 1410, 1615]
     },
+    "000016.png": {
+      "content_y": [62, 1985],
+      "cut_lines": [332, 551, 881, 1133, 1385, 1650],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 3:11 to 3:17."
+    },
+    "000018.png": {
+      "content_y": [75, 2002],
+      "cut_lines": [376, 657, 915, 1217, 1610],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 3:18 to 4:4."
+    },
+    "000020.png": {
+      "content_y": [69, 2000],
+      "cut_lines": [335, 631, 970, 1136, 1399, 1663],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 4:5 to 4:11."
+    },
+    "000022.png": {
+      "content_y": [67, 2003],
+      "cut_lines": [680, 987, 1269, 1591],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 4:12 to 4:16."
+    },
+    "000024.png": {
+      "content_y": [68, 1999],
+      "cut_lines": [505, 860, 1110, 1335, 1650],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 5:1 to 5:6."
+    },
+    "000026.png": {
+      "content_y": [70, 2008],
+      "cut_lines": [529, 729, 912, 1129, 1393],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 5:7 to 5:12."
+    },
+    "000028.png": {
+      "content_y": [58, 1987],
+      "cut_lines": [359, 700, 1148, 1318, 1620],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 5:13 to 6:4."
+    },
+    "000030.png": {
+      "content_y": [53, 1987],
+      "cut_lines": [340, 656, 1061, 1320, 1578],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 6:5 to 6:10."
+    },
     "000032.png": {
       "content_y": [42, 2010],
-      "cut_lines": [356, 634, 895, 1165, 1524, 1600]
+      "cut_lines": [356, 695, 895, 1165, 1330, 1600],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 6:11 to 6:17."
+    },
+    "000034.png": {
+      "content_y": [68, 1989],
+      "cut_lines": [526, 814, 1171, 1530],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 6:18 to 7:2."
+    },
+    "000036.png": {
+      "content_y": [59, 1983],
+      "cut_lines": [487, 787, 1182, 1437, 1650],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 7:3 to 7:8."
+    },
+    "000038.png": {
+      "content_y": [67, 2003],
+      "cut_lines": [373, 586, 1015, 1203, 1425, 1710],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 7:9 to 7:15."
+    },
+    "000040.png": {
+      "content_y": [50, 1979],
+      "cut_lines": [379, 548, 727, 1038, 1264, 1535, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 7:16 to 7:23."
+    },
+    "000042.png": {
+      "content_y": [52, 1983],
+      "cut_lines": [302, 582, 862, 1311, 1660],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 7:24 to 8:1."
+    },
+    "000044.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [418, 735, 1000, 1411, 1725],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 8:2 to 8:7."
+    },
+    "000046.png": {
+      "content_y": [164, 1920],
+      "cut_lines": [486, 878, 1336, 1680],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 8:8 to 8:12."
+    },
+    "000048.png": {
+      "content_y": [164, 1916],
+      "cut_lines": [450, 681, 961, 1159, 1597],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 8:13 to 9:5."
+    },
+    "000050.png": {
+      "content_y": [165, 1930],
+      "cut_lines": [422, 705, 1005, 1296, 1578],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 9:6 to 9:11."
+    },
+    "000052.png": {
+      "content_y": [185, 1940],
+      "cut_lines": [508, 800, 1237, 1724],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 9:12 to 9:16."
+    },
+    "000054.png": {
+      "content_y": [185, 1938],
+      "cut_lines": [432, 608, 1010, 1188, 1355, 1595],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 9:17 to 9:23."
+    },
+    "000056.png": {
+      "content_y": [161, 1920],
+      "cut_lines": [563, 897, 1306, 1550],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 9:24 to 9:28."
     },
     "000058.png": {
-      "content_y": [449, 2004],
-      "cut_lines": [693, 889, 1081, 1344, 1539, 1660]
+      "content_y": [155, 1925],
+      "cut_lines": [561, 873, 1071, 1260, 1526, 1661],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 10:1 to 10:7."
+    },
+    "000060.png": {
+      "content_y": [180, 1940],
+      "cut_lines": [519, 766, 971, 1285, 1555, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 10:8 to 10:14."
     },
     "000062.png": {
-      "content_y": [61, 2034],
-      "cut_lines": [352, 600, 804, 1041, 1252, 1460, 1802]
+      "content_y": [195, 1950],
+      "cut_lines": [370, 680, 846, 1022, 1233, 1460, 1627],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 10:15 to 10:22."
+    },
+    "000064.png": {
+      "content_y": [161, 1910],
+      "cut_lines": [450, 676, 1041, 1327, 1600],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 10:23 to 10:28."
+    },
+    "000066.png": {
+      "content_y": [165, 1938],
+      "cut_lines": [595, 752, 994, 1229, 1537],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 10:29 to 10:34."
+    },
+    "000068.png": {
+      "content_y": [163, 1908],
+      "cut_lines": [374, 620, 781, 939, 1225, 1464, 1593],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 10:35 to 11:3."
+    },
+    "000070.png": {
+      "content_y": [168, 1922],
+      "cut_lines": [524, 827, 1169, 1594],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 11:4 to 11:8."
+    },
+    "000072.png": {
+      "content_y": [56, 1983],
+      "cut_lines": [331, 625, 947, 1272, 1685],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 11:9 to 11:14."
+    },
+    "000074.png": {
+      "content_y": [176, 1921],
+      "cut_lines": [393, 759, 1057, 1227, 1480, 1664],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 11:15 to 11:21."
+    },
+    "000076.png": {
+      "content_y": [169, 1924],
+      "cut_lines": [408, 705, 892, 1096, 1350, 1651],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 11:22 to 11:28."
+    },
+    "000078.png": {
+      "content_y": [160, 1923],
+      "cut_lines": [437, 645, 877, 1114, 1338, 1644],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 11:29 to 11:35."
+    },
+    "000080.png": {
+      "content_y": [162, 1910],
+      "cut_lines": [383, 773, 1015, 1195, 1455],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 11:36 to 12:1."
+    },
+    "000082.png": {
+      "content_y": [159, 1924],
+      "cut_lines": [544, 880, 1076, 1415, 1603],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 12:2 to 12:7."
+    },
+    "000084.png": {
+      "content_y": [190, 1925],
+      "cut_lines": [455, 763, 1063, 1425, 1635],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 12:8 to 12:13."
+    },
+    "000086.png": {
+      "content_y": [172, 1923],
+      "cut_lines": [405, 691, 957, 1292, 1560],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 12:14 to 12:19."
+    },
+    "000088.png": {
+      "content_y": [56, 1931],
+      "cut_lines": [367, 649, 939, 1232, 1513],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 12:20 to 12:25."
+    },
+    "000090.png": {
+      "content_y": [149, 1920],
+      "cut_lines": [501, 834, 1121, 1350, 1440, 1680],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 12:26 to 13:3."
     },
     "000092.png": {
-      "content_y": [24, 1991],
-      "cut_lines": [372, 675, 1028, 1349, 1525]
+      "content_y": [158, 1910],
+      "cut_lines": [448, 747, 1005, 1333, 1525],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 13:4 to 13:9."
+    },
+    "000094.png": {
+      "content_y": [155, 1913],
+      "cut_lines": [390, 711, 961, 1154, 1395, 1651],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 13:10 to 13:16."
+    },
+    "000096.png": {
+      "content_y": [155, 1928],
+      "cut_lines": [588, 821, 1041, 1335, 1697],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 13:17 to 13:22."
+    },
+    "000098.png": {
+      "content_y": [173, 906],
+      "cut_lines": [433, 754],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Hebrews 13:23 to 13:25."
     }
   },
   "james": {
@@ -893,6 +1117,218 @@
       "content_y": [440, 1840],
       "cut_lines": [775, 950, 1260, 1590],
       "review_note": "Printed verse labels and full page boundaries inspected for issue #155; previous equal-height crops clipped or selected wrong verses."
+    }
+  },
+  "corinthians2": {
+    "000002.png": {
+      "content_y": [455, 1975],
+      "cut_lines": [850, 1015, 1260, 1670],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 1:1 to 1:5."
+    },
+    "000006.png": {
+      "content_y": [170, 1930],
+      "cut_lines": [475, 870, 1240, 1580],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 1:11 to 1:15."
+    },
+    "000008.png": {
+      "content_y": [170, 1950],
+      "cut_lines": [400, 715, 950, 1310, 1550, 1690],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 1:16 to 1:22."
+    },
+    "000010.png": {
+      "content_y": [170, 1950],
+      "cut_lines": [425, 730, 925, 1170, 1530],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 1:23 to 2:4."
+    },
+    "000012.png": {
+      "content_y": [170, 1940],
+      "cut_lines": [410, 580, 895, 1090, 1320, 1690],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 2:5 to 2:11."
+    },
+    "000014.png": {
+      "content_y": [175, 1940],
+      "cut_lines": [425, 750, 1070, 1290, 1490],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 2:12 to 2:17."
+    },
+    "000016.png": {
+      "content_y": [180, 1920],
+      "cut_lines": [485, 705, 1100, 1285, 1510],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 3:1 to 3:6."
+    },
+    "000018.png": {
+      "content_y": [180, 1940],
+      "cut_lines": [550, 770, 1010, 1240, 1420, 1640],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 3:7 to 3:13."
+    },
+    "000020.png": {
+      "content_y": [170, 1940],
+      "cut_lines": [490, 740, 945, 1130, 1580],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 3:14 to 4:1."
+    },
+    "000022.png": {
+      "content_y": [160, 1930],
+      "cut_lines": [570, 750, 1040, 1300, 1590],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 4:2 to 4:7."
+    },
+    "000024.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [395, 625, 995, 1320, 1510],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 4:8 to 4:13."
+    },
+    "000026.png": {
+      "content_y": [170, 1940],
+      "cut_lines": [450, 760, 1110, 1460],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 4:14 to 4:18."
+    },
+    "000028.png": {
+      "content_y": [170, 1930],
+      "cut_lines": [540, 770, 940, 1260, 1490, 1730],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 5:1 to 5:7."
+    },
+    "000030.png": {
+      "content_y": [160, 1930],
+      "cut_lines": [285, 510, 790, 1080, 1460, 1670],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 5:8 to 5:14."
+    },
+    "000032.png": {
+      "content_y": [165, 1935],
+      "cut_lines": [415, 720, 960, 1320, 1610],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 5:15 to 5:20."
+    },
+    "000034.png": {
+      "content_y": [170, 1930],
+      "cut_lines": [475, 770, 1070, 1250, 1510, 1690],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 5:21 to 6:6."
+    },
+    "000036.png": {
+      "content_y": [170, 1940],
+      "cut_lines": [305, 545, 760, 1050, 1210, 1420, 1610],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 6:7 to 6:14."
+    },
+    "000038.png": {
+      "content_y": [165, 1920],
+      "cut_lines": [365, 760, 1030, 1280, 1610],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 6:15 to 7:2."
+    },
+    "000040.png": {
+      "content_y": [155, 1940],
+      "cut_lines": [390, 690, 1035, 1260, 1585],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 7:3 to 7:8."
+    },
+    "000042.png": {
+      "content_y": [160, 1930],
+      "cut_lines": [530, 835, 1460],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 7:9 to 7:12."
+    },
+    "000044.png": {
+      "content_y": [165, 1900],
+      "cut_lines": [455, 820, 1110, 1320, 1610],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 7:13 to 8:2."
+    },
+    "000046.png": {
+      "content_y": [165, 1930],
+      "cut_lines": [355, 666, 960, 1250, 1570],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 8:3 to 8:8."
+    },
+    "000048.png": {
+      "content_y": [160, 1930],
+      "cut_lines": [460, 795, 1090, 1350, 1580],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 8:9 to 8:14."
+    },
+    "000050.png": {
+      "content_y": [160, 1925],
+      "cut_lines": [315, 540, 805, 1050, 1440, 1660],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 8:15 to 8:21."
+    },
+    "000052.png": {
+      "content_y": [160, 1930],
+      "cut_lines": [540, 910, 1230, 1480],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 8:22 to 9:2."
+    },
+    "000054.png": {
+      "content_y": [150, 1810],
+      "cut_lines": [500, 840, 1320, 1620],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 9:3 to 9:7."
+    },
+    "000056.png": {
+      "content_y": [155, 1920],
+      "cut_lines": [495, 660, 975, 1230, 1540],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 9:8 to 9:13."
+    },
+    "000058.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [420, 720, 1080, 1460, 1630],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 9:14 to 10:4."
+    },
+    "000060.png": {
+      "content_y": [150, 1910],
+      "cut_lines": [440, 665, 1090, 1440, 1630],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 10:5 to 10:10."
+    },
+    "000062.png": {
+      "content_y": [155, 1920],
+      "cut_lines": [470, 905, 1245, 1540],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 10:11 to 10:15."
+    },
+    "000064.png": {
+      "content_y": [155, 1920],
+      "cut_lines": [475, 600, 900, 1200, 1540],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 10:16 to 11:3."
+    },
+    "000066.png": {
+      "content_y": [155, 1910],
+      "cut_lines": [565, 745, 980, 1300, 1480],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 11:4 to 11:9."
+    },
+    "000068.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [328, 538, 855, 1130, 1345, 1630],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 11:10 to 11:16. The earlier correction retains its original evidence crop."
+    },
+    "000070.png": {
+      "content_y": [145, 1910],
+      "cut_lines": [395, 550, 715, 1060, 1350, 1550],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 11:17 to 11:23."
+    },
+    "000072.png": {
+      "content_y": [145, 1910],
+      "cut_lines": [335, 630, 1060, 1320, 1545, 1710],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 11:24 to 11:30. The earlier correction retains its original evidence crop."
+    },
+    "000074.png": {
+      "content_y": [145, 1910],
+      "cut_lines": [400, 650, 850, 1080, 1440, 1660],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 11:31 to 12:4."
+    },
+    "000076.png": {
+      "content_y": [145, 1910],
+      "cut_lines": [375, 730, 1040, 1210, 1520],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 12:5 to 12:10."
+    },
+    "000078.png": {
+      "content_y": [150, 1920],
+      "cut_lines": [505, 720, 990, 1450, 1710],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 12:11 to 12:16."
+    },
+    "000080.png": {
+      "content_y": [155, 1920],
+      "cut_lines": [330, 645, 960, 1460],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 12:17 to 12:21."
+    },
+    "000082.png": {
+      "content_y": [145, 1930],
+      "cut_lines": [475, 915, 1170, 1540],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 13:1 to 13:5."
+    },
+    "000084.png": {
+      "content_y": [150, 1940],
+      "cut_lines": [350, 755, 935, 1230, 1610],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 13:6 to 13:11."
+    },
+    "000086.png": {
+      "content_y": [155, 670],
+      "cut_lines": [405],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 13:12 to 13:13."
     }
   }
 }

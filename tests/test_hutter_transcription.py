@@ -218,6 +218,22 @@ def test_batch_five_distinguishes_printed_repetitions_from_ocr_duplicates():
     assert "לא ניגע ולא ניעף" in text("galatians", 6, 9)
 
 
+def test_batch_six_preserves_printed_repetitions_and_restores_titus_passage():
+    def text(book, chapter, verse):
+        source = dict(verses(read(ROOT / SOURCE / f"{book}.json")))
+        return re.sub(r"[\u05b0-\u05bc\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert text("corinthians2", 9, 7).startswith("איש איש כעצת לבו")
+    assert "מעט מעט בדברי" in text("corinthians2", 11, 1)
+    assert text("corinthians2", 12, 17).endswith("שלחתיו אליכם בצעתי אתכם׃")
+    assert text("corinthians2", 12, 18).startswith("שאלתי מטיטוס ושלחתי עמו את־האח")
+    assert "איברים" not in text("corinthians2", 12, 20)
+    assert text("hebrews", 7, 9).endswith("את־מעשר מעשר הוא׃")
+    assert "צמח איש צמח" in text("hebrews", 7, 14)
+    assert "מעט מעט קטון" in text("hebrews", 10, 37)
+    assert text("hebrews", 13, 25) == "התחנה עם כלכם אמן׃"
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
