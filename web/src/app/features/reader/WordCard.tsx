@@ -1,4 +1,4 @@
-import type { WordEntry } from "@davar/shared/wordEntry";
+import type { DetailBlock, WordEntry } from "@davar/shared/wordEntry";
 import {
 	wordEntryPreview,
 	visibleDetail,
@@ -112,19 +112,18 @@ const loadPrefixesData = async (): Promise<Record<string, PrefixEntry>> => {
 
 const EMPTY_MEANINGS: string[] = [];
 
-const toMeaningItems = (
-	values: string[] | undefined,
-	prefix: string,
-): Array<{ key: string; value: string }> => {
+function detailItemsFor(
+	blocks: Pick<DetailBlock, "title" | "paragraphs" | "kind">[],
+) {
 	const counts = new Map<string, number>();
-	return (values ?? [])
-		.filter((m) => m?.trim())
-		.map((value) => {
-			const occurrence = (counts.get(value) ?? 0) + 1;
-			counts.set(value, occurrence);
-			return { key: `${prefix}-${value}-${occurrence}`, value };
-		});
-};
+	return blocks.flatMap(({ title, paragraphs, kind }) => {
+		const text = [title, ...paragraphs].filter(Boolean).join("\n\n").trim();
+		if (!text) return [];
+		const occurrence = (counts.get(text) ?? 0) + 1;
+		counts.set(text, occurrence);
+		return [{ key: `${text}-${occurrence}`, text, kind }];
+	});
+}
 
 function DetailText({
 	text,
@@ -329,31 +328,23 @@ function WordCardContent({
 
 	const [expandDetail, setExpandDetail] = useState(false);
 	const derivationText = entry ? entry.derivation?.text : derivation?.trim();
-	const detailBlocks = entry
-		? entry.detail
-		: [
-				...orderedSenses([
-					...longDefinitions,
-					...displayedData.fullerMeanings,
-				]).map((text) => ({
-					kind: "fuller",
-					paragraphs: [formatMeaning(text)],
-					title: undefined,
-				})),
-				...displayedData.studyMeanings.map((text) => ({
-					kind: "study",
-					paragraphs: [formatMeaning(text)],
-					title: undefined,
-				})),
-			];
-	const detailItems = expandDetail
-		? toMeaningItems(
-				detailBlocks.map((block) =>
-					[block.title, ...block.paragraphs].filter(Boolean).join("\n\n"),
-				),
-				"detail",
-			)
-		: [];
+	const detailItems = detailItemsFor(
+		entry
+			? entry.detail
+			: [
+					...orderedSenses([
+						...longDefinitions,
+						...displayedData.fullerMeanings,
+					]).map((text) => ({
+						kind: "fuller" as const,
+						paragraphs: [formatMeaning(text)],
+					})),
+					...displayedData.studyMeanings.map((text) => ({
+						kind: "study" as const,
+						paragraphs: [formatMeaning(text)],
+					})),
+				],
+	);
 
 	const prefixItems = useMemo(() => {
 		const counts = new Map<string, number>();
@@ -853,7 +844,7 @@ function WordCardContent({
 									: labels.moreSenses(remaining)}
 							</button>
 						)}
-						{(detailBlocks.length > 0 || derivationText) && (
+						{(detailItems.length > 0 || derivationText) && (
 							<div className="space-y-3 pt-2">
 								<button
 									type="button"
@@ -875,36 +866,26 @@ function WordCardContent({
 												</p>
 											</>
 										)}
-										{detailItems.map((item, index) =>
-											interlinear ? (
-												<p
-													key={item.key}
-													dir="auto"
-													className="whitespace-pre-wrap text-start text-[15px] leading-relaxed"
-												>
-													{item.value}
-												</p>
-											) : (
-												<div key={item.key} className="space-y-2">
-													{(index === 0 ||
-														detailBlocks[index].kind !==
-															detailBlocks[index - 1].kind) && (
+										{detailItems.map((item, index) => (
+											<div key={item.key} className="space-y-2">
+												{!interlinear &&
+													(index === 0 ||
+														item.kind !== detailItems[index - 1].kind) && (
 														<h3 className="text-xs font-semibold text-[var(--text-secondary)]">
 															{t(
-																detailBlocks[index].kind === "fuller"
+																item.kind === "fuller"
 																	? "wordCard.fullerMeaning"
 																	: "wordCard.studyNotes",
 															)}
 														</h3>
 													)}
-													<DetailText
-														text={item.value}
-														more={labels.moreDetail}
-														less={t("wordCard.lessDetail")}
-													/>
-												</div>
-											),
-										)}
+												<DetailText
+													text={item.text}
+													more={labels.moreDetail}
+													less={t("wordCard.lessDetail")}
+												/>
+											</div>
+										))}
 									</>
 								)}
 							</div>
