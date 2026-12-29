@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { GREEK_RECORDED_REVISION } from "@davar/shared/greekBesorah";
+import { interlinearGlossesPath } from "@davar/shared/staticDataPaths";
 
 const webRoot = join(import.meta.dir, "..");
 const publicDataDir = join(webRoot, "public", "data");
@@ -25,6 +26,7 @@ const hasRequiredHutterCoverage = (): boolean =>
 
 if (
 	existsSync(metadataPath) &&
+	existsSync(join(publicDataDir, interlinearGlossesPath())) &&
 	hasRequiredTs2009Coverage() &&
 	hasRequiredHutterCoverage()
 ) {

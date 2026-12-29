@@ -3,6 +3,8 @@ import { attachDssTransliteration } from "./dss-transformation";
 /// <reference path="../../web/node_modules/@types/node/index.d.ts" />
 
 import { applyTransliterationPolicy } from "./transliteration-policy";
+import { execFileSync } from "node:child_process";
+import { interlinearGlossesPath } from "../../shared/staticDataPaths";
 import { createHash } from "crypto";
 import { existsSync } from "fs";
 import { mkdir, readdir, readFile, rm, writeFile } from "fs/promises";
@@ -10,6 +12,7 @@ import { extname, join } from "path";
 import {
   buildLexiconAssets,
   offlineLexiconSources,
+  type LexiconEntryAsset,
   type OfflineLexiconSources,
 } from "../../shared/lexiconAssets";
 import { publishedCustomEntries } from "../../shared/customEntryPublication";
@@ -27,6 +30,7 @@ import {
   DATA_ROOT,
   DELITZSCH_TO_ENGLISH,
   OE_TO_ENGLISH,
+  PROJECT_ROOT,
   WEB_PUBLIC_DATA_ROOT,
 } from "./config";
 import {
@@ -402,12 +406,30 @@ const writeChapterScopedBooks = async (
   return written;
 };
 
+type InterlinearEntry = {
+  gloss: LexiconEntryAsset["gloss"];
+  derivation?: string;
+  fr?: { short: string; fuller?: string };
+};
+
 const generateDictionary = async (): Promise<{
   dictionaryBundle: JsonValue;
   prefixesById: JsonValue;
   lexiconShards: number;
   lexiconInstances: number;
 }> => {
+  const interlinear = await readJson<Record<string, InterlinearEntry>>(
+    join(DATA_ROOT, "dict", "interlinear", "entries.json"),
+  );
+  const glosses = Object.fromEntries(
+    Object.entries(interlinear).map(([strong, entry]) => [strong, entry.gloss]),
+  );
+  await mkdir(join(WEB_PUBLIC_DATA_ROOT, "interlinear"), { recursive: true });
+  await writeFile(
+    join(WEB_PUBLIC_DATA_ROOT, interlinearGlossesPath()),
+    JSON.stringify(glosses),
+  );
+
   const customDefinitions = publishedCustomEntries(
     await readJson<Record<string, { publication?: unknown }>>(
       join(DATA_ROOT, "dict", "lexicon", "custom_definitions.json"),
@@ -468,6 +490,23 @@ const generateDictionary = async (): Promise<{
   await mkdir(instancesOutDir, { recursive: true });
 
   for (const [shardKey, shard] of Object.entries(lexiconAssets.shards)) {
+    for (const [strong, entry] of Object.entries(shard)) {
+      const extra = interlinear[strong];
+      if (!extra) continue;
+      entry.gloss = extra.gloss;
+      entry.derivation = extra.derivation;
+      if (extra.fr) {
+        for (const [kind, text_fr] of Object.entries(extra.fr)) {
+          entry.definitions.push({
+            text_fr,
+            definition_kind: kind,
+            source: "ubs-hebrew",
+            license: "CC-BY-SA-4.0",
+            review_status: "imported",
+          });
+        }
+      }
+    }
     await writeFile(
       join(entriesOutDir, `${shardKey}.json`),
       JSON.stringify(shard),
@@ -1211,6 +1250,12 @@ const main = async (): Promise<void> => {
     "utf-8",
   );
   restoreGreekPublicData(greekStash);
+  if (greekStash) {
+    execFileSync("python3", ["-m", "scripts.greek.enrich_interlinear"], {
+      cwd: PROJECT_ROOT,
+      stdio: "inherit",
+    });
+  }
 
   console.log("Generated static data in web/public/data");
   console.log(`books: tanaj=${Object.keys(tanaj.bundle.books).length}, besorah=${Object.keys(besorah.bundle.books).length}`);
