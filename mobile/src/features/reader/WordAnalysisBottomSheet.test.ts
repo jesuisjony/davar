@@ -1,0 +1,94 @@
+import { expect, mock, test } from "bun:test";
+import { asset } from "@/scripts/staticTestAsset";
+import { act, createElement } from "react";
+import { create, type ReactTestRenderer } from "react-test-renderer";
+import { greekLexiconShardPath } from "@davar/shared/greekBesorah";
+import { lexiconEntryAssetPath } from "@davar/shared/staticDataPaths";
+
+const state = {
+  language: "fr",
+  themeMode: "light",
+  hebrewFontScale: 1,
+  showNikud: true,
+  showCantillation: true,
+};
+
+Object.assign(globalThis, { IS_REACT_ACT_ENVIRONMENT: true });
+mock.module("react-native", () => ({
+  Platform: { OS: "ios", select: (styles: { ios: object }) => styles.ios },
+  Alert: {},
+  ToastAndroid: {},
+  I18nManager: {},
+  StyleSheet: { create: (styles: object) => styles },
+  useWindowDimensions: () => ({ width: 390, height: 844 }),
+  Text: "span",
+  View: "div",
+  Pressable: "button",
+}));
+mock.module("expo-router", () => ({ router: {} }));
+mock.module("react-native-safe-area-context", () => ({
+  useSafeAreaInsets: () => ({ bottom: 0 }),
+}));
+mock.module("@gorhom/bottom-sheet", () => ({
+  default: "section",
+  BottomSheetScrollView: "main",
+  BottomSheetBackdrop: "div",
+}));
+mock.module("./ContextualRelatedSection", () => ({
+  ContextualRelatedSection: () => null,
+}));
+mock.module("@/src/store/useAppStore", () => ({
+  useAppStore: (select: (value: typeof state) => unknown) => select(state),
+}));
+mock.module("@/src/services/api", () => ({ staticDataRequest: asset }));
+mock.module("@/src/services/database", () => ({
+  fetchLexiconEntry: async () => null,
+  fetchSourceLexiconEntry: async () => null,
+  fetchPrefixEntry: async () => null,
+}));
+
+const { WordAnalysisBottomSheet } = await import("./WordAnalysisBottomSheet");
+
+const headings = {
+  en: "Derivation",
+  es: "Derivación",
+  fr: "Étymologie / Dérivation",
+};
+for (const [language, source_language, strong, meaning] of [
+  ["en", "hebrew", "H7225", "Beginning"],
+  ["es", "hebrew", "H7225", "Principio"],
+  ["en", "greek", "G3056", "Word"],
+  ["es", "greek", "G3056", "Palabra"],
+  ["fr", "hebrew", "H7225", "Commencement"],
+  ["fr", "greek", "G3056", "Mot"],
+  ["fr", "greek", "G1510", "Être"],
+] as const) {
+  test(`${language} word analysis shows the published definition and derivation for ${strong}`, async () => {
+    state.language = language;
+    const greek = source_language === "greek";
+    const path = greek
+      ? greekLexiconShardPath(strong)
+      : lexiconEntryAssetPath(strong);
+    const entry = (await asset(path))[strong];
+    let tree!: ReactTestRenderer;
+    await act(async () => {
+      tree = create(
+        createElement(WordAnalysisBottomSheet, {
+          word: {
+            text: entry.lemma ?? entry.hebrew,
+            strong: greek ? strong : `Hb/${strong}`,
+            source_language,
+            position: 0,
+          },
+        }),
+      );
+    });
+    const texts = tree.root
+      .findAllByType("span")
+      .flatMap((node) => node.children);
+    expect(texts).toContain(meaning);
+    expect(texts).toContain(headings[language]);
+    expect(texts).toContain(entry.derivation);
+    await act(async () => tree.unmount());
+  });
+}

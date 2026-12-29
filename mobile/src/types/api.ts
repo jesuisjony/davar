@@ -67,6 +67,7 @@ export type DefinitionItem = {
 };
 
 export type LexiconResponse = {
+  derivation?: string;
   strong_number: string;
   hebrew?: string;
   greek?: string;

@@ -73,3 +73,25 @@ describe("replaceLexiconEntries", () => {
 		expect(await fetchLexiconEntry("H2")).toBeNull();
 	});
 });
+
+test("dictionary sync preserves French definitions and derivation offline", async () => {
+	const { buildLexiconEntries } = await import("./dictionaryBundle");
+	const entries = buildLexiconEntries({
+		roots: { H7225: { lemma: "ראשית" } },
+		custom_definitions: {},
+		prefixes: {},
+		interlinear: {
+			H7225: {
+				gloss: { fr: "début" },
+				fr: { short: "commencement" },
+				derivation: "From a root",
+			},
+		},
+	});
+	await replaceLexiconEntries(entries);
+	const row = await fetchLexiconEntry("H7225");
+	expect(row?.derivation).toBe("From a root");
+	expect(row?.definitions).toContainEqual(
+		expect.objectContaining({ language: "fr", text: "commencement" }),
+	);
+});

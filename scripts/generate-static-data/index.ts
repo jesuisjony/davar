@@ -12,7 +12,8 @@ import { extname, join } from "path";
 import {
   buildLexiconAssets,
   offlineLexiconSources,
-  type LexiconEntryAsset,
+  enrichLexiconEntry,
+  type InterlinearEntry,
   type OfflineLexiconSources,
 } from "../../shared/lexiconAssets";
 import { publishedCustomEntries } from "../../shared/customEntryPublication";
@@ -406,12 +407,6 @@ const writeChapterScopedBooks = async (
   return written;
 };
 
-type InterlinearEntry = {
-  gloss: LexiconEntryAsset["gloss"];
-  derivation?: string;
-  fr?: { short: string; fuller?: string };
-};
-
 const generateDictionary = async (): Promise<{
   dictionaryBundle: JsonValue;
   prefixesById: JsonValue;
@@ -493,19 +488,7 @@ const generateDictionary = async (): Promise<{
     for (const [strong, entry] of Object.entries(shard)) {
       const extra = interlinear[strong];
       if (!extra) continue;
-      entry.gloss = extra.gloss;
-      entry.derivation = extra.derivation;
-      if (extra.fr) {
-        for (const [kind, text_fr] of Object.entries(extra.fr)) {
-          entry.definitions.push({
-            text_fr,
-            definition_kind: kind,
-            source: "ubs-hebrew",
-            license: "CC-BY-SA-4.0",
-            review_status: "imported",
-          });
-        }
-      }
+      enrichLexiconEntry(entry, extra);
     }
     await writeFile(
       join(entriesOutDir, `${shardKey}.json`),
@@ -535,6 +518,9 @@ const generateDictionary = async (): Promise<{
         custom_definitions: customDefinitions,
       } as unknown as OfflineLexiconSources),
       prefixes,
+      interlinear: Object.fromEntries(
+        Object.entries(interlinear).filter(([strong]) => strong.startsWith("H")),
+      ),
     } as unknown as JsonValue,
     prefixesById,
     lexiconShards: Object.keys(lexiconAssets.shards).length,

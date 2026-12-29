@@ -1,3 +1,4 @@
+import { interlinearGlossesPath } from "@davar/shared/staticDataPaths";
 import { offlineDssPayload } from "@davar/shared/dssTransliteration";
 import {
   GREEK_RECORDED_REVISION,
@@ -577,6 +578,7 @@ export const downloadAllForOffline = async (
       name: "dictionary",
       bundles: ["dictionary"],
       download: async (rv) => {
+        await staticDataRequest(interlinearGlossesPath());
         if (plan.needs.dictionary) {
           const remoteV = rv.dictionary ?? 0;
           await downloadDictionaryBundle(remoteV);

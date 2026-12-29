@@ -58,6 +58,29 @@ export type LexiconEntryAsset = {
 	instance_omitted_count?: number;
 };
 
+export type InterlinearEntry = {
+	gloss: LexiconEntryAsset["gloss"];
+	derivation?: string;
+	fr?: { short: string; fuller?: string };
+};
+
+export const enrichLexiconEntry = (
+	entry: LexiconEntryAsset,
+	extra: InterlinearEntry,
+) => {
+	entry.gloss = extra.gloss;
+	entry.derivation = extra.derivation;
+	for (const [kind, text_fr] of Object.entries(extra.fr ?? {})) {
+		entry.definitions.push({
+			text_fr,
+			definition_kind: kind,
+			source: "ubs-hebrew",
+			license: "CC-BY-SA-4.0",
+			review_status: "imported",
+		});
+	}
+};
+
 export type LexiconInstancesAsset = {
 	strong_number: string;
 	instances: Array<string | { verse: string; text: string }>;
@@ -143,6 +166,7 @@ const mergeUniqueDefinitions = (
 				definition.source ?? "",
 				definition.text_en ?? "",
 				definition.text_es ?? "",
+				definition.text_fr ?? "",
 				definition.text_he ?? "",
 				definition.text ?? "",
 			]
@@ -210,6 +234,18 @@ export const mapLexiconDefinitions = (
 		});
 	}
 	return mapped.filter((item) => Boolean(item.text.trim()));
+};
+
+export const localizedDefinitions = (
+	definitions: LexiconDefinitionAsset[] | undefined,
+	language: "en" | "es" | "he" | "fr",
+	frenchGloss?: string,
+): DefinitionItem[] => {
+	const rows = mapLexiconDefinitions(definitions, language);
+	if (rows.length || language !== "fr") return rows;
+	if (frenchGloss?.trim())
+		return [{ text: frenchGloss, language, source: "gloss" }];
+	return mapLexiconDefinitions(definitions, "en");
 };
 
 /** Map lexicon assets then split into primary glosses vs secondary/study. */
@@ -488,6 +524,7 @@ const offlineDefinition = (definition: RawDefinition): RawDefinition =>
 		text: definition.text,
 		text_en: definition.text_en,
 		text_es: definition.text_es,
+		text_fr: definition.text_fr,
 		text_he: definition.text_he,
 		source: definition.source,
 		review_status: definition.review_status,

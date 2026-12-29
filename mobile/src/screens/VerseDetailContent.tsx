@@ -1,3 +1,5 @@
+import type { Glosses } from "@davar/shared/interlinear";
+import { interlinearGlossesPath } from "@davar/shared/staticDataPaths";
 import { type FrenchEdition, requestFrenchBook, frenchVerses, frenchTitle } from "@davar/shared/frenchReader";
 import { staticDataRequest } from "@/src/services/api";
 import { FullChapterView } from "@/src/components/FullChapterView";
@@ -117,6 +119,19 @@ export const VerseDetailContent = () => {
     (state: AppState) => state.hebrewFontScale,
   );
   const isConnected = useAppStore((state: AppState) => state.isConnected);
+  const interlinear = useAppStore((state) => state.interlinear);
+  const [loadedGlosses, setLoadedGlosses] = useState<Glosses>();
+  const showGlosses = interlinear && !translationOnly;
+  const glosses = showGlosses ? loadedGlosses : undefined;
+  useEffect(() => {
+    if (showGlosses && !loadedGlosses) {
+      void staticDataRequest<Glosses>(interlinearGlossesPath()).then(
+        setLoadedGlosses,
+        () => setLoadedGlosses(undefined),
+      );
+    }
+  }, [showGlosses, loadedGlosses, isConnected]);
+
   const DEFAULT_VERSE_ID = "genesis-1-1";
   const normalizeVerseId = (value?: string | null) => {
     if (!value) return DEFAULT_VERSE_ID;
@@ -579,6 +594,7 @@ export const VerseDetailContent = () => {
       index: number;
     }) => (
       <VersePage
+        glosses={glosses}
         item={item}
         bookLabel={locationBookLabel}
         pillVisibility={pillVisibility}
@@ -603,6 +619,7 @@ export const VerseDetailContent = () => {
       />
     ),
     [
+      glosses,
       locationBookLabel,
       translationPending,
       pillVisibility,
@@ -907,7 +924,7 @@ export const VerseDetailContent = () => {
                 >
                 <FullChapterView
                   verses={orderedVerses}
-                  locationKey={`${bookId}-${chapter}:${screenWidth}:${hebrewFontScale}:${hebrewOnly}:${translationOnly}:${language}:${besorahLanguage}:${besorahTextVersion}:${showNikud}:${showCantillation}`}
+                  locationKey={`${bookId}-${chapter}:${screenWidth}:${hebrewFontScale}:${hebrewOnly}:${translationOnly}:${language}:${besorahLanguage}:${besorahTextVersion}:${showNikud}:${showCantillation}:${Boolean(glosses)}`}
                   targetId={effectiveVerseId}
                   offsets={chapterScrollOffsets.current}
                   measurements={chapterMeasurements.current}
@@ -920,6 +937,7 @@ export const VerseDetailContent = () => {
                   gap={layout.chapterGap}
                   renderVerse={(item) => (
                     <VerseCard
+                      glosses={glosses}
                       verse={item}
                       variant="detail"
                       showWordHint={false}
@@ -936,6 +954,7 @@ export const VerseDetailContent = () => {
                     isChapterFlowMode
                       ? (flowItems) => (
                           <ChapterFlow
+                            glosses={glosses}
                             flowItems={flowItems}
                             translationOnly={translationOnly}
                             language={language}

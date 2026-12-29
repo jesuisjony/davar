@@ -116,6 +116,7 @@ export const SettingsDropdown = <T extends string>({
                   accessibilityRole="button"
                   aria-selected={isActive}
                   key={option.value}
+                  testID={`settings-option-${option.value}`}
                   onPress={() => {
                     onChange(option.value);
                     setOpen(false);

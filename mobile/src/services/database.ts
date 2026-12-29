@@ -14,7 +14,7 @@ export type TranslationRow = {
 let database: Promise<SQLite.SQLiteDatabase> | null = null;
 const getDatabase = () => database ??= SQLite.openDatabaseAsync("davar.db");
 
-const CURRENT_SCHEMA_VERSION = 4;
+const CURRENT_SCHEMA_VERSION = 5;
 
 // ── Custom error for better debugging ──────────────────────────────────────
 
@@ -315,6 +315,13 @@ export const initializeDatabase = async () => {
     );
   }
 
+  if (currentVersion < 5) {
+    const columns = await executeRead("PRAGMA table_info(lexicon);");
+    if (!columns.some((column) => (column as { name: string }).name === "derivation")) {
+      await executeWrite("ALTER TABLE lexicon ADD COLUMN derivation TEXT;");
+    }
+  }
+
   if (currentVersion < CURRENT_SCHEMA_VERSION) {
     await executeWrite(`PRAGMA user_version = ${CURRENT_SCHEMA_VERSION};`);
   }
@@ -335,8 +342,8 @@ export const replaceLexiconEntries = async (entries: LexiconResponse[]) => {
       }
       await executeWrite(
         `INSERT OR REPLACE INTO lexicon (
-          strong, hebrew, definitions, root, root_strong, occurrences
-        ) VALUES (?, ?, ?, ?, ?, ?);`,
+          strong, hebrew, definitions, root, root_strong, occurrences, derivation
+        ) VALUES (?, ?, ?, ?, ?, ?, ?);`,
         [
           strong,
           entry.hebrew ?? "",
@@ -344,6 +351,7 @@ export const replaceLexiconEntries = async (entries: LexiconResponse[]) => {
           entry.root ?? "",
           entry.root_strong ?? "",
           JSON.stringify(entry.root_definitions ?? []),
+          entry.derivation ?? "",
         ],
       );
     }
@@ -430,6 +438,7 @@ export const fetchTranslationVerses = async (
 };
 
 export type LexiconRow = {
+  derivation?: string;
   strong: string;
   hebrew: string | null;
   definitions: unknown[];
@@ -452,6 +461,7 @@ export const fetchLexiconEntry = async (
   return {
     strong: String(row.strong ?? ""),
     hebrew: row.hebrew ? String(row.hebrew) : null,
+    derivation: row.derivation ? String(row.derivation) : undefined,
     definitions: row.definitions ? JSON.parse(String(row.definitions)) : [],
     root: row.root ? String(row.root) : null,
     root_strong: row.root_strong ? String(row.root_strong) : null,

@@ -1,8 +1,9 @@
+import { cleanLexicalText } from "@davar/shared/greekText";
 import type { RelatedGlossSource } from "@davar/shared/contextualRelationships";
 import { instanceSurface } from "@davar/shared/instanceSurface";
 import {
-  mapLexiconDefinitions,
-  mapStructuredLexiconDefinitions,
+  localizedDefinitions,
+  type LexiconDefinitionAsset,
   structureMappedDefinitions,
   type LexiconEntryAsset,
   type LexiconEntryShard,
@@ -17,19 +18,6 @@ import { staticDataRequest } from "@/src/services/api";
 import { fetchLexiconEntry } from "@/src/services/database";
 import type { LexiconResponse } from "@/src/types/api";
 
-type StaticDictionaryDefinition = {
-  text?: string;
-  text_en?: string;
-  text_es?: string;
-  text_he?: string;
-  source?: string;
-  review_status?: "approved" | "imported" | "draft" | "blocked";
-  license?: string;
-  sense?: string;
-  definition_kind?: string;
-  order?: number;
-};
-
 type StaticDictionaryEntry = {
   strong_number?: string;
   lemma?: string;
@@ -37,7 +25,8 @@ type StaticDictionaryEntry = {
   translit_es?: string;
   transliteration_en?: string;
   transliteration_es?: string;
-  definitions?: StaticDictionaryDefinition[];
+  definitions?: LexiconDefinitionAsset[];
+  derivation?: string;
   root_ref?: string;
   root_strong?: string;
   occurrences?: {
@@ -56,7 +45,8 @@ type StaticCustomDefinition = {
   hebrew?: string;
   transliteration_en?: string;
   transliteration_es?: string;
-  definitions?: StaticDictionaryDefinition[];
+  definitions?: LexiconDefinitionAsset[];
+  derivation?: string;
   root?: string;
   root_strong?: string;
   manual_instances?: string[];
@@ -99,25 +89,18 @@ const resolveStrongKey = <T,>(
   return null;
 };
 
-const mapStaticDefinitions = (
-  definitions: StaticDictionaryDefinition[] | undefined,
-  language: "en" | "es" | "he" | "fr",
-): LexiconResponse["definitions"] =>
-  mapLexiconDefinitions(definitions, language);
-
 const toResponseFromAsset = (
   entry: LexiconEntryAsset,
   language: "en" | "es" | "he" | "fr",
 ): LexiconResponse => {
-  const structured = mapStructuredLexiconDefinitions(
-    entry.definitions,
-    language,
+  const structured = structureMappedDefinitions(
+    localizedDefinitions(entry.definitions, language, entry.gloss?.fr),
   );
-  const rootStructured = mapStructuredLexiconDefinitions(
-    entry.root_definitions,
-    language,
+  const rootStructured = structureMappedDefinitions(
+    localizedDefinitions(entry.root_definitions, language),
   );
   return {
+    derivation: entry.derivation,
     strong_number: entry.strong_number,
     hebrew: entry.hebrew,
     translit_en: entry.translit_en,
@@ -219,15 +202,18 @@ const loadLexiconEntryFromFullDictionaries = async (
     : undefined;
 
   const surface = instanceSurface(customEntry, dictionaryEntry?.occurrences);
-  const structured = structureMappedDefinitions([
-    ...mapStaticDefinitions(customEntry?.definitions, language),
-    ...mapStaticDefinitions(dictionaryEntry?.definitions, language),
-  ]);
+  const structured = structureMappedDefinitions(
+    localizedDefinitions([
+      ...(customEntry?.definitions ?? []),
+      ...(dictionaryEntry?.definitions ?? []),
+    ], language),
+  );
   const rootStructured = structureMappedDefinitions(
-    mapStaticDefinitions(rootEntry?.definitions, language),
+    localizedDefinitions(rootEntry?.definitions, language),
   );
 
   return {
+    derivation: customEntry?.derivation ?? dictionaryEntry?.derivation,
     strong_number:
       customEntry?.strong_number ?? dictionaryEntry?.strong_number ?? strong,
     hebrew: customEntry?.hebrew ?? dictionaryEntry?.lemma,
@@ -291,4 +277,108 @@ export const loadRelatedGloss: RelatedGlossSource = async (strong, language) => 
 export const prefetchLexiconEntry = (strong?: string): void => {
   if (!strong) return;
   void loadLexiconEntryAsset(strong);
+};
+
+export type GreekLexiconEntry = {
+  derivation?: string;
+  gloss?: LexiconEntryAsset["gloss"];
+  strong?: string;
+  lemma?: string;
+  translit_en?: string;
+  translit_es?: string;
+  translit_he?: string;
+  definitions?: Partial<
+    Record<
+      "en" | "es" | "he" | "fr",
+      {
+        short?: string | null;
+        fuller?: string | null;
+        source?: string;
+        review_status?: "approved" | "imported" | "draft" | "blocked";
+        license?: string;
+      }
+    >
+  >;
+  occurrences_count?: number;
+  instances?: {
+    book: string;
+    chapter: number;
+    verse?: number | null;
+    verse_id?: string;
+    index: number;
+  }[];
+};
+
+export const toGreekLexiconResponse = (
+  entry: GreekLexiconEntry,
+  strong: string,
+  language: "en" | "es" | "he" | "fr",
+  customEntry: Pick<LexiconResponse, "derivation" | "definitions">,
+): LexiconResponse => {
+  const localized = entry.definitions?.[language];
+  const english = entry.definitions?.en;
+  const merged = [...customEntry.definitions];
+  let selected = localized;
+  if (!selected?.short && !selected?.fuller) {
+    const gloss = language === "fr" && entry.gloss?.fr?.trim();
+    if (gloss) selected = { short: gloss, source: "gloss" };
+    else if (language !== "fr" || !merged.length) selected = english;
+  }
+  if (selected?.short) {
+    merged.push({
+      language: selected === english ? "en" : language,
+      license: selected.license,
+      review_status: selected.review_status,
+      role: "short",
+      source: selected.source ?? "stepbible-tbesg",
+      text: cleanLexicalText(selected.short),
+    });
+  }
+  if (selected?.fuller && selected.fuller !== selected.short) {
+    merged.push({
+      language: selected === english ? "en" : language,
+      license: selected.license,
+      review_status: selected.review_status,
+      role: "fuller",
+      source: selected.source ?? "stepbible-tbesg",
+      text: cleanLexicalText(selected.fuller),
+    });
+  }
+  const structured = structureMappedDefinitions(merged);
+  const surface = instanceSurface({
+    instance_total: entry.occurrences_count,
+    instances: entry.instances?.map((row) => ({
+      book: row.book,
+      chapter: row.chapter,
+      verse: row.verse ?? undefined,
+    })),
+  });
+  return {
+    derivation: entry.derivation ?? customEntry.derivation,
+    definitions: structured.gloss,
+    full_definition: selected?.fuller
+      ? cleanLexicalText(selected.fuller)
+      : undefined,
+    fuller_definitions:
+      structured.fuller.length > 0 ? structured.fuller : undefined,
+    gloss: structured.gloss,
+    greek: entry.lemma,
+    instances: surface.instances,
+    lemma: entry.lemma,
+    lemma_translit_en: entry.translit_en,
+    lemma_translit_es: entry.translit_es,
+    lemma_translit_he: entry.translit_he,
+    occurrences_count: surface.total,
+    senses: structured.senses.length > 0 ? structured.senses : undefined,
+    short_meaning: selected?.short
+      ? cleanLexicalText(selected.short)
+      : undefined,
+    source_language: "greek",
+    strong_number: entry.strong ?? strong,
+    study_definitions:
+      structured.study.length > 0 ? structured.study : undefined,
+    translit_en: entry.translit_en,
+    translit_es: entry.translit_es,
+    translit_he: entry.translit_he,
+  };
 };
