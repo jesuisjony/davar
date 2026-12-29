@@ -155,6 +155,8 @@ export const interlinearFixtures = [
 	}),
 	fixture({
 		strong: "G1510",
+		contextual: "Era",
+		highlighted: "Ser",
 		lemma: "εἰμί",
 		surface: "ἦν",
 		transliteration: "en",
@@ -166,6 +168,8 @@ export const interlinearFixtures = [
 	}),
 	fixture({
 		strong: "G6063",
+		contextual: "Sabemos",
+		highlighted: "Saber",
 		lemma: "οἶδα",
 		surface: "οἴδαμεν",
 		transliteration: "oidamen",
@@ -176,6 +180,8 @@ export const interlinearFixtures = [
 	}),
 	fixture({
 		strong: "G3004G",
+		contextual: "Dice",
+		highlighted: "Decir",
 		lemma: "λέγω",
 		transliteration: "lego",
 		morph: "V-PAI-1S",
@@ -184,6 +190,8 @@ export const interlinearFixtures = [
 	}),
 	fixture({
 		strong: "H4430",
+		contextual: "Oh rey",
+		highlighted: "Rey",
 		lemma: "מֶלֶךְ",
 		transliteration: "melekh",
 		morph: "ANcmsa",

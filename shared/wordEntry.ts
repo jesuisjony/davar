@@ -66,12 +66,18 @@ const properLabel = {
 const fold = (text: string) =>
 	text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 
+const spanishIrregular = new Map([
+	["era", "ser"],
+	["dice", "decir"],
+	["digo", "decir"],
+]);
+
 function stem(text: string, language: Language) {
 	const key = fold(text.trim()).replace(/[.,;:]+$/, "");
 	if (language === "es")
-		return key
-			.replace(/^(?:de |del |en el |el |la )/, "")
-			.replace(/^(.{3,}?)(?:ado|ido|ar|er|ir|o)$/, "$1");
+		return (spanishIrregular.get(key) ?? key)
+			.replace(/^(?:de |del |en el |el |la |oh )/, "")
+			.replace(/^(.{3,}?)(?:ado|ido|amos|emos|imos|ar|er|ir|o)$/, "$1");
 	if (language === "fr")
 		return key.replace(/^(?:de |au |le |la |l['’])/, "").replace(/s$/, "");
 	if (language === "en")
