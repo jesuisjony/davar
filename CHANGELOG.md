@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.88.0](https://github.com/jesuisjony/davar/compare/v1.87.0...v1.88.0) (2026-12-29)
+
+
+### Features
+
+* **interlinear:** expand names and inflection and match modifiers to translated nouns ([#744](https://github.com/jesuisjony/davar/issues/744)) ([cda02ea](https://github.com/jesuisjony/davar/commit/cda02ea54dd220f575d830a8f6e47964ae64fe5b)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
 ## [1.87.0](https://github.com/jesuisjony/davar/compare/v1.86.8...v1.87.0) (2026-12-29)
 
 
