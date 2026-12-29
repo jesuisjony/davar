@@ -550,7 +550,9 @@ export default function App() {
 												(item) => item.text,
 											) ?? [];
 										const wordTransliteration =
-											getTransliterationForLanguage(wordForCard) ??
+											(showQumran && wordForCard?.has_dss_variant
+												? undefined
+												: getTransliterationForLanguage(wordForCard)) ??
 											getAnalysisTransliterationForLanguage(
 												wordAnalysisForCard,
 											);
@@ -792,7 +794,9 @@ export default function App() {
 								(item) => item.text,
 							) ?? [];
 						const selectedWordTransliteration =
-							getTransliterationForLanguage(selectedWord) ??
+							(showQumran && selectedWord?.has_dss_variant
+								? undefined
+								: getTransliterationForLanguage(selectedWord)) ??
 							getAnalysisTransliterationForLanguage(selectedWordAnalysis);
 
 						return (

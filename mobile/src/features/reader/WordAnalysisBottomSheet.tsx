@@ -665,6 +665,7 @@ const WordAnalysisBottomSheetComponent = (
   const dssStrongNumber = useMemo(() => {
     return resolveStrongNumber(word?.dssStrong, undefined);
   }, [word?.dssStrong]);
+  const showingVariant = useAppStore((state: AppState) => state.showQumran) && word?.hasQumranVariant;
   const transliteration = useMemo(() => {
     const select = (en?: string, es?: string, he?: string) => {
       if (language === "he") return he;
@@ -673,7 +674,7 @@ const WordAnalysisBottomSheetComponent = (
       return en;
     };
     const masoreticTranslit =
-      select(word?.translit_en, word?.translit_es, word?.translit_he) ??
+      (showingVariant ? undefined : select(word?.translit_en, word?.translit_es, word?.translit_he)) ??
       select(
         lexiconEntry?.translit_en,
         lexiconEntry?.translit_es,
@@ -699,6 +700,7 @@ const WordAnalysisBottomSheetComponent = (
     return masoreticTranslit;
   }, [
     activeTab,
+    showingVariant,
     language,
     word?.translit_en,
     word?.translit_es,
@@ -1301,6 +1303,13 @@ const WordAnalysisBottomSheetComponent = (
                       <Text style={styles.showMoreText}>{interlinear ? labels.more : t("wordCard.moreStudy")}</Text>
                     </Pressable>
                   ) : null}
+                  {showStudyMeanings && derivation?.trim() ? (
+                    <>
+                      <View style={styles.sectionDivider} />
+                      <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
+                      <Text style={styles.rootMeaning}>{derivation}</Text>
+                    </>
+                  ) : null}
                   {showStudyMeanings && details.map((block, index) => (
                     <View key={index}>
                       {interlinear ? (
@@ -1314,14 +1323,6 @@ const WordAnalysisBottomSheetComponent = (
                     </View>
                   ))}
                 </View>
-
-                {showStudyMeanings && derivation?.trim() ? (
-                  <>
-                    <View style={styles.sectionDivider} />
-                    <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
-                    <Text style={styles.rootMeaning}>{derivation}</Text>
-                  </>
-                ) : null}
 
                 <ContextualRelatedSection
                   strong={word?.strong}
