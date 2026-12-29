@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.92.1](https://github.com/jesuisjony/davar/compare/v1.92.0...v1.92.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 1151 printed readings in Luke ([#767](https://github.com/jesuisjony/davar/issues/767)) ([cf1fcdc](https://github.com/jesuisjony/davar/commit/cf1fcdc22c2532d71478bc4f484ddc732c3e5587))
+
 ## [1.92.0](https://github.com/jesuisjony/davar/compare/v1.91.1...v1.92.0) (2026-12-29)
 
 
