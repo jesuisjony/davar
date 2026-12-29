@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.92.4](https://github.com/jesuisjony/davar/compare/v1.92.3...v1.92.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **dict:** define Caphtor and the plural preposition in Galatians 4:19 ([#775](https://github.com/jesuisjony/davar/issues/775)) ([0e02348](https://github.com/jesuisjony/davar/commit/0e02348825b9835e294f68ce17130e40e7f69686))
+* **hutter:** review blocked readings across both MDZ volumes ([#774](https://github.com/jesuisjony/davar/issues/774)) ([a8b281c](https://github.com/jesuisjony/davar/commit/a8b281c7d70f7f5027ac92d9e80030e7441bfc96))
+
 ## [1.92.3](https://github.com/jesuisjony/davar/compare/v1.92.2...v1.92.3) (2026-12-29)
 
 
