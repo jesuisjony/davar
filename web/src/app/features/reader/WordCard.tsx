@@ -771,6 +771,10 @@ export function WordCard({
 																	key={item.key}
 																	style={{
 																		whiteSpace: "pre-wrap",
+																		unicodeBidi:
+																			isRTL && sourceLanguage === "greek"
+																				? "plaintext"
+																				: undefined,
 																		fontSize: "15px",
 																		opacity: 0.85,
 																		textAlign: "start",
