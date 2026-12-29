@@ -69,3 +69,18 @@ def test_contextual_followup_passages():
     assert john["1:10"][9][1:] == ["vint à l’existence", "llegó a existir"]
     assert john["1:10"][15][1:] == ["reconnut", "reconoció"]
     assert genesis["2:1"][4][1:] == ["leur armée", "su ejército"]
+
+
+@pytest.mark.parametrize(
+    "book,verse,index,expected",
+    [
+        ("revelation", "18:10", 25, ["the", "le", "el"]),
+        ("mark", "11:2", 5, ["the", "le", "la"]),
+        ("matthew", "15:28", 22, ["the", "l’", "la"]),
+        ("romans", "2:20", 7, ["the", "la", "el"]),
+        ("john", "1:1", 3, ["the", "le", "el"]),
+    ],
+)
+def test_adjacent_articles(book, verse, index, expected):
+    rows = json.loads((INTERLINEAR / f"books/{book}.json").read_bytes())
+    assert rows[verse][index] == expected
