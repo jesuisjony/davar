@@ -340,6 +340,7 @@ export function formatDerivationForDisplay(
 	t: (key: string) => string,
 ): string {
 	return value
+		.replace(/^from the same as (?=H\d+\b)/i, () => t("wordCard.derivationSameOrigin") + " ")
 		.replace(/^Related:/, () => t("wordCard.derivationRelated"))
 		.replace(/^From:/, () => t("wordCard.derivationFrom"))
 		.replace(/(^|\. )Root:/, (_, prefix) => prefix + t("wordCard.derivationRoot"));

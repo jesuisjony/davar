@@ -78,7 +78,9 @@ for (const [sourceLanguage, strong, expected] of [
 			expect(
 				view.getByRole("heading", { name: "Étymologie / Dérivation" }),
 			).toBeTruthy();
-			expect(view.getByText(entry.derivation.replace(/^Related:/, "Apparenté :"))).toBeTruthy();
+			expect(
+				view.getByText(entry.derivation.replace(/^Related:/, "Apparenté :")),
+			).toBeTruthy();
 		} finally {
 			globalThis.fetch = originalFetch;
 			resetStaticDataCachesForTests();
@@ -123,3 +125,62 @@ for (const [language, related, from, root, more] of [
 		expect(view.getByText(`${from} H1. ${root} אב`)).toBeTruthy();
 	});
 }
+
+test("John 1:1 ranks matching senses, keeps long definitions available and avoids Greek glosses on Hutter", async () => {
+	const originalFetch = globalThis.fetch;
+	resetStaticDataCachesForTests();
+	globalThis.fetch = Object.assign(
+		async (input: RequestInfo | URL) => {
+			const path = new URL(String(input), "https://davar.test").pathname;
+			return Response.json(
+				path.endsWith("/john.json")
+					? {
+							"1:1": [
+								["In", "Dans"],
+								["beginning", "commencement"],
+								["was", "était"],
+							],
+						}
+					: {},
+			);
+		},
+		{ preconnect: originalFetch.preconnect },
+	);
+	try {
+		const long =
+			"Une définition développée qui dépasse la longueur des sens courts et reste accessible dans les informations complémentaires.";
+		const props = {
+			word: "ἦν",
+			isBesorah: true,
+			verse: { book_id: "john", chapter: 1, verse: 1 },
+			wordIndex: 2,
+			language: "fr" as const,
+			meanings: ["être", long],
+			senseMeanings: ["était, existait", "Être."],
+			instances: [],
+			onInstanceClick: mock(),
+		};
+		const view = render(<WordCard {...props} sourceLanguage="greek" />);
+		expect(await view.findByText("Était")).toBeTruthy();
+		expect(
+			view.getAllByRole("listitem").map((item) => item.textContent),
+		).toEqual(["Était, existait", "Être"]);
+		expect(view.queryByText(long)).toBeNull();
+		fireEvent.click(view.getByRole("button", { name: "En savoir plus" }));
+		expect(view.getByText(long)).toBeTruthy();
+		view.rerender(
+			<WordCard
+				{...props}
+				sourceLanguage="hebrew"
+				word="הַדָּבָר"
+				meanings={["parole"]}
+				senseMeanings={[]}
+			/>,
+		);
+		expect(view.queryByText("Était")).toBeNull();
+		expect(view.getAllByText("Parole").length).toBeGreaterThan(0);
+	} finally {
+		globalThis.fetch = originalFetch;
+		resetStaticDataCachesForTests();
+	}
+});

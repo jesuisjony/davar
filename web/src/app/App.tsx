@@ -610,6 +610,9 @@ export default function App() {
 														sourceLanguage={
 															wordForCard.source_language ?? "hebrew"
 														}
+														wordIndex={verseDataForWordCard?.words.findIndex(
+															(word) => word.position === wordForCard.position,
+														)}
 														wordFromVerse={wordForCard.text}
 														rawStrong={wordForCard.strong}
 														verse={
@@ -802,6 +805,9 @@ export default function App() {
 								key={`${parseSourceStrong(selectedWord.strong) ?? selectedWord.text}-${selectedWord.position}`}
 								word={selectedWord.text}
 								sourceLanguage={selectedWord.source_language ?? "hebrew"}
+								wordIndex={selectedWordVerseDataForSheet?.words.findIndex(
+									(word) => word.position === selectedWord.position,
+								)}
 								wordFromVerse={selectedWord.text}
 								rawStrong={selectedWord.strong}
 								verse={

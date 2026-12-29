@@ -120,3 +120,35 @@ for (const [language, source_language, strong, meaning, transliterations, expect
     if (expected) expect(texts).toContain(expected);
   });
 }
+
+test("the contextual gloss leads the card and the matching sense leads the numbered list", async () => {
+  state.language = "en";
+  const detail = "A longer explanation of the word in this particular construction belongs with the study material.";
+  let tree!: ReactTestRenderer;
+  await act(async () => {
+    tree = create(
+      createElement(WordAnalysisBottomSheet, {
+        contextualGloss: "Word",
+        word: {
+          text: "λόγος",
+          source_language: "greek",
+          position: 1,
+          meanings: ["Speech", "Word", "word.", detail],
+        },
+      }),
+    );
+  });
+  const texts = () => tree.root.findAllByType("span").map((node) => node.children.join(""));
+  const content = texts();
+  expect(content.indexOf("Word")).toBeGreaterThan(content.indexOf("λόγος"));
+  expect(content.indexOf("Word")).toBeLessThan(content.indexOf("1."));
+  expect(content.slice(content.indexOf("1."), content.indexOf("1.") + 4)).toEqual([
+    "1.", "Word", "2.", "Speech",
+  ]);
+  expect(content).not.toContain("3.");
+  expect(content).not.toContain(detail);
+  const expand = tree.root.findByProps({ children: more.en });
+  await act(async () => expand.parent!.props.onPress());
+  expect(texts()).toContain(detail);
+  await act(async () => tree.unmount());
+});

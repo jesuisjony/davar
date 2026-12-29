@@ -99,23 +99,9 @@ export function ContextualRelatedSection({
 						<div style={{ ...LABEL_STYLE, fontWeight: 500 }}>
 							{entry.related.strong} · {entry.related.transliteration}
 						</div>
-						<div className="flex flex-wrap justify-center gap-2">
-							<span
-								style={{
-									fontFamily: "'Jost', sans-serif",
-									fontSize: "15px",
-									lineHeight: 1.4,
-									fontWeight: 500,
-									padding: "5px 12px",
-									borderRadius: "4px",
-									background: "var(--accent-light)",
-									color: "var(--accent-darker)",
-									whiteSpace: "normal",
-								}}
-							>
-								{formatDefinitionMeaningForDisplay(entry.related.gloss)}
-							</span>
-						</div>
+						<p dir="auto" className="text-[15px] leading-relaxed">
+							{formatDefinitionMeaningForDisplay(entry.related.gloss)}
+						</p>
 						<div style={NOTE_STYLE}>{t("wordCard.contextualRelationNote")}</div>
 						<div style={LABEL_STYLE}>{t("wordCard.contextualRelationWhy")}</div>
 						<p

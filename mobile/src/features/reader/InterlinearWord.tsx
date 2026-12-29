@@ -35,6 +35,7 @@ export function InterlinearWord({
     <View style={{ alignItems: "center" }}>
       {children}
       <Text
+        testID="interlinear-gloss"
         style={{
           color,
           fontFamily: typography.families.latinUI,
