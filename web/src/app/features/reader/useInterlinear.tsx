@@ -8,21 +8,10 @@ import {
 	resolveGloss,
 } from "../../services/interlinear";
 
-export function useInterlinear(
-	enabled: boolean,
-	language: AppLanguage,
-	book: string | undefined,
-) {
-	const [glosses, setGlosses] = useState<Glosses>();
-	useEffect(() => {
-		if (enabled && !glosses) {
-			void loadGlosses().then(setGlosses, () => setGlosses(undefined));
-		}
-	}, [enabled, glosses]);
-
+export function useBookGlosses(book: string | undefined) {
 	const [context, setContext] = useState<{ book: string; data: BookGlosses }>();
 	useEffect(() => {
-		if (!enabled || !book) return;
+		if (!book) return;
 		let active = true;
 		void loadBookGlosses(book).then(
 			(data) => {
@@ -35,8 +24,24 @@ export function useInterlinear(
 		return () => {
 			active = false;
 		};
-	}, [enabled, book]);
+	}, [book]);
 
+	return context?.book === book ? context?.data : undefined;
+}
+
+export function useInterlinear(
+	enabled: boolean,
+	language: AppLanguage,
+	book: string | undefined,
+) {
+	const [glosses, setGlosses] = useState<Glosses>();
+	useEffect(() => {
+		if (enabled && !glosses) {
+			void loadGlosses().then(setGlosses, () => setGlosses(undefined));
+		}
+	}, [enabled, glosses]);
+
+	const context = useBookGlosses(enabled ? book : undefined);
 	if (!enabled || !glosses) return;
 	return (
 		text: string,
@@ -46,8 +51,8 @@ export function useInterlinear(
 		index?: number,
 	) => {
 		const occurrence =
-			context && context.book === book && index !== undefined
-				? context.data[`${chapter}:${verse}`]?.[index]
+			index !== undefined
+				? context?.[`${chapter}:${verse}`]?.[index]
 				: undefined;
 		const gloss = resolveGloss(glosses, strong, language, occurrence);
 		if (!gloss) return text;

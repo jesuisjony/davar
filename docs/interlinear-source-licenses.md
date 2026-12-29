@@ -36,22 +36,27 @@ The build matches TAGNT by SBL edition and word reference using `parse_tagnt_lin
 
 English drops verse labels, punctuation at word boundaries and supplied articles such as `[the]`. It keeps other supplied text without brackets. It omits angle-bracketed text when another word remains, keeps standalone articles and expands `<obj.>` to “direct object marker”. It joins Hebrew segments and moves a final possessive before its noun.
 
-French and Spanish rules use the English sense, Strong's family, morphology and the lexicons above. They select verb forms by person, tense and voice, select articles by gender, number and case, and handle selected prepositions, Hebrew prefixes and construct nouns. A matching English sense can select the existing dictionary gloss unchanged. These rules cover a subset of forms. UBS adaptations remain under CC BY-SA 4.0.
+French and Spanish rules use the English sense, Strong's family, morphology and the lexicons above. They select verb forms by person, tense and voice, select articles by gender, number and case, and handle selected prepositions, Hebrew prefixes and construct nouns. A matching English sense can select the existing dictionary gloss unchanged. Greek nouns can match their Strong’s family across TAGNT variants when the English sense matches the dictionary. Singular genitives and datives supply a translated preposition when the English gloss includes one. Hebrew suffixes select pronouns by person and number. Possessives require a known target noun gender and a matching English possessor and noun. The translations preserve the lexicon’s spellings for the divine name. UBS adaptations remain under CC BY-SA 4.0.
 
 ### Provenance and coverage
 
-Each `data/dict/interlinear/books/{book}.json` maps `chapter:verse` to an array in reader word order. A null slot or absent language uses the dictionary. Each populated slot contains `[en]` or `[en, fr, es]`. English defaults to STEPBible and French and Spanish default to rule-derived. The build records exceptions by one-based word position in `REVIEWED_EN` and `REVIEWED_FR_ES`. These are Codex-reviewed (D60), with no human review claimed.
+Each `data/dict/interlinear/books/{book}.json` maps `chapter:verse` to an array in reader word order. A null slot or absent language uses the dictionary. Each populated slot contains `[en]` or `[en, fr, es]`. English defaults to STEPBible and French and Spanish default to rule-derived. The build applies Codex-reviewed (D60) translations in two ways. No human review is claimed.
+
+1. `REVIEWED_EN` and `REVIEWED_FR_ES` identify individual words by book, chapter, verse and one-based position.
+2. [Reviewed forms](../scripts/dict/contextual_forms.tsv) supply French and Spanish when the full Strong’s code, morphology and lowercased English gloss match. Codex generated and reviewed these translations per distinct form and sense, not separately for each verse. Position-specific translations take precedence. A rule that adds a conjunction to a translated stem counts as rule-derived.
 
 - English adapts Genesis 1:1 words 1 and 2 to “In the beginning” and “created”.
-- French and Spanish adapt Genesis 1:1 word 1 and John 1:1 words 1, 5, 8 and 17 for the opening phrase and the title “Parole” or “Palabra”.
+- French and Spanish adapt selected words in Genesis 1:1–5 and John 1:1–5. For example, John 1:3 uses different verb forms for the plural “all things” and singular “one thing”. The feminine pronouns in John 1:2–4 agree with “Parole” and “Palabra”.
 
 Coverage uses all 443,669 reader words, including unmatched words. Dictionary fallback is excluded from the numerator.
 
 | Language | STEPBible | Rule-derived | Codex-reviewed | Contextual total |
 | --- | ---: | ---: | ---: | ---: |
 | English | 429,752 (96.8632%) | 0 | 2 (0.0005%) | 429,754 (96.8637%) |
-| French | 0 | 91,047 (20.5214%) | 5 (0.0011%) | 91,052 (20.5225%) |
-| Spanish | 0 | 91,047 (20.5214%) | 5 (0.0011%) | 91,052 (20.5225%) |
+| French | 0 | 117,887 (26.5709%) | 77,617 (17.4943%) | 195,504 (44.0653%) |
+| Spanish | 0 | 117,887 (26.5709%) | 77,617 (17.4943%) | 195,504 (44.0653%) |
+
+Against [the previous build](https://github.com/jesuisjony/davar/commit/a48bad7adfad03609db8ae81c224bc5dfce741cd), English coverage stayed at 96.8637%. French and Spanish each rose from 20.5225% to 44.0653%. The Hebrew OT rose from 47,952 to 119,525 of 306,784 words per language. The Greek NT rose from 43,100 to 75,979 of 136,885. Hebrew Besorah editions are outside this corpus.
 
 ## Excluded sources
 

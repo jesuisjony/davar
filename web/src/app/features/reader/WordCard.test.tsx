@@ -11,6 +11,25 @@ installTestDom("http://localhost:5300/genesis/1/1");
 const { cleanup, fireEvent, render } = await import("@testing-library/react");
 afterEach(cleanup);
 
+async function withStaticData(
+	respond: (path: string) => Promise<Response>,
+	run: () => Promise<void>,
+) {
+	const originalFetch = globalThis.fetch;
+	resetStaticDataCachesForTests();
+	globalThis.fetch = Object.assign(
+		(input: RequestInfo | URL) =>
+			respond(new URL(String(input), "https://davar.test").pathname),
+		{ preconnect: originalFetch.preconnect },
+	);
+	try {
+		await run();
+	} finally {
+		globalThis.fetch = originalFetch;
+		resetStaticDataCachesForTests();
+	}
+}
+
 for (const [language, tab, counts, label] of [
 	["en", "Instances", "Total 81 · Tanaj 51 · Besorah 30", "Gen 1:1"],
 	["es", "Instancias", "Total 81 · Tanaj 51 · Besorah 30", "Gén 1:1"],
@@ -41,11 +60,8 @@ for (const [sourceLanguage, strong, expected] of [
 	["greek", "G1510", "Être"],
 ] as const) {
 	test(`French WordCard shows the published meaning and derivation for ${strong}`, async () => {
-		const originalFetch = globalThis.fetch;
-		resetStaticDataCachesForTests();
-		globalThis.fetch = Object.assign(
-			async (input: RequestInfo | URL) => {
-				const path = new URL(String(input), "https://davar.test").pathname;
+		await withStaticData(
+			async (path) => {
 				const file = Bun.file(
 					new URL(`../../../../public${path}`, import.meta.url),
 				);
@@ -53,36 +69,42 @@ for (const [sourceLanguage, strong, expected] of [
 					headers: { "content-type": "application/json" },
 				});
 			},
-			{ preconnect: originalFetch.preconnect },
+			async () => {
+				const load =
+					sourceLanguage === "greek" ? loadGreekLexiconEntry : loadLexiconEntry;
+				const entry = await load(strong, "fr");
+				if (!entry?.derivation)
+					throw new Error(`Missing derivation for ${strong}`);
+				expect(entry.definitions.map((row) => row.language)).toEqual(["fr"]);
+				const view = render(
+					<WordCard
+						word={entry.hebrew ?? entry.greek ?? ""}
+						strongNumber={strong}
+						sourceLanguage={sourceLanguage}
+						language="fr"
+						meanings={entry.definitions.map((row) => row.text)}
+						derivation={entry.derivation}
+						instances={[]}
+						onInstanceClick={mock()}
+					/>,
+				);
+				expect(await view.findByText(expected)).toBeTruthy();
+				expect(
+					view.getByRole("heading", { name: "Étymologie / Dérivation" }),
+				).toBeTruthy();
+				if (strong === "H7225") {
+					expect(entry.derivation).toBe("from the same as H7218");
+					expect(view.getByText("De la même origine que H7218")).toBeTruthy();
+					expect(view.queryByText(entry.derivation)).toBeNull();
+				} else {
+					expect(
+						view.getByText(
+							entry.derivation.replace(/^Related:/, "Apparenté :"),
+						),
+					).toBeTruthy();
+				}
+			},
 		);
-		try {
-			const load =
-				sourceLanguage === "greek" ? loadGreekLexiconEntry : loadLexiconEntry;
-			const entry = await load(strong, "fr");
-			if (!entry?.derivation)
-				throw new Error(`Missing derivation for ${strong}`);
-			expect(entry.definitions.map((row) => row.language)).toEqual(["fr"]);
-			const view = render(
-				<WordCard
-					word={entry.hebrew ?? entry.greek ?? ""}
-					strongNumber={strong}
-					sourceLanguage={sourceLanguage}
-					language="fr"
-					meanings={entry.definitions.map((row) => row.text)}
-					derivation={entry.derivation}
-					instances={[]}
-					onInstanceClick={mock()}
-				/>,
-			);
-			expect(await view.findByText(expected)).toBeTruthy();
-			expect(
-				view.getByRole("heading", { name: "Étymologie / Dérivation" }),
-			).toBeTruthy();
-			expect(view.getByText(entry.derivation.replace(/^Related:/, "Apparenté :"))).toBeTruthy();
-		} finally {
-			globalThis.fetch = originalFetch;
-			resetStaticDataCachesForTests();
-		}
 	});
 }
 
@@ -123,3 +145,55 @@ for (const [language, related, from, root, more] of [
 		expect(view.getByText(`${from} H1. ${root} אב`)).toBeTruthy();
 	});
 }
+
+test("John 1:1 ranks matching senses, keeps long definitions available and avoids Greek glosses on Hutter", async () => {
+	await withStaticData(
+		async (path) => {
+			return Response.json(
+				path.endsWith("/john.json")
+					? {
+							"1:1": [
+								["In", "Dans"],
+								["beginning", "commencement"],
+								["was", "était"],
+							],
+						}
+					: {},
+			);
+		},
+		async () => {
+			const long =
+				"Une définition développée qui dépasse la longueur des sens courts et reste accessible dans les informations complémentaires.";
+			const props = {
+				word: "ἦν",
+				isBesorah: true,
+				verse: { book_id: "john", chapter: 1, verse: 1 },
+				wordIndex: 2,
+				language: "fr" as const,
+				meanings: ["être", long],
+				senseMeanings: ["était, existait", "Être."],
+				instances: [],
+				onInstanceClick: mock(),
+			};
+			const view = render(<WordCard {...props} sourceLanguage="greek" />);
+			expect(await view.findByText("Était")).toBeTruthy();
+			expect(
+				view.getAllByRole("listitem").map((item) => item.textContent),
+			).toEqual(["Était, existait", "Être"]);
+			expect(view.queryByText(long)).toBeNull();
+			fireEvent.click(view.getByRole("button", { name: "En savoir plus" }));
+			expect(view.getByText(long)).toBeTruthy();
+			view.rerender(
+				<WordCard
+					{...props}
+					sourceLanguage="hebrew"
+					word="הַדָּבָר"
+					meanings={["parole"]}
+					senseMeanings={[]}
+				/>,
+			);
+			expect(view.queryByText("Était")).toBeNull();
+			expect(view.getAllByText("Parole").length).toBeGreaterThan(0);
+		},
+	);
+});

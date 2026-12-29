@@ -1,4 +1,15 @@
-import { formatDefinitionMeaningForDisplay, formatDerivationForDisplay } from "@davar/shared/definitionMeanings";
+import {
+	isLongDefinition,
+	isMatchingSense,
+	orderedSenses,
+	prefixMeanings,
+} from "@davar/shared/wordSenses";
+import { useBookGlosses } from "./useInterlinear";
+import { occurrenceGloss } from "@davar/shared/interlinear";
+import {
+	formatDefinitionMeaningForDisplay,
+	formatDerivationForDisplay,
+} from "@davar/shared/definitionMeanings";
 import type { VerseRef } from "@davar/shared/contextualRelationships";
 import { formatVerseRef } from "@davar/shared/formatVerseRef";
 import { getInstanceCounts } from "@davar/shared/instanceCounts";
@@ -26,6 +37,7 @@ interface WordCardProps {
 	word: string;
 	sourceLanguage?: "hebrew" | "greek";
 	wordFromVerse?: string;
+	wordIndex?: number;
 	strongNumber?: string;
 	qumranWord?: string;
 	qumranStrong?: string;
@@ -40,7 +52,7 @@ interface WordCardProps {
 	showQumran?: boolean;
 	transliteration?: string;
 	meanings: string[];
-	/** BDB sense fragments (chips). */
+
 	senseMeanings?: string[];
 	/** Fuller lexicon essays (under More). */
 	fullerMeanings?: string[];
@@ -115,6 +127,7 @@ export function WordCard({
 	word,
 	sourceLanguage = "hebrew",
 	wordFromVerse,
+	wordIndex,
 	strongNumber,
 	qumranWord,
 	qumranStrong,
@@ -153,9 +166,9 @@ export function WordCard({
 }: WordCardProps) {
 	const { t, isRTL } = useTranslation(language);
 	const instanceCounts = getInstanceCounts(strongNumber);
-	const [activeTab, setActiveTab] = useState<
-		"masoretic" | "qumran" | "instances"
-	>("masoretic");
+	const [activeTab, setActiveTab] = useState<"masoretic" | "qumran">(
+		"masoretic",
+	);
 	const [showSecondaryMeanings, setShowSecondaryMeanings] = useState(false);
 	const isTransitioning = false;
 	const resolvedSenseMeanings =
@@ -170,11 +183,6 @@ export function WordCard({
 					fullerMeanings.length === 0
 				? secondaryMeanings
 				: EMPTY_MEANINGS;
-	const hasExpandableMeanings =
-		resolvedSenseMeanings.length > 0 ||
-		resolvedFullerMeanings.length > 0 ||
-		resolvedStudyMeanings.length > 0;
-
 	const [displayedData, setDisplayedData] = useState({
 		word,
 		wordFromVerse,
@@ -226,40 +234,36 @@ export function WordCard({
 		Record<string, PrefixEntry | null>
 	>({});
 
-	const meaningItems = useMemo(() => {
-		const counts = new Map<string, number>();
-		return displayedData.meanings
-			.filter((m) => m?.trim())
-			.map((value) => {
-				const occurrence = (counts.get(value) ?? 0) + 1;
-				counts.set(value, occurrence);
-				return { key: `meaning-${value}-${occurrence}`, value };
-			});
-	}, [displayedData.meanings]);
-
-	const senseMeaningItems = useMemo(
-		() => toMeaningItems(displayedData.senseMeanings, "sense"),
-		[displayedData.senseMeanings],
+	const context = useBookGlosses(
+		wordIndex === undefined ||
+			language === "he" ||
+			(isBesorah && sourceLanguage !== "greek")
+			? undefined
+			: verse?.book_id,
 	);
-	const fullerMeaningItems = useMemo(
-		() => toMeaningItems(displayedData.fullerMeanings, "fuller"),
-		[displayedData.fullerMeanings],
+	const occurrence =
+		verse && wordIndex !== undefined
+			? context?.[`${verse.chapter}:${verse.verse}`]?.[wordIndex]
+			: undefined;
+	const contextualGloss = occurrenceGloss(occurrence, language);
+	const definitions = orderedSenses(
+		[...displayedData.meanings, ...displayedData.senseMeanings],
+		contextualGloss,
+	);
+	const senses = definitions.filter((value) => !isLongDefinition(value));
+	const gloss =
+		contextualGloss ?? (verse && !isLoading ? senses[0] : undefined);
+	const fullerMeaningItems = toMeaningItems(
+		orderedSenses([
+			...definitions.filter(isLongDefinition),
+			...displayedData.fullerMeanings,
+		]),
+		"fuller",
 	);
 	const studyMeaningItems = useMemo(
 		() => toMeaningItems(displayedData.studyMeanings, "study"),
 		[displayedData.studyMeanings],
 	);
-
-	const qumranMeaningItems = useMemo(() => {
-		const counts = new Map<string, number>();
-		return (displayedData.qumranMeanings ?? [])
-			.filter((m) => m?.trim())
-			.map((value) => {
-				const occurrence = (counts.get(value) ?? 0) + 1;
-				counts.set(value, occurrence);
-				return { key: `qumran-meaning-${value}-${occurrence}`, value };
-			});
-	}, [displayedData.qumranMeanings]);
 
 	const prefixItems = useMemo(() => {
 		const counts = new Map<string, number>();
@@ -284,9 +288,7 @@ export function WordCard({
 	}, [displayedData.instances]);
 
 	const formatMeaning = (text: string) =>
-		formatDefinitionMeaningForDisplay(
-			stripMeteg(stripCantillation(text)),
-		);
+		formatDefinitionMeaningForDisplay(stripMeteg(stripCantillation(text)));
 
 	const prefixSegments = useMemo(() => {
 		if (!displayedData.wordFromVerse || !displayedData.prefixes?.length) {
@@ -498,7 +500,7 @@ export function WordCard({
 
 	return (
 		<div
-			className="space-y-6 py-2"
+			className="space-y-4 py-2"
 			style={{
 				opacity: isTransitioning ? 0.8 : 1,
 				transition: "opacity 160ms ease",
@@ -524,7 +526,7 @@ export function WordCard({
 			</div>
 
 			{/* Word - Large centered */}
-			<div className="text-center space-y-2 pb-6">
+			<div className="text-center space-y-2">
 				<div
 					style={{
 						fontFamily: isQumranTab ? qumranFontFamily : "'Cardo', serif",
@@ -557,22 +559,6 @@ export function WordCard({
 					)}
 				</div>
 
-				{activeStrongNumber && (
-					<div
-						style={{
-							fontFamily: "'Inter', sans-serif",
-							fontSize: "11px",
-							color: "var(--text-secondary)",
-							textTransform: "uppercase",
-							letterSpacing: "0.12em",
-							fontWeight: 500,
-							marginTop: "8px",
-						}}
-					>
-						{activeStrongNumber}
-					</div>
-				)}
-
 				{/* Transliteration */}
 				{activeTransliteration && (
 					<div
@@ -589,244 +575,171 @@ export function WordCard({
 						{activeTransliteration}
 					</div>
 				)}
-			</div>
-
-			<div
-				className="flex w-fit mx-auto gap-0.5 border border-[var(--accent)] rounded-full p-0.5"
-				style={{ overflow: "hidden" }}
-			>
-				{showQumranTab && (
-					<button
-						type="button"
-						onClick={() => setActiveTab("qumran")}
-						className="py-1 px-3 transition-all rounded-full"
+				{activeStrongNumber && (
+					<div
 						style={{
 							fontFamily: "'Inter', sans-serif",
-							fontWeight: 700,
-							fontSize: "10px",
-							letterSpacing: "0.1em",
+							fontSize: "11px",
+							color: "var(--text-secondary)",
 							textTransform: "uppercase",
-							backgroundColor:
-								activeTab === "qumran" ? "var(--accent)" : "transparent",
-							color:
-								activeTab === "qumran"
-									? "var(--accent-foreground)"
-									: "var(--text-secondary)",
+							letterSpacing: "0.12em",
+							fontWeight: 500,
+							marginTop: "8px",
 						}}
 					>
-						{t("wordCard.qumran")}
-					</button>
+						{activeStrongNumber}
+					</div>
 				)}
-				<button
-					type="button"
-					onClick={() => setActiveTab("masoretic")}
-					className="py-1 px-3 transition-all rounded-full"
-					style={{
-						fontFamily: "'Inter', sans-serif",
-						fontWeight: 700,
-						fontSize: "10px",
-						letterSpacing: "0.1em",
-						textTransform: "uppercase",
-						backgroundColor:
-							activeTab === "masoretic" ? "var(--accent)" : "transparent",
-						color:
-							activeTab === "masoretic"
-								? "var(--accent-foreground)"
-								: "var(--text-secondary)",
-					}}
-				>
-					{showQumranTab ? t("wordCard.masoretic") : t("wordCard.meanings")}
-				</button>
-				<button
-					type="button"
-					onClick={() => setActiveTab("instances")}
-					className="py-1 px-3 transition-all rounded-full"
-					style={{
-						fontFamily: "'Inter', sans-serif",
-						fontWeight: 700,
-						fontSize: "10px",
-						letterSpacing: "0.1em",
-						textTransform: "uppercase",
-						backgroundColor:
-							activeTab === "instances" ? "var(--accent)" : "transparent",
-						color:
-							activeTab === "instances"
-								? "var(--accent-foreground)"
-								: "var(--text-secondary)",
-					}}
-				>
-					{t("wordCard.instances")}
-				</button>
+
+				{!isQumranTab && gloss && (
+					<p dir="auto" className="pt-2 text-xl font-medium">
+						{formatMeaning(gloss)}
+					</p>
+				)}
 			</div>
 
-			{/* Tab Content */}
+			{showQumranTab && (
+				<div className="flex justify-center gap-4">
+					{(["qumran", "masoretic"] as const).map((tab) => (
+						<button
+							key={tab}
+							type="button"
+							aria-pressed={activeTab === tab}
+							onClick={() => setActiveTab(tab)}
+							className="border-b-2 border-transparent py-1 text-xs font-semibold uppercase tracking-wider aria-pressed:border-[var(--accent)]"
+						>
+							{t(
+								tab === "masoretic" ? "wordCard.masoretic" : "wordCard.qumran",
+							)}
+						</button>
+					))}
+				</div>
+			)}
+
 			{activeTab === "masoretic" ? (
 				<div className="space-y-6 text-center">
-					{/* Senses Section — gloss + BDB chips under one title */}
-					<div className="pb-6">
-						<h3
-							className="mb-4"
-							style={{
-								fontFamily: "'Inter', sans-serif",
-								fontSize: "11px",
-								color: "var(--text-secondary)",
-								fontWeight: 700,
-								letterSpacing: "0.15em",
-								textTransform: "uppercase",
-							}}
-						>
-							{t("wordCard.senses")}
-						</h3>
-						<div
-							style={{
-								fontFamily: "'Jost', sans-serif",
-								fontSize: "18px",
-								lineHeight: 1.5,
-								fontWeight: 400,
-							}}
-							className="dark:text-[var(--text-secondary)]"
-						>
-							{isLoading && displayedData.meanings.length === 0 ? (
-								t("wordCard.loadingDefinitions")
-							) : displayedData.meanings.length > 0 ||
-								senseMeaningItems.length > 0 ? (
-								<div className="space-y-3 text-center">
-									{meaningItems.length > 0 ? (
-										<div className="flex flex-wrap justify-center gap-2">
-											{meaningItems.map((item) => (
-												<span
-													key={item.key}
+					<section className="space-y-3">
+						{isLoading && !definitions.length ? (
+							t("wordCard.loadingDefinitions")
+						) : senses.length ? (
+							<>
+								<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
+									{t("wordCard.senses")}
+								</h3>
+								<ol
+									dir={isRTL ? "rtl" : "ltr"}
+									className="mx-auto w-fit list-decimal space-y-2 ps-6 text-start text-[15px] leading-relaxed marker:text-[var(--text-secondary)]"
+								>
+									{senses.map((sense, index) => (
+										<li
+											key={sense}
+											className="border-s-2 ps-3"
+											style={{
+												borderInlineStartColor:
+													index === 0 && isMatchingSense(sense, contextualGloss)
+														? "var(--accent)"
+														: "transparent",
+											}}
+										>
+											{formatMeaning(sense)}
+										</li>
+									))}
+								</ol>
+							</>
+						) : !gloss &&
+							!fullerMeaningItems.length &&
+							!studyMeaningItems.length ? (
+							t("wordCard.noMeanings")
+						) : null}
+						{fullerMeaningItems.length > 0 || studyMeaningItems.length > 0 ? (
+							<div className="pt-2 space-y-2">
+								<button
+									type="button"
+									className="text-[11px] uppercase tracking-[0.15em] font-semibold"
+									style={{
+										fontFamily: "'Inter', sans-serif",
+										color: "var(--text-secondary)",
+									}}
+									aria-expanded={showSecondaryMeanings}
+									onClick={() => setShowSecondaryMeanings((open) => !open)}
+								>
+									{showSecondaryMeanings
+										? t("wordCard.hideStudy")
+										: t("wordCard.moreStudy")}
+								</button>
+								{showSecondaryMeanings ? (
+									<>
+										{fullerMeaningItems.length > 0 ? (
+											<div className="space-y-2 pt-1">
+												<div
+													className="text-[11px] uppercase tracking-[0.15em] font-semibold"
 													style={{
-														fontFamily: "'Jost', sans-serif",
-														fontSize: "15px",
-														lineHeight: 1.4,
-														fontWeight: 500,
-														padding: "5px 12px",
-														borderRadius: "4px",
-														background: "var(--accent-light)",
-														color: "var(--accent-darker)",
-														whiteSpace: "normal",
+														fontFamily: "'Inter', sans-serif",
+														color: "var(--text-secondary)",
 													}}
 												>
-													{formatMeaning(item.value)}
-												</span>
-											))}
-										</div>
-									) : null}
-									{senseMeaningItems.length > 0 ? (
-										<div className="flex flex-wrap justify-center gap-2">
-											{senseMeaningItems.map((item) => (
-												<span
-													key={item.key}
+													{t("wordCard.fullerMeaning")}
+												</div>
+												{fullerMeaningItems.map((item) => (
+													<div
+														key={item.key}
+														style={{
+															whiteSpace: "pre-wrap",
+															unicodeBidi:
+																isRTL && sourceLanguage === "greek"
+																	? "plaintext"
+																	: undefined,
+															fontSize: "15px",
+															opacity: 0.85,
+															textAlign: "start",
+														}}
+													>
+														{formatMeaning(item.value)}
+													</div>
+												))}
+											</div>
+										) : null}
+										{studyMeaningItems.length > 0 ? (
+											<div className="space-y-2 pt-1">
+												<div
+													className="text-[11px] uppercase tracking-[0.15em] font-semibold"
 													style={{
-														fontFamily: "'Jost', sans-serif",
-														fontSize: "14px",
-														lineHeight: 1.4,
-														padding: "4px 10px",
-														borderRadius: "999px",
-														background: "var(--surface-elevated)",
-														color: "var(--text-primary)",
+														fontFamily: "'Inter', sans-serif",
+														color: "var(--text-secondary)",
 													}}
 												>
-													{formatMeaning(item.value)}
-												</span>
-											))}
-										</div>
-									) : null}
-									{hasExpandableMeanings &&
-									(fullerMeaningItems.length > 0 ||
-										studyMeaningItems.length > 0) ? (
-										<div className="pt-2 space-y-2">
-											<button
-												type="button"
-												className="text-[11px] uppercase tracking-[0.15em] font-semibold"
-												style={{
-													fontFamily: "'Inter', sans-serif",
-													color: "var(--text-secondary)",
-												}}
-												aria-expanded={showSecondaryMeanings}
-												onClick={() =>
-													setShowSecondaryMeanings((open) => !open)
-												}
-											>
-												{showSecondaryMeanings
-													? t("wordCard.hideStudy")
-													: t("wordCard.moreStudy")}
-											</button>
-											{showSecondaryMeanings ? (
-												<>
-													{fullerMeaningItems.length > 0 ? (
-														<div className="space-y-2 pt-1">
-															<div
-																className="text-[11px] uppercase tracking-[0.15em] font-semibold"
-																style={{
-																	fontFamily: "'Inter', sans-serif",
-																	color: "var(--text-secondary)",
-																}}
-															>
-																{t("wordCard.fullerMeaning")}
-															</div>
-															{fullerMeaningItems.map((item) => (
-																<div
-																	key={item.key}
-																	style={{
-																		whiteSpace: "pre-wrap",
-																		unicodeBidi:
-																			isRTL && sourceLanguage === "greek"
-																				? "plaintext"
-																				: undefined,
-																		fontSize: "15px",
-																		opacity: 0.85,
-																		textAlign: "start",
-																	}}
-																>
-																	{formatMeaning(item.value)}
-																</div>
-															))}
-														</div>
-													) : null}
-													{studyMeaningItems.length > 0 ? (
-														<div className="space-y-2 pt-1">
-															<div
-																className="text-[11px] uppercase tracking-[0.15em] font-semibold"
-																style={{
-																	fontFamily: "'Inter', sans-serif",
-																	color: "var(--text-secondary)",
-																}}
-															>
-																{t("wordCard.studyNotes")}
-															</div>
-															{studyMeaningItems.map((item) => (
-																<div
-																	key={item.key}
-																	style={{
-																		whiteSpace: "pre-wrap",
-																		fontSize: "15px",
-																		opacity: 0.85,
-																		textAlign: "start",
-																	}}
-																>
-																	{formatMeaning(item.value)}
-																</div>
-															))}
-														</div>
-													) : null}
-												</>
-											) : null}
-										</div>
-									) : null}
-								</div>
-							) : (
-								t("wordCard.noMeanings")
-							)}
-						</div>
-					</div>
-
-					<ContextualRelatedSection
-						strong={rawStrong}
-						verse={verse}
-						language={language}
-					/>
+													{t("wordCard.studyNotes")}
+												</div>
+												{studyMeaningItems.map((item) => (
+													<div
+														key={item.key}
+														style={{
+															whiteSpace: "pre-wrap",
+															fontSize: "15px",
+															opacity: 0.85,
+															textAlign: "start",
+														}}
+													>
+														{formatMeaning(item.value)}
+													</div>
+												))}
+											</div>
+										) : null}
+									</>
+								) : null}
+							</div>
+						) : null}
+					</section>
+					{derivation?.trim() && (
+						<section className="space-y-2 pb-6">
+							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
+								{t("wordCard.derivation")}
+							</h3>
+							<p dir="auto" className="text-[15px] leading-relaxed">
+								{formatDerivationForDisplay(derivation, t)}
+							</p>
+						</section>
+					)}
 
 					{displayedData.prefixes?.length ? (
 						<div className="text-center space-y-4 pb-6">
@@ -846,11 +759,11 @@ export function WordCard({
 							{prefixItems.map((prefixItem, index) => {
 								const prefixId = prefixItem.value;
 								const entry = prefixEntries[prefixId];
-								const meanings =
-									entry?.meanings?.[language] ??
-									entry?.meanings?.en ??
-									entry?.meanings?.es ??
-									[];
+								const meanings = prefixMeanings(
+									prefixId,
+									language,
+									entry?.meanings,
+								);
 								const translit =
 									language === "es"
 										? entry?.transliteration_es
@@ -890,26 +803,8 @@ export function WordCard({
 											</div>
 										) : null}
 										{meanings.length ? (
-											<div className="flex flex-wrap justify-center gap-2">
-												{toMeaningItems(
-													meanings,
-													`${prefixItem.key}-meaning`,
-												).map((item) => (
-													<span
-														key={item.key}
-														style={{
-															fontFamily: "'Jost', sans-serif",
-															fontSize: "14px",
-															lineHeight: 1.4,
-															padding: "4px 10px",
-															borderRadius: "999px",
-															background: "var(--surface-elevated)",
-															color: "var(--text-primary)",
-														}}
-													>
-														{formatMeaning(item.value)}
-													</span>
-												))}
+											<div className="text-sm">
+												{orderedSenses(meanings).map(formatMeaning).join(" · ")}
 											</div>
 										) : null}
 									</div>
@@ -918,133 +813,134 @@ export function WordCard({
 						</div>
 					) : null}
 
-					{derivation?.trim() && (
-						<section className="space-y-2 pb-6">
-							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
-								{t("wordCard.derivation")}
-							</h3>
-							<p dir="auto" className="text-[15px] leading-relaxed">
-								{formatDerivationForDisplay(derivation, t)}
-							</p>
-						</section>
-					)}
-
 					{(hasRootInfo || (sourceLanguage !== "greek" && !derivation)) && (
-					<div className="pb-6">
-						<h3
-							className="mb-4"
-							style={{
-								fontFamily: "'Inter', sans-serif",
-								fontSize: "11px",
-								color: "var(--text-secondary)",
-								fontWeight: 700,
-								letterSpacing: "0.15em",
-								textTransform: "uppercase",
-							}}
-						>
-							{t(hasRootInfo && !derivation ? "wordCard.derivation" : "wordCard.root")}
-						</h3>
-						<div className="space-y-2">
-							{hasRootInfo ? (
-								<>
-									{displayedData.root ? (
-										<div
-											style={{
-												fontFamily: "'Cardo', serif",
-												fontSize: "48px",
-												direction: "rtl",
-												color: "var(--accent)",
-												fontWeight: 600,
-												lineHeight: 1.4,
-											}}
-										>
-											{normalizeHebrewDisplay(
-												normalizeHebrew(displayedData.root).replace(/\//g, ""),
-											)}
-										</div>
-									) : (
-										<div
-											style={{
-												fontFamily: "'Inter', sans-serif",
-												fontSize: "13px",
-												color: "var(--text-secondary)",
-												textTransform: "uppercase",
-												letterSpacing: "0.12em",
-												fontWeight: 600,
-											}}
-										>
-											—
-										</div>
-									)}
-
-									{rootStrongNumber && (
-										<div
-											style={{
-												fontFamily: "'Inter', sans-serif",
-												fontSize: "11px",
-												color: "var(--text-secondary)",
-												textTransform: "uppercase",
-												letterSpacing: "0.12em",
-												fontWeight: 500,
-												marginTop: "6px",
-											}}
-										>
-											{rootStrongNumber}
-										</div>
-									)}
-
-									{displayedData.rootTransliteration && (
-										<div
-											style={{
-												fontFamily: "'Inter', sans-serif",
-												fontSize: "11px",
-												color: "var(--text-secondary)",
-												textTransform: "uppercase",
-												letterSpacing: "0.12em",
-												fontWeight: 500,
-												marginTop: "8px",
-											}}
-										>
-											{displayedData.rootTransliteration}
-										</div>
-									)}
-
-									{/* Show meaning only if root differs from word */}
-									{rootStrongNumber &&
-										strongNumber &&
-										rootStrongNumber !== strongNumber && (
+						<div className="pb-6">
+							<h3
+								className="mb-4"
+								style={{
+									fontFamily: "'Inter', sans-serif",
+									fontSize: "11px",
+									color: "var(--text-secondary)",
+									fontWeight: 700,
+									letterSpacing: "0.15em",
+									textTransform: "uppercase",
+								}}
+							>
+								{t(
+									hasRootInfo && !derivation
+										? "wordCard.derivation"
+										: "wordCard.root",
+								)}
+							</h3>
+							<div className="space-y-2">
+								{hasRootInfo ? (
+									<>
+										{displayedData.root ? (
+											<div
+												style={{
+													fontFamily: "'Cardo', serif",
+													fontSize: "48px",
+													direction: "rtl",
+													color: "var(--accent)",
+													fontWeight: 600,
+													lineHeight: 1.4,
+												}}
+											>
+												{normalizeHebrewDisplay(
+													normalizeHebrew(displayedData.root).replace(
+														/\//g,
+														"",
+													),
+												)}
+											</div>
+										) : (
 											<div
 												style={{
 													fontFamily: "'Inter', sans-serif",
-													fontSize: "15px",
-													lineHeight: 1.5,
-													marginTop: "12px",
+													fontSize: "13px",
+													color: "var(--text-secondary)",
+													textTransform: "uppercase",
+													letterSpacing: "0.12em",
+													fontWeight: 600,
 												}}
-												className="dark:text-[var(--text-secondary)]"
 											>
-												{displayedData.rootMeaning
-													? formatMeaning(displayedData.rootMeaning)
-													: "—"}
+												—
 											</div>
 										)}
-								</>
-							) : (
-								<div
-									style={{
-										fontFamily: "'Inter', sans-serif",
-										lineHeight: 1.5,
-										textAlign: "center",
-									}}
-									className="dark:text-[var(--text-secondary)]"
-								>
-									<strong>{t("wordCard.alreadyRoot")}</strong>
-								</div>
-							)}
+
+										{rootStrongNumber && (
+											<div
+												style={{
+													fontFamily: "'Inter', sans-serif",
+													fontSize: "11px",
+													color: "var(--text-secondary)",
+													textTransform: "uppercase",
+													letterSpacing: "0.12em",
+													fontWeight: 500,
+													marginTop: "6px",
+												}}
+											>
+												{rootStrongNumber}
+											</div>
+										)}
+
+										{displayedData.rootTransliteration && (
+											<div
+												style={{
+													fontFamily: "'Inter', sans-serif",
+													fontSize: "11px",
+													color: "var(--text-secondary)",
+													textTransform: "uppercase",
+													letterSpacing: "0.12em",
+													fontWeight: 500,
+													marginTop: "8px",
+												}}
+											>
+												{displayedData.rootTransliteration}
+											</div>
+										)}
+
+										{/* Show meaning only if root differs from word */}
+										{rootStrongNumber &&
+											strongNumber &&
+											rootStrongNumber !== strongNumber && (
+												<div
+													style={{
+														fontFamily: "'Inter', sans-serif",
+														fontSize: "15px",
+														lineHeight: 1.5,
+														marginTop: "12px",
+													}}
+													className="dark:text-[var(--text-secondary)]"
+												>
+													{displayedData.rootMeaning
+														? formatMeaning(displayedData.rootMeaning)
+														: "—"}
+												</div>
+											)}
+									</>
+								) : (
+									<div
+										style={{
+											fontFamily: "'Inter', sans-serif",
+											lineHeight: 1.5,
+											textAlign: "center",
+										}}
+										className="dark:text-[var(--text-secondary)]"
+									>
+										<strong>{t("wordCard.alreadyRoot")}</strong>
+									</div>
+								)}
+							</div>
 						</div>
-					</div>
 					)}
+					<ContextualRelatedSection
+						strong={rawStrong}
+						verse={verse}
+						language={language}
+					/>
 				</div>
-			) : activeTab === "qumran" ? (
+			) : (
 				<div className="space-y-6 text-center">
 					<div className="pb-6">
 						<h3
@@ -1101,26 +997,11 @@ export function WordCard({
 							{isQumranLoading ? (
 								t("wordCard.loadingDefinitions")
 							) : displayedData.qumranMeanings?.length ? (
-								<div className="flex flex-wrap justify-center gap-2">
-									{qumranMeaningItems.map((item) => (
-										<span
-											key={item.key}
-											style={{
-												fontFamily: "'Jost', sans-serif",
-												fontSize: "15px",
-												lineHeight: 1.4,
-												fontWeight: 500,
-												padding: "5px 12px",
-												borderRadius: "4px",
-												background: "var(--accent-light)",
-												color: "var(--accent-darker)",
-												whiteSpace: "normal",
-											}}
-										>
-											{formatMeaning(item.value)}
-										</span>
+								<ol className="mx-auto w-fit list-decimal space-y-2 ps-6 text-start text-[15px]">
+									{orderedSenses(displayedData.qumranMeanings).map((sense) => (
+										<li key={sense}>{formatMeaning(sense)}</li>
 									))}
-								</div>
+								</ol>
 							) : (
 								t("wordCard.noMeanings")
 							)}
@@ -1244,52 +1125,53 @@ export function WordCard({
 						</div>
 					</div>
 				</div>
-			) : (
-				<div className="space-y-6 text-center pb-6">
-					{/* Instances Section */}
-					<div className="pb-6" dir={isRTL ? "rtl" : "ltr"}>
-						<h3
-							className="mb-4"
-							style={{
-								fontFamily: "'Inter', sans-serif",
-								fontSize: "11px",
-								color: "var(--text-secondary)",
-								fontWeight: 700,
-								letterSpacing: "0.15em",
-								textTransform: "uppercase",
-							}}
-						>
-							{t("wordCard.tapToNavigate")}
-						</h3>
-						{instanceCounts && (
-							<p className="mb-3 text-xs text-[var(--text-secondary)]">
-								{t("wordCard.instanceCounts", instanceCounts)}
-							</p>
-						)}
-						<div className="flex flex-wrap gap-2">
-							{displayedData.instances.length > 0 ? (
-								instanceItems.map((item) => (
-									<button
-										type="button"
-										key={item.key}
-										onClick={() => onInstanceClick(item.value.verse)}
-										className="rounded-full bg-[var(--muted)] px-2 py-1 text-xs font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--accent)] hover:text-[var(--accent-foreground)]"
-									>
-										{formatVerseRef(item.value.verse, language)}
-									</button>
-								))
-							) : (
-								<div
-									className="text-sm text-[var(--text-secondary)]"
-									style={{ fontFamily: "'Inter', sans-serif" }}
+			)}
+			<details className="space-y-4 text-center pb-6">
+				<summary className="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+					{t("wordCard.instances")}
+				</summary>
+				<div className="pb-6" dir={isRTL ? "rtl" : "ltr"}>
+					<h3
+						className="mb-4"
+						style={{
+							fontFamily: "'Inter', sans-serif",
+							fontSize: "11px",
+							color: "var(--text-secondary)",
+							fontWeight: 700,
+							letterSpacing: "0.15em",
+							textTransform: "uppercase",
+						}}
+					>
+						{t("wordCard.tapToNavigate")}
+					</h3>
+					{instanceCounts && (
+						<p className="mb-3 text-xs text-[var(--text-secondary)]">
+							{t("wordCard.instanceCounts", instanceCounts)}
+						</p>
+					)}
+					<div className="flex flex-wrap gap-2">
+						{displayedData.instances.length > 0 ? (
+							instanceItems.map((item) => (
+								<button
+									type="button"
+									key={item.key}
+									onClick={() => onInstanceClick(item.value.verse)}
+									className="rounded-full bg-[var(--muted)] px-2 py-1 text-xs font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--accent)] hover:text-[var(--accent-foreground)]"
 								>
-									{t("wordCard.noInstances")}
-								</div>
-							)}
-						</div>
+									{formatVerseRef(item.value.verse, language)}
+								</button>
+							))
+						) : (
+							<div
+								className="text-sm text-[var(--text-secondary)]"
+								style={{ fontFamily: "'Inter', sans-serif" }}
+							>
+								{t("wordCard.noInstances")}
+							</div>
+						)}
 					</div>
 				</div>
-			)}
+			</details>
 		</div>
 	);
 }

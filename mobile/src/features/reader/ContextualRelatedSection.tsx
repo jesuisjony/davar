@@ -49,13 +49,6 @@ const createStyles = (colors: ReturnType<typeof getColors>) =>
       color: colors.textHebrew,
       textAlign: "center",
     },
-    glossChip: {
-      backgroundColor: colors.primaryLight,
-      borderRadius: 4,
-      paddingHorizontal: 12,
-      paddingVertical: 5,
-      maxWidth: "100%",
-    },
     glossText: {
       fontFamily: typography.families.latinUIMedium,
       fontSize: typography.sizes.bodySmall,
@@ -139,11 +132,9 @@ export function ContextualRelatedSection({
               <Text style={styles.note}>
                 {entry.related.strong} · {entry.related.transliteration}
               </Text>
-              <View style={styles.glossChip}>
-                <Text style={styles.glossText}>
-                  {formatDefinitionMeaningForDisplay(entry.related.gloss)}
-                </Text>
-              </View>
+              <Text style={styles.glossText}>
+                {formatDefinitionMeaningForDisplay(entry.related.gloss)}
+              </Text>
               <Text style={styles.note}>
                 {t("wordCard.contextualRelationNote")}
               </Text>

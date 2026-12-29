@@ -129,9 +129,9 @@ export function VerseDisplay({
 	};
 	const showSourceText = !translationOnly;
 	const renderInterlinear = useInterlinear(
-		interlinear && showSourceText,
+		interlinear && showSourceText && (!isBesorah || sourceLanguage === "greek"),
 		language,
-		isBesorah && sourceLanguage !== "greek" ? undefined : book,
+		book,
 	);
 	const dssInlineFontScale = "1.70em";
 	const dssInlineBaselineShift = "-0.08em";
