@@ -429,6 +429,10 @@
       "greek": "Greek",
       "new": "New"
     },
+    "interlinear": {
+      "title": "Interlinear",
+      "disabledReason": "Turn off Translation Only to show interlinear glosses."
+    },
     "besorahTextVersion": {
       "title": "Gospel text",
       "delitzsch": "Delitzsch",
@@ -661,6 +665,7 @@
     "lastUpdated": "Last Updated"
   },
   "wordCard": {
+    "derivation": "Derivation",
     "selectWord": "Select a word",
     "selectWordPrompt": "Select a word to see its analysis",
     "close": "Close word meaning",

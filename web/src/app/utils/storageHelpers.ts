@@ -12,6 +12,7 @@ export interface ReadingStateV2 {
 	verse: number;
 	language: "en" | "es" | "he" | "fr";
 	besorahLanguage: BesorahLanguage;
+	interlinear: boolean;
 	besorahTextVersion: BesorahTextVersion;
 	theme: "light" | "dark";
 	showQumran: boolean;
@@ -71,6 +72,7 @@ function migrateV1toV2(v1Data: ReadingStateV1): ReadingStateV2 {
 		verse: v1Data.verse ?? 1,
 		language: v1Data.language ?? resolveDefaultLanguage(),
 		besorahLanguage: "hebrew",
+		interlinear: false,
 		besorahTextVersion: "delitzsch",
 		theme: "light",
 		showQumran: false,
@@ -178,6 +180,7 @@ export function createDefaultReadingState(): ReadingStateV2 {
 		verse: 1,
 		language: resolveDefaultLanguage(),
 		besorahLanguage: "hebrew",
+		interlinear: false,
 		besorahTextVersion: "delitzsch",
 		theme: "light",
 		showQumran: false,

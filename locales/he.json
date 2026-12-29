@@ -429,6 +429,10 @@
       "greek": "יוונית",
       "new": "חדש"
     },
+    "interlinear": {
+      "title": "תרגום בין השורות",
+      "disabledReason": "כדי להציג תרגום בין השורות, יש לכבות את האפשרות תרגום בלבד."
+    },
     "besorahTextVersion": {
       "title": "נוסח הבשורה",
       "delitzsch": "דליטש",
@@ -661,6 +665,7 @@
     "lastUpdated": "עודכן לאחרונה"
   },
   "wordCard": {
+    "derivation": "גזרון",
     "selectWord": "בחר מילה",
     "selectWordPrompt": "בחר מילה כדי לראות את הניתוח שלה",
     "close": "סגור פירוש מילה",

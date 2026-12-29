@@ -1,4 +1,9 @@
 import { afterEach, expect, mock, test } from "bun:test";
+import {
+	loadGreekLexiconEntry,
+	loadLexiconEntry,
+	resetStaticDataCachesForTests,
+} from "../../services/staticData";
 import { installTestDom } from "../../testDom";
 import { WordCard } from "./WordCard";
 
@@ -29,3 +34,69 @@ for (const [language, tab, counts, label] of [
 		expect(open).toHaveBeenCalledWith("gen 1:1");
 	});
 }
+
+for (const [sourceLanguage, strong, expected] of [
+	["hebrew", "H7225", "Commencement"],
+	["greek", "G3056", "Mot"],
+	["greek", "G1510", "Être"],
+] as const) {
+	test(`French WordCard shows the published meaning and derivation for ${strong}`, async () => {
+		const originalFetch = globalThis.fetch;
+		resetStaticDataCachesForTests();
+		globalThis.fetch = Object.assign(
+			async (input: RequestInfo | URL) => {
+				const path = new URL(String(input), "https://davar.test").pathname;
+				const file = Bun.file(
+					new URL(`../../../../public${path}`, import.meta.url),
+				);
+				return new Response(await file.text(), {
+					headers: { "content-type": "application/json" },
+				});
+			},
+			{ preconnect: originalFetch.preconnect },
+		);
+		try {
+			const load =
+				sourceLanguage === "greek" ? loadGreekLexiconEntry : loadLexiconEntry;
+			const entry = await load(strong, "fr");
+			if (!entry?.derivation)
+				throw new Error(`Missing derivation for ${strong}`);
+			expect(entry.definitions.map((row) => row.language)).toEqual(["fr"]);
+			const view = render(
+				<WordCard
+					word={entry.hebrew ?? entry.greek ?? ""}
+					strongNumber={strong}
+					sourceLanguage={sourceLanguage}
+					language="fr"
+					meanings={entry.definitions.map((row) => row.text)}
+					derivation={entry.derivation}
+					instances={[]}
+					onInstanceClick={mock()}
+				/>,
+			);
+			expect(await view.findByText(expected)).toBeTruthy();
+			expect(
+				view.getByRole("heading", { name: "Étymologie / Dérivation" }),
+			).toBeTruthy();
+			expect(view.getByText(entry.derivation)).toBeTruthy();
+		} finally {
+			globalThis.fetch = originalFetch;
+			resetStaticDataCachesForTests();
+		}
+	});
+}
+
+test("WordCard preserves separators between Greek meanings", () => {
+	const view = render(
+		<WordCard
+			word="ὁ"
+			strongNumber="G3588"
+			sourceLanguage="greek"
+			language="en"
+			meanings={["the/this/who"]}
+			instances={[]}
+			onInstanceClick={mock()}
+		/>,
+	);
+	expect(view.getByText("The/this/who")).toBeTruthy();
+});

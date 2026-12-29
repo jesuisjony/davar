@@ -1458,6 +1458,8 @@ type GreekDefinition = {
 };
 
 type GreekLexiconEntry = {
+	derivation?: string;
+	gloss?: { fr?: string };
 	strong: string;
 	lemma: string;
 	translit_en?: string;
@@ -1665,14 +1667,22 @@ export const loadGreekLexiconEntry = async (
 	const english = entry.definitions?.en;
 	const usable = (definition?: GreekDefinition) =>
 		Boolean(definition?.short || definition?.fuller);
-	const selected = localized && usable(localized) ? localized : english;
 	const merged: DefinitionItem[] = mapLexiconDefinitions(
 		customAsset?.definitions,
 		language,
 	);
+	const frenchGloss = language === "fr" ? entry.gloss?.fr?.trim() : undefined;
+	let selected = localized;
+	if (!usable(selected)) {
+		if (frenchGloss) {
+			selected = { short: frenchGloss, source: "gloss" };
+		} else if (language !== "fr" || !merged.length) {
+			selected = english;
+		}
+	}
 	if (selected?.short) {
 		merged.push({
-			language: selected === localized ? language : "en",
+			language: selected === english ? "en" : language,
 			license: selected.license,
 			review_status: selected.review_status,
 			role: "short",
@@ -1682,7 +1692,7 @@ export const loadGreekLexiconEntry = async (
 	}
 	if (selected?.fuller && selected.fuller !== selected.short) {
 		merged.push({
-			language: selected === localized ? language : "en",
+			language: selected === english ? "en" : language,
 			license: selected.license,
 			review_status: selected.review_status,
 			role: "fuller",
@@ -1702,6 +1712,7 @@ export const loadGreekLexiconEntry = async (
 	return {
 		definitions: structured.gloss,
 		edition: "sblgnt",
+		derivation: entry.derivation ?? customAsset?.derivation,
 		full_definition: selected?.fuller
 			? cleanLexicalText(selected.fuller)
 			: undefined,

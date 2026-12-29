@@ -18,6 +18,10 @@ export function useReaderPreferences(initialState: ReadingStateV2) {
 		"besorahLanguage",
 		initialState.besorahLanguage,
 	);
+	const [interlinear, setInterlinear] = usePersistedState(
+		"interlinear",
+		initialState.interlinear,
+	);
 	const greekAvailable = isGreekPreviewEnabled();
 	const { t, isRTL } = useTranslation(language);
 	const [showQumran, setShowQumran] = usePersistedState(
@@ -112,6 +116,8 @@ export function useReaderPreferences(initialState: ReadingStateV2) {
 		besorahTextVersion,
 		besorahLanguage,
 		setBesorahLanguage,
+		interlinear,
+		setInterlinear,
 		greekAvailable,
 		t,
 		showQumran,

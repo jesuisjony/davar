@@ -233,6 +233,8 @@ export default function SettingsScreen() {
             />
           </View>
         );
+      case "interlinear":
+        return null;
       case "besorahTextVersion":
         if (state.besorahLanguage === "greek") return null;
         return (

@@ -23,6 +23,8 @@ export interface SettingsScreenProps {
 	onLanguageChange: (language: "en" | "es" | "he" | "fr") => void;
 	besorahLanguage: BesorahLanguage;
 	onBesorahLanguageChange: (language: BesorahLanguage) => void;
+	interlinear: boolean;
+	onInterlinearChange: (show: boolean) => void;
 	greekAvailable: boolean;
 	besorahTextVersion: "delitzsch" | "hutter";
 	onBesorahTextVersionChange: (version: "delitzsch" | "hutter") => void;
@@ -130,6 +132,14 @@ export function SettingsScreen(
 							],
 						)
 					: null;
+			case "interlinear":
+				return toggle(
+					t("settings.interlinear.title"),
+					props.interlinear,
+					props.onInterlinearChange,
+					translationOnly,
+					t("settings.interlinear.disabledReason"),
+				);
 			case "besorahTextVersion":
 				return props.besorahLanguage === "greek"
 					? null

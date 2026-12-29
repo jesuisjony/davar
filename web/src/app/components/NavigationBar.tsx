@@ -68,6 +68,8 @@ interface NavigationBarProps {
 	onLanguageChange: (language: "en" | "es" | "he" | "fr") => void;
 	besorahLanguage: BesorahLanguage;
 	onBesorahLanguageChange: (language: BesorahLanguage) => void;
+	interlinear: boolean;
+	onInterlinearChange: (show: boolean) => void;
 	greekAvailable: boolean;
 	besorahTextVersion: "delitzsch" | "hutter";
 	onBesorahTextVersionChange: (version: "delitzsch" | "hutter") => void;
@@ -130,6 +132,8 @@ export function NavigationBar({
 	onLanguageChange,
 	besorahLanguage,
 	onBesorahLanguageChange,
+	interlinear,
+	onInterlinearChange,
 	greekAvailable,
 	besorahTextVersion,
 	onBesorahTextVersionChange,
@@ -415,6 +419,14 @@ export function NavigationBar({
 						{ value: "hebrew", label: t("settings.besorahLanguage.hebrew") },
 						{ value: "greek", label: t("settings.besorahLanguage.greek") },
 					],
+				);
+			case "interlinear":
+				return toggleRow(
+					t("settings.interlinear.title"),
+					interlinear,
+					onInterlinearChange,
+					translationOnly,
+					t("settings.interlinear.disabledReason"),
 				);
 			case "besorahTextVersion":
 				if (besorahLanguage === "greek") return null;

@@ -6,6 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { capabilitiesStore } from "../hooks/useProductCapabilities";
 import { productApi } from "../services/productApi";
 import { NavigationBar } from "./NavigationBar";
+import { SettingsScreen } from "./SettingsScreen";
 
 const props = {
 	activeDestination: "verse",
@@ -30,6 +31,8 @@ const props = {
 	onLanguageChange: () => {},
 	besorahLanguage: "hebrew",
 	onBesorahLanguageChange: () => {},
+	interlinear: false,
+	onInterlinearChange: () => {},
 	greekAvailable: false,
 	besorahTextVersion: "delitzsch",
 	onBesorahTextVersionChange: () => {},
@@ -48,6 +51,18 @@ const props = {
 	translationOnly: false,
 	onTranslationOnlyChange: () => {},
 } as const;
+
+test("both settings surfaces show the saved interlinear switch after Gospel language", () => {
+	const settings = { ...props, greekAvailable: true, interlinear: true };
+	for (const html of [
+		renderToStaticMarkup(<NavigationBar {...settings} settingsOpen />),
+		renderToStaticMarkup(<SettingsScreen {...settings} />),
+	]) {
+		expect(html).toMatch(
+			/aria-label="Gospel language".*aria-label="Interlinear" aria-checked="true".*aria-label="Gospel text"/,
+		);
+	}
+});
 
 test("book trigger is wired to the book selector panel", () => {
 	const html = renderToStaticMarkup(<NavigationBar {...props} />);
