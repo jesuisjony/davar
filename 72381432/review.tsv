@@ -1,0 +1,201 @@
+n	testament	book	verse	index	en	fr	es	verdict	reason
+1	NT	john1	1:10	9	the	la	la	pass	
+2	OT	genesis	9:27	9	to them	à eux	a ellos	pass	
+3	OT	proverbs	1:18	0	and they	et ils	y ellos	pass	
+4	OT	genesis	17:21	8	Sarah	Sara	Sara	pass	
+5	OT	deuteronomy	23:9	4	a generation	une génération	una generación	pass	
+6	NT	acts	16:16	11	Python	python	pitón	pass	
+7	OT	numbers	4:25	10	which	qui	que	pass	
+8	OT	jeremiah	48:17	9	it is broken	il est brisé	es roto	flag	ES es roto describes a present action. The lament concerns a staff already broken. Use se ha roto or está roto.
+9	OT	isaiah	59:14	6	for	car	porque	pass	
+10	OT	psalms	103:9	1	to perpetuity	à perpétuité	a perpetuidad	pass	
+11	OT	exodus	28:28	10	to be	être	ser	flag	ES ser does not express the breastpiece's position. Use para que esté.
+12	OT	deuteronomy	28:8	2	with you	avec toi	contigo	pass	
+13	OT	ezekiel	15:6	18	Jerusalem	Jérusalem	Jerusalén	pass	
+14	OT	jeremiah	38:9	13	they have thrown	ils ont jeté	han lanzado	pass	
+15	NT	acts	23:32	10	to	vers	a	pass	
+16	OT	deuteronomy	15:5	0	only	seulement	solamente	pass	
+17	NT	corinthians2	9:8	18	every	chaque	cada	pass	
+18	OT	isaiah	55:12	10	and all	et tout	y todo	flag	FR and ES use singular forms before plural trees. Use et tous les and y todos los.
+19	OT	exodus	10:18	2	Pharaoh	Pharaon	Faraón	pass	
+20	OT	nehemiah	7:63	13	wife	femme	esposa	pass	
+21	NT	mark	14:43	4	is speaking	parle	habla	pass	
+22	OT	jeremiah	2:31	9	a land of	un pays de	una tierra de	pass	
+23	OT	genesis	11:3	2	to	à	a	pass	
+24	OT	samuel1	30:12	19	and three	et trois	y tres	pass	
+25	OT	numbers	4:26	6	gate of	porte de	puerta de	pass	
+26	NT	john1	1:6	8	in	dans	en	pass	
+27	OT	joshua	4:18	0	and it was	et il arriva	y sucedió	pass	
+28	OT	chronicles2	15:4	5	God of	Dieu de	Dios de	pass	
+29	OT	judges	17:4	2	the silver	l’argent	la plata	pass	
+30	OT	psalms	38:17	7	on me	sur moi	sobre mí	pass	
+31	NT	luke	20:17	10	this	ceci	esto	pass	
+32	OT	psalms	80:5	6	at prayer of	à la prière de	en la oración de	flag	ES en la oración places the anger within the prayer. The prayer provokes the anger. Use ante la oración de.
+33	NT	hebrews	1:13	12	when	quand	cuando	flag	FR quand after jusqu’à fails to introduce the subordinate clause. Use ce que to form jusqu’à ce que.
+34	OT	amos	9:13	0	here	voici	he aquí	pass	
+35	NT	mark	8:34	4	with	avec	con	pass	
+36	NT	luke	4:4	8	Not	pas	no	pass	
+37	NT	luke	8:43	8	twelve	douze	doce	pass	
+38	OT	leviticus	1:10	8	the goats	les chèvres	las cabras	pass	
+39	OT	samuel1	2:7	4	also	aussi	también	pass	
+40	OT	kings2	21:12	12	which	qui	que	flag	FR qui makes the calamity the subject of the hearing. Use que for what the hearer hears.
+41	OT	kings2	19:12	13	Eden	Èden	Edén	pass	
+42	OT	numbers	10:20	3	descendants of	descendants de	descendientes de	pass	
+43	OT	deuteronomy	24:15	16	he will call out	il criera	gritará	pass	
+44	OT	kings1	1:33	6	servants of	serviteurs de	siervos de	pass	
+45	NT	john	12:41	5	the	la	la	pass	
+46	NT	matthew	19:12	8	thus	ainsi	así	pass	
+47	OT	genesis	44:28	3	and I said	et je dis	y dije	pass	
+48	NT	mark	11:31	12	Because of	à cause de	a causa de	pass	
+49	OT	deuteronomy	24:12	4	not	pas	no	pass	
+50	OT	samuel2	24:5	7	which	qui	que	pass	
+51	OT	samuel1	12:19	5	pray	prie	ora	pass	
+52	OT	psalms	105:17	4	he was sold	il fut vendu	fue vendido	pass	
+53	NT	john	20:18	14	to her	à elle	a ella	pass	
+54	NT	acts	8:33	5	from Him	de lui	de él	pass	
+55	OT	ezekiel	44:6	2	rebellion	rébellion	rebelión	pass	
+56	OT	chronicles2	6:7	7	for name of	pour le nom de	para el nombre de	pass	
+57	NT	peter1	4:17	22	the	le	el	pass	
+58	OT	kings2	19:12	0	did they deliver	ont-ils délivré	libraron	pass	
+59	OT	kings2	4:4	3	behind you	derrière toi	detrás de ti	pass	
+60	OT	job	14:17	2	my transgression	ma transgression	mi transgresión	pass	
+61	OT	judges	6:20	16	and he did	et il fit	e hizo	pass	
+62	OT	jeremiah	24:7	11	and I	et je	y yo	pass	
+63	OT	jeremiah	40:2	11	this	ce	este	pass	
+64	NT	mark	11:14	11	fruit	fruit	fruta	pass	
+65	OT	job	31:30	2	to sin	pécher	pecar	pass	
+66	NT	luke	17:22	7	when	quand	cuando	flag	FR quand cannot directly modify jours here. Use où in jours où vous désirerez.
+67	OT	ezra	1:3	12	direct object marker	marque du complément direct	marca de objeto directo	pass	
+68	NT	luke	9:58	15	the	le	el	pass	
+69	OT	samuel1	1:18	4	in your view	à tes yeux	a tus ojos	pass	
+70	OT	ecclesiastes	9:4	13	it	cela	eso	pass	
+71	OT	psalms	137:4	0	how	comment	cómo	pass	
+72	OT	ruth	2:15	0	and she arose	et elle s’est levée	y se levantó	pass	
+73	NT	hebrews	11:7	2	Noah	Noé	Noé	pass	
+74	NT	luke	7:12	17	she	elle	ella	pass	
+75	OT	chronicles2	29:16	16	Yahweh	YHWH	YHVH	pass	
+76	OT	numbers	11:27	8	in the camp	dans le camp	en el campamento	pass	
+77	OT	psalms	84:10	1	look at	regarde	mira	pass	
+78	OT	kings1	15:34	9	he caused to sin	il fit pécher	hizo pecar	pass	
+79	NT	luke	21:16	7	and	et	y	pass	
+80	NT	john	4:53	24	of him	de lui	de él	pass	
+81	OT	leviticus	21:23	9	for	car	porque	pass	
+82	OT	hosea	10:7	5	surface of	surface de	superficie de	pass	
+83	OT	psalms	62:1	3	a psalm	un psaume	un salmo	pass	
+84	OT	ezekiel	27:22	10	precious	précieuse	preciosa	pass	
+85	NT	mark	9:37	14	whoever	quiconque	quienquiera que	pass	
+86	OT	joshua	15:17	3	Kenaz	Qenaz	Cenaz	pass	
+87	OT	ezekiel	38:18	3	on day	au jour de	el día de	pass	
+88	NT	hebrews	12:14	2	with	avec	con	pass	
+89	OT	genesis	19:11	1	the men	les hommes	los hombres	pass	
+90	OT	psalms	33:12	7	to an inheritance	à un héritage	a una herencia	flag	FR and ES make the inheritance a destination. The people themselves are the inheritance. Use pour héritage and como herencia.
+91	NT	luke	24:49	2	I myself	moi-même	yo mismo	pass	
+92	NT	colossians	2:18	4	in	dans	en	pass	
+93	NT	ephesians	3:20	14	which	que	que	flag	FR que marks an object, but the power acts. Use qui.
+94	NT	luke	2:28	10	God	Dieu	Dios	pass	
+95	OT	jeremiah	9:21	8	on	sur	sobre	pass	
+96	OT	exodus	32:35	9	which	qu’	que	pass	
+97	OT	zechariah	10:3	8	he visits	il visite	visita	pass	
+98	OT	songofsolomon	5:8	10	to him	à lui	a él	pass	
+99	NT	luke	9:16	14	them	les	los	pass	
+100	OT	isaiah	28:13	13	there	là	allí	pass	
+101	NT	ephesians	6:19	5	may be given	soit donné	sea dado	flag	FR and ES use masculine participles for feminine parole and palabra. Use soit donnée and sea dada.
+102	OT	exodus	38:7	1	direct object marker	marque du complément direct	marca de objeto directo	pass	
+103	OT	proverbs	3:4	4	in eyes of	aux yeux de	a los ojos de	pass	
+104	NT	luke	9:26	21	and	et	y	pass	
+105	OT	leviticus	1:17	15	it	cela	eso	pass	
+106	NT	romans	9:17	15	you	toi	ti	pass	
+107	OT	proverbs	8:34	6	my doors	mes portes	mis puertas	pass	
+108	NT	matthew	18:31	0	Having seen	ayant vu	habiendo visto	pass	
+109	OT	kings2	4:16	3	about the time	au sujet du temps	acerca del tiempo	flag	FR and ES read about as a topic. The promise specifies a time. Use vers cette époque and por estas fechas.
+110	OT	obadiah	1:7	2	they will send away you	ils te renverront	te despedirán	pass	
+111	OT	ezekiel	24:21	8	am about to profane	je vais profaner	voy a profanar	pass	
+112	NT	john	6:49	9	and	et	y	pass	
+113	OT	samuel1	2:35	15	all	tous	todos	pass	
+114	OT	lamentations	1:14	14	I am able	je peux	puedo	pass	
+115	OT	deuteronomy	26:13	21	and not	et pas	y no	pass	
+116	OT	kings1	6:14	1	Solomon	Salomon	Salomón	pass	
+117	NT	mark	4:37	9	over	au-dessus de	sobre	flag	FR au-dessus de places the waves above the boat. They break over it and fill it. Use sur or dans.
+118	NT	thessalonians2	3:16	19	of you	de vous	de vosotros	flag	FR and ES add a preposition that does not fit the grouping with tous or todos. Use vous in vous tous and vosotros in todos vosotros.
+119	OT	chronicles2	32:32	2	Hezekiah	Ézékias	Ezequías	pass	
+120	OT	numbers	4:16	17	that	que	que	flag	FR and ES leave the relative clause incomplete after tout and todo. Use ce qui and lo que for everything inside the tabernacle.
+121	OT	samuel1	8:20	8	before us	devant nous	ante nosotros	pass	
+122	OT	chronicles1	27:1	0	and people of	et peuple de	y pueblo de	pass	
+123	NT	john1	5:13	8	eternal	éternelle	eterna	pass	
+124	NT	john	17:12	24	son	fils	hijo	pass	
+125	OT	genesis	8:17	16	and they will swarm	et ils grouilleront	y pulularán	pass	
+126	OT	leviticus	25:34	2	their cities	leurs villes	sus ciudades	pass	
+127	OT	psalms	33:4	1	is upright	est intègre	es recto	flag	ES recto disagrees with feminine palabra. Use es recta.
+128	OT	numbers	32:6	0	and he said	et il dit	y dijo	pass	
+129	NT	luke	15:8	1	what	quoi	qué	flag	FR quoi cannot modify femme. Use quelle.
+130	NT	luke	17:8	7	and	et	y	pass	
+131	OT	amos	3:9	0	proclaim	proclamez	proclamad	pass	
+132	OT	samuel2	14:15	23	word of	parole de	palabra de	pass	
+133	OT	jeremiah	43:3	12	to put to death	mettre à mort	matar	pass	
+134	NT	philippians	2:30	13	the	le	el	pass	
+135	OT	samuel2	22:7	7	and he heard	et il entendit	y oyó	pass	
+136	OT	kings2	19:21	1	is the word	est la parole	es la palabra	pass	
+137	OT	psalms	9:18	0	they will return	ils reviendront	volverán	pass	
+138	OT	ruth	4:9	1	Boaz	Booz	Booz	pass	
+139	OT	isaiah	9:19	2	right side	côté droit	lado derecho	pass	
+140	NT	john	1:17	7	grace	grâce	gracia	pass	
+141	OT	daniel	8:12	5	and it will throw down	et il renversera	y derribará	flag	FR il conflicts with the feminine subject of the verb. Use et elle renversera.
+142	OT	chronicles2	28:27	0	and he lay down	et il se coucha	y se acostó	pass	
+143	OT	jeremiah	43:4	1	he listened	il a écouté	escuchó	pass	
+144	NT	mark	8:15	2	to them	à eux	a ellos	pass	
+145	OT	samuel1	22:17	31	to fall	tomber	caer	pass	
+146	OT	esther	2:1	12	she had done	elle avait fait	había hecho	pass	
+147	NT	peter1	1:22	15	do love	aimez	amad	pass	
+148	OT	deuteronomy	25:3	2	not	pas	no	pass	
+149	OT	joshua	13:22	8	with the sword	avec l’épée	con la espada	pass	
+150	NT	john	15:22	17	of them	d’eux	de ellos	pass	
+151	OT	jeremiah	38:7	14	the cistern	la citerne	la cisterna	pass	
+152	NT	acts	21:20	0	Those	ceux	los que	pass	
+153	NT	luke	24:20	10	to	vers	a	flag	FR vers implies direction. The handover is for a death sentence. Use pour.
+154	NT	john	15:18	5	you know	vous connaissez	conocéis	pass	
+155	OT	deuteronomy	20:20	8	it	cela	eso	pass	
+156	OT	jeremiah	48:3	5	great	grande	grande	pass	
+157	OT	ecclesiastes	12:14	10	whether	si	si	pass	
+158	OT	kings2	2:6	1	to him	à lui	a él	pass	
+159	OT	genesis	19:14	20	in eyes of	aux yeux de	a los ojos de	pass	
+160	OT	psalms	109:20	4	Yahweh	YHWH	YHVH	pass	
+161	OT	job	21:29	5	not	pas	no	pass	
+162	OT	proverbs	8:35	5	and he obtained	et il a obtenu	y obtuvo	pass	
+163	OT	esther	9:25	17	and	et	y	pass	
+164	OT	genesis	45:9	5	to him	à lui	a él	pass	
+165	OT	samuel1	25:13	1	David	David	David	pass	
+166	OT	samuel1	9:14	1	the city	la ville	la ciudad	pass	
+167	NT	matthew	12:28	2	by	par	por	pass	
+168	OT	chronicles1	23:25	1	he had said	il avait dit	había dicho	pass	
+169	NT	luke	14:23	15	to come in	entrer	entrar	pass	
+170	OT	numbers	16:30	6	direct object marker	marque du complément direct	marca de objeto directo	pass	
+171	NT	luke	20:47	6	and	et	y	pass	
+172	OT	judges	11:32	1	Jephthah	Jephthé	Jefté	pass	
+173	OT	isaiah	37:10	9	your God	ton Dieu	tu Dios	pass	
+174	OT	numbers	1:51	11	approaching	qui approche	que se acerca	pass	
+175	OT	kings2	10:25	5	Jehu	Jéhu	Jehú	pass	
+176	NT	luke	1:14	6	and	et	y	pass	
+177	NT	luke	11:40	9	made	a fait	hizo	pass	
+178	OT	samuel1	8:2	2	his son	son fils	su hijo	pass	
+179	OT	samuel1	12:4	7	from hand of	de la main de	de la mano de	pass	
+180	OT	psalms	58:4	1	wicked people	les méchants	los malvados	pass	
+181	NT	timothy1	5:4	9	first	premier	primero	flag	FR premier is an adjective here where the action needs an adverb. Use d’abord.
+182	OT	chronicles1	27:32	5	understanding	comprenant	comprendiendo	flag	FR and ES describe an ongoing act of understanding. Jonathan has the quality of discernment. Use avisé and entendido.
+183	OT	ezekiel	20:38	7	I will bring out	je ferai sortir	sacaré	pass	
+184	OT	hosea	1:7	0	and	et	y	pass	
+185	OT	judges	17:9	12	and I	et je	y yo	pass	
+186	NT	revelation	9:6	1	in	dans	en	pass	
+187	NT	matthew	7:11	16	of you	de vous	de vosotros	pass	
+188	OT	leviticus	14:26	2	he will pour	il versera	verterá	pass	
+189	NT	john	11:37	16	also	aussi	también	pass	
+190	NT	hebrews	6:11	11	of the	de l’	de la	pass	
+191	OT	ecclesiastes	9:9	20	your is portion	est ta part	es tu porción	pass	
+192	OT	joshua	10:15	2	and all	et tout	y todo	pass	
+193	NT	luke	12:34	11	will be	sera	será	flag	ES será misses the location indicated by allí. Use estará.
+194	OT	ezekiel	14:4	4	to them	à eux	a ellos	pass	
+195	OT	genesis	23:1	9	years of	années de	años de	pass	
+196	OT	jeremiah	3:6	14	every	chaque	cada	pass	
+197	OT	job	33:14	0	for	car	porque	pass	
+198	NT	matthew	7:7	9	it will be opened	il sera ouvert	será abierto	pass	
+199	NT	romans	14:6	23	he gives thanks	il rend grâce	da gracias	pass	
+200	OT	joshua	8:33	6	from this	de ceci	de esto	flag	FR and ES suggest an origin in an object. The repeated expression locates people on either side of the ark. Use de ce côté and de este lado.
