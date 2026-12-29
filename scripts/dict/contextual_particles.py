@@ -440,6 +440,35 @@ def revise_particles(words, row):
         strong = strongs[i]
         morph = words[i]["morph"]
         following = row[i + 1] if i + 1 < len(row) else None
+        previous = row[i - 1] if i else None
+        if strong == "G4771" and sense == "you" and i and words[i - 1]["morph"].startswith("V-"):
+            if morph in {"P-2AS", "P-2DS"}:
+                gloss[1:] = "te", "te"
+            elif morph in {"P-2AP", "P-2DP"}:
+                gloss[1:] = "vous", "os"
+        elif strong == "G1438" and morph == "F-2APM" and following and following[0] == "do test":
+            gloss[2] = "a vosotros mismos"
+            if len(following) == 3:
+                following[1:] = "éprouvez-vous", "probaos"
+        elif strong == "G1909" and sense == "over" and previous and previous[0] == "was":
+            if any(g and g[0] == "treasure" for g in row[i + 1:i + 4]):
+                gloss[1:] = "chargé de", "responsable de"
+                if following and following[0] == "all" and len(following) == 3:
+                    following[1:] = "tout", "todo"
+        elif strong == "G1537" and sense == "for" and following:
+            objects = [g[0].lower() for g in row[i + 1:i + 3] if g]
+            if "distress" in objects:
+                gloss[1:] = "à cause de", "por"
+            elif "years" in objects:
+                gloss[1:] = "depuis", "desde hace"
+                if following[0] == "many" and len(following) == 3:
+                    following[1] = "de nombreuses"
+            elif following[0].endswith(" time") or following[0] == "a denarius":
+                gloss[2] = "por"
+        elif strong == "H2351" and sense == "from outside" and previous and previous[0] == "to":
+            gloss[1:] = "l’extérieur", "las afueras"
+        elif strong == "H7626" and sense == "to your tribes" and previous and previous[0].endswith("known"):
+            gloss[1:] = "de vos tribus", "por vuestras tribus"
         if strong == "H1121" and sense == "o children":
             gloss[2] = "oh hijos"
         if sense == "anything" and es == "cualquier cosa" and any(g and g[0] in {"not", "and not"} for g in row[max(0, i - 4):i]):

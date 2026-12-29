@@ -35,6 +35,8 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("samuel2", 15, 3, 6): ("est bonne", "es bueno"),
+    ("samuel2", 15, 3, 7): ("et juste", "y justo"),
     ("judges", 9, 24, 2): ("violence faite aux", "violencia contra los"),
     ("ezekiel", 44, 10, 7): ("quand s’égara", "cuando se extravió"),
     ("deuteronomy", 21, 16, 16): ("de préférence", "con preferencia"),
@@ -1105,7 +1107,12 @@ def negative_existence(left, right):
 
 
 def hebrew_expression(first, second, left, right):
-    if left[0] == "men of" and right[0] == "number":
+    if (first, second) == ("H3318", "H4264") and right[0] == "a camp":
+        right[1:] = ["en campagne", "en campaña"]
+    elif (first, second) == ("H1653", "H369") and right[0] == "there not":
+        left[1:] = ["mais de pluie", "pero lluvia"]
+        right[1:] = ["il n’y en a pas", "no hay"]
+    elif left[0] == "men of" and right[0] == "number":
         left[1:] = ["des hommes en", "hombres en"]
         right[1:] = ["petit nombre", "escaso número"]
     elif left[0] == "to house of" and right[0].endswith((" ancestors", " fathers")):
@@ -1186,7 +1193,22 @@ def agree_neighbors(words, row):
         if words[i]["strong"].startswith("H"):
             hebrew_expression(words[i]["strong"].split("/")[-1], words[i + 1]["strong"].split("/")[-1], left, right)
         if left[0].lower() in {"at the time", "and at the time"} and "moment" in left[1] and right[0] == "that":
-            right[1:] = ["celui-là", "ese"]
+            left[1] = left[1].replace("ce moment-là", "ce moment")
+            left[2] = left[2].replace("aquel momento", "el momento")
+            right[1:] = ["-là", "aquel"]
+        if left[0].endswith("son of") and right[0].lower() in CARDINALS:
+            if any(g and g[0] in {"years", "year"} for g in row[i + 2:i + 6]):
+                if left[0] == "was a son of":
+                    left[1:] = ["avait", "tenía"]
+                elif left[0] == "from a son of":
+                    left[1:] = ["à partir de", "a partir de"]
+                elif left[0] == "a son of":
+                    left[1:] = ["âgé de", "de"]
+        if left[0].endswith("of people of") and words[i + 1]["morph"] == "HNp":
+            left[1] = left[1].replace("de peuple de", "du peuple de")
+            left[2] = left[2].replace("de pueblo de", "del pueblo de")
+        if left[0] == "among all" and right[0] == "flesh":
+            left[1:] = ["parmi toute", "entre toda"]
         if right[0].startswith("was ") and words[i + 1]["morph"].startswith("HAc"):
             if any(g and g[0].endswith(("length of", "breadth of", "height of", "width of", "depth of")) for g in row[max(0, i - 5):i + 1]):
                 right[1] = right[1].replace("était ", "était de ", 1)
@@ -1257,12 +1279,30 @@ def agree_articles(words, row):
         article, noun = row[i], row[i + 1]
         if not article or len(article) != 3 or not noun:
             continue
-        forms = ARTICLES.get(article[0].lower())
+        sense = article[0].lower()
+        prefix = sense.removesuffix(" the")
+        prefixed = sense.endswith(" the") and prefix in {"in", "on", "for", "with", "by", "than"}
+        forms = ARTICLES.get("the" if prefixed else sense)
         head = words[i + 1]
-        if i and article[0] == "the" and head["morph"] == "PREP" and words[i - 1]["morph"].startswith("N-" + word["morph"][2:5]):
-            if i >= 2 and row[i - 2] and row[i - 2][0] == "the" and len(row[i - 2]) == 3:
-                article[1:] = row[i - 2][1:]
-        if not forms or not head["morph"].startswith("N-" + word["morph"][2:4]):
+        agreement = word["morph"][2:5]
+        if i >= 2 and sense == "the" and head["morph"].startswith(("PREP", "A-" + agreement)):
+            if words[i - 1]["morph"].startswith("N-" + agreement) and row[i - 2] and row[i - 2][0].lower() == "the" and len(row[i - 2]) == 3:
+                fr, es = row[i - 2][1:]
+                if fr == "l’" and row[i - 1] and len(row[i - 1]) == 3:
+                    gender = NOUN_GENDERS.get(tuple(value.lower() for value in row[i - 1][1:]))
+                    if gender:
+                        fr = "la" if gender[0] == "f" else "le"
+                if fr in {"le", "la"} and len(noun) == 3 and ELISION.match(noun[1]):
+                    fr = "l’"
+                article[1:] = [fr, es]
+                if article[1:] == ["les", "las"] and noun[0] == "outer" and len(noun) == 3:
+                    noun[1:] = ["extérieures", "exteriores"]
+        noun_index = i + 1
+        if head["morph"].startswith("A-" + agreement) and len(noun) == 3 and i + 2 < len(row):
+            if words[i + 2]["morph"].startswith("N-" + agreement):
+                noun_index = i + 2
+                head, noun = words[noun_index], row[noun_index]
+        if not forms or not noun or not head["morph"].startswith("N-" + word["morph"][2:4]):
             continue
         if len(noun) == 3:
             fr = re.sub(r"^(de |d’|à |du |au |la |le |une? )", "", noun[1].lower())
@@ -1276,13 +1316,44 @@ def agree_articles(words, row):
             gender, fr, es = form
         if not gender:
             continue
-        sense = article[0].lower()
         plural = word["morph"][3] == "P"
-        masculine, feminine = forms[2:] if plural else forms[:2]
-        article[1] = feminine[0] if gender[0] == "f" else masculine[0]
-        article[2] = feminine[1] if gender[1] == "f" and es.split()[0] not in STRESSED_A else masculine[1]
-        if not plural and ELISION.match(fr):
-            article[1] = {"the": "l’", "of the": "de l’", "to the": "à l’"}[sense]
+        fr_plural = plural or fr in {"ténèbres", "pleurs"}
+        es_plural = plural or es == "tinieblas"
+        if noun_index == i + 2:
+            modifier = row[i + 1]
+            adj = modifier[0].lower()
+            if adj in ADJECTIVES and modifier[1:] == list(adjective(words[i + 1]["morph"], adj) or ()):
+                modifier[1] = adjective_form(adj, fr_plural, gender[0] == "f")[0]
+                modifier[2] = adjective_form(adj, es_plural, gender[1] == "f")[1]
+                if not es_plural and modifier[2] == "grande":
+                    modifier[2] = "gran"
+                elif not es_plural and gender[1] == "m" and modifier[2] in {"bueno", "malo", "primero", "tercero"}:
+                    modifier[2] = modifier[2][:-1]
+            fr, es = modifier[1:]
+        fr_article = forms[2 * fr_plural + (gender[0] == "f")][0]
+        feminine = gender[1] == "f" and (es_plural or es.split()[0] not in STRESSED_A)
+        es_article = forms[2 * es_plural + feminine][1]
+        if not fr_plural and ELISION.match(fr):
+            fr_article = {"of the": "de l’", "to the": "à l’"}.get(sense, "l’")
+        if sense == "on the" and noun[0].lower() == "day" and row[i + 1][0].lower() in {"first", "second", "third", "last"}:
+            fr_article, es_article = "le", "el"
+        elif prefixed:
+            if " " not in article[1] or " " not in article[2]:
+                continue
+            fr_article = article[1].rsplit(" ", 1)[0] + " " + fr_article
+            es_article = article[2].rsplit(" ", 1)[0] + " " + es_article
+        article[1:] = [fr_article, es_article]
+        for j in (i - 1, noun_index + 1):
+            if j < 0 or j >= len(row) or words[j]["morph"] != "D-" + agreement:
+                continue
+            modifier = row[j]
+            if not modifier or len(modifier) != 3 or modifier[0].lower() not in {"this", "these", "that", "those"}:
+                continue
+            singular = "cette" if gender[0] == "f" else "cet" if ELISION.match(fr) else "ce"
+            modifier[1] = "ces" if fr_plural else singular
+            distal = modifier[0].lower() in {"that", "those"}
+            demonstratives = ("ese", "esa", "esos", "esas") if distal else ("este", "esta", "estos", "estas")
+            modifier[2] = demonstratives[2 * es_plural + (gender[1] == "f")]
 
 
 TEEN_UNITS = {

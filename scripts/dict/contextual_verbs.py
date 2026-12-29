@@ -1089,6 +1089,21 @@ def subordinate_verb(morph, sense, mood):
             return conjugate(BASE[stem], *person, mood, negative, (*obj, target == "her"))
 
 
+def raise_verb(gloss, previous, following):
+    context = previous + following
+    if "hand" in context:
+        gloss[1] = gloss[1].replace("suscité", "relevé")
+        gloss[2] = gloss[2].replace("suscitó", "levantó")
+    elif "prophet" in previous or "a prophet" in previous:
+        gloss[1] = gloss[1].replace("élevé", "suscité")
+        gloss[2] = gloss[2].replace("levantado", "suscitado")
+    elif any(word in context for word in ("dead", "christ", "lazarus", "having died", "it is sown", "decay", "having fallen asleep")) or (
+        "third" in context and "day" in context or following[:1] == ["jesus"]
+    ):
+        gloss[1] = re.sub(r"\b(?:élev|élèv|suscit)", "ressuscit", gloss[1])
+        gloss[2] = re.sub(r"\b(?:levant|suscit)", "resucit", gloss[2])
+
+
 def revise_verbs(words, row):
     senses = [g[0].lower() if g else "" for g in row]
     for i, gloss in enumerate(row):
@@ -1098,7 +1113,37 @@ def revise_verbs(words, row):
         strong = words[i]["strong"].split("/")[-1]
         morph = words[i]["morph"]
         following = senses[i + 1:i + 4]
-        if strong == "H5186" and sense == "and he bent down" and following[:1] == ["heavens"]:
+        previous = senses[max(0, i - 5):i]
+        if strong == "G1453" and "rais" in sense:
+            raise_verb(gloss, previous, senses[i + 1:i + 6])
+        elif strong == "G0533":
+            if "himself" in following:
+                gloss[1:] = "qu’il renonce", "que renuncie"
+                if following[0] == "himself" and len(row[i + 1]) == 3:
+                    row[i + 1][1:] = "à lui-même", "a sí mismo"
+            else:
+                gloss[1] = re.sub(r"\bni(?=é|er|es)", "reni", gloss[1])
+        elif strong == "H1984" and sense == "and are praising" and "we" in previous:
+            gloss[1:] = "et nous louons", "y alabamos"
+        elif strong == "H3318" and sense == "by bringing out" and following[:1] == ["a bad report"]:
+            gloss[1:] = "en répandant", "difundiendo"
+            if len(row[i + 1]) == 3:
+                row[i + 1][1:] = "un mauvais rapport", "un mal informe"
+        elif strong == "H6965" and sense == "to raise up" and following[:1] == ["land"]:
+            gloss[1:] = "pour relever", "para restaurar"
+        elif strong == "H3045" and sense == "so let us know" and following[:1] == ["them"]:
+            gloss[1:] = "que nous connaissions", "que conozcamos"
+        elif strong == "H1961" and sense == "and i have been" and following[:1] == ["going about"]:
+            gloss[1:] = "et j’allais", "y he estado"
+            if len(row[i + 1]) == 3:
+                row[i + 1][1:] = "çà et là", "de un lado a otro"
+        elif strong == "H5927" and sense == "they have come up" and "my transgressions" in previous:
+            gloss[1] = "elles sont montées"
+        elif strong == "H1826" and sense == "and they may be silent" and "and they waited" in previous:
+            gloss[1:] = "et ils gardaient le silence", "y guardaban silencio"
+        elif sense == "to seize" and (words[i]["strong"].startswith("Hl/") or previous[-1:] == ["went out"]):
+            gloss[1:] = "pour saisir", "para apresar"
+        elif strong == "H5186" and sense == "and he bent down" and following[:1] == ["heavens"]:
             gloss[1:] = "et il inclina", "y dobló"
         elif strong == "H3254" and "repeated" in sense and following:
             j = i + 1 + (following[0] == "again")
@@ -1121,7 +1166,7 @@ def revise_verbs(words, row):
             gloss[1:] = "et ils travaillaient", "y trabajaban"
             if len(following) > 1 and following[1].startswith("to ") and len(row[i + 2]) == 3:
                 owner = row[i + 2]
-                owner[1:] = "pour " + owner[1].removeprefix("à "), "para " + owner[2].removeprefix("a ")
+                owner[1:] = re.sub("^à ", "pour ", owner[1]), re.sub("^a ", "para ", owner[2])
         elif strong == "G3860" and "betrayed" in sense and any(s in following for s in ("to the", "into", "to you")):
             gloss[1] = gloss[1].replace("trahi", "livré")
             gloss[2] = gloss[2].replace("traicionado", "entregado")
