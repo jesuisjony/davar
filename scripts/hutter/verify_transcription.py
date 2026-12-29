@@ -6,7 +6,7 @@ from scripts.hutter.audit_transcription import audit,write,ROOT
 base='2fdb23cad'
 with tempfile.TemporaryDirectory(prefix='davar-hutter-baseline-') as td:
  t=Path(td);h=t/'data/hutter';(h/'staging/output').mkdir(parents=True)
- for name in ['strong_mappings','manifests','api_results_gpt55','image_index.json','transcription_corrections.json']:(h/name).symlink_to(ROOT/'data/hutter'/name,target_is_directory=True)
+ for name in ['strong_mappings','manifests','api_results_gpt55','image_index.json','mdz_bsb10621608.json','transcription_corrections.json']:(h/name).symlink_to(ROOT/'data/hutter'/name,target_is_directory=True)
  (h/'staging/data').symlink_to(ROOT/'data/hutter/staging/data',target_is_directory=True)
  for f in (ROOT/'data/hutter/strong_mappings').glob('*.json'):
   path='data/hutter/staging/output/'+f.name
@@ -18,9 +18,12 @@ old=json.loads(subprocess.check_output(['git','show',base+':data/hutter/review_r
 new=json.load(open('data/hutter/review_reports/strong_mapping_report.json'))
 bundle=json.load(open('web/public/data/bundles/hutter.json'))
 governing={(r['book'],r['chapter'],r['verse']):r for r in ledger['corrections']}
-for row in governing.values():
- b,c,v=row['book'],row['chapter'],row['verse']
- mapping=json.load(open(f'data/hutter/strong_mappings/{b}.json'))
+loaded_book = None
+for b,c,v in sorted(governing):
+ row = governing[b,c,v]
+ if b != loaded_book:
+  mapping = json.loads(Path(f'data/hutter/strong_mappings/{b}.json').read_text(encoding='utf-8'))
+  loaded_book = b
  mv=next(vv for cc in mapping['chapters'] if cc['chapter']==c for vv in cc['verses'] if vv['verse']==v)
  assert mv['hebrew']==row['after'],(b,c,v,'mapping')
  web=json.load(open(f'web/public/data/hutter/{b}/{c}.json'))

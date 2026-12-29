@@ -220,3 +220,22 @@ def test_corrected_finding_requires_the_reviewed_page_and_crop(tmp_path, field):
     fix[field] = {"source_image_sha256": sha(b"other"), "crop_box": {"left": 1},
                   "output_image": disp.local_path(OTHER_CROP)}[field]
     assert any("correction evidence" in error for error in disp.validate(*args))
+
+
+@pytest.mark.parametrize("changed", [{"page": "00999.jpg"}, {"sha256": sha(b"other")}])
+def test_mdz_review_requires_the_aligned_page_and_digest(tmp_path, changed):
+    fixture(tmp_path)
+    scan = {"page": "00868.jpg", "sha256": sha(b"scan")}
+    write(tmp_path / disp.MDZ_INDEX, {"pages": {PAGE: {"hf_sha256": sha(b"page"), "mdz": scan}}})
+    row = row_for(ocr_finding(audit(tmp_path)), image={"path": PAGE, "sha256": sha(b"page")}, mdz=scan)
+    write_dispositions(tmp_path, [row])
+    assert ocr_finding(audit(tmp_path))["status"] == "verified_current"
+    write_dispositions(tmp_path, [dict(row, mdz=scan | changed)])
+    with pytest.raises(ValueError, match="MDZ"):
+        audit(tmp_path)
+    ledger = read(tmp_path / LEDGER)
+    ledger["corrections"][0]["mdz"] = scan | changed
+    write(tmp_path / LEDGER, ledger)
+    with pytest.raises(ValueError, match="MDZ"):
+        apply_ledger(tmp_path)
+    assert read(tmp_path / SOURCE / "john.json")["chapters"][0]["verses"][0]["text_nikud"] == "אב"

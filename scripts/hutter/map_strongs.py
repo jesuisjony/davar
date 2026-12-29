@@ -16,7 +16,7 @@ T = TypeVar("T")
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REVIEWED_ISSUES = frozenset({127, 155, 157, 411, 622, 626})
 
-from scripts.hutter.dispositions import LEDGER_REVIEWS, load_index, require_indexed, sha256_text
+from scripts.hutter.dispositions import LEDGER_REVIEWS, load_index, require_correction_images, require_indexed, sha256_text
 from scripts.translit.local_translit import LocalTransliterator
 
 
@@ -1386,7 +1386,7 @@ def main() -> int:
     image_index = load_index(REPO_ROOT)
     for review in corrections:
         if review.get("issue") in REVIEWED_ISSUES:
-            require_indexed(image_index, review["source_image"], review["source_image_sha256"])
+            require_correction_images(image_index, review)
     apply_page_reviews(
         contextual_manual_overrides,
         load_json(REPO_ROOT / "data/hutter/page_lexical_reviews.json"),

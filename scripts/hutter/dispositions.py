@@ -20,6 +20,7 @@ DATASET = "jhonnyisaacc/hutter"
 REVISION = "0448fc8161a2f612f19264569061679a06c34397"
 HUB = "https://huggingface.co"
 IMAGE_INDEX = Path("data/hutter/image_index.json")
+MDZ_INDEX = Path("data/hutter/mdz_bsb10621608.json")
 DISPOSITIONS_DIR = Path("data/hutter/dispositions")
 SUMMARY = Path("data/hutter/review_reports/disposition_summary.json")
 IMAGE_PREFIXES = {"data/hutter/staging/data/images/hebrew_images/": "hebrew/",
@@ -70,13 +71,31 @@ def local_path(key):
 
 def load_index(root):
     path = root / IMAGE_INDEX
-    return json.loads(path.read_text(encoding="utf-8"))["files"] if path.exists() else {}
+    files = json.loads(path.read_text(encoding="utf-8"))["files"] if path.exists() else {}
+    mdz = root / MDZ_INDEX
+    if mdz.exists():
+        for page, scan in json.loads(mdz.read_text(encoding="utf-8"))["pages"].items():
+            if page not in files or files[page]["sha256"] != scan["hf_sha256"]:
+                raise ValueError(f"Source page changed since MDZ alignment: {page}")
+            files[page]["mdz"] = scan["mdz"]
+    return files
+
+
+def require_mdz(index, page, scan):
+    if not scan or index.get(page, {}).get("mdz") != scan:
+        raise ValueError(f"MDZ page or digest changed for {page}")
 
 
 def require_indexed(index, path, sha256):
     entry = index.get(image_key(path))
     if entry is None or entry["sha256"] != sha256:
         raise ValueError(f"Source image changed: {path}")
+
+
+def require_correction_images(index, row):
+    require_indexed(index, row["source_image"], row["source_image_sha256"])
+    if "mdz" in row:
+        require_mdz(index, image_key(row["source_image"]), row["mdz"])
 
 
 def assign_ids(findings):
@@ -135,6 +154,8 @@ def validate(rows, findings, texts, corrections, index):
         elif finding and image["path"] not in {image_key(c["output_image"]) for c in finding["crops"] if c.get("output_image")} | {
                 image_key(p) for p in finding["page_images"]}:
             errors.append(f"{where}: image is not evidence for this verse")
+        if "mdz" in row:
+            require_mdz(index, image.get("path"), row["mdz"])
         if "identical_pages" in row:
             pages = {image_key(p) for p in finding["page_images"]} if finding else set()
             if (len(pages) < 2 or sorted(pages) != row["identical_pages"]
