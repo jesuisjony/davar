@@ -35,6 +35,19 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("leviticus", 13, 30, 10): ("et il s’y trouve", "y hay en ella"),
+    ("genesis", 7, 17, 12): ("et elle s’éleva", "y se elevó"),
+    ("job", 32, 21, 6): ("et envers", "y a"),
+    ("hosea", 9, 6, 4): ("à cause de la dévastation", "a causa de la devastación"),
+    ("samuel2", 14, 25, 14): ("ne… pas", "no"),
+    ("samuel2", 14, 25, 15): ("il y avait", "había"),
+    ("numbers", 17, 28, 9): ("allons-nous tous périr", "vamos todos a morir"),
+    ("psalms", 42, 4, 1): ("ont été", "han sido"),
+    ("psalms", 42, 4, 2): ("pour moi", "para mí"),
+    ("daniel", 2, 42, 9): ("en", "en"),
+    ("daniel", 2, 42, 10): ("partie", "parte"),
+    ("daniel", 10, 21, 14): ("si", "si"),
+    ("daniel", 10, 21, 15): ("ce n’est", "no es"),
     ("romans", 12, 9, 2): ("amour", "amor"),
     ("romans", 12, 9, 3): ("soit sincère", "sea sincero"),
     ("leviticus", 25, 35, 2): ("il s’appauvrit", "se empobrece"),
@@ -1058,19 +1071,24 @@ def dictionary_phrase(strong, morph, sense, entries):
 
 def negative_existence(left, right):
     en, fr, es = right
-    if en == "is like it":
-        left[1] = "il n’y a"
+    if en == "is one":
+        left[1] = left[1].removesuffix(" pas")
+        right[1:] = ["personne", "nadie"]
+    elif en == "is like it":
+        left[1] = left[1].removesuffix(" pas")
         right[1:] = ["rien de tel", "nada igual"]
     elif fr.startswith(("est comme ", "comme ")) and es.startswith(("es como ", "como ")):
-        left[1] = "il n’y a"
+        left[1] = left[1].removesuffix(" pas")
         right[1:] = ["personne " + fr.removeprefix("est "), "nadie " + es.removeprefix("es ")]
+    elif en == "is a heart":
+        right[1:] = ["de discernement", "entendimiento"]
     elif en == "is still more":
         right[1:] = ["d’autre", "más"]
     elif en == "is good":
-        left[1] = "il n’y a"
+        left[1] = left[1].removesuffix(" pas")
         right[1:] = ["rien de bon", "nada bueno"]
     elif en == "is one who calls":
-        left[1] = "il n’y a"
+        left[1] = left[1].removesuffix(" pas")
         right[1:] = ["personne qui appelle", "quien llame"]
     elif fr.startswith("est ") and es.startswith("es ") and not en.startswith(("is the ", "is with ")):
         noun = re.sub(r"^est (?:une? )?", "", fr)
@@ -1079,7 +1097,14 @@ def negative_existence(left, right):
 
 
 def hebrew_expression(first, second, left, right):
-    if (first, second) == ("H310", "H3651") and right[0] == "thus":
+    if left[0] == "and you" and right[0] == "if" and left[1] == "et tu":
+        left[1] = "et toi"
+    elif left[0] == "was over" and right[0] in {"the overseers", "the army", "the house", "the work"}:
+        left[1:] = ["était à la tête de", "estaba al frente de"]
+    elif first == "H5921" and second == "H3588" and left[0] == "on" and right[0] == "for":
+        left[1:] = ["du fait", "debido a"]
+        right[1:] = ["que", "que"]
+    elif (first, second) == ("H310", "H3651") and right[0] == "thus":
         if left[0] == "from after":
             left[1:] = ["après", "después de"]
         right[1:] = ["cela", "esto"]
@@ -1087,7 +1112,7 @@ def hebrew_expression(first, second, left, right):
         if left[0] in {"in a generation", "to a generation", "from generation", "is to a generation"}:
             left[1:] = ["est de génération", "es de generación"] if left[0].startswith("is ") else ["de génération", "de generación"]
             right[1:] = ["en génération", "en generación"]
-    elif first == "H369" and left[1:] == ["il n’y a pas", "no hay"]:
+    elif first == "H369" and left[1].endswith("il n’y a pas") and left[2].endswith("no hay"):
         negative_existence(left, right)
 
 
@@ -1183,6 +1208,13 @@ def agree_neighbors(words, row):
             elif head and adj in ADJECTIVES and right[1:] == list(adjective(morph, adj) or ()):
                 for lang, gender in enumerate(head[0]):
                     right[lang + 1] = adjective_form(adj, modifier[2] == "p", gender == "f")[lang]
+        if morph.startswith("HTd/Pp3") and right[0] == "that":
+            if head := hebrew_head(words[i], left):
+                gender, fr, _ = head
+                if morph.endswith("s"):
+                    right[1:] = ["celle-là" if gender[0] == "f" else "celui-là", "esa" if gender[1] == "f" else "ese"]
+                else:
+                    right[1:] = ["celles-là" if gender[0] == "f" else "ceux-là", "esas" if gender[1] == "f" else "esos"]
         if morph.startswith("HTd/Pdx") and right[0] in {"this", "these"}:
             if head := hebrew_head(words[i], left):
                 gender, fr, _ = head

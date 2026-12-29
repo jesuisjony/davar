@@ -440,7 +440,19 @@ def revise_particles(words, row):
         strong = strongs[i]
         morph = words[i]["morph"]
         following = row[i + 1] if i + 1 < len(row) else None
-        if strong in {"H575", "G4219"} and sense == "when":
+        if strong == "H5750" and sense == "again" and i >= 2 and row[i - 2] and row[i - 2][1:] in (["pas", "no"], ["et pas", "y no"]):
+            row[i - 2][1] = row[i - 2][1].replace("pas", "ne…")
+            gloss[1:] = ["plus", "más"]
+        if strong == "G0846" and morph.startswith("P-A") and i and words[i - 1]["morph"].startswith("V-"):
+            if sense in {"him", "her", "them"}:
+                if morph[3] == "P":
+                    gloss[1:] = ["les", "las" if morph[4] == "F" else "los"]
+                else:
+                    gloss[1:] = ["la", "la"] if morph[4] == "F" else ["le", "lo"]
+        elif strong == "G3739" and morph.startswith("R-A") and sense == "which":
+            if not i or words[i - 1]["morph"] != "PREP":
+                gloss[1:] = ["que", "que"]
+        elif strong in {"H575", "G4219"} and sense == "when":
             gloss[2] = "cuándo"
         elif strong == "H575" and sense == "where" and following and following[0] != "and where":
             gloss[2] = "dónde"

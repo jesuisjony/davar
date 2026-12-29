@@ -1098,7 +1098,22 @@ def revise_verbs(words, row):
         strong = words[i]["strong"].split("/")[-1]
         morph = words[i]["morph"]
         following = senses[i + 1:i + 4]
-        if strong == "H5413" and sense == "it will pour out" and "my rage" in following:
+        if strong == "H5186" and sense == "and he bent down" and following[:1] == ["heavens"]:
+            gloss[1:] = "et il inclina", "y dobló"
+        elif strong == "H3254" and "repeated" in sense and following:
+            j = i + 1 + (following[0] == "again")
+            if j < len(row) and senses[j].startswith("to ") and len(row[j]) == 3:
+                if sense == "and they repeated":
+                    gloss[1:] = "et ils continuèrent à", "y volvieron a"
+                elif sense == "and he repeated":
+                    gloss[1:] = "et il continua à", "y volvió a"
+        elif strong == "H1961" and sense == "it came" and i and senses[i - 1] == "which" and following[:1] == ["to"]:
+            gloss[1:] = "parvint", "llegó"
+            if len(row[i + 1]) == 3:
+                row[i + 1][1:] = "à", "a"
+        elif i and senses[i - 1].endswith(" began") and sense.startswith("to ") and not gloss[1].startswith("à "):
+            gloss[1:] = "à " + gloss[1], "a " + gloss[2]
+        elif strong == "H5413" and sense == "it will pour out" and "my rage" in following:
             gloss[1:] = "elle se déversera", "se derramará"
         elif strong == "H7760" and sense == "you appointed" and "compassion" in following:
             gloss[1:] = "tu as montré", "mostraste"
