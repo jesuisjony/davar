@@ -1482,13 +1482,6 @@
     "reason": "Image-confirmed conjugated forms of טָמֵא with conjunction in Acts 21:28 and Mark 7:23."
   },
   {
-    "forms": ["וַיְשַׁלְּחוּהוּ"],
-    "strong": "Hc/H7971",
-    "prefixes": ["Hc"],
-    "references": [{"book": "john", "chapter": 9, "verse": 34}],
-    "reason": "Image-confirmed suffixed form of שָׁלַח in John 9:34; Mark 12:8 instead prints וישליכוהו and was corrected."
-  },
-  {
     "forms": ["וּמוּמִים"],
     "strong": "Hc/H3971",
     "prefixes": ["Hc"],
@@ -1518,13 +1511,6 @@
     "strong": "Hc/H5027",
     "prefixes": ["Hc"],
     "reason": "Image-confirmed suffixed form of נָבַט with conjunction in Luke 22:56 and Mark 14:67."
-  },
-  {
-    "forms": ["זְמַנִּי"],
-    "strong": "H2165",
-    "prefixes": [],
-    "references": [{"book": "john", "chapter": 7, "verse": 6}],
-    "reason": "Image-confirmed suffixed noun זְמָן in John 7:6; the other normalized occurrence belongs to a corrupt/misaligned source record."
   },
   {
     "forms": ["חֶבֵל"],
@@ -1826,13 +1812,6 @@
     "strong": "Hl/H7495",
     "prefixes": ["Hl"],
     "reason": "Image-confirmed prefixed infinitive of רָפָא in Luke 5:17 and Matthew 12:10."
-  },
-  {
-    "forms": ["לַעֲזָר"],
-    "strong": "D0229",
-    "prefixes": [],
-    "references": [{"book": "john", "chapter": 12, "verse": 1}],
-    "reason": "Image-confirmed Hutter spelling of Lazarus in John 12:1; Matthew 16:22 instead prints לגעור and was corrected."
   },
   {
     "forms": ["יִרְבַשׁ"],
@@ -3226,11 +3205,6 @@
     "reason": "Image-confirmed infinitive of חָרַף, remain through the harvest or winter season."
   },
   {
-    "forms": ["לְרָגְמֵם"], "strong": "Hl/H7275", "prefixes": ["Hl"],
-    "references": [{"book": "john", "chapter": 11, "verse": 8}],
-    "reason": "Image-confirmed suffixed infinitive of רָגַם, stone them."
-  },
-  {
     "forms": ["וְהִפְקִידוּם"], "strong": "Hc/H6485", "prefixes": ["Hc"],
     "references": [{"book": "acts", "chapter": 14, "verse": 22}],
     "reason": "Image-confirmed suffixed form of פָּקַד, entrusted or committed them."
@@ -3304,16 +3278,6 @@
     "forms": ["סָפֵקוּ"], "strong": "D0232", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 28, "verse": 17}],
     "reason": "Image-confirmed plural of Hutter's סָפֵק, they doubted."
-  },
-  {
-    "forms": ["כְּלֻלָה"], "strong": "H3632", "prefixes": [],
-    "references": [{"book": "john", "chapter": 19, "verse": 23}],
-    "reason": "Image-confirmed feminine form of כָּלִיל, whole or seamless."
-  },
-  {
-    "forms": ["מֵחֳרוֹ"], "strong": "H4279", "prefixes": [],
-    "references": [{"book": "john", "chapter": 1, "verse": 29}],
-    "reason": "Image-confirmed suffixed form of מָחָר in לְיוֹם מֵחֳרוֹ, on the following day."
   },
   {
     "forms": ["עֵדָיו"], "strong": "H5707", "prefixes": [],
@@ -3434,11 +3398,6 @@
     "forms": ["מֵתּוֹלְדוֹתָם"], "strong": "Hm/H8435", "prefixes": ["Hm"],
     "references": [{"book": "hebrews", "chapter": 7, "verse": 6}],
     "reason": "Image-confirmed suffixed plural of תּוֹלְדָה with preposition, from their genealogy."
-  },
-  {
-    "forms": ["וּלְמַעֲנֵיהֶם"], "strong": "Hc/Hl/H4616", "prefixes": ["Hc", "Hl"],
-    "references": [{"book": "john", "chapter": 17, "verse": 19}],
-    "reason": "Image-confirmed suffixed מַעַן with conjunction and preposition, and for their sakes."
   },
   {
     "forms": ["רִשְׁתְּכֶם"], "strong": "H7568", "prefixes": [],
@@ -3639,16 +3598,6 @@
     "forms": ["לְבִלְתִּיכֶם"], "strong": "Hl/H1115", "prefixes": ["Hl"],
     "references": [{"book": "galatians", "chapter": 3, "verse": 1}],
     "reason": "Image-confirmed suffixed form of בִּלְתִּי with preposition, for you not to."
-  },
-  {
-    "forms": ["תִמְצָאוּנִי"], "strong": "H4672", "prefixes": [],
-    "references": [{"book": "john", "chapter": 7, "verse": 34}],
-    "reason": "Image-confirmed suffixed inflection of מָצָא, you will find me."
-  },
-  {
-    "forms": ["כְּתוֹבֶת"], "strong": "H3793", "prefixes": [],
-    "references": [{"book": "john", "chapter": 19, "verse": 19}],
-    "reason": "Image-confirmed noun כְּתֹבֶת, an inscription or written title."
   },
   {
     "forms": ["וַיִּדְעוּהוּ"], "strong": "Hc/H3045", "prefixes": ["Hc"],
@@ -3912,5 +3861,19 @@
     "weak_root": "initial yod and medial holam of הוליך"
   },
   "reason": "Printed ויוליכני means and he led me. Hiphil of יָלַךְ H3212 with conjunction and 1cs object suffix; OSHB וַ/יּוֹלִיכֵ/ם is c/3212 HC/Vhw3ms/Sp3mp and corroborates the stem independently. Reject the previous positional spelling candidate H421 (wail). Image review: data/hutter/verse_images/revelation/017_003_000104.png; transcription hash and full before/after are in transcription_corrections.json."
-}
+},
+  {
+    "forms": ["נקדם"],
+    "strong": "D0280",
+    "prefixes": [],
+    "references": [{"book": "john", "chapter": 19, "verse": 39}],
+    "reason": "Page 238 prints נקדם for Nicodemus. Keep the reviewed John 19:39 identity with the printed spelling."
+  },
+  {
+    "forms": ["מטיבריוס"],
+    "strong": "D0281",
+    "prefixes": [],
+    "references": [{"book": "john", "chapter": 6, "verse": 23}],
+    "reason": "Page 68 prints מטיבריוס for the place the boats came from."
+  }
 ]

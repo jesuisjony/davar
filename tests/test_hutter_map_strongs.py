@@ -353,9 +353,9 @@ def test_continued_image_review_maps_verified_inflections_and_nt_terms() -> None
         ("corinthians1", 8, 1, "מִפִּיחָה", "H5301"),
         ("galatians", 5, 6, "פּוֹעֲלָה", "H6466"),
         ("hebrews", 10, 35, "מִבְטַחֲכֶם", "H4009"),
-        ("john", 6, 23, "מִטִּבֶרְיָס", "D0281"),
-        ("john", 11, 8, "לְרָגְמֵם", "Hl/H7275"),
-        ("john", 19, 39, "נִיקְדֵם", "D0280"),
+        ("john", 6, 23, "מטיבריוס", "D0281"),
+        ("john", 11, 8, "לרגום", "Hl/H7275"),
+        ("john", 19, 39, "נִקְדֵם", "D0280"),
         ("luke", 8, 37, "וַיִּשְׁאֲלוּהוּ", "Hc/H7592"),
         ("mark", 4, 21, "הַנֵּר", "H5216"),
         ("matthew", 9, 25, "טַלְיָא", "D0282"),
@@ -383,7 +383,7 @@ def test_substantial_image_review_maps_verified_suffix_forms() -> None:
         ("corinthians1", 6, 15, "גְוִיּוֹתֵיכֶם", "H1472"),
         ("corinthians2", 8, 2, "מִסְכְּנוּתָם", "H4542"),
         ("hebrews", 7, 6, "מֵתּוֹלְדוֹתָם", "Hm/H8435"),
-        ("john", 17, 19, "וּלְמַעֲנֵיהֶם", "Hc/Hl/H4616"),
+        ("john", 17, 19, "וַעֲלֵיהֶם", "Hc/H5921"),
         ("luke", 12, 35, "וְנֵרוֹתֵיכֶם", "Hc/H5369"),
         ("luke", 13, 10, "הָעֲדוֹתֵיהֶם", "Hd/H5712"),
         ("matthew", 16, 13, "קֵיסַרִיָּה", "D0283"),
@@ -403,7 +403,7 @@ def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
         ("acts", 20, 15, "בָּאֳנִיָּם", "Hb/H591"),
         ("ephesians", 4, 26, "כַּעַסְכֶם׃", "H3708"),
         ("galatians", 6, 5, "סִבְלוֹ׃", "H5447"),
-        ("john", 5, 6, "מִמַּחֲלָתֶךָ", "Hm/H4244"),
+        ("john", 5, 6, "מִמַּחֲלָתֶךָ׃", "Hm/H4244"),
         ("luke", 2, 28, "זְרוֹעָיו", "H2220"),
         ("luke", 19, 8, "רְכוּשִׁי", "H7399"),
         ("matthew", 3, 12, "מִזְרֵהוּ", "H4214"),
@@ -489,8 +489,8 @@ def test_scan_review_maps_verified_hutter_inflections() -> None:
         ("acts", 28, 31, "נִכְלָא", "H3607"),
         ("corinthians1", 9, 18, "שלטוני", "H7983"),
         ("galatians", 3, 1, "לְבִלְתִּיכֶם", "Hl/H1115"),
-        ("john", 7, 34, "תִמְצָאוּנִי", "H4672"),
-        ("john", 19, 19, "כְּתוֹבֶת", "H3793"),
+        ("john", 7, 34, "תִמְצָאוּ", "H4672"),
+        ("john", 19, 19, "כתב", "H3789"),
         ("mark", 4, 7, "וַיְּחַנְּקוּהוּ", "Hc/H2614"),
         ("mark", 6, 8, "צִקְלוֹן", "D0233"),
         ("peter1", 3, 9, "תִּנְחֲלוּ", "H5157"),
@@ -531,6 +531,15 @@ def test_batch_nine_rejects_superseded_ocr_and_mappings() -> None:
     assert "צִלְקוֹן" not in mapped_words("mark", 6, 8)
     assert "דִּינוּ" not in mapped_words("mark", 14, 64)
     assert mapped_words("mark", 14, 64)["גדופות"] is None
+
+
+def test_batch_ten_preserves_names_and_rejects_superseded_ocr_in_john() -> None:
+    assert "מִטִּבֶרְיָס" not in mapped_words("john", 6, 23)
+    assert "תִמְצָאוּנִי" not in mapped_words("john", 7, 34)
+    assert "לְרָגְמֵם" not in mapped_words("john", 11, 8)
+    assert "וּלְמַעֲנֵיהֶם" not in mapped_words("john", 17, 19)
+    assert "כְּתוֹבֶת" not in mapped_words("john", 19, 19)
+    assert "H6923" not in mapped_words("john", 19, 39).values()
 
 
 def test_first_timothy_preserves_one_printed_occurrence_at_the_line_break() -> None:
@@ -596,7 +605,7 @@ def mapped_words(
 
 
 def test_contextual_overrides_disambiguate_identical_hutter_spellings() -> None:
-    assert mapped_words("john", 14, 8)["דִּינוּ"] == "H1767"
+    assert mapped_words("john", 14, 8)["דִּינוּ׃"] == "H1767"
     assert mapped_words("mark", 14, 64)["דנו"] == "H1777"
     assert mapped_words("mark", 15, 26)["דִּינוֹ"] == "H1779"
 

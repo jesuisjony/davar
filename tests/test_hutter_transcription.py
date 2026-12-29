@@ -293,6 +293,30 @@ def test_batch_nine_preserves_printed_repetitions_and_verse_boundaries_in_mark()
     assert text(16, 20).endswith("באותות הבאות אמן׃")
 
 
+def test_batch_ten_preserves_printed_repetitions_and_page_boundaries_in_john():
+    source = dict(verses(read(ROOT / SOURCE / "john.json")))
+
+    def text(chapter, verse):
+        return re.sub(r"[\u0591-\u05bd\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert "אשה אשה" in text(2, 6)
+    assert "איש איש מהם מעט מעט" in text(6, 7)
+    assert text(6, 64).startswith("אבל הוים ממכם אנשים אשר אינם מאמינים")
+    assert text(7, 26).split().count("הוא") == 1
+    assert source[8, 1]["source_files"] == ["000094.png"]
+    assert source[8, 2]["source_files"] == ["000096.png"]
+    assert "לך לך" in text(9, 7)
+    assert "לך לך" in text(9, 11)
+    assert "וישב וישב" in text(13, 12)
+    assert "הוה הוא" in text(14, 10)
+    assert "הוקיע הוקיע" in text(19, 6)
+    assert text(19, 15).startswith("ויזעקו שא נשא הוקיענו")
+    assert source[19, 33]["source_files"] == ["000236.png"]
+    assert source[19, 34]["source_files"] == ["000238.png"]
+    assert "כי אם אם ארצה" in text(21, 23)
+    assert text(21, 25).endswith("להכתב אמן׃")
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
