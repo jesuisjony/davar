@@ -665,7 +665,7 @@ const WordAnalysisBottomSheetComponent = (
   const dssStrongNumber = useMemo(() => {
     return resolveStrongNumber(word?.dssStrong, undefined);
   }, [word?.dssStrong]);
-  const wordTransliteration = useMemo(() => {
+  const transliteration = useMemo(() => {
     const select = (en?: string, es?: string, he?: string) => {
       if (language === "he") return he;
       if (language === "es") return es;
@@ -678,7 +678,7 @@ const WordAnalysisBottomSheetComponent = (
         lexiconEntry?.translit_en,
         lexiconEntry?.translit_es,
         lexiconEntry?.translit_he,
-      );
+      ) ?? lexiconEntry?.wordEntry?.transliteration;
 
     if (activeTab === "qumran") {
       const qumranTranslitFromWord = select(
@@ -693,7 +693,8 @@ const WordAnalysisBottomSheetComponent = (
       return select(
         dssLexiconEntry?.translit_en,
         dssLexiconEntry?.translit_es,
-      );
+        dssLexiconEntry?.translit_he,
+      ) ?? dssLexiconEntry?.wordEntry?.transliteration;
     }
     return masoreticTranslit;
   }, [
@@ -707,8 +708,11 @@ const WordAnalysisBottomSheetComponent = (
     lexiconEntry?.translit_en,
     lexiconEntry?.translit_es,
     lexiconEntry?.translit_he,
+    lexiconEntry?.wordEntry?.transliteration,
     dssLexiconEntry?.translit_en,
     dssLexiconEntry?.translit_es,
+    dssLexiconEntry?.translit_he,
+    dssLexiconEntry?.wordEntry?.transliteration,
     strongNumber,
     dssStrongNumber,
   ]);
@@ -1093,6 +1097,9 @@ const WordAnalysisBottomSheetComponent = (
   const isQumranTab = hasDssVariant && activeTab === "qumran";
   const activeStrongNumber = isQumranTab ? dssStrongNumber : strongNumber;
   const occurrencesCount = lexiconEntry?.occurrences_count ?? 0;
+  const instances = lexiconEntry?.instances.length
+    ? lexiconEntry.instances
+    : word?.instances ?? [];
 
   const dictionary = [...meaningsList, ...senseMeaningsList];
   const interlinear = readingMode === "interlinear" && !isQumranTab;
@@ -1101,12 +1108,11 @@ const WordAnalysisBottomSheetComponent = (
     gloss: previewGloss, word: entry, properName, remaining, labels,
   } = wordEntryPreview(
     isLoading ? undefined : lexiconEntry?.wordEntry,
-    { language, morph: word?.morph, surface: word?.text, contextual: contextualGloss, transliteration: wordTransliteration },
+    { language, morph: word?.morph, surface: word?.text, contextual: contextualGloss, transliteration },
     dictionary,
     showAllSenses,
     readingMode,
   );
-  const transliteration = interlinear ? entry?.transliteration ?? wordTransliteration : wordTransliteration;
   const lemma = entry?.lemma?.replace(/\//g, "");
   const derivation = entry?.derivation?.text;
   const details = entry?.detail ?? longDefinitions.map(text => ({
@@ -1298,9 +1304,11 @@ const WordAnalysisBottomSheetComponent = (
                       <Text style={styles.showMoreText}>{interlinear ? labels.more : t("wordCard.moreStudy")}</Text>
                     </Pressable>
                   ) : null}
-                  {normal && showStudyMeanings && details.map((block, index) => (
+                  {showStudyMeanings && details.map((block, index) => (
                     <View key={index}>
-                      {details[index - 1]?.kind !== block.kind || index === 0 ? (
+                      {interlinear ? (
+                        block.title && <Text style={styles.sectionLabel}>{block.title}</Text>
+                      ) : details[index - 1]?.kind !== block.kind ? (
                         <Text style={styles.sectionLabel}>
                           {t(block.kind === "fuller" ? "wordCard.fullerMeaning" : "wordCard.studyNotes")}
                         </Text>
@@ -1317,13 +1325,6 @@ const WordAnalysisBottomSheetComponent = (
                     <Text style={styles.rootMeaning}>{derivation}</Text>
                   </>
                 ) : null}
-
-                {interlinear && showStudyMeanings && entry?.detail.map((block, index) => (
-                  <View key={index}>
-                    {block.title && <Text style={styles.sectionLabel}>{block.title}</Text>}
-                    <Text style={styles.definition}>{block.paragraphs.join("\n\n")}</Text>
-                  </View>
-                ))}
 
                 <ContextualRelatedSection
                   strong={word?.strong}
@@ -1360,10 +1361,7 @@ const WordAnalysisBottomSheetComponent = (
                               <Text style={styles.prefixHebrew}>
                                 {prefixText}
                               </Text>
-                              {normal && activeStrongNumber ? (
-                  <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
-                ) : null}
-                {transliteration ? (
+                              {transliteration ? (
                                 <Text style={styles.prefixTransliteration}>
                                   {transliteration}
                                 </Text>
@@ -1536,19 +1534,14 @@ const WordAnalysisBottomSheetComponent = (
                     {t("wordCard.instanceCounts", instanceCounts)}
                   </Text>
                 ) : null}
-                {lexiconEntry?.instances?.length || word?.instances?.length ? (
+                {instances.length ? (
                   <View
                     style={[
                       styles.instancesContainer,
                       { direction: isRTL ? "rtl" : "ltr" },
                     ]}
                   >
-                    {(
-                      (lexiconEntry?.instances ?? word?.instances ?? []) as (
-                        | string
-                        | { verse: string; text: string }
-                      )[]
-                    )
+                    {instances
                       .slice(0, showAllInstances ? undefined : 10)
                       .map((instance, index) => {
                         const verseRef =
@@ -1581,20 +1574,14 @@ const WordAnalysisBottomSheetComponent = (
                           </Pressable>
                         );
                       })}
-                    {!showAllInstances &&
-                    (lexiconEntry?.instances?.length ??
-                      word?.instances?.length ??
-                      0) > 10 ? (
+                    {!showAllInstances && instances.length > 10 ? (
                       <Pressable
                         style={styles.instancePill}
                         onPress={() => setShowAllInstances(true)}
                       >
                         <Text style={styles.instanceRef}>
                           {t("wordCard.showMore", {
-                            count:
-                              (lexiconEntry?.instances?.length ??
-                                word?.instances?.length ??
-                                0) - 10,
+                            count: instances.length - 10,
                           })}
                         </Text>
                       </Pressable>
