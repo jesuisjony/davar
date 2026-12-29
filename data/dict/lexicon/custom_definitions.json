@@ -660762,6 +660762,34 @@
       }
     ]
   },
+  "D0946": {
+    "strong_number": "D0946",
+    "hebrew": "בָּכֶם",
+    "transliteration_en": "bakhem",
+    "transliteration_es": "bajem",
+    "is_custom": true,
+    "mapping_scope": "instances_only",
+    "definitions": [
+      {
+        "order": 1,
+        "source": "hutter_image_review",
+        "text_en": "in you (plural)",
+        "text_es": "en ustedes (plural)"
+      }
+    ],
+    "manual_instances": [
+      "Hutter Galatians 4:19"
+    ],
+    "nt_instances": [],
+    "publication": {
+      "status": "approved",
+      "rule": "reviewed_definition_decision",
+      "rule_version": 1,
+      "evidence": [
+        "lexicon.jsonl:843 Codex (Codex-reviewed)"
+      ]
+    }
+  },
   "D0945": {
     "strong_number": "D0945",
     "hebrew": "יֵצֶר",
