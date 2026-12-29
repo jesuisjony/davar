@@ -58,6 +58,328 @@
       },
       "rationale": "Line three has two horizontal joins around the middle word. The faint points at the end of the love and faith nouns on line one need a clearer impression before the full reading can be assigned.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:ea986e9b8bf17c60",
+      "text_sha256": "7f01bb0bc7cae83b41612f5e473df1d6f04e74d9ebb7c1a2cb61248bd35beb33",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000002.png",
+        "sha256": "2d70b0843871ca9955e34afc739cb9a0b734c00f16048db06316f9243b694e3f"
+      },
+      "rationale": "Both names on line one have a lamed prefix. The narrow outlined letters inside the military phrase on line two lose their upper strokes. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:fd642644f2a2a727",
+      "text_sha256": "533f72136a5ca60d6fb65ea6de58146aa53f99900b690f70c4da4e25275d367f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000002.png",
+        "sha256": "2d70b0843871ca9955e34afc739cb9a0b734c00f16048db06316f9243b694e3f"
+      },
+      "rationale": "Line two begins with a separate knowledge noun and joins kol to the following word. The initial stroke of the last word on line one is broken. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:93f5294dcfe3e928",
+      "text_sha256": "baf5f9208299ca8cc17ec37e97f16353984d7426fbe685e1994d3d1baf0db8b7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "The first line includes yesh and lanu. The letters before the stop on line four are thin and the point inside the penultimate letter is indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:289e658b3bbca2db",
+      "text_sha256": "a5d2ef9f8accf09c88267e6132b59b2b483385d572c6817aa179fd368b1ab726",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "The first line places the Messiah phrase before the trust noun. The outlined strokes in the last word merge near the baseline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:2cf9d283f0e6c017",
+      "text_sha256": "c3a91c2a1f0f7f00c7f51995801e20770377fe3697f31cbe7256df1e0e55afd5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "Line three prints days before the time adverb. The small strokes in the comparison preceding the name on line two are broken. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:cb5ded74896eeafc",
+      "text_sha256": "8b8f1f30e194ae73c12f2c75ffb47f5acaddce378ff51f82b0e3acbcffc0f7d7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "The name appears once after the join on line two. The dots inside the outlined letters of the birth verb cannot be separated from the heavy strokes. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:1bc1d25286146994",
+      "text_sha256": "8b8f1f30e194ae73c12f2c75ffb47f5acaddce378ff51f82b0e3acbcffc0f7d7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "The name appears once after the join on line two. The dots inside the outlined letters of the birth verb cannot be separated from the heavy strokes. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:e380be66a27f35f0",
+      "text_sha256": "475406c842d7b5ad12b35fb65f369eacb62d2f268675960c20ec87905a1ecd3a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "Line one has a negative before the benefit verb. Line two repeats gam with separate pronouns and ends with mem, aleph and dalet. The point inside the first benefit verb is faint. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:e872242959d71663",
+      "text_sha256": "f16d5942c3551e2f34100502052bc8558d4fefa2abac96f8ee53a5bfde8ed436",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "Line one ends with waw, aleph and taw with a raised mark. The next line starts with a separate object. The raised letter above taw is indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:606dc58578bf7e81",
+      "text_sha256": "2a4358adb0bf7f0e4989fa5a7be25ac5bdc3392e8c25ed8d846854e11549eaf6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "The first line ends in a verb beginning with lamed and ayin. The middle stroke in the word preceding the service verb on line two is broken. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:27424083e1f45387",
+      "text_sha256": "e403802b31bdcaf77c92c43f7aa072feaeb5936b9bfe1f9c50437895b3f3fe98",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000004.png",
+        "sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377"
+      },
+      "rationale": "Line one has a separate word between the counsel noun and the negative. The two joined groups on line three have touching lower marks in the first group. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:cd2befc91bd6cdc8",
+      "text_sha256": "99dcd6fbb41e9e338815f5b212836d21e289a580aae54106ee9a29e5605b9d66",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000006.png",
+        "sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96"
+      },
+      "rationale": "The first line ends with a final kaf. The second starts with a time expression and prints the eternity noun only once. The first stroke of the taking verb is faint. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:ae4d0a593d0e6c5d",
+      "text_sha256": "d43e978262a128ae16d394bee54c420e1b7e4f7b3c566c82732a1b7769768494",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000006.png",
+        "sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96"
+      },
+      "rationale": "The third line repeats gam before the flesh noun. The letters between the servant noun and the brother noun on line two have broken inner contours. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:6313564ab1fcdc84",
+      "text_sha256": "a1ec9cd69c7a7d45ed93006ffa815325ebd18ebd0f0d24862f762fa8c3e38b75",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000006.png",
+        "sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96"
+      },
+      "rationale": "The last word of line one starts with kaf. The thin strokes in the short object immediately after the opening conditional blur together. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:0a628ce993767c3b",
+      "text_sha256": "7350a0e5ccda8266de6501b7c0b937e6f5d766a16642f7dad9df91ecd8940947",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000006.png",
+        "sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96"
+      },
+      "rationale": "A joined alternative opens line two. The first stroke of the following debt verb is open and its crossbar is faint. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:88caca745c737eb0",
+      "text_sha256": "42b977348f4bf6a0b07d52ce02c2f7f201a80a39fc09ecf6ed4801b65db37041",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000006.png",
+        "sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96"
+      },
+      "rationale": "The first line joins the name to the pronoun. The opening letter of the short word before the speech verb on line two is partially filled. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:bd0e3fd0bf90d5db",
+      "text_sha256": "816e527848fe10f95ee0f2c105c6af67c5772e43067a9d7d2dfb98939ad402af",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000006.png",
+        "sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96"
+      },
+      "rationale": "The first and second lines both end in a joined object marker. The internal strokes in the verb immediately before the first marker are faint. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:40e275eb97858696",
+      "text_sha256": "b203bba39c64d179f0afda06acab686c43afcc0e52f3809e612023f705910b03",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000006.png",
+        "sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96"
+      },
+      "rationale": "The first line joins the preposition to a noun ending in final kaf. The first letters after that join have incomplete roofs. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:01e0a5b8d34f708e",
+      "text_sha256": "69b43b6ae640e2b086413eba60eaf2f7ae2ceca2c3a49e10d30379b0accd0356",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000008.png",
+        "sha256": "069921718fe901d0d8febaa492e7aa8f66e056a843445e7329f5016942d98d93"
+      },
+      "rationale": "Two joins follow ki on line two. The first word on the last line has two narrow stems whose points merge with the outline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:ce9f968fe2810ba3",
+      "text_sha256": "b92a41d2938d3ad59f25fac26cda4d9e1ebe3b88f928c0e22519c6292675cf6d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000008.png",
+        "sha256": "069921718fe901d0d8febaa492e7aa8f66e056a843445e7329f5016942d98d93"
+      },
+      "rationale": "The first verb ends in waw. Line two starts with an outlined he followed by a narrow letter whose lower edge is broken. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:5e257ad55d124bbe",
+      "text_sha256": "9704240d8fe452774019344ec779f611ecde0ab561ae1183347760f6e3502319",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000008.png",
+        "sha256": "069921718fe901d0d8febaa492e7aa8f66e056a843445e7329f5016942d98d93"
+      },
+      "rationale": "The first name has an initial waw. The third name on line one has an aleph after dalet. The small upper dot beside the waw in the final word is hard to separate from the outline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:240b66fe386767c9",
+      "text_sha256": "9704240d8fe452774019344ec779f611ecde0ab561ae1183347760f6e3502319",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000008.png",
+        "sha256": "069921718fe901d0d8febaa492e7aa8f66e056a843445e7329f5016942d98d93"
+      },
+      "rationale": "The first name has an initial waw. The third name on line one has an aleph after dalet. The small upper dot beside the waw in the final word is hard to separate from the outline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:53eda142c5d4d144",
+      "text_sha256": "6748ec8b9fc75bbf621a7808c9db22a48b001a9b261ed20231acc2bb06c9ada6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philemon/000008.png",
+        "sha256": "069921718fe901d0d8febaa492e7aa8f66e056a843445e7329f5016942d98d93"
+      },
+      "rationale": "The first word has a narrow outlined taw on each side of the central letters. The inner dot of the opening taw merges with its right stroke. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
     }
   ]
 }

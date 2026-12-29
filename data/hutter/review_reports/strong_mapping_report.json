@@ -309,20 +309,21 @@
     {
       "book": "john3",
       "verse_count": 15,
-      "word_count": 176,
-      "mapped_count": 174,
+      "word_count": 174,
+      "mapped_count": 172,
       "unresolved_count": 2,
-      "coverage": 0.9886363636363636,
+      "coverage": 0.9885057471264368,
       "confidence_counts": {
-        "high": 159,
+        "high": 157,
         "medium": 15,
         "unresolved": 2
       },
       "mapping_method_counts": {
-        "aligned_spelling_variant": 5,
-        "attested_pointed_surface": 111,
-        "attested_prefixed_form": 17,
-        "attested_surface": 20,
+        "aligned_spelling_variant": 3,
+        "attested_pointed_surface": 115,
+        "attested_prefixed_form": 15,
+        "attested_surface": 17,
+        "contextual_custom_variant": 1,
         "exact_custom_lemma": 3,
         "lexicon_lemma": 2,
         "manual_override": 5,
@@ -505,26 +506,26 @@
     {
       "book": "philemon",
       "verse_count": 25,
-      "word_count": 271,
-      "mapped_count": 265,
-      "unresolved_count": 6,
-      "coverage": 0.977859778597786,
+      "word_count": 267,
+      "mapped_count": 260,
+      "unresolved_count": 7,
+      "coverage": 0.9737827715355806,
       "confidence_counts": {
-        "high": 245,
-        "medium": 20,
-        "unresolved": 6
+        "high": 242,
+        "medium": 18,
+        "unresolved": 7
       },
       "mapping_method_counts": {
-        "aligned_spelling_variant": 7,
-        "attested_pointed_surface": 178,
+        "aligned_spelling_variant": 6,
+        "attested_pointed_surface": 179,
         "attested_prefixed_form": 19,
-        "attested_surface": 27,
+        "attested_surface": 24,
         "exact_custom_lemma": 12,
         "lexicon_lemma": 4,
-        "manual_override": 9,
+        "manual_override": 7,
         "morphology_api_override": 6,
         "ocr_crosscheck": 2,
-        "unresolved": 6,
+        "unresolved": 7,
         "verse_context_custom": 1
       }
     },
@@ -755,24 +756,24 @@
   ],
   "totals": {
     "book_count": 27,
-    "word_count": 107779,
-    "mapped_count": 106330,
-    "unresolved_count": 1449,
-    "coverage": 0.9865558225628369,
+    "word_count": 107773,
+    "mapped_count": 106323,
+    "unresolved_count": 1450,
+    "coverage": 0.9865457953290713,
     "mapping_method_counts": {
       "aligned_custom_name": 3,
-      "aligned_spelling_variant": 3155,
-      "attested_pointed_surface": 74489,
-      "attested_prefixed_form": 9209,
-      "attested_surface": 8702,
-      "contextual_custom_variant": 31,
+      "aligned_spelling_variant": 3152,
+      "attested_pointed_surface": 74494,
+      "attested_prefixed_form": 9207,
+      "attested_surface": 8696,
+      "contextual_custom_variant": 32,
       "exact_custom_lemma": 2161,
       "lexicon_lemma": 2125,
-      "manual_override": 2960,
+      "manual_override": 2958,
       "morphology_api_override": 2556,
       "ocr_crosscheck": 578,
       "same_verse_spelling": 167,
-      "unresolved": 1449,
+      "unresolved": 1450,
       "verse_context_custom": 194
     }
   },
@@ -13955,6 +13956,16 @@
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
+      "book": "philemon",
+      "chapter": 1,
+      "verse": 24,
+      "position": 3,
+      "text": "דָּאמָא",
+      "normalized": "דאמא",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
       "book": "philippians",
       "chapter": 1,
       "verse": 10,
@@ -20023,6 +20034,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 10:37#12"
+    },
+    {
+      "normalized": "דאמא",
+      "forms": [
+        "דָּאמָא"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "philemon"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "philemon 1:24#3"
     },
     {
       "normalized": "דאתהעיד",

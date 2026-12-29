@@ -1373,6 +1373,230 @@
           "evidence": "Ink obscures the marks at the lamed of the first word on line two."
         }
       ]
+    },
+    {
+      "issue": 157,
+      "book": "john3",
+      "chapter": 1,
+      "verse": 4,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/john3/000002.png",
+      "output_image": "data/hutter/verse_images/john3/001_004_000002.png",
+      "crop_box": {
+        "left": 115,
+        "top": 1152,
+        "right": 759,
+        "bottom": 1398
+      },
+      "source_image_sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e",
+      "before": "שִׂמְחָה גְדוֹלָה אֵינֶנָּה לִי מִזֹּאת כִּי אֶשְׁמַע אֲשֶׁר בָּנַי בָּאֱמֶת מִתְהַלְּכִים",
+      "after": "שִׂמְחָה גְדוֹלָה אֵינֶנָּה לִי מִשָּׁמְעִי כִּי־בָנַי בֶּאֱמֶת מִתְהַלְּכִים׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "שִׂמְחָה גְדוֹלָה אֵינֶנָּה לִי מִזֹּאת כִּי אֶשְׁמַע אֲשֶׁר בָּנַי בָּאֱמֶת מִתְהַלְּכִים",
+          "after": "שִׂמְחָה גְדוֹלָה אֵינֶנָּה לִי מִשָּׁמְעִי כִּי־בָנַי בֶּאֱמֶת מִתְהַלְּכִים׃",
+          "evidence": "The first line ends in a single word beginning with mem and shin. The second begins with a joined pair. The shin dot is crowded against the upper stroke."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The shin dot is crowded against the upper stroke."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "john3",
+      "chapter": 1,
+      "verse": 7,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/john3/000004.png",
+      "output_image": "data/hutter/verse_images/john3/001_007_000004.png",
+      "crop_box": {
+        "left": 75,
+        "top": 152,
+        "right": 624,
+        "bottom": 378
+      },
+      "source_image_sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b",
+      "before": "כִּי בְּעָבוּר שְׁמוֹ יָצְאוּ וּמֵאוּמָּה לֹא לָקְחוּ מִן הַגּוֹיִם׃",
+      "after": "כִּי־בַּעֲבוּר שְׁמוֹ יָצְאוּ וּמְאוּמָה לֹא לָקְחוּ מִן־הַגּוֹיִם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "pointing_punctuation_or_segmentation_disagreement",
+          "before": "כִּי בְּעָבוּר שְׁמוֹ יָצְאוּ וּמֵאוּמָּה לֹא לָקְחוּ מִן הַגּוֹיִם׃",
+          "after": "כִּי־בַּעֲבוּר שְׁמוֹ יָצְאוּ וּמְאוּמָה לֹא לָקְחוּ מִן־הַגּוֹיִם׃",
+          "evidence": "Line one joins the opening pair and line two joins min to the following noun. The small points inside the last word of line one overlap the outlined strokes."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small points inside the last word of line one overlap the outlined strokes."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "john3",
+      "chapter": 1,
+      "verse": 14,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/john3/000006.png",
+      "output_image": "data/hutter/verse_images/john3/001_014_000006.png",
+      "crop_box": {
+        "left": 104,
+        "top": 261,
+        "right": 651,
+        "bottom": 544
+      },
+      "source_image_sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103",
+      "before": "וְאֶשָּבֵר אֲנִי בִמְהֵרָה לִרְאוֹת אוֹתְךָ וּמִפֶּה אֶל־פֶּה נְדַבֵּר",
+      "after": "וּמְשַׂבֵּר אֲנִי בִּמְהֵרָה לִרְאוֹת אוֹתָךְ וּמִפֶּה אֶל־פֶּה נְדַבֵּר׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וְאֶשָּבֵר אֲנִי בִמְהֵרָה לִרְאוֹת אוֹתְךָ וּמִפֶּה אֶל־פֶּה נְדַבֵּר",
+          "after": "וּמְשַׂבֵּר אֲנִי בִּמְהֵרָה לִרְאוֹת אוֹתָךְ וּמִפֶּה אֶל־פֶּה נְדַבֵּר׃",
+          "evidence": "The opening word starts with waw and mem. Line two separates the object and joins the mouth pair. The small upper mark at the head of the shin is indistinct."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small upper mark at the head of the shin is indistinct."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "john3",
+      "chapter": 1,
+      "verse": 15,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/john3/000006.png",
+      "output_image": "data/hutter/verse_images/john3/001_015_000006.png",
+      "crop_box": {
+        "left": 104,
+        "top": 508,
+        "right": 651,
+        "bottom": 764
+      },
+      "source_image_sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103",
+      "before": "שָׁלוֹם לְךָ שָׁאֵל לִשְׁלוֹמְךָ הָרֵעִים שָׁאַל לִשְׁלוֹם לָרֵעִים בִּשְׁמוֹתָם",
+      "after": "שָׁלוֹם לָךְ שָׁאֲלוּ לִשְׁלוֹמְךָ הָרֵעִים שְׁאַל לְשָׁלוֹם לָרֵעִים בִּשְׁמוֹתָם׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "שָׁלוֹם לְךָ שָׁאֵל לִשְׁלוֹמְךָ הָרֵעִים שָׁאַל לִשְׁלוֹם לָרֵעִים בִּשְׁמוֹתָם",
+          "after": "שָׁלוֹם לָךְ שָׁאֲלוּ לִשְׁלוֹמְךָ הָרֵעִים שְׁאַל לְשָׁלוֹם לָרֵעִים בִּשְׁמוֹתָם׃",
+          "evidence": "Two greeting verbs occur on separate lines before the final names phrase. The first verb has a final waw and the second ends in lamed. The upper dot of the first shin touches the type."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The upper dot of the first shin touches the type."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "philemon",
+      "chapter": 1,
+      "verse": 10,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/philemon/000004.png",
+      "output_image": "data/hutter/verse_images/philemon/001_010_000004.png",
+      "crop_box": {
+        "left": 42,
+        "top": 912,
+        "right": 670,
+        "bottom": 1118
+      },
+      "source_image_sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377",
+      "before": "מִתְחַנֵּן אֲנִי עַל בְּנִי אוֹנֵסִימוֹס הוּלַדְתִּי בַאֲסוּרַי עַל אוֹנֵסִימוֹס",
+      "after": "מִתְחַנֵּן אֲנִי לְךָ עַל־בְּנִי אֲשֶׁר הוֹלַדְתִּי בַּאֲסוּרָי עַל־אוֹנֵסִימוֹס׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "מִתְחַנֵּן אֲנִי עַל בְּנִי אוֹנֵסִימוֹס הוּלַדְתִּי בַאֲסוּרַי עַל אוֹנֵסִימוֹס",
+          "after": "מִתְחַנֵּן אֲנִי לְךָ עַל־בְּנִי אֲשֶׁר הוֹלַדְתִּי בַּאֲסוּרָי עַל־אוֹנֵסִימוֹס׃",
+          "evidence": "The name appears once after the join on line two. The dots inside the outlined letters of the birth verb cannot be separated from the heavy strokes."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The dots inside the outlined letters of the birth verb cannot be separated from the heavy strokes."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "philemon",
+      "chapter": 1,
+      "verse": 11,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/philemon/000004.png",
+      "output_image": "data/hutter/verse_images/philemon/001_011_000004.png",
+      "crop_box": {
+        "left": 42,
+        "top": 1082,
+        "right": 670,
+        "bottom": 1298
+      },
+      "source_image_sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377",
+      "before": "אֲשֶׁר אַף גַּם לְךָ גַם לִי בִּזְמַן־מָעַל־עֲתָה כִּי־עַתָּה לְךָ עַתָּה לִי בְמֹעַל־עַל־מְאֹד",
+      "after": "אֲשֶׁר כָּעֵת לֹא הוֹעִיל לְךָ וְעַתָּה גַּם לְךָ גַּם לִי מוֹעִיל מְאֹד׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "אֲשֶׁר אַף גַּם לְךָ גַם לִי בִּזְמַן־מָעַל־עֲתָה כִּי־עַתָּה לְךָ עַתָּה לִי בְמֹעַל־עַל־מְאֹד",
+          "after": "אֲשֶׁר כָּעֵת לֹא הוֹעִיל לְךָ וְעַתָּה גַּם לְךָ גַּם לִי מוֹעִיל מְאֹד׃",
+          "evidence": "Line one has a negative before the benefit verb. Line two repeats gam with separate pronouns and ends with mem, aleph and dalet. The point inside the first benefit verb is faint."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The point inside the first benefit verb is faint."
+        }
+      ]
+    },
+    {
+      "issue": 157,
+      "book": "philemon",
+      "chapter": 1,
+      "verse": 24,
+      "source_image": "data/hutter/staging/data/images/hebrew_images/philemon/000008.png",
+      "output_image": "data/hutter/verse_images/philemon/001_024_000008.png",
+      "crop_box": {
+        "left": 57,
+        "top": 573,
+        "right": 751,
+        "bottom": 866
+      },
+      "source_image_sha256": "069921718fe901d0d8febaa492e7aa8f66e056a843445e7329f5016942d98d93",
+      "before": "וּמַרְקוֹס אֲרִיסְטַרְכוֹס דֵּמָא לוּקַס עוֹזְרַי",
+      "after": "וּמַרְקוֹס אַרִיסְטַרְכוֹס דָּאמָא לוּקָס עוֹזְרַי׃",
+      "review_status": "letters_confirmed",
+      "reviewer": "Codex (Codex-reviewed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "error_class": "wrong_letters",
+          "before": "וּמַרְקוֹס אֲרִיסְטַרְכוֹס דֵּמָא לוּקַס עוֹזְרַי",
+          "after": "וּמַרְקוֹס אַרִיסְטַרְכוֹס דָּאמָא לוּקָס עוֹזְרַי׃",
+          "evidence": "The first name has an initial waw. The third name on line one has an aleph after dalet. The small upper dot beside the waw in the final word is hard to separate from the outline."
+        },
+        {
+          "error_class": "pointing_unverified",
+          "evidence": "The small upper dot beside the waw in the final word is hard to separate from the outline."
+        }
+      ]
     }
   ],
   "representative_reviews": [
