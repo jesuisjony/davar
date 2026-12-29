@@ -9,11 +9,22 @@ This Figma Make file includes photos from [Unsplash](https://unsplash.com) used 
 
 ## Greek Besorah
 
-Greek word tags and English lexical data are from Tyndale House, Cambridge, and STEPBible.org, licensed under CC BY 4.0. Source: https://STEPBible.github.io/STEPBible-Data. Modifications, if any, are recorded with the data revision.
+Greek word tags (TAGNT) and English lexical data (TBESG) are from Tyndale House, Cambridge, and STEPBible.org, licensed under CC BY 4.0. Source: https://STEPBible.github.io/STEPBible-Data. Modifications, if any, are recorded with the data revision.
 
-The displayed Greek reading is the SBL Greek New Testament, edited by Michael W. Holmes. Copyright © 2010 Society of Biblical Literature and Logos Bible Software. Licensed under CC BY 4.0. https://sblgnt.com/license/
+The displayed Greek reading is the SBL Greek New Testament, edited by Michael W. Holmes. Copyright © 2010 Society of Biblical Literature and Logos Bible Software. Licensed under CC BY 4.0. [SBLGNT license](https://github.com/LogosBible/SBLGNT#license)
 
-Spanish lexical entries adapted from the UBS Dictionary of the Greek New Testament © United Bible Societies, licensed under CC BY-SA 4.0. https://github.com/ubsicap/ubs-open-license. Adaptations of this material must remain CC BY-SA 4.0.
+## Hebrew text and lexicon
+
+The Westminster Leningrad Codex and the dictionary texts of Brown-Driver-Briggs and James Strong (Strong's Hebrew Dictionary) are public domain. The Open Scriptures Hebrew Bible Project supplies [lemma and morphology data](https://github.com/openscriptures/morphhb) and [Hebrew Lexicon encoding](https://github.com/openscriptures/HebrewLexicon) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Davar combines Strong's derivations with root references.
+
+## Interlinear dictionaries
+
+Davar adapts English, Spanish, and French glosses, French definitions, and related words from the following [UBS dictionaries](https://github.com/ubsicap/ubs-open-license/tree/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries). The Greek lexicon also includes adapted Spanish definitions.
+
+- UBS Dictionary of Biblical Hebrew v0.9.4 © United Bible Societies, 2023. Adapted from the Semantic Dictionary of Biblical Hebrew © 2000-2023 United Bible Societies.
+- UBS Dictionary of the Greek New Testament v1.1 © United Bible Societies, 2023. Adapted from the Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023. That work adapts the Greek-English Lexicon of the New Testament Based on Semantic Domains, edited by J. P. Louw and Eugene Albert Nida, © United Bible Societies 1988, 1989.
+
+Both dictionaries and Davar's adaptations are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Adaptations of this material must remain CC BY-SA 4.0.
 
 ## Opening reader typefaces
 

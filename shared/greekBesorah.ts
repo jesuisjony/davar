@@ -18,6 +18,7 @@ export type SourceIdentity = {
 export type LocalizedLexicalText = {
   en?: string;
   es?: string;
+  fr?: string;
   he?: string;
 };
 
