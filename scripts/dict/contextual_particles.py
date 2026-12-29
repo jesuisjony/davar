@@ -442,10 +442,14 @@ def revise_particles(words, row):
         following = row[i + 1] if i + 1 < len(row) else None
         previous = row[i - 1] if i else None
         if strong == "G4771" and sense == "you" and i and words[i - 1]["morph"].startswith("V-"):
-            infinitive = re.fullmatch(r"V-..N", words[i - 1]["morph"])
+            if previous and previous[0].endswith((" with", " on", " before")):
+                if previous[0].endswith(" with") and morph == "P-2DS":
+                    gloss[1:] = "avec toi", "contigo"
+                continue
+            infinitive = re.fullmatch(r"V-2?..N", words[i - 1]["morph"])
             if infinitive and morph in {"P-2AS", "P-2AP"} and strongs[i - 1] not in {
-                "G0630G", "G1314", "G1321", "G1326", "G1629", "G2300", "G2559",
-                "G3404", "G4400", "G4717", "G4741", "G5180", "G5442I",
+                "G0630G", "G1314", "G1321", "G1326", "G1492H", "G1629", "G2300", "G2559",
+                "G3404", "G3936", "G4400", "G4717", "G4741", "G5180", "G5442I",
             }:
                 continue
             if morph in {"P-2AS", "P-2DS"}:
