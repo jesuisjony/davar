@@ -61,14 +61,22 @@ const headings = {
   es: "Derivación",
   fr: "Étymologie / Dérivation",
 };
-for (const [language, source_language, strong, meaning] of [
+for (const [language, source_language, strong, meaning, transliterations, expected] of [
   ["en", "hebrew", "H7225", "Beginning"],
   ["es", "hebrew", "H7225", "Principio"],
   ["en", "greek", "G3056", "Word"],
   ["es", "greek", "G3056", "Palabra"],
-  ["fr", "hebrew", "H7225", "Commencement"],
-  ["fr", "greek", "G3056", "Mot"],
-  ["fr", "greek", "G1510", "Être"],
+  [
+    "fr", "hebrew", "H7225", "Commencement",
+    { translit_en: "reshit", translit_es: "reshít", translit_he: "ראשית" },
+    "reshit",
+  ],
+  [
+    "fr", "greek", "G3056", "Mot",
+    { translit_es: "lógos", translit_he: "לוגוס" },
+    "lógos",
+  ],
+  ["fr", "greek", "G1510", "Être", {}, "eimi"],
 ] as const) {
   test(`${language} word analysis shows the published definition and derivation for ${strong}`, async () => {
     state.language = language;
@@ -86,6 +94,7 @@ for (const [language, source_language, strong, meaning] of [
             strong: greek ? strong : `Hb/${strong}`,
             source_language,
             position: 0,
+            ...transliterations,
           },
         }),
       );
@@ -103,5 +112,6 @@ for (const [language, source_language, strong, meaning] of [
     expect(texts).toContain(headings[language]);
     expect(texts).toContain(entry.derivation);
     await act(async () => tree.unmount());
+    if (expected) expect(texts).toContain(expected);
   });
 }
