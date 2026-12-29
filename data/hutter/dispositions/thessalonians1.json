@@ -1288,8 +1288,12 @@
         "path": "hebrew/thessalonians1/000018.png",
         "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
       },
-      "rationale": "The first line prints איש twice between לדעתכם and ממכם. Only one לקנות appears, after את־כלי נפשו. The third line ends with two dots after ובכבוד. The upper marks near the taw in לקנות need a sharper scan.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00884.jpg",
+        "sha256": "7dc9b435044d2c9b9f4f14ab85cd443b2b38054b540f0c956a109ba9d7a7dbbc"
+      }
     },
     {
       "chapter": 4,
@@ -1470,8 +1474,12 @@
         "path": "hebrew/thessalonians1/000020.png",
         "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
       },
-      "rationale": "The first line reads וכי־תעשו זאת בכל־האחים. A long bar leads from בכל to כתים. The final line prints מאד twice in distinct groups before the stop. The marks above the yod in אחינו need a sharper impression.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מאד מאד on Hebrew line 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00886.jpg",
+        "sha256": "93598c74db7879e86210611efbb8e0efdb2226de9139efd7eeecb9a4df8cbe1b"
+      }
     },
     {
       "chapter": 4,

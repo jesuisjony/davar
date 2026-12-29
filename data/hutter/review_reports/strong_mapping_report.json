@@ -18,10 +18,10 @@
         "aligned_spelling_variant": 269,
         "attested_pointed_surface": 9331,
         "attested_prefixed_form": 1021,
-        "attested_surface": 2098,
+        "attested_surface": 2099,
         "contextual_custom_variant": 88,
         "exact_custom_lemma": 219,
-        "lexicon_lemma": 254,
+        "lexicon_lemma": 253,
         "manual_override": 455,
         "morphology_api_override": 120,
         "ocr_crosscheck": 75,
@@ -245,9 +245,9 @@
       "mapping_method_counts": {
         "aligned_custom_name": 21,
         "aligned_spelling_variant": 264,
-        "attested_pointed_surface": 8912,
+        "attested_pointed_surface": 8911,
         "attested_prefixed_form": 676,
-        "attested_surface": 1269,
+        "attested_surface": 1270,
         "contextual_custom_variant": 65,
         "exact_custom_lemma": 355,
         "lexicon_lemma": 170,
@@ -370,20 +370,20 @@
       "book": "luke",
       "verse_count": 1151,
       "word_count": 14875,
-      "mapped_count": 14552,
-      "unresolved_count": 323,
-      "coverage": 0.9782857142857143,
+      "mapped_count": 14553,
+      "unresolved_count": 322,
+      "coverage": 0.9783529411764705,
       "confidence_counts": {
-        "high": 13478,
+        "high": 13479,
         "low": 2,
         "medium": 1072,
-        "unresolved": 323
+        "unresolved": 322
       },
       "mapping_method_counts": {
         "aligned_custom_name": 33,
         "aligned_spelling_variant": 457,
         "attested_pointed_surface": 9068,
-        "attested_prefixed_form": 854,
+        "attested_prefixed_form": 855,
         "attested_surface": 2758,
         "contextual_custom_variant": 74,
         "exact_custom_lemma": 296,
@@ -392,7 +392,7 @@
         "morphology_api_override": 104,
         "ocr_crosscheck": 102,
         "same_verse_spelling": 7,
-        "unresolved": 323,
+        "unresolved": 322,
         "verse_context_custom": 181
       }
     },
@@ -412,13 +412,13 @@
       "mapping_method_counts": {
         "aligned_custom_name": 18,
         "aligned_spelling_variant": 212,
-        "attested_pointed_surface": 5831,
+        "attested_pointed_surface": 5830,
         "attested_prefixed_form": 485,
         "attested_surface": 1157,
         "contextual_custom_variant": 47,
         "exact_custom_lemma": 201,
         "lexicon_lemma": 202,
-        "manual_override": 169,
+        "manual_override": 170,
         "morphology_api_override": 64,
         "ocr_crosscheck": 44,
         "same_verse_spelling": 3,
@@ -434,17 +434,17 @@
       "unresolved_count": 235,
       "coverage": 0.983240621879903,
       "confidence_counts": {
-        "high": 12760,
+        "high": 12758,
         "low": 2,
-        "medium": 1025,
+        "medium": 1027,
         "unresolved": 235
       },
       "mapping_method_counts": {
         "aligned_custom_name": 26,
-        "aligned_spelling_variant": 526,
-        "attested_pointed_surface": 8727,
-        "attested_prefixed_form": 810,
-        "attested_surface": 2485,
+        "aligned_spelling_variant": 527,
+        "attested_pointed_surface": 8726,
+        "attested_prefixed_form": 809,
+        "attested_surface": 2486,
         "contextual_custom_variant": 75,
         "exact_custom_lemma": 267,
         "lexicon_lemma": 256,
@@ -771,23 +771,23 @@
   "totals": {
     "book_count": 27,
     "word_count": 108921,
-    "mapped_count": 106513,
-    "unresolved_count": 2408,
-    "coverage": 0.9778922338208427,
+    "mapped_count": 106514,
+    "unresolved_count": 2407,
+    "coverage": 0.9779014147868639,
     "mapping_method_counts": {
       "aligned_custom_name": 128,
-      "aligned_spelling_variant": 2381,
-      "attested_pointed_surface": 73347,
+      "aligned_spelling_variant": 2382,
+      "attested_pointed_surface": 73344,
       "attested_prefixed_form": 6758,
-      "attested_surface": 14239,
+      "attested_surface": 14242,
       "contextual_custom_variant": 570,
       "exact_custom_lemma": 2060,
-      "lexicon_lemma": 1699,
-      "manual_override": 2727,
+      "lexicon_lemma": 1698,
+      "manual_override": 2728,
       "morphology_api_override": 951,
       "ocr_crosscheck": 523,
       "same_verse_spelling": 77,
-      "unresolved": 2408,
+      "unresolved": 2407,
       "verse_context_custom": 1053
     }
   },
@@ -16868,16 +16868,6 @@
       "position": 7,
       "text": "יַסְגִּירֶנּוּ",
       "normalized": "יסגירנו",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "luke",
-      "chapter": 22,
-      "verse": 5,
-      "position": 2,
-      "text": "וינקבו",
-      "normalized": "וינקבו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -38804,20 +38794,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "acts 27:32#8"
-    },
-    {
-      "normalized": "וינקבו",
-      "forms": [
-        "וינקבו"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "luke"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "luke 22:5#2"
     },
     {
       "normalized": "ויסוגו",

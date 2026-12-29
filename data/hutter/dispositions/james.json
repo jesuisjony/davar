@@ -2744,8 +2744,12 @@
         "path": "hebrew/james/000030.png",
         "sha256": "ac29f335fd8fb31ef9f6e80b2c1aecdf872257be8e24665f1d13871442062ee7"
       },
-      "rationale": "The opening ends דברים and line three ends ויהי־דברכם. Both כן כן and ואין אין appear in line four. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats כן כן near the end of the Hebrew text. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01148.jpg",
+        "sha256": "3c201414412e7243d7e7f33da5266e6161922f4081aa8b5a70ec5523cf0c0d51"
+      }
     },
     {
       "chapter": 5,
@@ -2898,8 +2902,12 @@
         "path": "hebrew/james/000032.png",
         "sha256": "b8d7bd25027100f85781b209f8ad18b67fb7c6f7314d6a1a8236c6999baeecca"
       },
-      "rationale": "The second line reads ובתפלתו התפלל. The third prints ומטר twice. The last line has בשלוש and וששה. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats ומטר ומטר on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01150.jpg",
+        "sha256": "c6c20d9c7b3eea9eb2b930e573eabba31e242455d81db4574d7794667eebc7a1"
+      }
     },
     {
       "chapter": 5,

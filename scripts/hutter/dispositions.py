@@ -20,7 +20,7 @@ DATASET = "jhonnyisaacc/hutter"
 REVISION = "0448fc8161a2f612f19264569061679a06c34397"
 HUB = "https://huggingface.co"
 IMAGE_INDEX = Path("data/hutter/image_index.json")
-MDZ_INDEX = Path("data/hutter/mdz_bsb10621608.json")
+MDZ_INDEXES = (Path("data/hutter/mdz_bsb10621608.json"), Path("data/hutter/mdz_bsb11203031.json"))
 DISPOSITIONS_DIR = Path("data/hutter/dispositions")
 SUMMARY = Path("data/hutter/review_reports/disposition_summary.json")
 IMAGE_PREFIXES = {"data/hutter/staging/data/images/hebrew_images/": "hebrew/",
@@ -72,11 +72,15 @@ def local_path(key):
 def load_index(root):
     path = root / IMAGE_INDEX
     files = json.loads(path.read_text(encoding="utf-8"))["files"] if path.exists() else {}
-    mdz = root / MDZ_INDEX
-    if mdz.exists():
+    for path in MDZ_INDEXES:
+        mdz = root / path
+        if not mdz.exists():
+            continue
         for page, scan in json.loads(mdz.read_text(encoding="utf-8"))["pages"].items():
             if page not in files or files[page]["sha256"] != scan["hf_sha256"]:
                 raise ValueError(f"Source page changed since MDZ alignment: {page}")
+            if "mdz" in files[page]:
+                raise ValueError(f"Multiple MDZ alignments for {page}")
             files[page]["mdz"] = scan["mdz"]
     return files
 

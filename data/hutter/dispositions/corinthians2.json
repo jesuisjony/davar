@@ -464,8 +464,12 @@
         "path": "hebrew/corinthians2/000008.png",
         "sha256": "9b82783b31790e4e733993e570412f493543dd64bc54c92dd0b3daffbb5ada37"
       },
-      "rationale": "The third line has כן כן and both instances of אין straddle the line break. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats כן כן on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00616.jpg",
+        "sha256": "9c472aed583f1491f0b911ee9db4174dee159982a7bfa2093210faff92cab31c"
+      }
     },
     {
       "chapter": 1,
@@ -1094,8 +1098,12 @@
         "path": "hebrew/corinthians2/000014.png",
         "sha256": "292e7451926127cf29b6584f31a47f448d7af62d887beb9ab35e2cd0722c32a6"
       },
-      "rationale": "The third and fourth lines both print אך at the break. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats אך אך across Hebrew lines 3 and 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00622.jpg",
+        "sha256": "dc349ac5578c77dfdd2c151a462448edb18dafd70dd9e7cd86d191cefa04338e"
+      }
     },
     {
       "chapter": 2,
@@ -1752,8 +1760,12 @@
         "path": "hebrew/corinthians2/000024.png",
         "sha256": "163180a86ef165005dfb1b0410a4b7d7445e353b586d8c5ce899dffa598d06d8"
       },
-      "rationale": "The second line prints סביב סביב after בגויתינו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats סביב סביב on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00632.jpg",
+        "sha256": "b9fe7428388b01e9c3752412de2ecf983888e7ce024c0b5b59090801e6e31888"
+      }
     },
     {
       "chapter": 4,
@@ -2256,8 +2268,12 @@
         "path": "hebrew/corinthians2/000030.png",
         "sha256": "723453859a6a74c0cb5a99ee7064736bfba09dbbf22657c246cdf8960acf14f4"
       },
-      "rationale": "The third line opens with the printed repetition איש איש. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00638.jpg",
+        "sha256": "a1e04ec778ab6d9c4707350bd7d6e68e2f858ceb3ac094b59ae88e53c5eaca08"
+      }
     },
     {
       "chapter": 5,
@@ -3012,8 +3028,12 @@
         "path": "hebrew/corinthians2/000038.png",
         "sha256": "58b12a16006b669092603a8f893cdd4766957f93c89c4eeb9bb717ee579868a9"
       },
-      "rationale": "The first line prints סורו סורו and the second נאם יהוה טמא. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats סורו סורו on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00646.jpg",
+        "sha256": "1e9603e796d41a753ed7587584a121e0f4d507fa18f3db0f3d1e800540f4584d"
+      }
     },
     {
       "chapter": 6,
@@ -4286,8 +4306,12 @@
         "path": "hebrew/corinthians2/000054.png",
         "sha256": "55cc4cfeb85821f9bd99f56aedaef21103b0082d7c52df5410171acd54fe2476"
       },
-      "rationale": "The opening repeats איש איש. כעצת לבו follows the second איש. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00662.jpg",
+        "sha256": "02b58e2a9aaef9406cbfa063bc6ab1bdd0675095cb450ae24e1507d50e481766"
+      }
     },
     {
       "chapter": 9,
@@ -5056,8 +5080,12 @@
         "path": "hebrew/corinthians2/000064.png",
         "sha256": "652c14770e051ef93ec1c847691b9b0a2726e221f0a8d7b5367e3469bb03678e"
       },
-      "rationale": "The print repeats מעט מעט in the phrase מעט מעט בדברי כסילות. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מעט מעט on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00672.jpg",
+        "sha256": "e0349005b041cc4a8ab42b96ec4bb6bab5b386335a18afda63c55fe47c46f12b"
+      }
     },
     {
       "chapter": 11,
@@ -5462,8 +5490,12 @@
         "path": "hebrew/corinthians2/000068.png",
         "sha256": "1a988a1b757415af2ee0d5521e216e6ba91691d41588b9486e2f432144b49ea7"
       },
-      "rationale": "The print repeats מעט מעט in the phrase אשר מעט מעט אתהלל. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מעט מעט on Hebrew line 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00676.jpg",
+        "sha256": "151ac50b939b8404e960cd302810980064be136c8a1add6f3df666632533e3c9"
+      }
     },
     {
       "chapter": 11,

@@ -645,8 +645,12 @@
         "path": "hebrew/colossians/000008.png",
         "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
       },
-      "rationale": "The first line separates אם and תעמדו. Line two repeats מוסד with distinct lower marks and ends יחיש. Line three starts משברת and ends שמעתוה. Only משרתה and two dots follow פולוס. The smudge beside הבריאה needs sharper evidence.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מוסד מוסד on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00840.jpg",
+        "sha256": "f596c8a94a97e6223e8cad0aec51cc4a56920929abef623d7917140167ab9c32"
+      }
     },
     {
       "chapter": 1,
@@ -1765,8 +1769,12 @@
         "path": "hebrew/colossians/000022.png",
         "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
       },
-      "rationale": "The first line reads כבחירי. Line two has ואהובים and ends את־רחמי with a bar leading to חסד. The third shows ענוה twice between טובה and ארך. Two dots follow אפים. The distinct lower marks on the repeated words need sharper detail.",
-      "disposition": "blocked"
+      "rationale": "The print repeats ענוה ענוה on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00854.jpg",
+        "sha256": "a47df3f65ae21c060ff3a76634da1ec13ee3001bffb3a264f6f986c3ab778f00"
+      }
     },
     {
       "chapter": 3,

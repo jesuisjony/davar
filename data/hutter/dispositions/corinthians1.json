@@ -1557,8 +1557,12 @@
         "path": "hebrew/corinthians1/000018.png",
         "sha256": "8d8ea8a40c03622df96d3f68d6e84a9499f561d8db662fe82314a2441d2e55dd"
       },
-      "rationale": "The printed text reads איש איש את־שכרו יקח כיגיע and ends with כיגיע כפיו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש across Hebrew lines 1 and 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00492.jpg",
+        "sha256": "1683ab22ec54f34ee469cc3d693deeb245fd862defbb0d4b8ba04c39b160bccf"
+      }
     },
     {
       "chapter": 3,
@@ -1627,8 +1631,12 @@
         "path": "hebrew/corinthians1/000018.png",
         "sha256": "8d8ea8a40c03622df96d3f68d6e84a9499f561d8db662fe82314a2441d2e55dd"
       },
-      "rationale": "The third line reads ואחר יבנה עליו איש איש יראה. Both copies of איש are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00492.jpg",
+        "sha256": "1683ab22ec54f34ee469cc3d693deeb245fd862defbb0d4b8ba04c39b160bccf"
+      }
     },
     {
       "chapter": 3,
@@ -1725,8 +1733,12 @@
         "path": "hebrew/corinthians1/000020.png",
         "sha256": "e60f0cc78b3230ffd56f7baaa9989f2f8dd733ca18e6fdf9763c3d495c80c642"
       },
-      "rationale": "Both the opening איש איש מעשהו and the later איש איש מה הוא repeat איש. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print has איש איש on both the first and third Hebrew lines. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00494.jpg",
+        "sha256": "9af66c9cb30ec9150a498bb846bf667dad33323ff9b8ad1ce4656fdfad7cdfa0"
+      }
     },
     {
       "chapter": 3,
@@ -3475,8 +3487,12 @@
         "path": "hebrew/corinthians1/000040.png",
         "sha256": "399a03f0aabac999cc8743a918752dabf468f5f99268bd20437771df0cfd071d"
       },
-      "rationale": "The first line ends with איש איש and the second ends with ואשה אשה. Both repetitions are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00514.jpg",
+        "sha256": "acdb3f8e8b778db7c89361b10258d438375a754510bc06e5a499e85dff9cab92"
+      }
     },
     {
       "chapter": 7,
@@ -3909,8 +3925,12 @@
         "path": "hebrew/corinthians1/000046.png",
         "sha256": "7567c94424669fea4c0413b41eb733493fc06067fd5a13c83a91236771df35f1"
       },
-      "rationale": "The printed text reads איש איש כמדת אלהים ואיש and ends with מלמד אנכי׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00520.jpg",
+        "sha256": "9679fec1c816b55bf2e06f27519fecfa7b3966775032000fd05311ae115f5136"
+      }
     },
     {
       "chapter": 7,
@@ -4007,8 +4027,12 @@
         "path": "hebrew/corinthians1/000046.png",
         "sha256": "7567c94424669fea4c0413b41eb733493fc06067fd5a13c83a91236771df35f1"
       },
-      "rationale": "The printed text reads איש איש בפקדתו באשר נקרא and ends with בה יעמד׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00520.jpg",
+        "sha256": "9679fec1c816b55bf2e06f27519fecfa7b3966775032000fd05311ae115f5136"
+      }
     },
     {
       "chapter": 7,
@@ -4133,8 +4157,12 @@
         "path": "hebrew/corinthians1/000048.png",
         "sha256": "16bb4a112b84abe59c4dc337b4a2f2219068c90de7c6734a5cb58c339bb67fca"
       },
-      "rationale": "The printed opening is איש איש באשר בה נקרא, with both copies of איש. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00522.jpg",
+        "sha256": "e873ca6c80e18beb2fdfe8ed83baa6351509a4dd8bc72e14dd7953870549b0fa"
+      }
     },
     {
       "chapter": 7,
@@ -7101,8 +7129,12 @@
         "path": "hebrew/corinthians1/000080.png",
         "sha256": "0947670a0af91651631f47e7735f44d640078a758993eaf9d6195e7764b8cae8"
       },
-      "rationale": "The first line prints איש איש before את־פת־בגו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00554.jpg",
+        "sha256": "3570b11e7363c7a130c6add9810fefb679699c030af780a81e3e902183361321"
+      }
     },
     {
       "chapter": 11,
@@ -8109,8 +8141,12 @@
         "path": "hebrew/corinthians1/000092.png",
         "sha256": "bb174aead3ccb6f6f99364a4349a0bcfb230626d7c2764b5838e9a6e6fe3e76e"
       },
-      "rationale": "The second line prints איש איש after כלם יחדו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00566.jpg",
+        "sha256": "808d2377fcd5ca2f3eba4ef9bbc3e641508d62204cc3131a57168be59d12c9d6"
+      }
     },
     {
       "chapter": 12,
@@ -10531,8 +10567,12 @@
         "path": "hebrew/corinthians1/000118.png",
         "sha256": "2262a840f2a04553dbf37e89b58f8d8b45bd5b799a7536c9cc169e29646405a9"
       },
-      "rationale": "The verse opens with יום יום מת אנכי. Both instances of יום are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats יום יום on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00592.jpg",
+        "sha256": "1a1d156fade350fd2983c001d504e3b4ce9ca8c7a1677e8f7116cfe0c2d77b4f"
+      }
     },
     {
       "chapter": 15,
@@ -11301,8 +11341,12 @@
         "path": "hebrew/corinthians1/000126.png",
         "sha256": "f9824f8f90bbfaef68766cf04027fe055dca4ab53be33f648be264abece9a202"
       },
-      "rationale": "The first line ends with איש איש. The next line begins ממכם. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00600.jpg",
+        "sha256": "1004c6d9c93cbb9b0d9528b828ad84c9b59b69b52069eef4dab2f6426b5026d9"
+      }
     },
     {
       "chapter": 16,

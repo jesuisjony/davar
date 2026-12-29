@@ -841,8 +841,12 @@
         "path": "hebrew/peter1/000012.png",
         "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
       },
-      "rationale": "אבן appears twice consecutively, as does מוסד below. The final line is לא יחיש. Vowels under מוסד remain uncertain.",
-      "disposition": "blocked"
+      "rationale": "The second Hebrew line has אבן אבן and the third has מוסד מוסד. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01166.jpg",
+        "sha256": "4f5b7304991a4558d415945084952e293378a7c1b83956985b8537ee69697613"
+      }
     },
     {
       "chapter": 2,
@@ -2199,8 +2203,12 @@
         "path": "hebrew/peter1/000030.png",
         "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
       },
-      "rationale": "איש is repeated. את carries to תחנתו and כבעלי carries to בתים. Small dots are weak.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01184.jpg",
+        "sha256": "66973125263560872179068c664345f8307cbdcc7e0ed0501c62d5285f81f144"
+      }
     },
     {
       "chapter": 4,
@@ -2731,8 +2739,12 @@
         "path": "hebrew/peter1/000036.png",
         "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
       },
-      "rationale": "מעט appears at the end of one line and again at the start of the next. The lower line ends ליסוד. Internal points are pale.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מעט מעט across Hebrew lines 3 and 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01190.jpg",
+        "sha256": "e213cbc1b516eaec0fda8376c21ca5113fbaef84e3e68d9228e77d965f97f3a3"
+      }
     },
     {
       "chapter": 5,
