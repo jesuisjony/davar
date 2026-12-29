@@ -105,6 +105,11 @@ for (const [language, source_language, strong, meaning, transliterations, expect
         await new Promise<void>((resolve) => setImmediate(resolve));
       }
     });
+    const header = tree.root.findByProps({ testID: "word-card-header" });
+    const [word] = header.findAllByType("span");
+    expect(Object.assign({}, ...word.props.style).writingDirection).toBe(
+      greek ? "ltr" : "rtl",
+    );
     const texts = tree.root
       .findAllByType("span")
       .flatMap((node) => node.children);
