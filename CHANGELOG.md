@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.89.1](https://github.com/jesuisjony/davar/compare/v1.89.0...v1.89.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 877 printed readings in John ([#750](https://github.com/jesuisjony/davar/issues/750)) ([42b2865](https://github.com/jesuisjony/davar/commit/42b2865ea6fefae02601b40963ead2ddfcc0031b))
+* **interlinear:** correct French and Spanish glosses in context ([#749](https://github.com/jesuisjony/davar/issues/749)) ([00f47d7](https://github.com/jesuisjony/davar/commit/00f47d7f2ae2adee8063e6b965f1212a5f2c62f6))
+
 ## [1.89.0](https://github.com/jesuisjony/davar/compare/v1.88.0...v1.89.0) (2026-12-29)
 
 
