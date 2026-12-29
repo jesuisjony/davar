@@ -1580,6 +1580,9 @@ def build_book(book, index, entries, counts):
 
 
 def main():
+    from scripts.dict.ai_regloss import apply_review, reviewed
+
+    approvals = reviewed()
     parser = argparse.ArgumentParser()
     parser.add_argument("--source-dir", type=Path)
     index = step_index(parser.parse_args().source_dir)
@@ -1590,8 +1593,13 @@ def main():
     for book in load_books():
         counts = totals["NT" if book.get("tagnt") else "OT"]
         result = build_book(book, index, entries, counts)
+        changes = approvals.pop(book["id"], {})
+        apply_review(book, result, changes)
+        counts["model_d60"] += len(changes)
         path = output / f"{book['id']}.json"
         path.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n")
+    if approvals:
+        raise ValueError(f"Unknown reviewed books: {list(approvals)}")
     totals["all"] = totals["OT"] + totals["NT"]
     for testament, counts in totals.items():
         counts["en"] = counts["step"] + counts["reviewed_en"]
