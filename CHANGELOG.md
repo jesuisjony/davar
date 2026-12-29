@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.87.0](https://github.com/jesuisjony/davar/compare/v1.86.8...v1.87.0) (2026-12-29)
+
+
+### Features
+
+* **interlinear:** add 15,949 contextual pairs and clear the verse detail title ([#741](https://github.com/jesuisjony/davar/issues/741)) ([82ddb0d](https://github.com/jesuisjony/davar/commit/82ddb0d4b79114cd7e1d44c21d9c0a18cc49d294))
+
+
+### Bug Fixes
+
+* **hutter:** restore 429 printed readings in Romans ([#742](https://github.com/jesuisjony/davar/issues/742)) ([7c3f0ed](https://github.com/jesuisjony/davar/commit/7c3f0ed572381c0dce68c473f6808d4f18db2aed))
+
 ## [1.86.8](https://github.com/jesuisjony/davar/compare/v1.86.7...v1.86.8) (2026-12-29)
 
 
