@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.92.3](https://github.com/jesuisjony/davar/compare/v1.92.2...v1.92.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** verify blocked readings against the 1599 MDZ scans ([#771](https://github.com/jesuisjony/davar/issues/771)) ([fc6173b](https://github.com/jesuisjony/davar/commit/fc6173b15724f22a6547758cf3e54b5c30402bce))
+* **interlinear:** batch French and Spanish proposals and apply 670 D60 approvals ([#772](https://github.com/jesuisjony/davar/issues/772)) ([dfe2384](https://github.com/jesuisjony/davar/commit/dfe2384c379365547bd888781436bbbf3aec4ae5)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
 ## [1.92.2](https://github.com/jesuisjony/davar/compare/v1.92.1...v1.92.2) (2026-12-29)
 
 
