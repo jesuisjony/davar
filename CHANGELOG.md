@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.86.3](https://github.com/jesuisjony/davar/compare/v1.86.2...v1.86.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **interlinear:** show contextual glosses and localize WordCard on web and mobile ([#725](https://github.com/jesuisjony/davar/issues/725)) ([a48bad7](https://github.com/jesuisjony/davar/commit/a48bad7adfad03609db8ae81c224bc5dfce741cd))
+
 ## [1.86.2](https://github.com/jesuisjony/davar/compare/v1.86.1...v1.86.2) (2026-12-29)
 
 
