@@ -40,7 +40,14 @@ mock.module("./ContextualRelatedSection", () => ({
 mock.module("@/src/store/useAppStore", () => ({
   useAppStore: (select: (value: typeof state) => unknown) => select(state),
 }));
-mock.module("@/src/services/api", () => ({ staticDataRequest: asset }));
+const requests: Promise<unknown>[] = [];
+mock.module("@/src/services/api", () => ({
+  staticDataRequest: (path: string) => {
+    const request = asset(path);
+    requests.push(request);
+    return request;
+  },
+}));
 mock.module("@/src/services/database", () => ({
   fetchLexiconEntry: async () => null,
   fetchSourceLexiconEntry: async () => null,
@@ -71,7 +78,7 @@ for (const [language, source_language, strong, meaning] of [
       : lexiconEntryAssetPath(strong);
     const entry = (await asset(path))[strong];
     let tree!: ReactTestRenderer;
-    await act(async () => {
+    act(() => {
       tree = create(
         createElement(WordAnalysisBottomSheet, {
           word: {
@@ -82,6 +89,12 @@ for (const [language, source_language, strong, meaning] of [
           },
         }),
       );
+    });
+    await act(async () => {
+      while (requests.length) {
+        await Promise.all(requests.splice(0));
+        await new Promise<void>((resolve) => setImmediate(resolve));
+      }
     });
     const texts = tree.root
       .findAllByType("span")
