@@ -2,3 +2,4 @@ ts	phase	decision	why	evidence	result
 2026-12-29T17:10:44Z	initial	Revise clause and agreement rules	29 of 200 flagged	20261229141/corrections.tsv	6405 revisions and no lost pairs
 2026-12-29T17:13:51Z	reader	Supply love and its predicate	Fallback gave verbs after the article	3276f0903	Two more contextual pairs
 2026-12-29T17:23:48Z	72371429	Revise object, pronoun and complement rules	28 of 200 flagged	72371429/corrections.tsv	711323c08 preserves all original positions
+2026-12-29T17:26:07Z	72371430	agree repeated articles and clarify measurements and indirect objects	16 of 200 flagged	72371430/corrections.tsv	0fd68b941 preserved all slots
