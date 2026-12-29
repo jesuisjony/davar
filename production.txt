@@ -1,0 +1,17 @@
+PR #749 merged to 00f47d7f2ae2adee8063e6b965f1212a5f2c62f6 at 17:34:26 UTC.
+Release #751 (1.89.1) merged automatically at 17:42:34 UTC.
+GitHub production deployment 8937933732 succeeded at 17:50:12 UTC.
+https://api.github.com/repos/jesuisjony/davar/deployments/8937933732/statuses
+https://github.com/jesuisjony/davar/actions/runs/52578940762
+The workflow records status. The checks below fetched https://davar.bible/data/interlinear/books/{book}.json and compared SHA-256 and parsed JSON against origin/main.
+
+Tue Dec 29 17:50:21 UTC 2026
+origin/main ededb50ac70d6366dee65c645e93fbfbd95a626a
+john live 9e3726f326f2ef93f8f6ff2d8a28149ff208c89a696d9308f341ad16fa9ed399 main 9e3726f326f2ef93f8f6ff2d8a28149ff208c89a696d9308f341ad16fa9ed399
+JSON match True different verses 0
+mark live e851e7dfe2214aafd59b7aa5ae2fffbdb86b0359b75fc43b646cdda483ca579b main e851e7dfe2214aafd59b7aa5ae2fffbdb86b0359b75fc43b646cdda483ca579b
+JSON match True different verses 0
+genesis live 1f75032dfcc1e34e1ff81dc175697ad98e6b235363a3faf33d1dfdbd34b441a1 main 1f75032dfcc1e34e1ff81dc175697ad98e6b235363a3faf33d1dfdbd34b441a1
+JSON match True different verses 0
+romans live 0d33092364f2a7c7b05afa9ef6379468965da0f686cd015d8edbbf1df1e8e8ca main 0d33092364f2a7c7b05afa9ef6379468965da0f686cd015d8edbbf1df1e8e8ca
+JSON match True different verses 0
