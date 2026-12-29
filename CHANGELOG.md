@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.84.0](https://github.com/jesuisjony/davar/compare/v1.83.3...v1.84.0) (2026-12-29)
+
+
+### Features
+
+* **lexicon:** publish multilingual interlinear glosses and derivations ([#707](https://github.com/jesuisjony/davar/issues/707)) ([87eee16](https://github.com/jesuisjony/davar/commit/87eee16edd151f7d8c09a67439e3caa586a45d31))
+
+
+### Bug Fixes
+
+* **greek:** pin and validate the UBS Spanish v1.1 dictionary ([#706](https://github.com/jesuisjony/davar/issues/706)) ([19b0f96](https://github.com/jesuisjony/davar/commit/19b0f969da4658fc5336be5eefb72994b5fbb81f))
+
 ## [1.83.3](https://github.com/jesuisjony/davar/compare/v1.83.2...v1.83.3) (2026-12-28)
 
 
