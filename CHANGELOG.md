@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.91.0](https://github.com/jesuisjony/davar/compare/v1.90.0...v1.91.0) (2026-12-29)
+
+
+### Features
+
+* **reader:** show dictionary senses in interlinear word cards ([#759](https://github.com/jesuisjony/davar/issues/759)) ([dbbaf92](https://github.com/jesuisjony/davar/commit/dbbaf92f9e1bc445783a71f56bffc58e35823fea))
+
 ## [1.90.0](https://github.com/jesuisjony/davar/compare/v1.89.1...v1.90.0) (2026-12-29)
 
 
