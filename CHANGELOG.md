@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.86.2](https://github.com/jesuisjony/davar/compare/v1.86.1...v1.86.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 263 printed readings across three letters ([#722](https://github.com/jesuisjony/davar/issues/722)) ([2398e74](https://github.com/jesuisjony/davar/commit/2398e749ff5c46d307df054b7a3c85d04e48aa84))
+
 ## [1.86.1](https://github.com/jesuisjony/davar/compare/v1.86.0...v1.86.1) (2026-12-29)
 
 
