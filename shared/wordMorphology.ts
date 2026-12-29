@@ -169,13 +169,14 @@ const connectors: Codes = {
 		"Correspondant à",
 		"מקביל ל",
 	],
-	related: ["Related", "Relacionado", "Apparenté", "קשור"],
-	root: ["Root", "Raíz", "Racine", "שורש"],
+	"related:": ["Related:", "Relacionado:", "Apparenté :", "קשור:"],
+	"from:": ["From:", "De:", "Issu de :", "מקור:"],
+	"root:": ["Root:", "Raíz:", "Racine :", "שורש:"],
 };
 export function localizeDerivation(text: string, language: Language) {
 	if (language === "en") return text;
 	return text.replace(
-		/\b(from the same as|from|a primitive root|corresponding to|related(?=:)|root(?=:))\b/gi,
+		/\b(?:(?:related|from|root):|(?:from the same as|from|a primitive root|corresponding to)\b)/gi,
 		(match) => connectors[match.toLowerCase()][column[language]],
 	);
 }

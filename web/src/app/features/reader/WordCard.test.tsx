@@ -93,15 +93,12 @@ for (const [sourceLanguage, strong, expected] of [
 					view.getByRole("heading", { name: "Étymologie / Dérivation" }),
 				).toBeTruthy();
 				if (strong === "H7225") {
-					expect(entry.derivation).toBe("from the same as H7218");
+					expect(entry.derivation).toBe("De la même origine que H7218");
 					expect(view.getByText("De la même origine que H7218")).toBeTruthy();
-					expect(view.queryByText(entry.derivation)).toBeNull();
+					expect(view.queryByText("from the same as H7218")).toBeNull();
 				} else {
-					expect(
-						view.getByText(
-							entry.derivation.replace(/^Related:/, "Apparenté :"),
-						),
-					).toBeTruthy();
+					expect(entry.derivation).toMatch(/^Apparenté : .+/);
+					expect(view.getByText(entry.derivation)).toBeTruthy();
 				}
 			},
 		);

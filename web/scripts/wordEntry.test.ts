@@ -271,3 +271,70 @@ test("occurring entries exclude blocked rows and cap the initial display", () =>
 	expect(after.emptySpanishHebrew / hebrew).toBeLessThan(0.01);
 	expect(after.overEight).toBe(0);
 }, 30000);
+
+test("long published glosses stay in their own language while senses remain short", () => {
+	for (const strong of ["G1327", "H2992"]) {
+		const asset = dictionary[strong];
+		const entry = buildWordEntry({ asset, language: "fr" });
+		expect(entry.primaryGloss?.text).toBe(asset.gloss?.fr);
+		expect(entry.fallbackFrom).toBeUndefined();
+		expect(entry.senses.every(({ gloss }) => gloss.length <= 60)).toBe(true);
+	}
+});
+
+test("fallback prefers an available gloss, English for Hebrew, then a proper name", () => {
+	const asset = {
+		strong_number: "H1",
+		occurrences_count: 1,
+		gloss: { es: "padre" },
+		definitions: [{ text_en: "father" }],
+	};
+	const french = buildWordEntry({ asset, language: "fr" });
+	expect(french.fallbackFrom).toBe("es");
+	expect(french.primaryGloss?.text).toBe("padre");
+	const hebrew = buildWordEntry({ asset, language: "he" });
+	expect(hebrew.fallbackFrom).toBe("en");
+	expect(hebrew.primaryGloss?.text).toBe("father");
+	const name = buildWordEntry({
+		asset: { ...asset, definitions: [], gloss: {} },
+		language: "es",
+		morph: "HNp",
+		transliteration: "David",
+	});
+	expect(name.primaryGloss?.text).toBe("Nombre propio · David");
+	expect(name.fallbackFrom).toBeUndefined();
+});
+
+test("localized morphology separates prefixes and omits unknown codes", () => {
+	for (const [morph, label] of [
+		["HVqp3ms", "Verbo, qal, perfecto, 3ª persona masculino singular"],
+		[
+			"HC/Vpw3mp",
+			"Conjunción · Verbo, piel, imperfecto consecutivo, 3ª persona masculino plural",
+		],
+		["HR/Ncfsa", "Preposición · Sustantivo, femenino, singular, absoluto"],
+		["ANcmsd/Td", "Sustantivo, masculino, singular, determinado · Artículo"],
+		["N-DSF", "Sustantivo, dativo, singular, femenino"],
+		["V-IAI-3S", "Verbo, imperfecto, activo, indicativo, 3ª persona, singular"],
+		["T-NSM", "Artículo, nominativo, singular, masculino"],
+		["unknown", undefined],
+	] as const) {
+		const asset = dictionary[morph.includes("-") ? "G3056" : "H1254"];
+		const entry = buildWordEntry({ asset, language: "es", morph });
+		expect(entry.morph?.label).toBe(label);
+	}
+});
+
+test("contextual matches handle participles and names", () => {
+	for (const [strong, contextual, expected] of [
+		["H1254", "creado", "Crear"],
+		["H1732", "de David", "David"],
+	]) {
+		const entry = spanish(strong, contextual);
+		expect(
+			entry.senses
+				.find((s) => s.id === entry.contextual?.matchedSenseId)
+				?.gloss.split(";")[0],
+		).toBe(expected);
+	}
+});

@@ -190,6 +190,7 @@ function meanings(
 
 	if (gloss && !wrongLanguage(gloss)) {
 		const source = entryGloss ? "gloss" : "custom";
+		primaryGloss = { text: gloss, language, source };
 		add(gloss, source);
 		sources.set(source, { source });
 	}
@@ -311,7 +312,9 @@ export function buildWordEntry(input: WordEntryInput): WordEntry {
 		const fallback = (["en", "es", "fr"] as const).find(
 			(key) => key !== language && asset.gloss?.[key]?.trim(),
 		);
-		for (const key of new Set([fallback, "en"] as const)) {
+		const order: (typeof fallback)[] =
+			language === "he" ? ["en", fallback] : [fallback, "en"];
+		for (const key of new Set(order)) {
 			if (!key || key === language) continue;
 			selected = meanings(asset, key, strong);
 			if (selected.primaryGloss) {
