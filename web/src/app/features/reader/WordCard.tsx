@@ -159,7 +159,19 @@ function DetailText({
 	);
 }
 
-export function WordCard({
+export function WordCard(props: WordCardProps) {
+	const key = JSON.stringify([
+		props.tabResetKey,
+		props.readingMode,
+		props.strongNumber,
+		props.word,
+		props.language,
+		props.showQumran && props.hasQumranVariant,
+	]);
+	return <WordCardContent key={key} {...props} />;
+}
+
+function WordCardContent({
 	readingMode = "normal",
 	wordEntry,
 	morph,
@@ -198,7 +210,6 @@ export function WordCard({
 	isQumranLoading = false,
 	showNikud = true,
 	onClose,
-	tabResetKey,
 	isBesorah = false,
 	verse = null,
 	rawStrong,
@@ -209,7 +220,7 @@ export function WordCard({
 	const instanceCounts = getInstanceCounts(strongNumber);
 	const [activeTab, setActiveTab] = useState<
 		"masoretic" | "qumran" | "instances"
-	>("masoretic");
+	>(showQumran && hasQumranVariant ? "qumran" : "masoretic");
 	const [showAllSenses, setShowAllSenses] = useState(false);
 	const isTransitioning = false;
 	const resolvedSenseMeanings =
@@ -403,7 +414,6 @@ export function WordCard({
 			qumranRootStrongNumber,
 	);
 	const showQumranTab = hasQumranVariant;
-	const defaultTab = showQumran && showQumranTab ? "qumran" : "masoretic";
 	const isQumranTab = showQumranTab && activeTab === "qumran";
 	const activeStrongNumber = isQumranTab
 		? displayedData.qumranStrong
@@ -562,12 +572,6 @@ export function WordCard({
 		qumranRootTransliteration,
 		qumranCommentary,
 	]);
-
-	useEffect(() => {
-		setActiveTab(defaultTab);
-		setShowAllSenses(false);
-		setExpandDetail(false);
-	}, [defaultTab, tabResetKey, interlinear, strongNumber, word, language]);
 
 	const instancesPanel = (
 		<div className="pb-6" dir={isRTL ? "rtl" : "ltr"}>
