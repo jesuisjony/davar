@@ -1,0 +1,3674 @@
+{
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11203031/manifest",
+  "sha256_list": "4a41969880fb5530b945cf63bb1f8c941ffd662d4f9bbd829ebcbf3729cc2775",
+  "pages": {
+    "hebrew/colossians/000002.png": {
+      "hf_sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045",
+      "mdz": {
+        "page": "00834.jpg",
+        "sha256": "7481c6b69b570ec6b62f5cc0841869b3793c180310442ad5157cc46235cbbf84"
+      }
+    },
+    "hebrew/colossians/000004.png": {
+      "hf_sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000",
+      "mdz": {
+        "page": "00836.jpg",
+        "sha256": "748663750c1e88d083f782ac235898f8a904f1f789d978eb028c36a345ff3ecf"
+      }
+    },
+    "hebrew/colossians/000006.png": {
+      "hf_sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9",
+      "mdz": {
+        "page": "00838.jpg",
+        "sha256": "9a615c665acb6ff82fb3015ea3fd698ddc3064355f1dc62df9a13fe194647162"
+      }
+    },
+    "hebrew/colossians/000008.png": {
+      "hf_sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5",
+      "mdz": {
+        "page": "00840.jpg",
+        "sha256": "f596c8a94a97e6223e8cad0aec51cc4a56920929abef623d7917140167ab9c32"
+      }
+    },
+    "hebrew/colossians/000010.png": {
+      "hf_sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899",
+      "mdz": {
+        "page": "00842.jpg",
+        "sha256": "2585122dd89c1abdb46a5ef8976f2080569eb8d14168455b6c052c50812c82d5"
+      }
+    },
+    "hebrew/colossians/000012.png": {
+      "hf_sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc",
+      "mdz": {
+        "page": "00844.jpg",
+        "sha256": "55cf2226b2157d03048a32e562754b83bce340759ee92bca138ce3ef19ee0f28"
+      }
+    },
+    "hebrew/colossians/000014.png": {
+      "hf_sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0",
+      "mdz": {
+        "page": "00846.jpg",
+        "sha256": "3f54ab0da759b0e5b35b986a73b38e562bd31fd9ff0550bf5901ae2f8c5cb2c0"
+      }
+    },
+    "hebrew/colossians/000016.png": {
+      "hf_sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c",
+      "mdz": {
+        "page": "00848.jpg",
+        "sha256": "57b0d06a1a53145d4423fc65d4c193fad499aa6a1925990cb4b36b8acf3396f7"
+      }
+    },
+    "hebrew/colossians/000018.png": {
+      "hf_sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7",
+      "mdz": {
+        "page": "00850.jpg",
+        "sha256": "00f14657210c3267d49d8d00e725bf20767c5368101c61c4025b512b9addecf6"
+      }
+    },
+    "hebrew/colossians/000020.png": {
+      "hf_sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a",
+      "mdz": {
+        "page": "00852.jpg",
+        "sha256": "151edce95e1a53f11c200f9d1bbc085046a4e4597b3daedfd840a9283628f2d9"
+      }
+    },
+    "hebrew/colossians/000022.png": {
+      "hf_sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689",
+      "mdz": {
+        "page": "00854.jpg",
+        "sha256": "a47df3f65ae21c060ff3a76634da1ec13ee3001bffb3a264f6f986c3ab778f00"
+      }
+    },
+    "hebrew/colossians/000024.png": {
+      "hf_sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a",
+      "mdz": {
+        "page": "00856.jpg",
+        "sha256": "33b658ab6781dbf9dfe1bbe46181586bf6207ab3d2c013961e9882f867bdbd30"
+      }
+    },
+    "hebrew/colossians/000034.png": {
+      "hf_sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603",
+      "mdz": {
+        "page": "00858.jpg",
+        "sha256": "7eba2a8ac29422aa4f00190b222b91475775685ac2c272f333a2f5cb4d8c6a6f"
+      }
+    },
+    "hebrew/colossians/000036.png": {
+      "hf_sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f",
+      "mdz": {
+        "page": "00860.jpg",
+        "sha256": "37ac19a00a4fbf503be8a159de2806f1fee3cde6282822daa033e9ed2fdc107c"
+      }
+    },
+    "hebrew/colossians/000038.png": {
+      "hf_sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96",
+      "mdz": {
+        "page": "00862.jpg",
+        "sha256": "de87ed7f402353304c52b32a2b1e2dc42716d13e5dc9160e6b229f2e300e5314"
+      }
+    },
+    "hebrew/colossians/000040.png": {
+      "hf_sha256": "4b6a74c874129a819188c623610286c46f209f4e0a6bb9228c0e1ec524282e44",
+      "mdz": {
+        "page": "00864.jpg",
+        "sha256": "7a8dbb967853a2d8e0cec00fb83872c1d51a0fcbe51733598fe057d384909ac2"
+      }
+    },
+    "hebrew/corinthians1/000002.png": {
+      "hf_sha256": "77d34e68db270b0b5918f48a9fa364fb9ce54398205bdbbeaccce1d9f0e61a4a",
+      "mdz": {
+        "page": "00476.jpg",
+        "sha256": "f868174cd9bdeeb4409cb3bcdb61fef8ef595845b5b801a7239d6db303b498f8"
+      }
+    },
+    "hebrew/corinthians1/000004.png": {
+      "hf_sha256": "ecbc314ac9294bf789556a2ed19ecadd8753679bdc4cadf5a2cf2760064e51e5",
+      "mdz": {
+        "page": "00478.jpg",
+        "sha256": "8e5e5ef3afb1f4ccebb728c2c531cb29401bc93dae1d230c7c75368ee6d32104"
+      }
+    },
+    "hebrew/corinthians1/000006.png": {
+      "hf_sha256": "eb9897c683adea21bc2a00baf365fbba9617e234c35d01e188a2d3d9b23e1a25",
+      "mdz": {
+        "page": "00480.jpg",
+        "sha256": "9802630af31eb304ed4b5db42fa56303cd8f23d62776307b2dac3a7d4cb74de4"
+      }
+    },
+    "hebrew/corinthians1/000008.png": {
+      "hf_sha256": "23dcbcc6fea450e3b954f7345dafed7595463e25fb1de456b65eced0dd33c238",
+      "mdz": {
+        "page": "00482.jpg",
+        "sha256": "65a3589482d05ad86d7133d56c844ce6df9558691ba7582a66c9c217c580479c"
+      }
+    },
+    "hebrew/corinthians1/000010.png": {
+      "hf_sha256": "ea6a586daf3608ea0aa7b1921a125d9157cf1cf3c4c42c2fe27e821e721182a3",
+      "mdz": {
+        "page": "00484.jpg",
+        "sha256": "7032d3d771d9d0881d80ec6d1a8270b9abb836ad65915d1c0fed9c0ce6e0460a"
+      }
+    },
+    "hebrew/corinthians1/000012.png": {
+      "hf_sha256": "935c05738d0b34e413c97e92e56635a299b32f7a963ac5502ef4ded867aa57df",
+      "mdz": {
+        "page": "00486.jpg",
+        "sha256": "0af17287e5a8c4cd91b73b4e008d6294dec29e5e443d4151f1fbd760cca29e37"
+      }
+    },
+    "hebrew/corinthians1/000014.png": {
+      "hf_sha256": "ae6f17444385fb6b9a801de7ccd934c565a55685a4ebb72e13914b51680716f6",
+      "mdz": {
+        "page": "00488.jpg",
+        "sha256": "76b7777d532eec16e13f0a744c0a2c705fb03c152f43d81fe212c0bfbdd3569d"
+      }
+    },
+    "hebrew/corinthians1/000016.png": {
+      "hf_sha256": "6a78ab30c0141f47ffe582f24d8f1dee903e75efcdd38dc027ff4a69f09245c1",
+      "mdz": {
+        "page": "00490.jpg",
+        "sha256": "dcb5be807bc277999e07ff37a4cfd4116d3afc429bcba0cd086cdc2fcac3492e"
+      }
+    },
+    "hebrew/corinthians1/000018.png": {
+      "hf_sha256": "8d8ea8a40c03622df96d3f68d6e84a9499f561d8db662fe82314a2441d2e55dd",
+      "mdz": {
+        "page": "00492.jpg",
+        "sha256": "1683ab22ec54f34ee469cc3d693deeb245fd862defbb0d4b8ba04c39b160bccf"
+      }
+    },
+    "hebrew/corinthians1/000020.png": {
+      "hf_sha256": "e60f0cc78b3230ffd56f7baaa9989f2f8dd733ca18e6fdf9763c3d495c80c642",
+      "mdz": {
+        "page": "00494.jpg",
+        "sha256": "9af66c9cb30ec9150a498bb846bf667dad33323ff9b8ad1ce4656fdfad7cdfa0"
+      }
+    },
+    "hebrew/corinthians1/000022.png": {
+      "hf_sha256": "65231045ed035bcf85718d3b928b11d039d4d9c2f7d866dcbb309a369ada5f80",
+      "mdz": {
+        "page": "00496.jpg",
+        "sha256": "1541fa5096d700aeb2791db62a66f72f7ba297b59dc18ce0a8c441c3ca4b7eba"
+      }
+    },
+    "hebrew/corinthians1/000024.png": {
+      "hf_sha256": "eed83d9655ba65e3764ab56c1c090b8fa61b52e469640e107cccbe71fd545e4f",
+      "mdz": {
+        "page": "00498.jpg",
+        "sha256": "c13e53c12d0b8335d49a8ab76345e090d55a74d1cc7d40e199ee9902c7ce539c"
+      }
+    },
+    "hebrew/corinthians1/000026.png": {
+      "hf_sha256": "dbf74e0df0cc07f98e4af1ca2537847d27a542fd63a74cad0ecd6d9cb0315ff5",
+      "mdz": {
+        "page": "00500.jpg",
+        "sha256": "4e66c8b495aa9062c9bc826bfd517780112cfdd6ebc64f2f7259073b34889e86"
+      }
+    },
+    "hebrew/corinthians1/000028.png": {
+      "hf_sha256": "dd0c35c59e2c315047fa7befd76769b0d67d75d60bf23d72d71ba6de5e369337",
+      "mdz": {
+        "page": "00502.jpg",
+        "sha256": "63aba6679b416d3115cc272cd23e433748da70a36ff086f7c5ea9ad8a1e61020"
+      }
+    },
+    "hebrew/corinthians1/000030.png": {
+      "hf_sha256": "96f33df77468d6b6db0e66c6f51976331a39924cb506e421ffc95019ede02124",
+      "mdz": {
+        "page": "00504.jpg",
+        "sha256": "112673dfd2b2b24097ff1c83b984dd8fbab3fb0f97ec6db434d8f36bf847e1d0"
+      }
+    },
+    "hebrew/corinthians1/000032.png": {
+      "hf_sha256": "7b096e8457d4287d6502f4076e7d93bc36a9d29fa7a7ecc2fd06f806c36f5258",
+      "mdz": {
+        "page": "00506.jpg",
+        "sha256": "8a00b59f1f7d97931811e211ab90203bbefdfff0893586b35a7e334c3b7698d1"
+      }
+    },
+    "hebrew/corinthians1/000034.png": {
+      "hf_sha256": "a6fe917cff77bee2024d4243b96b34a309a7849892cfd69d2635aecba851e756",
+      "mdz": {
+        "page": "00508.jpg",
+        "sha256": "e260c105825d524c95233f885a5d252c6f3b2fd6510ab48da4a807315036910c"
+      }
+    },
+    "hebrew/corinthians1/000036.png": {
+      "hf_sha256": "a2c7ad1b851f1e7d9516fe1ecb9d0a6fb07db939c32ab4a43f2d701ed59c785a",
+      "mdz": {
+        "page": "00510.jpg",
+        "sha256": "010657754d408935d415216d2eef06fd67df52323d3099d46dbb8c2dc559dc19"
+      }
+    },
+    "hebrew/corinthians1/000038.png": {
+      "hf_sha256": "c3a61ecd1ba26dc09de262f18838861708181df8f9049c66d82035087f998120",
+      "mdz": {
+        "page": "00512.jpg",
+        "sha256": "c502f48cd6c227f7da9f2b6bee96b6093e310e802ed872969b1241de77fc1bbc"
+      }
+    },
+    "hebrew/corinthians1/000040.png": {
+      "hf_sha256": "399a03f0aabac999cc8743a918752dabf468f5f99268bd20437771df0cfd071d",
+      "mdz": {
+        "page": "00514.jpg",
+        "sha256": "acdb3f8e8b778db7c89361b10258d438375a754510bc06e5a499e85dff9cab92"
+      }
+    },
+    "hebrew/corinthians1/000042.png": {
+      "hf_sha256": "eba29eef93413666421a7333ec1eac46f08305abb3336250b540e635156a6e8b",
+      "mdz": {
+        "page": "00516.jpg",
+        "sha256": "74dda5f189fa4e077eec1b0e5a99704c4064ed4c779908df2b32aed0e1b70691"
+      }
+    },
+    "hebrew/corinthians1/000044.png": {
+      "hf_sha256": "a98fb67c91e125fba715d8a735dcfc89e330fcf7b2849c2ccc58ac3eb15e1a2a",
+      "mdz": {
+        "page": "00518.jpg",
+        "sha256": "18aca7520649799a6bd18ce25a2d6e8629b2fbd5cc5d44d14e16bb279fa9715f"
+      }
+    },
+    "hebrew/corinthians1/000046.png": {
+      "hf_sha256": "7567c94424669fea4c0413b41eb733493fc06067fd5a13c83a91236771df35f1",
+      "mdz": {
+        "page": "00520.jpg",
+        "sha256": "9679fec1c816b55bf2e06f27519fecfa7b3966775032000fd05311ae115f5136"
+      }
+    },
+    "hebrew/corinthians1/000048.png": {
+      "hf_sha256": "16bb4a112b84abe59c4dc337b4a2f2219068c90de7c6734a5cb58c339bb67fca",
+      "mdz": {
+        "page": "00522.jpg",
+        "sha256": "e873ca6c80e18beb2fdfe8ed83baa6351509a4dd8bc72e14dd7953870549b0fa"
+      }
+    },
+    "hebrew/corinthians1/000050.png": {
+      "hf_sha256": "0c6134aac1eadd2e8f82498fed36a2c2b588a941ee215087bd04db1d9f4da248",
+      "mdz": {
+        "page": "00524.jpg",
+        "sha256": "2b05147d34b1db7bbc68bb113ec95b55887888727e1f7c7bb2ab666ba421763c"
+      }
+    },
+    "hebrew/corinthians1/000052.png": {
+      "hf_sha256": "93c0e0d90c647b235145ed094e732f0783c2c675c04a021c1f943aa1fda19dfb",
+      "mdz": {
+        "page": "00526.jpg",
+        "sha256": "2d8cd655fd20d3271a1ee5c14289a8192482759ab78cdde36f41b8a475acf0ff"
+      }
+    },
+    "hebrew/corinthians1/000054.png": {
+      "hf_sha256": "bda9e748dfeadcfd9148f7d06f9bc6772a83c470bad03ee900e8af08e0732552",
+      "mdz": {
+        "page": "00528.jpg",
+        "sha256": "c7a3d66d0310abbecc2c67c3da7ab5a49786243c133d9bd9073d8abe92972ba4"
+      }
+    },
+    "hebrew/corinthians1/000056.png": {
+      "hf_sha256": "7492ee8169b19324188628a7b9369df305c9ccfc7a7e65be6c735d4bf3a093e1",
+      "mdz": {
+        "page": "00530.jpg",
+        "sha256": "c674c5937fcc09242be8c9c3772d1f7b5ee97baf048544b09b2939abb4a20810"
+      }
+    },
+    "hebrew/corinthians1/000058.png": {
+      "hf_sha256": "1737d13357098641c25f85d4b995641460e9690900be52dfe9514a257e13bf45",
+      "mdz": {
+        "page": "00532.jpg",
+        "sha256": "3058a218b23cc4a32981bf59740f5b6392e1fc62e3b8cec37b09fd1a48d6a7b5"
+      }
+    },
+    "hebrew/corinthians1/000060.png": {
+      "hf_sha256": "a27259dbabde21bedd9d70107a7548c668983902ac416d0780fa8828b8c1d4db",
+      "mdz": {
+        "page": "00534.jpg",
+        "sha256": "639f440ba16f184c5d3465a8e58adb085bfa0ae239a96ec8931dc990197bf5a5"
+      }
+    },
+    "hebrew/corinthians1/000062.png": {
+      "hf_sha256": "66bc2066ebd77ecff1db48d3be56664977dd5c0c975546b43f30f589b33c0d28",
+      "mdz": {
+        "page": "00536.jpg",
+        "sha256": "3217307571fc58f6ea33bc232f0133a2e65422724f62a823fa560d6089d3ad0d"
+      }
+    },
+    "hebrew/corinthians1/000064.png": {
+      "hf_sha256": "62c94416dbe710bdfde422ab5e0869dcee6dafac4403c9f4a1600c266a8ccc75",
+      "mdz": {
+        "page": "00538.jpg",
+        "sha256": "709a89378023ce5755b54fa49f03e08c9f2429fc2d73ee35468f423f924e93f8"
+      }
+    },
+    "hebrew/corinthians1/000066.png": {
+      "hf_sha256": "08509c4fd77c81fb96dad1837e5fbc320ee640607c99bc4be3ac9a352b9606d8",
+      "mdz": {
+        "page": "00540.jpg",
+        "sha256": "711f839916ea7c541b34f1e1fe285878b05393f507d6168577d47749da694cb9"
+      }
+    },
+    "hebrew/corinthians1/000068.png": {
+      "hf_sha256": "24bc7a5db956229791011f0faf6eb812dae8a693fc9b2d9a86ebc72b7bbd8fd3",
+      "mdz": {
+        "page": "00542.jpg",
+        "sha256": "68b841b1ad533fe215696dfbb2f93fce12e6526a425416dffa0feed4b06ba3da"
+      }
+    },
+    "hebrew/corinthians1/000070.png": {
+      "hf_sha256": "d6898a32d543c4b5673a4822313ba205aaa08614f8e8c469c625363ac0705ed0",
+      "mdz": {
+        "page": "00544.jpg",
+        "sha256": "90b7e10591cf01f1eeede92cc0317db2f6f8757c49b983ba7a843af59a5bef9c"
+      }
+    },
+    "hebrew/corinthians1/000072.png": {
+      "hf_sha256": "fbb7548a233a79a8afd77df14a3b84fe3930638db2d68fadd234c0d45fe9ba35",
+      "mdz": {
+        "page": "00546.jpg",
+        "sha256": "0d1c968baaa88b2bb997caa97ae9ef4fd5228c14b28dc46ac6e6269ffff593bc"
+      }
+    },
+    "hebrew/corinthians1/000074.png": {
+      "hf_sha256": "058b608bd7fc604725b3c35206fc5a5a785a0f801271bd93c603610fa1af67b1",
+      "mdz": {
+        "page": "00548.jpg",
+        "sha256": "eb1c6a83632913be8861bab93cefc5652b3b8d336110cae311be6aa94c147340"
+      }
+    },
+    "hebrew/corinthians1/000076.png": {
+      "hf_sha256": "fa5dde0ccfff2aa0d70347bd7e27f6cffef90da3f12aa5a646347b52d6800235",
+      "mdz": {
+        "page": "00550.jpg",
+        "sha256": "5de73b37ccc43aa16160dd3b9e634ac14d4f3a20fff94dffd6712d9ae0b2b89c"
+      }
+    },
+    "hebrew/corinthians1/000078.png": {
+      "hf_sha256": "439eef4ed13824389478c1d531d25b362b45814011c6d7d78a70a2ae39927145",
+      "mdz": {
+        "page": "00552.jpg",
+        "sha256": "7eaf50d27c19d4829d85d9853235f070e3aaf02c3d9b98c5bbced8f9957b0b08"
+      }
+    },
+    "hebrew/corinthians1/000080.png": {
+      "hf_sha256": "0947670a0af91651631f47e7735f44d640078a758993eaf9d6195e7764b8cae8",
+      "mdz": {
+        "page": "00554.jpg",
+        "sha256": "3570b11e7363c7a130c6add9810fefb679699c030af780a81e3e902183361321"
+      }
+    },
+    "hebrew/corinthians1/000082.png": {
+      "hf_sha256": "67705506a52bd97af56d4b47b356487292744294abbbcb7b8c1291f5f4d69a14",
+      "mdz": {
+        "page": "00556.jpg",
+        "sha256": "9f33172d5f06b9242e322c979130cafde4cd4ee4f7b3c628d21a555466c9cec1"
+      }
+    },
+    "hebrew/corinthians1/000084.png": {
+      "hf_sha256": "244fdf112a4dc88cf61379f08fca6275c60e3b2b7453cab7fdc16a07499892fd",
+      "mdz": {
+        "page": "00558.jpg",
+        "sha256": "fcfd485fcd887a335caa14cf34ac4af833f357d7a353b19f820d80a149148b96"
+      }
+    },
+    "hebrew/corinthians1/000086.png": {
+      "hf_sha256": "c1acd9da538f848a2c936db2d7a242e090504f4cbc63031c7fff7a2556094637",
+      "mdz": {
+        "page": "00560.jpg",
+        "sha256": "b5e3f15bc5925035dee1f84a277b774d0194ba83644fa42d3f65c83cab1da35e"
+      }
+    },
+    "hebrew/corinthians1/000088.png": {
+      "hf_sha256": "056767bbbf19e6ad00fd6d41559b9ed890ce39c6e422fc36e5fe89b2b2887d3f",
+      "mdz": {
+        "page": "00562.jpg",
+        "sha256": "2d497263ae2e3167cd56fac075842e8032aeb11f4100e50bdadedcb51b44840f"
+      }
+    },
+    "hebrew/corinthians1/000090.png": {
+      "hf_sha256": "2836f5579d2452fea94b33d4c0e670dd070d19a64d8b2d41ff7cddf50ac88f20",
+      "mdz": {
+        "page": "00564.jpg",
+        "sha256": "644e47580a9d3860b27ea2ff11a840ea96592a570e2cdaf342238432654a627c"
+      }
+    },
+    "hebrew/corinthians1/000092.png": {
+      "hf_sha256": "bb174aead3ccb6f6f99364a4349a0bcfb230626d7c2764b5838e9a6e6fe3e76e",
+      "mdz": {
+        "page": "00566.jpg",
+        "sha256": "808d2377fcd5ca2f3eba4ef9bbc3e641508d62204cc3131a57168be59d12c9d6"
+      }
+    },
+    "hebrew/corinthians1/000094.png": {
+      "hf_sha256": "f579ee9ceefc22bb609f9b633f5d107b54461260e81bd99846e037baef8df198",
+      "mdz": {
+        "page": "00568.jpg",
+        "sha256": "1cd6ae964e789bd9c45a4f6fb1359d0888c90ced08c7d6de205e8d9ea6b2e11c"
+      }
+    },
+    "hebrew/corinthians1/000096.png": {
+      "hf_sha256": "2dbd2fdd65f92e72323821baa4c0351ac6b7b2abba0fd9ea374f05b327f1aa3b",
+      "mdz": {
+        "page": "00570.jpg",
+        "sha256": "268d5b1168d546916c9b623ec0089a1a9dab1fa15e36a6cfc379855b6519fee5"
+      }
+    },
+    "hebrew/corinthians1/000098.png": {
+      "hf_sha256": "e76a66f3359f436bd52ee861ee76af9dfd238f82d8e228234031d99d1f28549d",
+      "mdz": {
+        "page": "00572.jpg",
+        "sha256": "12c00432be270761295b08a1792e30c54a78d217117ed7a951f7a84658d426cb"
+      }
+    },
+    "hebrew/corinthians1/000100.png": {
+      "hf_sha256": "1b08f64f79cf6db25c9caacac4c037e1f71555496009a31ac07f40948a3f302a",
+      "mdz": {
+        "page": "00574.jpg",
+        "sha256": "d95a5b50d0cc26ae3e2030a9a88d61d411a369b679c38e9da602afb7314d9b67"
+      }
+    },
+    "hebrew/corinthians1/000102.png": {
+      "hf_sha256": "544dbfc814b9a733a3d355ef0129b2a6ddf027deb6a239c7b066712f3b30c17b",
+      "mdz": {
+        "page": "00576.jpg",
+        "sha256": "6cf4f1104375778885c6ec07c6163562518d7192b1738b73dac59171e2609e32"
+      }
+    },
+    "hebrew/corinthians1/000104.png": {
+      "hf_sha256": "d75fc5e35186c1205f9003973e5e18e19b31cde4bed464f02195107368c1f97f",
+      "mdz": {
+        "page": "00578.jpg",
+        "sha256": "1ebe874ad9270ca9f54dcd4494367c0b1aaf865adc7c3aa1122d794e5008e2be"
+      }
+    },
+    "hebrew/corinthians1/000106.png": {
+      "hf_sha256": "5a5d1cad4d7da2f907aebdf5a9bad9758cfc77761682c77e85bbb76b9e6f54cc",
+      "mdz": {
+        "page": "00580.jpg",
+        "sha256": "75cced99eeab1b28794c27366b7d71ae491d166d881e15844810352b122f5685"
+      }
+    },
+    "hebrew/corinthians1/000108.png": {
+      "hf_sha256": "b7df7d1127914d1e5bbebdcaa1193f411c03c100e52387531db2f08610bc37d8",
+      "mdz": {
+        "page": "00582.jpg",
+        "sha256": "ada644ad0567ac66e05b1d0eff48ac2a6de29a14303ea1829589579f2ddf6964"
+      }
+    },
+    "hebrew/corinthians1/000110.png": {
+      "hf_sha256": "816b7a72969d8cdab48efec6c83243d8c3d0f33b9de49cf806c0c2c6445b79fc",
+      "mdz": {
+        "page": "00584.jpg",
+        "sha256": "76263e74f3b9f85144616b76f84065b4f4101745398ef59119c71bee10b4e39e"
+      }
+    },
+    "hebrew/corinthians1/000112.png": {
+      "hf_sha256": "9c43c8e94c3bafb6424d529b8166887d7f3484fdefafa554047b9a163231b73c",
+      "mdz": {
+        "page": "00586.jpg",
+        "sha256": "f85ef946de31c18d3d5de6cb283dddfefa3572a4444b2b8e9bda461b75e01790"
+      }
+    },
+    "hebrew/corinthians1/000114.png": {
+      "hf_sha256": "3125f53048c36284e4e29606d7a2c589b46aaec199522704cc377cd3dcd8ed13",
+      "mdz": {
+        "page": "00588.jpg",
+        "sha256": "9c90edd7d78c1c1bddaf14c11580cc68c7a524f8e33848fd9fab8d6aff0ca0ae"
+      }
+    },
+    "hebrew/corinthians1/000116.png": {
+      "hf_sha256": "70a9595685f9af4b4b840b63bd3dd50211c9bb6890ed8d0c21740c23d898acca",
+      "mdz": {
+        "page": "00590.jpg",
+        "sha256": "8ad8080df03f282a2766bdfba6011992ab237f44fd39b2b4b1066d6b4032fc3b"
+      }
+    },
+    "hebrew/corinthians1/000118.png": {
+      "hf_sha256": "2262a840f2a04553dbf37e89b58f8d8b45bd5b799a7536c9cc169e29646405a9",
+      "mdz": {
+        "page": "00592.jpg",
+        "sha256": "1a1d156fade350fd2983c001d504e3b4ce9ca8c7a1677e8f7116cfe0c2d77b4f"
+      }
+    },
+    "hebrew/corinthians1/000120.png": {
+      "hf_sha256": "639f1d7e95a874d810f1582655ed268a2a8079c045dad019f0a7caae01de289a",
+      "mdz": {
+        "page": "00594.jpg",
+        "sha256": "127f68a9b6cf638443a0e2a91810b6e74321e8aecedb890b1b7cd7a37c483cbd"
+      }
+    },
+    "hebrew/corinthians1/000122.png": {
+      "hf_sha256": "fc3c94be686d7942d77fcc5f3d8a2e34b44d38b54d35e69be55fbb5ed018b580",
+      "mdz": {
+        "page": "00596.jpg",
+        "sha256": "205e80254780fc023a53c2e012ea09c62c6fad30031dd5ee6428681e84dab69a"
+      }
+    },
+    "hebrew/corinthians1/000124.png": {
+      "hf_sha256": "b272a552d0c673d62cf7cd7358803efde4dcdffb5354b460006d3ec94b0937ee",
+      "mdz": {
+        "page": "00598.jpg",
+        "sha256": "6023de3c566f9c8cadc62c10c790e82826a0ddeff42c1380d8efd360eebd7ad8"
+      }
+    },
+    "hebrew/corinthians1/000126.png": {
+      "hf_sha256": "f9824f8f90bbfaef68766cf04027fe055dca4ab53be33f648be264abece9a202",
+      "mdz": {
+        "page": "00600.jpg",
+        "sha256": "1004c6d9c93cbb9b0d9528b828ad84c9b59b69b52069eef4dab2f6426b5026d9"
+      }
+    },
+    "hebrew/corinthians1/000128.png": {
+      "hf_sha256": "bcc3ba28e07158524db615cd178573eaf7b95ef34f55ef5cc77c9007e1209ab1",
+      "mdz": {
+        "page": "00602.jpg",
+        "sha256": "a1f080cc5bafeed6a5c09a6693d4a11d1ea79354f97c4a29fbbbb9a9b381b233"
+      }
+    },
+    "hebrew/corinthians1/000130.png": {
+      "hf_sha256": "ed3673b8d797ee44514328177c2c7c6ac8acfe4d4ff65aedb20b7301cca0456b",
+      "mdz": {
+        "page": "00604.jpg",
+        "sha256": "15f6c89605aa0e4319f7abf85eb9fbe7ee8495b66959449e05bbaa48e002287c"
+      }
+    },
+    "hebrew/corinthians1/000132.png": {
+      "hf_sha256": "912903c2c02798aca8901d7cd920f4ac1ce1fb143bdb36626df8098c1e6e01b4",
+      "mdz": {
+        "page": "00606.jpg",
+        "sha256": "294a96a0275c45c86a626509d7b4e04e93f2b50f9708c40f9b80e5a63f065d64"
+      }
+    },
+    "hebrew/corinthians2/000002.png": {
+      "hf_sha256": "4161c4ab8fdf097600b99eebb9006c637155c42530aa5b2c31f708aabafb9bac",
+      "mdz": {
+        "page": "00610.jpg",
+        "sha256": "2fd79012ccb5c8acf7b1e43991e5a2dceafdf1dbbf2c0a11b95327b4ab8d5d56"
+      }
+    },
+    "hebrew/corinthians2/000004.png": {
+      "hf_sha256": "f766f79904459e19c5d2800498e05451c00f8b663224aa4520e59b257c6635e6",
+      "mdz": {
+        "page": "00612.jpg",
+        "sha256": "963f22dea4013193c7d0b7fbcd0609cd2dee80624c9498af8e377f0ebc9ab615"
+      }
+    },
+    "hebrew/corinthians2/000006.png": {
+      "hf_sha256": "f1beef6e00047d27e73ff93385913e7eaee7adeb838163b1d53e4a571ec8873a",
+      "mdz": {
+        "page": "00614.jpg",
+        "sha256": "117779dfe334bc5276090c3a5507c575d58878b695cf465aa3a7019932c26268"
+      }
+    },
+    "hebrew/corinthians2/000008.png": {
+      "hf_sha256": "9b82783b31790e4e733993e570412f493543dd64bc54c92dd0b3daffbb5ada37",
+      "mdz": {
+        "page": "00616.jpg",
+        "sha256": "9c472aed583f1491f0b911ee9db4174dee159982a7bfa2093210faff92cab31c"
+      }
+    },
+    "hebrew/corinthians2/000010.png": {
+      "hf_sha256": "9f2817ac026274709ec82377b0c203e75a65d57081f801f3d8aab8ad20be4f31",
+      "mdz": {
+        "page": "00618.jpg",
+        "sha256": "354914244a6bae84c2ebcede5fce93fdf9a3ab2d8d74715669fd9e1473a444d0"
+      }
+    },
+    "hebrew/corinthians2/000012.png": {
+      "hf_sha256": "39f50e98bb9faa0e53a3b8155a242fc7c168db5f2d82f81d63f95e252a2af42e",
+      "mdz": {
+        "page": "00620.jpg",
+        "sha256": "6b60f94d1748d39d2e2da98d43cfa888a3826035ebaf66a285b25d37ff04a831"
+      }
+    },
+    "hebrew/corinthians2/000014.png": {
+      "hf_sha256": "292e7451926127cf29b6584f31a47f448d7af62d887beb9ab35e2cd0722c32a6",
+      "mdz": {
+        "page": "00622.jpg",
+        "sha256": "dc349ac5578c77dfdd2c151a462448edb18dafd70dd9e7cd86d191cefa04338e"
+      }
+    },
+    "hebrew/corinthians2/000016.png": {
+      "hf_sha256": "4a9e73c5ad17c212c150b3379facfe3e91835c69b303a456364b810f0f62274d",
+      "mdz": {
+        "page": "00624.jpg",
+        "sha256": "7b6ed8c2ac6bc7572dc511ca0ca56461dd8be04a47c7400482750ca674036d90"
+      }
+    },
+    "hebrew/corinthians2/000018.png": {
+      "hf_sha256": "c78a8cbcea75a7365be65efa43b2c5b5b669e21f94f8210009db07626faf325d",
+      "mdz": {
+        "page": "00626.jpg",
+        "sha256": "489aa61f44b575277ef6ec282259ab6a74cca470a54cafcc287f1bd6d81c1cee"
+      }
+    },
+    "hebrew/corinthians2/000020.png": {
+      "hf_sha256": "c2b271768a72a68484e31f082396fd0dc38da29f8c657d0557d8bdc1a058a55c",
+      "mdz": {
+        "page": "00628.jpg",
+        "sha256": "d44e8d1826fe25c147418a98bca91f28258efa0f2309131c0cb793119ca92dea"
+      }
+    },
+    "hebrew/corinthians2/000022.png": {
+      "hf_sha256": "31e0abc174cc2cc45d6e0cf9e70fc3fc077b3cc4f87ccb5060554596982aca50",
+      "mdz": {
+        "page": "00630.jpg",
+        "sha256": "8435f564733a7cc4890f05728453f46d5c26831b93539e0994d876913afca708"
+      }
+    },
+    "hebrew/corinthians2/000024.png": {
+      "hf_sha256": "163180a86ef165005dfb1b0410a4b7d7445e353b586d8c5ce899dffa598d06d8",
+      "mdz": {
+        "page": "00632.jpg",
+        "sha256": "b9fe7428388b01e9c3752412de2ecf983888e7ce024c0b5b59090801e6e31888"
+      }
+    },
+    "hebrew/corinthians2/000026.png": {
+      "hf_sha256": "c590292ffefaa1ce6c5db6f6b18186b90e1115d632d90648906fc4a9c2b3f195",
+      "mdz": {
+        "page": "00634.jpg",
+        "sha256": "2a1b4e5a62e7292fd84c97dfac60a48303daea63609870d38c78e13c12bc4117"
+      }
+    },
+    "hebrew/corinthians2/000028.png": {
+      "hf_sha256": "e9eed3ce9f6d718aea2ae3c91c27c9e0dcc4556050677a19dcb47729baf869e4",
+      "mdz": {
+        "page": "00636.jpg",
+        "sha256": "9ea99488aed617ec8c910096acdc420dab3300bad971a90e18e50e2e3aaf5bb9"
+      }
+    },
+    "hebrew/corinthians2/000030.png": {
+      "hf_sha256": "723453859a6a74c0cb5a99ee7064736bfba09dbbf22657c246cdf8960acf14f4",
+      "mdz": {
+        "page": "00638.jpg",
+        "sha256": "a1e04ec778ab6d9c4707350bd7d6e68e2f858ceb3ac094b59ae88e53c5eaca08"
+      }
+    },
+    "hebrew/corinthians2/000032.png": {
+      "hf_sha256": "bd27f7218408f6827e86bdce1e78fb975d777086030a07c9ab0655e1082d1436",
+      "mdz": {
+        "page": "00640.jpg",
+        "sha256": "59231cac0e9b3e3df49e4cee99d842fa0caa0a053ee331f5802103332fccc4ba"
+      }
+    },
+    "hebrew/corinthians2/000034.png": {
+      "hf_sha256": "0e706d6d3258ca498b0324379718e1f21354b93ee1429f42c3e56896f5388dc8",
+      "mdz": {
+        "page": "00642.jpg",
+        "sha256": "15e57acaadcf7e2f183570955e62bf08393c9cb11838cb8e97ad7f847d69e34c"
+      }
+    },
+    "hebrew/corinthians2/000036.png": {
+      "hf_sha256": "308cdd93d129c9deffff925710cf94f10878f9610997b108bd4c3c38d9511765",
+      "mdz": {
+        "page": "00644.jpg",
+        "sha256": "eda69022be47e0a85c5d628cf86d97bd8647a0630c999fb60e0f37a58794ba5e"
+      }
+    },
+    "hebrew/corinthians2/000038.png": {
+      "hf_sha256": "58b12a16006b669092603a8f893cdd4766957f93c89c4eeb9bb717ee579868a9",
+      "mdz": {
+        "page": "00646.jpg",
+        "sha256": "1e9603e796d41a753ed7587584a121e0f4d507fa18f3db0f3d1e800540f4584d"
+      }
+    },
+    "hebrew/corinthians2/000040.png": {
+      "hf_sha256": "a14a2411aecf7582f9a04869dd57b19ac4983d53f44fcebfb63a10b89864c8f4",
+      "mdz": {
+        "page": "00648.jpg",
+        "sha256": "bab849126830b44538b927f4adbb3583ec9cdc61d168625fa7394d72e5ae3260"
+      }
+    },
+    "hebrew/corinthians2/000042.png": {
+      "hf_sha256": "1eb8d40cb6c9015dcd143587ef8d757ef5432954e964eb61fc5667e846f314a0",
+      "mdz": {
+        "page": "00650.jpg",
+        "sha256": "a5719111c578ea651a3a7ee0bdd14b36c6a665f61c6598f9da8f5d46f95bc613"
+      }
+    },
+    "hebrew/corinthians2/000044.png": {
+      "hf_sha256": "ea9da3959e8598fd83135be9c0f509c445d4f990dae8315dd1fd122cc7edb39f",
+      "mdz": {
+        "page": "00652.jpg",
+        "sha256": "05613c79972b7319ef318a967772e234f68c1331b42526c580d7f098f117ec52"
+      }
+    },
+    "hebrew/corinthians2/000046.png": {
+      "hf_sha256": "4c17f950353667347d168fff7b54f685b64e338a48ab31aa0d1aafb9a7d76fb4",
+      "mdz": {
+        "page": "00654.jpg",
+        "sha256": "8ae8a4fe3c048265f7a4f7608409e865ba9f4e027ef6dc8bd3dc340912a7bc7e"
+      }
+    },
+    "hebrew/corinthians2/000048.png": {
+      "hf_sha256": "2ceddc1515c8b510d3923ef99962ad5fd88d63cf6d44f9983b4f6efd0b68eacf",
+      "mdz": {
+        "page": "00656.jpg",
+        "sha256": "82a00634d49004141f28f8eb11f2fb548bde1c4ad70447b5be5fe034bdfebaca"
+      }
+    },
+    "hebrew/corinthians2/000050.png": {
+      "hf_sha256": "6b38df7a9cbb307f98d5e73351ccd0d4948c58a71507e0d523933693375ff96d",
+      "mdz": {
+        "page": "00658.jpg",
+        "sha256": "b476ecbf5bb93747bc025b75093ce2e3b4a9459dd51f1dd08ac50a8ef23aac6f"
+      }
+    },
+    "hebrew/corinthians2/000052.png": {
+      "hf_sha256": "56473eca4ebbf8ddd7c55ef54d85c5940bd455c9cae8ada606e763ca52671c20",
+      "mdz": {
+        "page": "00660.jpg",
+        "sha256": "3bb838f1d85eb5b19a5efc22fd57dd0cc8e78f4f3283b76f664d0bf370fbba54"
+      }
+    },
+    "hebrew/corinthians2/000054.png": {
+      "hf_sha256": "55cc4cfeb85821f9bd99f56aedaef21103b0082d7c52df5410171acd54fe2476",
+      "mdz": {
+        "page": "00662.jpg",
+        "sha256": "02b58e2a9aaef9406cbfa063bc6ab1bdd0675095cb450ae24e1507d50e481766"
+      }
+    },
+    "hebrew/corinthians2/000056.png": {
+      "hf_sha256": "2fe0234f1c0b4e519406f054fdecab39d851210974184c2995e2beaa76e1ff68",
+      "mdz": {
+        "page": "00664.jpg",
+        "sha256": "a2aedab9152c52812d55df275a40bf59648ea5b2d5ccc091b346b4491751df23"
+      }
+    },
+    "hebrew/corinthians2/000058.png": {
+      "hf_sha256": "8a678101a0a27440fdf2168465e050521b9fef8bea3367357cdc4e7aa10316cb",
+      "mdz": {
+        "page": "00666.jpg",
+        "sha256": "56d52d382936ef51e033e889b01a27ed8f845c2133b337a1b58770efb7b621a3"
+      }
+    },
+    "hebrew/corinthians2/000060.png": {
+      "hf_sha256": "04df03dc7679d999f14a36c1ec3511114a74e93aee6c032241f8c3e82bb40a5f",
+      "mdz": {
+        "page": "00668.jpg",
+        "sha256": "dd7c684da6fdc20875fc5b6620f80a0e3a0ec192af5decfc8191b22c48a4d671"
+      }
+    },
+    "hebrew/corinthians2/000062.png": {
+      "hf_sha256": "4d91af851b7a36144df30dae4e94980a11148168561e7b3cdc71b7e5e2116ee6",
+      "mdz": {
+        "page": "00670.jpg",
+        "sha256": "62ecd3739c8bdf2bd8003da004339d63166d357886b1f7e2783b97a76b93dfdf"
+      }
+    },
+    "hebrew/corinthians2/000064.png": {
+      "hf_sha256": "652c14770e051ef93ec1c847691b9b0a2726e221f0a8d7b5367e3469bb03678e",
+      "mdz": {
+        "page": "00672.jpg",
+        "sha256": "e0349005b041cc4a8ab42b96ec4bb6bab5b386335a18afda63c55fe47c46f12b"
+      }
+    },
+    "hebrew/corinthians2/000066.png": {
+      "hf_sha256": "04ff7d8a57638d09093226210011a908356128bfaffd05cc69a9ae9817f8706f",
+      "mdz": {
+        "page": "00674.jpg",
+        "sha256": "d3ceabc2ff817d6f076c4e6ad07849e31525f555bf1e4a0b604a4bdedef3e16a"
+      }
+    },
+    "hebrew/corinthians2/000068.png": {
+      "hf_sha256": "1a988a1b757415af2ee0d5521e216e6ba91691d41588b9486e2f432144b49ea7",
+      "mdz": {
+        "page": "00676.jpg",
+        "sha256": "151ac50b939b8404e960cd302810980064be136c8a1add6f3df666632533e3c9"
+      }
+    },
+    "hebrew/corinthians2/000070.png": {
+      "hf_sha256": "2362d6e2a687fe0cdadc70ece5d158d162935bc2a5eab1586028612e5471bd6c",
+      "mdz": {
+        "page": "00678.jpg",
+        "sha256": "d9f8bb7627aead64bf7464563e512f5a8b8d02729de718a9c683d0f58b41ddd4"
+      }
+    },
+    "hebrew/corinthians2/000072.png": {
+      "hf_sha256": "c909c9645b18af73ebba5a78d2c208d5c4a823ff47c42cb88276e14f165ece85",
+      "mdz": {
+        "page": "00680.jpg",
+        "sha256": "32ea5bc13dffffd9e49b019fc54d189ba5dba7d937cc11a9ebb4ccf61a7cc72c"
+      }
+    },
+    "hebrew/corinthians2/000074.png": {
+      "hf_sha256": "4eb5f9f453b8419e862e0bc538be68afb6dba1d42614cd8b2c5cb1a46772aef5",
+      "mdz": {
+        "page": "00682.jpg",
+        "sha256": "a3d643335d3325547b9b2b3c18b787019346cffa827c9cc8ac4ea3f82c57e73b"
+      }
+    },
+    "hebrew/corinthians2/000076.png": {
+      "hf_sha256": "8907acfa0ae7c94b1efac1601fde0a48ed95aeea6be26e9dd99ece989677b357",
+      "mdz": {
+        "page": "00684.jpg",
+        "sha256": "9d35c1efca53fbc188ba65e68ba25790b6ec7ec659b7eed217b8b3db17db9f32"
+      }
+    },
+    "hebrew/corinthians2/000078.png": {
+      "hf_sha256": "95688ec1f227529505c84f4e558f670ff1b5ebf228dfc275db60c4e48d715ccd",
+      "mdz": {
+        "page": "00686.jpg",
+        "sha256": "c0620965d401bef624a4d8562c33e12db9dc79be1b86ab1bbd425bf43f9360c0"
+      }
+    },
+    "hebrew/corinthians2/000080.png": {
+      "hf_sha256": "83f718499c6121ba2db019db3993fcde8787c3f05e88bb25ba4ab46bf1f79365",
+      "mdz": {
+        "page": "00688.jpg",
+        "sha256": "29874cda80b8491aaefdcbce5f7328753f63687282be0f30d9e6a37d207d05b2"
+      }
+    },
+    "hebrew/corinthians2/000082.png": {
+      "hf_sha256": "8f6e4807366cbd370ae7fd3d000dbe910a33df3024d2117feeebd84dd73c8d0d",
+      "mdz": {
+        "page": "00690.jpg",
+        "sha256": "91096016e3f724341aa00eca8027e398e6ca811a5f1434d5e398012fd38cadde"
+      }
+    },
+    "hebrew/corinthians2/000084.png": {
+      "hf_sha256": "1fffdafbc4f8493058cc60013d94c0aa49f762adcfdb8ccfc1b22620c54a04db",
+      "mdz": {
+        "page": "00692.jpg",
+        "sha256": "7d8c1e1de153bc84d6d49d9d0ee3fb480675b31ef6c0658ebba7fbcb05e7b568"
+      }
+    },
+    "hebrew/corinthians2/000086.png": {
+      "hf_sha256": "98dd379c965c1e2a76945bc17bc63fc1dbe28054cb3e9b043e58ecaa0d703a61",
+      "mdz": {
+        "page": "00694.jpg",
+        "sha256": "c5089684bb9ac58083dfb0bc437d750a6eb5c6b3b2a10ee0609cea8f08b0d8b5"
+      }
+    },
+    "hebrew/ephesians/000002.png": {
+      "hf_sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef",
+      "mdz": {
+        "page": "00748.jpg",
+        "sha256": "5ef13601a50724598c9b5fe8340c23d0d3d6a6562a2f4ee8d043e3693d39109c"
+      }
+    },
+    "hebrew/ephesians/000004.png": {
+      "hf_sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2",
+      "mdz": {
+        "page": "00750.jpg",
+        "sha256": "1d95f0bd798f6d73f01b99106f86f9dea6e8973b2917ab87d1188bc75e9726e1"
+      }
+    },
+    "hebrew/ephesians/000006.png": {
+      "hf_sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c",
+      "mdz": {
+        "page": "00752.jpg",
+        "sha256": "95f9ea4ca4681c9d96b95a7d9ee128ae22e8694c92aebbcc1b985df7f6c89b56"
+      }
+    },
+    "hebrew/ephesians/000008.png": {
+      "hf_sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384",
+      "mdz": {
+        "page": "00754.jpg",
+        "sha256": "222796b888ab813d06193345b3804de23bf5b27b390c5a408250eb8c11d2f926"
+      }
+    },
+    "hebrew/ephesians/000010.png": {
+      "hf_sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79",
+      "mdz": {
+        "page": "00756.jpg",
+        "sha256": "3ea6c68b052d973fb7ef29c0189700d75a43e74f49cd93e52e9b508943517f5b"
+      }
+    },
+    "hebrew/ephesians/000012.png": {
+      "hf_sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af",
+      "mdz": {
+        "page": "00758.jpg",
+        "sha256": "5defe2f7734fc8415c6e915c7c8a715128611980173ce141ce3041d28ed2f89b"
+      }
+    },
+    "hebrew/ephesians/000014.png": {
+      "hf_sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f",
+      "mdz": {
+        "page": "00760.jpg",
+        "sha256": "b512aa347c6340be8728930f702cedaffc875f278e09ac9af717ff04bb64c8a2"
+      }
+    },
+    "hebrew/ephesians/000016.png": {
+      "hf_sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7",
+      "mdz": {
+        "page": "00762.jpg",
+        "sha256": "0fc65ed48392e40ccd47b2c44d60a6321ce75c7355a82aa50767785ac7caa9de"
+      }
+    },
+    "hebrew/ephesians/000018.png": {
+      "hf_sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29",
+      "mdz": {
+        "page": "00764.jpg",
+        "sha256": "45f5506fa9353922ca90e24b733eb5cd864e6b28326e106c8f2be16fd4552f98"
+      }
+    },
+    "hebrew/ephesians/000020.png": {
+      "hf_sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779",
+      "mdz": {
+        "page": "00766.jpg",
+        "sha256": "882f92c5d271cbf1655344dbd8edfcad39bd3e115295bbe929977aaa6259bca7"
+      }
+    },
+    "hebrew/ephesians/000022.png": {
+      "hf_sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228",
+      "mdz": {
+        "page": "00768.jpg",
+        "sha256": "906a37b3dbb06a66afe159e0a244eefc9f9bd9ea23ec5122b7b35ae0864b2653"
+      }
+    },
+    "hebrew/ephesians/000024.png": {
+      "hf_sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db",
+      "mdz": {
+        "page": "00770.jpg",
+        "sha256": "4d031ae679c0de5b38d088429601113923159574aba0ae1bc808f2619d241be1"
+      }
+    },
+    "hebrew/ephesians/000026.png": {
+      "hf_sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6",
+      "mdz": {
+        "page": "00772.jpg",
+        "sha256": "3126301e2226a4e913a01521e881dedb14aef702ae43b1b967d6e07567f53640"
+      }
+    },
+    "hebrew/ephesians/000028.png": {
+      "hf_sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44",
+      "mdz": {
+        "page": "00774.jpg",
+        "sha256": "1a2b1155bc6fd0b949ba48c90ab593a42f40541937a1b12cc651a57098488073"
+      }
+    },
+    "hebrew/ephesians/000030.png": {
+      "hf_sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31",
+      "mdz": {
+        "page": "00776.jpg",
+        "sha256": "716ae86f7d7a5c48a183df6a1d7dfec41ac685751d732e9a1f74ea6c16b34917"
+      }
+    },
+    "hebrew/ephesians/000032.png": {
+      "hf_sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d",
+      "mdz": {
+        "page": "00778.jpg",
+        "sha256": "e9a03503e41adea8a8ae16cfc924e91b9b4a8eab175efca01674e4bfbda4ba80"
+      }
+    },
+    "hebrew/ephesians/000034.png": {
+      "hf_sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425",
+      "mdz": {
+        "page": "00780.jpg",
+        "sha256": "283b728d9da0ebe2d779ae54ce5579eba00aae66c644971f57a6eb880e3510f2"
+      }
+    },
+    "hebrew/ephesians/000036.png": {
+      "hf_sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07",
+      "mdz": {
+        "page": "00782.jpg",
+        "sha256": "9fab6a7781caf114dea643f43e8bc31c0b4d25509b912666fc53732753370d4a"
+      }
+    },
+    "hebrew/ephesians/000038.png": {
+      "hf_sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d",
+      "mdz": {
+        "page": "00784.jpg",
+        "sha256": "bf5e8adf1c16c65b2f47f9904ec35371ff31d6b3ee95b60de143fa31a82cfaf5"
+      }
+    },
+    "hebrew/ephesians/000040.png": {
+      "hf_sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7",
+      "mdz": {
+        "page": "00786.jpg",
+        "sha256": "d45e1c1921c3929f5f41f390f0b2ddfdd7785d2302127b425a6e6ec858945c2d"
+      }
+    },
+    "hebrew/ephesians/000042.png": {
+      "hf_sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9",
+      "mdz": {
+        "page": "00788.jpg",
+        "sha256": "675b8674ca6e514ad44d46c763d5a00357cfd6f1c48458959c7e4c14cb82267c"
+      }
+    },
+    "hebrew/ephesians/000044.png": {
+      "hf_sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05",
+      "mdz": {
+        "page": "00790.jpg",
+        "sha256": "e7261a2cfc8604236b75b598304c39ed20afc61d45ae8d9b6260f31f5680d2b2"
+      }
+    },
+    "hebrew/ephesians/000046.png": {
+      "hf_sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f",
+      "mdz": {
+        "page": "00792.jpg",
+        "sha256": "c8f2817da6b4cd0caba728097b7ebf7bbe0f0f640064425c8de57315ed5a04ea"
+      }
+    },
+    "hebrew/ephesians/000048.png": {
+      "hf_sha256": "16a35fa04fbb737fe36dc27398d7e4d485ebe528e3755b6d7f3630c1133d83a3",
+      "mdz": {
+        "page": "00794.jpg",
+        "sha256": "4ba7fa49c0a6a2008648adfd01331de57d2fa3f36a2d2543971cd22dc754a1c4"
+      }
+    },
+    "hebrew/galatians/000002.png": {
+      "hf_sha256": "deb7b3372c09162967dc480a9c883ff7614b851e810bc6cf8ceb45a01f0cb616",
+      "mdz": {
+        "page": "00698.jpg",
+        "sha256": "4d8a982a4760210832e9dc18ff223b64fc316df0bb9f40a3d45776a2291cac18"
+      }
+    },
+    "hebrew/galatians/000004.png": {
+      "hf_sha256": "ac4bb7a519997eeb11dac286c5ae540a98bdbbb3149d74abd0f7068b8ee94fbb",
+      "mdz": {
+        "page": "00700.jpg",
+        "sha256": "e39527db4f0637e9a26219ff4e87c29f3eebeb587dfad9ab4b2f07a96513d64e"
+      }
+    },
+    "hebrew/galatians/000006.png": {
+      "hf_sha256": "5b0d0242219c504332821dcb9ba5fc45d6298d6894f6f2437e24aca66f42c980",
+      "mdz": {
+        "page": "00702.jpg",
+        "sha256": "6056dd2cce542d52a07832c030d518d1733fd2a39e2d186b183865531b0779a2"
+      }
+    },
+    "hebrew/galatians/000008.png": {
+      "hf_sha256": "5d6bf755d238b43129474ef4ec6daa8bdfb55260c0111910b0300e6820df0acd",
+      "mdz": {
+        "page": "00704.jpg",
+        "sha256": "200b8601bb48174b99ab359fddca5befc04e275b3b0d8c16fcc6af27b44f1598"
+      }
+    },
+    "hebrew/galatians/000010.png": {
+      "hf_sha256": "3223ef8667876a949e3e193a5d4f54e7aa9b3eb4602bbd24a688c0bb86cd95fd",
+      "mdz": {
+        "page": "00706.jpg",
+        "sha256": "814c5e5dbd9d78b1f9b255f3ccb042a5c15d85cd87d2f3b8cf4d4450744a5b80"
+      }
+    },
+    "hebrew/galatians/000012.png": {
+      "hf_sha256": "f4d5a4a3c15aa507cc72974686b4737eeba726e545a0cab162c907a38d25ee7a",
+      "mdz": {
+        "page": "00708.jpg",
+        "sha256": "1a403f9ad80f983af30990acb4655bbb489b0a50f6582edd48cca681446674e9"
+      }
+    },
+    "hebrew/galatians/000014.png": {
+      "hf_sha256": "4626738f3b9e8b7e5af2504dfe45c7a1ab6c33f817e74e70576cd1d91b33e220",
+      "mdz": {
+        "page": "00710.jpg",
+        "sha256": "490f3779f3a96cd9a5c1edfd47cb4b0ba7abf0c0d64231c6f272ec1adde964c1"
+      }
+    },
+    "hebrew/galatians/000016.png": {
+      "hf_sha256": "47ca43fdfb9cb3cce958e6ea658c30ac475bae354867f53b25f85dcb5b91eae4",
+      "mdz": {
+        "page": "00712.jpg",
+        "sha256": "a98aee45c9ca460c51ee682ff37d2c6cd92618a9fe925ffe818e679720afb08b"
+      }
+    },
+    "hebrew/galatians/000018.png": {
+      "hf_sha256": "cbbba612d76018ce1af10ddc089a7b8a139e57baf65449196c6fbb82f78531e8",
+      "mdz": {
+        "page": "00714.jpg",
+        "sha256": "57fce8fb8fda6610df1224f8ebde6a420518a3dd5277697fa71e9e7c69b31004"
+      }
+    },
+    "hebrew/galatians/000020.png": {
+      "hf_sha256": "43f8a466d16142eac8b5d1bba4030c6c70f89596becc39975500135e8c147804",
+      "mdz": {
+        "page": "00716.jpg",
+        "sha256": "d3bab36599f74a88e4e707de5c9454608a3e212556861fc24a3cb6fa84064c4d"
+      }
+    },
+    "hebrew/galatians/000022.png": {
+      "hf_sha256": "a73a7a481950a08462680b18a36d391b106c656cda6c4e41edb6255e1440f3e8",
+      "mdz": {
+        "page": "00718.jpg",
+        "sha256": "9f66593498effc3b818e8f5208e1edbb1060008ed1d942a1fc86503e798653fb"
+      }
+    },
+    "hebrew/galatians/000024.png": {
+      "hf_sha256": "15d770b3201096b32c503a048db137e92679f7cde5398451e16582008cc271d3",
+      "mdz": {
+        "page": "00720.jpg",
+        "sha256": "1c4d5b81dac87fe250934489913922faf2fd2863eb479d1185e708c56ee74a39"
+      }
+    },
+    "hebrew/galatians/000026.png": {
+      "hf_sha256": "b41fd1a124bf5a93c74af25920268ee5a6c7a8ad5337ea6b48f7c1d7a3f7a3b6",
+      "mdz": {
+        "page": "00722.jpg",
+        "sha256": "992d030e26c0ff386ca70ea9709919892c1d68045eaad37c8cce4171abffb84d"
+      }
+    },
+    "hebrew/galatians/000028.png": {
+      "hf_sha256": "6048f170f64f75ab5390c9c6d5a8f557e00a1033f54240211ea76ce79afc4d21",
+      "mdz": {
+        "page": "00724.jpg",
+        "sha256": "dbc26d1e18434f2fd2863636f4d57754b6639f7916ec419edbe038ee61accdd4"
+      }
+    },
+    "hebrew/galatians/000030.png": {
+      "hf_sha256": "fa9b9f1386e5e918dce76607fa5c6a91b235816ae7801c821c1fd96efc541743",
+      "mdz": {
+        "page": "00726.jpg",
+        "sha256": "647909c61af6479b69de5c167575a8cb36a813d5f8bb1526acd8ecb71c71c31d"
+      }
+    },
+    "hebrew/galatians/000032.png": {
+      "hf_sha256": "625c65205ee6f85d47b287fdc32b58573be5baad7abf826a67fbce19c29dd0bc",
+      "mdz": {
+        "page": "00728.jpg",
+        "sha256": "cbc6f3342f2c97f4ae4659432057599849d1eaa54acec169f69482becc1dc67f"
+      }
+    },
+    "hebrew/galatians/000034.png": {
+      "hf_sha256": "393e4d4e5560eb4c7249ad9636ba1a355122dd91af13ffbec651632f9484228b",
+      "mdz": {
+        "page": "00730.jpg",
+        "sha256": "e5d696e35d873da11108532ca01c123f7752a5d6fcfeafd3c1866ce203533de5"
+      }
+    },
+    "hebrew/galatians/000036.png": {
+      "hf_sha256": "056ecfc0b3bf376922d3dacf8a2fc677eb01d509cc7736e991df20cd27c9e3eb",
+      "mdz": {
+        "page": "00732.jpg",
+        "sha256": "e5f5a36f6ac86c6cea941c4479eea61f8d7a5884f1fe10c0964931153b0b4b85"
+      }
+    },
+    "hebrew/galatians/000038.png": {
+      "hf_sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8",
+      "mdz": {
+        "page": "00734.jpg",
+        "sha256": "7cf1c563f9ba57aaf885114c9d00461f3d103d48c3b301f7cb88c9f23399e7f5"
+      }
+    },
+    "hebrew/galatians/000040.png": {
+      "hf_sha256": "9d2e16cfa81b1d35593792fb4ad2b88c7d03b8b2d5e59dd4b2c665eee3f79c2f",
+      "mdz": {
+        "page": "00736.jpg",
+        "sha256": "b244004f44b959592e03fbfba1337c48503026866c785b107fe13c05e1d6dc4c"
+      }
+    },
+    "hebrew/galatians/000042.png": {
+      "hf_sha256": "894998caa410a77292cbd6fe08a3b8a7f296a044ad60f6c61158c6c6a4a24dbb",
+      "mdz": {
+        "page": "00738.jpg",
+        "sha256": "30dcb11b864af7a6b9c055a7dfc63342e50ada49102a31df0b5e487a0a0417fc"
+      }
+    },
+    "hebrew/galatians/000044.png": {
+      "hf_sha256": "0288b65f59ba91ef65dc6c2f5d9106322f1d2c93b2198ac3347f9e7a3967e348",
+      "mdz": {
+        "page": "00740.jpg",
+        "sha256": "600ab6f02a0aa581005571bc4f6f9f9867c9a63a9f24ffda800e8966d6658edb"
+      }
+    },
+    "hebrew/galatians/000046.png": {
+      "hf_sha256": "c569524aeb48b13a54fa1f67e0ea025371bf4e1a0c514670cdb64bfe0ba49ee6",
+      "mdz": {
+        "page": "00742.jpg",
+        "sha256": "0f55ce90d7e47459d7d034e71d5a17b8a02a4b7cfdba5474bf2b2c33a543f365"
+      }
+    },
+    "hebrew/galatians/000048.png": {
+      "hf_sha256": "2ddecbc6ee6b8e6402b427fd1b6c4c7f9d9a82bf896c243bc935a573b81f175e",
+      "mdz": {
+        "page": "00744.jpg",
+        "sha256": "3660fc378d27d9d825f024ac23bdec9ed67d5e02080b2b33eb74f6ca54a37a28"
+      }
+    },
+    "hebrew/hebrews/000002.png": {
+      "hf_sha256": "486d6b4446d69719dc24d5d74399cfa714c3d6f577bb97e6d872217a1579d214",
+      "mdz": {
+        "page": "01012.jpg",
+        "sha256": "50e31697bdce87b00990d6d6d120ef0c1c57b73038f70a65f3df01924b16032c"
+      }
+    },
+    "hebrew/hebrews/000004.png": {
+      "hf_sha256": "21660690d9969e55689142b52fe55f1b7da7c3ad098a430f2ec4db1f46d5063f",
+      "mdz": {
+        "page": "01014.jpg",
+        "sha256": "e94eebb6ded6c5495b49b4cf493d7b1f9ccaa5056d40117892d7018951fa746f"
+      }
+    },
+    "hebrew/hebrews/000006.png": {
+      "hf_sha256": "6bede26ba1d91d9091f4d0284f91837a1950dc647cbf5eacc12abd6b1fa28cfd",
+      "mdz": {
+        "page": "01016.jpg",
+        "sha256": "512ab38623033049ae2d56ca7747201380650c3cac9adca5e1ad6572ed4f412b"
+      }
+    },
+    "hebrew/hebrews/000008.png": {
+      "hf_sha256": "80dc30ca4abca4fce208e2118892628dad200adc1abc2b21807bb98183af0f00",
+      "mdz": {
+        "page": "01018.jpg",
+        "sha256": "165650df6edcbcfcf420fec14fd7b6d78f200e609044c6ab329b6bfdbf659338"
+      }
+    },
+    "hebrew/hebrews/000010.png": {
+      "hf_sha256": "bbaf2fbccbaa271587a9bc3280992c1ea4abd51fc8356cab39ee7a05e4ba4726",
+      "mdz": {
+        "page": "01020.jpg",
+        "sha256": "62a482de350cba79f07dcd8e1e8ec994f54fbc7254771fc4a6dd120e18afec21"
+      }
+    },
+    "hebrew/hebrews/000012.png": {
+      "hf_sha256": "ae4b021f5db1387a6720868f17d97f1e370a187dd859c69a0aeb2380885f4f81",
+      "mdz": {
+        "page": "01022.jpg",
+        "sha256": "84647580d36b75bfe0cca9e479e501251e872961e562ddfdcbfe0545bb98cc86"
+      }
+    },
+    "hebrew/hebrews/000014.png": {
+      "hf_sha256": "a4473d605558a588f18dd580dd166f41fbc9c7154ad3dfc09f909e5c4ddf9010",
+      "mdz": {
+        "page": "01024.jpg",
+        "sha256": "45ae31aabc9a667ff6d37075d5eb53d31a7e010328b2ab541aa03d9b669a816f"
+      }
+    },
+    "hebrew/hebrews/000016.png": {
+      "hf_sha256": "ad15b94f2b35e26aa30be8c1e2e0f67e28a25a0022838938eb9adec562880c5c",
+      "mdz": {
+        "page": "01026.jpg",
+        "sha256": "3c9b6cea3d6bc17d8dfc021aac83acaaa4bad3ca86aa7e3973beec957440bd89"
+      }
+    },
+    "hebrew/hebrews/000018.png": {
+      "hf_sha256": "549aced9b242e7fc9e916296e0768a4be60653d3b3f3db16d2279c5682e80bbd",
+      "mdz": {
+        "page": "01028.jpg",
+        "sha256": "56ab954b271b8c36ede58cb712a64623368c9e1fca8a30fa8d18ddaa130b654d"
+      }
+    },
+    "hebrew/hebrews/000020.png": {
+      "hf_sha256": "33c859fffcee8749eac7f592d737273d3bcd50b3e8d2d7c497cb472b19f8eee0",
+      "mdz": {
+        "page": "01030.jpg",
+        "sha256": "4bc3c7b4c6dc4648a7e3d3c3fd4071e020e44ec89d2884ae7b0f72fc086423ac"
+      }
+    },
+    "hebrew/hebrews/000022.png": {
+      "hf_sha256": "a5debdcf94d7907435daded40083d90093a42a6cbbbaaec7cbe7e6e45867e93d",
+      "mdz": {
+        "page": "01032.jpg",
+        "sha256": "66c13c3b915a8a3dbf3daa9823e8b4b51d328844c6b4b702a88fb7438342698d"
+      }
+    },
+    "hebrew/hebrews/000024.png": {
+      "hf_sha256": "4ba102970a169e4c607923cab3ddf7bc6c585639762052fff7a830a1d9f0f904",
+      "mdz": {
+        "page": "01034.jpg",
+        "sha256": "e0bd6eda4a2f7a17c29516daabbb682cc651aac5207e3db491c8d883dd3589cf"
+      }
+    },
+    "hebrew/hebrews/000026.png": {
+      "hf_sha256": "117ec39e2de029def91e0e1cedfb8749ec2bded77c13db77c7879e24f243e01e",
+      "mdz": {
+        "page": "01036.jpg",
+        "sha256": "a2f239f9b469a19ea75ecca1afe7a334f20ed031679f94c076fe865cff39b699"
+      }
+    },
+    "hebrew/hebrews/000028.png": {
+      "hf_sha256": "075bcc1a729f5fbdf756da34f016f7d46f82e0c2cc886f2f1401d8978c079fd2",
+      "mdz": {
+        "page": "01038.jpg",
+        "sha256": "1409c9b7795695f07bb6ef90d434a4fd787d05b7199dc357d68697c31b58f6ab"
+      }
+    },
+    "hebrew/hebrews/000030.png": {
+      "hf_sha256": "3203a30306e71103d813a3c9aa4bd97d8e74cdc9ed60e1a1c5c427175b9bd199",
+      "mdz": {
+        "page": "01040.jpg",
+        "sha256": "6c6d5c9d62bd93f3ed8ba3b3af075250eec9d641a472dc40ec222b15c4570ae1"
+      }
+    },
+    "hebrew/hebrews/000032.png": {
+      "hf_sha256": "469ecad2bcc6c71aee6e6433d929647ee0a19c0667dd700dde98e1974835b233",
+      "mdz": {
+        "page": "01042.jpg",
+        "sha256": "7817b9182b4badcf682f7b4236e2dc3c0c81358d49730e047b17bf13f0e7678f"
+      }
+    },
+    "hebrew/hebrews/000034.png": {
+      "hf_sha256": "d464a9724329cf25003a575d7ef5c3c002b1a4629e8e01ae775611ae468682ee",
+      "mdz": {
+        "page": "01044.jpg",
+        "sha256": "7014c8269e4f7e42b6a10b10927b6c04d9ed1ebad117e39cdd55dd9aa990c047"
+      }
+    },
+    "hebrew/hebrews/000036.png": {
+      "hf_sha256": "742b5be6102a832e5696153944175bf5a2be97e10b6183190bfcf098a87276e0",
+      "mdz": {
+        "page": "01046.jpg",
+        "sha256": "a35540aee0c28f6dedf00c6f34c89912388e8e3abbc8fff80f957e1a06d6897d"
+      }
+    },
+    "hebrew/hebrews/000038.png": {
+      "hf_sha256": "2dab257bd7c199d193b01e43567b4628af3248ad92d2aa1dbe7979c419d54b4c",
+      "mdz": {
+        "page": "01048.jpg",
+        "sha256": "713be190d5b0e633fdcb6ce0c9bc6ac4306df439c5487e6102294589942fd363"
+      }
+    },
+    "hebrew/hebrews/000040.png": {
+      "hf_sha256": "6fb467fb742b41b5ae653fb68d5c55d2ef2c3c601e2c07a04891549581d37a48",
+      "mdz": {
+        "page": "01050.jpg",
+        "sha256": "2e016d7b1de5eba391ea0cf03fa1374e78243949b1351adfb262b13c079c149d"
+      }
+    },
+    "hebrew/hebrews/000042.png": {
+      "hf_sha256": "07288cfb30a5c86a555eb0e25a0c8431bcea67df47cf27ca6209e0a2e39fa86e",
+      "mdz": {
+        "page": "01052.jpg",
+        "sha256": "9370be3b4caf2e41d83b00d07d9de4b4b426556ce33b7bef9b5a47bce1bc9be3"
+      }
+    },
+    "hebrew/hebrews/000044.png": {
+      "hf_sha256": "716c6e23c911e31cc5314f47a4c0b29e1efe5b55990496024724ff2c355839e9",
+      "mdz": {
+        "page": "01054.jpg",
+        "sha256": "bd693d7266b51267c5f7312d763ef52fa258ea1f3620d615fee33ecb5f940af6"
+      }
+    },
+    "hebrew/hebrews/000046.png": {
+      "hf_sha256": "9117ada373bf595e42c677690eeab6e1b8e6f31ea717be4729b85b06d9c6da5d",
+      "mdz": {
+        "page": "01056.jpg",
+        "sha256": "458226861fda019b8f42996de447e5741e869209bbcf17b88aae528d5eea04c6"
+      }
+    },
+    "hebrew/hebrews/000048.png": {
+      "hf_sha256": "d65663bd816927f24fb920cccd382f80d70e1d35b82333d78e7e670f0f112477",
+      "mdz": {
+        "page": "01058.jpg",
+        "sha256": "3876b5f47d91de3220dfebb8b11ca7423bb6321a9dc064839395f9f7e85a1c93"
+      }
+    },
+    "hebrew/hebrews/000050.png": {
+      "hf_sha256": "8aa8d3e081d5c18a6b7ad687f4b4e5edb06c8ff36df47c9c36006f4d76ab3e5a",
+      "mdz": {
+        "page": "01060.jpg",
+        "sha256": "33165ea8f613592b53ba19d567c3ef48f66723cf813b352f49b571c8b388b032"
+      }
+    },
+    "hebrew/hebrews/000052.png": {
+      "hf_sha256": "2b204070d573201bd0d0da0be1c533c8d7156edce86cd63e74691343676e6cff",
+      "mdz": {
+        "page": "01062.jpg",
+        "sha256": "de33eb91f5dc298c962724a99bc0d8f7a52936f687c56d186cbdf438eb8ec30a"
+      }
+    },
+    "hebrew/hebrews/000054.png": {
+      "hf_sha256": "be371a980391b300eb4b6850f0d39f3dabe80c3ffe1a9cde6c1daa72ecc4fa32",
+      "mdz": {
+        "page": "01064.jpg",
+        "sha256": "14b73b7da8617da5ba970b762dbeb283e6d096601e5e1c3b81df4776908f63ee"
+      }
+    },
+    "hebrew/hebrews/000056.png": {
+      "hf_sha256": "83d501af838536171bc635fe9f05d4ff871ffbe53285e479c82b6d629ede34cd",
+      "mdz": {
+        "page": "01066.jpg",
+        "sha256": "62c59d12a26f1bb8123f9853695bcf91f0081f84738a44633c739129df9a9424"
+      }
+    },
+    "hebrew/hebrews/000058.png": {
+      "hf_sha256": "c379d571a18ffee54671f5982be7d8172ffdcbaa925230eeb7dfde8eac3eaf1a",
+      "mdz": {
+        "page": "01068.jpg",
+        "sha256": "19b64f15f756708b3d18ec9d56080f61afb2d1533347d02b6060372ac64d0e0a"
+      }
+    },
+    "hebrew/hebrews/000060.png": {
+      "hf_sha256": "bf833f0445863b0e9df52d0a25a2216cae98607848b5b50cd15f72e0f40f33df",
+      "mdz": {
+        "page": "01070.jpg",
+        "sha256": "c6e36f79dbe83a110169d40b3df916edf33e3349bd0936acf27ba3a165a2e758"
+      }
+    },
+    "hebrew/hebrews/000062.png": {
+      "hf_sha256": "f84df16ade6d1fdb98c1b4476c8ecf7503c6c60d4ee5491326f97ce8bcd8ca6a",
+      "mdz": {
+        "page": "01072.jpg",
+        "sha256": "860412a96bd07be5be95292af2e3cea80d61a543f07e1b32dbe16801353be7db"
+      }
+    },
+    "hebrew/hebrews/000064.png": {
+      "hf_sha256": "487864b0992c13b70fe798ac7495ee0d2ed28032d8f2bd42315fe41b7ab2bdfb",
+      "mdz": {
+        "page": "01074.jpg",
+        "sha256": "9cd3880fa26ceb6b44dbfd7e4554563c0ec2b09d96415673671be1d479f17b0d"
+      }
+    },
+    "hebrew/hebrews/000066.png": {
+      "hf_sha256": "e128d18c8f0400f1ca7f79c61a81246cc0cdc3ab147a5c0cb423b7bbaaefadb9",
+      "mdz": {
+        "page": "01076.jpg",
+        "sha256": "e18edad2555119facabcdc6805130324b69921ce735984c784cbc0a641a45446"
+      }
+    },
+    "hebrew/hebrews/000068.png": {
+      "hf_sha256": "9d142d5734a01d0953f049bd2b5c520e5a7c1cb45a31356f8b0944a4a4cf1b2a",
+      "mdz": {
+        "page": "01078.jpg",
+        "sha256": "9124f98e4190aaceb138925a85ffaba007406c7f704efbb0cc7f390d29e87035"
+      }
+    },
+    "hebrew/hebrews/000070.png": {
+      "hf_sha256": "8ff54fae8db109aa614b84803a71d8dee4972ae0d5577d363661b5da3e18eb7b",
+      "mdz": {
+        "page": "01080.jpg",
+        "sha256": "d98a2504c6828fb0c37fa6ec2f34e17894e45ae599e862140a50e713acdd0995"
+      }
+    },
+    "hebrew/hebrews/000072.png": {
+      "hf_sha256": "9ae706f4a7f1830ad0cd89cb08912da35728f554d086a55c619ee17942e752bc",
+      "mdz": {
+        "page": "01082.jpg",
+        "sha256": "a66564b31c7bcdc4f200831899db1106a8576cefb7f467753fe197528993a4e8"
+      }
+    },
+    "hebrew/hebrews/000074.png": {
+      "hf_sha256": "2605f46a523a58b3848777d9567da4a53b2e23a0646bf5dd5997a40900295714",
+      "mdz": {
+        "page": "01084.jpg",
+        "sha256": "2c88260cd1017f3943e1f0e5b311e2c003240e49a0dbca74bfc7946eb02e657d"
+      }
+    },
+    "hebrew/hebrews/000076.png": {
+      "hf_sha256": "af01ebe5204b54d0f7316d6d5df51a7fe9c7f7165c160f856c234fd31dc51a9b",
+      "mdz": {
+        "page": "01086.jpg",
+        "sha256": "b565419da9b2d65cff63a6d4ec1b940e16a6306d12d88d904b0f0f77f57c630a"
+      }
+    },
+    "hebrew/hebrews/000078.png": {
+      "hf_sha256": "0b3ff3eeb804fcf8697c854f5b0a51f96ccfa58a9b312f4e0ca73a3df9e8969f",
+      "mdz": {
+        "page": "01088.jpg",
+        "sha256": "40565d0afa66f2e8804a5fce7e51c57fd642cee388e20f45e6520880eb767372"
+      }
+    },
+    "hebrew/hebrews/000080.png": {
+      "hf_sha256": "ba9e304ceca0eee7754cc6ded65b690cd602a016b4a3fa68585161bde38f139e",
+      "mdz": {
+        "page": "01090.jpg",
+        "sha256": "6f69002942b3b49c60aeb8959811358f3d490b408f3799b65ddf582057ad4cc9"
+      }
+    },
+    "hebrew/hebrews/000082.png": {
+      "hf_sha256": "11d710272eb4f893b3a8c0f434e3599f89eb691e1e857f4aa5a983291454e7dc",
+      "mdz": {
+        "page": "01092.jpg",
+        "sha256": "9da87c2129f67041fc7b192e3f1dc34e0cc6466adb3cbf6cbc79fa57749c6622"
+      }
+    },
+    "hebrew/hebrews/000084.png": {
+      "hf_sha256": "1b5ff67345097756f11a6bc1a1887cd36db29de2adc516a84d3d66779cde3639",
+      "mdz": {
+        "page": "01094.jpg",
+        "sha256": "4cb07db06071a2c26c0cf0286ff4a5e10693e3dfecb10e0feb5b4a647cc455d1"
+      }
+    },
+    "hebrew/hebrews/000086.png": {
+      "hf_sha256": "374f09cda02e2a81ac3238adbd483039e5dbf9a1a8c49c2843553984539fd0df",
+      "mdz": {
+        "page": "01096.jpg",
+        "sha256": "136222487ea031c492929385b6ad0db001b2e73721c05757254d7b2d72961ab8"
+      }
+    },
+    "hebrew/hebrews/000088.png": {
+      "hf_sha256": "98945add5c16d3251bc3848052fe0a38a626a7858d2a8fd28012d49f2a957ddc",
+      "mdz": {
+        "page": "01098.jpg",
+        "sha256": "dd33bf4b140c73a3dc20fb32abcfa4e33f5fc210c904ab4c279e7d0a8200ad46"
+      }
+    },
+    "hebrew/hebrews/000090.png": {
+      "hf_sha256": "9d455361690d36c8ed3193d060f23affcc15bc164928cbb4917e07626fa380fd",
+      "mdz": {
+        "page": "01100.jpg",
+        "sha256": "0f0913395faf1747b6637efcba04664d95d676c220777ebb534e8362c6692ffa"
+      }
+    },
+    "hebrew/hebrews/000092.png": {
+      "hf_sha256": "cbe4113e805efcc3e2bce13775d5e96a159a10f4b9f2214ac54f0e1260e6df95",
+      "mdz": {
+        "page": "01102.jpg",
+        "sha256": "0ebc429c4facac3b4ab1f9a86ee080eea9d1d246be04c33ed7d80cff495599c6"
+      }
+    },
+    "hebrew/hebrews/000094.png": {
+      "hf_sha256": "5a70b4a7aed9de9f1e37b1c21ea077f17e744a80e911d2d843c45b5c9289607d",
+      "mdz": {
+        "page": "01104.jpg",
+        "sha256": "bf82050f4f2fa95c26d5d14bc6a6952480602ee63e4d027081caa65ac8255ed4"
+      }
+    },
+    "hebrew/hebrews/000096.png": {
+      "hf_sha256": "fe2b257a6e265acff25926f2426da942d7e5dfa40f32eae09026e28f20d4f420",
+      "mdz": {
+        "page": "01106.jpg",
+        "sha256": "0e8c65960fdf046e030adc6db654b2f0e5a5a7aa89b39335e9ef620d88b4d3a6"
+      }
+    },
+    "hebrew/hebrews/000098.png": {
+      "hf_sha256": "744cc3e5341a791bda1767ac30ad5c5aae463cb8b5898546accafaae02b374f2",
+      "mdz": {
+        "page": "01108.jpg",
+        "sha256": "dc6c60c68bc36d588f07f6adda66c1f99c90aeaf32aea574277a795e129c6f40"
+      }
+    },
+    "hebrew/james/000002.png": {
+      "hf_sha256": "0d7f45a03c08e3a8a17fc6d133ae64b473fc1bf15151561a06a12b00e21acf8a",
+      "mdz": {
+        "page": "01120.jpg",
+        "sha256": "5795131c9b228faa31dcb852243a9f9a7884f477093b9059ff69032c5610d251"
+      }
+    },
+    "hebrew/james/000004.png": {
+      "hf_sha256": "cc9a1533c30cf699b0f22d1d1a3867807718907b409b5fdff203ae2c68d42c3f",
+      "mdz": {
+        "page": "01122.jpg",
+        "sha256": "0bfd4847291b61ab68a9f1fb88ceb925e05eabc6bd74913842875425b206d587"
+      }
+    },
+    "hebrew/james/000006.png": {
+      "hf_sha256": "801968907ff7d5f87f49c0c88c48f99e2dc3a380d2dd31bd68f6de8bb72b0972",
+      "mdz": {
+        "page": "01124.jpg",
+        "sha256": "dbcec2dd06aeb19e5fb72bce7f4160f7eca2e660cbe057020cecdca3d5ef6a56"
+      }
+    },
+    "hebrew/james/000008.png": {
+      "hf_sha256": "7dda40134b7b4aa3943e916a256d313f47f28b9e40847cf4013f712187222e29",
+      "mdz": {
+        "page": "01126.jpg",
+        "sha256": "f33d95106660553a8840349884b23eba0c3ce09588cb702f7cd998dd4fcc9b4f"
+      }
+    },
+    "hebrew/james/000010.png": {
+      "hf_sha256": "b6435ef89315c891226b6c70baad3fe547d8a6f396da0aa6d1abca5df385ca24",
+      "mdz": {
+        "page": "01128.jpg",
+        "sha256": "29d8ce2ede214ebc35be78c44e315dbe680636b44d918790511acb2285fef603"
+      }
+    },
+    "hebrew/james/000012.png": {
+      "hf_sha256": "1f58c0638fd81e96f52aadf53a6b544cf685d0e2f9b54adbf886cbf25b4a21d8",
+      "mdz": {
+        "page": "01130.jpg",
+        "sha256": "ec2725a6a84efb5ed45a1f48efcd1efe8ef7aa75beded8ea74ac8b5616fb752a"
+      }
+    },
+    "hebrew/james/000014.png": {
+      "hf_sha256": "d9a44da42e36b3452062fdc658840161462122afa3cf71b5cfca747483605a52",
+      "mdz": {
+        "page": "01132.jpg",
+        "sha256": "cba9a9e0d9f9f54be44b386429a236dfa7f408e45baeab7016b075236c47337b"
+      }
+    },
+    "hebrew/james/000016.png": {
+      "hf_sha256": "69a1af07769f2213c180b870288ffebc5c54030164e32608d112442c56245b03",
+      "mdz": {
+        "page": "01134.jpg",
+        "sha256": "bd4606c530bbf4bf41a9941743945746c45ed67f8042f25b17f137022987b578"
+      }
+    },
+    "hebrew/james/000018.png": {
+      "hf_sha256": "cfd7563bd8afdb8e74fb4cd13925c99d41c1ccdc789dbe8c637b0d975ce952f1",
+      "mdz": {
+        "page": "01136.jpg",
+        "sha256": "fc7e5c3ddc5ac99cb1d41c0fe79d9ee7f90dbcc36b54339f5f9a042b517b7fdf"
+      }
+    },
+    "hebrew/james/000020.png": {
+      "hf_sha256": "8f104e00b45dd34b3f190a460fc539db601f748cf5f786aa0f808a52ffb65b42",
+      "mdz": {
+        "page": "01138.jpg",
+        "sha256": "fef5d1834bfee6cec55344486b7ec6519090518dbb380c4a484574a0acbd397d"
+      }
+    },
+    "hebrew/james/000022.png": {
+      "hf_sha256": "2a27017fd9b422a55316dc886d31c282f74104fca1ee2681a8f6a806581e9ee1",
+      "mdz": {
+        "page": "01140.jpg",
+        "sha256": "70c2f17d5531062012151704f2b6015ff395cc3236a9d5a23b103b0a0d25e44b"
+      }
+    },
+    "hebrew/james/000024.png": {
+      "hf_sha256": "8b629bf905829ac42733d67dd2da5508d68ff4f6f981751bb495d1e1116ce7eb",
+      "mdz": {
+        "page": "01142.jpg",
+        "sha256": "08839ded8899cec261d9dee648cd653631bad208e8c3ad5621633a6966ef433b"
+      }
+    },
+    "hebrew/james/000026.png": {
+      "hf_sha256": "0df48dbd22b466028f84726288c710723ea7ee3f747717d89db8f0c8c044ac76",
+      "mdz": {
+        "page": "01144.jpg",
+        "sha256": "9245dfd488a81cd919b2995a89d193ae7215cabe4e3a016ea59f6c188612dfad"
+      }
+    },
+    "hebrew/james/000028.png": {
+      "hf_sha256": "3756bd2bed9a2087fe7d46af6b6e5781c441cde5f0caf0a5118105faa3f49eea",
+      "mdz": {
+        "page": "01146.jpg",
+        "sha256": "bbda02025104d8a87390af727e5504707bba9e1983fcb727a2619185d42ed83a"
+      }
+    },
+    "hebrew/james/000030.png": {
+      "hf_sha256": "ac29f335fd8fb31ef9f6e80b2c1aecdf872257be8e24665f1d13871442062ee7",
+      "mdz": {
+        "page": "01148.jpg",
+        "sha256": "3c201414412e7243d7e7f33da5266e6161922f4081aa8b5a70ec5523cf0c0d51"
+      }
+    },
+    "hebrew/james/000032.png": {
+      "hf_sha256": "b8d7bd25027100f85781b209f8ad18b67fb7c6f7314d6a1a8236c6999baeecca",
+      "mdz": {
+        "page": "01150.jpg",
+        "sha256": "c6c20d9c7b3eea9eb2b930e573eabba31e242455d81db4574d7794667eebc7a1"
+      }
+    },
+    "hebrew/james/000034.png": {
+      "hf_sha256": "9dcc8218ae1571bd208b622be90cb9c0cbdbe41dc9da6408050b67306f84611d",
+      "mdz": {
+        "page": "01152.jpg",
+        "sha256": "171f9ebfd147d3dfbac74d90e537fb2001012cc65398350e904a19c6c9ad9a17"
+      }
+    },
+    "hebrew/john1/000002.png": {
+      "hf_sha256": "c9bf4291b18c1c8d2a208155416f4d84f84276a53090bdcda82b2b08a3774c61",
+      "mdz": {
+        "page": "01222.jpg",
+        "sha256": "9ba44af4a2a3076b14ac5020c39abe471475d7560849be162af28d87bda97fbf"
+      }
+    },
+    "hebrew/john1/000004.png": {
+      "hf_sha256": "3731109396ecb11b448dc72b0de94c9841b876418b72d16c94412143d5e4fdcc",
+      "mdz": {
+        "page": "01224.jpg",
+        "sha256": "0f9764119582abfb0297c0f5479d414c0f4547d53699183c7c7175c63d9560ca"
+      }
+    },
+    "hebrew/john1/000009.png": {
+      "hf_sha256": "2e926c9891d429e6bd6c5c39d80c4aff7d30c09cbfb763413f31393e682b8af0",
+      "mdz": {
+        "page": "01226.jpg",
+        "sha256": "b2e717f88453540d28988517c4f946f184eab3c4554547f1867d05be4e4badf4"
+      }
+    },
+    "hebrew/john1/000011.png": {
+      "hf_sha256": "e30ffbbf1f06122ead5f3ebd4a6d5043d0c748e32a7b1fdc90cda4833e1bd745",
+      "mdz": {
+        "page": "01228.jpg",
+        "sha256": "5962b5c02640008fe55e3de1164b38560cbdb91e1b73ef1fa41f664db42afab8"
+      }
+    },
+    "hebrew/john1/000013.png": {
+      "hf_sha256": "39fe4f6a9ba93ddb8061208a4edb8a05e1b883aa0434bd582e1feb50cd19a621",
+      "mdz": {
+        "page": "01230.jpg",
+        "sha256": "ae53f34688443dd32f3fbc8ed9dad2d27f3afbcf636ed7ac5bf3c2a4f3347cf1"
+      }
+    },
+    "hebrew/john1/000015.png": {
+      "hf_sha256": "32373443cfe994e947ab689e2bcd9a756214ee541ea0c56d35873bd201ebdbe9",
+      "mdz": {
+        "page": "01232.jpg",
+        "sha256": "38b9e7ecb85930902561a4fc90e045365730fa53c85fb021ff071b152fbcbfac"
+      }
+    },
+    "hebrew/john1/000017.png": {
+      "hf_sha256": "fd9d98ee5f965fe6283f78ed338e25bbdc6b7dc3baade24625e40c3f2f2c25a7",
+      "mdz": {
+        "page": "01234.jpg",
+        "sha256": "371009a91a3abe275cbaa0de6a0324fe17730f0da5986828c8098c61f063f78b"
+      }
+    },
+    "hebrew/john1/000019.png": {
+      "hf_sha256": "b24d2ad1d2b5b5702f3e0ca0d23ec76d33a2fc8de1af93d6014e43c4792848eb",
+      "mdz": {
+        "page": "01236.jpg",
+        "sha256": "238a2da7c3015ee4a41bff03a7b297886266f3abd21c3b9ee24a2fa40ef47cec"
+      }
+    },
+    "hebrew/john1/000021.png": {
+      "hf_sha256": "5611d9bcae4673eb3919e0ceb4e9227a569164c04f6bab804e13cb255b424398",
+      "mdz": {
+        "page": "01238.jpg",
+        "sha256": "59e296d1ebf9c13469c51d323b4d6fb94af5e17d14fcba83d0531577b2cf7355"
+      }
+    },
+    "hebrew/john1/000023.png": {
+      "hf_sha256": "1a0e7491ba5e91f58fa432548f4ac0eee6b6a1687205c519a2478ffdc158e295",
+      "mdz": {
+        "page": "01240.jpg",
+        "sha256": "07444ad23e126f2b62d1cc659ad74c99a3e5c647b39b39a26d6db4f3682a5314"
+      }
+    },
+    "hebrew/john1/000025.png": {
+      "hf_sha256": "59c8c2299d574bf3031ccc1c90e6163c19c1af36aae8c5030e50f84e5a135950",
+      "mdz": {
+        "page": "01242.jpg",
+        "sha256": "052c28da20f74997d5109b544405df3a71da9b4eb0c9b01a0865846e2164fa7e"
+      }
+    },
+    "hebrew/john1/000027.png": {
+      "hf_sha256": "84e91677b8bebbf1b4c7007a7596caa7247395c188722f2b946dd8c3684ece0f",
+      "mdz": {
+        "page": "01244.jpg",
+        "sha256": "b6aba7a294b1755b599c6f16e322cb440e1e69721ff483777d425ae3195dba80"
+      }
+    },
+    "hebrew/john1/000029.png": {
+      "hf_sha256": "8c414bc02b682b90b4b08bc5611824f381967a51b77e84fa557b1698f9497ade",
+      "mdz": {
+        "page": "01246.jpg",
+        "sha256": "84b52e61e3c86dd5153ee0987ff935037970e2c0742d601f6c0c525540fadd69"
+      }
+    },
+    "hebrew/john1/000031.png": {
+      "hf_sha256": "ade03adc8c1c22dfec65257faf42f2eb9a4d0869d3313191833cb990d0e459a6",
+      "mdz": {
+        "page": "01248.jpg",
+        "sha256": "563e2ba8667d79cd8b17772fcac6d4958ac50af3de97af2c9c18d1be7921a5d4"
+      }
+    },
+    "hebrew/john1/000033.png": {
+      "hf_sha256": "a36f9947bf23092d504de7a66e7a72137b0d8e84bafb7aea173c6fe4f4d98dec",
+      "mdz": {
+        "page": "01250.jpg",
+        "sha256": "28afaff8ef52550ea71fc381d267e82185f9ddc0dca7b8daaabea5773e7b0c77"
+      }
+    },
+    "hebrew/john1/000035.png": {
+      "hf_sha256": "772e36ee3dacdb1681ab08050560cf352377311f2da6fb74ae534afb88462748",
+      "mdz": {
+        "page": "01252.jpg",
+        "sha256": "0386bbce7e307681b8b27378cd42afccddb023d14a410e6ee475e1532ff49146"
+      }
+    },
+    "hebrew/john1/000037.png": {
+      "hf_sha256": "ba25115721bc9decab6c4699520664b390aa50140310fd91004a3f55f08289fb",
+      "mdz": {
+        "page": "01254.jpg",
+        "sha256": "5f1e12d025f6ad20d643b8016a2e9f5aa30d411f1f330cfbc9d0c0d20981829d"
+      }
+    },
+    "hebrew/john1/000039.png": {
+      "hf_sha256": "d744a4ca47f830f418d0f7b497f2ed8b6ac0dd7683d1946ef4569f7a52749a2c",
+      "mdz": {
+        "page": "01256.jpg",
+        "sha256": "4378ce8064c5d0cdba17a09f0870c432bf2635ebf4fcdedc27c4e06b38a47ecb"
+      }
+    },
+    "hebrew/john2/000002.png": {
+      "hf_sha256": "7355a24feeda514ff1061dc4725d97f5931415e7d0ede88c6c6d4ea4e7ccdd02",
+      "mdz": {
+        "page": "01260.jpg",
+        "sha256": "ea9f6a9e11dc36669944e5db5ac3e49cdba4f23cc616dcae617918dc643ecf02"
+      }
+    },
+    "hebrew/john2/000004.png": {
+      "hf_sha256": "a767b6f8ea79ded68dc79a60b3cf5a2cc0cc7100a6177bef977029b3102c6cee",
+      "mdz": {
+        "page": "01262.jpg",
+        "sha256": "a8a840a9f03951d49aa5f41b55f467b8fc483c8baf30ca1d1774ecc0bb563941"
+      }
+    },
+    "hebrew/john2/000006.png": {
+      "hf_sha256": "9c528a98e90fd1acb0bf984a2a8cbaae313abd4fd39f1cbcfdda9ee9337d6f53",
+      "mdz": {
+        "page": "01264.jpg",
+        "sha256": "cf6e59e911728998dc43584f2d4d6fdee1ddc9a8fdf17e378ae35c14c0e534e0"
+      }
+    },
+    "hebrew/john3/000002.png": {
+      "hf_sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e",
+      "mdz": {
+        "page": "01268.jpg",
+        "sha256": "776e463d182f5d1c35a5baac8afce49383af2e89bb025e8cb75e8f3e5a452937"
+      }
+    },
+    "hebrew/john3/000004.png": {
+      "hf_sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b",
+      "mdz": {
+        "page": "01270.jpg",
+        "sha256": "fec0cfcba8a4bd9ad9f0c8a2cba6e486755032526713541d3831b6205ad26166"
+      }
+    },
+    "hebrew/john3/000006.png": {
+      "hf_sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103",
+      "mdz": {
+        "page": "01272.jpg",
+        "sha256": "c45242d0498f89b45385acb3ce057cd22a24e3255a74dc372b58257390ee44e7"
+      }
+    },
+    "hebrew/jude/000002.png": {
+      "hf_sha256": "96652d8bafb538083d3f51646963fc413d4c60f9f2e325913ffcca8b22c93a4f",
+      "mdz": {
+        "page": "01276.jpg",
+        "sha256": "9ef10ac7551dc75b2391762c6505fba45c8910cf088fa6b8acb63c66d1bbc246"
+      }
+    },
+    "hebrew/jude/000004.png": {
+      "hf_sha256": "3b889d586e83e0276e05c83c00361d24fab4ebafb43f90bfdce1ac6d68e9ddaf",
+      "mdz": {
+        "page": "01278.jpg",
+        "sha256": "fdb3253051b4a69c47e32337b68f08f510b7e89d65a2be29dd3332abce2789b5"
+      }
+    },
+    "hebrew/jude/000006.png": {
+      "hf_sha256": "a4a14cab72b1edc8b721ed48950a959c401078c0d0bcdc2a7861c3560b2b61fb",
+      "mdz": {
+        "page": "01280.jpg",
+        "sha256": "a83c02e6366aaf528863b23f61c10e9cc65a77597524a9ec587ab22c91e41c63"
+      }
+    },
+    "hebrew/jude/000008.png": {
+      "hf_sha256": "5c8008e66eecc426267d8c71d51874cb33b20d4b4b4b7c1e9d0dfa46031279d6",
+      "mdz": {
+        "page": "01282.jpg",
+        "sha256": "32493ef44a1ec5c3375a08e2265e3018feb575e4dabcb119b06d97e1fe308814"
+      }
+    },
+    "hebrew/jude/000010.png": {
+      "hf_sha256": "6f8b07309284a1c62060661f44e18c7b3a2af77f73e0ddd6240cf954794cf621",
+      "mdz": {
+        "page": "01284.jpg",
+        "sha256": "3ca7be8b9a51e818b0fd69ec444def107e01752021e3a750e2aced04da2be673"
+      }
+    },
+    "hebrew/peter1/000002.png": {
+      "hf_sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9",
+      "mdz": {
+        "page": "01156.jpg",
+        "sha256": "6264a2b3b7a655707c82f8f3272f86f9a79673e1f9dbd035dd35a1aef9ef0699"
+      }
+    },
+    "hebrew/peter1/000004.png": {
+      "hf_sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67",
+      "mdz": {
+        "page": "01158.jpg",
+        "sha256": "9ec527811571fa44df750980018fba9e6ba634c8043c9a4ccd1360b31cfaa04e"
+      }
+    },
+    "hebrew/peter1/000006.png": {
+      "hf_sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477",
+      "mdz": {
+        "page": "01160.jpg",
+        "sha256": "a22e81bc48557c24cc4dc197449497c80309957887d966a49ac66012f0dd59f1"
+      }
+    },
+    "hebrew/peter1/000008.png": {
+      "hf_sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592",
+      "mdz": {
+        "page": "01162.jpg",
+        "sha256": "7e1d60b337a7056009f0772c740a150899588147d1adecb8dba760d802b45367"
+      }
+    },
+    "hebrew/peter1/000010.png": {
+      "hf_sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c",
+      "mdz": {
+        "page": "01164.jpg",
+        "sha256": "14d1bd04a1df65ef46646d0aae7a81535b4edd4de788addd843c44e79066f182"
+      }
+    },
+    "hebrew/peter1/000012.png": {
+      "hf_sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72",
+      "mdz": {
+        "page": "01166.jpg",
+        "sha256": "4f5b7304991a4558d415945084952e293378a7c1b83956985b8537ee69697613"
+      }
+    },
+    "hebrew/peter1/000014.png": {
+      "hf_sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2",
+      "mdz": {
+        "page": "01168.jpg",
+        "sha256": "77765c10a0928566db95d062e4fa1ce964a07a3fe3e692fe08e0cb28e53eb6bd"
+      }
+    },
+    "hebrew/peter1/000016.png": {
+      "hf_sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88",
+      "mdz": {
+        "page": "01170.jpg",
+        "sha256": "40d7eb76df03d586f4c0b56caa05f1c6dfbae049edf0b2bcceef05c10b401ace"
+      }
+    },
+    "hebrew/peter1/000018.png": {
+      "hf_sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295",
+      "mdz": {
+        "page": "01172.jpg",
+        "sha256": "8055041d3b34cd1c40f840413557065893f8ff2500e93aa90ecd92b02f2800bb"
+      }
+    },
+    "hebrew/peter1/000020.png": {
+      "hf_sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea",
+      "mdz": {
+        "page": "01174.jpg",
+        "sha256": "6a1d5efa8750188c92946b9bbe9401104dc58c4c202444c569bdeae2cc668d08"
+      }
+    },
+    "hebrew/peter1/000022.png": {
+      "hf_sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b",
+      "mdz": {
+        "page": "01176.jpg",
+        "sha256": "a462e78595c222fbd254d66194db593a12395073fe909c207d630612282d0a16"
+      }
+    },
+    "hebrew/peter1/000024.png": {
+      "hf_sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b",
+      "mdz": {
+        "page": "01178.jpg",
+        "sha256": "9c793616b8073ea0a18222dcb4f296d007b121825ae0b655cb28aeffd2b1a515"
+      }
+    },
+    "hebrew/peter1/000026.png": {
+      "hf_sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191",
+      "mdz": {
+        "page": "01180.jpg",
+        "sha256": "968272d6a9df1b4bf3b54e93a3148fb3d57c9a41fd5de0e0ce070a8d16544e74"
+      }
+    },
+    "hebrew/peter1/000028.png": {
+      "hf_sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e",
+      "mdz": {
+        "page": "01182.jpg",
+        "sha256": "900e43670fa62963b99c28f7924256cf2e872ca7616112eb1fa03e0b59cba69d"
+      }
+    },
+    "hebrew/peter1/000030.png": {
+      "hf_sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9",
+      "mdz": {
+        "page": "01184.jpg",
+        "sha256": "66973125263560872179068c664345f8307cbdcc7e0ed0501c62d5285f81f144"
+      }
+    },
+    "hebrew/peter1/000032.png": {
+      "hf_sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7",
+      "mdz": {
+        "page": "01186.jpg",
+        "sha256": "29cfc0dcf70f8dd4996b830ccf1b07594153cdbaef9ea095ded4d78fd8599c04"
+      }
+    },
+    "hebrew/peter1/000034.png": {
+      "hf_sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b",
+      "mdz": {
+        "page": "01188.jpg",
+        "sha256": "b4e53cb30b8fc081808cf595f50f219bae3905172f9cb2fd215797a2928c111a"
+      }
+    },
+    "hebrew/peter1/000036.png": {
+      "hf_sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563",
+      "mdz": {
+        "page": "01190.jpg",
+        "sha256": "e213cbc1b516eaec0fda8376c21ca5113fbaef84e3e68d9228e77d965f97f3a3"
+      }
+    },
+    "hebrew/peter1/000038.png": {
+      "hf_sha256": "2ba8434413d46e763fe7baf2177f1a9c68d8096793829f76dac86a27ea60b746",
+      "mdz": {
+        "page": "01192.jpg",
+        "sha256": "4c6ef234d71953fff728b77f8b55270eb5edfd331bd9d8198b345abb245dd07a"
+      }
+    },
+    "hebrew/peter2/000002.png": {
+      "hf_sha256": "2d558ff5f9bcbd6cbaf37e0f96a7db976bd3cb546bc3b9e7cf7ec407f9c61a6e",
+      "mdz": {
+        "page": "01196.jpg",
+        "sha256": "1ff28a3e52c602e26f339dcce79277ba7fb85274505865b50f587ca89984dad0"
+      }
+    },
+    "hebrew/peter2/000004.png": {
+      "hf_sha256": "6f559e119b2199b61783d1eeb119ba80045d710e76257dc151740c8f13492ebd",
+      "mdz": {
+        "page": "01198.jpg",
+        "sha256": "94ea92dc72d5bcd938508d1dfc27a160889bddc90ba835e9dc966dec061287a0"
+      }
+    },
+    "hebrew/peter2/000006.png": {
+      "hf_sha256": "ca81a4e5136d8c6648eb9fd3ed289e03cda450531a5a87b5638f9c2f52076c2d",
+      "mdz": {
+        "page": "01200.jpg",
+        "sha256": "39344e94949a0997fadb359f974ddbbe4132fdec62ada152a5d88bf882d6c1de"
+      }
+    },
+    "hebrew/peter2/000008.png": {
+      "hf_sha256": "c825822fb7f925763f576d0e8e2a417162f5492701efb2607e684733a31ebf66",
+      "mdz": {
+        "page": "01202.jpg",
+        "sha256": "37cfe1aa6c758e6d9a733ac4202d9e6d3c62d88da0df7c96e8230a89d9bf0990"
+      }
+    },
+    "hebrew/peter2/000010.png": {
+      "hf_sha256": "3d2956536bff652374b1b8a931486447d4cb9581b1fb846d0116094b609e6f69",
+      "mdz": {
+        "page": "01204.jpg",
+        "sha256": "e5c4f77ba8e9cbccb32a8cb9bb44132d87e0ce6a18dd8464c61adb2ecad0963a"
+      }
+    },
+    "hebrew/peter2/000012.png": {
+      "hf_sha256": "995254b954b92751e03ad02d7be9d6a3acebf86ff5d4afec174457056e3c5509",
+      "mdz": {
+        "page": "01206.jpg",
+        "sha256": "017cedb659f3ad50760a0ad76982c646a62570e5fc0b683e3de6e92bcef0fa51"
+      }
+    },
+    "hebrew/peter2/000014.png": {
+      "hf_sha256": "c5f7f65ea3032f20363788730ca24ed68a045f85f445f6c47ed2813ec35e4c6c",
+      "mdz": {
+        "page": "01208.jpg",
+        "sha256": "d299c234eab9fdc4b612b02af8a79fe6b8145b727cff8f535485a5257afd92a6"
+      }
+    },
+    "hebrew/peter2/000016.png": {
+      "hf_sha256": "284b412c9badc383565d4c4a18a870d480e2fff4d0fe1422c84fa0632873ae63",
+      "mdz": {
+        "page": "01210.jpg",
+        "sha256": "27c315fe02f5cc5f3fa6478b50811acb8aca4061ede32baf73c4702feca1b78a"
+      }
+    },
+    "hebrew/peter2/000018.png": {
+      "hf_sha256": "f5b8f7860529ce14fc8ef103e5490d2a565010acc7edd330f3f3e4c6a1bb7c75",
+      "mdz": {
+        "page": "01212.jpg",
+        "sha256": "0057dcf1e2c05f4b5067720a7ce2d0494fb3c16075d28dff84d66e1e9606cd1c"
+      }
+    },
+    "hebrew/peter2/000020.png": {
+      "hf_sha256": "f075773c4619ad3c11a66a6a1deef404f23f7ffd41f1a664e04cd50ed419d3d1",
+      "mdz": {
+        "page": "01214.jpg",
+        "sha256": "be62ff58a4e8238a7f5747b152a5bdc26d70c3b12167d05c8619d5b5f91da4b9"
+      }
+    },
+    "hebrew/peter2/000022.png": {
+      "hf_sha256": "dfd2f05af8c467cc77c9da7908e7f8da44d91965c5be99515ef5c0b22e68d5c8",
+      "mdz": {
+        "page": "01216.jpg",
+        "sha256": "482ec0bd4bfa9654fabc547f2b0b55c3c4c94781123dbb962bb45238bb1e998b"
+      }
+    },
+    "hebrew/peter2/000024.png": {
+      "hf_sha256": "2ce35968c4c72c15c2007b182924c23a6d7f13e68f3f897dd5a3159977a131e8",
+      "mdz": {
+        "page": "01218.jpg",
+        "sha256": "ad955bb6b746cbe3b23a3f705abf705cc80cba1f4b2526b58894aac775cb23e0"
+      }
+    },
+    "hebrew/philemon/000002.png": {
+      "hf_sha256": "2d70b0843871ca9955e34afc739cb9a0b734c00f16048db06316f9243b694e3f",
+      "mdz": {
+        "page": "01002.jpg",
+        "sha256": "a6b1fa31891bd694ad616b03c4cec411b8bdc78e5dd173a294478736355555d0"
+      }
+    },
+    "hebrew/philemon/000004.png": {
+      "hf_sha256": "023fa7e45854c83647aceb85117908a912450958aaea7471fb980d4b882ea377",
+      "mdz": {
+        "page": "01004.jpg",
+        "sha256": "6d45a6adb4dabc89aa7c49778ca6d6263c46cb73a7b9ace16947dd3c75c41a0c"
+      }
+    },
+    "hebrew/philemon/000006.png": {
+      "hf_sha256": "2a2be25d94aba26f3d076ada3dc2a6ca6b887a835ec3cc5d8476a497dd180a96",
+      "mdz": {
+        "page": "01006.jpg",
+        "sha256": "281bf32201c1e7d8fbbfef385bd014906fb9b0bd33e9fa50a7f3168d71c412e1"
+      }
+    },
+    "hebrew/philemon/000008.png": {
+      "hf_sha256": "069921718fe901d0d8febaa492e7aa8f66e056a843445e7329f5016942d98d93",
+      "mdz": {
+        "page": "01008.jpg",
+        "sha256": "b02f1c18c3c1d0c79a069a4c5e5752c05d2892ed8a7e225f23722d991f707710"
+      }
+    },
+    "hebrew/philippians/000002.png": {
+      "hf_sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614",
+      "mdz": {
+        "page": "00798.jpg",
+        "sha256": "9194f081acf15d6fbfc3a2783ab6a143d756b98e5eb2b5befaf034dc5283c32f"
+      }
+    },
+    "hebrew/philippians/000004.png": {
+      "hf_sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a",
+      "mdz": {
+        "page": "00800.jpg",
+        "sha256": "d877c238295bec9ca037967828ab899dd9d728e8ee6ef0be999fc4e5a88b5465"
+      }
+    },
+    "hebrew/philippians/000006.png": {
+      "hf_sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad",
+      "mdz": {
+        "page": "00802.jpg",
+        "sha256": "f01c13c4e57304168c22a417e513e2b9a4e86910c18d949d0ccd048b981b27d2"
+      }
+    },
+    "hebrew/philippians/000008.png": {
+      "hf_sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c",
+      "mdz": {
+        "page": "00804.jpg",
+        "sha256": "c20b9275f292585ce59875bda82c73bab255502f72ff9157cadc981ed044e1dc"
+      }
+    },
+    "hebrew/philippians/000010.png": {
+      "hf_sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c",
+      "mdz": {
+        "page": "00806.jpg",
+        "sha256": "7aa16fb5f105b65f497aef41bc13939dcd899a1020f9621e18b26ac464d81006"
+      }
+    },
+    "hebrew/philippians/000012.png": {
+      "hf_sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39",
+      "mdz": {
+        "page": "00808.jpg",
+        "sha256": "e1f67625f65c2c7ca82e8726747fc3b177c9467bcf3ff933396bb58b4147bdf1"
+      }
+    },
+    "hebrew/philippians/000014.png": {
+      "hf_sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7",
+      "mdz": {
+        "page": "00810.jpg",
+        "sha256": "957313e69dd42d3f454af89ff607d0af5612f16124d789f7da9727f799866a5f"
+      }
+    },
+    "hebrew/philippians/000016.png": {
+      "hf_sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab",
+      "mdz": {
+        "page": "00812.jpg",
+        "sha256": "75cdc357a0b5beb712b2c5985bb1b9a78cdbf4c1bc56e713671ca942674e4afd"
+      }
+    },
+    "hebrew/philippians/000018.png": {
+      "hf_sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097",
+      "mdz": {
+        "page": "00814.jpg",
+        "sha256": "708112ea2e8977d399ed80d7093239ab30c42e46058ce9f30529250e1117cb33"
+      }
+    },
+    "hebrew/philippians/000020.png": {
+      "hf_sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877",
+      "mdz": {
+        "page": "00816.jpg",
+        "sha256": "4794f11a16d08149759b34ca77af501437e1f68224cc3ed7b769e8954ad9b66e"
+      }
+    },
+    "hebrew/philippians/000022.png": {
+      "hf_sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456",
+      "mdz": {
+        "page": "00818.jpg",
+        "sha256": "7ef95f855c6404acd57c81b972af026cd2be0752d9c3920876167c2b2522eb50"
+      }
+    },
+    "hebrew/philippians/000024.png": {
+      "hf_sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f",
+      "mdz": {
+        "page": "00820.jpg",
+        "sha256": "bdae6aab118d549f4de0b22e5350723c3d3d93fe8548a768ddf290d3f6b2c402"
+      }
+    },
+    "hebrew/philippians/000026.png": {
+      "hf_sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476",
+      "mdz": {
+        "page": "00822.jpg",
+        "sha256": "f5a8f36c5f2e6f19715ce76e4f2ce9a303cbf091dcb684b1876825eb48432b24"
+      }
+    },
+    "hebrew/philippians/000028.png": {
+      "hf_sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c",
+      "mdz": {
+        "page": "00824.jpg",
+        "sha256": "72b929b9438273e8360c43cc83cf549ca0498770b59019debf567cf01e196e06"
+      }
+    },
+    "hebrew/philippians/000030.png": {
+      "hf_sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb",
+      "mdz": {
+        "page": "00826.jpg",
+        "sha256": "e5ca3984fe41a4a11a5d92535f0b7c31e156259e6ddeb71f4a1426b60b23fb1f"
+      }
+    },
+    "hebrew/philippians/000032.png": {
+      "hf_sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2",
+      "mdz": {
+        "page": "00828.jpg",
+        "sha256": "a71e9996fd71e6e5413a1f7570304c0ae0ef6d4a095d6f35550ad63da45c2415"
+      }
+    },
+    "hebrew/philippians/000034.png": {
+      "hf_sha256": "1c9d3cc3c9ca2582cfafb3cfc53091f34fb436aa1235dcbd5d36ad017a363ab4",
+      "mdz": {
+        "page": "00830.jpg",
+        "sha256": "420777b9cee5fa9630b5cba703cd78eb40e3d30227a4d90a6c8320277997fdc8"
+      }
+    },
+    "hebrew/revelation/000002.png": {
+      "hf_sha256": "bd1a291b1e7eb80833189cf929eb4228e55ccb0646fb671719896ba2cab509cb",
+      "mdz": {
+        "page": "01288.jpg",
+        "sha256": "b86b0cfa8920c4404a52d67ea5f1cb8becd81f9be32047409f7da7120c58b54e"
+      }
+    },
+    "hebrew/revelation/000004.png": {
+      "hf_sha256": "19179643227d107e8b0ab99359b692012aa82db4f786379ccb2fa03a80e468fd",
+      "mdz": {
+        "page": "01290.jpg",
+        "sha256": "bfe810f333224937fc05e91038995988820cf6bf71d02c66d21344bd0ed1af5d"
+      }
+    },
+    "hebrew/revelation/000006.png": {
+      "hf_sha256": "77d4871241e12012e368e65d8994631f5cb3c55ab27bd4049dab8fd35996c678",
+      "mdz": {
+        "page": "01292.jpg",
+        "sha256": "17b685388bfcca399818976faa4bf8bc532f1200e4ccec3c332cbe66ffa13786"
+      }
+    },
+    "hebrew/revelation/000008.png": {
+      "hf_sha256": "96e125235c1998274622141f9cef3ab8a66f6789b42d82372946b48802dd262d",
+      "mdz": {
+        "page": "01294.jpg",
+        "sha256": "f88b71c49082b88ff24b0e2d88827c7bb16ebdb613ebbfe03a7d9f4ab41ac80c"
+      }
+    },
+    "hebrew/revelation/000010.png": {
+      "hf_sha256": "62b4d7739c12b8bf4d13a00b3af84c4978b5d9d5a39c91624c9abc671e5e2c43",
+      "mdz": {
+        "page": "01296.jpg",
+        "sha256": "9e12707441a300006e69d798baf36d982b6c7bcb52fca04adc130494f0514b0d"
+      }
+    },
+    "hebrew/revelation/000012.png": {
+      "hf_sha256": "58b0d2a7269b598f2909bbbdffe9dfa8d72f5d36eb1565221413716db4741ce4",
+      "mdz": {
+        "page": "01298.jpg",
+        "sha256": "198a3571380a8dad85ac1222b0f5f6e42b1f5865265e153f94134a355264f162"
+      }
+    },
+    "hebrew/revelation/000014.png": {
+      "hf_sha256": "e57417d2b19344869a03a880be377f77116ef25b3cf5f910ad711e3a049a8024",
+      "mdz": {
+        "page": "01300.jpg",
+        "sha256": "8205911851c9dc1e67e3809fe7d02cb4508ebf72c631f394363fe21a5c26fa2b"
+      }
+    },
+    "hebrew/revelation/000016.png": {
+      "hf_sha256": "590474f0ed4f3cfad703b300ac9da4826189004299e299bb9c8f5883b3ade451",
+      "mdz": {
+        "page": "01302.jpg",
+        "sha256": "ccd23397f625ce7572ff948ae2722283c325f5129db636a89656046a6a240a81"
+      }
+    },
+    "hebrew/revelation/000018.png": {
+      "hf_sha256": "7a0979eeb467a15b731c5747d750cce1b774799bba5a2e6774aeb26047ee1fd9",
+      "mdz": {
+        "page": "01304.jpg",
+        "sha256": "09a58b42b1961ab2f8f14f35387f8b0339624e9d4a85ca09c5557002e2ce1df2"
+      }
+    },
+    "hebrew/revelation/000020.png": {
+      "hf_sha256": "8da408d2b15a308ea58609152a463e08e71d1fff265e6cb0dc7b035abf2064a8",
+      "mdz": {
+        "page": "01306.jpg",
+        "sha256": "61cdb956c6169364f25a8b840cf6f75730971c54eae5890c9bff8d3da9ca1e57"
+      }
+    },
+    "hebrew/revelation/000022.png": {
+      "hf_sha256": "653801e6e7def4d179e41713b94c7a18e25aa973b8164909ea56ca5bbf20b726",
+      "mdz": {
+        "page": "01308.jpg",
+        "sha256": "7265597c5bb9ac87dde8aaf499cd56fa74bf1cba238e0152674ca1a4b03c2900"
+      }
+    },
+    "hebrew/revelation/000024.png": {
+      "hf_sha256": "fd51c1b6a53b3906fa23a87ef307a629dd7f00b49de0b6c88b209f8857b9b34f",
+      "mdz": {
+        "page": "01310.jpg",
+        "sha256": "100aea5f600beff974ca504b04cf288381028cda1597351bca4520d3541fbe3b"
+      }
+    },
+    "hebrew/revelation/000026.png": {
+      "hf_sha256": "8712390a228814735348aecdc78be47f88100857a5939afa3e5237884e2f7eec",
+      "mdz": {
+        "page": "01312.jpg",
+        "sha256": "334cad39c0285041a7ab08cf8082504d8b36a357b553796448a28cddff9f9943"
+      }
+    },
+    "hebrew/revelation/000028.png": {
+      "hf_sha256": "bed900fcdaa80ca762fa116dd94105903b749f37cabd0f5ce4dba5a22c47a949",
+      "mdz": {
+        "page": "01314.jpg",
+        "sha256": "4e85801c5fd6218e55e385e6d29a24bb8f73a1d1566579f4bdfdb6a866a53657"
+      }
+    },
+    "hebrew/revelation/000030.png": {
+      "hf_sha256": "e73578a0e9dcfe728e041169f1e36e91f348e59d5947193d4a5e04cad6069cdb",
+      "mdz": {
+        "page": "01316.jpg",
+        "sha256": "02378e1e17f432112987bca988d32cedd3fa847efa7da2315508ff13bb8a32c1"
+      }
+    },
+    "hebrew/revelation/000032.png": {
+      "hf_sha256": "363041231f9aad2c648ad74793bd0cbe8ac1271e31b78680ab7c2b6c31926e7c",
+      "mdz": {
+        "page": "01318.jpg",
+        "sha256": "6455c1d3bda66e26db369b054b361ea6f68fa395ef2cd6a4453894bb90589468"
+      }
+    },
+    "hebrew/revelation/000034.png": {
+      "hf_sha256": "d5715eb603a234e77d650a238163cd061a11b0f968dc906467e01742147a2854",
+      "mdz": {
+        "page": "01320.jpg",
+        "sha256": "5a8be4a902ec84815550a3fb73b1f78a5a0caa772c35b534a901f2694a602c47"
+      }
+    },
+    "hebrew/revelation/000036.png": {
+      "hf_sha256": "411359ad80ad3850210659c2665fe3249d192692f3bb64916579d5c4819010ef",
+      "mdz": {
+        "page": "01322.jpg",
+        "sha256": "92cc3be64744cf330c91178ea84f62d07f745538ef53912b7664eca62fa68463"
+      }
+    },
+    "hebrew/revelation/000038.png": {
+      "hf_sha256": "197bcfe563ddf433783c89bc467f4b370de0d6b91ba08ea0ac33db6df2b3fb1b",
+      "mdz": {
+        "page": "01324.jpg",
+        "sha256": "44d5791c54a973a56c838e134fd935982a06a07744e203af208abd24f0f5a745"
+      }
+    },
+    "hebrew/revelation/000040.png": {
+      "hf_sha256": "6f3d7f49358b164792c184f7d47a97b5247cbc02ed19ee73957787d5077da00a",
+      "mdz": {
+        "page": "01326.jpg",
+        "sha256": "fc3b4634cd4bc75b0dcecd867f8290b035fa446a061ad0fc3831ee2decc7551d"
+      }
+    },
+    "hebrew/revelation/000042.png": {
+      "hf_sha256": "462fab2067af3726fd61435c6e0c3df3e8a492e8846c5f635e5020ba9bd20456",
+      "mdz": {
+        "page": "01328.jpg",
+        "sha256": "e964bfaa4b2135ee8c8f6040c32e5f62342874536f9262c1c41d76e7636bac7b"
+      }
+    },
+    "hebrew/revelation/000044.png": {
+      "hf_sha256": "4d386fb983e43a60af0ef9079ca3469da14535e43744f8176d5669fd9c7e7636",
+      "mdz": {
+        "page": "01330.jpg",
+        "sha256": "b25de484edefda8a83b01240e9d5fc565b15fa40aed17491714c3fd212457199"
+      }
+    },
+    "hebrew/revelation/000046.png": {
+      "hf_sha256": "6324eec0b32d22b3521ebe947d434f9dd7a122db3c0be4c9e55628eb5486d950",
+      "mdz": {
+        "page": "01332.jpg",
+        "sha256": "89133ee1296d45b6240d6b81f2c20074f2728ce5c48b0002d2cc2ec3e03e6bbe"
+      }
+    },
+    "hebrew/revelation/000048.png": {
+      "hf_sha256": "7b5eddebdc629b2cafb731e88dd896dde76870e437f1182cbd090bfe8b22c70c",
+      "mdz": {
+        "page": "01334.jpg",
+        "sha256": "1b0f7c1cecfe33cbb2bb48ba1b376873294fc4693bba47a5072e9b14dfdf7167"
+      }
+    },
+    "hebrew/revelation/000050.png": {
+      "hf_sha256": "e7e4e97a74d4103008f9e1871310082eccea18aa46f0540d6cff36060de5ffb3",
+      "mdz": {
+        "page": "01336.jpg",
+        "sha256": "d7c054df50f40f6dcb7c837b6edad573bbcdb454df3f8ac334ad8aa746f31503"
+      }
+    },
+    "hebrew/revelation/000052.png": {
+      "hf_sha256": "55daccdc83dd080ea7ac2549cc897b037b6419357d6ae18913a9327c472533e6",
+      "mdz": {
+        "page": "01338.jpg",
+        "sha256": "53064ed44d68c0c965d6835d35649b19c9adad36397e734b973bb772214ec498"
+      }
+    },
+    "hebrew/revelation/000054.png": {
+      "hf_sha256": "69297c597a702f58c2308130eedfac169f93d3b82a768f6f49b5c484eb8f2d41",
+      "mdz": {
+        "page": "01340.jpg",
+        "sha256": "19590827f547ac4a4300bd2c2d728a934b70d125f711648718065fbc15051bff"
+      }
+    },
+    "hebrew/revelation/000056.png": {
+      "hf_sha256": "b91f62b582ed011a845d94d845bdea1b626cf4218d37e42eb530d55f5a08f115",
+      "mdz": {
+        "page": "01342.jpg",
+        "sha256": "c4e045bbd7ab07c6f3d4bc44d3b1966d7f8fd5ccc9eed27fbdc878b8a4b65635"
+      }
+    },
+    "hebrew/revelation/000058.png": {
+      "hf_sha256": "b0c1cadc0a0efadb5492d074001f2498f2608b5618de417d606f95bc239c4980",
+      "mdz": {
+        "page": "01344.jpg",
+        "sha256": "3254a2b3a918778a4a9b128634ebae2b3257b148a974716c9662e66776d04ae1"
+      }
+    },
+    "hebrew/revelation/000060.png": {
+      "hf_sha256": "39bc27d00b60b09c5f4f96864799c5adf3696bffc317d73fe8ce2794c4307557",
+      "mdz": {
+        "page": "01348.jpg",
+        "sha256": "8c82a20ebc78735dfe63f85f7d6fb55bef6181d72264ac11b7cc600ac555e83b"
+      }
+    },
+    "hebrew/revelation/000062.png": {
+      "hf_sha256": "9cedfc83fef87bc8313a5a97d954244a4c5417ae9b01791150bfff613f9ec78f",
+      "mdz": {
+        "page": "01350.jpg",
+        "sha256": "d20760f3cb17c965a89d8fa8612dc39b735ba14ada94f1c034943e5eee155926"
+      }
+    },
+    "hebrew/revelation/000064.png": {
+      "hf_sha256": "ed9514d458ea9a4f4da7b6a4a77ede4384e370223cc0b15327ab0a7d5d2fa161",
+      "mdz": {
+        "page": "01352.jpg",
+        "sha256": "5b8d95ecd0a8af9df2eef1d754520f908a179e96efcedb2e50fcbec4016c78d3"
+      }
+    },
+    "hebrew/revelation/000066.png": {
+      "hf_sha256": "28f505026ada9bd8775ab1be4daecceef20e7546b0c2a85f17c43ac184aef403",
+      "mdz": {
+        "page": "01354.jpg",
+        "sha256": "e4b08603904858b80aab4dc127653e87b796710140fb17965445aa1d2b354999"
+      }
+    },
+    "hebrew/revelation/000068.png": {
+      "hf_sha256": "5fc8bf318f0a38a581b1341c766a2fbf835c5da5412e2d00567ecfbf3f601f01",
+      "mdz": {
+        "page": "01356.jpg",
+        "sha256": "7d82f5a16956eab0aee5b36a9f66c240aac63007314a831b09d62ef0828acbd2"
+      }
+    },
+    "hebrew/revelation/000070.png": {
+      "hf_sha256": "96071591cb3a35b5a607e4b4f4c5a16a234340f9a9c56f5b1ac107afc81628d6",
+      "mdz": {
+        "page": "01358.jpg",
+        "sha256": "95cc0cf4df2c90d195242e289b4ea9c628cf5cc64219fe10eefd0dcc0e900556"
+      }
+    },
+    "hebrew/revelation/000072.png": {
+      "hf_sha256": "76affac97e58a1d96be5e243c85c937cc9bdf8ae8ea4492c2c05ec638c57458c",
+      "mdz": {
+        "page": "01360.jpg",
+        "sha256": "5eb477180c897328c702d0f7c58b44723b674942dca5ab1b2b674adee73bd4f9"
+      }
+    },
+    "hebrew/revelation/000074.png": {
+      "hf_sha256": "274f6a43e3ee4de1c8a29bc4f8cc6628f5f9c7d41487a3dee23f0d4ec2f65c28",
+      "mdz": {
+        "page": "01362.jpg",
+        "sha256": "28fb82880e39582e31b771a6c65e2dde7282efcf72ff9095375075ebbd5261bf"
+      }
+    },
+    "hebrew/revelation/000076.png": {
+      "hf_sha256": "53f5bcef2a086cf5718df91ff913887e283b779be387bec171a723f1006906f7",
+      "mdz": {
+        "page": "01364.jpg",
+        "sha256": "0368b4cfb36c1051727dc14ed6f18fe6f8a1b5853c50a2dfba02a83702b3b86b"
+      }
+    },
+    "hebrew/revelation/000078.png": {
+      "hf_sha256": "0585732f4f72caaf323f3ea564e522851d979418512fc2cb8e9cbf922890a389",
+      "mdz": {
+        "page": "01366.jpg",
+        "sha256": "7265458bce16f38c098c34b94141281e4bf5a4e7147293d6aaec7ee639ccb1ff"
+      }
+    },
+    "hebrew/revelation/000080.png": {
+      "hf_sha256": "8629e7354caf740de0a0de19bede364b77a15d30eb910e8152a65a1547784511",
+      "mdz": {
+        "page": "01368.jpg",
+        "sha256": "4148ba2e28816341de8a17bed047134dbfa97a8cea413da0021b3bddd7aa2bb1"
+      }
+    },
+    "hebrew/revelation/000082.png": {
+      "hf_sha256": "d7c83b2bdbea269951c0990c7e9dd0c3212476c27c50c3c6879e5670c268ea28",
+      "mdz": {
+        "page": "01370.jpg",
+        "sha256": "65cbbce94073ce082b34cda5d6a17ffb96ae941743dd8f7d224ae821de9dc102"
+      }
+    },
+    "hebrew/revelation/000084.png": {
+      "hf_sha256": "4a0d35fc69868e3e16ca8fa888b06e3058419b7e2048cd2c133c20d54dbe3a7f",
+      "mdz": {
+        "page": "01372.jpg",
+        "sha256": "eff74abb282526bf5ec6f6c06e79e329621d07c2873b3036846f8bed3ed18493"
+      }
+    },
+    "hebrew/revelation/000086.png": {
+      "hf_sha256": "fa902885cfc3a4ade69feb80bac2324f44d68aa2c04fe4e834cbf78c3956ce39",
+      "mdz": {
+        "page": "01374.jpg",
+        "sha256": "cbfa9bf194f3618ef276b23bdb2ce4fdf06c63375c2750f3e2fb6101db189c7b"
+      }
+    },
+    "hebrew/revelation/000088.png": {
+      "hf_sha256": "de7e81375edefc9e49bd245524648977052c50fd2f4f92b0123be991bf5323ef",
+      "mdz": {
+        "page": "01376.jpg",
+        "sha256": "23c4270aeb6540869efd493ec35c21d07d83486fe1d0615f3f7a84291137cf09"
+      }
+    },
+    "hebrew/revelation/000090.png": {
+      "hf_sha256": "24102026bb6baca782bd0b16bb00c904f8f2f176c1e1881bc3531d9f27bec31b",
+      "mdz": {
+        "page": "01378.jpg",
+        "sha256": "a1579b50ff918cae8b3e2af73646a5f2c1cf51237136bb57eac3bff9beba2374"
+      }
+    },
+    "hebrew/revelation/000092.png": {
+      "hf_sha256": "83ff60c642be173ee79aed997dde3748551f936a854843c051392d12dc8d269e",
+      "mdz": {
+        "page": "01380.jpg",
+        "sha256": "0ce48b64698ef2bf2766cedd74985ad5c68f642c3c47dc6f0b27945dd6490eb5"
+      }
+    },
+    "hebrew/revelation/000094.png": {
+      "hf_sha256": "a7af3fbbd8ec9ecfeb0b1259ec6264e25bc020ff714925399d6a21aeb19e6995",
+      "mdz": {
+        "page": "01382.jpg",
+        "sha256": "32a7b70176ecb4c56e9ceb9a83e27c481f04cf6ff60b05e65f014e9bd009cd42"
+      }
+    },
+    "hebrew/revelation/000096.png": {
+      "hf_sha256": "820aa04b783045dad4379cd866f1348b875e2a65a8abf0c20c96690b59f6546f",
+      "mdz": {
+        "page": "01384.jpg",
+        "sha256": "b1c726facffdbd2ff23795ca600b2243738e0ec5325caf141e1071e9c3ccdae3"
+      }
+    },
+    "hebrew/revelation/000098.png": {
+      "hf_sha256": "48cb714bb2eeb9f23fc2edde1eb0a65fd98a3c4b15e3583346fbe9bafef048a3",
+      "mdz": {
+        "page": "01386.jpg",
+        "sha256": "75526a0f3c69ac75ef36702cf909014790ea842e342ad41ab8c3f7bf4c759ba5"
+      }
+    },
+    "hebrew/revelation/000100.png": {
+      "hf_sha256": "d21153c2983c51370bd86386b5bf026864a347ae80862937e0dc3ff70f176036",
+      "mdz": {
+        "page": "01388.jpg",
+        "sha256": "f74f87bc58472f4921bd1acda41f25c5417e0b53821ec31218f6ede5d302be10"
+      }
+    },
+    "hebrew/revelation/000102.png": {
+      "hf_sha256": "3521a26d0fa6f6b9b30fe2d50b97e1815ac0e25044763bac625d8212b106d046",
+      "mdz": {
+        "page": "01390.jpg",
+        "sha256": "ff410a0398bddb669f02943ee8c77bd5e2c9d1d06622cdf357584eb842c1283f"
+      }
+    },
+    "hebrew/revelation/000104.png": {
+      "hf_sha256": "6ccc8994d9a36b10b0fd37fa58c271bf28a47b8b8ace98316aee439ad26a23b3",
+      "mdz": {
+        "page": "01392.jpg",
+        "sha256": "cf2b5df62db0aeb32fa57e5bd8de2fa1a3059216424b37635f5fc79c8c634d17"
+      }
+    },
+    "hebrew/revelation/000106.png": {
+      "hf_sha256": "566343248b0f3d59c9c622fd2bd5a5cd602150a8dbfcfedd9452a0a40c6f08e1",
+      "mdz": {
+        "page": "01394.jpg",
+        "sha256": "15aaf8d225b3fc1634b23731f71d6ae64b4d3ea4910ea93418452aa071a21f28"
+      }
+    },
+    "hebrew/revelation/000108.png": {
+      "hf_sha256": "18f157be9782ac9c5fac2e022759f25896c7ed18909255ab89484500dade639a",
+      "mdz": {
+        "page": "01396.jpg",
+        "sha256": "06aaca2e8b42d122236a8a9402911fa5a5e56a251ce22c1067f47cff2c74b784"
+      }
+    },
+    "hebrew/revelation/000110.png": {
+      "hf_sha256": "4899b96ce65de90a08f30cce54b422250d89dbad615c16b73c2b786c36d5e665",
+      "mdz": {
+        "page": "01398.jpg",
+        "sha256": "cd800ffb616808cbb65adff180d009db8e2e65b2ce7e148c6562b1f40e69dbd5"
+      }
+    },
+    "hebrew/revelation/000112.png": {
+      "hf_sha256": "fa1f05bc2b93595f58cdc7bfab95cf54b686632a3a89d47c11bdcd33eaf4f2a7",
+      "mdz": {
+        "page": "01400.jpg",
+        "sha256": "c3bb8759e6a65c3a6f3afccaa98bb42393b9ff9f0038363331220e29fcf74da1"
+      }
+    },
+    "hebrew/revelation/000114.png": {
+      "hf_sha256": "32d7e8872bed46ae57b15ce2d898cd2e7c060d5ee7fda9d2d7ea68d8997c7409",
+      "mdz": {
+        "page": "01402.jpg",
+        "sha256": "5736e8af46d6a3e5b402cd3fdc65322b272d4e5d95558558b9197d54724d649d"
+      }
+    },
+    "hebrew/revelation/000116.png": {
+      "hf_sha256": "558015b77ec2f57c5dc7dafbefc226315695fef5cb2a4ee8ba0d7ba14f8d15ba",
+      "mdz": {
+        "page": "01404.jpg",
+        "sha256": "67b883ab6b80b7d52499af3cac2a03ab07f534e2c63262cea2c5eeaa1783b03f"
+      }
+    },
+    "hebrew/revelation/000118.png": {
+      "hf_sha256": "2033c79bfd334d3d5358e5a882c478be84bce977e5a09d9e7c91033eeb2a541d",
+      "mdz": {
+        "page": "01406.jpg",
+        "sha256": "0b571b5ccb0d8f96e9b0ef6b423281fbd955f0c650e19b1ee5c8b7f4bb6f2ae1"
+      }
+    },
+    "hebrew/revelation/000120.png": {
+      "hf_sha256": "1b6e81b23ae763d6cec88656be27470f4e3567b0afc296aaf585c4d21b96f61e",
+      "mdz": {
+        "page": "01408.jpg",
+        "sha256": "0e0818c5d5f00b7401805802dbcaa50c9ea50a355574f1f6ee1fbeb989600557"
+      }
+    },
+    "hebrew/revelation/000122.png": {
+      "hf_sha256": "b783c767ac0e2a6692770cd7efc5bd1a9010fa7051da47d192443a36904dbc78",
+      "mdz": {
+        "page": "01410.jpg",
+        "sha256": "66c4bf6b3ab54610563bedc9325be2d331424ff882f0cfe6175866850c9f0d53"
+      }
+    },
+    "hebrew/revelation/000124.png": {
+      "hf_sha256": "6f01a213d5035c8e6c217f69f7ca7785110d2e1483022cd3406cfbf978226d5e",
+      "mdz": {
+        "page": "01412.jpg",
+        "sha256": "4ec1d7a0c4949d902e849407dedec58a7713858260b54c19907fbcd932ff6570"
+      }
+    },
+    "hebrew/revelation/000126.png": {
+      "hf_sha256": "5a27c84f2f357c4a66106163e2192886961c0a01d9e4a5407e147d399bc40e2f",
+      "mdz": {
+        "page": "01414.jpg",
+        "sha256": "3fbc74b79cf749a6198f372dce90986c8141835544f4bdd3872c444d82bc650b"
+      }
+    },
+    "hebrew/revelation/000128.png": {
+      "hf_sha256": "849fbcb272fe88515c48ab980c6e6ecbed343d0f5c76bc014de3f93f04581574",
+      "mdz": {
+        "page": "01416.jpg",
+        "sha256": "c88f51fdbaaedbf309823388ab6d98ccf0f93fa6e48c6e10e9317f8f2416e7ed"
+      }
+    },
+    "hebrew/revelation/000130.png": {
+      "hf_sha256": "9572663561dbc9437eb7ac77c6ed6004c085a0e03219058bed1f1d388973b4ed",
+      "mdz": {
+        "page": "01418.jpg",
+        "sha256": "22306a0134433248ff4f4b85527770c0103531e382332a8f0fbdd9ae6c0b0d92"
+      }
+    },
+    "hebrew/revelation/000132.png": {
+      "hf_sha256": "4eae2d9958cb599122493b1233f490329af79a474d09103b3a5056b638173110",
+      "mdz": {
+        "page": "01420.jpg",
+        "sha256": "c6c2d345e555de19cf6135410aa62fcf5d0884216f06de3edbe1f62c6b7b4cdc"
+      }
+    },
+    "hebrew/revelation/000134.png": {
+      "hf_sha256": "523f2b6fa53ba3b58458ea2a956090f4e1ef1476f978152d483160b3077f866e",
+      "mdz": {
+        "page": "01422.jpg",
+        "sha256": "6296825e073915ace4d95215a6a3a187d91d7878d4697c385b2f7784ec51dbb9"
+      }
+    },
+    "hebrew/revelation/000136.png": {
+      "hf_sha256": "03c62aa6686c553561476c9cbd6f9376655bacb16f92ae1d822db474d3a39ec2",
+      "mdz": {
+        "page": "01424.jpg",
+        "sha256": "41969f90f2f54454f71417ec940e9203b44e2d3307aa4c8aead998979234bebf"
+      }
+    },
+    "hebrew/revelation/000138.png": {
+      "hf_sha256": "36779089c21a6c70edb99bf63b81f5503d904306bbb50a5fde40870a41ed2b09",
+      "mdz": {
+        "page": "01426.jpg",
+        "sha256": "3d166ca2772b339a7cad0cfd89b23f5855b7e50a24d7f5c26d073a0e9dc174b0"
+      }
+    },
+    "hebrew/revelation/000140.png": {
+      "hf_sha256": "dadeee5c08b26c73a24e62136f9a0b2dee4566b9b11fc0f73ad79173397796df",
+      "mdz": {
+        "page": "01428.jpg",
+        "sha256": "3b20e038c1f0603255dd7b343227f34d9f23d4c63c3b3ae6e5a3636245f23bff"
+      }
+    },
+    "hebrew/revelation/000142.png": {
+      "hf_sha256": "e5732a7a835d6715c2bad7605a029deadb470687b78d0cd3dad7012fc3b3dbc7",
+      "mdz": {
+        "page": "01430.jpg",
+        "sha256": "a9373d52c95eaea7b24f7af733f4091e23bae5a4e9f1b1fd1544a40a586cbe09"
+      }
+    },
+    "hebrew/revelation/000144.png": {
+      "hf_sha256": "16e26640f5f3a7f6f4afc904d4fb7c38fb03514b663361bab82e21b74d53a31b",
+      "mdz": {
+        "page": "01432.jpg",
+        "sha256": "fa73d82d7b60855ba33b61a80f530cbdbfbe57cfaea773f6220a9a54ba845f0e"
+      }
+    },
+    "hebrew/revelation/000146.png": {
+      "hf_sha256": "33d84a0ac8abdac75cfbcee82d818120d161055677b1ff2508246358997e703e",
+      "mdz": {
+        "page": "01434.jpg",
+        "sha256": "2084dd85f92a0850cee24a06b6150762f7407a0442fab8ba85dba686cf9e5c65"
+      }
+    },
+    "hebrew/revelation/000148.png": {
+      "hf_sha256": "0ced7f357f139c4bf2ac3fd664e29207f96192677b8e7f3683105e0479a9b4cf",
+      "mdz": {
+        "page": "01436.jpg",
+        "sha256": "081163d1d57a2cf12ab9430528040125842a62d62036c6be54a15024d17a8556"
+      }
+    },
+    "hebrew/revelation/000150.png": {
+      "hf_sha256": "d9a00335f22ebbbdf6805b4f6b3500ae82a285bc840fbcc33f80a1c0faebe599",
+      "mdz": {
+        "page": "01438.jpg",
+        "sha256": "32654d85206cfcdc28c8308e2463708c0259c969206c29a8509ca02098849bff"
+      }
+    },
+    "hebrew/revelation/000152.png": {
+      "hf_sha256": "d9a00335f22ebbbdf6805b4f6b3500ae82a285bc840fbcc33f80a1c0faebe599",
+      "mdz": {
+        "page": "01438.jpg",
+        "sha256": "32654d85206cfcdc28c8308e2463708c0259c969206c29a8509ca02098849bff"
+      }
+    },
+    "hebrew/romans/000002.png": {
+      "hf_sha256": "3a5972f41bbb8747d8dc0290d7eb6341ab5e6215c0f93a0791637f8c0ed712d0",
+      "mdz": {
+        "page": "00342.jpg",
+        "sha256": "4d399fcdd4f8e37d082e30a99d88075e1908143081538acb39d2d52b8b542b78"
+      }
+    },
+    "hebrew/romans/000004.png": {
+      "hf_sha256": "fbbb53fdab612d53b679919affdb93a318851ab5f19cf17a04adfe7dd5036993",
+      "mdz": {
+        "page": "00344.jpg",
+        "sha256": "a5051d541b33114f0743a2edb54171883c53616c070325a287af706c6bc3e7c2"
+      }
+    },
+    "hebrew/romans/000006.png": {
+      "hf_sha256": "d02f3f9aa5a3fc117b8bd1d118505e04542c08bba5b04221ee989415c1e9bd12",
+      "mdz": {
+        "page": "00346.jpg",
+        "sha256": "439f73a1b9a9360599e7f94486702aa0058ec0ae2eb15de6b4bfb1e5b858a2e2"
+      }
+    },
+    "hebrew/romans/000008.png": {
+      "hf_sha256": "eff5ee8a94d315ec15b7c714d9c5b8f566d524e72636435dec94f0262852251b",
+      "mdz": {
+        "page": "00348.jpg",
+        "sha256": "91dc8b4c795480f82c9f1c1e3b553d6311c7aa97b64590b4e84d791c7532fb4d"
+      }
+    },
+    "hebrew/romans/000010.png": {
+      "hf_sha256": "5640ef0be4ba142730e66d45a7f89b65edc0ba5b6370ef1e67455fda3d0fd61b",
+      "mdz": {
+        "page": "00350.jpg",
+        "sha256": "0e0f9d1b4a8e4702b504edc0cb270483cca15e070223186a622444f549766053"
+      }
+    },
+    "hebrew/romans/000012.png": {
+      "hf_sha256": "fd4a914665fbdb5833a0e1c27347f109e7fc573306ae90012e082e61e444bad4",
+      "mdz": {
+        "page": "00352.jpg",
+        "sha256": "b082a6a750c41a6629e8eee3796d1a9a24d2a380c3e96cb1907aa292bc0db279"
+      }
+    },
+    "hebrew/romans/000014.png": {
+      "hf_sha256": "a24f1ae694d28d5f36f005fc18410e4c2e86ff2e124e24f7424f515436e91888",
+      "mdz": {
+        "page": "00354.jpg",
+        "sha256": "544a6ccd263a72d98c50844ebeea3346e5b7c1d69a6f2aad9020a195fe1b7366"
+      }
+    },
+    "hebrew/romans/000016.png": {
+      "hf_sha256": "c76053e0a7c6ae1fa53af7332064e5defe456e0344f71efb6bf5320a56447149",
+      "mdz": {
+        "page": "00356.jpg",
+        "sha256": "3064af0be3d2c4b2b804178fc6320e8f6cf83dae359516382116cb16a59e8ccf"
+      }
+    },
+    "hebrew/romans/000018.png": {
+      "hf_sha256": "92d4e8496483a3a26979e17dc8e7a6c8840dc29dab209ed0a2c938287221eec8",
+      "mdz": {
+        "page": "00358.jpg",
+        "sha256": "f7d2b11ab8c5d693a4958c6823fd983e655758b0fb46c09347a79ca0cd11e7f5"
+      }
+    },
+    "hebrew/romans/000020.png": {
+      "hf_sha256": "ff7cd6109d8c663b933195abb6acb095ea881ad11d817e8b60fa51ae284f1e1b",
+      "mdz": {
+        "page": "00360.jpg",
+        "sha256": "bcd6a58c1b113d1f54ce2e5e9c47f1fe43577ef095413b869d2946d705c2abf2"
+      }
+    },
+    "hebrew/romans/000022.png": {
+      "hf_sha256": "f6e29a1a7eaa7bea05a071e43ebdc7c376787088905d84eef55b7e432e3c18fb",
+      "mdz": {
+        "page": "00362.jpg",
+        "sha256": "84830228fbc9f461bf9882928859bc27a58032f29f26bb69eac5ad4ed7f9bbd0"
+      }
+    },
+    "hebrew/romans/000024.png": {
+      "hf_sha256": "845ab9c449cf708e78d615e42c2312af4c101e3026326ef55e28312f21fa2dc6",
+      "mdz": {
+        "page": "00364.jpg",
+        "sha256": "5569b75a0c4a452413bb63aeb15c608b65a0f9d529cbd4c7b705aed72b8c6451"
+      }
+    },
+    "hebrew/romans/000026.png": {
+      "hf_sha256": "45cde905a2a070a81ef8af78984d45634fba8d37b21413edcde6dbd943a643b6",
+      "mdz": {
+        "page": "00366.jpg",
+        "sha256": "a125286791bd7ee2afc8edadfb1bf9dd6a683dea00499c56087fc93d888aa950"
+      }
+    },
+    "hebrew/romans/000028.png": {
+      "hf_sha256": "a04c84128b79480451b059b0d2e7adc12e9d33c8b7db01b352a68fb5d69fc2d2",
+      "mdz": {
+        "page": "00368.jpg",
+        "sha256": "749ca700db0c5a85b7b7b268f25b2af2fde240da5b857300cf53f65a7e121644"
+      }
+    },
+    "hebrew/romans/000030.png": {
+      "hf_sha256": "d2ba49aa3ede3432a4a988e3c1221098352a2c917eec07c3c7ead89c06865c43",
+      "mdz": {
+        "page": "00370.jpg",
+        "sha256": "2fad2b67bbc9e7c51a1d0a449434e16812bf8c6373133098410f6a09f963547c"
+      }
+    },
+    "hebrew/romans/000032.png": {
+      "hf_sha256": "c3c896ba7718e3f2213bf8cd85f3ab97da265b5865766a1817a0fff6ca669705",
+      "mdz": {
+        "page": "00372.jpg",
+        "sha256": "6368fececc402ec0ac420267d9d22c92bcde51795625572b5c9a0e607bc071bd"
+      }
+    },
+    "hebrew/romans/000034.png": {
+      "hf_sha256": "44cc248f0a879b5df648e6aff81bd4545f7931516f1aec2c21e80dc33a75b98e",
+      "mdz": {
+        "page": "00374.jpg",
+        "sha256": "4f55abb20779ed9fec78efcbaf094bf847548b929bbc3a58163009a74ebf5fe1"
+      }
+    },
+    "hebrew/romans/000036.png": {
+      "hf_sha256": "df1179f833658503024af8412338ffe25c1929211eeaa8969e54d3b1680caa6d",
+      "mdz": {
+        "page": "00376.jpg",
+        "sha256": "772c3e6bd8329c6320b6483786edb130e5427d577d8036c06d4f65f72fe849dc"
+      }
+    },
+    "hebrew/romans/000038.png": {
+      "hf_sha256": "7e1eb018097fa60460f95684d2f522058b5170bddf8c5492011a45e8e5c49058",
+      "mdz": {
+        "page": "00378.jpg",
+        "sha256": "f0a38db4671c0f35c19c1978f1592344ed05adb1637ec68652cb5d36296eef75"
+      }
+    },
+    "hebrew/romans/000040.png": {
+      "hf_sha256": "30660b8d8977f216dabea762a3aa850963aece7536c62109033309ac1a61b40c",
+      "mdz": {
+        "page": "00380.jpg",
+        "sha256": "736e6c30959580c98bca4f73cb98ce4315c41e5046fc41908b968ced72441dfe"
+      }
+    },
+    "hebrew/romans/000042.png": {
+      "hf_sha256": "916b95be65fcfed33b3dad2547a87acb478cdc228de8257f522e9b6e27f2e3ff",
+      "mdz": {
+        "page": "00382.jpg",
+        "sha256": "aab8161b50fca219e1b985a50849ebdd46e98c47e6cceff1aad5c4ed2b72f038"
+      }
+    },
+    "hebrew/romans/000044.png": {
+      "hf_sha256": "4351eb224ff3607859eaf91d187791cfa47c0c0bda9f0711040c6652152c56e7",
+      "mdz": {
+        "page": "00384.jpg",
+        "sha256": "428aca1f9918c7c5624af188c64201777e8ff83b3f1c9030dd1756a05130e5fd"
+      }
+    },
+    "hebrew/romans/000046.png": {
+      "hf_sha256": "9152d29d44f6ff0e8b597060cc86475596ce16ffa599fab70550c025e71be314",
+      "mdz": {
+        "page": "00386.jpg",
+        "sha256": "8de80884be3f4b4665c0c797d047e977d332dd2df84b1171930b504e6c481af6"
+      }
+    },
+    "hebrew/romans/000048.png": {
+      "hf_sha256": "4df60860c9c8f5805f0e3fed0ff2bd13cb8d3e83cd8bf869fdd4fe9056dfaefd",
+      "mdz": {
+        "page": "00388.jpg",
+        "sha256": "18b98bc5b07f10dba67f1dd7d0b0351af3aafbccc8405412536d516906159f83"
+      }
+    },
+    "hebrew/romans/000050.png": {
+      "hf_sha256": "c2ad77e0d18ce093027a579ceacaeb1050e1e03e2b82610472d51e082b15a3e1",
+      "mdz": {
+        "page": "00390.jpg",
+        "sha256": "19d686db2fcec6dc06d6c3031cd8e7adf9856af8c22d050d3dd299c9869a4390"
+      }
+    },
+    "hebrew/romans/000052.png": {
+      "hf_sha256": "859d8f3b24f8baf14825f18b5b1ad04c14728b922637e54cf707216e858c80a1",
+      "mdz": {
+        "page": "00392.jpg",
+        "sha256": "1bb9c9ac483df9cbd0f5b93f0391f964d71358cdfe05c33257f5dcda3aec1627"
+      }
+    },
+    "hebrew/romans/000054.png": {
+      "hf_sha256": "bc55fd32eb2921679e49c09177c26db0e3f14d27aa623a78fa51926ca397eabe",
+      "mdz": {
+        "page": "00394.jpg",
+        "sha256": "2cc2842a6739599b85ee67f8aef2235326e242935f0e6cd122673cd21e24e822"
+      }
+    },
+    "hebrew/romans/000056.png": {
+      "hf_sha256": "66bfb4fe8ec87cbc0949645a8c9c34ad5852ed4eb04673e1ebff8abb1563020f",
+      "mdz": {
+        "page": "00396.jpg",
+        "sha256": "732417304b6875ed71c28620e7bf6e9d15081108f850b5fa8e71f1972daaff4b"
+      }
+    },
+    "hebrew/romans/000058.png": {
+      "hf_sha256": "faa024029ca8413b6d904ae14dd90446ed6b78811c1c342faa4a162901160551",
+      "mdz": {
+        "page": "00398.jpg",
+        "sha256": "555422b6066537b4c5cdd45245518cc8b72cc569196f890509fc99d49b60737b"
+      }
+    },
+    "hebrew/romans/000060.png": {
+      "hf_sha256": "90d5253cf3baa17c59a2f4ca8d150253d0b2315368798bc53eba6fc4bcdc6485",
+      "mdz": {
+        "page": "00400.jpg",
+        "sha256": "40be35c43085bcc00e76799740a1f178380be1a4eb4096794177ff3409ffb063"
+      }
+    },
+    "hebrew/romans/000062.png": {
+      "hf_sha256": "89d94647a28b2805ac0b43d15141ad84ff2624d54ca47f0512288ad9e9f7dcee",
+      "mdz": {
+        "page": "00402.jpg",
+        "sha256": "bc4c32ad98bf05a00f65330ce2126f11780d3ede32e235cb1124f105e17531f3"
+      }
+    },
+    "hebrew/romans/000064.png": {
+      "hf_sha256": "d66ef8f245bf10db4ce2d61ce5b6f46b0465626c7efcfb84c227e6b675f5dcea",
+      "mdz": {
+        "page": "00404.jpg",
+        "sha256": "aa63c489e075f67e7d6f93e5e4dfe9e112fd418b7fb70267f698cc0f58f27833"
+      }
+    },
+    "hebrew/romans/000066.png": {
+      "hf_sha256": "8045caa7045fa908034357dd78036c242fd7ff4710cfa02eb4b27ef3cbee4ae0",
+      "mdz": {
+        "page": "00406.jpg",
+        "sha256": "7afaf0ccc502916c020b4c62e813ee06b32aa95371ab1cca8d2fa5ae7d44688b"
+      }
+    },
+    "hebrew/romans/000068.png": {
+      "hf_sha256": "ca61d733f724eb326e1fd961843c911be53ab15a7179b6908fb0022aeb3249c8",
+      "mdz": {
+        "page": "00408.jpg",
+        "sha256": "3fd0938d8ab3857b9d2324628d9b00d12be782091b5f3ea27bbb19aab31dcfd3"
+      }
+    },
+    "hebrew/romans/000070.png": {
+      "hf_sha256": "93fe73bfe80906a657ff7a889fea2b39eda3aa37a388d46051dccc411f334662",
+      "mdz": {
+        "page": "00410.jpg",
+        "sha256": "fcba420aeef1438836dba716c795a37004d2c169e1455e01424284302fe8929b"
+      }
+    },
+    "hebrew/romans/000072.png": {
+      "hf_sha256": "71e7e490c2aef8c1bd889d88d5499994feba69361d8dcaff9ae91b263e766882",
+      "mdz": {
+        "page": "00412.jpg",
+        "sha256": "84b8880894db7d16de794ec4e80cf6a75ad95ee7339b1bd29723b37407bfd4a8"
+      }
+    },
+    "hebrew/romans/000074.png": {
+      "hf_sha256": "96f353ce2acdbb54db63e2632a72cd54a92ea971d404e1e2c28a5550ce802b1f",
+      "mdz": {
+        "page": "00414.jpg",
+        "sha256": "95e6fc0b181a4ec1e63f0c9b3022db02516c90f5a39adafac8ae23202ba36dc1"
+      }
+    },
+    "hebrew/romans/000076.png": {
+      "hf_sha256": "5459c1e02aaa705c8e5b9e1ca731f844b32ddc34d2cd456159c0c2b8acd5637f",
+      "mdz": {
+        "page": "00416.jpg",
+        "sha256": "949e98ec0e63f00f158afac814ce8b6916d0c449c1a36e9deccefba69290f069"
+      }
+    },
+    "hebrew/romans/000078.png": {
+      "hf_sha256": "9f267ba23dbc6d3f7fa0b0f103b71ac4f9ee4cb842c199b7ec61545fab90eb7a",
+      "mdz": {
+        "page": "00418.jpg",
+        "sha256": "c952fa8c734bcdc6f86806cb90750e275bb3167efb4f1fa9455a2533eef5a572"
+      }
+    },
+    "hebrew/romans/000080.png": {
+      "hf_sha256": "a12aa0098aca34e50ef93effb3803d93c3b7d3f845ab1d9c9e60a3dcb25ccca7",
+      "mdz": {
+        "page": "00420.jpg",
+        "sha256": "b88e00c0bb45a407a915f95cdabb84e122e1c24d863b0e6c330f68fc8d3620d7"
+      }
+    },
+    "hebrew/romans/000082.png": {
+      "hf_sha256": "0d46886d8fbc77f291793f980d56ce6dd87d7a7ebc51a73e4115cb932f10a24f",
+      "mdz": {
+        "page": "00422.jpg",
+        "sha256": "889267301629f6d57618ae6eeacdd64e6bbf4aa9146e0e472d38b5259516d0d9"
+      }
+    },
+    "hebrew/romans/000084.png": {
+      "hf_sha256": "89f7bf6a796df33b17cef8783e58c02b87bd1d207b6fdd38275918ab5d679d9b",
+      "mdz": {
+        "page": "00424.jpg",
+        "sha256": "0bc62195bc9510b11f2dd0dae49939d704f36430afabbd0eb675f18a24967f6d"
+      }
+    },
+    "hebrew/romans/000086.png": {
+      "hf_sha256": "5270f8aa2eb6c25cacb1125ade01e4a61bd7313a62111ab74f8a0e73d51e0937",
+      "mdz": {
+        "page": "00426.jpg",
+        "sha256": "65905b0079f04a88b1186d416111b2c8020d1544c624b5993142113ed7ef40b3"
+      }
+    },
+    "hebrew/romans/000088.png": {
+      "hf_sha256": "dd0993944763ec538e3af8a3bbf92c5a711e26fd8d9b6144f8d61a85236b8b08",
+      "mdz": {
+        "page": "00428.jpg",
+        "sha256": "8773f965e594bd62717d3bafaf23437e7b324738c5b26881c75d4a863056008e"
+      }
+    },
+    "hebrew/romans/000090.png": {
+      "hf_sha256": "73f92c200f724f96654a9af964aad941da85b50b571aa6bc1f5b717964e0abac",
+      "mdz": {
+        "page": "00430.jpg",
+        "sha256": "430e53914bd7647cf6d84152b8a90b41f01ca060114f922cd2347dd150309f22"
+      }
+    },
+    "hebrew/romans/000092.png": {
+      "hf_sha256": "ec4d0f17e51a01dc224825c928c6160684e2a90fdddff905b708569f8a1e4829",
+      "mdz": {
+        "page": "00432.jpg",
+        "sha256": "c5bd1177c1812e2060ac61c10785e4ad87a07ad58beaa92cd88b0293cf1e3682"
+      }
+    },
+    "hebrew/romans/000094.png": {
+      "hf_sha256": "ac264c37a9db4aed6f9409ce7421f315cb2bb8ffa6a0579d362c86926a245c1e",
+      "mdz": {
+        "page": "00434.jpg",
+        "sha256": "25721cc153619fc3210d416f25a360b06e426f1eb811fb849d8856bc859225fa"
+      }
+    },
+    "hebrew/romans/000096.png": {
+      "hf_sha256": "b00d1ba3ea61d614d3807ee67c86b7f0163b5a0d028e5e7879ebfc7f2d36d5ee",
+      "mdz": {
+        "page": "00436.jpg",
+        "sha256": "b264f11c0a157d81ab25d948f5b41700136919b473b4483c2fa3f3e88cdef0be"
+      }
+    },
+    "hebrew/romans/000098.png": {
+      "hf_sha256": "89339add1aca6341ef42923d2e088f18845e6cab4abe3c81deeaedc0af7db19c",
+      "mdz": {
+        "page": "00438.jpg",
+        "sha256": "7f6b09c90ae4a2827c194f914105d24a68044355b74a8e358114da8d2f20686a"
+      }
+    },
+    "hebrew/romans/000100.png": {
+      "hf_sha256": "44d3b71da63741f2a36d887327765efeabb2851d80ecf9148666a2ebb5d726b7",
+      "mdz": {
+        "page": "00440.jpg",
+        "sha256": "aaea4084c074a508a418118d1f8877756f50b040c280db881630d6cb8ccd6ad6"
+      }
+    },
+    "hebrew/romans/000102.png": {
+      "hf_sha256": "7902230ef6b65c830c7e0a45cb6ec1d405bad52f04a08b641721de7caccdfd88",
+      "mdz": {
+        "page": "00442.jpg",
+        "sha256": "70e53aafc616c0f7cab729f7c7876da04e353ccc3fd2df00f2703f5a22e92567"
+      }
+    },
+    "hebrew/romans/000104.png": {
+      "hf_sha256": "c253a265acd83a6ec348137170f5d9130a6596a417e10556f7136d17623cfc5e",
+      "mdz": {
+        "page": "00444.jpg",
+        "sha256": "d2b101e95f3b248aa1d6f0ba0a15aacb9e97944ba2851163e0eb757d68cb4977"
+      }
+    },
+    "hebrew/romans/000106.png": {
+      "hf_sha256": "95b5a9bd17b5be39ac80e1422c565e6e064e359c6b18220a8ab8d77358345280",
+      "mdz": {
+        "page": "00446.jpg",
+        "sha256": "f563cfc87aa38d16d8c663650560d83eabe5eadc46f38f2d595e354e4ace0588"
+      }
+    },
+    "hebrew/romans/000108.png": {
+      "hf_sha256": "5beab7ed08645da13a82077662ea526e831726544ce224a0dc01273cb8186a80",
+      "mdz": {
+        "page": "00448.jpg",
+        "sha256": "dfcca136a48191a7ea8834935dc182918d4f2e15b3d2856655b86e2d32a3e6fc"
+      }
+    },
+    "hebrew/romans/000110.png": {
+      "hf_sha256": "8d690209d6cede5dcf831471f59b95a67e7b464d286175ff3a2f71da240ef4d1",
+      "mdz": {
+        "page": "00450.jpg",
+        "sha256": "6a166bb99d30e17eaded2de300a8c93c8d4af3d698b493360ecf455e49f4e92f"
+      }
+    },
+    "hebrew/romans/000112.png": {
+      "hf_sha256": "3e84e6bb35bd4c4c3d6cd637fbb3a44964558b2df0cdb5e41c9cb829474ce898",
+      "mdz": {
+        "page": "00452.jpg",
+        "sha256": "65d91fa0ab36ea121ed8191f1b7bf3b0402744bd998bca403841ef193ac8625f"
+      }
+    },
+    "hebrew/romans/000114.png": {
+      "hf_sha256": "f8625ba94eeaeb8784628e686d83fbc94acae0989f6df5cb87c1d5db552cba5d",
+      "mdz": {
+        "page": "00454.jpg",
+        "sha256": "3ad1694aab9f4475c00cffd0bec11fe1fbea4c0934c286f04618575f7bfab255"
+      }
+    },
+    "hebrew/romans/000116.png": {
+      "hf_sha256": "ecf53263daa8a2ec55a007f93f3c5d2a282f5bd454c1f126691d49539a165dcb",
+      "mdz": {
+        "page": "00456.jpg",
+        "sha256": "0213e3e0326f158719b8df606d32c48b7b63ac486a506c9df8e78f77b321465b"
+      }
+    },
+    "hebrew/romans/000118.png": {
+      "hf_sha256": "666684f428df5c0a2f0be29834624fc8c7287f85b32ed30e2b08df229c3964bc",
+      "mdz": {
+        "page": "00458.jpg",
+        "sha256": "7920876acae8a9c8fcfc9093474c65e1ff0393ef6bb3d29db81acd0863541864"
+      }
+    },
+    "hebrew/romans/000120.png": {
+      "hf_sha256": "46846020d6052f17ee85531cde0bf1545ce1f2d6ed170fd53463e8feb073202b",
+      "mdz": {
+        "page": "00460.jpg",
+        "sha256": "cca904c2199890b50933d1535310f38747c2eee830fbe7d4aec4c78382fe5b8c"
+      }
+    },
+    "hebrew/romans/000122.png": {
+      "hf_sha256": "559ca01fe283c3e83822fb873d1f956c1cfb63f9e746d7244e6beb8878ec558c",
+      "mdz": {
+        "page": "00462.jpg",
+        "sha256": "88769d0094bac8df954c0bcaf6bc67fceb5f6e696dc626d08b892594baffa1ba"
+      }
+    },
+    "hebrew/romans/000124.png": {
+      "hf_sha256": "4e95d17dd33a86fd34005b8964b98047ce17c1b7d6719cc3e7b4e5e09e131433",
+      "mdz": {
+        "page": "00464.jpg",
+        "sha256": "0ab3bf78ef85c95349bebed07758fffcb46a5fc01ee4fd76859cdcbf66c95f66"
+      }
+    },
+    "hebrew/romans/000126.png": {
+      "hf_sha256": "373cf048139acfc32f73165cf6aa2f5f61e156f4adaaddf5e2e6009cb30a0220",
+      "mdz": {
+        "page": "00466.jpg",
+        "sha256": "41610ced9ab2ee1ed3f8e5b083e318d849934f665ffdf0c6d5ff7aa24a5400fc"
+      }
+    },
+    "hebrew/romans/000128.png": {
+      "hf_sha256": "5a814caeba43e8fa23fa3f34fad82fd2269a85b5394c0c613e59f517f15b7895",
+      "mdz": {
+        "page": "00468.jpg",
+        "sha256": "a75f05c7bebb5d773ab7eea2ef4ff6b415bdc204d5725c1a5751d3286ca19c15"
+      }
+    },
+    "hebrew/romans/000130.png": {
+      "hf_sha256": "02ab3c5a819780660eb468e1e0ce08ff238376794e2bd9889e2b888044ccc989",
+      "mdz": {
+        "page": "00470.jpg",
+        "sha256": "720606d307c670954c5e6e3446b58005f085e2118764d369a67502ba6d7982a6"
+      }
+    },
+    "hebrew/romans/000132.png": {
+      "hf_sha256": "b4623fcfe105081fd1e06584d1070cfe24138bb712b1623931441e20af2b8ddc",
+      "mdz": {
+        "page": "00472.jpg",
+        "sha256": "486dc6a3bd39cbdd56601ccd360424137f145e70a1a2a5f4cf6682e64ca5483a"
+      }
+    },
+    "hebrew/thessalonians1/000002.png": {
+      "hf_sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424",
+      "mdz": {
+        "page": "00868.jpg",
+        "sha256": "d302d48a28e3e201b3687aa3f7c261883d02cb0ec4c22adb9c9cd12815033f66"
+      }
+    },
+    "hebrew/thessalonians1/000004.png": {
+      "hf_sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548",
+      "mdz": {
+        "page": "00870.jpg",
+        "sha256": "e72a9e88ac425fc6959866f823306f344a0136a698dbe2c969b48e61426ed10c"
+      }
+    },
+    "hebrew/thessalonians1/000006.png": {
+      "hf_sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849",
+      "mdz": {
+        "page": "00872.jpg",
+        "sha256": "67516beb84b34d6915fa0795d1fe8db562cb6f005c17005d86392767e8b6696a"
+      }
+    },
+    "hebrew/thessalonians1/000008.png": {
+      "hf_sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a",
+      "mdz": {
+        "page": "00874.jpg",
+        "sha256": "3191a914bfcf2a782d140b715f816f81397778fd468786ff354e0883fce0bb21"
+      }
+    },
+    "hebrew/thessalonians1/000010.png": {
+      "hf_sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0",
+      "mdz": {
+        "page": "00876.jpg",
+        "sha256": "82cd71a1d47d560b0c33bfff6fd9c3d75c65fdc865c8d6eb2b8668fbd802a425"
+      }
+    },
+    "hebrew/thessalonians1/000012.png": {
+      "hf_sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445",
+      "mdz": {
+        "page": "00878.jpg",
+        "sha256": "41be9e0b31e04ea12510d003fad9e400cfd5208fbda316663c4fc18aafe25344"
+      }
+    },
+    "hebrew/thessalonians1/000014.png": {
+      "hf_sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1",
+      "mdz": {
+        "page": "00880.jpg",
+        "sha256": "04256efab50eb11911c73e9c784ac9da676de09b646a5d9f22ea3a2f9ab501dc"
+      }
+    },
+    "hebrew/thessalonians1/000016.png": {
+      "hf_sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2",
+      "mdz": {
+        "page": "00882.jpg",
+        "sha256": "ee62fc6c80eed5ab21b1e77341bd411aed7221e340fe827a7cad1a28eefbb328"
+      }
+    },
+    "hebrew/thessalonians1/000018.png": {
+      "hf_sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628",
+      "mdz": {
+        "page": "00884.jpg",
+        "sha256": "7dc9b435044d2c9b9f4f14ab85cd443b2b38054b540f0c956a109ba9d7a7dbbc"
+      }
+    },
+    "hebrew/thessalonians1/000020.png": {
+      "hf_sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625",
+      "mdz": {
+        "page": "00886.jpg",
+        "sha256": "93598c74db7879e86210611efbb8e0efdb2226de9139efd7eeecb9a4df8cbe1b"
+      }
+    },
+    "hebrew/thessalonians1/000022.png": {
+      "hf_sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7",
+      "mdz": {
+        "page": "00888.jpg",
+        "sha256": "68965dcd4aa1986c3759212e27046301360d849cf8f688e7c879c3de5ebe26eb"
+      }
+    },
+    "hebrew/thessalonians1/000024.png": {
+      "hf_sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50",
+      "mdz": {
+        "page": "00890.jpg",
+        "sha256": "df60139bc040466a6699ac92ffebf09c2e99e46123980cabf55f1116bfb930e9"
+      }
+    },
+    "hebrew/thessalonians1/000026.png": {
+      "hf_sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb",
+      "mdz": {
+        "page": "00892.jpg",
+        "sha256": "882233a47fefaeae94065509cebec0387076fbc75696709bf9a6c90aa05183b0"
+      }
+    },
+    "hebrew/thessalonians1/000028.png": {
+      "hf_sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262",
+      "mdz": {
+        "page": "00894.jpg",
+        "sha256": "3e90cd1cc2bcc4561788bd6eed98050ff19b96e9d955d1ecb58c68c5f2b011e6"
+      }
+    },
+    "hebrew/thessalonians1/000030.png": {
+      "hf_sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17",
+      "mdz": {
+        "page": "00896.jpg",
+        "sha256": "c8455a43ba3a0c4be26623bdd783fba2eddc493ee69de2814a6f7fa575ffc68f"
+      }
+    },
+    "hebrew/thessalonians2/000002.png": {
+      "hf_sha256": "f1a60c19b443db339a1c80cac3b9106ac1f03de9a2ca29fdd77610fd5f58532e",
+      "mdz": {
+        "page": "00900.jpg",
+        "sha256": "dcb0eb3bb392324dd91a113eaead9f26e8a7117dd9801cf1d07e23fbf3608800"
+      }
+    },
+    "hebrew/thessalonians2/000004.png": {
+      "hf_sha256": "c311aa20ac6b3dc848306ea4cc0acaf1e66074530da7de14e73b715182506176",
+      "mdz": {
+        "page": "00902.jpg",
+        "sha256": "df2347aebb72f3a58d1a5d2159da8d8cbc815308056e8523e08823483892e48c"
+      }
+    },
+    "hebrew/thessalonians2/000006.png": {
+      "hf_sha256": "9c2d348369641fde9855eecb31d1754fcff2aa085bb6ca39e5194b352a6379a8",
+      "mdz": {
+        "page": "00904.jpg",
+        "sha256": "8a7ed6a99639ffbcef9a5c9ee8612dc0855008ed451d21fc36c14d2c0572fb4b"
+      }
+    },
+    "hebrew/thessalonians2/000008.png": {
+      "hf_sha256": "fc9daed80276859737a677942e4ff42c6c360e10552e700299c8242f1df033a4",
+      "mdz": {
+        "page": "00906.jpg",
+        "sha256": "444d4673cbd9424f664b4b09ec32f224c4fc4a201764325780f3c408e2750644"
+      }
+    },
+    "hebrew/thessalonians2/000010.png": {
+      "hf_sha256": "db8cadf0cc0868e2f3f8ca358ac4d7668ce7374d9812770b4491f48e3521252f",
+      "mdz": {
+        "page": "00908.jpg",
+        "sha256": "a2ef738aefb0a7bcc10a1f00aab02bc98e272aff19b3a1718ebf1311bc534a47"
+      }
+    },
+    "hebrew/thessalonians2/000012.png": {
+      "hf_sha256": "5c59ef0e3e60a23fd73d53aa9e1da907578279a2565fcb36137d1ad345db841d",
+      "mdz": {
+        "page": "00910.jpg",
+        "sha256": "49dfb4a96f735e6c971f512b72ef9c53477b82a91ee2a23cddf60a179a05ba8a"
+      }
+    },
+    "hebrew/thessalonians2/000014.png": {
+      "hf_sha256": "8a7c025869b2c845788d2fe894be533a1ce6b329c465e3961691a85f162125ed",
+      "mdz": {
+        "page": "00912.jpg",
+        "sha256": "a5457f92b414e6382e7a9c294f484db081c9ec88852364ece84093f2a76fe725"
+      }
+    },
+    "hebrew/thessalonians2/000016.png": {
+      "hf_sha256": "4d108af31f06aa4e5451eff0429dd1f5589e6be4cfd79e7ef4fe418626eff490",
+      "mdz": {
+        "page": "00914.jpg",
+        "sha256": "c3da78f21fdae04b89769f5b8ce0feb5cb01f731f0f250611f7bd12a19627ee7"
+      }
+    },
+    "hebrew/timothy1/000002.png": {
+      "hf_sha256": "8f0f181e698059fffe5834088c072d574a28245e8c222d1007f2c7c93bc2e219",
+      "mdz": {
+        "page": "00918.jpg",
+        "sha256": "55c4e7ae7b03d773835d0918fc9017a7365d2cb3c71fc4aaa723001e43f18f1b"
+      }
+    },
+    "hebrew/timothy1/000004.png": {
+      "hf_sha256": "decca41e28d57d9b76ff927771f1f987222bbd7af627f0d89c7516437157dd30",
+      "mdz": {
+        "page": "00920.jpg",
+        "sha256": "6ffbc86a2d7e151ddc5c46b942102fa14fbc57cdb942120dbcfecb25ac6bab41"
+      }
+    },
+    "hebrew/timothy1/000006.png": {
+      "hf_sha256": "cc4e340a926471de4f387df09a7e9f3e63a6c151809b2ff9cccc03b1accd8468",
+      "mdz": {
+        "page": "00922.jpg",
+        "sha256": "66eaabfd4428da7044c02ef6e27d4d7dd39c336625c5882d5fc9c3bd3688fb90"
+      }
+    },
+    "hebrew/timothy1/000008.png": {
+      "hf_sha256": "2d67f6a7cbe70e4165f78454e254826d55db86d5804be4028594380925cca95b",
+      "mdz": {
+        "page": "00924.jpg",
+        "sha256": "e30aa6bf2465667a4022719f604c4f36109f1a17d9c38c5d6a7fe8aa68b400c5"
+      }
+    },
+    "hebrew/timothy1/000010.png": {
+      "hf_sha256": "1d500df6af8ddb025f8d9d660c1a6b45c5c9bdd1f7c0498bf489e51663e8397d",
+      "mdz": {
+        "page": "00926.jpg",
+        "sha256": "69b41b1376849b21661e913c530f5d1cca328e4015427bedc0c8d782a5d0bf66"
+      }
+    },
+    "hebrew/timothy1/000012.png": {
+      "hf_sha256": "73e250306f6a00769cef36772cd64d516e43200c1affec28727dac321c771f58",
+      "mdz": {
+        "page": "00928.jpg",
+        "sha256": "9601a59570fef9c947e37936272d572cd6385dbfffaae8528d5ef9186382038a"
+      }
+    },
+    "hebrew/timothy1/000014.png": {
+      "hf_sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48",
+      "mdz": {
+        "page": "00930.jpg",
+        "sha256": "d2563ccdd60baa0a3d81ece2c87f60e05365fdf37455e6e7e0824d6d6964d974"
+      }
+    },
+    "hebrew/timothy1/000016.png": {
+      "hf_sha256": "e04a5b8707a951431a5f1b0f031e06ff391bbc687bd25864c5f847a2440531a5",
+      "mdz": {
+        "page": "00932.jpg",
+        "sha256": "96ae26dac8e3f1863d2f86cfa56ec18b81586a014ea5086b28b768dc73a90abb"
+      }
+    },
+    "hebrew/timothy1/000018.png": {
+      "hf_sha256": "9f9beb07895cdf30d8d1529a50b0e8bc1d9f29b03290a954214ca39ae60fb2cb",
+      "mdz": {
+        "page": "00934.jpg",
+        "sha256": "6eac4e827b8138941fe44ace5c9f4c663d0c2f5d3c470758bbe869e06486bfd8"
+      }
+    },
+    "hebrew/timothy1/000020.png": {
+      "hf_sha256": "34a936d15ef45bf8ef7f2950215c6bb258bf00aaed89ae8a0749dac338e59b1f",
+      "mdz": {
+        "page": "00936.jpg",
+        "sha256": "fceaa2719a73416d49aab791accc48861d959c27eff7d322de6d215b9108497f"
+      }
+    },
+    "hebrew/timothy1/000022.png": {
+      "hf_sha256": "4554d00b53d3a14e7e1073dc330e3432cf9eff9817e1f89c270e30917729a925",
+      "mdz": {
+        "page": "00938.jpg",
+        "sha256": "50a26259775b20e9b354bb24e23b45633c7ec29c2e1dade9f1bbe1d2825df73a"
+      }
+    },
+    "hebrew/timothy1/000024.png": {
+      "hf_sha256": "d6b6ac594d7773dce3cbd77b737e480958f605cfba02338753ebca560de8ad5e",
+      "mdz": {
+        "page": "00940.jpg",
+        "sha256": "d3f76171c8f5255fef0f179e4e4f313f5c07e9ac76ff8313abee6d78ae97f42e"
+      }
+    },
+    "hebrew/timothy1/000026.png": {
+      "hf_sha256": "dcc9f6fd625ac9834c1dda23d31153c000775aa9b91ab3a20f4f41389857cd72",
+      "mdz": {
+        "page": "00942.jpg",
+        "sha256": "3182c5cde9c17298bf97f6c52738d241b2f604ee855e1c2657dad2a9c33cd372"
+      }
+    },
+    "hebrew/timothy1/000028.png": {
+      "hf_sha256": "e29c62851790b90f4884d7e42fd45de8d706bdb1b117d9e4cc29a29a6044f0b3",
+      "mdz": {
+        "page": "00944.jpg",
+        "sha256": "6aec575ccd2abf88dcc352670a60983ba99b23fac59a64a531ea02728f7d5dd4"
+      }
+    },
+    "hebrew/timothy1/000030.png": {
+      "hf_sha256": "624f5dbb79662bcdecb2d748533420fba92475dcbbe2fc1a415f35acb0e1ff67",
+      "mdz": {
+        "page": "00946.jpg",
+        "sha256": "b317638c431e46286cb52c4a111f7d3fdba27ea574774f6af2756ef6bc526062"
+      }
+    },
+    "hebrew/timothy1/000032.png": {
+      "hf_sha256": "073939b25ec24b5451ba728ff7f696d1941d2a55dba27095df2200c709d36de0",
+      "mdz": {
+        "page": "00948.jpg",
+        "sha256": "9b3678a7ba181762b9fe887d5206e729d49715317cd8043321c9c1e2e62d8561"
+      }
+    },
+    "hebrew/timothy1/000034.png": {
+      "hf_sha256": "0fbaeb3a3023578ea916270a043a05234d5c152e6b5dd9f8a9d1afabf0a19b10",
+      "mdz": {
+        "page": "00950.jpg",
+        "sha256": "ecdafc7244e509343ebbe15b698db1596afc0090ee5a619cdafc314b8ab1794c"
+      }
+    },
+    "hebrew/timothy1/000036.png": {
+      "hf_sha256": "08343c35f9830fdd5068e5143b689deb969aded505aff8b0a18a7e1b7bb535da",
+      "mdz": {
+        "page": "00952.jpg",
+        "sha256": "30259e7095448a418cd18af66472ef7a734409cc73a441c2cb994e85daf9e498"
+      }
+    },
+    "hebrew/timothy2/000002.png": {
+      "hf_sha256": "ad11ec96ef10dcd800477c25ed0441bb4a1d86c7799b336f18627f009702769c",
+      "mdz": {
+        "page": "00956.jpg",
+        "sha256": "ffb79fc1e81182d9a2d3cc3acd586e5ad2b372de7f72a4961ea9ada017466e38"
+      }
+    },
+    "hebrew/timothy2/000004.png": {
+      "hf_sha256": "4d842060e08cd3dd641b36fa9acc76d84b7c5538d42587d699060f52ebc54712",
+      "mdz": {
+        "page": "00958.jpg",
+        "sha256": "63777b9d9c38a2024e9731c803bb2e57a50744738b66248dd9e7eb12059e1df9"
+      }
+    },
+    "hebrew/timothy2/000006.png": {
+      "hf_sha256": "3ccb403ce0d36aa643aae5794e2d67782f952cc8e36e257e592874e0dffe54b4",
+      "mdz": {
+        "page": "00960.jpg",
+        "sha256": "ec6b5c60d4115160b3f35205cfced546679effbf8ed785cc9e3145c1fd6e50a7"
+      }
+    },
+    "hebrew/timothy2/000008.png": {
+      "hf_sha256": "e5ee4b3141d441ae08255c79c60ae63c06ab3c9676cf25f5cd7ec713d69c228d",
+      "mdz": {
+        "page": "00962.jpg",
+        "sha256": "56649663b039a766187346e26de2bd76609178b415ec2759e19e97e1533b6952"
+      }
+    },
+    "hebrew/timothy2/000010.png": {
+      "hf_sha256": "5e13d81f19131944fc21a611b6396c12df300e71f9b3bd57f6df8a4a2832e0ef",
+      "mdz": {
+        "page": "00964.jpg",
+        "sha256": "e929d5f7cd5a5d1a64291c73f07465d24ad80fc4346dedc35a860da83f11b518"
+      }
+    },
+    "hebrew/timothy2/000012.png": {
+      "hf_sha256": "8afc99378b13a397472c055d14030e88042e7bde7524a3fa45f452734202b7d7",
+      "mdz": {
+        "page": "00966.jpg",
+        "sha256": "c86d67cb721dc696ebadef32b774b58a92f0feda52f10f7f2a7734fe7ddcbbcb"
+      }
+    },
+    "hebrew/timothy2/000014.png": {
+      "hf_sha256": "d9a65a241cbde4e5ad53eade2ab1efe6be169573c33bcf3373bc7f972ae5482d",
+      "mdz": {
+        "page": "00968.jpg",
+        "sha256": "398d8a4b76fa1410b323150a2c995261554ed2d9486e58bef564eea2512b130d"
+      }
+    },
+    "hebrew/timothy2/000016.png": {
+      "hf_sha256": "a2bb20d182a6be6dee15415bd4784ea1ab0416a560baa3c5120c2f9e885cc6c5",
+      "mdz": {
+        "page": "00970.jpg",
+        "sha256": "8d38f288888824221ef0a5bba891ca815e4f647fdf1c47991f443c8b71460535"
+      }
+    },
+    "hebrew/timothy2/000018.png": {
+      "hf_sha256": "4543edf12e5adb8134056147e2b8a8a6b99ca7ada3bf9ba66cfa6c659080ff80",
+      "mdz": {
+        "page": "00972.jpg",
+        "sha256": "868cf44b5a3baf5000fdd5a990f1836fb3d53817737e823924897b3bcad79e5c"
+      }
+    },
+    "hebrew/timothy2/000020.png": {
+      "hf_sha256": "af4d68c3c27d1c556b820fd222d5189af34ec4a09e608b3dbdd5ac6aab5ee416",
+      "mdz": {
+        "page": "00974.jpg",
+        "sha256": "3ebdcb7c631d6eaf6d6cd1c3245feeb0383d63522de8ef70b90203735a6cdfdb"
+      }
+    },
+    "hebrew/timothy2/000022.png": {
+      "hf_sha256": "bee96346bbda8b0c8385fc14ce73e9130bade0a7869f632dd6209691eb1d22fd",
+      "mdz": {
+        "page": "00976.jpg",
+        "sha256": "f44886c3c211c81b235d46a3e60e777c095212f7e39b09bf552f7d4c1293a329"
+      }
+    },
+    "hebrew/timothy2/000024.png": {
+      "hf_sha256": "e113333cd9621014a194807178173887ee1c70020b9278d733e1f0470964f49f",
+      "mdz": {
+        "page": "00978.jpg",
+        "sha256": "3beb8a6499ae9ef7b3ffe396306cd95381a4b6201e758e159e1ed67929f81c5d"
+      }
+    },
+    "hebrew/timothy2/000026.png": {
+      "hf_sha256": "8f945420d6db6a1e3a2cfdaa534294e008cf1c1d0251c4a49a74db2514b68811",
+      "mdz": {
+        "page": "00980.jpg",
+        "sha256": "3d3979795d0781fb4ec0f3ee13f05451fcc470707e99821efeb4dec42e7cc616"
+      }
+    },
+    "hebrew/titus/000002.png": {
+      "hf_sha256": "70a6c2cc9e1e09c23b907d4e1a45035e4b3adea8c4d515798e54c78251091fe9",
+      "mdz": {
+        "page": "00984.jpg",
+        "sha256": "5bf8257c85d2b2123e5336cd96e7e0e8c33734257be73a4118b48098d90ea54f"
+      }
+    },
+    "hebrew/titus/000004.png": {
+      "hf_sha256": "bbf6b1740c84622d6558ce6fc0f9cb872ce68993a7e0f6919cb5be162708db33",
+      "mdz": {
+        "page": "00986.jpg",
+        "sha256": "9547dec3e40253eeb148d836f164810b5f92c573d1242d4c0a33ff1d407202e7"
+      }
+    },
+    "hebrew/titus/000006.png": {
+      "hf_sha256": "fce71a363576dbdb8dd07eba7be1bac01c33b3669feb4be0864fe9ba57cdb06f",
+      "mdz": {
+        "page": "00988.jpg",
+        "sha256": "a1a4ccd195a875557835368138f4cf4948740163d25edf1562b8e995dc278fac"
+      }
+    },
+    "hebrew/titus/000008.png": {
+      "hf_sha256": "c11392d86d7a02b0c8a4cdc00c25874bdce96b5713e00912080a8aaa5e9d5d3e",
+      "mdz": {
+        "page": "00990.jpg",
+        "sha256": "96f4f39cf9c90072b9e228917459585d0e975ed06918135742138780f06b664c"
+      }
+    },
+    "hebrew/titus/000010.png": {
+      "hf_sha256": "b99db888b54e55e5fd9cbb3f13d58e46abeafef6a45527d5be693c3efec7902c",
+      "mdz": {
+        "page": "00992.jpg",
+        "sha256": "1999c46f3e2def3c52825806ca49fde72eff8be47e6475fdb714977e7d491a8d"
+      }
+    },
+    "hebrew/titus/000012.png": {
+      "hf_sha256": "e2faa7d33637319673316a07a44c933dc303d1dddc88c5af90f74dc21a2c095b",
+      "mdz": {
+        "page": "00994.jpg",
+        "sha256": "6cea21e1eb9a4002af542fd6b2beeeb5242b9f9c154a763964398147e1917570"
+      }
+    },
+    "hebrew/titus/000014.png": {
+      "hf_sha256": "6b9e7be36396ee759bc07af98756afbbc8965d919760adf06362c9371abf13c6",
+      "mdz": {
+        "page": "00996.jpg",
+        "sha256": "67eba3042b0eb5b7f72dc82cd670dd9dfeb2572a5e8d7fb9c51212b743a30d69"
+      }
+    },
+    "hebrew/titus/000016.png": {
+      "hf_sha256": "157c73b4779c800d6badb24bf3596b6d29ccebbb65c444555df2d5c29bad8131",
+      "mdz": {
+        "page": "00998.jpg",
+        "sha256": "c07ea5a4780a88447e6d6eeaa3968aeeacd4f04bbbe9908f7066ae1c261a45a9"
+      }
+    }
+  }
+}

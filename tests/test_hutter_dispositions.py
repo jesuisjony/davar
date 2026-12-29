@@ -223,10 +223,11 @@ def test_corrected_finding_requires_the_reviewed_page_and_crop(tmp_path, field):
 
 
 @pytest.mark.parametrize("changed", [{"page": "00999.jpg"}, {"sha256": sha(b"other")}])
-def test_mdz_review_requires_the_aligned_page_and_digest(tmp_path, changed):
+@pytest.mark.parametrize("index", disp.MDZ_INDEXES)
+def test_mdz_review_requires_the_aligned_page_and_digest(tmp_path, changed, index):
     fixture(tmp_path)
     scan = {"page": "00868.jpg", "sha256": sha(b"scan")}
-    write(tmp_path / disp.MDZ_INDEX, {"pages": {PAGE: {"hf_sha256": sha(b"page"), "mdz": scan}}})
+    write(tmp_path / index, {"pages": {PAGE: {"hf_sha256": sha(b"page"), "mdz": scan}}})
     row = row_for(ocr_finding(audit(tmp_path)), image={"path": PAGE, "sha256": sha(b"page")}, mdz=scan)
     write_dispositions(tmp_path, [row])
     assert ocr_finding(audit(tmp_path))["status"] == "verified_current"
@@ -239,3 +240,12 @@ def test_mdz_review_requires_the_aligned_page_and_digest(tmp_path, changed):
     with pytest.raises(ValueError, match="MDZ"):
         apply_ledger(tmp_path)
     assert read(tmp_path / SOURCE / "john.json")["chapters"][0]["verses"][0]["text_nikud"] == "אב"
+
+
+def test_mdz_alignment_cannot_shadow_another_volume(tmp_path):
+    fixture(tmp_path)
+    for index in disp.MDZ_INDEXES:
+        scan = {"page": "00002.jpg", "sha256": sha(index.name.encode())}
+        write(tmp_path / index, {"pages": {PAGE: {"hf_sha256": sha(b"page"), "mdz": scan}}})
+    with pytest.raises(ValueError, match="Multiple MDZ alignments"):
+        audit(tmp_path)

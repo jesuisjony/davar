@@ -213,6 +213,18 @@ and retained page transforms with at least 20 RANSAC inliers. Six HF pages
 with blocked findings lacked a reliable match. They are Matthew 64, John
 84, 242, 244 and 252, and Acts 18.
 
+The [volume 2 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11203031/manifest)
+dates the second volume to **[1600]**. The [Ulm City Library catalogue](https://stadtbibliothek.ulm.de/-/media/bibliothek/downloads/buch-des-monats/2013/novum-testamentum.pdf)
+describes the two-volume edition as 1599/1600. The Munich copy opens with
+Acts. The [Romans title leaf](https://api.digitale-sammlungen.de/iiif/image/v2/bsb11203031_00341/full/full/0/default.jpg)
+names Elias Hutter on scan 341.
+
+`data/hutter/mdz_bsb11203031.json` uses the same format and inlier threshold
+for the epistles and Revelation. Its 524 HF pages map to 523 scans. HF
+Revelation pages 150 and 152 both match scan 1438. Use the manifest in the
+index that contains the HF path to identify the volume. The audit rejects
+a path listed in both indexes.
+
 An index entry records page alignment only. An `mdz` field on a disposition
 records a visual check of that finding. A verified repetition or consonant
 reading leaves the separate pointing decision intact. When a repair removes
@@ -220,7 +232,7 @@ an OCR disagreement, the ledger keeps its original finding ID in the
 evidence. A remaining disagreement about marks gets its own ID.
 
 To check a local copy, run these commands in the directory containing the
-1,470 original JPEGs. The list digest must match `sha256_list` in the index.
+1,470 volume 1 JPEGs or the 1,444 volume 2 JPEGs. The list digest must match `sha256_list` in the index.
 
 ```bash
 LC_ALL=C sha256sum [0-9][0-9][0-9][0-9][0-9].jpg | sha256sum

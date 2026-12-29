@@ -154,8 +154,12 @@
         "path": "hebrew/timothy2/000002.png",
         "sha256": "ad11ec96ef10dcd800477c25ed0441bb4a1d86c7799b336f18627f009702769c"
       },
-      "rationale": "The opening repeats זכור twice. Line three shows אמך בלואיס ובאמך and the next begins באוניקיא. A horizontal join links כי and גם and two dots follow בך. The small points in the names need sharper detail.",
-      "disposition": "blocked"
+      "rationale": "The print repeats זכור זכור on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00956.jpg",
+        "sha256": "ffb79fc1e81182d9a2d3cc3acd586e5ad2b372de7f72a4961ea9ada017466e38"
+      }
     },
     {
       "chapter": 1,
@@ -1036,8 +1040,12 @@
         "path": "hebrew/timothy2/000012.png",
         "sha256": "8afc99378b13a397472c055d14030e88042e7bde7524a3fa45f452734202b7d7"
       },
-      "rationale": "Line one has יסוד once and מוסד twice. המאמין לא יחיש ויש־ ends the next and לו חותם הזה יודע follows. יראיו ויסור starts line four with two waws between ayin and final nun in מעוון. The final dots are distinct but the points around the first מוסד need a sharper scan.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מוסד מוסד on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00966.jpg",
+        "sha256": "c86d67cb721dc696ebadef32b774b58a92f0feda52f10f7f2a7734fe7ddcbbcb"
+      }
     },
     {
       "chapter": 2,

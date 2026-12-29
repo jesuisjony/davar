@@ -3043,8 +3043,12 @@
         "path": "hebrew/galatians/000038.png",
         "sha256": "4cd677425e1bb42d4230b3d50dbf5f8ef26b3d992f207f84e64730b7b315a8b8"
       },
-      "rationale": "The fourth line reads כי אם איש איש באהבה עבדו. Both copies of איש are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00734.jpg",
+        "sha256": "7cf1c563f9ba57aaf885114c9d00461f3d103d48c3b301f7cb88c9f23399e7f5"
+      }
     },
     {
       "chapter": 5,
