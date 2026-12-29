@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.92.6](https://github.com/jesuisjony/davar/compare/v1.92.5...v1.92.6) (2026-12-29)
+
+
+### Bug Fixes
+
+* **interlinear:** apply 4,128 reviewed French and Spanish gloss corrections ([#780](https://github.com/jesuisjony/davar/issues/780)) ([f9ce962](https://github.com/jesuisjony/davar/commit/f9ce962f34f167f14a41ff84ee8dfe2ec0e2a7ce)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
 ## [1.92.5](https://github.com/jesuisjony/davar/compare/v1.92.4...v1.92.5) (2026-12-29)
 
 
