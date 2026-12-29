@@ -634,15 +634,6 @@
     "reason": "Image-reviewed uses of עָנָה, to answer or respond."
   },
   {
-    "forms": ["עֹנָה"],
-    "strong": "D0215",
-    "prefixes": [],
-    "references": [
-      {"book": "luke", "chapter": 23, "verse": 53}
-    ],
-    "reason": "Image-reviewed post-biblical temporal noun עוֹנָה, any time or occasion."
-  },
-  {
     "forms": ["אֵיזֶה"],
     "strong": "D0216",
     "prefixes": [],
@@ -901,7 +892,6 @@
     "strong": "H4390",
     "prefixes": [],
     "references": [
-      {"book": "luke", "chapter": 22, "verse": 37},
       {"book": "romans", "chapter": 14, "verse": 5}
     ],
     "reason": "Image-confirmed passive/reflexive forms of מָלֵא; John 12:18 was a copied wrong verse and was repaired."
@@ -1183,13 +1173,6 @@
     "strong": "Hb/H5766",
     "prefixes": ["Hb"],
     "reason": "Image-confirmed construct forms of עַוְלָה with preposition in Romans 5:15 and 5:17."
-  },
-  {
-    "forms": ["בַּעֲשָׂרָה"],
-    "strong": "Hb/H6235",
-    "prefixes": ["Hb"],
-    "references": [{"book": "luke", "chapter": 14, "verse": 31}],
-    "reason": "Image-confirmed numeral עֲשָׂרָה with preposition in Luke 14:31; Colossians 1:16 was an OCR substitution."
   },
   {
     "forms": ["בָּקֶר"],
@@ -1950,27 +1933,6 @@
     "strong": "H6",
     "prefixes": [],
     "reason": "Image-confirmed suffixed forms of אָבַד in Mark 3:6 and 11:18."
-  },
-  {
-    "forms": ["נִשְׁכָּב"],
-    "strong": "H7901",
-    "prefixes": [],
-    "references": [{"book": "luke", "chapter": 7, "verse": 36}],
-    "reason": "Image-confirmed form of שָׁכַב in Luke 7:36; James 4:14 was an OCR substitution."
-  },
-  {
-    "forms": ["נִשֲּׁקָה"],
-    "strong": "H5401",
-    "prefixes": [],
-    "references": [{"book": "luke", "chapter": 7, "verse": 38}],
-    "reason": "Image-confirmed form of נָשַׁק in Luke 7:38; 1 Timothy 2:2 was an OCR substitution."
-  },
-  {
-    "forms": ["סוֹלֶת"],
-    "strong": "H5560",
-    "prefixes": [],
-    "references": [{"book": "luke", "chapter": 13, "verse": 21}],
-    "reason": "Image-confirmed fine flour in Luke 13:21; Ephesians 5:18 was an OCR substitution."
   },
   {
     "forms": ["סָחַר", "סָּחַר"],
@@ -3139,21 +3101,6 @@
     "reason": "Image-confirmed definite form of רַעַם, the thunder."
   },
   {
-    "forms": ["וּלְקַחְתִּיהוּ"], "strong": "Hc/Hl/H3947", "prefixes": ["Hc", "Hl"],
-    "references": [{"book": "luke", "chapter": 19, "verse": 23}],
-    "reason": "Image-confirmed suffixed form of לָקַח with conjunction and preposition, and I would have taken it."
-  },
-  {
-    "forms": ["וַיִּשְׁאֲלוּהוּ"], "strong": "Hc/H7592", "prefixes": ["Hc"],
-    "references": [{"book": "luke", "chapter": 8, "verse": 37}],
-    "reason": "Image-confirmed suffixed plural of שָׁאַל, they asked him."
-  },
-  {
-    "forms": ["נוֹצָב"], "strong": "H5324", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 1, "verse": 21}],
-    "reason": "Image-confirmed participial form of נָצַב, standing or waiting."
-  },
-  {
     "forms": ["מוּשָׂם"], "strong": "H7760", "prefixes": [],
     "references": [{"book": "john", "chapter": 20, "verse": 6}],
     "reason": "Image-confirmed passive form of שׂוּם, placed or lying."
@@ -3162,16 +3109,6 @@
     "forms": ["יִתְהַפֵּךְ"], "strong": "H2015", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 24, "verse": 18}],
     "reason": "Image-confirmed reflexive form of הָפַךְ, turn back."
-  },
-  {
-    "forms": ["בִּשְׁלֹט"], "strong": "Hb/H7980", "prefixes": ["Hb"],
-    "references": [{"book": "luke", "chapter": 2, "verse": 2}],
-    "reason": "Image-confirmed infinitive of שָׁלַט with preposition, while governing."
-  },
-  {
-    "forms": ["נֶחְרְדָה"], "strong": "H2729", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 1, "verse": 29}],
-    "reason": "Image-confirmed feminine form of חָרַד, she was troubled or terrified."
   },
   {
     "forms": ["פּוֹעֲלָה"], "strong": "H6466", "prefixes": [],
@@ -3202,11 +3139,6 @@
     "forms": ["הֲלִיכוֹתָם"], "strong": "H1978", "prefixes": [],
     "references": [{"book": "hebrews", "chapter": 13, "verse": 7}],
     "reason": "Image-confirmed suffixed plural of הָלִיךְ, their conduct or way of life."
-  },
-  {
-    "forms": ["קִנְיַנְכֶם"], "strong": "H7075", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 12, "verse": 33}],
-    "reason": "Image-confirmed suffixed קִנְיָן, your possessions."
   },
   {
     "forms": ["בִּגְזֵירוֹתֵיכֶם"], "strong": "Hb/D0261", "prefixes": ["Hb"],
@@ -3259,11 +3191,6 @@
     "reason": "Image-confirmed suffixed form of רֶשֶׁת, your net."
   },
   {
-    "forms": ["הָעֲדוֹתֵיהֶם"], "strong": "Hd/H5712", "prefixes": ["Hd"],
-    "references": [{"book": "luke", "chapter": 13, "verse": 10}],
-    "reason": "The image and synagogue context confirm suffixed עֵדָה, their assemblies, rather than testimony."
-  },
-  {
     "forms": ["מְאֹדְכֶם"], "strong": "H3966", "prefixes": [],
     "references": [{"book": "peter2", "chapter": 1, "verse": 5}],
     "reason": "Image-confirmed suffixed use of מְאֹד expressing all your diligence."
@@ -3309,11 +3236,6 @@
     "reason": "Image-confirmed suffixed plural of זְרוֹעַ, his arms."
   },
   {
-    "forms": ["עֹשְׂקֵיכֶם"], "strong": "H6231", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 6, "verse": 28}],
-    "reason": "Image-confirmed suffixed participial form of עָשַׁק, those abusing or oppressing you."
-  },
-  {
     "forms": ["וְנֵרוֹתֵיכֶם"], "strong": "Hc/H5369", "prefixes": ["Hc"],
     "references": [{"book": "luke", "chapter": 12, "verse": 35}],
     "reason": "Image-confirmed suffixed plural of נֵר with conjunction, and your lamps."
@@ -3322,16 +3244,6 @@
     "forms": ["חֲמוֹרוֹ"], "strong": "H2544", "prefixes": [],
     "references": [{"book": "luke", "chapter": 14, "verse": 5}],
     "reason": "Image-confirmed suffixed form of חֲמוֹר, his donkey."
-  },
-  {
-    "forms": ["רְכוּשִׁי"], "strong": "H7399", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 19, "verse": 8}],
-    "reason": "Image-confirmed suffixed form of רְכוּשׁ, my possessions."
-  },
-  {
-    "forms": ["צָרֵיכֶ֖ם"], "strong": "H6862", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 21, "verse": 15}],
-    "reason": "Image-confirmed suffixed plural of צַר, your adversaries."
   },
   {
     "forms": ["רְשָׁעֵיהֶם"], "strong": "H7563", "prefixes": [],
@@ -3457,11 +3369,6 @@
     "forms": ["וְשִׁלְטוֹנָם"], "strong": "Hc/H7983", "prefixes": ["Hc"],
     "references": [{"book": "revelation", "chapter": 9, "verse": 10}],
     "reason": "Image-confirmed suffixed form of שִׁלְטוֹן with conjunction, and their authority."
-  },
-  {
-    "forms": ["לְנַשְּׁקוֹ"], "strong": "Hl/H5401", "prefixes": ["Hl"],
-    "references": [{"book": "luke", "chapter": 22, "verse": 47}],
-    "reason": "Image-confirmed suffixed infinitive of נָשַׁק with preposition, to kiss him."
   },
   {
     "forms": ["לִמְּדַתְכֶם"], "strong": "H3925", "prefixes": [],

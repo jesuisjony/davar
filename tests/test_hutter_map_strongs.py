@@ -356,7 +356,7 @@ def test_continued_image_review_maps_verified_inflections_and_nt_terms() -> None
         ("john", 6, 23, "מטיבריוס", "D0281"),
         ("john", 11, 8, "לרגום", "Hl/H7275"),
         ("john", 19, 39, "נִקְדֵם", "D0280"),
-        ("luke", 8, 37, "וַיִּשְׁאֲלוּהוּ", "Hc/H7592"),
+        ("luke", 8, 37, "וישאלו", "Hc/H7592"),
         ("mark", 4, 21, "הַנֵּר", "H5216"),
         ("matthew", 9, 25, "טליתא", "D0282"),
         ("matthew", 28, 17, "סָפֵקוּ׃", "D0232"),
@@ -385,7 +385,7 @@ def test_substantial_image_review_maps_verified_suffix_forms() -> None:
         ("hebrews", 7, 6, "מֵתּוֹלְדוֹתָם", "Hm/H8435"),
         ("john", 17, 19, "וַעֲלֵיהֶם", "Hc/H5921"),
         ("luke", 12, 35, "וְנֵרוֹתֵיכֶם", "Hc/H5369"),
-        ("luke", 13, 10, "הָעֲדוֹתֵיהֶם", "Hd/H5712"),
+        ("luke", 13, 10, "העדותם", "Hd/H5715"),
         ("matthew", 16, 13, "פִילִפּוֹס", "D0904"),
         ("peter2", 1, 10, "בַּמְאַדְכֶם", "Hb/H3966"),
         ("revelation", 4, 10, "עִטְרוֹתָם", "H5850"),
@@ -405,7 +405,7 @@ def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
         ("galatians", 6, 5, "סִבְלוֹ׃", "H5447"),
         ("john", 5, 6, "מִמַּחֲלָתֶךָ׃", "Hm/H4244"),
         ("luke", 2, 28, "זְרוֹעָיו", "H2220"),
-        ("luke", 19, 8, "רְכוּשִׁי", "H7399"),
+        ("luke", 19, 8, "קניני", "H7075"),
         ("matthew", 3, 12, "מִזְרֵהוּ", "H4214"),
         ("matthew", 28, 19, "וְטָבְלוּ", "Hc/H2881"),
         ("philippians", 1, 3, "זִכְרְכֶם׃", "H2143"),
@@ -564,6 +564,16 @@ def test_batch_twelve_rejects_superseded_ocr_in_matthew() -> None:
     assert "וַיִּתְעַצְּבוּ" not in mapped_words("matthew", 26, 22)
 
 
+def test_batch_thirteen_rejects_superseded_ocr_in_luke() -> None:
+    request = mapped_words("luke", 8, 37)
+    assert "וַיִּשְׁאֲלוּהוּ" not in request
+    assert request["אותו"] == "H853"
+    assert "הָעֲדוֹתֵיהֶם" not in mapped_words("luke", 13, 10)
+    assert "נִטְהֲרוּ" not in mapped_words("luke", 17, 14)
+    assert "רְכוּשִׁי" not in mapped_words("luke", 19, 8)
+    assert "יִתְמַלֵּא" not in mapped_words("luke", 22, 37)
+
+
 def test_first_timothy_preserves_one_printed_occurrence_at_the_line_break() -> None:
     mapping = json.loads(Path("data/hutter/strong_mappings/timothy1.json").read_text())
     chapter = next(item for item in mapping["chapters"] if item["chapter"] == 3)
@@ -642,7 +652,7 @@ def test_repeated_forms_reviewed_against_images_are_mapped() -> None:
     assert mapped_words("luke", 24, 37)["וַיִּבָּהֲלוּ"] == "Hc/H926"
     assert mapped_words("mark", 11, 8)["וַיַּצִּיעוּ"] == "Hc/H3331"
     assert mapped_words("jude", 1, 21)["וְנִצְרוּ"] == "Hc/H5341"
-    assert mapped_words("luke", 17, 14)["נִטְהֲרוּ"] == "H2891"
+    assert mapped_words("luke", 17, 14)["ויטהרו׃"] == "Hc/H2891"
     assert mapped_words("mark", 11, 29)["תַּעֲנוּ"] == "H6030"
     assert mapped_words("matthew", 21, 33)["מָשָׁל"] == "H4912"
     assert mapped_words("galatians", 4, 19)["יֻצַּר"] == "H3335"
