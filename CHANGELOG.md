@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.86.6](https://github.com/jesuisjony/davar/compare/v1.86.5...v1.86.6) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 399 printed readings across three letters ([#733](https://github.com/jesuisjony/davar/issues/733)) ([2b6cf55](https://github.com/jesuisjony/davar/commit/2b6cf556a1ad45725fbb76570052fd6d578e9309))
+* **interlinear:** expand contextual forms and simplify word cards ([#732](https://github.com/jesuisjony/davar/issues/732)) ([52a2949](https://github.com/jesuisjony/davar/commit/52a2949fbbc9646d4a7db911322ce8d35936ef33)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
 ## [1.86.5](https://github.com/jesuisjony/davar/compare/v1.86.4...v1.86.5) (2026-12-29)
 
 
