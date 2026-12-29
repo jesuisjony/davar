@@ -798,8 +798,12 @@
         "path": "hebrew/philippians/000012.png",
         "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
       },
-      "rationale": "The third line prints איש twice before יחשוב בלבו כי צעיר. The last ends מרעהו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00808.jpg",
+        "sha256": "e1f67625f65c2c7ca82e8726747fc3b177c9467bcf3ff933396bb58b4147bdf1"
+      }
     },
     {
       "chapter": 2,
@@ -840,8 +844,12 @@
         "path": "hebrew/philippians/000012.png",
         "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
       },
-      "rationale": "The repeated איש איש is printed. Both lines end in את־ before אשר. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00808.jpg",
+        "sha256": "e1f67625f65c2c7ca82e8726747fc3b177c9467bcf3ff933396bb58b4147bdf1"
+      }
     },
     {
       "chapter": 2,
@@ -2198,8 +2206,12 @@
         "path": "hebrew/philippians/000030.png",
         "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
       },
-      "rationale": "Two מאד are printed. The second line ends פרחתם and the next has להבין על־דלתי אשר. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מאד מאד on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00826.jpg",
+        "sha256": "e5ca3984fe41a4a11a5d92535f0b7c31e156259e6ddeb71f4a1426b60b23fb1f"
+      }
     },
     {
       "chapter": 4,

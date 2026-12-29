@@ -26,7 +26,7 @@
   },
   "after": {
     "totals": {
-      "hebrew_letters": 425790,
+      "hebrew_letters": 425792,
       "non_nfc_verses": 1905,
       "tokens": 108921,
       "verses": 7943
@@ -34,8 +34,8 @@
     "finding_counts": {
       "missing_niqqud": 1,
       "multi_page_extraction_review": 2,
-      "ocr_disagreement": 6236,
-      "pointing_punctuation_or_segmentation_disagreement": 1358,
+      "ocr_disagreement": 6230,
+      "pointing_punctuation_or_segmentation_disagreement": 1365,
       "pointing_unverified": 7705,
       "possible_duplicated_word": 164
     }
@@ -65,23 +65,23 @@
   "mapping_after": {
     "book_count": 27,
     "word_count": 108921,
-    "mapped_count": 106513,
-    "unresolved_count": 2408,
-    "coverage": 0.9778922338208427,
+    "mapped_count": 106514,
+    "unresolved_count": 2407,
+    "coverage": 0.9779014147868639,
     "mapping_method_counts": {
       "aligned_custom_name": 128,
-      "aligned_spelling_variant": 2381,
-      "attested_pointed_surface": 73347,
+      "aligned_spelling_variant": 2382,
+      "attested_pointed_surface": 73344,
       "attested_prefixed_form": 6758,
-      "attested_surface": 14239,
+      "attested_surface": 14242,
       "contextual_custom_variant": 570,
       "exact_custom_lemma": 2060,
-      "lexicon_lemma": 1699,
-      "manual_override": 2727,
+      "lexicon_lemma": 1698,
+      "manual_override": 2728,
       "morphology_api_override": 951,
       "ocr_crosscheck": 523,
       "same_verse_spelling": 77,
-      "unresolved": 2408,
+      "unresolved": 2407,
       "verse_context_custom": 1053
     }
   },

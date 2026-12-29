@@ -2479,8 +2479,12 @@
         "path": "hebrew/ephesians/000028.png",
         "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
       },
-      "rationale": "שימו ממכם precedes את־כזב. Both instances of איש are printed side by side before ממנו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00774.jpg",
+        "sha256": "1a2b1155bc6fd0b949ba48c90ab593a42f40541937a1b12cc651a57098488073"
+      }
     },
     {
       "chapter": 4,
@@ -3557,8 +3561,12 @@
         "path": "hebrew/ephesians/000040.png",
         "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
       },
-      "rationale": "איש ends the first line and another איש opens the second before את־אשת חיקו. Both remain. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש across Hebrew lines 1 and 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00786.jpg",
+        "sha256": "d45e1c1921c3929f5f41f390f0b2ddfdd7785d2302127b425a6e6ec858945c2d"
+      }
     },
     {
       "chapter": 5,
@@ -3795,8 +3803,12 @@
         "path": "hebrew/ephesians/000042.png",
         "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
       },
-      "rationale": "איש occurs on both sides of the break after כי־כל־אשר. Both are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש across Hebrew lines 1 and 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00788.jpg",
+        "sha256": "675b8674ca6e514ad44d46c763d5a00357cfd6f1c48458959c7e4c14cb82267c"
+      }
     },
     {
       "chapter": 6,

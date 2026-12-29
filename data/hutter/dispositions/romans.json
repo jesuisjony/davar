@@ -4075,8 +4075,12 @@
         "path": "hebrew/romans/000048.png",
         "sha256": "4df60860c9c8f5805f0e3fed0ff2bd13cb8d3e83cd8bf869fdd4fe9056dfaefd"
       },
-      "rationale": "The third line reads הכינום איש איש לאלהים כמו. Both copies of איש are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00388.jpg",
+        "sha256": "18b98bc5b07f10dba67f1dd7d0b0351af3aafbccc8405412536d516906159f83"
+      }
     },
     {
       "chapter": 6,
@@ -4691,8 +4695,12 @@
         "path": "hebrew/romans/000056.png",
         "sha256": "66bfb4fe8ec87cbc0949645a8c9c34ad5852ed4eb04673e1ebff8abb1563020f"
       },
-      "rationale": "The fifth line ends with על־יתר חטאת חטאת. Both copies of חטאת precede במצוה. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats חטאת חטאת on Hebrew line 5. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00396.jpg",
+        "sha256": "732417304b6875ed71c28620e7bf6e9d15081108f850b5fa8e71f1972daaff4b"
+      }
     },
     {
       "chapter": 7,
@@ -6735,8 +6743,12 @@
         "path": "hebrew/romans/000078.png",
         "sha256": "9f267ba23dbc6d3f7fa0b0f103b71ac4f9ee4cb842c199b7ec61545fab90eb7a"
       },
-      "rationale": "The printed text reads אומר ואמרתי ללא עמי and ends with את־לא רחמה׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats עמי עמי on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00418.jpg",
+        "sha256": "c952fa8c734bcdc6f86806cb90750e275bb3167efb4f1fa9455a2533eef5a572"
+      }
     },
     {
       "chapter": 9,
@@ -8611,8 +8623,12 @@
         "path": "hebrew/romans/000098.png",
         "sha256": "89339add1aca6341ef42923d2e088f18845e6cab4abe3c81deeaedc0af7db19c"
       },
-      "rationale": "The fourth line ends with איש and the fifth begins with איש כמדת האמונה. Both copies of איש are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש across Hebrew lines 4 and 5. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00438.jpg",
+        "sha256": "7f6b09c90ae4a2827c194f914105d24a68044355b74a8e358114da8d2f20686a"
+      }
     },
     {
       "chapter": 12,
@@ -9661,8 +9677,12 @@
         "path": "hebrew/romans/000108.png",
         "sha256": "5beab7ed08645da13a82077662ea526e831726544ce224a0dc01273cb8186a80"
       },
-      "rationale": "The print repeats איש איש. The printed text reads ואחד כאחד משוה את כל־יום and ends with נפשו יתמלא׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00448.jpg",
+        "sha256": "dfcca136a48191a7ea8834935dc182918d4f2e15b3d2856655b86e2d32a3e6fc"
+      }
     },
     {
       "chapter": 14,
@@ -10669,8 +10689,12 @@
         "path": "hebrew/romans/000120.png",
         "sha256": "46846020d6052f17ee85531cde0bf1545ce1f2d6ed170fd53463e8feb073202b"
       },
-      "rationale": "Both copies of סביב are printed. The printed text reads מירושלם סביב סביב עד־אילוריקון מלאתי and ends with את־בשורת המשיח׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats סביב סביב near the end of the Hebrew text. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00460.jpg",
+        "sha256": "cca904c2199890b50933d1535310f38747c2eee830fbe7d4aec4c78382fe5b8c"
+      }
     },
     {
       "chapter": 15,

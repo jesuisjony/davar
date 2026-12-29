@@ -1022,8 +1022,12 @@
         "path": "hebrew/timothy1/000014.png",
         "sha256": "bc12e0f03884a963dcf8865baf508d3d9e7b2913eedcfcfe6870b038c3121b48"
       },
-      "rationale": "Line two prints בצע בצע twice with different points. ענו מצניע לכת follows and the last line ends וזהב. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats בצע בצע on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00930.jpg",
+        "sha256": "d2563ccdd60baa0a3d81ece2c87f60e05365fdf37455e6e7e0824d6d6964d974"
+      }
     },
     {
       "chapter": 3,

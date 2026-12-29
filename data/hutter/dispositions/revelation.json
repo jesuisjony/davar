@@ -2264,8 +2264,12 @@
         "path": "hebrew/revelation/000030.png",
         "sha256": "e73578a0e9dcfe728e041169f1e36e91f348e59d5947193d4a5e04cad6069cdb"
       },
-      "rationale": "The print repeats קדוש קדוש קדוש before יהוה. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats קדוש קדוש קדוש on Hebrew line 5. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01316.jpg",
+        "sha256": "02378e1e17f432112987bca988d32cedd3fa847efa7da2315508ff13bb8a32c1"
+      }
     },
     {
       "chapter": 4,
@@ -2670,8 +2674,12 @@
         "path": "hebrew/revelation/000034.png",
         "sha256": "d5715eb603a234e77d650a238163cd061a11b0f968dc906467e01742147a2854"
       },
-      "rationale": "The print repeats רבבות רבבות before ואלפי. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats רבבות רבבות across Hebrew lines 3 and 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01320.jpg",
+        "sha256": "5a8be4a902ec84815550a3fb73b1f78a5a0caa772c35b534a901f2694a602c47"
+      }
     },
     {
       "chapter": 5,
@@ -4000,8 +4008,12 @@
         "path": "hebrew/revelation/000054.png",
         "sha256": "69297c597a702f58c2308130eedfac169f93d3b82a768f6f49b5c484eb8f2d41"
       },
-      "rationale": "The print repeats אוי אוי אוי before ליושבים. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats אוי אוי אוי on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01340.jpg",
+        "sha256": "19590827f547ac4a4300bd2c2d728a934b70d125f711648718065fbc15051bff"
+      }
     },
     {
       "chapter": 8,
@@ -4658,8 +4670,12 @@
         "path": "hebrew/revelation/000062.png",
         "sha256": "9cedfc83fef87bc8313a5a97d954244a4c5417ae9b01791150bfff613f9ec78f"
       },
-      "rationale": "The print repeats לך לך before קח. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats לך לך across Hebrew lines 2 and 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01350.jpg",
+        "sha256": "d20760f3cb17c965a89d8fa8612dc39b735ba14ada94f1c034943e5eee155926"
+      }
     },
     {
       "chapter": 10,
@@ -6464,8 +6480,12 @@
         "path": "hebrew/revelation/000088.png",
         "sha256": "de7e81375edefc9e49bd245524648977052c50fd2f4f92b0123be991bf5323ef"
       },
-      "rationale": "The print repeats נפלה נפלה before בבל. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats נפלה נפלה on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01376.jpg",
+        "sha256": "23c4270aeb6540869efd493ec35c21d07d83486fe1d0615f3f7a84291137cf09"
+      }
     },
     {
       "chapter": 14,
@@ -8130,8 +8150,12 @@
         "path": "hebrew/revelation/000110.png",
         "sha256": "4899b96ce65de90a08f30cce54b422250d89dbad615c16b73c2b786c36d5e665"
       },
-      "rationale": "The print repeats נפלה נפלה before בבל. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats נפלה נפלה on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01398.jpg",
+        "sha256": "cd800ffb616808cbb65adff180d009db8e2e65b2ce7e148c6562b1f40e69dbd5"
+      }
     },
     {
       "chapter": 18,
@@ -8368,8 +8392,12 @@
         "path": "hebrew/revelation/000112.png",
         "sha256": "fa1f05bc2b93595f58cdc7bfab95cf54b686632a3a89d47c11bdcd33eaf4f2a7"
       },
-      "rationale": "The print repeats אוי אוי before הבבל. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats אוי אוי on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01400.jpg",
+        "sha256": "c3bb8759e6a65c3a6f3afccaa98bb42393b9ff9f0038363331220e29fcf74da1"
+      }
     },
     {
       "chapter": 18,
@@ -8550,8 +8578,12 @@
         "path": "hebrew/revelation/000116.png",
         "sha256": "558015b77ec2f57c5dc7dafbefc226315695fef5cb2a4ee8ba0d7ba14f8d15ba"
       },
-      "rationale": "The print repeats אוי אוי before עיר. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats אוי אוי on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01404.jpg",
+        "sha256": "67b883ab6b80b7d52499af3cac2a03ab07f534e2c63262cea2c5eeaa1783b03f"
+      }
     },
     {
       "chapter": 18,
@@ -8648,8 +8680,12 @@
         "path": "hebrew/revelation/000116.png",
         "sha256": "558015b77ec2f57c5dc7dafbefc226315695fef5cb2a4ee8ba0d7ba14f8d15ba"
       },
-      "rationale": "The print repeats אוי אוי before לעיר. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats אוי אוי across Hebrew lines 2 and 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01404.jpg",
+        "sha256": "67b883ab6b80b7d52499af3cac2a03ab07f534e2c63262cea2c5eeaa1783b03f"
+      }
     },
     {
       "chapter": 18,
@@ -9726,8 +9762,12 @@
         "path": "hebrew/revelation/000132.png",
         "sha256": "4eae2d9958cb599122493b1233f490329af79a474d09103b3a5056b638173110"
       },
-      "rationale": "The print repeats איש איש before כמעשיהם. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש across Hebrew lines 3 and 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01420.jpg",
+        "sha256": "c6c2d345e555de19cf6135410aa62fcf5d0884216f06de3edbe1f62c6b7b4cdc"
+      }
     },
     {
       "chapter": 20,
@@ -10370,8 +10410,12 @@
         "path": "hebrew/revelation/000140.png",
         "sha256": "dadeee5c08b26c73a24e62136f9a0b2dee4566b9b11fc0f73ad79173397796df"
       },
-      "rationale": "The print repeats איש איש before משערים. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats איש איש on Hebrew line 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01428.jpg",
+        "sha256": "3b20e038c1f0603255dd7b343227f34d9f23d4c63c3b3ae6e5a3636245f23bff"
+      }
     },
     {
       "chapter": 21,

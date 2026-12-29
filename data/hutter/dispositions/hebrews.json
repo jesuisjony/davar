@@ -4481,8 +4481,12 @@
         "path": "hebrew/hebrews/000056.png",
         "sha256": "83d501af838536171bc635fe9f05d4ff871ffbe53285e479c82b6d629ede34cd"
       },
-      "rationale": "The third line prints קדש הקדשים בשנה בשנה בדם. אחר stands on its own. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats בשנה בשנה on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01066.jpg",
+        "sha256": "62c59d12a26f1bb8123f9853695bcf91f0081f84738a44633c739129df9a9424"
+      }
     },
     {
       "chapter": 9,
@@ -4859,8 +4863,12 @@
         "path": "hebrew/hebrews/000060.png",
         "sha256": "bf833f0445863b0e9df52d0a25a2216cae98607848b5b50cd15f72e0f40f33df"
       },
-      "rationale": "The first line prints כהן גדול עומד יום יום. Both copies of יום are visible. The final line reads לכפר עונים. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats יום יום on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01070.jpg",
+        "sha256": "c6e36f79dbe83a110169d40b3df916edf33e3349bd0936acf27ba3a165a2e758"
+      }
     },
     {
       "chapter": 10,
@@ -5573,8 +5581,12 @@
         "path": "hebrew/hebrews/000068.png",
         "sha256": "9d142d5734a01d0953f049bd2b5c520e5a7c1cb45a31356f8b0944a4a4cf1b2a"
       },
-      "rationale": "The first line clearly repeats מעט מעט between כי־עוד and קטון. Both copies remain. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats מעט מעט on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01078.jpg",
+        "sha256": "9124f98e4190aaceb138925a85ffaba007406c7f704efbb0cc7f390d29e87035"
+      }
     },
     {
       "chapter": 10,
@@ -6315,8 +6327,12 @@
         "path": "hebrew/hebrews/000076.png",
         "sha256": "af01ebe5204b54d0f7316d6d5df51a7fe9c7f7165c160f856c234fd31dc51a9b"
       },
-      "rationale": "The first line reads יותר בחר לענות עם עם. The two adjacent copies of עם have separate pointing and no join. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The print repeats עם עם on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01086.jpg",
+        "sha256": "b565419da9b2d65cff63a6d4ec1b940e16a6306d12d88d904b0f0f77f57c630a"
+      }
     },
     {
       "chapter": 11,
