@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.85.0](https://github.com/jesuisjony/davar/compare/v1.84.0...v1.85.0) (2026-12-29)
+
+
+### Features
+
+* **web:** add interlinear reading and localized WordCard derivations ([#710](https://github.com/jesuisjony/davar/issues/710)) ([a0ef369](https://github.com/jesuisjony/davar/commit/a0ef3690ee88a913b750435cbc9cc041a59f1d74))
+
+
+### Bug Fixes
+
+* **hutter:** record printed evidence for four letters and repair seven readings ([#712](https://github.com/jesuisjony/davar/issues/712)) ([409a151](https://github.com/jesuisjony/davar/commit/409a151282584215dd66a306a9cb76a08fa45d62)), closes [#157](https://github.com/jesuisjony/davar/issues/157)
+
 ## [1.84.0](https://github.com/jesuisjony/davar/compare/v1.83.3...v1.84.0) (2026-12-29)
 
 
