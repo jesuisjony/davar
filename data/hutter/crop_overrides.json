@@ -102,6 +102,56 @@
     }
   },
   "colossians": {
+    "000036.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [480, 629, 820, 1106, 1394, 1640],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000038.png": {
+      "content_y": [145, 1930],
+      "cut_lines": [500, 820, 1240, 1500, 1660],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000024.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [460, 895, 1250, 1400, 1674],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000022.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [375, 665, 955, 1339, 1707],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000020.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [349, 581, 790, 1199, 1390, 1605],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000016.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [493, 850, 1100, 1410, 1590],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000014.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [440, 810, 1035, 1220, 1560],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000012.png": {
+      "content_y": [145, 1900],
+      "cut_lines": [490, 860, 1060, 1280, 1610],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000004.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [580, 879, 1080, 1540],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000002.png": {
+      "content_y": [425, 1930],
+      "cut_lines": [680, 890, 1280, 1570],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
     "000008.png": {
       "content_y": [160, 1900],
       "cut_lines": [430, 625, 950, 1185, 1465]
@@ -406,6 +456,41 @@
     }
   },
   "thessalonians1": {
+    "000028.png": {
+      "content_y": [155, 1950],
+      "cut_lines": [548, 870, 947, 1029, 1250, 1328, 1402, 1518, 1600],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000018.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [510, 1026, 1220, 1450, 1706],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000016.png": {
+      "content_y": [160, 1930],
+      "cut_lines": [450, 660, 969, 1328, 1600],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000014.png": {
+      "content_y": [160, 1930],
+      "cut_lines": [507, 783, 1100, 1440],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000012.png": {
+      "content_y": [155, 1930],
+      "cut_lines": [555, 884, 1175, 1500, 1677],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000006.png": {
+      "content_y": [145, 1930],
+      "cut_lines": [423, 700, 1061, 1265, 1678],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000004.png": {
+      "content_y": [150, 1930],
+      "cut_lines": [565, 912, 1111, 1571],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
     "000030.png": {
       "content_y": [140, 930],
       "cut_lines": [310, 410, 540, 740]
@@ -453,9 +538,30 @@
     }
   },
   "timothy2": {
+    "000026.png": {
+      "content_y": [160, 950],
+      "cut_lines": [415, 730],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000020.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [450, 698, 1003, 1280, 1691],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000006.png": {
+      "content_y": [145, 1920],
+      "cut_lines": [350, 730, 1004, 1196, 1459, 1722],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
+    "000002.png": {
+      "content_y": [450, 1950],
+      "cut_lines": [723, 988, 1330, 1574],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
+    },
     "000008.png": {
-      "content_y": [170, 1930],
-      "cut_lines": [440, 650, 940, 1160, 1390, 1580, 1720]
+      "content_y": [150, 1930],
+      "cut_lines": [440, 650, 950, 1160, 1390, 1570, 1720],
+      "review_note": "Codex-reviewed for #157 against the numbered 1599 page. The previous bounds clipped or misplaced Hebrew lines."
     },
     "000010.png": {
       "content_y": [170, 1930],

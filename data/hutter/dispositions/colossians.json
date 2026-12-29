@@ -17,6 +17,2596 @@
       "rationale": "The printed et–wives join and final repeated resh agree.",
       "disposition": "corrected",
       "correction": 0
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:ba31e500181eda97",
+      "text_sha256": "83834bb96976f1bc8c13323c78c2ee8bddaff25019e4ae155181bed71ed6b429",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The framed pe leads into ולוס and a single שליח. Line two starts with בחפץ and the name has two tets. Two dots follow האח. The small marks above the name need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:4adafd9201cee99a",
+      "text_sha256": "83834bb96976f1bc8c13323c78c2ee8bddaff25019e4ae155181bed71ed6b429",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The framed pe leads into ולוס and a single שליח. Line two starts with בחפץ and the name has two tets. Two dots follow האח. The small marks above the name need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:0efbeb3ce69862aa",
+      "text_sha256": "18bc9cc61a6280ecad99abf0be21da5dbc81c37cb3c82ae88987d7eb8f4c30eb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The place name has lamed immediately followed by samekh. Line two starts with a narrow nun after waw in ונאמנים. Two dots follow במשיח. The crowded marks below the nun and aleph need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:f7f8d35b5c718efc",
+      "text_sha256": "18bc9cc61a6280ecad99abf0be21da5dbc81c37cb3c82ae88987d7eb8f4c30eb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The place name has lamed immediately followed by samekh. Line two starts with a narrow nun after waw in ונאמנים. Two dots follow במשיח. The crowded marks below the nun and aleph need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:5944f04003414873",
+      "text_sha256": "2b513abbc6c20e70703808bcaba10f1b15a124f4423c34b68c59c9d55f74e5cd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The first word begins with an outlined taw and has four letters, תחנה. Both occurrences of ישוע המשיח fall under 3. Two dots follow אנחנו. The superscript on the first word needs a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:3493b73a9b0d2415",
+      "text_sha256": "2b513abbc6c20e70703808bcaba10f1b15a124f4423c34b68c59c9d55f74e5cd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The first word begins with an outlined taw and has four letters, תחנה. Both occurrences of ישוע המשיח fall under 3. Two dots follow אנחנו. The superscript on the first word needs a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:18644d70ee251ce1",
+      "text_sha256": "4f2ec79c1cf7f31c7e2e00b1504f8cb9ab6016ddb4cbf2b3e524e531927fe751",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "A bar connects כי to שומעים. A clear space separates את from אמונתכם on the same line. The last line ends with paired dots. A sharper scan is needed for the marks above the two joins below.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:2b85f68d066c434a",
+      "text_sha256": "4f2ec79c1cf7f31c7e2e00b1504f8cb9ab6016ddb4cbf2b3e524e531927fe751",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "A bar connects כי to שומעים. A clear space separates את from אמונתכם on the same line. The last line ends with paired dots. A sharper scan is needed for the marks above the two joins below.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:45a94e05dfda47e9",
+      "text_sha256": "37071d3a5b22748c45af91f141f94eb5fb2ee9efe0e89b60cab0679db954106a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The first line has השברה and ends in הושמה beneath a curved stain. Line two ends with an outlined mem in מלפנים. The last line shows בדבר and הבשרה with a double stop. The stain obscures small marks above shin.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:3c6df29145bf5f85",
+      "text_sha256": "37071d3a5b22748c45af91f141f94eb5fb2ee9efe0e89b60cab0679db954106a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000002.png",
+        "sha256": "ba223b6ed26aefb54f323db258fac29816d7e0b4a8fd1cad54bb9f675ece4045"
+      },
+      "rationale": "The first line has השברה and ends in הושמה beneath a curved stain. Line two ends with an outlined mem in מלפנים. The last line shows בדבר and הבשרה with a double stop. The stain obscures small marks above shin.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:cc4186e076599d1b",
+      "text_sha256": "9a752f228d441a07a2773da8411dac46914158598f55315bdf63b65c74e78ada",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "An outlined he ends פריה. Line three inserts הזה after מיום and line four separates את and תחנת. באמת stands alone beside paired dots. The fine marks above the outlined he need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:af70928389e9a890",
+      "text_sha256": "9a752f228d441a07a2773da8411dac46914158598f55315bdf63b65c74e78ada",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "An outlined he ends פריה. Line three inserts הזה after מיום and line four separates את and תחנת. באמת stands alone beside paired dots. The fine marks above the outlined he need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:fb5d2078dd6b1f6a",
+      "text_sha256": "e5d75d5f4b8b2f975421180c7776ff0570572dc4880451dd219cb6ed69c2d9c8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "Line two has חבר עבודתנו between ידידנו and אשר. The last line starts with נאמן and shows משרת after עליכם, then המשיח and a double stop. A sharper scan is needed for the small marks under the outlined taw in עבודתנו.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:3690bff4c146b9ea",
+      "text_sha256": "e5d75d5f4b8b2f975421180c7776ff0570572dc4880451dd219cb6ed69c2d9c8",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "Line two has חבר עבודתנו between ידידנו and אשר. The last line starts with נאמן and shows משרת after עליכם, then המשיח and a double stop. A sharper scan is needed for the small marks under the outlined taw in עבודתנו.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:89d7d9341dcebd5a",
+      "text_sha256": "e339019a544f998a853a22d10328705b691681e107dafa5a15ca8f86893b4bd4",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "The first line ends with a long bar after את. The next line has אהבתכם ברוח. The dark smudge to the left of רוח needs a sharper scan to distinguish the terminal marks.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:4a86c32e66ab71c2",
+      "text_sha256": "36b221d1f713706c4aefa765d207b3e4c9f2aedc00bcace2067a725807531f46",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "Line two has נרפים ending in a square mem. Line four reads בדעת רצונו and ends in חכמה with he before the break. The dots follow הרוח. The pale impression under דעת leaves the points uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:5ac741f62f6f1c3e",
+      "text_sha256": "36b221d1f713706c4aefa765d207b3e4c9f2aedc00bcace2067a725807531f46",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "Line two has נרפים ending in a square mem. Line four reads בדעת רצונו and ends in חכמה with he before the break. The dots follow הרוח. The pale impression under דעת leaves the points uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:a8fdd74f1d6cd4e1",
+      "text_sha256": "3119deea8e8c081db4250359fea45fceaf5d1bf270618b6c6ae7f743d46232df",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "The first line has three groups, להתהלך את־יהוה כהוגן. The next starts בכל חפצו בכל with spaces. A narrow outlined kaf appears before final mem in פריכם. Two dots follow אלהים. The upper marks around the divine name need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:70f83dfe1ca7e584",
+      "text_sha256": "3119deea8e8c081db4250359fea45fceaf5d1bf270618b6c6ae7f743d46232df",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000004.png",
+        "sha256": "3f8fa6ada83b7b46275a13e01ffc8b4132ad15b88aef5bb57807af77167bb000"
+      },
+      "rationale": "The first line has three groups, להתהלך את־יהוה כהוגן. The next starts בכל חפצו בכל with spaces. A narrow outlined kaf appears before final mem in פריכם. Two dots follow אלהים. The upper marks around the divine name need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:848a8e175c031b88",
+      "text_sha256": "8b08b58d1f1efa62421081ae71694a6a77cd77efcb4efa8512ebb6a87def44d0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The bar joins בכל־כח. The line ends with כגבורת and כבודו follows below. The next pair reads לכל־דומיה וענוה. Two dots stand beside שמחה. The small raised marks over כח and דומיה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:51f94f1699174a89",
+      "text_sha256": "8b08b58d1f1efa62421081ae71694a6a77cd77efcb4efa8512ebb6a87def44d0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The bar joins בכל־כח. The line ends with כגבורת and כבודו follows below. The next pair reads לכל־דומיה וענוה. Two dots stand beside שמחה. The small raised marks over כח and דומיה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:954805687c2afeb9",
+      "text_sha256": "15705c3eec8389e7293e27ba42ee983e1267d8563fefbba60fd256d2947ad499",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The first line starts ומודים and ends ולאב followed by a long bar. The next starts אשר השוה אתנו. Two dots follow באור. The raised mark near the long bar needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:6b5feee520c2e08b",
+      "text_sha256": "15705c3eec8389e7293e27ba42ee983e1267d8563fefbba60fd256d2947ad499",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The first line starts ומודים and ends ולאב followed by a long bar. The next starts אשר השוה אתנו. Two dots follow באור. The raised mark near the long bar needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:7bad40eae5da454e",
+      "text_sha256": "f738762b0ddba72aae0d8abfd1d804edc6c39a6ff23de6eed0eb4ce232bdebd0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "Line one ends with משלטון. The next has החשך followed by וישתנו with an outlined nun, then במלכות בנו. The paired dots follow ידידו. The points below the middle of וישתנו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:1856f2d6159b2c8f",
+      "text_sha256": "f738762b0ddba72aae0d8abfd1d804edc6c39a6ff23de6eed0eb4ce232bdebd0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "Line one ends with משלטון. The next has החשך followed by וישתנו with an outlined nun, then במלכות בנו. The paired dots follow ידידו. The points below the middle of וישתנו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:e97b88c4cafd436c",
+      "text_sha256": "54a67f1754af9ef67605bd1543f56c7b679b83eda98cf4fe6374171840d637cf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The long bar joins יש־לנו. The second line has ושאת with shin directly after waw, then החטאים and two dots. The raised marks above the bar and shin need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:0f20fc0dce957b2d",
+      "text_sha256": "54a67f1754af9ef67605bd1543f56c7b679b83eda98cf4fe6374171840d637cf",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The long bar joins יש־לנו. The second line has ושאת with shin directly after waw, then החטאים and two dots. The raised marks above the bar and shin need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:0372b144f608170f",
+      "text_sha256": "8b2fc6a9c9a3e2f6737990197e3536584567863f25f897d691791b8b25859344",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The long bar after כל leads to הבריאה on the last line. The final letter is he before the two dots. The narrow mark above the taw of ודמות needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:042fc642392d5619",
+      "text_sha256": "8b2fc6a9c9a3e2f6737990197e3536584567863f25f897d691791b8b25859344",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The long bar after כל leads to הבריאה on the last line. The final letter is he before the two dots. The narrow mark above the taw of ודמות needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:d7abb8853d0b274d",
+      "text_sha256": "c5a9e5a931cc9519cbbb768e1f492951428a64d9599cc8d12d765f0ccaea2927",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "Line one ends כלם אשר. The paired alternatives have gaps after אם, with כסאים and אדנים on line three and משרות and שלטנות below. Two dots follow נבראו. The small marks over the alternative particles need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:e6814a2b25395689",
+      "text_sha256": "c5a9e5a931cc9519cbbb768e1f492951428a64d9599cc8d12d765f0ccaea2927",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "Line one ends כלם אשר. The paired alternatives have gaps after אם, with כסאים and אדנים on line three and משרות and שלטנות below. Two dots follow נבראו. The small marks over the alternative particles need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:c87fcb85801324ed",
+      "text_sha256": "443bb7c83df363659f8023aa76075ec4f36ff06da4d93cde833b4d77472017f2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The first line reads והוא הוה מאז קדם before the bar at כל. Line two begins מפעלים מעולם. Two small crosses follow קמו. The marks above the second he and zayin need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:c9e7897b17469f27",
+      "text_sha256": "443bb7c83df363659f8023aa76075ec4f36ff06da4d93cde833b4d77472017f2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000006.png",
+        "sha256": "5d6e8687856a67ad14906c7846c2bc7455ac4851cfb631aeb1238cdc2222a6c9"
+      },
+      "rationale": "The first line reads והוא הוה מאז קדם before the bar at כל. Line two begins מפעלים מעולם. Two small crosses follow קמו. The marks above the second he and zayin need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:57cd2604d7cf1d57",
+      "text_sha256": "4518c06c053bbc17a56cf3c6df15b62cd1bd557b91743c264e9094f2a2bce0a2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The first line has הוה and גוית. The second has a mem immediately before מתים. The last line has only להיותו בכלם ראשון and two dots. The upper marks over גוית need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:890dc565ffe0701f",
+      "text_sha256": "4518c06c053bbc17a56cf3c6df15b62cd1bd557b91743c264e9094f2a2bce0a2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The first line has הוה and גוית. The second has a mem immediately before מתים. The last line has only להיותו בכלם ראשון and two dots. The upper marks over גוית need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:978e7c83856dda0b",
+      "text_sha256": "4e3da130f440ac2de39d12cc766bf3e8137cf419e0f39d9864821fdc3bfad9b6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The long bar after כל continues onto the second line with מלא and two dots. A clearer scan is needed for the small marks over the first bar and aleph.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:0d460e890d4aa206",
+      "text_sha256": "4e3da130f440ac2de39d12cc766bf3e8137cf419e0f39d9864821fdc3bfad9b6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The long bar after כל continues onto the second line with מלא and two dots. A clearer scan is needed for the small marks over the first bar and aleph.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:10e1911ba87fceb9",
+      "text_sha256": "ba9f9aaea4cec35c9f08a8f4d3ab57db8f8b29d39aecb3c4f39ddb6724f92dd9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "Line one ends את־כלם. The next reads אל־נפשו משלים בדמי צלבו בו. Line three starts גם and repeats it with waw. The last line has בשמים and two dots. The marks above the second bar need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:0bb5bc1c30da06b4",
+      "text_sha256": "ba9f9aaea4cec35c9f08a8f4d3ab57db8f8b29d39aecb3c4f39ddb6724f92dd9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "Line one ends את־כלם. The next reads אל־נפשו משלים בדמי צלבו בו. Line three starts גם and repeats it with waw. The last line has בשמים and two dots. The marks above the second bar need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:b52d5d29dccbe764",
+      "text_sha256": "d80ccbba55b493a1c92cc77d9bce3a99047155221f20948fe07194a74eaf7849",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "Line two has מוזרים with an outlined mem and a narrow zayin before resh. The last line ends רעים with a double stop. A sharper image is needed for the crowded upper marks in line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:87fe1512219fc6e6",
+      "text_sha256": "d80ccbba55b493a1c92cc77d9bce3a99047155221f20948fe07194a74eaf7849",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "Line two has מוזרים with an outlined mem and a narrow zayin before resh. The last line ends רעים with a double stop. A sharper image is needed for the crowded upper marks in line two.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:888c90ff2b796082",
+      "text_sha256": "e7d1d5e9d4cf86a219cfeb2094200f99c96e87689fb0bb1dc708b334e14fdb1b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The opening word ends with taw in ומעת. Line one ends בגוית and line two has במותה להקימכם. The double stop follows פניו. The upper marks above the two outlined final letters need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:2419a0277348abbf",
+      "text_sha256": "e7d1d5e9d4cf86a219cfeb2094200f99c96e87689fb0bb1dc708b334e14fdb1b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The opening word ends with taw in ומעת. Line one ends בגוית and line two has במותה להקימכם. The double stop follows פניו. The upper marks above the two outlined final letters need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:9d57a1fcf4c8be3b",
+      "text_sha256": "f2c18874b125819cc570a713412999b3079c9178fdc6f01877f128dc7ad15415",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The first line separates אם and תעמדו. Line two repeats מוסד with distinct lower marks and ends יחיש. Line three starts משברת and ends שמעתוה. Only משרתה and two dots follow פולוס. The smudge beside הבריאה needs sharper evidence.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:c0b25e07907baa71",
+      "text_sha256": "f2c18874b125819cc570a713412999b3079c9178fdc6f01877f128dc7ad15415",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The first line separates אם and תעמדו. Line two repeats מוסד with distinct lower marks and ends יחיש. Line three starts משברת and ends שמעתוה. Only משרתה and two dots follow פולוס. The smudge beside הבריאה needs sharper evidence.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:7c4bcd1e323af28b",
+      "text_sha256": "f2c18874b125819cc570a713412999b3079c9178fdc6f01877f128dc7ad15415",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000008.png",
+        "sha256": "0412aa9e908eca57ee66bd109b5a8af029bf1060496119b2c49be7e498c53ea5"
+      },
+      "rationale": "The first line separates אם and תעמדו. Line two repeats מוסד with distinct lower marks and ends יחיש. Line three starts משברת and ends שמעתוה. Only משרתה and two dots follow פולוס. The smudge beside הבריאה needs sharper evidence.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:6924033228b089d3",
+      "text_sha256": "07d6d59a89e0d5f79e4b9b24b02956324bbcceffae38cb3f52ea40ee6e87f100",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The first word ends in taw. Line two joins את־חסרוני and line three ends על־גויתו אשר. Two dots follow העדה. The fine marks over the joined phrase need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:9626324cfee09577",
+      "text_sha256": "07d6d59a89e0d5f79e4b9b24b02956324bbcceffae38cb3f52ea40ee6e87f100",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The first word ends in taw. Line two joins את־חסרוני and line three ends על־גויתו אשר. Two dots follow העדה. The fine marks over the joined phrase need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:5df53bb0ea2ac6cc",
+      "text_sha256": "13a414ea16af96fdfac087a6cbae622806b001c16dacc2eb6cbfcc6055ce00c7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The end of line one has כמתת with two outlined taws. Line two has הנתנה with no yod. The last line ends with אלהים and a double stop. A clearer scan is needed for the marks over the two taws.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:cc88e106605fad93",
+      "text_sha256": "13a414ea16af96fdfac087a6cbae622806b001c16dacc2eb6cbfcc6055ce00c7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The end of line one has כמתת with two outlined taws. Line two has הנתנה with no yod. The last line ends with אלהים and a double stop. A clearer scan is needed for the marks over the two taws.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 26,
+      "finding_id": "hutter:043ef6320df5c591",
+      "text_sha256": "463fbe5178a5846417b55d785a8595bd95795d50fbd75c2e1554849c47f4f3e6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The two words after סוד read ומסתר הנסתר. The next line starts מעולם ומהדורות ומעת. The final word לקדושיו stands beside paired dots. The raised mark above ומעת needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 26,
+      "finding_id": "hutter:d5ab08fea952f33f",
+      "text_sha256": "463fbe5178a5846417b55d785a8595bd95795d50fbd75c2e1554849c47f4f3e6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The two words after סוד read ומסתר הנסתר. The next line starts מעולם ומהדורות ומעת. The final word לקדושיו stands beside paired dots. The raised mark above ומעת needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 27,
+      "finding_id": "hutter:e4e963dff02bd66d",
+      "text_sha256": "bc8b5eed9fcfa65e673aaa8766e24f09a21e4e1d49c208a48971f0c0c4b7bb38",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "An initial lamed precedes אשר. Line two starts מה־העשר. The last line reads שברת הכבוד followed by two dots. The upper marks near the join need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 27,
+      "finding_id": "hutter:5541ed5eca2add62",
+      "text_sha256": "bc8b5eed9fcfa65e673aaa8766e24f09a21e4e1d49c208a48971f0c0c4b7bb38",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "An initial lamed precedes אשר. Line two starts מה־העשר. The last line reads שברת הכבוד followed by two dots. The upper marks near the join need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 28,
+      "finding_id": "hutter:eeb08116e4442f15",
+      "text_sha256": "41a9e2f0574b7fc5dce1cccc792dab46c1f08bd7f9059e234d006a9a5ab7f0c7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The second line begins מיסרים את with a gap, but the third has את־כל־בני. A further bar joins את at the line break to כל־האדם. The dots touch the left margin after המשיח. Small marks over the bars need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 28,
+      "finding_id": "hutter:13d15f4c6777723c",
+      "text_sha256": "41a9e2f0574b7fc5dce1cccc792dab46c1f08bd7f9059e234d006a9a5ab7f0c7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The second line begins מיסרים את with a gap, but the third has את־כל־בני. A further bar joins את at the line break to כל־האדם. The dots touch the left margin after המשיח. Small marks over the bars need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 29,
+      "finding_id": "hutter:6aab238fa719c5ef",
+      "text_sha256": "1ac158cc8aa4488a43b140a32daed0457e7729f5306344dcd2efeda2538df965",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The opening waw leads straight to aleph in ואל־זאת. The second line starts כפעלו with a final waw and ends בכח. The last line has וגבורה and two dots. A clearer impression is needed for the upper marks beside waw.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 29,
+      "finding_id": "hutter:6996700a3534db6c",
+      "text_sha256": "1ac158cc8aa4488a43b140a32daed0457e7729f5306344dcd2efeda2538df965",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000010.png",
+        "sha256": "66d40b6c0515e69ab11de7e1a35ec9fdd95e411e63f1ecf21ac238f95749d899"
+      },
+      "rationale": "The opening waw leads straight to aleph in ואל־זאת. The second line starts כפעלו with a final waw and ends בכח. The last line has וגבורה and two dots. A clearer impression is needed for the upper marks beside waw.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:ffa9f4ba43654057",
+      "text_sha256": "3c3dcaf750d0feb6829290bbc8b2d1d68790c23e8658e232e6691734a44eb6b6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The prior crop reached 2, but above it page 12 under numeral 1 shows לדעתכם כמה דאגה and the join ועל־אשר. The third line starts בלודיקיא. Two dots follow בבשר. A sharper image is needed for the small marks around the place name.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:efc86d3ca3c07c03",
+      "text_sha256": "3c3dcaf750d0feb6829290bbc8b2d1d68790c23e8658e232e6691734a44eb6b6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The prior crop reached 2, but above it page 12 under numeral 1 shows לדעתכם כמה דאגה and the join ועל־אשר. The third line starts בלודיקיא. Two dots follow בבשר. A sharper image is needed for the small marks around the place name.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:3410a82cd7578e61",
+      "text_sha256": "471e9253f8fc8c4d6c7a178d1e631887431c28d20b28755e82eaddf1ad92a07d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "Under 2 the opening line ends הנאחדים. Line two has ולכל־עשר הבטחון and the next starts מלא חכמה ותבונה. Two dots follow והמשיח. The crowded lower marks in הנאחדים need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:579e428d77445132",
+      "text_sha256": "471e9253f8fc8c4d6c7a178d1e631887431c28d20b28755e82eaddf1ad92a07d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "Under 2 the opening line ends הנאחדים. Line two has ולכל־עשר הבטחון and the next starts מלא חכמה ותבונה. Two dots follow והמשיח. The crowded lower marks in הנאחדים need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:82da9efa24c60a23",
+      "text_sha256": "f0b88b06f29f8c0b493db68b416c9f4aeb81ba591e863c9f4fc550faaf16131f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The second line reads ודעה נסתרו with a final waw before paired dots. A sharper image is needed for the raised mark above the dalet and the lower marks in נסתרו.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:1d313f29fccc5adc",
+      "text_sha256": "f0b88b06f29f8c0b493db68b416c9f4aeb81ba591e863c9f4fc550faaf16131f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The second line reads ודעה נסתרו with a final waw before paired dots. A sharper image is needed for the raised mark above the dalet and the lower marks in נסתרו.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:a94d956b80d0d8d5",
+      "text_sha256": "5fefc33a09d896fe24c50c992557a5171b9df485ba8efb83355d1a3abba761f6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "Initial waw is visible in וזאת. The second line reads יפתכם בעלילות הדברים with a he before dalet and two dots after mem. The small marks above פן need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:7a57665edc562fe4",
+      "text_sha256": "5fefc33a09d896fe24c50c992557a5171b9df485ba8efb83355d1a3abba761f6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "Initial waw is visible in וזאת. The second line reads יפתכם בעלילות הדברים with a he before dalet and two dots after mem. The small marks above פן need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:a5a2f20e4510e3ef",
+      "text_sha256": "58da9143bf51a36e51fb63834a5d593139abf2dc404388fa0cc6a419cb687d7e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The first line begins ואף כי־אני. Line two ends אנכי. Line three has ורואה את־מערכתכם and line four includes יסוד before אמונתכם. The stop follows במשיח. Small superscripts around the first bar need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:372cc66acddb7fd9",
+      "text_sha256": "58da9143bf51a36e51fb63834a5d593139abf2dc404388fa0cc6a419cb687d7e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The first line begins ואף כי־אני. Line two ends אנכי. Line three has ורואה את־מערכתכם and line four includes יסוד before אמונתכם. The stop follows במשיח. Small superscripts around the first bar need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:bcbd9f5c17e0f110",
+      "text_sha256": "49445a5a7f528946356b714df3a3b5a2cf30189043d8f8d0e771f3b2c2ba8df7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The bar joins את to ישוע. The last line has כן בו תתהלכו and two dots. The pale character at the start of קבלתם and its points need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:2b1a53a2498e19d9",
+      "text_sha256": "49445a5a7f528946356b714df3a3b5a2cf30189043d8f8d0e771f3b2c2ba8df7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000012.png",
+        "sha256": "37afc2b440be0d0e3ff35c23746eb7b97d2049b61d52e99b9f90b7b11bf214cc"
+      },
+      "rationale": "The bar joins את to ישוע. The last line has כן בו תתהלכו and two dots. The pale character at the start of קבלתם and its points need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:d4c1a9cc65b12ab8",
+      "text_sha256": "7937afd3f5a716f9af3c799975e3661c80325dce13e10b2dae0b315be59ee726",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "Line one starts משרשים ונבנים בו סעודים. Line two shows באמונה with final he. The last line ends בתודה with two dots. The narrow middle letters after the first mem on line two and their points require a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:0c5e8b4e2a3b9a70",
+      "text_sha256": "ce820b6af3c6c5ae00d76b280d7e16d90d53f6f675a57c176198ddfff8584dce",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The second line opens יבלק ויגזל and ends בעלילות. The next starts הדברים and ends ומרמה. Line four shows כתלמוד האנשים כיסודות. The last has הזה ולא כמשיח and paired dots. The marks beneath the narrow gimel need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:83ee87985c24e422",
+      "text_sha256": "ce820b6af3c6c5ae00d76b280d7e16d90d53f6f675a57c176198ddfff8584dce",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The second line opens יבלק ויגזל and ends בעלילות. The next starts הדברים and ends ומרמה. Line four shows כתלמוד האנשים כיסודות. The last has הזה ולא כמשיח and paired dots. The marks beneath the narrow gimel need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:86a59dbeec7e6190",
+      "text_sha256": "ceba74a5975cf76d3ed06ff3a48dfab1cfdbb24a26a885d7c923c3e3fa249114",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The shin and kaf of שוכן have a waw between them. גופית stands on the last line with a clear double stop. The small marks above the first bar need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:5ae075d11e619801",
+      "text_sha256": "ceba74a5975cf76d3ed06ff3a48dfab1cfdbb24a26a885d7c923c3e3fa249114",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The shin and kaf of שוכן have a waw between them. גופית stands on the last line with a clear double stop. The small marks above the first bar need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:3192ae17681ff987",
+      "text_sha256": "7a06bcbc16325b494d469747cd76cacf6e032ae376de16eae99e270959204979",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The first two groups are ובו הייתם. The end of the line reads שהוא before ראש below. Two dots follow ושלטון. A clearer scan is needed for the points under ממלאים.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:501aa17fdd950517",
+      "text_sha256": "07e14c1c5eae7795b809a50b0333b8d9cacbcd5c52f56627edb5a8d82d28e9bb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The first line has נמלתם with initial nun. Line three reads בהעדותכם גוית החטאים בשר. The last reads במילת המשיח with two dots. Small marks above the outlined letters in גוית need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:2071d2872a6cc125",
+      "text_sha256": "07e14c1c5eae7795b809a50b0333b8d9cacbcd5c52f56627edb5a8d82d28e9bb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The first line has נמלתם with initial nun. Line three reads בהעדותכם גוית החטאים בשר. The last reads במילת המשיח with two dots. Small marks above the outlined letters in גוית need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:18f56aa4489a4d6c",
+      "text_sha256": "4649ca24a9862755b0837cdd1d0504b223a127f96ace40095bef399e62f48690",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The first word begins with an outlined bet and he, בהקברכם. Line three ends הקימנו and the last has ממתים and paired dots. The narrow raised mark beside the mem needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:30060ff29af96896",
+      "text_sha256": "4649ca24a9862755b0837cdd1d0504b223a127f96ace40095bef399e62f48690",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000014.png",
+        "sha256": "260ff1e56ce6067dcd747d5d07ced3f31c75e0775ae4a4231c0acf5a3142c7f0"
+      },
+      "rationale": "The first word begins with an outlined bet and he, בהקברכם. Line three ends הקימנו and the last has ממתים and paired dots. The narrow raised mark beside the mem needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:44f3c896677b5a9d",
+      "text_sha256": "fdde7769e10fcff21a8514ed31d7df4ee8896f2812c6a314c6e6c66cf6394b87",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The third line reads עמו חנם לסלוח ולשאת לכם. Two bars connect את־כל־החטאים before a double stop. The upper marks above חנם need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:59059aada861aeed",
+      "text_sha256": "fdde7769e10fcff21a8514ed31d7df4ee8896f2812c6a314c6e6c66cf6394b87",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The third line reads עמו חנם לסלוח ולשאת לכם. Two bars connect את־כל־החטאים before a double stop. The upper marks above חנם need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:9c681e9d4ba1ec42",
+      "text_sha256": "d1df9d8410854f3de6e52a9169ff25efc1159dc7a7b4cb96e3603abdaa454415",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The first line ends חובותינו. The next ends בחקים בתורות. Line three shows ויחיב ראשנו and line four וישא ויסח אתו. The last line has ויאחזהו בצלב and two dots. The elevated marks over samekh and shin need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:f0974ba942a72232",
+      "text_sha256": "d1df9d8410854f3de6e52a9169ff25efc1159dc7a7b4cb96e3603abdaa454415",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The first line ends חובותינו. The next ends בחקים בתורות. Line three shows ויחיב ראשנו and line four וישא ויסח אתו. The last line has ויאחזהו בצלב and two dots. The elevated marks over samekh and shin need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:1d23db005cfd9620",
+      "text_sha256": "ca1708bf648cf014430245d49f24c1d9aef80af4defe3983e8aba0b97ac7f494",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The first line reads בהתפשט העטה בושה על with a bar to המשרות. The next has ושלטנות בבטחון. The last reads להתרועע עליהם בנפשו with a double stop. The faded bet and points in בבטחון need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:55f0e3c2d6626e66",
+      "text_sha256": "ca1708bf648cf014430245d49f24c1d9aef80af4defe3983e8aba0b97ac7f494",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The first line reads בהתפשט העטה בושה על with a bar to המשרות. The next has ושלטנות בבטחון. The last reads להתרועע עליהם בנפשו with a double stop. The faded bet and points in בבטחון need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:28a5d28e2dcba4d8",
+      "text_sha256": "721483b2318196c0dfa11d9f7194e5917ef1a6aed83f9fb45e49af73eb6ca612",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "Line two shows bars after both occurrences of או and reads בימים at the left. The bars recur on line three where בירחים ends in mem. Two dots follow בשבתות. The raised marks above the bars need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:4fcbac62553decfa",
+      "text_sha256": "721483b2318196c0dfa11d9f7194e5917ef1a6aed83f9fb45e49af73eb6ca612",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "Line two shows bars after both occurrences of או and reads בימים at the left. The bars recur on line three where בירחים ends in mem. Two dots follow בשבתות. The raised marks above the bars need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:cd189a9258202fd9",
+      "text_sha256": "c768903f66edb1ba0de1dd9df33f53c7bad9ed6a9c6d3e1d2fee472f44e78896",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The first line joins צל־העתידים and ends אך. The second reads הגויה למשיח היא before two dots. Small marks over the yod in הגויה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:5922928cb0f9e40b",
+      "text_sha256": "c768903f66edb1ba0de1dd9df33f53c7bad9ed6a9c6d3e1d2fee472f44e78896",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The first line joins צל־העתידים and ends אך. The second reads הגויה למשיח היא before two dots. Small marks over the yod in הגויה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:fce2ebc7c44b94b4",
+      "text_sha256": "f9dc97e78e717165d264f7ab0bcc24862a8bfa790f0d84e972e2f55dd8f72676",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The capped zayin in יזם precedes final mem. The first line ends להשיא ולחיב. Line two ends בענוה. The last line reads ראם שוא מתיפח בתבונת לבו and paired dots. No further word follows. A sharper scan is needed for the marks above the first line and below מתיפח.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:451db3bbe4116a09",
+      "text_sha256": "f9dc97e78e717165d264f7ab0bcc24862a8bfa790f0d84e972e2f55dd8f72676",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000016.png",
+        "sha256": "314a5e6db94a8a15d8f194b561b931ff657a39d5aa886779d7881a912a79380c"
+      },
+      "rationale": "The capped zayin in יזם precedes final mem. The first line ends להשיא ולחיב. Line two ends בענוה. The last line reads ראם שוא מתיפח בתבונת לבו and paired dots. No further word follows. A sharper scan is needed for the marks above the first line and below מתיפח.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:1576dc95a48a5e19",
+      "text_sha256": "1f9ad94989fd1415c39806d96008ea11e16f7d92890de59ea40200a25deeacc8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "Line two has כל־הגויה בדבק נתחיה. Line three reads מרכבה ונאפדה היא לפרות and the last starts למרבה. The words across the break differ. The faint marks above גויה and לפרות require a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:6a90cd4613971e6d",
+      "text_sha256": "1f9ad94989fd1415c39806d96008ea11e16f7d92890de59ea40200a25deeacc8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "Line two has כל־הגויה בדבק נתחיה. Line three reads מרכבה ונאפדה היא לפרות and the last starts למרבה. The words across the break differ. The faint marks above גויה and לפרות require a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:da821f9e2a037c11",
+      "text_sha256": "40eca152ea62a4efdfed0130b2bba6b6136941ab69e713a63c0f842f165d1b69",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "The first line has מתם עם המשיח with spaces. The second starts מיסודות העולם and the third starts חיותכם. The small marks above מתם and the first taw of תשפטון need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:94b9afc787dbfccf",
+      "text_sha256": "40eca152ea62a4efdfed0130b2bba6b6136941ab69e713a63c0f842f165d1b69",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "The first line has מתם עם המשיח with spaces. The second starts מיסודות העולם and the third starts חיותכם. The small marks above מתם and the first taw of תשפטון need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:fab13ab09927bfe6",
+      "text_sha256": "84e9488645d54f8838bea03cea4a115cad2ab17f86e19e033000fadf552ef2c8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "Each verb begins with an outlined taw. The first line has תמשש and תטעם. The next has תגע beside a double stop. The impression below the first taw needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:9cc2af070cafa03a",
+      "text_sha256": "84e9488645d54f8838bea03cea4a115cad2ab17f86e19e033000fadf552ef2c8",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "Each verb begins with an outlined taw. The first line has תמשש and תטעם. The next has תגע beside a double stop. The impression below the first taw needs sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:a0270c3012ced606",
+      "text_sha256": "ab8f7be7b2d42431d438beace31dd9cae8951b2d55b657537f8c7af0df3afd3c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "The second line begins כמצות with one waw, then ולמודי with final yod. Two dots follow האנשים. The fine marks above the two waws need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:2cb5084a0e180024",
+      "text_sha256": "ab8f7be7b2d42431d438beace31dd9cae8951b2d55b657537f8c7af0df3afd3c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "The second line begins כמצות with one waw, then ולמודי with final yod. Two dots follow האנשים. The fine marks above the two waws need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:bdd384b2282e2be8",
+      "text_sha256": "85ef9e25b175f13c70bfd9625d56ab93c289536cb09ba74169ffe7bd7ca9c1d0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "The first word ends in waw. Line two reads חכמה בדמות ענוה ויראת. Line three ends לא without a bar and the next begins ביקרה. A sharper scan is needed for the raised marks above the two outlined letters in בדמות.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:a839643e56d6a315",
+      "text_sha256": "85ef9e25b175f13c70bfd9625d56ab93c289536cb09ba74169ffe7bd7ca9c1d0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "The first word ends in waw. Line two reads חכמה בדמות ענוה ויראת. Line three ends לא without a bar and the next begins ביקרה. A sharper scan is needed for the raised marks above the two outlined letters in בדמות.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:df59905c71256d24",
+      "text_sha256": "9d6b093bb24ea1871d26eddbe54e89e80620b0e3175387ca3755df85e85bb7fe",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "Below the chapter rule the first line reads ואם קמתם ממתים עם. The third line starts תבקשו with a narrow outlined taw. The upper marks over קמתם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:0fe2657c2eff86f5",
+      "text_sha256": "9d6b093bb24ea1871d26eddbe54e89e80620b0e3175387ca3755df85e85bb7fe",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000018.png",
+        "sha256": "d8a12d4b1c0754fb7a25fcf64a8738fc42182b337a00bc82e97b71340882fbc7"
+      },
+      "rationale": "Below the chapter rule the first line reads ואם קמתם ממתים עם. The third line starts תבקשו with a narrow outlined taw. The upper marks over קמתם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:357d1e7524b85718",
+      "text_sha256": "73ace839dc6e25787e10225d01964fe4750b722d7dcd62599368f8e78934e7ac",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The final word in line one is תחכמו, beginning directly with taw. Two dots follow המה. The pale mark above the initial taw needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:227553ca3b1ccd55",
+      "text_sha256": "73ace839dc6e25787e10225d01964fe4750b722d7dcd62599368f8e78934e7ac",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The final word in line one is תחכמו, beginning directly with taw. Two dots follow המה. The pale mark above the initial taw needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:c6d45dc4320aab2a",
+      "text_sha256": "1657bb48ae16ba06a4cec293a666b0a7f826d3a2480e05f529dc4b1be7c14402",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The first line reads כי־מתם וחייכם נסתרים and the second ends באלהים with two dots. A clearer image is needed for the superscripts over the first join.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:144c33471b880dd1",
+      "text_sha256": "1657bb48ae16ba06a4cec293a666b0a7f826d3a2480e05f529dc4b1be7c14402",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The first line reads כי־מתם וחייכם נסתרים and the second ends באלהים with two dots. A clearer image is needed for the superscripts over the first join.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:92ab1d5d5827793b",
+      "text_sha256": "7b9b7d5537a657007082be84d57c70e9edbeee48b8bd176a46ef3eff1c44c2d9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "Line one reads אם המשיח יגלה שהוא חיינו with spaces. Line two shows תגלו before בכבוד and two dots. The small marks over the two yods need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:cdeb719771f3e59a",
+      "text_sha256": "c137369c58a2053e0e52d2556aa8bf7238419db148d85d618009c66911dc012d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The first line ends את־נתחיכם. A long bar joins את to הזנות below. The next lines have טמאה עכירות תאות הרעות and בצע כסף אשר יש־עבודת. The double stop follows האלילים. The marks above the joins need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:761bbdc557d6f30a",
+      "text_sha256": "c137369c58a2053e0e52d2556aa8bf7238419db148d85d618009c66911dc012d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The first line ends את־נתחיכם. A long bar joins את to הזנות below. The next lines have טמאה עכירות תאות הרעות and בצע כסף אשר יש־עבודת. The double stop follows האלילים. The marks above the joins need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:0c76fb83e3808d11",
+      "text_sha256": "ee3af84bfc2ec85c5a32b8b323650748e342cb47325bb1b46a087191878b0b0b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The opening bar leads to האלה with initial he. Line two starts יהוה and ends סורים with a single resh followed by yod and mem, then two dots. The marks above the divine name need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:78a165a172424bc4",
+      "text_sha256": "ee3af84bfc2ec85c5a32b8b323650748e342cb47325bb1b46a087191878b0b0b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The opening bar leads to האלה with initial he. Line two starts יהוה and ends סורים with a single resh followed by yod and mem, then two dots. The marks above the divine name need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:44c2d6f72d020b4d",
+      "text_sha256": "da4f16864b23b754ffb78eb4425a34a1e08ed83d99f48cea4000d811845ba390",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The second line reads כעת בחיותכם בהם and ends with two dots. The raised marks above בחיותכם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:60680ce3b132534d",
+      "text_sha256": "da4f16864b23b754ffb78eb4425a34a1e08ed83d99f48cea4000d811845ba390",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "The second line reads כעת בחיותכם בהם and ends with two dots. The raised marks above בחיותכם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:c2f8cc4051383188",
+      "text_sha256": "f3d425c85ac820c280f93dead5ace13088157d88d6935569c430e6dbe0b4c2cc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "Line one begins ועת and ends מעליכם. Line two joins את־כל־הדברים and ends את with a bar. The next reads חרון אף רע עלילות גדופים. The last ends בשנה מפיכם and paired dots. Small marks over shin need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:471fa3ce0a703053",
+      "text_sha256": "f3d425c85ac820c280f93dead5ace13088157d88d6935569c430e6dbe0b4c2cc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000020.png",
+        "sha256": "795177bc2272b8f87c16b84d0e85c4b1cd7784d004940b0d434d8592873c814a"
+      },
+      "rationale": "Line one begins ועת and ends מעליכם. Line two joins את־כל־הדברים and ends את with a bar. The next reads חרון אף רע עלילות גדופים. The last ends בשנה מפיכם and paired dots. Small marks over shin need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:43a56fc8a016bf09",
+      "text_sha256": "d6d1a2730b5a9f5e348415a08e1d6902493fde614a9e39fbe18a0e296a3fb276",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The first two letters read לא. Line one ends הפשיטו with a pe between he and shin. Line two ends את־פעליו and two dots. The upper marks beside taw need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:010d08f3fb98a0bb",
+      "text_sha256": "d6d1a2730b5a9f5e348415a08e1d6902493fde614a9e39fbe18a0e296a3fb276",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The first two letters read לא. Line one ends הפשיטו with a pe between he and shin. Line two ends את־פעליו and two dots. The upper marks beside taw need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:baa30801e1a206c5",
+      "text_sha256": "96f846ec349701436dfeba97313c7845ec7b786b384beef1581425ddb4db751c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "Line two inserts וכדמות after כצלם. בראיו occupies the last line beside two small crosses. A clearer image is needed for the fine marks around the outlined taw.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:fbd0271738745984",
+      "text_sha256": "96f846ec349701436dfeba97313c7845ec7b786b384beef1581425ddb4db751c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "Line two inserts וכדמות after כצלם. בראיו occupies the last line beside two small crosses. A clearer image is needed for the fine marks around the outlined taw.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:23cf959c2ff9cc6d",
+      "text_sha256": "eb173e4ce677d034485c07e9e91efca9ad23a79bc9ed094a0b94217d5b1b42ab",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The first line has או between יוני and יהודי. The second shows וערלה and משך ending in a descending kaf. The last line has וחפשי and a double stop after המשיח. The upper marks above או need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:0f8488551e8b4786",
+      "text_sha256": "eb173e4ce677d034485c07e9e91efca9ad23a79bc9ed094a0b94217d5b1b42ab",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The first line has או between יוני and יהודי. The second shows וערלה and משך ending in a descending kaf. The last line has וחפשי and a double stop after המשיח. The upper marks above או need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:bf787d126dd7c9c1",
+      "text_sha256": "db727db01f28b5c632d6e5c483808e80e6fd4fada8b0f34f01e6995729512033",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The first line reads כבחירי. Line two has ואהובים and ends את־רחמי with a bar leading to חסד. The third shows ענוה twice between טובה and ארך. Two dots follow אפים. The distinct lower marks on the repeated words need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:ecc3dd401ff062a4",
+      "text_sha256": "db727db01f28b5c632d6e5c483808e80e6fd4fada8b0f34f01e6995729512033",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The first line reads כבחירי. Line two has ואהובים and ends את־רחמי with a bar leading to חסד. The third shows ענוה twice between טובה and ארך. Two dots follow אפים. The distinct lower marks on the repeated words need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:561565ba8d746d2d",
+      "text_sha256": "db727db01f28b5c632d6e5c483808e80e6fd4fada8b0f34f01e6995729512033",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The first line reads כבחירי. Line two has ואהובים and ends את־רחמי with a bar leading to חסד. The third shows ענוה twice between טובה and ארך. Two dots follow אפים. The distinct lower marks on the repeated words need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:435bfa725cbfdea8",
+      "text_sha256": "ed29bc164452caba9f78a469db8a93d7ee2ba824dc2b3a42843eec7af59f70b5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "Line one starts התאפקו and has ושאו before איש. Line two ends יש־לו עליו ריב. Line three ends ככה and the fourth has גם אתם and paired dots. The raised marks near לו need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:6f29d449b695901d",
+      "text_sha256": "ed29bc164452caba9f78a469db8a93d7ee2ba824dc2b3a42843eec7af59f70b5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "Line one starts התאפקו and has ושאו before איש. Line two ends יש־לו עליו ריב. Line three ends ככה and the fourth has גם אתם and paired dots. The raised marks near לו need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:994dbcb05f67740d",
+      "text_sha256": "54d11571021a3273c5175bf033d99d0bdab724e9d1f4b8576a23661b1c69a49c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The opening has two bars in ועל־כל־האלה followed by תהי־לכם. The next line reads האהבה שהיא עבות תמה and two dots. A sharper image is needed for the small marks above the bars.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:c165d7eac2023b3f",
+      "text_sha256": "54d11571021a3273c5175bf033d99d0bdab724e9d1f4b8576a23661b1c69a49c",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000022.png",
+        "sha256": "4a556d9d35e1b54a3181371117b08607233a408f3e331a7293dfbfe50ead6689"
+      },
+      "rationale": "The opening has two bars in ועל־כל־האלה followed by תהי־לכם. The next line reads האהבה שהיא עבות תמה and two dots. A sharper image is needed for the small marks above the bars.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:487b2044244df005",
+      "text_sha256": "b61008ad7863a14d3b02331d816d6c980924ceace02a00791a475dbc8947c838",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line starts ושלום and ends ינצח. The second starts בלבותיכם. Two dots follow ליהוה. The upper marks above the outlined letters of גויה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:c9ff30315282398a",
+      "text_sha256": "b61008ad7863a14d3b02331d816d6c980924ceace02a00791a475dbc8947c838",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line starts ושלום and ends ינצח. The second starts בלבותיכם. Two dots follow ליהוה. The upper marks above the outlined letters of גויה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:1d02fb98bda7840e",
+      "text_sha256": "69d431422252a6f7304aa0d3220aa2d5f136f8f1c87612a0fe97dfd9860df1cd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line includes ישכון. The fourth line reads תהלים ונגינות רוח בחין פצחים. Line five shows בלבבכם with two bets and paired dots after ליהוה. The marks beneath tsadi need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:aec08b2f45ed50c7",
+      "text_sha256": "69d431422252a6f7304aa0d3220aa2d5f136f8f1c87612a0fe97dfd9860df1cd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line includes ישכון. The fourth line reads תהלים ונגינות רוח בחין פצחים. Line five shows בלבבכם with two bets and paired dots after ליהוה. The marks beneath tsadi need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:b28acde21410cd6e",
+      "text_sha256": "c1600667e9d7e9e2584cbd9f2333daa7265d5c6ba9053b0e56d2742b85046a00",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line ends בדבר and the second starts ובפעל. בשם and אדנינו are separate. The last reads ולאב בידו followed by two dots. The fine marks above the narrow letters of אדנינו need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:ca18cc06049b7cc8",
+      "text_sha256": "c1600667e9d7e9e2584cbd9f2333daa7265d5c6ba9053b0e56d2742b85046a00",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line ends בדבר and the second starts ובפעל. בשם and אדנינו are separate. The last reads ולאב בידו followed by two dots. The fine marks above the narrow letters of אדנינו need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:cc0ae70859df4a98",
+      "text_sha256": "c793ed91a77b4dfb2cfc9258ff46ff9fad90bcc421efc9ee5f47e4bfcf836563",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line has הנשים תכנענה and ends אישיהן with a long nun. The next has כנאה ביהוה and two dots. The raised mark above the opening he needs a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:f49a0b49dfc01504",
+      "text_sha256": "c793ed91a77b4dfb2cfc9258ff46ff9fad90bcc421efc9ee5f47e4bfcf836563",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "The first line has הנשים תכנענה and ends אישיהן with a long nun. The next has כנאה ביהוה and two dots. The raised mark above the opening he needs a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:d7f79e40ea8f27fd",
+      "text_sha256": "19f23ecdb057fdbd1c1f4731884aa10e1d8bce72d57fae01b747c30f96223265",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "Line one has ליולדיכם before the bar after בכל. Line two reads דברים כי־זאת ישרה היא בעיני. The divine name stands beside paired dots. The marks above the joins require sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:48b5a8e4aea06eb9",
+      "text_sha256": "19f23ecdb057fdbd1c1f4731884aa10e1d8bce72d57fae01b747c30f96223265",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000024.png",
+        "sha256": "fb51b4a2b6553c737cdeeded779ebd1bac09a8209cf2ea8a9be2d533f9641b4a"
+      },
+      "rationale": "Line one has ליולדיכם before the bar after בכל. Line two reads דברים כי־זאת ישרה היא בעיני. The divine name stands beside paired dots. The marks above the joins require sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:a9f0a89dbb43e7c7",
+      "text_sha256": "458876e7596734bee45ad787e5a1862bb344c80e6d899d3c4f3d20e9cfc18324",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The bar after את extends to the next line with בניכם. The final word reads ירגזון with descending nun before two dots. The raised marks over the join need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:d014d7ab1022d7d5",
+      "text_sha256": "458876e7596734bee45ad787e5a1862bb344c80e6d899d3c4f3d20e9cfc18324",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The bar after את extends to the next line with בניכם. The final word reads ירגזון with descending nun before two dots. The raised marks over the join need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:9b02fc0d86525713",
+      "text_sha256": "3fc19f9a19b651b60c40cb7ec3e09c72da051b52339ea471c562333e33f90099",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "Line two ends המה. The next has לעבוד לעיניהם כמו להיטיב. Line four starts בעיני האנשים and joins כי־אם. Two dots follow אלהים. The small marks above the bar near אם need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:d213cdd15f34bc95",
+      "text_sha256": "3fc19f9a19b651b60c40cb7ec3e09c72da051b52339ea471c562333e33f90099",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "Line two ends המה. The next has לעבוד לעיניהם כמו להיטיב. Line four starts בעיני האנשים and joins כי־אם. Two dots follow אלהים. The small marks above the bar near אם need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 23,
+      "finding_id": "hutter:5c57df0463dbe9ae",
+      "text_sha256": "2c408c596da75e1ac7b863e186b0c072a4a759cf11bfd2c247af06fc4af2e167",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The first line joins וכל־אשר and has one תעשו followed by מנפש. The second begins פעלו כמו and ends לאנשים beside two dots. Small marks above the bar need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 23,
+      "finding_id": "hutter:cac0a6130a915ae1",
+      "text_sha256": "2c408c596da75e1ac7b863e186b0c072a4a759cf11bfd2c247af06fc4af2e167",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The first line joins וכל־אשר and has one תעשו followed by מנפש. The second begins פעלו כמו and ends לאנשים beside two dots. Small marks above the bar need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 24,
+      "finding_id": "hutter:b6814dbe3d732f0f",
+      "text_sha256": "2cc458c1c4e0d53eac1077f560ea22f2e26c1669e927e97fbc5100aabacdd9a4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "Bars join כי־מיהוה and כי־לאדנינו on successive lines. The last line reads למשיח עובדים אתם with a double stop. Small marks above the two bars need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 24,
+      "finding_id": "hutter:24d91f2354400495",
+      "text_sha256": "2cc458c1c4e0d53eac1077f560ea22f2e26c1669e927e97fbc5100aabacdd9a4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "Bars join כי־מיהוה and כי־לאדנינו on successive lines. The last line reads למשיח עובדים אתם with a double stop. Small marks above the two bars need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 25,
+      "finding_id": "hutter:f109cc1f8fc18e86",
+      "text_sha256": "bf2ce65e2d00844d060f3f5defa49579a67e667ebcd7e01b7938b57a735eb2d4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The bar joins כי־הפעל. The first line ends כפעל and the second starts כפיו. Two dots follow פנים. The upper marks near the initial bar and kaf need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 25,
+      "finding_id": "hutter:b63922c1b68c56ac",
+      "text_sha256": "bf2ce65e2d00844d060f3f5defa49579a67e667ebcd7e01b7938b57a735eb2d4",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The bar joins כי־הפעל. The first line ends כפעל and the second starts כפיו. Two dots follow פנים. The upper marks near the initial bar and kaf need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:f8b13d5cd353ca79",
+      "text_sha256": "7fa99fbc64c312a0b4494dfe84119d1fe1a86ee9f51c2361aa380a468b08e5ee",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The chapter begins with האדנים את־צדקה וישרה. Line two reads לעבדיכם תעשו יודעים כי with a bar to גם. Two dots follow בשמים. The raised signs beside כי need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:73bef8f1d1f63026",
+      "text_sha256": "7fa99fbc64c312a0b4494dfe84119d1fe1a86ee9f51c2361aa380a468b08e5ee",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The chapter begins with האדנים את־צדקה וישרה. Line two reads לעבדיכם תעשו יודעים כי with a bar to גם. Two dots follow בשמים. The raised signs beside כי need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:29d3015b719b3537",
+      "text_sha256": "1f8fb6e6b7f8a065b3a0de792a421acde267ad35bc7650f780ae6a1ca4dee6f7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The opening line has three groups בתפלה תעודדו שוקדים. The last line reads בה בתודה before two dots. The fine marks over the two taws need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:335827eece8a95b1",
+      "text_sha256": "1f8fb6e6b7f8a065b3a0de792a421acde267ad35bc7650f780ae6a1ca4dee6f7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000034.png",
+        "sha256": "57ec77c0c0cf193d176983a7123452f08f2870584c1b51b1f8e8d2cb34359603"
+      },
+      "rationale": "The opening line has three groups בתפלה תעודדו שוקדים. The last line reads בה בתודה before two dots. The fine marks over the two taws need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:971e6cab19c7738f",
+      "text_sha256": "e2d903e6711166b7ff623e6ce34e71c4343b5b5e77be41f6624d0949f29fe67f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The first word ends in waw. Line two ends שער הדבר לדבר. The next has את־מסתר and ends עליו. Two dots follow נאסרתי. The marks above the outlined letters of עליו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:43ae30384715a068",
+      "text_sha256": "e2d903e6711166b7ff623e6ce34e71c4343b5b5e77be41f6624d0949f29fe67f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The first word ends in waw. Line two ends שער הדבר לדבר. The next has את־מסתר and ends עליו. Two dots follow נאסרתי. The marks above the outlined letters of עליו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:f7ab3a860c8250de",
+      "text_sha256": "c4045ab57ce9396704d6b5f36801941b47ba792109cfd7ccab6dfa48dcf11bfb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The single line under 4 reads לגלותי אותו כשוה לי לדבר. The terminal marks touch the left margin and the superscript over waw needs a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:ad856ac34fb0d918",
+      "text_sha256": "c4045ab57ce9396704d6b5f36801941b47ba792109cfd7ccab6dfa48dcf11bfb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The single line under 4 reads לגלותי אותו כשוה לי לדבר. The terminal marks touch the left margin and the superscript over waw needs a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:863f4cdfe4c80bac",
+      "text_sha256": "db0f4da896f4efa555589384fad47b7b04d649758fb0d6acf6283b29627dcd39",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The opening three groups are בחכמה התהלכו אליהם. The second line has a bar between את and העת and ends with two dots. The fine marks above the last taw need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:f9f57f31cb56c33c",
+      "text_sha256": "a42693b0e2fb658019a37ffa71105691e340f20d59b802003e553383cdd906f2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The first line reads דברכם יהי־תמיד בחין. The next has במלח נמלח לדעת איככה. Line three starts ישוה לכם and separates לכל איש. Two dots follow ואיש. The upper marks near the bar need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:e9b11af6ecb2da01",
+      "text_sha256": "a42693b0e2fb658019a37ffa71105691e340f20d59b802003e553383cdd906f2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The first line reads דברכם יהי־תמיד בחין. The next has במלח נמלח לדעת איככה. Line three starts ישוה לכם and separates לכל איש. Two dots follow ואיש. The upper marks near the bar need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:77c75f8dd3bdf9a3",
+      "text_sha256": "82e7233507577866498d960dd2d5c53d38b28c4fae69ef39ac41c902f20635cb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The opening line has את־דברי ומעשי כלם. The next reads יודיעכם טוכיקוס אחי אהובי. The third reads ומשרת נאמן כערך עבודתי. The double stop follows ביהוה. The faded marks in אהובי need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:21119377eb28dc28",
+      "text_sha256": "82e7233507577866498d960dd2d5c53d38b28c4fae69ef39ac41c902f20635cb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The opening line has את־דברי ומעשי כלם. The next reads יודיעכם טוכיקוס אחי אהובי. The third reads ומשרת נאמן כערך עבודתי. The double stop follows ביהוה. The faded marks in אהובי need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:9daaa596dd42304d",
+      "text_sha256": "4520c5305a6b5cc3f938af215b7a014cbd2792ebafedb57ad0f93d9d3d82cb15",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "A long bar joins על to אותו on the next line. The following word is הדבר. The final line has וינחם את־לבותיכם and paired dots. The small marks over the joins need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:381d754fd37c767b",
+      "text_sha256": "4520c5305a6b5cc3f938af215b7a014cbd2792ebafedb57ad0f93d9d3d82cb15",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "A long bar joins על to אותו on the next line. The following word is הדבר. The final line has וינחם את־לבותיכם and paired dots. The small marks over the joins need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:28219c1d852eefab",
+      "text_sha256": "bc8de25e5e300dd2dc6935c4d64fc5a622398bd6f93acec99277af93f6ad35c3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The first line reads את־אניסימוס איש אמונים. The second reads ואחי ידידי אשר הוא ממכם. Two bars join את־כל־דברים. The last reads הנעשו פה עמנו and two dots. The upper marks above עמנו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:f7d72cb8edfddce7",
+      "text_sha256": "bc8de25e5e300dd2dc6935c4d64fc5a622398bd6f93acec99277af93f6ad35c3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000036.png",
+        "sha256": "4d4992b72c167b4e95f8ebd9268bce6b439aff934a566addac459d6156df529f"
+      },
+      "rationale": "The first line reads את־אניסימוס איש אמונים. The second reads ואחי ידידי אשר הוא ממכם. Two bars join את־כל־דברים. The last reads הנעשו פה עמנו and two dots. The upper marks above עמנו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:565e6919f1a211df",
+      "text_sha256": "103d80d89cbb393041354dce12625e0fe1ca8c9d24cd5c9b30840b8e71ed7f86",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The first word has a waw, שואל. The next line opens הנשבה. Across the third break the text reads לקחתם מצות אם יבוא. The last line has אתו and two dots. The marks around the taw in לקחתם need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:c23de20593cf2852",
+      "text_sha256": "103d80d89cbb393041354dce12625e0fe1ca8c9d24cd5c9b30840b8e71ed7f86",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The first word has a waw, שואל. The next line opens הנשבה. Across the third break the text reads לקחתם מצות אם יבוא. The last line has אתו and two dots. The marks around the taw in לקחתם need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:5b03495ad6609640",
+      "text_sha256": "42a2cf7ed5ae3cc3ed398e50f4d4ac154bbe5b094b9a09b58195e22932815a7f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "Line two reads הם ממולה האלה לבדם חברי. The next line starts למלכות אלהים אשר and the last has לי נחמה followed by two dots. A sharper scan is needed for the upper marks over the narrow letters of חברי.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:e64212b8de1586d9",
+      "text_sha256": "42a2cf7ed5ae3cc3ed398e50f4d4ac154bbe5b094b9a09b58195e22932815a7f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "Line two reads הם ממולה האלה לבדם חברי. The next line starts למלכות אלהים אשר and the last has לי נחמה followed by two dots. A sharper scan is needed for the upper marks over the narrow letters of חברי.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:380fba8a76c6a6d2",
+      "text_sha256": "5918238b4ebaa9167b5c008cb6d5c4bb02f37e6578a7b61a0ab324e30854ac4d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The name ends with resh and aleph in אפפרא. Line three has מחלה את־פני and the next reads בעבורכם בתפלותיו אשר. Line five reads תעמדו תמימים ושלמים with a bar from בכל to רצון below. Two dots follow אלהים. The upper marks near the last bar need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:38111225e86f2ef6",
+      "text_sha256": "5918238b4ebaa9167b5c008cb6d5c4bb02f37e6578a7b61a0ab324e30854ac4d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The name ends with resh and aleph in אפפרא. Line three has מחלה את־פני and the next reads בעבורכם בתפלותיו אשר. Line five reads תעמדו תמימים ושלמים with a bar from בכל to רצון below. Two dots follow אלהים. The upper marks near the last bar need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:7f098aedf517c77e",
+      "text_sha256": "a4b12fd300e1aeff23b13a93de9b0c47b7be129aac0c26d5bab6121f95130d0e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The first line begins כי־מעיד לו אנכי and ends כי־יש with a bar. Line two has רבה עליכם ועל with another bar. The next ends ואשר. The last ends המה beside two dots. A sharper scan is needed for marks over the place names.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:d28e6ea230bcf02f",
+      "text_sha256": "a4b12fd300e1aeff23b13a93de9b0c47b7be129aac0c26d5bab6121f95130d0e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The first line begins כי־מעיד לו אנכי and ends כי־יש with a bar. Line two has רבה עליכם ועל with another bar. The next ends ואשר. The last ends המה beside two dots. A sharper scan is needed for marks over the place names.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:40d82ba04cc10dd3",
+      "text_sha256": "7f3e6e59b9456451ed507b3895ac820c833ecd4f5d5656ab02f0a75e695f2091",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The word after איש starts directly with het and has mem followed by dalet in חמדות. The left end shows ודימס and two small dots. The upper marks over the outlined taw need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:aa55e3f74928ee54",
+      "text_sha256": "7f3e6e59b9456451ed507b3895ac820c833ecd4f5d5656ab02f0a75e695f2091",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "The word after איש starts directly with het and has mem followed by dalet in חמדות. The left end shows ודימס and two small dots. The upper marks over the outlined taw need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:b20969a586608180",
+      "text_sha256": "d026dfd53f751bb310b4db032ecac41bb0e7f74fce893a18535247b1fbdefafa",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "Line one has לאחינו with final waw. The next begins בלאודיקיא and ends ולקהלה. Two dots follow בביתו. The small upper marks in לאחינו need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:7a28f6c68b598673",
+      "text_sha256": "d026dfd53f751bb310b4db032ecac41bb0e7f74fce893a18535247b1fbdefafa",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000038.png",
+        "sha256": "33621c8c615a7e03f80730a98354d52bc06391f476a680d57e2b484ecd8bce96"
+      },
+      "rationale": "Line one has לאחינו with final waw. The next begins בלאודיקיא and ends ולקהלה. Two dots follow בביתו. The small upper marks in לאחינו need sharper detail.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:10823ce629524b7d",
+      "text_sha256": "69d942ebfa2c7d080e3fe256c50d8e12f78cfcd0d815826d801e25a1ea1ef95a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000040.png",
+        "sha256": "4b6a74c874129a819188c623610286c46f209f4e0a6bb9228c0e1ec524282e44"
+      },
+      "rationale": "The first line has אתכם. The second starts הזאת. Line three has לאודיקיא תקרא ואשר אל with a bar to the repeated place name. The last line ends בכם תקרא beside the rule and paired dots. The upper marks over the bar need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:f9e309314c2948d1",
+      "text_sha256": "69d942ebfa2c7d080e3fe256c50d8e12f78cfcd0d815826d801e25a1ea1ef95a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000040.png",
+        "sha256": "4b6a74c874129a819188c623610286c46f209f4e0a6bb9228c0e1ec524282e44"
+      },
+      "rationale": "The first line has אתכם. The second starts הזאת. Line three has לאודיקיא תקרא ואשר אל with a bar to the repeated place name. The last line ends בכם תקרא beside the rule and paired dots. The upper marks over the bar need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:5908c0389c4c5d75",
+      "text_sha256": "4aa2d16e0da847b51ab2eacdb8c09a0e1cce6261ed7a55c68db56f5a40ee0698",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000040.png",
+        "sha256": "4b6a74c874129a819188c623610286c46f209f4e0a6bb9228c0e1ec524282e44"
+      },
+      "rationale": "The bar after אל continues to הכהנה on line two. The third line reads למלאתה and a double stop. The lower marks in הכהנה need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:501af11ca0c9a966",
+      "text_sha256": "4aa2d16e0da847b51ab2eacdb8c09a0e1cce6261ed7a55c68db56f5a40ee0698",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000040.png",
+        "sha256": "4b6a74c874129a819188c623610286c46f209f4e0a6bb9228c0e1ec524282e44"
+      },
+      "rationale": "The bar after אל continues to הכהנה on line two. The third line reads למלאתה and a double stop. The lower marks in הכהנה need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:f7e2bddf8ec51866",
+      "text_sha256": "0214234549c5f5654f4474afc8d85606e79a1d4229d73ec1048874870bb1d6af",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000040.png",
+        "sha256": "4b6a74c874129a819188c623610286c46f209f4e0a6bb9228c0e1ec524282e44"
+      },
+      "rationale": "Line one has בידי followed by ביד with a bar to פולוס. The next reads זכרוני אסורי התחנה. The last line ends עמכם אמן and paired dots above the separate subscription. The fine marks over the bar need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:df03cd24ca107370",
+      "text_sha256": "0214234549c5f5654f4474afc8d85606e79a1d4229d73ec1048874870bb1d6af",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/colossians/000040.png",
+        "sha256": "4b6a74c874129a819188c623610286c46f209f4e0a6bb9228c0e1ec524282e44"
+      },
+      "rationale": "Line one has בידי followed by ביד with a bar to פולוס. The next reads זכרוני אסורי התחנה. The last line ends עמכם אמן and paired dots above the separate subscription. The fine marks over the bar need a sharper image.",
+      "disposition": "blocked"
     }
   ]
 }

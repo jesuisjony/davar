@@ -3624,11 +3624,6 @@
     "reason": "The image reads בֵּינוֹתָם, among themselves; this verse-scoped mapping avoids the false suffix match to wine caused by the extracted extra yod."
   },
   {
-    "forms": ["סִדְרְכֶם"], "strong": "H5468", "prefixes": [],
-    "references": [{"book": "colossians", "chapter": 2, "verse": 5}],
-    "reason": "Image-confirmed suffixed form of סֶדֶר, your order."
-  },
-  {
     "forms": ["מִסְכְּנוּתָם"], "strong": "H4542", "prefixes": [],
     "references": [{"book": "corinthians2", "chapter": 8, "verse": 2}],
     "reason": "Image-confirmed abstract suffixed form from מִסְכֵּן, their poverty."
