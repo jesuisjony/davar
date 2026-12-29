@@ -1,0 +1,18 @@
+Release #766 b27261be4ffb0f1af4b25ca645ae95d78056d573 includes a7425825d
+[8940468792,"b27261be4ffb0f1af4b25ca645ae95d78056d573","production","2026-12-29T19:43:47Z","Web production status record (hosting is outside this workflow)","https://api.github.com/repos/jesuisjony/davar/deployments/8940468792"]
+["success","2026-12-29T19:43:47Z","https://github.com/jesuisjony/davar/actions/runs/52599296914"]
+Tue Dec 29 19:44:02 UTC 2026
+origin/main cf1fcdc22c2532d71478bc4f484ddc732c3e5587
+john live bfd91cb4e9d72ae258abc3a1aec34f91411286b1b17b74eaac542633f9537753 main bfd91cb4e9d72ae258abc3a1aec34f91411286b1b17b74eaac542633f9537753
+JSON match True different verses 0
+mark live 89efd0581ec7ecb6d809744004ccdf7d1e27c702945d2f12100a025f3c58fc58 main 89efd0581ec7ecb6d809744004ccdf7d1e27c702945d2f12100a025f3c58fc58
+JSON match True different verses 0
+genesis live 87bfbb51ce741b9b390cd425e43b9736098d92e459d6878d6270677fcbabd13a main 87bfbb51ce741b9b390cd425e43b9736098d92e459d6878d6270677fcbabd13a
+JSON match True different verses 0
+romans live bbdf03ecf12a7fd08894c83cf863b38e03476d6270a6a1f3aeeab1a77d30788a main bbdf03ecf12a7fd08894c83cf863b38e03476d6270a6a1f3aeeab1a77d30788a
+JSON match True different verses 0
+[{"conclusion":"success","databaseId":52599296914,"headSha":"cf1fcdc22c2532d71478bc4f484ddc732c3e5587","status":"completed","url":"https://github.com/jesuisjony/davar/actions/runs/52599296914"},{"conclusion":"success","databaseId":52597109418,"headSha":"b27261be4ffb0f1af4b25ca645ae95d78056d573","status":"completed","url":"https://github.com/jesuisjony/davar/actions/runs/52597109418"},{"conclusion":"success","databaseId":52594672401,"headSha":"a7425825dd1bfeba3988af8ef19812523df00c3c","status":"completed","url":"https://github.com/jesuisjony/davar/actions/runs/52594672401"},{"conclusion":"success","databaseId":52594048796,"headSha":"a7425825dd1bfeba3988af8ef19812523df00c3c","status":"completed","url":"https://github.com/jesuisjony/davar/actions/runs/52594048796"}]
+[8940468792,"b27261be4ffb0f1af4b25ca645ae95d78056d573","2026-12-29T19:43:47Z","Web production status record (hosting is outside this workflow)"]
+[8940199688,"50314e364b8ab219f8beca5a0ac5936950ec701f","2026-12-29T19:31:19Z","Web production status record (hosting is outside this workflow)"]
+[8939822412,"53bcd5c17c493dd00adfbcd7f886c8665fa9f2e2","2026-12-29T19:14:06Z","Web production status record (hosting is outside this workflow)"]
+[8939568602,"86f543f3cf78aa54a34bcd5f0706490b2eaad456","2026-12-29T19:02:42Z","Web production status record (hosting is outside this workflow)"]
