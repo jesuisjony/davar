@@ -1,4 +1,5 @@
-import { dictionaryGloss, isLongDefinition, isMatchingSense, orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
+import { wordEntryPreview, visibleDetail } from "@davar/shared/wordEntryPreview";
+import { orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
 import { verseRefFromDisplayId } from "@davar/shared/contextualRelationships";
 import { formatDefinitionMeaningForDisplay, formatDerivationForDisplay } from "@davar/shared/definitionMeanings";
 import { getInstanceCounts } from "@davar/shared/instanceCounts";
@@ -11,11 +12,8 @@ import {
   greekStrongFamily,
   parseSourceStrong,
 } from "@davar/shared/greekBesorah";
-import {
-  isCurrentLexiconResult,
-  mapLexiconDefinitions,
-  structureMappedDefinitions,
-} from "@davar/shared/lexiconAssets";
+import { isCurrentLexiconResult } from "@davar/shared/lexiconAssets";
+import { greekWordEntryResponse, type GreekLexiconEntry } from "@davar/shared/wordEntryResponse";
 import React, {
   useCallback,
   useEffect,
@@ -61,8 +59,8 @@ import { staticDataRequest } from "@/src/services/api";
 import {
   loadLexiconEntryFromStatic,
   loadLexiconEntryAsset,
-  type GreekLexiconEntry,
-  toGreekLexiconResponse,
+  offlineWordAsset,
+  loadOfflineLexiconEntry,
   loadLexiconInstances,
 } from "@/src/services/lexicon";
 import type { LexiconResponse } from "@/src/types/api";
@@ -195,10 +193,7 @@ const loadGreekLexiconEntry = async (
     ]);
     const entry = lexicon[strong] ?? lexicon[family];
     if (!entry) return null;
-    return toGreekLexiconResponse(entry, strong, language, {
-      derivation: customEntry?.derivation,
-      definitions: mapLexiconDefinitions(customEntry?.definitions, language),
-    });
+    return greekWordEntryResponse(entry, strong, language, customEntry);
   } catch {
     const offline = (await fetchSourceLexiconEntry(
       greekSourceIdentity(revision),
@@ -206,11 +201,12 @@ const loadGreekLexiconEntry = async (
     )) as GreekLexiconEntry | null;
     const custom = await fetchLexiconEntry(greekStrongFamily(strong));
     if (!offline && !custom) return null;
-    return toGreekLexiconResponse(offline ?? { strong }, strong, language, {
-      derivation: custom?.derivation,
-      definitions: ((custom?.definitions ?? []) as LexiconResponse["definitions"])
-        .filter((item) => item.language === language),
-    });
+    return greekWordEntryResponse(
+      offline ?? { strong },
+      strong,
+      language,
+      custom ? offlineWordAsset(custom) : undefined,
+    );
   }
 };
 
@@ -524,48 +520,6 @@ const createStyles = (
   });
 };
 
-const normalizeOfflineInstances = (occurrences: unknown): string[] => {
-  if (Array.isArray(occurrences)) {
-    return occurrences
-      .map((value) => {
-        if (typeof value === "string") {
-          return value;
-        }
-        if (value && typeof value === "object") {
-          const verse = (value as { verse?: unknown }).verse;
-          return typeof verse === "string" ? verse : null;
-        }
-        return null;
-      })
-      .filter((value): value is string => value !== null);
-  }
-
-  if (occurrences && typeof occurrences === "object") {
-    const references = (occurrences as { references?: unknown }).references;
-    if (Array.isArray(references)) {
-      return references.filter(
-        (value): value is string => typeof value === "string",
-      );
-    }
-  }
-
-  return [];
-};
-
-const getOfflineOccurrencesCount = (
-  occurrences: unknown,
-  instances: string[],
-): number => {
-  if (occurrences && typeof occurrences === "object") {
-    const total = (occurrences as { total?: unknown }).total;
-    if (typeof total === "number" && Number.isFinite(total) && total >= 0) {
-      return total;
-    }
-  }
-
-  return instances.length;
-};
-
 const WordAnalysisBottomSheetComponent = (
   {
     word,
@@ -768,41 +722,7 @@ const WordAnalysisBottomSheetComponent = (
         }
         if (!entry) {
           try {
-            const offlineEntry = await fetchLexiconEntry(requestedStrong);
-            if (offlineEntry) {
-              const instances = normalizeOfflineInstances(offlineEntry.occurrences);
-              const offlineDefs = Array.isArray(offlineEntry.definitions)
-                ? (offlineEntry.definitions as LexiconResponse["definitions"]).filter(
-                    (definition) => definition.language === language,
-                  )
-                : [];
-              const structured = structureMappedDefinitions(offlineDefs);
-              entry = {
-                strong_number: String(offlineEntry.strong ?? requestedStrong),
-                hebrew: offlineEntry.hebrew
-                  ? String(offlineEntry.hebrew)
-                  : undefined,
-                derivation: offlineEntry.derivation,
-                definitions: structured.gloss,
-                gloss: structured.gloss,
-                senses:
-                  structured.senses.length > 0 ? structured.senses : undefined,
-                fuller_definitions:
-                  structured.fuller.length > 0 ? structured.fuller : undefined,
-                study_definitions:
-                  structured.study.length > 0 ? structured.study : undefined,
-                root: offlineEntry.root ? String(offlineEntry.root) : undefined,
-                root_strong: offlineEntry.root_strong
-                  ? String(offlineEntry.root_strong)
-                  : undefined,
-                root_definitions: [],
-                occurrences_count: getOfflineOccurrencesCount(
-                  offlineEntry.occurrences,
-                  instances,
-                ),
-                instances,
-              };
-            }
+            entry = await loadOfflineLexiconEntry(requestedStrong, language);
           } catch {
             entry = null;
           }
@@ -866,41 +786,7 @@ const WordAnalysisBottomSheetComponent = (
         }
         if (!entry) {
           try {
-            const offlineEntry = await fetchLexiconEntry(dssStrongNumber);
-            if (offlineEntry) {
-              const instances = normalizeOfflineInstances(offlineEntry.occurrences);
-              const offlineDefs = Array.isArray(offlineEntry.definitions)
-                ? (offlineEntry.definitions as LexiconResponse["definitions"]).filter(
-                    (definition) => definition.language === language,
-                  )
-                : [];
-              const structured = structureMappedDefinitions(offlineDefs);
-              entry = {
-                strong_number: String(offlineEntry.strong ?? dssStrongNumber),
-                hebrew: offlineEntry.hebrew
-                  ? String(offlineEntry.hebrew)
-                  : undefined,
-                derivation: offlineEntry.derivation,
-                definitions: structured.gloss,
-                gloss: structured.gloss,
-                senses:
-                  structured.senses.length > 0 ? structured.senses : undefined,
-                fuller_definitions:
-                  structured.fuller.length > 0 ? structured.fuller : undefined,
-                study_definitions:
-                  structured.study.length > 0 ? structured.study : undefined,
-                root: offlineEntry.root ? String(offlineEntry.root) : undefined,
-                root_strong: offlineEntry.root_strong
-                  ? String(offlineEntry.root_strong)
-                  : undefined,
-                root_definitions: [],
-                occurrences_count: getOfflineOccurrencesCount(
-                  offlineEntry.occurrences,
-                  instances,
-                ),
-                instances,
-              };
-            }
+            entry = await loadOfflineLexiconEntry(dssStrongNumber, language);
           } catch {
             entry = null;
           }
@@ -926,6 +812,7 @@ const WordAnalysisBottomSheetComponent = (
     setShowInstances(false);
     setShowAllInstances(false);
     setShowStudyMeanings(false);
+    setExpandDetail(false);
   }, [word?.strong, word?.dssStrong, hasDssVariant]);
 
   useEffect(() => {
@@ -1017,7 +904,7 @@ const WordAnalysisBottomSheetComponent = (
 
   const normalizeMeaningDisplay = useCallback(
     (value: string) =>
-      stripCantillation(stripNikud(value)).replace(/\//g, "").trim(),
+      stripCantillation(stripNikud(value)).trim(),
     [],
   );
 
@@ -1103,7 +990,7 @@ const WordAnalysisBottomSheetComponent = (
 
   const dssMeaningsList = useMemo(() => {
     const normalizeForDisplay = (value: string) =>
-      stripCantillation(stripNikud(value)).replace(/\//g, "").trim();
+      stripCantillation(stripNikud(value)).trim();
 
     if (!dssLexiconEntry?.definitions?.length) {
       return ["—"];
@@ -1170,19 +1057,24 @@ const WordAnalysisBottomSheetComponent = (
   const occurrencesCount = lexiconEntry?.occurrences_count ?? 0;
 
   const dictionary = [...meaningsList, ...senseMeaningsList];
-  const definitions = orderedSenses(dictionary, contextualGloss);
-  const senses = definitions.filter((meaning) => !isLongDefinition(meaning));
-  const fullerMeaningsList = orderedSenses([...definitions.filter(isLongDefinition), ...fullerDefinitions]);
-  const gloss = contextualGloss ?? (isLoading ? undefined : dictionaryGloss(dictionary));
+  const { senses, matched, hasMoreSenses, morphology, longDefinitions, gloss: previewGloss } = wordEntryPreview(
+    isLoading ? undefined : lexiconEntry?.wordEntry,
+    { language, morph: word?.morph, surface: word?.text, contextual: contextualGloss, transliteration: wordTransliteration },
+    dictionary,
+    showStudyMeanings,
+  );
+  const fullerMeaningsList = orderedSenses([...longDefinitions, ...fullerDefinitions]);
+  const gloss = isLoading ? contextualGloss : previewGloss;
+  const [expandDetail, setExpandDetail] = useState(false);
 
-  const renderSenses = (items: string[], match?: string) =>
+  const renderSenses = (items: readonly string[], match?: number) =>
     items.map((meaning, index) => (
       <View
         key={meaning}
         style={[
           styles.senseRow,
           { direction: isRTL ? "rtl" : "ltr" },
-          index === 0 && isMatchingSense(meaning, match) && styles.senseMarker,
+          index === match && styles.senseMarker,
         ]}
       >
         <Text style={styles.senseIndex}>{index + 1}.</Text>
@@ -1295,6 +1187,7 @@ const WordAnalysisBottomSheetComponent = (
 
             {activeTab === "masoretic" ? (
               <>
+                {morphology && <Text style={styles.definition}>{morphology}</Text>}
                 {senses.length > 0 && !isLoading ? (
                   <Text style={styles.sectionLabel}>{t("wordCard.senses")}</Text>
                 ) : null}
@@ -1304,11 +1197,11 @@ const WordAnalysisBottomSheetComponent = (
                   </Text>
                 ) : null}
                 <View style={styles.meaningsList}>
-                  {!isLoading && !definitions.length && !gloss && (
+                  {!isLoading && !senses.length && !gloss && (
                     <Text style={styles.emptyText}>{t("wordCard.definitionNotAvailable")}</Text>
                   )}
-                  {!isLoading && renderSenses(senses, contextualGloss)}
-                  {fullerMeaningsList.length > 0 ||
+                  {!isLoading && renderSenses(senses, matched)}
+                  {hasMoreSenses || fullerMeaningsList.length > 0 ||
                   studyMeaningsList.length > 0 ? (
                     <>
                       <Pressable
@@ -1335,7 +1228,7 @@ const WordAnalysisBottomSheetComponent = (
                                   key={`fuller-${meaning}-${index}`}
                                   style={styles.definition}
                                 >
-                                  {meaning}
+                                  {visibleDetail(meaning, expandDetail)}
                                 </Text>
                               ))}
                             </>
@@ -1350,11 +1243,16 @@ const WordAnalysisBottomSheetComponent = (
                                   key={`study-${meaning}-${index}`}
                                   style={styles.definition}
                                 >
-                                  {meaning}
+                                  {visibleDetail(meaning, expandDetail)}
                                 </Text>
                               ))}
                             </>
                           ) : null}
+                          {[...fullerMeaningsList, ...studyMeaningsList].some(value => visibleDetail(value, false) !== value) && (
+                            <Pressable style={styles.showMoreButton} onPress={() => setExpandDetail(open => !open)}>
+                              <Text style={styles.showMoreText}>{t(expandDetail ? "wordCard.lessDetail" : "wordCard.moreDetail")}</Text>
+                            </Pressable>
+                          )}
                         </>
                       ) : null}
                     </>

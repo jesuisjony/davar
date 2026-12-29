@@ -1,10 +1,9 @@
+import type { WordEntry } from "@davar/shared/wordEntry";
 import {
-	dictionaryGloss,
-	isLongDefinition,
-	isMatchingSense,
-	orderedSenses,
-	prefixMeanings,
-} from "@davar/shared/wordSenses";
+	wordEntryPreview,
+	visibleDetail,
+} from "@davar/shared/wordEntryPreview";
+import { orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
 import { useBookGlosses } from "./useInterlinear";
 import { occurrenceGloss } from "@davar/shared/interlinear";
 import {
@@ -35,6 +34,8 @@ interface WordInstance {
 }
 
 interface WordCardProps {
+	wordEntry?: WordEntry;
+	morph?: string;
 	word: string;
 	sourceLanguage?: "hebrew" | "greek";
 	wordFromVerse?: string;
@@ -125,6 +126,8 @@ const toMeaningItems = (
 };
 
 export function WordCard({
+	wordEntry,
+	morph,
 	word,
 	sourceLanguage = "hebrew",
 	wordFromVerse,
@@ -251,16 +254,31 @@ export function WordCard({
 		...displayedData.meanings,
 		...displayedData.senseMeanings,
 	];
-	const definitions = orderedSenses(dictionary, contextualGloss);
-	const senses = definitions.filter((value) => !isLongDefinition(value));
+	const {
+		senses,
+		matched,
+		hasMoreSenses,
+		longDefinitions,
+		morphology,
+		gloss: previewGloss,
+	} = wordEntryPreview(
+		isLoading ? undefined : wordEntry,
+		{
+			language,
+			morph,
+			surface: word,
+			transliteration,
+			contextual: contextualGloss ?? undefined,
+		},
+		dictionary,
+		showSecondaryMeanings,
+	);
 	const gloss =
 		contextualGloss ??
-		(verse && !isLoading ? dictionaryGloss(dictionary) : undefined);
+		((verse || wordEntry) && !isLoading ? previewGloss : undefined);
+	const [expandDetail, setExpandDetail] = useState(false);
 	const fullerMeaningItems = toMeaningItems(
-		orderedSenses([
-			...definitions.filter(isLongDefinition),
-			...displayedData.fullerMeanings,
-		]),
+		orderedSenses([...longDefinitions, ...displayedData.fullerMeanings]),
 		"fuller",
 	);
 	const studyMeaningItems = useMemo(
@@ -401,6 +419,7 @@ export function WordCard({
 
 		if (identityChanged) {
 			setShowSecondaryMeanings(false);
+			setExpandDetail(false);
 			setDisplayedData({
 				word,
 				wordFromVerse,
@@ -622,7 +641,12 @@ export function WordCard({
 			{activeTab === "masoretic" ? (
 				<div className="space-y-5 text-center">
 					<section className="space-y-3">
-						{isLoading && !definitions.length ? (
+						{morphology && (
+							<p className="text-sm text-[var(--text-secondary)]">
+								{morphology}
+							</p>
+						)}
+						{isLoading && !senses.length ? (
 							t("wordCard.loadingDefinitions")
 						) : senses.length ? (
 							<>
@@ -639,9 +663,7 @@ export function WordCard({
 											className="border-s-2 ps-3"
 											style={{
 												borderInlineStartColor:
-													index === 0 && isMatchingSense(sense, contextualGloss)
-														? "var(--accent)"
-														: "transparent",
+													index === matched ? "var(--accent)" : "transparent",
 											}}
 										>
 											{formatMeaning(sense)}
@@ -654,7 +676,9 @@ export function WordCard({
 							!studyMeaningItems.length ? (
 							t("wordCard.noMeanings")
 						) : null}
-						{fullerMeaningItems.length > 0 || studyMeaningItems.length > 0 ? (
+						{hasMoreSenses ||
+						fullerMeaningItems.length > 0 ||
+						studyMeaningItems.length > 0 ? (
 							<div className="pt-2 space-y-2">
 								<button
 									type="button"
@@ -697,7 +721,9 @@ export function WordCard({
 															textAlign: "start",
 														}}
 													>
-														{formatMeaning(item.value)}
+														{formatMeaning(
+															visibleDetail(item.value, expandDetail),
+														)}
 													</div>
 												))}
 											</div>
@@ -723,11 +749,28 @@ export function WordCard({
 															textAlign: "start",
 														}}
 													>
-														{formatMeaning(item.value)}
+														{formatMeaning(
+															visibleDetail(item.value, expandDetail),
+														)}
 													</div>
 												))}
 											</div>
 										) : null}
+										{[...fullerMeaningItems, ...studyMeaningItems].some(
+											({ value }) => visibleDetail(value, false) !== value,
+										) && (
+											<button
+												type="button"
+												aria-expanded={expandDetail}
+												onClick={() => setExpandDetail((open) => !open)}
+											>
+												{t(
+													expandDetail
+														? "wordCard.lessDetail"
+														: "wordCard.moreDetail",
+												)}
+											</button>
+										)}
 									</>
 								) : null}
 							</div>

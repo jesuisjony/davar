@@ -73,7 +73,7 @@ for (const [language, source_language, strong, meaning, transliterations, expect
   ["es", "hebrew", "H7225", "Principio"],
   ["en", "greek", "G3056", "Word"],
   ["es", "greek", "G3056", "Palabra"],
-  ["he", "greek", "G3056", "מילה, הדבר"],
+  ["he", "greek", "G3056", ["מילה", "הדבר"]],
   [
     "fr", "hebrew", "H7225", "Commencement",
     { translit_en: "reshit", translit_es: "reshít", translit_he: "ראשית" },
@@ -122,7 +122,7 @@ for (const [language, source_language, strong, meaning, transliterations, expect
     const texts = tree.root
       .findAllByType("span")
       .flatMap((node) => node.children);
-    expect(texts).toContain(meaning);
+    for (const sense of [meaning].flat()) expect(texts).toContain(sense);
     expect(texts).toContain(headings[language]);
     const occurrences = { en: "Instances", es: "Instancias", fr: "Occurrences", he: "מופעים" };
     expect(texts).toContain(occurrences[language]);

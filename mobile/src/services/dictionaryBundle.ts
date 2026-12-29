@@ -27,9 +27,8 @@ const toOfflineEntry = (entry: LexiconEntryAsset): LexiconResponse => ({
   derivation: entry.derivation,
   definitions: LANGUAGES.flatMap((language) => {
     const rows = mapLexiconDefinitions(entry.definitions, language);
-    if (language === "fr" && !rows.length && entry.gloss?.fr?.trim()) {
-      return [{ text: entry.gloss.fr, source: "gloss", language }];
-    }
+    const text = language !== "he" && entry.gloss?.[language];
+    if (text) rows.push({ text, language, source: "gloss", role: "gloss" });
     return rows;
   }),
   root: entry.root,

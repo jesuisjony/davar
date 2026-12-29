@@ -216,6 +216,7 @@ export const mapLexiconDefinitions = (
 
 	const mapped: DefinitionItem[] = [];
 	for (const definition of definitions) {
+		if (definition.review_status === "blocked") continue;
 		const text =
 			definition[`text_${language}`] ??
 			(language === "en" ? definition.text : undefined);

@@ -1,3 +1,4 @@
+import type { WordEntry } from "@davar/shared/wordEntry";
 import type { ScriptureSourceLanguage } from "@davar/shared/greekBesorah";
 
 export type WordResponse = {
@@ -67,6 +68,7 @@ export type DefinitionItem = {
 };
 
 export type LexiconResponse = {
+  wordEntry?: WordEntry;
   derivation?: string;
   strong_number: string;
   hebrew?: string;

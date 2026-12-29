@@ -43,13 +43,14 @@ export function dictionaryGloss(meanings: readonly string[]) {
 export function orderedSenses(
 	senses: readonly string[],
 	gloss?: string | null,
+	normalize: (text: string) => string = (text) => text,
 ) {
 	const entries = senses.map((sense) => ({
 		sense,
 		terms: new Set(
 			isLongDefinition(sense)
-				? [senseKey(sense)]
-				: senseTerms(sense).filter(Boolean),
+				? [senseKey(normalize(sense))]
+				: senseTerms(normalize(sense)).filter(Boolean),
 		),
 	}));
 	const matches: string[] = [];
