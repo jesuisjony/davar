@@ -990,25 +990,650 @@
     }
   },
   "john": {
+    "000002.png": {
+      "content_y": [423, 2049],
+      "cut_lines": [647, 791, 973, 1143, 1317, 1497, 1694, 1877],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 1:1 to 1:9."
+    },
+    "000004.png": {
+      "content_y": [147, 2009],
+      "cut_lines": [330, 509, 766, 1037, 1376, 1704, 1886],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 1:10 to 1:17."
+    },
+    "000006.png": {
+      "content_y": [164, 1981],
+      "cut_lines": [407, 726, 903, 1146, 1406, 1676, 1806],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 1:18 to 1:25."
+    },
+    "000008.png": {
+      "content_y": [156, 1981],
+      "cut_lines": [447, 723, 974, 1301, 1554, 1813],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 1:26 to 1:32."
+    },
+    "000010.png": {
+      "content_y": [146, 1974],
+      "cut_lines": [550, 741, 931, 1124, 1319, 1739],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 1:33 to 1:39."
+    },
+    "000012.png": {
+      "content_y": [147, 2023],
+      "cut_lines": [410, 720, 1036, 1306, 1499, 1849],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 1:40 to 1:46."
+    },
+    "000014.png": {
+      "content_y": [140, 1999],
+      "cut_lines": [460, 814, 1060, 1397, 1817],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 1:47 to 2:1."
+    },
+    "000016.png": {
+      "content_y": [144, 1963],
+      "cut_lines": [327, 506, 740, 920, 1246, 1493, 1684],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 2:2 to 2:9."
+    },
+    "000018.png": {
+      "content_y": [153, 1966],
+      "cut_lines": [557, 884, 1223, 1439, 1720],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 2:10 to 2:15."
+    },
+    "000020.png": {
+      "content_y": [156, 1980],
+      "cut_lines": [409, 589, 821, 1057, 1314, 1411, 1753],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 2:16 to 2:23."
+    },
+    "000022.png": {
+      "content_y": [153, 2000],
+      "cut_lines": [414, 776, 983, 1464, 1813],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 2:24 to 3:4."
+    },
+    "000024.png": {
+      "content_y": [134, 2064],
+      "cut_lines": [434, 596, 763, 1060, 1219, 1433, 1791],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 3:5 to 3:12."
+    },
+    "000026.png": {
+      "content_y": [147, 2009],
+      "cut_lines": [486, 787, 1060, 1474, 1774],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 3:13 to 3:18."
+    },
+    "000028.png": {
+      "content_y": [141, 2001],
+      "cut_lines": [481, 759, 1059, 1349, 1651, 1870],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 3:19 to 3:25."
+    },
+    "000030.png": {
+      "content_y": [156, 2011],
+      "cut_lines": [501, 740, 1003, 1349, 1509, 1833],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 3:26 to 3:32."
+    },
+    "000032.png": {
+      "content_y": [136, 2056],
+      "cut_lines": [347, 647, 863, 1279, 1573, 1793, 1981],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 3:33 to 4:4."
+    },
+    "000034.png": {
+      "content_y": [146, 2003],
+      "cut_lines": [439, 731, 1004, 1217, 1707],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 4:5 to 4:10."
+    },
+    "000036.png": {
+      "content_y": [141, 2010],
+      "cut_lines": [426, 711, 937, 1347, 1649, 1829],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 4:11 to 4:17."
+    },
+    "000038.png": {
+      "content_y": [136, 2040],
+      "cut_lines": [400, 579, 894, 1207, 1467, 1861],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 4:18 to 4:24."
+    },
+    "000040.png": {
+      "content_y": [140, 2016],
+      "cut_lines": [417, 577, 923, 1110, 1346, 1456, 1639, 1890],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 4:25 to 4:33."
+    },
+    "000042.png": {
+      "content_y": [146, 1970],
+      "cut_lines": [451, 907, 1214, 1409, 1724],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 4:34 to 4:39."
+    },
+    "000044.png": {
+      "content_y": [146, 2010],
+      "cut_lines": [416, 606, 970, 1173, 1430, 1786],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 4:40 to 4:46."
+    },
+    "000046.png": {
+      "content_y": [141, 2047],
+      "cut_lines": [459, 699, 876, 1116, 1290, 1606, 1929],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 4:47 to 4:54."
+    },
+    "000048.png": {
+      "content_y": [144, 1937],
+      "cut_lines": [363, 663, 976, 1463, 1677],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 5:1 to 5:6."
+    },
+    "000050.png": {
+      "content_y": [149, 1989],
+      "cut_lines": [490, 647, 881, 1139, 1317, 1504, 1759],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 5:7 to 5:14."
+    },
+    "000052.png": {
+      "content_y": [149, 1977],
+      "cut_lines": [349, 620, 823, 1231, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 5:15 to 5:20."
+    },
+    "000054.png": {
+      "content_y": [147, 2041],
+      "cut_lines": [396, 587, 921, 1313, 1637, 1911],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 5:21 to 5:27."
+    },
+    "000056.png": {
+      "content_y": [150, 2050],
+      "cut_lines": [431, 783, 1204, 1411, 1669, 1869],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 5:28 to 5:34."
+    },
+    "000058.png": {
+      "content_y": [144, 2067],
+      "cut_lines": [360, 827, 1111, 1400, 1746, 1943],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 5:35 to 5:41."
+    },
+    "000060.png": {
+      "content_y": [144, 2006],
+      "cut_lines": [357, 643, 986, 1339, 1601, 1876],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 5:42 to 6:1."
+    },
+    "000062.png": {
+      "content_y": [149, 1974],
+      "cut_lines": [380, 563, 689, 1000, 1249, 1580, 1789],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:2 to 6:9."
+    },
+    "000064.png": {
+      "content_y": [146, 1977],
+      "cut_lines": [463, 824, 1103, 1383, 1747],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:10 to 6:15."
+    },
+    "000066.png": {
+      "content_y": [146, 2094],
+      "cut_lines": [324, 633, 819, 1160, 1313, 1541],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:16 to 6:22."
+    },
+    "000068.png": {
+      "content_y": [159, 2097],
+      "cut_lines": [487, 849, 1107, 1504, 1911],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:23 to 6:28."
+    },
+    "000070.png": {
+      "content_y": [146, 2094],
+      "cut_lines": [384, 616, 871, 1230, 1459, 1614, 1917],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:29 to 6:36."
+    },
+    "000072.png": {
+      "content_y": [146, 2079],
+      "cut_lines": [380, 640, 959, 1273, 1531, 1864],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:37 to 6:43."
+    },
+    "000074.png": {
+      "content_y": [144, 2104],
+      "cut_lines": [476, 756, 1007, 1199, 1306, 1481, 1713],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:44 to 6:51."
+    },
+    "000076.png": {
+      "content_y": [146, 2099],
+      "cut_lines": [384, 769, 1043, 1223, 1459, 1729],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:52 to 6:58."
+    },
+    "000078.png": {
+      "content_y": [154, 2101],
+      "cut_lines": [346, 594, 861, 1067, 1419, 1829],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:59 to 6:65."
+    },
+    "000080.png": {
+      "content_y": [160, 2099],
+      "cut_lines": [390, 566, 799, 981, 1214, 1534, 1919],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 6:66 to 7:2."
+    },
+    "000082.png": {
+      "content_y": [149, 2093],
+      "cut_lines": [466, 780, 879, 1111, 1373, 1633, 1819],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 7:3 to 7:10."
+    },
+    "000084.png": {
+      "content_y": [150, 2096],
+      "cut_lines": [330, 646, 826, 1000, 1234, 1464, 1783],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 7:11 to 7:18."
+    },
+    "000086.png": {
+      "content_y": [144, 2110],
+      "cut_lines": [406, 624, 896, 1253, 1631, 1851],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 7:19 to 7:25."
+    },
+    "000088.png": {
+      "content_y": [151, 2107],
+      "cut_lines": [467, 700, 1193, 1524, 1793],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 7:26 to 7:31."
+    },
+    "000090.png": {
+      "content_y": [147, 2111],
+      "cut_lines": [530, 754, 966, 1347, 1643, 1884],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 7:32 to 7:38."
+    },
+    "000092.png": {
+      "content_y": [159, 2087],
+      "cut_lines": [540, 817, 1061, 1351, 1540, 1749],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 7:39 to 7:45."
+    },
+    "000094.png": {
+      "content_y": [140, 2090],
+      "cut_lines": [397, 601, 800, 1016, 1220, 1506, 1779, 1897],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 7:46 to 8:1."
+    },
+    "000096.png": {
+      "content_y": [147, 2089],
+      "cut_lines": [394, 679, 937, 1199, 1583, 1903],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:2 to 8:8."
+    },
+    "000098.png": {
+      "content_y": [150, 2080],
+      "cut_lines": [564, 1007, 1383, 1763],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:9 to 8:13."
+    },
+    "000100.png": {
+      "content_y": [147, 2086],
+      "cut_lines": [651, 914, 1243, 1469, 1749],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:14 to 8:19."
+    },
+    "000102.png": {
+      "content_y": [160, 2101],
+      "cut_lines": [467, 786, 1044, 1303, 1559, 1790],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:20 to 8:26."
+    },
+    "000104.png": {
+      "content_y": [153, 2096],
+      "cut_lines": [340, 743, 1024, 1240, 1599, 1811],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:27 to 8:33. The earlier correction retains its original evidence crop."
+    },
+    "000106.png": {
+      "content_y": [144, 2094],
+      "cut_lines": [464, 674, 864, 1147, 1431, 1754],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:34 to 8:40."
+    },
+    "000108.png": {
+      "content_y": [157, 2091],
+      "cut_lines": [521, 973, 1261, 1886],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:41 to 8:45."
+    },
+    "000110.png": {
+      "content_y": [156, 2094],
+      "cut_lines": [420, 730, 991, 1257, 1433, 1667],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:46 to 8:52."
+    },
+    "000112.png": {
+      "content_y": [151, 2109],
+      "cut_lines": [434, 831, 1181, 1400, 1654, 1879],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 8:53 to 8:59."
+    },
     "000114.png": {
-      "content_y": [140, 2100],
-      "cut_lines": [370, 670, 950, 1260, 1490, 1780]
+      "content_y": [147, 2074],
+      "cut_lines": [353, 660, 969, 1263, 1481, 1774],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 9:1 to 9:7."
+    },
+    "000116.png": {
+      "content_y": [166, 2101],
+      "cut_lines": [430, 680, 861, 1250, 1407, 1586, 1764],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 9:8 to 9:15."
+    },
+    "000118.png": {
+      "content_y": [140, 2103],
+      "cut_lines": [586, 857, 1200, 1504, 1763],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 9:16 to 9:21."
+    },
+    "000120.png": {
+      "content_y": [150, 2090],
+      "cut_lines": [546, 769, 1149, 1460, 1690],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 9:22 to 9:27."
+    },
+    "000122.png": {
+      "content_y": [147, 2111],
+      "cut_lines": [427, 693, 1044, 1393, 1610, 1819],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 9:28 to 9:34."
+    },
+    "000124.png": {
+      "content_y": [156, 2111],
+      "cut_lines": [424, 640, 846, 1057, 1416, 1771],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 9:35 to 9:41."
     },
     "000126.png": {
-      "content_y": [200, 2074],
-      "cut_lines": [622, 903, 1111, 1395, 1542, 1820]
+      "content_y": [147, 2096],
+      "cut_lines": [494, 710, 983, 1271, 1544, 1817],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 10:1 to 10:7."
+    },
+    "000128.png": {
+      "content_y": [150, 2107],
+      "cut_lines": [401, 656, 1006, 1204, 1619, 1839],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 10:8 to 10:14."
+    },
+    "000130.png": {
+      "content_y": [141, 2010],
+      "cut_lines": [439, 840, 1134, 1616, 1823],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 10:15 to 10:20."
+    },
+    "000132.png": {
+      "content_y": [140, 2026],
+      "cut_lines": [459, 639, 823, 1130, 1449, 1683, 1857],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 10:21 to 10:28."
+    },
+    "000134.png": {
+      "content_y": [141, 1980],
+      "cut_lines": [443, 559, 754, 1111, 1519, 1791],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 10:29 to 10:35. The earlier correction retains its original evidence crop."
+    },
+    "000136.png": {
+      "content_y": [131, 2034],
+      "cut_lines": [497, 684, 1059, 1289, 1599, 1957],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 10:36 to 10:42."
     },
     "000138.png": {
-      "content_y": [200, 2059],
-      "cut_lines": [691, 930, 1188, 1427, 1599, 1799]
+      "content_y": [154, 2009],
+      "cut_lines": [444, 797, 1064, 1420, 1629, 1890],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:1 to 11:7."
+    },
+    "000140.png": {
+      "content_y": [156, 2011],
+      "cut_lines": [386, 713, 906, 1230, 1417, 1656, 1839],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:8 to 11:15."
+    },
+    "000142.png": {
+      "content_y": [146, 2010],
+      "cut_lines": [410, 596, 774, 1020, 1263, 1501, 1733, 1886],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:16 to 11:24."
+    },
+    "000144.png": {
+      "content_y": [140, 1921],
+      "cut_lines": [379, 571, 837, 1164, 1350, 1633],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:25 to 11:31."
+    },
+    "000146.png": {
+      "content_y": [149, 1991],
+      "cut_lines": [531, 924, 1206, 1313, 1511, 1804],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:32 to 11:38."
+    },
+    "000148.png": {
+      "content_y": [141, 1967],
+      "cut_lines": [489, 753, 1097, 1434, 1721],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:39 to 11:44."
+    },
+    "000150.png": {
+      "content_y": [147, 2011],
+      "cut_lines": [406, 627, 933, 1236, 1543, 1787],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:45 to 11:51."
+    },
+    "000152.png": {
+      "content_y": [154, 1941],
+      "cut_lines": [454, 613, 1090, 1391, 1757],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 11:52 to 11:57."
     },
     "000154.png": {
-      "content_y": [200, 2089],
-      "cut_lines": [775, 1012, 1286, 1483, 1819]
+      "content_y": [140, 1996],
+      "cut_lines": [483, 773, 1211, 1479, 1753],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:1 to 12:6."
+    },
+    "000156.png": {
+      "content_y": [143, 1977],
+      "cut_lines": [359, 584, 987, 1197, 1417, 1726],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:7 to 12:13."
+    },
+    "000158.png": {
+      "content_y": [141, 2010],
+      "cut_lines": [337, 643, 1073, 1337, 1597, 1876],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:14 to 12:20."
+    },
+    "000160.png": {
+      "content_y": [147, 2016],
+      "cut_lines": [453, 681, 893, 1213, 1479, 1791],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:21 to 12:27."
+    },
+    "000162.png": {
+      "content_y": [146, 1917],
+      "cut_lines": [439, 736, 959, 1207, 1416, 1623],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:28 to 12:34."
+    },
+    "000164.png": {
+      "content_y": [144, 2049],
+      "cut_lines": [569, 879, 1106, 1417, 1584, 1887],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:35 to 12:41."
+    },
+    "000166.png": {
+      "content_y": [144, 1966],
+      "cut_lines": [413, 613, 866, 1039, 1307, 1707],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:42 to 12:48."
+    },
+    "000168.png": {
+      "content_y": [140, 2010],
+      "cut_lines": [443, 850, 1281, 1557, 1839],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 12:49 to 13:4."
+    },
+    "000170.png": {
+      "content_y": [146, 1977],
+      "cut_lines": [509, 799, 1083, 1446, 1720],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 13:5 to 13:10."
+    },
+    "000172.png": {
+      "content_y": [137, 2001],
+      "cut_lines": [350, 697, 921, 1214, 1486, 1859],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 13:11 to 13:17."
+    },
+    "000174.png": {
+      "content_y": [143, 2007],
+      "cut_lines": [501, 754, 1077, 1410, 1653, 1889],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 13:18 to 13:24."
+    },
+    "000176.png": {
+      "content_y": [151, 1964],
+      "cut_lines": [363, 714, 980, 1197, 1567, 1781],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 13:25 to 13:31."
+    },
+    "000178.png": {
+      "content_y": [127, 2041],
+      "cut_lines": [341, 736, 1036, 1257, 1607, 1824],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 13:32 to 13:38."
+    },
+    "000180.png": {
+      "content_y": [147, 2039],
+      "cut_lines": [343, 624, 956, 1140, 1373, 1611, 1869],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 14:1 to 14:8."
+    },
+    "000182.png": {
+      "content_y": [144, 1969],
+      "cut_lines": [594, 1039, 1347, 1784],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 14:9 to 14:13."
+    },
+    "000184.png": {
+      "content_y": [149, 1994],
+      "cut_lines": [370, 561, 846, 1310, 1486, 1800],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 14:14 to 14:20."
+    },
+    "000186.png": {
+      "content_y": [149, 1943],
+      "cut_lines": [540, 870, 1193, 1530, 1719],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 14:21 to 14:26."
+    },
+    "000188.png": {
+      "content_y": [146, 2011],
+      "cut_lines": [536, 970, 1170, 1471, 1884],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 14:27 to 15:1."
+    },
+    "000190.png": {
+      "content_y": [143, 2000],
+      "cut_lines": [484, 696, 1134, 1500, 1814],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 15:2 to 15:7."
+    },
+    "000192.png": {
+      "content_y": [153, 1979],
+      "cut_lines": [349, 546, 811, 1041, 1269, 1513, 1701],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 15:8 to 15:15."
+    },
+    "000194.png": {
+      "content_y": [144, 1916],
+      "cut_lines": [674, 897, 1113, 1621],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 15:16 to 15:20."
+    },
+    "000196.png": {
+      "content_y": [147, 1960],
+      "cut_lines": [409, 723, 907, 1249, 1486, 1843],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 15:21 to 15:27."
+    },
+    "000198.png": {
+      "content_y": [149, 1943],
+      "cut_lines": [350, 679, 853, 1249, 1479, 1664],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 16:1 to 16:7."
+    },
+    "000200.png": {
+      "content_y": [146, 2004],
+      "cut_lines": [400, 594, 793, 991, 1243, 1654, 1830],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 16:8 to 16:15."
+    },
+    "000202.png": {
+      "content_y": [146, 1946],
+      "cut_lines": [499, 951, 1206, 1693],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 16:16 to 16:20."
+    },
+    "000204.png": {
+      "content_y": [154, 2024],
+      "cut_lines": [570, 910, 1224, 1484, 1853],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 16:21 to 16:26."
+    },
+    "000206.png": {
+      "content_y": [147, 2010],
+      "cut_lines": [410, 664, 919, 1239, 1391, 1727],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 16:27 to 16:33."
+    },
+    "000208.png": {
+      "content_y": [151, 1971],
+      "cut_lines": [473, 704, 970, 1201, 1529, 1850],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 17:1 to 17:7."
+    },
+    "000210.png": {
+      "content_y": [157, 1997],
+      "cut_lines": [500, 743, 924, 1333, 1771],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 17:8 to 17:13."
+    },
+    "000212.png": {
+      "content_y": [151, 1997],
+      "cut_lines": [469, 694, 864, 1031, 1259, 1504, 1764],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 17:14 to 17:21."
+    },
+    "000214.png": {
+      "content_y": [141, 1960],
+      "cut_lines": [404, 694, 1123, 1396, 1734],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 17:22 to 18:1."
+    },
+    "000216.png": {
+      "content_y": [150, 2001],
+      "cut_lines": [429, 786, 1064, 1366, 1579, 1821],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 18:2 to 18:8."
+    },
+    "000218.png": {
+      "content_y": [144, 2010],
+      "cut_lines": [364, 729, 989, 1250, 1529, 1786],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 18:9 to 18:15."
+    },
+    "000220.png": {
+      "content_y": [147, 1997],
+      "cut_lines": [487, 821, 1193, 1400, 1820],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 18:16 to 18:21."
+    },
+    "000222.png": {
+      "content_y": [144, 1949],
+      "cut_lines": [533, 840, 1073, 1464, 1806],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 18:22 to 18:27."
+    },
+    "000224.png": {
+      "content_y": [151, 2036],
+      "cut_lines": [480, 644, 861, 1161, 1404, 1650, 1867],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 18:28 to 18:35."
+    },
+    "000226.png": {
+      "content_y": [137, 1999],
+      "cut_lines": [547, 1100, 1490, 1816],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 18:36 to 18:40."
+    },
+    "000228.png": {
+      "content_y": [141, 2007],
+      "cut_lines": [314, 571, 749, 1107, 1363, 1784],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 19:1 to 19:7."
+    },
+    "000230.png": {
+      "content_y": [141, 1987],
+      "cut_lines": [314, 544, 851, 1253, 1704],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 19:8 to 19:13."
+    },
+    "000232.png": {
+      "content_y": [149, 1973],
+      "cut_lines": [407, 747, 931, 1194, 1431, 1696],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 19:14 to 19:20."
+    },
+    "000234.png": {
+      "content_y": [154, 1999],
+      "cut_lines": [463, 620, 1086, 1569, 1827],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 19:21 to 19:26."
+    },
+    "000236.png": {
+      "content_y": [156, 2053],
+      "cut_lines": [407, 666, 926, 1153, 1630, 1889],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 19:27 to 19:33."
+    },
+    "000238.png": {
+      "content_y": [143, 1956],
+      "cut_lines": [420, 720, 977, 1201, 1724],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 19:34 to 19:39."
+    },
+    "000240.png": {
+      "content_y": [137, 2013],
+      "cut_lines": [420, 751, 1146, 1491, 1894],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 19:40 to 20:3."
+    },
+    "000242.png": {
+      "content_y": [146, 2030],
+      "cut_lines": [394, 557, 776, 1019, 1264, 1429, 1566, 1806],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 20:4 to 20:12."
+    },
+    "000244.png": {
+      "content_y": [147, 2029],
+      "cut_lines": [461, 714, 1186, 1440, 1853],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 20:13 to 20:18."
+    },
+    "000246.png": {
+      "content_y": [137, 1986],
+      "cut_lines": [546, 790, 1001, 1219, 1439, 1656],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 20:19 to 20:25."
+    },
+    "000248.png": {
+      "content_y": [147, 1980],
+      "cut_lines": [577, 930, 1151, 1450, 1746],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 20:26 to 20:31."
     },
     "000250.png": {
-      "content_y": [200, 2071],
-      "cut_lines": [709, 1018, 1193, 1478, 1721]
+      "content_y": [150, 1953],
+      "cut_lines": [427, 784, 1200, 1487, 1721],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 21:1 to 21:6."
+    },
+    "000252.png": {
+      "content_y": [146, 2001],
+      "cut_lines": [597, 916, 1164, 1401, 1767],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 21:7 to 21:12."
+    },
+    "000254.png": {
+      "content_y": [137, 1934],
+      "cut_lines": [357, 654, 1141, 1546],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 21:13 to 21:17."
+    },
+    "000256.png": {
+      "content_y": [157, 1967],
+      "cut_lines": [650, 1046, 1537, 1780],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 21:18 to 21:22."
+    },
+    "000258.png": {
+      "content_y": [149, 1157],
+      "cut_lines": [574, 870],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from John 21:23 to 21:25."
     }
   },
   "john1": {
