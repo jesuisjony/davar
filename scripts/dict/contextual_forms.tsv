@@ -1,77 +1,243 @@
 strong	morph	en	fr	es
+G0040G	A-GSN	holy	saint	santo
 G0080	N-VPM	brothers	frères	hermanos
+G0166	A-ASF	eternal	éternelle	eterna
+G0191	V-AAI-1S	i heard	j’entendis	oí
+G0191	V-AAN	to hear	entendre	oír
+G0191	V-AAP-NPM	having heard	ayant entendu	habiendo oído
+G0191	V-AAP-NSM	having heard	ayant entendu	habiendo oído
+G0191	V-PAN	to hear	entendre	oír
+G0191	V-PAP-APM	hearing	entendant	oyendo
+G0191	V-PAP-NPM	hearing	entendant	oyendo
+G0191	V-PAP-NSM	hearing	entendant	oyendo
 G0240	C-APM	one another	les uns les autres	unos a otros
 G0281	INJ-HEB	amen	amen	amén
 G0302	PRT	maybe	peut-être	quizás
 G0444	N-NSM	a man	un homme	un hombre
+G0450	V-2AAP-NPM	having risen up	après s’être levés	después de levantarse
+G0450	V-2AAP-NSM	having risen up	après s’être levé	después de levantarse
+G0565	V-2AAP-NPM	having gone	après être partis	después de irse
+G0565	V-2AAP-NSM	having gone	après être parti	después de irse
 G0575	PREP	from	de	de
+G0575	PREP	of	de	de
+G0599	V-2AAN	to die	mourir	morir
+G0599	V-PAN	to die	mourir	morir
 G0611	V-ADI-3S	answered	répondit	respondió
 G0611	V-AOP-NSM	answering	répondant	respondiendo
+G0622	V-AAN	to destroy	détruire	destruir
+G0649	V-AAI-3P	sent	envoyèrent	enviaron
+G0649	V-AAI-3S	he sent	il envoya	envió
+G0649	V-AAI-3S	sent	envoya	envió
+G0649	V-AAP-NSM	having sent	ayant envoyé	habiendo enviado
+G0749	N-NPM	chief priests	grands prêtres	sumos sacerdotes
+G0757	V-ADI-3S	he began	il commença	comenzó
 G0846	P-APM	them	eux	ellos
+G0846	P-APN	them	les	los
+G0846	P-ASF	her	elle	ella
+G0846	P-ASF	it	la	la
 G0846	P-ASM	him	lui	él
+G0846	P-ASM	it	le	lo
+G0846	P-ASN	it	le	lo
 G0846	P-DPM	them	eux	ellos
 G0846	P-DPM	to them	à eux	a ellos
+G0846	P-DSF	to her	à elle	a ella
 G0846	P-DSM	him	lui	él
 G0846	P-DSM	to him	à lui	a él
 G0846	P-GPM	of them	d’eux	de ellos
 G0846	P-GPM	them	eux	ellos
+G0846	P-GPM	they	ils	ellos
 G0846	P-GSF	of her	d’elle	de ella
+G0846	P-GSM	he	il	él
 G0846	P-GSM	him	lui	él
 G0846	P-GSM	of him	de lui	de él
+G0846	P-NPM	they themselves	eux-mêmes	ellos mismos
 G0846	P-NSM	he himself	lui-même	él mismo
+G0846	P-NSM	himself	lui-même	él mismo
+G0991	V-PAN	to see	voir	ver
+G0991	V-PAP-NPM	seeing	voyant	viendo
+G0991	V-PAP-NSM	seeing	voyant	viendo
+G1080	V-AAI-3S	begat	engendra	engendró
+G1096	V-2ADI-1S	i was	j’étais	era
+G1096	V-2ADI-3S	came	vint	vino
+G1096	V-2ADI-3S	it came to pass	il arriva	sucedió
+G1096	V-2ADN	to become	devenir	convertirse en
+G1097	V-2AAN	to know	connaître	conocer
+G1097	V-PAI-1P	we know	nous savons	sabemos
+G1097	V-PAI-2P	you know	vous connaissez	conocéis
+G1097	V-PAP-NPM	knowing	sachant	sabiendo
 G1125	V-RPI-3S	it has been written	il est écrit	está escrito
+G1161	CONJ	also	aussi	también
 G1161	CONJ	and	et	y
 G1161	CONJ	now	or	ahora bien
+G1163	V-PAI-3S	it behooves	il faut	es necesario
 G1223	PREP	because of	à cause de	a causa de
 G1223	PREP	on account of	à cause de	a causa de
 G1223	PREP	through	par	por medio de
+G1321	V-PAP-NPM	teaching	enseignant	enseñando
+G1321	V-PAP-NSM	teaching	enseignant	enseñando
+G1325	V-2AAN	to give	donner	dar
+G1325	V-AAI-3S	he gave	il donna	dio
+G1325	V-FAI-1S	i will give	je donnerai	daré
+G1325	V-FAI-3S	he will give	il donnera	dará
+G1325	V-PAI-1S	i give	je donne	doy
+G1398	V-PAN	to serve	servir	servir
+G1410	V-PNI-3S	is able	peut	puede
 G1417	A-NUI	two	deux	dos
 G1427	A-NUI	twelve	douze	doce
 G1437	COND	if	si	si
+G1437	COND	only	seulement	solamente
 G1438	F-3ASM	himself	lui-même	él mismo
 G1473	P-1AS	me myself	moi-même	mí mismo
+G1473	P-1DS	me myself	moi-même	yo mismo
 G1473	P-1NS	i myself	moi-même	yo mismo
 G1473	S-1SGSN	me	moi	mí
 G1487G	COND	if	si	si
 G1487H	COND	only	seulement	solamente
+G1492H	V-2AAI-1S	i saw	je vis	vi
+G1492H	V-2AAI-3S	he saw	il vit	vio
+G1492H	V-2AAN	to see	voir	ver
+G1492H	V-2AAP-NPM	having seen	ayant vu	habiendo visto
+G1492H	V-2AAP-NSF	having seen	ayant vu	habiendo visto
+G1492H	V-2AAP-NSM	having seen	ayant vu	habiendo visto
+G1510	V-FDI-2P	you will be	vous serez	seréis
+G1510	V-FDI-2S	you will be	tu seras	serás
+G1510	V-IAI-2P	you were	vous étiez	erais
+G1510	V-IMI-1S	i was	j’étais	era
+G1510	V-PAP-APM	being	étant	siendo
+G1510	V-PAP-ASM	being	étant	siendo
+G1510	V-PAP-DPM	being	étant	siendo
+G1510	V-PAP-GSM	being	étant	siendo
+G1510	V-PAP-NPM	being	étant	siendo
+G1510	V-PAP-NSM	being	étant	siendo
 G1511	V-PAN	to be	être	ser
 G1519	PREP	for	pour	para
 G1519	PREP	in	dans	en
 G1519	PREP	into	dans	en
 G1519	PREP	to	vers	a
+G1519	PREP	toward	vers	hacia
 G1519	PREP	unto	vers	a
+G1520	A-ASF	one	une	una
+G1520	A-ASM	one	un	uno
 G1520	A-NSM	one	un	uno
+G1520	A-NSN	one	un	uno
+G1535	COND	or	ou	o
+G1537	PREP	by	par	por
 G1537	PREP	from	de	de
 G1537	PREP	of	de	de
+G1537	PREP	out from	hors de	fuera de
 G1537	PREP	out of	hors de	de
 G1563	ADV	there	là	allí
+G1565	D-NSM	he	il	él
+G1715	PREP	before	avant	antes de
+G1722	PREP	at	à	en
 G1722	PREP	by	par	por
 G1722	PREP	on	sur	sobre
 G1799	PREP	before	devant	delante de
+G1854	PREP	outside	dehors	fuera
+G1909	PREP	against	contre	contra
+G1909	PREP	at	à	en
+G1909	PREP	for	pour	para
+G1909	PREP	in	dans	en
 G1909	PREP	on	sur	sobre
+G1909	PREP	over	sur	sobre
 G1909	PREP	to	vers	a
 G1909	PREP	upon	sur	sobre
 G2033	A-NUI	seven	sept	siete
+G2036	V-2AAI-1S	i said	je dis	dije
+G2036	V-2AAI-1S	said	je dis	dije
+G2036	V-2AAI-3P	said	dirent	dijeron
 G2036	V-2AAI-3P	they said	ils dirent	dijeron
 G2036	V-2AAI-3S	he said	il dit	dijo
+G2036	V-2AAI-3S	he spoke	il parla	habló
 G2036	V-2AAI-3S	said	dit	dijo
+G2036	V-2AAI-3S	spoke	parla	habló
+G2036	V-2AAN	to say	dire	decir
+G2036	V-2AAP-NSM	having said	ayant dit	habiendo dicho
+G2064	V-2AAI-3P	came	vinrent	vinieron
+G2064	V-2AAI-3P	they came	ils vinrent	vinieron
+G2064	V-2AAI-3S	came	vint	vino
+G2064	V-2AAI-3S	he came	il vint	vino
+G2064	V-2AAI-3S	he went	il alla	fue
+G2064	V-2AAN	to come	venir	venir
+G2064	V-2AAP-NPM	having come	après être venus	después de venir
+G2064	V-2AAP-NSM	having come	après être venu	después de venir
+G2064	V-PNI-3S	comes	vient	viene
+G2064	V-PNI-3S	is coming	vient	viene
+G2064	V-PNN	to come	venir	venir
+G2064	V-PNP-ASM	coming	venant	viniendo
+G2064	V-PNP-NSM	coming	venant	viniendo
+G2064	V-PNP-NSM	is coming	vient	viene
+G2068	V-PAN	to eat	manger	comer
+G2089	ADV	still	encore	todavía
 G2112	ADV	immediately	aussitôt	inmediatamente
+G2192	V-PAI-1P	we have	nous avons	tenemos
+G2192	V-PAI-1S	have	j’ai	tengo
+G2192	V-PAI-1S	i have	j’ai	tengo
+G2192	V-PAI-2P	you have	vous avez	tenéis
+G2192	V-PAI-2S	you have	tu as	tienes
+G2192	V-PAI-3P	have	ont	tienen
+G2192	V-PAI-3S	has	a	tiene
+G2192	V-PAP-APM	being	étant	siendo
+G2192	V-PAP-APM	having	ayant	teniendo
+G2192	V-PAP-ASF	having	ayant	teniendo
+G2192	V-PAP-ASM	having	ayant	teniendo
+G2192	V-PAP-DSM	having	ayant	teniendo
+G2192	V-PAP-NPM	having	ayant	teniendo
+G2192	V-PAP-NSF	having	ayant	teniendo
 G2192	V-PAP-NSM	having	ayant	teniendo
 G2193	PREP	until	jusqu’à	hasta
+G2228	CONJ	than	que	que
+G2235	ADV	already	déjà	ya
 G2250	N-APF	days	jours	días
 G2400	INJ	behold	voici	he aquí
+G2411	N-DSN	temple	temple	templo
+G2419	N-ASF-L	jerusalem	Jérusalem	Jerusalén
 G2443	CONJ	so that	afin que	para que
 G2443	CONJ	that	afin que	para que
 G2453	N-GPM-PG	jews	Juifs	judíos
+G2453	N-NPM-PG	jews	Juifs	judíos
+G2521	V-INI-3S	was sitting	était assis	estaba sentado
+G2521	V-PNP-ASM	sitting	assis	sentado
+G2521	V-PNP-DSM	sitting	assis	sentado
+G2521	V-PNP-GSM	sitting	assis	sentado
+G2521	V-PNP-NPM	sitting	assis	sentados
+G2521	V-PNP-NSM	sitting	assis	sentado
 G2531	CONJ	even as	tout comme	así como
 G2532	CONJ	even	même	incluso
 G2596	PREP	according to	selon	según
+G2596	PREP	against	contre	contra
+G2596	PREP	in	dans	en
+G2753	V-AAI-3S	he commanded	il ordonna	ordenó
+G2980	V-AAI-3P	spoke	parlèrent	hablaron
+G2980	V-AAI-3S	he spoke	il parla	habló
+G2980	V-AAI-3S	spoke	parla	habló
+G2980	V-AAN	to speak	parler	hablar
+G2980	V-PAN	to speak	parler	hablar
+G2980	V-PAP-NPM	speaking	parlant	hablando
+G2980	V-PAP-NSM	speaking	parlant	hablando
+G2980	V-RAI-1S	i have spoken	j’ai parlé	he hablado
+G2983	V-2AAP-NPM	having taken	ayant pris	habiendo tomado
+G2983	V-2AAP-NSF	having taken	ayant pris	habiendo tomado
+G2983	V-2AAP-NSM	having taken	ayant pris	habiendo tomado
+G3004G	V-IAI-3P	were saying	disaient	decían
+G3004G	V-IAI-3S	he was saying	il disait	decía
+G3004G	V-IAI-3S	was saying	disait	decía
 G3004G	V-PAI-1S	i say	je dis	digo
+G3004G	V-PAI-3P	they say	ils disent	dicen
 G3004G	V-PAI-3S	he says	il dit	dice
 G3004G	V-PAI-3S	says	dit	dice
+G3004G	V-PAN	to say	dire	decir
+G3004G	V-PAN	to speak	parler	hablar
+G3004G	V-PAP-APM	saying	disant	diciendo
+G3004G	V-PAP-ASF	saying	disant	diciendo
+G3004G	V-PAP-GSF	saying	disant	diciendo
+G3004G	V-PAP-GSM	saying	disant	diciendo
+G3004G	V-PAP-GSN	saying	disant	diciendo
 G3004G	V-PAP-NPM	saying	disant	diciendo
+G3004G	V-PAP-NSF	saying	disant	diciendo
 G3004G	V-PAP-NSM	saying	disant	diciendo
 G3101	N-NPM	disciples	disciples	discípulos
+G3123G	ADV	more	plus	más
 G3165	P-1AP	us	nous	nosotros
 G3165	P-1AS	me	moi	me
 G3165	P-1DP	to us	à nous	a nosotros
@@ -80,6 +246,7 @@ G3165	P-1DS	me	moi	mí
 G3165	P-1DS	to me	à moi	a mí
 G3165	P-1GP	of us	de nous	de nosotros
 G3165	P-1GP	us	nous	nosotros
+G3165	P-1GS	me	moi	mí
 G3165	P-1GS	of me	de moi	de mí
 G3165	P-1GS	of mine	de moi	de mí
 G3165	P-1NP	we ourselves	nous-mêmes	nosotros mismos
@@ -87,44 +254,124 @@ G3303	PRT	indeed	en effet	en efecto
 G3326	PREP	after	après	después de
 G3326	PREP	with	avec	con
 G3361	PRT-N	except	sauf	excepto
+G3361	PRT-N	lest	de peur que	no sea que
 G3361	PRT-N	not	pas	no
+G3361	PRT-N	surely not	certainement pas	ciertamente no
+G3361	PRT-N	unless	à moins que	a menos que
+G3366	CONJ-N	nor	ni	ni
+G3441	A-ASN	only	seulement	solamente
+G3483	PRT	yes	oui	sí
+G3498	A-GPM	dead	morts	muertos
 G3568	ADV	now	maintenant	ahora
 G3588	T-APM	those	ceux	los que
 G3588	T-APN	the things	les choses	las cosas
+G3588	T-ASM	the one	celui	el que
 G3588	T-DPM	to those	à ceux	a los que
+G3588	T-DSF	in the	dans la	en la
+G3588	T-DSF	on the	sur la	sobre la
+G3588	T-DSM	to the one	à celui	al que
+G3588	T-GPM	of those	de ceux	de los que
+G3588	T-GPM	those	ceux	los que
 G3588	T-NPM	those	ceux	los que
 G3588	T-NSM	the one	celui	el que
 G3588	T-NSM	who	qui	quien
+G3668	ADV	likewise	de même	igualmente
+G3699	PREP	where	où	donde
+G3704	CONJ	so that	afin que	para que
+G3739	R-APN	what	ce que	lo que
+G3739	R-ASF	which	laquelle	la cual
 G3739	R-ASM	whom	que	a quien
+G3739	R-ASN	what	ce que	lo que
+G3739	R-ASN	which	lequel	el cual
 G3739	R-NSM	who	qui	que
+G3739	R-NSM	whoever	quiconque	quienquiera que
+G3739	R-NSN	which	lequel	el cual
+G3745	K-APN	as much as	autant que	tanto como
+G3748	R-NPM	who	qui	que
 G3752	CONJ	when	quand	cuando
 G3753	CONJ	when	quand	cuando
 G3754G	CONJ	that	que	que
 G3754H	CONJ	because	parce que	porque
 G3754H	CONJ	for	car	porque
 G3756	PRT-N	certainly	certainement	ciertamente
+G3756	PRT-N	no	non	no
 G3756	PRT-N	surely	sûrement	ciertamente
+G3759	INJ	woe	malheur	ay
 G3761	CONJ-N	nor	ni	ni
 G3762	A-ASN	no thing	rien	nada
 G3762	A-NSM	no one	personne	nadie
 G3767	CONJ	then	alors	entonces
 G3767	CONJ	therefore	donc	por tanto
+G3772	N-DPM	heavens	cieux	cielos
+G3772	N-GPM	heavens	cieux	cielos
+G3777	CONJ-N	nor	ni	ni
 G3778	D-APN	these things	ces choses	estas cosas
+G3778	D-ASF	this	celle-ci	esta
 G3778	D-ASN	this	ceci	esto
+G3778	D-DSN	this	ceci	esto
+G3778	D-GSF	this	celle-ci	esta
 G3778	D-NPM	these	ceux-ci	estos
+G3778	D-NSF	this	celle-ci	esta
+G3778	D-NSM	he	il	él
 G3778	D-NSM	this	celui-ci	este
 G3778	D-NSN	this	ceci	esto
 G3779	ADV	so	ainsi	así
 G3779	ADV	thus	ainsi	así
+G3780	PRT-N	surely	certainement	ciertamente
 G3825	ADV	again	encore	de nuevo
+G3842	ADV	always	toujours	siempre
 G3844	PREP	from	de	de
+G3844	PREP	with	avec	con
+G3854	V-2ADP-NSM	having come	après être venu	después de venir
+G3880	V-2AAP-NSM	having taken	ayant pris	habiendo tomado
 G3956	A-APM	all	tous	todos
 G3956	A-APN	all	tout	todo
 G3956	A-APN	all things	toutes choses	todas las cosas
+G3956	A-ASF	all	toute	toda
+G3956	A-GPM	all	tous	todos
 G3956	A-NPM	all	tous	todos
+G3956	A-NPN	all	tout	todo
+G3956	A-NPN	all things	toutes choses	todas las cosas
+G3956	A-NSM	everyone	chacun	cada uno
+G3992	V-AAP-ASM	having sent	ayant envoyé	habiendo enviado
+G3992	V-AAP-GSM	having sent	ayant envoyé	habiendo enviado
+G3992	V-AAP-NSM	having sent	ayant envoyé	habiendo enviado
+G4002	A-NUI	five	cinq	cinco
+G4012	PREP	about	au sujet de	acerca de
 G4012	PREP	concerning	au sujet de	acerca de
+G4012	PREP	for	pour	para
+G4043	V-PAN	to walk	marcher	andar
+G4095	V-2AAN	to drink	boire	beber
+G4100	V-PAP-DPM	believing	croyant	creyendo
+G4100	V-PAP-NPM	believing	croyant	creyendo
+G4100	V-PAP-NSM	believing	croyant	creyendo
+G4102G	N-ASF	faith	foi	fe
+G4102G	N-DSF	faith	foi	fe
+G4102G	N-GSF	faith	foi	fe
+G4102G	N-NSF	faith	foi	fe
+G4160G	V-AAI-3P	they did	ils firent	hicieron
+G4160G	V-AAI-3S	did	fit	hizo
+G4160G	V-AAI-3S	he did	il fit	hizo
+G4160G	V-AAI-3S	he made	il fit	hizo
+G4160G	V-AAN	to do	faire	hacer
+G4160G	V-AAN	to make	faire	hacer
+G4160G	V-PAN	to do	faire	hacer
+G4160G	V-PAP-NSM	doing	faisant	haciendo
 G4183	A-NPM	many	beaucoup	muchos
+G4198	V-AOI-3S	he went	il alla	fue
+G4198	V-AOP-NPM	having gone	après être partis	después de irse
+G4198	V-AOP-NSM	having gone	après être parti	después de irse
+G4198	V-PNM-2P	do go	allez	id
+G4198	V-PNM-2S	do go	va	ve
+G4198	V-PNN	to go	aller	ir
+G4253	PREP	before	avant	antes de
+G4334	V-2AAI-3P	came	vinrent	vinieron
+G4334	V-2AAI-3S	came	vint	vino
+G4334	V-2AAP-NPM	having come	après être venus	después de venir
+G4334	V-2AAP-NSM	having come	après être venu	después de venir
+G4413G	A-ASN	first	premier	primero
 G4459	PRT-I	how	comment	cómo
+G4771	F-2ASM	yourself	toi-même	tú mismo
 G4771	P-2AP	you	vous	vosotros
 G4771	P-2AS	you	toi	ti
 G4771	P-2DP	to you	à vous	a vosotros
@@ -138,44 +385,168 @@ G4771	P-2GS	you	toi	ti
 G4771	P-2NP	you yourselves	vous-mêmes	vosotros mismos
 G4771	P-2NS	you yourself	toi-même	tú mismo
 G4862	PREP	with	avec	con
+G5037	CONJ	and	et	y
 G5037	CONJ	both	les deux	ambos
 G5037	CONJ	then	alors	entonces
+G5100	X-ASN	anything	quoi que ce soit	cualquier cosa
 G5100	X-NPM	some	certains	algunos
 G5100	X-NSM	anyone	quelqu’un	alguien
 G5101	I-ASN	what	quoi	qué
 G5101	I-ASN	why	pourquoi	por qué
 G5101	I-NSM	who	qui	quién
+G5101	I-NSN	what	quoi	qué
 G5119	ADV	then	alors	entonces
+G5217	V-PAM-2P	do go	allez	id
+G5217	V-PAM-2S	do go	va	ve
+G5225	V-PAP-NPM	being	étant	siendo
+G5225	V-PAP-NSM	being	étant	siendo
 G5228	PREP	for	pour	por
 G5259G	PREP	by	par	por
+G5259H	PREP	under	sous	bajo
+G5315	V-AAN	to eat	manger	comer
+G5330	N-NPM-T	pharisees	pharisiens	fariseos
+G5346	V-IAI-3S	he was saying	il disait	decía
+G5346	V-IAI-3S	was saying	disait	decía
+G5532	N-ASF	need	besoin	necesidad
+G5602	ADV	here	ici	aquí
 G5613	PRT	as	comme	como
 G5613	PRT	like	comme	como
+G5613	PRT	when	quand	cuando
+G6063	V-PAI-1P	we know	nous savons	sabemos
+G6063	V-PAI-1S	i know	je sais	sé
+G6063	V-PAI-2P	you know	vous savez	sabéis
+G6063	V-RAI-1P	we know	nous savons	sabemos
+G6063	V-RAI-1S	i know	je sais	sé
+G6063	V-RAI-2P	you know	vous savez	sabéis
+G6063	V-RAI-2S	you know	tu sais	sabes
+G6063	V-RAN	to know	savoir	saber
+G6063	V-RAP-NPM	knowing	sachant	sabiendo
+G6063	V-RAP-NSM	knowing	sachant	sabiendo
+H1	HNcmpc/Sp3mp	their ancestors	leurs ancêtres	sus antepasados
+H1	HNcmpc/Sp3ms	his ancestors	ses ancêtres	sus antepasados
+H1101	HVqsfpa	mixed	mélangées	mezcladas
+H1101	HVqsfsa	mixed	mélangée	mezclada
 H1121	HNcmpc	descendants of	descendants de	descendientes de
 H1121	HNcmpc	people of	peuple de	pueblo de
 H1121	HNcmpc	sons of	fils de	hijos de
+H1121	HNcmsc	o son of	ô fils de	oh hijo de
+H113	HNcmsc/Sp1cs	my lord	mon seigneur	mi señor
 H120	HNcmsa	humankind	humanité	humanidad
+H1288	HVqsmsa	be blessed	sois béni	bendito seas
+H136	HNcmpc/Sp1cs	o lord	ô Seigneur	oh Señor
+H1419	HAafsa	great	grande	grande
 H1419	HAamsa	great	grand	grande
 H1471	HNcmpa	nations	nations	naciones
 H1571	HTa	also	aussi	también
 H168	HNcmsc	tent of	tente de	tienda de
+H1696	HVpc	to speak	parler	hablar
+H1696	HVph1cs	i will speak	je parlerai	hablaré
+H1696	HVpi1cs	i will speak	je parlerai	hablaré
+H1696	HVpp1cs	i have spoken	j’ai parlé	he hablado
+H1696	HVpp2ms	you have spoken	tu as parlé	has hablado
+H1696	HVpp3ms	he had said	il avait dit	había dicho
+H1696	HVpp3ms	he had spoken	il avait parlé	había hablado
+H1696	HVpp3ms	he has spoken	il a parlé	ha hablado
+H1696	HVpp3ms	he spoke	il parla	habló
+H1696	HVprmsa	speaking	parlant	hablando
+H1696	HVpv2mp	speak	parlez	hablad
+H1696	HVpv2ms	speak	parle	habla
+H1697	HNcmpc	matters of	affaires de	asuntos de
 H1697	HNcmpc	words of	paroles de	palabras de
 H176	HC	or	ou	o
+H1768	ATr	which	qui	que
+H1931	HPp3fs	it	cela	eso
+H1931	HPp3fs	she	elle	ella
 H1931	HPp3ms	he	il	él
+H1931	HPp3ms	it	cela	eso
+H1934	AVqi3mp	they will be	ils seront	serán
+H1934	AVqi3ms	it will be	ce sera	será
+H1934	AVqp1cs	i was	j’étais	era
+H1934	AVqp3ms	he was	il était	era
+H1961	HVqa	certainly	certainement	ciertamente
+H1961	HVqc	to be	être	ser
+H1961	HVqi2mp	you will be	vous serez	seréis
+H1961	HVqi2ms	you will be	tu seras	serás
+H1961	HVqi3fs	it will be	ce sera	será
+H1961	HVqi3fs	it will become	cela deviendra	se convertirá en
+H1961	HVqi3fs	it will belong	cela appartiendra	pertenecerá
+H1961	HVqi3mp	they will be	ils seront	serán
+H1961	HVqi3ms	he will be	il sera	será
+H1961	HVqi3ms	it was	c’était	era
 H1961	HVqi3ms	it will be	ce sera	será
+H1961	HVqi3ms	it will become	cela deviendra	se convertirá en
+H1961	HVqi3ms	it will belong	cela appartiendra	pertenecerá
+H1961	HVqp1cs	i was	j’étais	era
+H1961	HVqp2mp	you were	vous étiez	erais
+H1961	HVqp2ms	you were	tu étais	eras
+H1961	HVqp3cp	they were	ils étaient	eran
+H1961	HVqp3fs	it belonged	cela appartenait	pertenecía
+H1961	HVqp3ms	he was	il était	era
+H1961	HVqp3ms	it belonged	cela appartenait	pertenecía
+H1961	HVqp3ms	it came	il arriva	sucedió
+H1961	HVqp3ms	it was	c’était	era
+H1980	HVqa	certainly	certainement	ciertamente
+H1980	HVqp3ms	he went	il alla	fue
+H1984	HVpv2mp	praise	louez	alabad
 H1992	HPp3mp	they	ils	ellos
 H2005	HTm/Sp1cs	here i	me voici	aquí estoy
 H2009	HTm	here	voici	he aquí
 H2009	HTm	there	voilà	allí
 H2063	HPdxfs	this	celle-ci	esta
 H2088	HPdxms	this	ceci	esto
+H2142	HVqv2mp	remember	souvenez-vous	recordad
+H2142	HVqv2ms	remember	souviens-toi	recuerda
+H2142	HVqv2ms/Sh	remember	souviens-toi	recuerda
 H227	HD	then	alors	entonces
+H2370	AVqrmsa	seeing	voyant	viendo
+H2372	HVqp3ms	he saw	il vit	vio
+H2421	HVqa	certainly	certainement	ciertamente
+H2490	HVhp3ms	he began	il commença	comenzó
+H2568	HAcmsa	five	cinq	cinco
+H2572	HAcbpa	fifty	cinquante	cincuenta
 H259	HAcfsa	one	une	una
 H259	HAcmsa	one	un	uno
+H2896	HAamsa	good	bon	bueno
+H2896	HAamsa	is good	est bon	es bueno
+H3045	HVqa	certainly	certainement	ciertamente
+H3045	HVqc	to know	savoir	saber
+H3045	HVqi1cs	i know	je sais	sé
+H3045	HVqi2ms	you know	tu sais	sabes
+H3045	HVqi3ms	he knows	il sait	sabe
+H3045	HVqp1cp	we know	nous savons	sabemos
+H3045	HVqp1cs	i know	je sais	sé
+H3045	HVqp2ms	you know	tu sais	sabes
+H3045	HVqp3ms	he knows	il sait	sabe
+H3045	HVqv2mp	know	sachez	sabed
+H3045	HVqv2ms	know	sache	sabe
+H3051	HVqv2mp	give	donnez	dad
+H3051	HVqv2ms/Sh	give	donne	da
 H3068	HNp	am yahweh	suis YHWH	soy YHVH
 H3068	HNp	o yahweh	ô YHWH	oh YHVH
 H310	HR	after	après	después de
 H3117	HNcmpa	days	jours	días
 H3117	HNcmpc	days of	jours de	días de
+H312	HAampa	other	autres	otros
+H3162	HD	together	ensemble	juntos
+H3201	HVqp3cp	they were able	ils purent	pudieron
+H3205	HVhp3ms	he fathered	il engendra	engendró
+H3205	HVqp3ms	he fathered	il engendra	engendró
+H3212	HVqi1cs	i will go	j’irai	iré
+H3212	HVqi2mp	you will go	vous irez	iréis
+H3212	HVqi2ms	you will go	tu iras	irás
+H3212	HVqv2fs	go	va	ve
+H3212	HVqv2mp	come	venez	venid
+H3212	HVqv2mp	go	allez	id
+H3212	HVqv2ms	come	viens	ven
+H3212	HVqv2ms	go	va	ve
+H3212	HVqv2ms/Sh	come	viens	ven
+H3282	HC	because	parce que	porque
+H341	HVqrmpc/Sp2mp	your enemies	vos ennemis	vuestros enemigos
+H341	HVqrmpc/Sp2ms	your enemies	tes ennemis	tus enemigos
+H3426	HTm	there	il y a	hay
+H3427	HVqrmpc	inhabitants of	habitants de	habitantes de
+H3427	HVqrmsa	sitting	assis	sentado
+H3427	HVqrmsa	was sitting	était assis	estaba sentado
 H3541	HD	thus	ainsi	así
 H3588	HC	for	car	porque
 H3588	HC	if	si	si
@@ -183,7 +554,10 @@ H3588	HC	that	que	que
 H3605	HNcmsc	all	tout	todo
 H3605	HNcmsc	any	n’importe quel	cualquier
 H3605	HNcmsc	every	chaque	cada
+H3605	HNcmsc/Sp3mp	all of them	eux tous	todos ellos
+H3651	HD	thus	ainsi	así
 H3651	HTm	so	ainsi	así
+H3651	HTm	thus	ainsi	así
 H369	HTn	not	pas	no
 H369	HTn	there not	il n’y a pas	no hay
 H3701	HNcmsa	silver	argent	plata
@@ -193,44 +567,191 @@ H376	HNcmsa	anyone	quiconque	cualquiera
 H376	HNcmsa	each	chacun	cada uno
 H376	HNcmsa	everyone	chacun	todos
 H376	HNcmsc	man of	homme de	hombre de
+H3772	HVqp3ms	he made	il fit	hizo
 H3808	HTn	not	pas	no
+H389	HTa	only	seulement	solamente
+H3899	HNcbsa	food	nourriture	alimento
+H3947	HVqi2mp	you will take	vous prendrez	tomaréis
+H3947	HVqi2ms	you will take	tu prendras	tomarás
+H3947	HVqp3ms	he took	il prit	tomó
+H3947	HVqv2mp	take	prenez	tomad
+H3947	HVqv2ms	take	prends	toma
 H3966	HD	exceedingly	extrêmement	sumamente
+H3966	HD	very	très	muy
 H3967	HAcbpa	hundred	cent	cien
+H3967	HAcbsa	one hundred	cent	cien
+H398	HVqi2mp	you will eat	vous mangerez	comeréis
+H398	HVqi2ms	you will eat	tu mangeras	comerás
+H398	HVqi3ms	he will eat	il mangera	comerá
+H4054	HNcmpc/Sp3fs	its pasture lands	ses pâturages	sus pastizales
+H408	HTn	may not	ne… pas	no
 H4100	HTi	what	quoi	qué
+H413	HR	against	contre	contra
 H413	HR	into	dans	en
 H413	HR	to	vers	a
 H4150	HNcmsa	meeting	rencontre	reunión
+H4191	HVHi3ms	he will be put to death	il sera mis à mort	será ejecutado
+H4191	HVqa	certainly	certainement	ciertamente
+H4191	HVqi2mp	you will die	vous mourrez	moriréis
+H4191	HVqi2ms	you will die	tu mourras	morirás
+H4191	HVqi3ms	he will die	il mourra	morirá
 H428	HPdxcp	these	ceux-ci	estos
+H430	HNcmpa	o god	ô Dieu	oh Dios
 H4310	HTi	who	qui	quién
+H4325	HNcmpa	waters	eaux	aguas
+H4427	HVqp3ms	he reigned	il régna	reinó
+H4430	ANcmsd/Td	king the	le roi	el rey
 H4480	HR	from	de	de
 H4616	HR	so that	afin que	para que
+H4672	HVqp1cs	i have found	j’ai trouvé	he encontrado
 H4714	HNp	egypt	Égypte	Egipto
+H4940	HNcfsc	clan of	clan de	clan de
+H4941	HNcmsa	justice	justice	justicia
 H4994	HTe	please	de grâce	por favor
+H4994	HTj	please	de grâce	por favor
 H5002	HNcmsc	utterance of	oracle de	oráculo de
+H5046	HVhv2mp	tell	dites	decid
+H5046	HVhv2ms	tell	dis	di
+H5046	HVhv2ms/Sh	tell	dis	di
+H505	HAcbpa	thousand	mille	mil
 H505	HAcbsa	thousand	mille	mil
 H518	HC	except	sauf	excepto
 H518	HC	if	si	si
+H518	HC	or	ou	o
+H520	HNcfpa	cubits	coudées	codos
+H5315	HNcbsc/Sp1cs	my self	moi-même	yo mismo
+H5375	HVqv2mp	lift up	levez	levantad
+H5375	HVqv2ms	lift up	lève	levanta
+H5414	HVqc	to give	donner	dar
+H5414	HVqi1cs	i will give	je donnerai	daré
+H5414	HVqi1cs	i will make	je ferai	haré
+H5414	HVqi2mp	you will give	vous donnerez	daréis
+H5414	HVqi2ms	you will give	tu donneras	darás
+H5414	HVqi3ms	he gave	il donna	dio
+H5414	HVqi3ms	he will give	il donnera	dará
+H5414	HVqp1cs	i give	je donne	doy
+H5414	HVqp3ms	he gave	il donna	dio
+H5414	HVqp3ms	he has given	il a donné	ha dado
+H5414	HVqp3ms	he made	il fit	hizo
+H5414	HVqrmsa	is about to give	est sur le point de donner	está a punto de dar
+H5414	HVqv2mp	give	donnez	dad
+H5414	HVqv2ms	give	donne	da
+H5414	HVqv2ms/Sh	give	donne	da
 H5439	HNcbsa	all around	tout autour	alrededor
+H5542	HTj	selah	Sélah	Selah
+H559	HVqi2mp	you will say	vous direz	diréis
+H559	HVqi2mp/Sn	you will say	vous direz	diréis
+H559	HVqi2ms	you will say	tu diras	dirás
+H559	HVqp1cs	i said	je dis	dije
+H559	HVqp3cp	they said	ils dirent	dijeron
+H559	HVqp3cp	they say	ils disent	dicen
+H559	HVqp3ms	he had said	il avait dit	había dicho
+H559	HVqv2fs	say	dis	di
+H559	HVqv2mp	say	dites	decid
+H559	HVqv2ms	say	dis	di
 H5704	HR	to	jusqu’à	hasta
 H5704	HR	until	jusqu’à	hasta
 H5750	HD	again	encore	otra vez
+H5750	HD	still	encore	todavía
 H5769	HNcmsa	perpetuity	éternité	eternidad
+H587	HPp1cp	we	nous	nosotros
 H589	HPp1cs	i	je	yo
 H5921	HR	at	à	en
+H5921	HR	is on	se trouve sur	está sobre
 H5921	HR	on	sur	sobre
 H5921	HR	to	vers	a
+H5921	HR/Sp3fs	on it	dessus	encima
+H5921	HR/Sp3ms	on it	dessus	encima
+H5927	HVqv2fs	go up	monte	sube
+H5927	HVqv2mp	go up	montez	subid
+H5927	HVqv2ms	go up	monte	sube
 H595	HPp1cs	i	je	yo
 H5973	HR	with	avec	con
+H5975	HVqrmsa	standing	debout	de pie
+H6213	HVqa	certainly	certainement	ciertamente
+H6213	HVqc	to do	faire	hacer
+H6213	HVqi1cs	i will do	je ferai	haré
+H6213	HVqi1cs	i will make	je ferai	haré
+H6213	HVqi2mp	you will do	vous ferez	haréis
+H6213	HVqi2mp/Sn	you will do	vous ferez	haréis
+H6213	HVqi2ms	you will do	tu feras	harás
+H6213	HVqi2ms	you will make	tu feras	harás
+H6213	HVqi3ms	he did	il fit	hizo
+H6213	HVqi3ms	he will do	il fera	hará
+H6213	HVqp1cs	i have done	j’ai fait	he hecho
+H6213	HVqp2mp	you have done	vous avez fait	habéis hecho
+H6213	HVqp2ms	you have done	tu as fait	has hecho
+H6213	HVqp3cp	they did	ils firent	hicieron
+H6213	HVqp3ms	he did	il fit	hizo
+H6213	HVqp3ms	he had done	il avait fait	había hecho
+H6213	HVqp3ms	he had made	il avait fait	había hecho
+H6213	HVqp3ms	he has done	il a fait	ha hecho
+H6213	HVqp3ms	he made	il fit	hizo
+H6213	HVqrmpa	doing	faisant	haciendo
+H6213	HVqrmsa	doing	faisant	haciendo
+H6213	HVqv2mp	do	faites	haced
+H6213	HVqv2ms	do	fais	haz
+H6240	HAcmsa	ten	dix	diez
 H6242	HAcbpa	twenty	vingt	veinte
 H6258	HD	now	maintenant	ahora
+H637	HTa	also	aussi	también
 H6430	HNgmpa	philistines	Philistins	filisteos
 H6435	HC	lest	de peur que	para que no
 H6440	HNcbpc	face of	face de	rostro de
+H6440	HNcbpc	surface of	surface de	superficie de
+H6440	HNcbpc/Sp1cs	my face	mon visage	mi rostro
+H6440	HNcbpc/Sp3ms	his face	son visage	su rostro
+H6607	HNcmsc	entrance of	entrée de	entrada de
+H6680	HVpp3ms	he commanded	il ordonna	ordenó
+H6680	HVpp3ms	he had commanded	il avait ordonné	había ordenado
+H6965	HVqv2fs	arise	lève-toi	levántate
+H6965	HVqv2mp	arise	levez-vous	levantaos
+H6965	HVqv2ms	arise	lève-toi	levántate
+H6965	HVqv2ms/Sh	arise	lève-toi	levántate
+H705	HAcbpa	forty	quarante	cuarenta
+H7200	HVqi1cs	i saw	je vis	vi
+H7200	HVqi2mp	you will see	vous verrez	veréis
+H7200	HVqi2ms	you will see	tu verras	verás
+H7200	HVqp1cs	i have seen	j’ai vu	he visto
+H7200	HVqp1cs	i saw	je vis	vi
+H7200	HVqp3ms	he saw	il vit	vio
+H7200	HVqrmsa	seeing	voyant	viendo
+H7200	HVqv2mp	see	voyez	mirad
+H7200	HVqv2ms	see	vois	mira
+H7227	HAampa	many	nombreux	muchos
+H7451	HAamsa	evil	mauvais	malo
+H7453	HNcmsc/Sp3ms	his neighbor	son prochain	su prójimo
+H7535	HTa	only	seulement	solamente
+H7563	HAampa	wicked people	les méchants	los malvados
+H7651	HAcfsa	seven	sept	siete
+H7651	HAcmsc	seven	sept	siete
+H7725	HVqv2fs	return	reviens	vuelve
+H7725	HVqv2mp	return	revenez	volved
+H7725	HVqv2ms	return	reviens	vuelve
+H7725	HVqv2ms/Sh	return	reviens	vuelve
 H776	HNcbsc	land of	pays de	tierra de
+H7760	HVqi1cs	i will make	je ferai	haré
+H7969	HAcfsa	three	trois	tres
+H7969	HAcmsa	three	trois	tres
+H7969	HAcmsc	three	trois	tres
+H7970	HAcbpa	thirty	trente	treinta
+H7971	HVqp3ms	he sent	il envoya	envió
 H8033	HD	there	là	allí
+H8033	HD/Sd	there towards	vers là-bas	hacia allí
 H804	HNp	assyria	Assyrie	Asiria
+H8085	HVqa	certainly if	si vraiment	si de verdad
+H8085	HVqp1cs	i have heard	j’ai entendu	he oído
+H8085	HVqp1cs	i heard	j’entendis	oí
+H8085	HVqv2mp	hear	écoutez	escuchad
+H8085	HVqv2mp	listen	écoutez	escuchad
+H8085	HVqv2ms	hear	écoute	escucha
+H8085	HVqv2ms	listen	écoute	escucha
+H8085	HVqv2ms/Sh	hear	écoute	escucha
 H8141	HNcfpa	years	années	años
 H8141	HNcfsa	years	années	años
+H8147	HAcfdc	two	deux	dos
+H8147	HAcmda	two	deux	dos
+H8147	HAcmda	two plus	deux de plus	dos más
 H8147	HAcmdc	two	deux	dos
 H834	HTr	that	que	que
 H834	HTr	that which	ce qui	lo que
@@ -238,34 +759,171 @@ H834	HTr	where	où	donde
 H834	HTr	which	qui	que
 H834	HTr	who	qui	que
 H834	HTr	whom	que	a quien
+H8478	HR	in place of	à la place de	en lugar de
 H8478	HR	under	sous	debajo de
+H853	HTo/Sp1cs	me	me	me
 H853	HTo/Sp2mp	you	vous	os
+H853	HTo/Sp3fs	it	la	la
 H853	HTo/Sp3mp	them	les	los
 H853	HTo/Sp3ms	him	le	lo
+H853	HTo/Sp3ms	it	le	lo
 H854	HR	with	avec	con
+H8548	HNcmsa	continually	continuellement	continuamente
 H859	HPp2mp	you	vous	vosotros
 H859	HPp2ms	you	tu	tú
 H894	HNp	babylon	Babylone	Babilonia
+H935	HVhc	to bring	apporter	traer
+H935	HVqi1cs	i will go	j’irai	iré
+H935	HVqi2mp	you will go	vous irez	iréis
+H935	HVqi2ms	you will go	tu iras	irás
+H935	HVqi3fs	it came	il arriva	sucedió
+H935	HVqi3fs	it will come	cela viendra	vendrá
+H935	HVqi3mp	they will come	ils viendront	vendrán
+H935	HVqi3ms	he will come	il viendra	vendrá
+H935	HVqi3ms	it will come	cela viendra	vendrá
+H935	HVqp3cp	they came	ils vinrent	vinieron
+H935	HVqp3fs	it has come	c’est arrivé	ha llegado
+H935	HVqp3ms	he came	il vint	vino
+H935	HVqp3ms	he went	il alla	fue
+H935	HVqp3ms	is coming	vient	viene
+H935	HVqp3ms	it came	il arriva	sucedió
+H935	HVqp3ms	it has come	c’est arrivé	ha llegado
+H935	HVqrmsa	coming	venant	viniendo
+H935	HVqrmsa	is coming	vient	viene
+H935	HVqv2mp	come	venez	venid
+H935	HVqv2mp	go	allez	id
+H935	HVqv2ms	go	va	ve
 H996	HR	between	entre	entre
+Hb	HR/Sp3fs	in it	à l’intérieur	dentro
+Hb	HR/Sp3ms	in it	à l’intérieur	dentro
+Hb/H1242	HRd/Ncmsa	in the morning	le matin	por la mañana
+Hb/H1471	HRd/Ncmpa	among the nations	parmi les nations	entre las naciones
+Hb/H3027	HR/Ncbsc	by hand of	par la main de	por mano de
+Hb/H3117	HR/Ncmsc	on day	au jour de	el día de
 Hb/H3117	HRd/Ncmsa	on the day	le jour	en el día
+Hb/H3478	HR/Np	in israel	en Israël	en Israel
 Hb/H3605	HR/Ncmsc	in all	dans tout	en todo
+Hb/H4427	HR/Vqc/Sp3ms	when became king he	quand il devint roi	cuando llegó a ser rey
+Hb/H784	HRd/Ncbsa	with fire	avec du feu	con fuego
+Hb/H8432	HR/Ncmsc	in among	au milieu de	en medio de
+Hc/H1129	HC/Vqw3ms	and he built	et il bâtit	y construyó
 Hc/H1696	HC/Vpw3ms	and he spoke	et il parla	y habló
+Hc/H1961	HC/Vqp3ms	and it was	et c’était	y era
+Hc/H1961	HC/Vqp3ms	and it will be	et ce sera	y será
+Hc/H1961	HC/Vqq3cp	and they will be	et ils seront	y serán
+Hc/H1961	HC/Vqq3fs	and it will be	et ce sera	y será
+Hc/H1961	HC/Vqq3fs	and it will become	et cela deviendra	y se convertirá en
+Hc/H1961	HC/Vqq3ms	and it was	et c’était	y era
 Hc/H1961	HC/Vqq3ms	and it will be	et il arrivera	y sucederá
+Hc/H1961	HC/Vqq3ms	and it will become	et cela deviendra	y se convertirá en
+Hc/H1961	HC/Vqw3fs	and it was	et c’était	y era
+Hc/H1961	HC/Vqw3mp	and they were	et ils étaient	y eran
+Hc/H1961	HC/Vqw3ms	and he was	et il était	y era
+Hc/H1961	HC/Vqw3ms	and it belonged	et cela appartenait	y pertenecía
+Hc/H1961	HC/Vqw3ms	and it came	et il arriva	y sucedió
 Hc/H1961	HC/Vqw3ms	and it was	et il arriva	y sucedió
+Hc/H1980	HC/Vqq2ms	and you will go	et tu iras	e irás
+Hc/H2421	HC/Vqw3ms	and he lived	et il vécut	y vivió
+Hc/H2583	HC/Vqw3mp	and they encamped	et ils campèrent	y acamparon
+Hc/H2734	HC/Vqw3ms	and it burned	et il brûla	y ardió
+Hc/H3045	HC/Vqq2fs	and you will know	et tu sauras	y sabrás
+Hc/H3045	HC/Vqq2mp	and you will know	et vous saurez	y sabréis
+Hc/H3045	HC/Vqq2ms	and you will know	et tu sauras	y sabrás
+Hc/H3045	HC/Vqq3cp	and they will know	et ils sauront	y sabrán
+Hc/H3205	HC/Vhw3ms	and he fathered	et il engendra	y engendró
+Hc/H3205	HC/Vqw3fs	and she bore	et elle enfanta	y dio a luz
+Hc/H3212	HC/Vqw3fs	and she went	et elle alla	y fue
+Hc/H3212	HC/Vqw3mp	and they went	et ils allèrent	y fueron
 Hc/H3212	HC/Vqw3ms	and he went	et il alla	y fue
+Hc/H3318	HC/Vqw3mp	and they went out	et ils sortirent	y salieron
+Hc/H3318	HC/Vqw3ms	and he went out	et il sortit	y salió
+Hc/H3381	HC/Vqw3ms	and he went down	et il descendit	y bajó
+Hc/H3427	HC/Vqw3ms	and he dwelt	et il habita	y habitó
+Hc/H3526	HC/Vpq3ms	and he will wash	et il lavera	y lavará
+Hc/H3772	HC/Vqq1cs	and i will make	et je ferai	y haré
+Hc/H3772	HC/Vqw3ms	and he made	et il fit	e hizo
+Hc/H3947	HC/Vqq2mp	and you will take	et vous prendrez	y tomaréis
+Hc/H3947	HC/Vqq2ms	and you will take	et tu prendras	y tomarás
+Hc/H3947	HC/Vqw3mp	and they took	et ils prirent	y tomaron
 Hc/H3947	HC/Vqw3ms	and he took	et il prit	y tomó
+Hc/H408	HC/Tn	and may not	et ne… pas	y no
+Hc/H4191	HC/Vqw3ms	and he died	et il mourut	y murió
+Hc/H4427	HC/Vqw3ms	and he became king	et il devint roi	y llegó a ser rey
+Hc/H4427	HC/Vqw3ms	and he reigned	et il régna	y reinó
+Hc/H5046	HC/Vhw3ms	and he told	et il raconta	y contó
+Hc/H5127	HC/Vqw3mp	and they fled	et ils s’enfuirent	y huyeron
+Hc/H5221	HC/Vhw3ms	and he struck	et il frappa	y golpeó
+Hc/H5221	HC/Vhw3ms	and he struck down	et il abattit	y derribó
+Hc/H5265	HC/Vqw3mp	and they set out	et ils partirent	y partieron
+Hc/H5307	HC/Vqw3ms	and he fell	et il tomba	y cayó
+Hc/H5375	HC/Vqw3ms	and he lifted up	et il leva	y levantó
+Hc/H5414	HC/Vqq1cs	and i will give	et je donnerai	y daré
+Hc/H5414	HC/Vqq1cs	and i will make	et je ferai	y haré
+Hc/H5414	HC/Vqq2ms	and you will put	et tu mettras	y pondrás
+Hc/H5414	HC/Vqw3ms	and he gave	et il donna	y dio
+Hc/H5414	HC/Vqw3ms	and he made	et il fit	e hizo
+Hc/H5414	HC/Vqw3ms	and he put	et il mit	y puso
 Hc/H559	HC/Vqq2ms	and you will say	et tu diras	y dirás
+Hc/H559	HC/Vqw1cs	and i said	et je dis	y dije
+Hc/H559	HC/Vqw1cs/Sh	and i said	et je dis	y dije
 Hc/H559	HC/Vqw3fs	and she said	et elle dit	y dijo
+Hc/H5927	HC/Vqw3mp	and they went up	et ils montèrent	y subieron
+Hc/H5927	HC/Vqw3ms	and he went up	et il monta	y subió
+Hc/H5975	HC/Vqw3ms	and he stood	et il se tint debout	y se puso de pie
+Hc/H6030	HC/Vqw3ms	and he answered	et il répondit	y respondió
+Hc/H6213	HC/Vqq2mp	and you will do	et vous ferez	y haréis
+Hc/H6213	HC/Vqq2mp	and you will make	et vous ferez	y haréis
+Hc/H6213	HC/Vqq2ms	and you will do	et tu feras	y harás
+Hc/H6213	HC/Vqq2ms	and you will make	et tu feras	y harás
+Hc/H6213	HC/Vqw3mp	and they did	et ils firent	e hicieron
+Hc/H6213	HC/Vqw3mp	and they made	et ils firent	e hicieron
+Hc/H6213	HC/Vqw3ms	and he did	et il fit	e hizo
+Hc/H6213	HC/Vqw3ms	and he made	et il fit	e hizo
 Hc/H6258	HC/D	and therefore	et donc	y por tanto
+Hc/H6680	HC/Vpw3ms	and he commanded	et il ordonna	y ordenó
+Hc/H6965	HC/Vqw3ms	and he arose	et il se leva	y se levantó
+Hc/H7121	HC/Vqw3ms	and he called	et il appela	y llamó
+Hc/H7121	HC/Vqw3ms	and he summoned	et il convoqua	y convocó
+Hc/H7200	HC/Vqp1cs	and i saw	et je vis	y vi
+Hc/H7200	HC/Vqv2fs	and see	et vois	y mira
+Hc/H7200	HC/Vqv2mp	and see	et voyez	y mirad
+Hc/H7200	HC/Vqv2ms	and see	et vois	y mira
+Hc/H7200	HC/Vqw1cs	and i saw	et je vis	y vi
+Hc/H7200	HC/Vqw3mp	and they saw	et ils virent	y vieron
 Hc/H7200	HC/Vqw3ms	and he saw	et il vit	y vio
+Hc/H7364	HC/Vqq3ms	and he will wash	et il lavera	y lavará
+Hc/H7725	HC/Vqw3mp	and they returned	et ils revinrent	y volvieron
+Hc/H7725	HC/Vqw3ms	and he returned	et il revint	y volvió
+Hc/H7760	HC/Vqq1cs	and i will make	et je ferai	y haré
+Hc/H7760	HC/Vqq2ms	and you will put	et tu mettras	y pondrás
+Hc/H7760	HC/Vqw3mp	and they made	et ils firent	e hicieron
+Hc/H7760	HC/Vqw3ms	and he made	et il fit	e hizo
+Hc/H7760	HC/Vqw3ms	and he put	et il mit	y puso
+Hc/H7812	HC/Vtw3ms	and he bowed down	et il se prosterna	y se postró
+Hc/H7901	HC/Vqw3ms	and he lay down	et il se coucha	y se acostó
 Hc/H7971	HC/Vqw3ms	and he sent	et il envoya	y envió
+Hc/H8085	HC/Vqw3ms	and he heard	et il entendit	y oyó
+Hc/H935	HC/Vhw3ms	and he brought	et il amena	y trajo
+Hc/H935	HC/Vqp2ms	and you will go	et tu iras	e irás
+Hc/H935	HC/Vqq2fs	and you will go	et tu iras	e irás
+Hc/H935	HC/Vqq2mp	and you will go	et vous irez	e iréis
+Hc/H935	HC/Vqq2ms	and you will go	et tu iras	e irás
+Hc/H935	HC/Vqw3fs	and it came	et il arriva	y sucedió
+Hc/H935	HC/Vqw3fs	and she went	et elle alla	y fue
 Hc/H935	HC/Vqw3mp	and they came	et ils vinrent	y vinieron
+Hc/H935	HC/Vqw3mp	and they went	et ils allèrent	y fueron
 Hc/H935	HC/Vqw3ms	and he came	et il vint	y vino
+Hc/H935	HC/Vqw3ms	and he went	et il alla	y fue
+Hc/H935	HC/Vqw3ms	and it came	et il arriva	y sucedió
+Hd/H120	HTd/Ncmsa	humankind	l’humanité	la humanidad
+Hd/H127	HTd/Ncfsa	the ground	le sol	el suelo
+Hd/H1419	HTd/Aamsa	great	grand	grande
 Hd/H1471	HTd/Ncmpa	the nations	les nations	las naciones
 Hd/H1931	HTd/Pp3fs	that	celle-là	esa
 Hd/H1931	HTd/Pp3ms	that	celui-là	ese
 Hd/H2063	HTd/Pdxfs	this	celle-ci	esta
 Hd/H2088	HTd/Pdxms	this	celui-ci	este
+Hd/H259	HTd/Acmsa	one	un	uno
 Hd/H3117	HTd/Ncmpa	the days	les jours	los días
 Hd/H3117	HTd/Ncmsa	this day	ce jour	este día
 Hd/H3220	HTd/Ncmsa	the sea	la mer	el mar
@@ -276,16 +934,74 @@ Hd/H3881	HTd/Ngmpa	the levites	les Lévites	los levitas
 Hd/H4196	HTd/Ncmsa	the altar	l’autel	el altar
 Hd/H428	HTd/Pdxcp	these	ceux-ci	estos
 Hd/H430	HTd/Ncmpa	god	Dieu	Dios
+Hd/H4908	HTd/Ncmsa	the tabernacle	le tabernacle	el tabernáculo
+Hd/H5030	HTd/Ncmpa	the prophets	les prophètes	los profetas
 Hd/H5030	HTd/Ncmsa	the prophet	le prophète	el profeta
+Hd/H567	HTd/Ngmsa	the amorites	les Amoréens	los amorreos
+Hd/H5712	HTd/Ncfsa	the congregation	l’assemblée	la congregación
 Hd/H5892	HTd/Ncfsa	the city	la ville	la ciudad
+Hd/H7451	HTd/Aamsa	the evil	le mal	el mal
+Hd/H7637	HTd/Aomsa	seventh	septième	séptimo
 Hd/H7704	HTd/Ncmsa	the field	le champ	el campo
+Hd/H8121	HTd/Ncbsa	the sun	le soleil	el sol
 Hi/H3808	HTi/Tn	not	pas	no
+Hk/H3605	HR/Ncmsa	according to all	selon tout	según todo
 Hk/H834	HR/Tr	just as	tout comme	así como
+Hl	HR/Sp2ms	for yourself	pour toi-même	para ti mismo
+Hl	HR/Sp3fs	her to	à elle	a ella
+Hl	HR/Sp3ms	for himself	pour lui-même	para sí mismo
+Hl/H1115	HR/C	to not	pour ne pas	para no
+Hl/H1124	AR/Vqc	to build	bâtir	construir
+Hl/H1129	HR/Vqc	to build	bâtir	construir
+Hl/H1245	HR/Vpc	to seek	chercher	buscar
+Hl/H1696	HR/Vpc	to speak	parler	hablar
+Hl/H1732	HR/Np	of david	de David	de David
+Hl/H1875	HR/Vqc	to seek	chercher	buscar
+Hl/H1961	HR/Vqc	to be	être	ser
+Hl/H1961	HR/Vqc	to become	devenir	convertirse en
+Hl/H2320	HRd/Ncmsa	of the month	du mois	del mes
+Hl/H3045	HR/Vqc	to know	savoir	saber
+Hl/H3212	HR/Vqc	to go	aller	ir
+Hl/H3212	HR/Vqc	to walk	marcher	andar
+Hl/H3427	HR/Vqc	to dwell	habiter	habitar
 Hl/H3605	HR/Ncmsc	to all	à tous	a todos
 Hl/H3651	HR/D	therefore	c’est pourquoi	por tanto
+Hl/H398	HR/Vqc	to eat	manger	comer
 Hl/H4100	HR/Ti	why	pourquoi	por qué
+Hl/H4191	HR/Vqc	to die	mourir	morir
+Hl/H4940	HR/Ncfpc/Sp3mp	to their clans	à leurs clans	a sus clanes
+Hl/H5329	HRd/Vprmsa	to the choirmaster	au chef de chœur	al director del coro
+Hl/H5414	HR/Vqc	to give	donner	dar
 Hl/H559	HR/Vqc	saying	en disant	diciendo
+Hl/H559	HR/Vqc	to say	dire	decir
+Hl/H5647	HR/Vqc	to serve	servir	servir
 Hl/H5769	HR/Ncmsa	for ever	pour toujours	para siempre
 Hl/H6213	HR/Vqc	to do	faire	hacer
+Hl/H6213	HR/Vqc	to make	faire	hacer
 Hl/H6440	HR/Ncbpc	before	devant	delante de
+Hl/H6440	HR/Ncbpc/Sp1cs	before me	devant moi	ante mí
+Hl/H6440	HR/Ncbpc/Sp2ms	before you	devant toi	ante ti
+Hl/H6440	HR/Ncbpc/Sp3ms	before him	devant lui	ante él
+Hl/H7122	HR/Vqc	to meet	à la rencontre de	al encuentro de
+Hl/H7125	HR/Vqc	to meet	à la rencontre de	al encuentro de
+Hl/H7200	HR/Vqc	to see	voir	ver
+Hl/H7760	HR/Vqc	to make	faire	hacer
+Hl/H7843	HR/Vhc	to destroy	détruire	destruir
+Hl/H7843	HR/Vpc	to destroy	détruire	destruir
+Hl/H7931	HR/Vqc	to dwell	habiter	habitar
+Hl/H8045	HR/Vhc	to destroy	détruire	destruir
+Hl/H8085	HR/Vqc	to hear	entendre	oír
+Hl/H8104	HR/Vqc	to keep	garder	guardar
+Hl/H8334	HR/Vpc	to serve	servir	servir
+Hl/H8354	HR/Vqc	to drink	boire	beber
+Hl/H935	HR/Vhc	to bring	apporter	traer
+Hl/H935	HR/Vqc	to come	venir	venir
+Hl/H935	HR/Vqc	to go	aller	ir
+Hm/H3605	HR/Ncmsc	from all	de tout	de todo
+Hm/H4714	HR/Np	from egypt	d’Égypte	de Egipto
+Hm/H5921	HR/R	from on	de dessus	de encima de
+Hm/H6440	HR/Ncbpc	because of	à cause de	a causa de
+Hm/H6440	HR/Ncbpc	from before	de devant	de delante de
 Hm/H776	HR/Ncbsc	from land of	du pays de	de la tierra de
+Hm/H8033	HR/D	from there	de là	de allí
+Hm/H854	HR/R	from with	d’auprès de	de junto a

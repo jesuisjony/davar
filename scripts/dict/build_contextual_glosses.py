@@ -44,6 +44,19 @@ REVIEWED_FR_ES = {
     ("genesis", 1, 5, 3): ("la lumière", "a la luz"),
     ("genesis", 1, 5, 5): ("et les ténèbres", "y a las tinieblas"),
     ("genesis", 1, 5, 6): ("il appela", "llamó"),
+    ("genesis", 1, 10, 1): ("et il appela", "y llamó"),
+    ("genesis", 1, 10, 3): ("le sol sec", "a lo seco"),
+    ("genesis", 1, 10, 5): ("et l’ensemble des", "y al conjunto de"),
+    ("genesis", 1, 10, 6): ("eaux", "las aguas"),
+    ("genesis", 1, 10, 7): ("il appela", "llamó"),
+    ("genesis", 1, 10, 12): ("c’était bon", "era bueno"),
+    ("genesis", 2, 1, 1): ("ainsi furent achevés", "así quedaron terminados"),
+    ("genesis", 2, 1, 4): ("et toute", "y todo"),
+    ("genesis", 2, 1, 5): ("leur armée", "su ejército"),
+    ("john", 1, 10, 4): ("il était", "estaba"),
+    ("john", 1, 10, 10): ("vint à l’existence", "llegó a existir"),
+    ("john", 1, 10, 14): ("le", "lo"),
+    ("john", 1, 10, 16): ("reconnut", "reconoció"),
     ("john", 1, 1, 1): ("Dans", "En"),
     ("john", 1, 1, 5): ("Parole", "Palabra"),
     ("john", 1, 1, 8): ("Parole", "Palabra"),
@@ -247,12 +260,149 @@ def verses(book):
             yield from json.loads(path.read_bytes())
 
 
+CARDINALS = {
+    "two": ("deux", "dos"),
+    "three": ("trois", "tres"),
+    "four": ("quatre", "cuatro"),
+    "five": ("cinq", "cinco"),
+    "six": ("six", "seis"),
+    "seven": ("sept", "siete"),
+    "eight": ("huit", "ocho"),
+    "nine": ("neuf", "nueve"),
+    "ten": ("dix", "diez"),
+    "twelve": ("douze", "doce"),
+    "twenty": ("vingt", "veinte"),
+    "thirty": ("trente", "treinta"),
+    "forty": ("quarante", "cuarenta"),
+    "fifty": ("cinquante", "cincuenta"),
+    "sixty": ("soixante", "sesenta"),
+    "seventy": ("soixante-dix", "setenta"),
+    "eighty": ("quatre-vingts", "ochenta"),
+    "ninety": ("quatre-vingt-dix", "noventa"),
+    "thousand": ("mille", "mil"),
+}
+ADJECTIVES = {
+    "great": (("grand", "grande"), ("grande", "grande")),
+    "good": (("bon", "bueno"), ("bonne", "buena")),
+    "holy": (("saint", "santo"), ("sainte", "santa")),
+    "first": (("premier", "primero"), ("première", "primera")),
+    "second": (("deuxième", "segundo"), ("deuxième", "segunda")),
+    "third": (("troisième", "tercero"), ("troisième", "tercera")),
+    "other": (("autre", "otro"), ("autre", "otra")),
+    "new": (("nouveau", "nuevo"), ("nouvelle", "nueva")),
+    "beloved": (("bien-aimé", "amado"), ("bien-aimée", "amada")),
+    "dead": (("mort", "muerto"), ("morte", "muerta")),
+}
+
+
+def adjective(morph, sense):
+    if sense in CARDINALS and morph.startswith(("HAc", "HTd/Ac", "A-")):
+        return CARDINALS[sense]
+    if sense not in ADJECTIVES:
+        return
+    if re.fullmatch(r"A-.[SP][MFN]", morph):
+        plural, feminine = morph[3] == "P", morph[4] == "F"
+    elif match := re.fullmatch(r"H(?:Td/)?A[ao]([mf])([sp])[ac]", morph):
+        plural, feminine = match[2] == "p", match[1] == "f"
+    else:
+        return
+    fr, es = ADJECTIVES[sense][feminine]
+    if plural:
+        return fr + ("x" if fr == "nouveau" else "s"), es + "s"
+    return fr, es
+
+
+def noun_forms():
+    with Path(__file__).with_name("contextual_nouns.tsv").open(encoding="utf-8") as f:
+        return {
+            (strong, row["number"], row["en"]): (row["gender"], row["fr"], row["es"])
+            for row in csv.DictReader(f, delimiter="\t")
+            for strong in row["strong"].split()
+        }
+
+
+NOUNS = noun_forms()
+NOUN_PREPOSITIONS = {**PREPOSITIONS, "of": ("de", "de"), "in": ("dans", "en")}
+NOUN_PHRASE = re.compile(
+    r"(?:(of|to|from|in|with|for) )?"
+    r"(?:(the|a|an|my|your|his|her|our|their) )?([a-z]+)( of)?"
+)
+
+
+def noun_phrase(strong, morph, sense):
+    greek = re.fullmatch(r"N-([NGDAV])([SP])[MFN].*", morph)
+    hebrew = re.fullmatch(r"H(Rd?/|Td/)?Nc.([spd])([ac])(?:/Sp(...))?", morph)
+    phrase = NOUN_PHRASE.fullmatch(sense)
+    if not phrase or not (greek or hebrew):
+        return
+    prep, article, noun, construct = phrase.groups()
+    if greek:
+        if construct or (prep and {"of": "G", "to": "D"}.get(prep) != greek[1]):
+            return
+        plural = greek[2] == "P"
+        owner = None
+    else:
+        if bool(prep) != (hebrew[1] in {"R/", "Rd/"}):
+            return
+        if construct and hebrew[3] != "c":
+            return
+        plural = hebrew[2] != "s"
+        owner = POSSESSIVES.get(hebrew[4])
+        if hebrew[4] and (not owner or article != owner[0]):
+            return
+    form = NOUNS.get((strong, "p" if plural else "s", noun))
+    if not form:
+        return
+    gender, fr, es = form
+    vowel = fr[0] in "aeiouéœ" or fr.startswith("homme")
+    if owner:
+        _, masculine, feminine, det = owner
+        if plural:
+            det_fr = {
+                "mon": "mes", "ton": "tes", "son": "ses",
+                "notre": "nos", "votre": "vos", "leur": "leurs",
+            }[masculine]
+        else:
+            det_fr = masculine if vowel or gender[0] == "m" else feminine
+        if gender[1] == "f" and det.endswith("o"):
+            det = det[:-1] + "a"
+        fr = det_fr + " " + fr
+        es = det + ("s " if plural else " ") + es
+    elif article == "the":
+        fr = ("les " if plural else "l’" if vowel else "la " if gender[0] == "f" else "le ") + fr
+        es = ARTICLES["the"][2 * plural + (gender[1] == "f")][1] + " " + es
+    elif article in {"a", "an"} and not plural:
+        fr = ("une " if gender[0] == "f" else "un ") + fr
+        es = ("una " if gender[1] == "f" else "un ") + es
+    elif article:
+        return
+    if prep:
+        pf, pe = NOUN_PREPOSITIONS[prep]
+        fr = pf + " " + fr
+        es = pe + " " + es
+        for start, replacement in (("de le ", "du "), ("de les ", "des "), ("à le ", "au "), ("à les ", "aux ")):
+            if fr.startswith(start):
+                fr = replacement + fr[len(start):]
+        if pf == "de" and not article and vowel and not plural:
+            fr = "d’" + fr[3:]
+        es = es.replace("de el ", "del ").replace("a el ", "al ")
+    if construct:
+        return fr + " de", es + " de"
+    return fr, es
+
+
 def translate(word, en, entries):
     strong = word["strong"].split("/")[-1]
     morph = word["morph"]
     sense = en.lower()
     if pair := REVIEWED_FORMS.get((word["strong"], morph, sense)):
         return pair
+    if pair := adjective(morph, sense):
+        return pair
+    if strong == "H6440" and morph.startswith("HR/Ncbpc/Sp"):
+        pronoun = PRONOUNS.get(morph.split("/Sp")[-1])
+        if pronoun and sense == "before " + pronoun[0]:
+            return "devant " + pronoun[1], "ante " + pronoun[2]
     if morph.startswith("HR/Sp"):
         return suffixed_preposition(morph, sense)
     if strong == "G3588" and morph.startswith("T-") and sense in ARTICLES:
@@ -278,6 +428,10 @@ def translate(word, en, entries):
             conjunction = "e " if re.match(r"^h?i(?![aeiou])", pair[1], re.I) else "y "
             return "et " + pair[0], conjunction + pair[1]
     strong = re.sub(r"^(G[0-9]{4})[A-Z]$", r"\1", strong)
+    return dictionary_phrase(strong, morph, sense, entries) or noun_phrase(strong, morph, sense)
+
+
+def dictionary_phrase(strong, morph, sense, entries):
     gloss = entries.get(strong, {}).get("gloss", {})
     if not all(gloss.get(lang) for lang in ("en", "fr", "es")):
         return
@@ -351,15 +505,20 @@ def main():
     parser.add_argument("--source-dir", type=Path)
     index = step_index(parser.parse_args().source_dir)
     entries = json.loads((INTERLINEAR / "entries.json").read_bytes())
-    counts = Counter()
+    totals = {"OT": Counter(), "NT": Counter()}
     output = INTERLINEAR / "books"
     output.mkdir(exist_ok=True)
     for book in load_books():
+        counts = totals["NT" if book.get("tagnt") else "OT"]
         result = build_book(book, index, entries, counts)
         path = output / f"{book['id']}.json"
         path.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n")
-    for source, count in sorted(counts.items()):
-        print(f"{source} {count} ({count/counts['total']:.4%})")
+    totals["all"] = totals["OT"] + totals["NT"]
+    for testament, counts in totals.items():
+        counts["en"] = counts["step"] + counts["reviewed_en"]
+        counts["fr_es"] = counts["rules"] + counts["reviewed_pair"]
+        for source, count in sorted(counts.items()):
+            print(f"{testament} {source} {count} ({count/counts['total']:.4%})")
 
 
 if __name__ == "__main__":
