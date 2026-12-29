@@ -1069,9 +1069,6 @@ def dictionary_phrase(strong, morph, sense, entries):
         prefix = "d’" if ELISION.match(fr) else "de "
         return prefix + fr, "de " + es
     if morph.startswith("N-DS") and sense == "to " + lemma:
-        if strong in {"G0444", "G0435", "G0266", "G1343", "G4335", "G0572", "G0766", "G0458", "G3874"}:
-            if pair := noun_phrase(strong, morph, sense.replace("to ", "to the ", 1)):
-                return pair
         return "à " + fr, "a " + es
     if sense == lemma and (morph.startswith(("N-", "HN", "HTo")) or morph == "CONJ"):
         return fr, es
@@ -1222,18 +1219,29 @@ def agree_greek_passive(words, row, i):
         return
 
 
+def agree_dative(word, gloss, previous):
+    strong = re.sub(r"^(G[0-9]{4})[A-Z]$", r"\1", word["strong"])
+    if word["morph"][3] == "S" and strong not in {"G0444", "G0435", "G0266", "G1343", "G4335", "G0572", "G0766", "G0458", "G3874"}:
+        return
+    noun = gloss[0][3:].lower()
+    form = NOUNS.get((strong, word["morph"][3].lower(), noun))
+    if not form or gloss[1:] not in (["à " + form[1], "a " + form[2]], ["aux " + form[1], "a los " + form[2]]):
+        return
+    pair = noun_phrase(strong, word["morph"], "to the " + noun)
+    if not pair:
+        return
+    if previous and len(previous) == 3 and previous[0].lower() == "the":
+        previous[1:] = [value.removesuffix(root).rstrip() for value, root in zip(pair, form[1:])]
+        gloss[1:] = form[1:]
+    else:
+        gloss[1:] = pair
+
+
 def agree_neighbors(words, row):
     for i, word in enumerate(words):
-        if word["morph"].startswith("N-DP") and row[i] and len(row[i]) == 3 and row[i][1].startswith("à "):
-            if i and words[i - 1]["strong"] == "G3588" and row[i - 1] and row[i - 1][0].lower() == "the":
-                if len(row[i - 1]) == 3 and row[i - 1][1] == "les":
-                    row[i - 1][1:] = ["aux", "a " + row[i - 1][2]]
-                    row[i][1] = row[i][1].removeprefix("à ")
-                    row[i][2] = row[i][2].removeprefix("a ")
-            elif row[i][0].lower().startswith("to "):
-                strong = re.sub(r"^(G[0-9]{4})[A-Z]$", r"\1", word["strong"])
-                if pair := noun_phrase(strong, word["morph"], "to the " + row[i][0][3:].lower()):
-                    row[i][1:] = pair
+        gloss = row[i]
+        if word["morph"].startswith("N-D") and gloss and len(gloss) == 3 and gloss[0].lower().startswith("to "):
+            agree_dative(word, gloss, row[i - 1] if i else None)
         if re.fullmatch(r"V-2?.P.-3S", word["morph"]):
             agree_greek_passive(words, row, i)
         elif re.fullmatch(r"HV[NPu][pi]3fs", word["morph"]):

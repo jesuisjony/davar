@@ -39,6 +39,8 @@ def test_split_adverb_keeps_both_indices():
         ("psalms", "112:1", 2, ["how blessed", "heureuse", "dichosa"]),
         ("corinthians1", "11:7", 17, ["of man", "de l’homme", "del hombre"]),
         ("corinthians1", "1:23", 8, ["to Gentiles", "aux païens", "a los gentiles"]),
+        ("corinthians1", "7:5", 12, ["the", "à la", "a la"]),
+        ("corinthians1", "7:5", 13, ["to prayer", "prière", "oración"]),
         ("peter1", "2:18", 6, ["the", "aux", "a los"]),
         ("peter1", "2:18", 7, ["to masters", "maîtres", "amos"]),
         ("revelation", "7:3", 11, ["until", "jusqu’à ce que", "hasta que"]),
