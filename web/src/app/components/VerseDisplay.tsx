@@ -1,5 +1,6 @@
 import { destinationOpen } from "@davar/shared/destinations";
 import { ChevronDown, ChevronUp, Sparkles } from "lucide-react";
+import { useInterlinear } from "../features/reader/useInterlinear";
 import { useProductCapabilities } from "../hooks/useProductCapabilities";
 import { useTranslation } from "../hooks/useTranslation";
 import type {
@@ -57,6 +58,7 @@ interface VerseDisplayProps {
 	seferMode?: boolean;
 	hebrewOnly?: boolean;
 	translationOnly?: boolean;
+	interlinear?: boolean;
 	showNikud?: boolean;
 	showCantillation?: boolean;
 	chapterVerses?: VerseResponse[];
@@ -94,6 +96,7 @@ export function VerseDisplay({
 	seferMode = false,
 	hebrewOnly = false,
 	translationOnly = false,
+	interlinear = false,
 	showNikud = true,
 	showCantillation = false,
 	chapterVerses,
@@ -124,6 +127,10 @@ export function VerseDisplay({
 		footnotes: translation_footnotes ?? [],
 	};
 	const showSourceText = !translationOnly;
+	const renderInterlinear = useInterlinear(
+		interlinear && showSourceText,
+		language,
+	);
 	const dssInlineFontScale = "1.70em";
 	const dssInlineBaselineShift = "-0.08em";
 	const isRenderableDssWord = (value?: string): value is string => {
@@ -158,6 +165,7 @@ export function VerseDisplay({
 			{
 				text: string;
 				span: number;
+				strong?: string;
 			}
 		>();
 		dssVariants?.forEach((variant) => {
@@ -170,11 +178,12 @@ export function VerseDisplay({
 			}
 			dssMap.set(variant.position, {
 				text: variant.dss_word,
+				strong: variant.dss_strong,
 				span: countMasoreticVariantSpan(variant.masoretic_word),
 			});
 		});
 
-		const sourceWords =
+		const sourceWords: WordResponse[] =
 			words.length > 0
 				? words
 				: removeMaqafForDisplay(hebrewText)
@@ -246,6 +255,12 @@ export function VerseDisplay({
 				displayText = removeSofPasukForDisplay(displayText);
 			}
 
+			const wordContent =
+				renderInterlinear?.(
+					displayText,
+					variantEntry ? variantEntry.strong : (word.strong ?? word.lemma),
+				) ?? displayText;
+
 			// Always compare against the original Masoretic word text, not the
 			// display text which may be a DSS variant.
 			const normalizedWord = normalizeForMatch(word.text);
@@ -264,7 +279,7 @@ export function VerseDisplay({
 				return (
 					<span key={word.position}>
 						<OnboardingWordHint
-							word={displayText}
+							word={wordContent}
 							isActive={showOnboardingHint}
 							isPressed={isSelected}
 							onClick={() =>
@@ -304,7 +319,7 @@ export function VerseDisplay({
 								: undefined
 						}
 					>
-						{displayText}
+						{wordContent}
 					</button>
 					{index < sourceWords.length - 1 && " "}
 				</span>
@@ -335,6 +350,7 @@ export function VerseDisplay({
 					language={language}
 					hebrewOnly={hebrewOnly}
 					translationOnly={translationOnly}
+					renderInterlinear={renderInterlinear}
 					seferMode={seferMode}
 					onWordClick={onWordClick}
 					onWordHover={onWordHover}

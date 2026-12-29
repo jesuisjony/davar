@@ -20,7 +20,7 @@ const CONSUMERS = [
 ] as const;
 
 const SHARED_ID_PATTERN =
-	"theme|language|besorahLanguage|besorahTextVersion|fullChapter|calendarDayPill|seferStyle|hebrewOnly|qumran";
+	"theme|language|besorahLanguage|interlinear|besorahTextVersion|fullChapter|calendarDayPill|seferStyle|hebrewOnly|qumran";
 
 // Extract settings.* i18n keys in render order from a source file.
 function extractOrder(path: string): string[] {
@@ -48,10 +48,15 @@ describe("shared settings order", () => {
 		}
 	});
 
-	test("mobile settings order matches SHARED_SETTINGS_ORDER", () => {
-		expect(extractOrder("mobile/app/(tabs)/settings.tsx")).toEqual([
-			...SHARED_SETTINGS_ORDER,
-		]);
+	test("Interlinear immediately follows Gospel language", () => {
+		const gospel = SHARED_SETTINGS_ORDER.indexOf("besorahLanguage");
+		expect(SHARED_SETTINGS_ORDER[gospel + 1]).toBe("interlinear");
+	});
+
+	test("mobile keeps the shared order without the web-only Interlinear switch", () => {
+		expect(extractOrder("mobile/app/(tabs)/settings.tsx")).toEqual(
+			SHARED_SETTINGS_ORDER.filter((id) => id !== "interlinear"),
+		);
 	});
 
 	test("web settings order matches SHARED_SETTINGS_ORDER", () => {

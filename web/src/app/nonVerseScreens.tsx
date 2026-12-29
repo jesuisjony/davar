@@ -30,6 +30,8 @@ export type NonVerseScreenProps = {
 	onLanguageChange: (language: "en" | "es" | "he" | "fr") => void;
 	besorahLanguage: BesorahLanguage;
 	onBesorahLanguageChange: (language: BesorahLanguage) => void;
+	interlinear: boolean;
+	onInterlinearChange: (show: boolean) => void;
 	greekAvailable: boolean;
 	besorahTextVersion: "delitzsch" | "hutter";
 	onBesorahTextVersionChange: (version: "delitzsch" | "hutter") => void;
@@ -59,6 +61,8 @@ export function renderNonVerseScreen({
 	onLanguageChange,
 	besorahLanguage,
 	onBesorahLanguageChange,
+	interlinear,
+	onInterlinearChange,
 	greekAvailable,
 	besorahTextVersion,
 	onBesorahTextVersionChange,
@@ -85,6 +89,8 @@ export function renderNonVerseScreen({
 		onLanguageChange,
 		besorahLanguage,
 		onBesorahLanguageChange,
+		interlinear,
+		onInterlinearChange,
 		greekAvailable,
 		besorahTextVersion,
 		onBesorahTextVersionChange,

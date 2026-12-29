@@ -3,12 +3,13 @@ import type { ScriptureSourceLanguage } from "../../../../shared/greekBesorah";
 import { instanceSurface } from "../../../../shared/instanceSurface";
 import {
 	mapStructuredLexiconDefinitions,
+	mapLexiconDefinitions,
+	type LexiconDefinitionAsset,
 	structureMappedDefinitions,
 	type LexiconEntryAsset,
 	type LexiconEntryShard,
 	type LexiconInstancesAsset,
 } from "../../../../shared/lexiconAssets";
-import { stripDefinitionControls } from "../../../../shared/definitionMeanings";
 import {
 	lexiconEntryAssetPath,
 	lexiconInstancesAssetPath,
@@ -42,6 +43,7 @@ export interface WordAnalysis {
 	lemma_translit_he?: string;
 	short_meaning?: string;
 	full_definition?: string;
+	derivation?: string;
 	/** Primary short glosses (structured schema v2). */
 	definitions: DefinitionItem[];
 	gloss?: DefinitionItem[];
@@ -66,23 +68,7 @@ export interface WordAnalysis {
 	has_instances_asset?: boolean;
 }
 
-type RawDefinition = {
-	text?: string;
-	text_en?: string;
-	text_es?: string;
-	text_he?: string;
-	source?: string;
-	review_status?: "approved" | "imported" | "draft" | "blocked";
-	license?: string;
-	term_language?: "greek" | "hebrew" | "unknown";
-	source_file?: string;
-	source_row?: string;
-	source_url?: string;
-	context?: string;
-	sense?: string;
-	definition_kind?: string;
-	order?: number;
-};
+type DefinitionLanguage = "en" | "es" | "fr";
 
 type RawOccurrence = {
 	total?: number;
@@ -98,7 +84,8 @@ type RawWordEntry = {
 	translit_es?: string;
 	transliteration_en?: string;
 	transliteration_es?: string;
-	definitions?: RawDefinition[];
+	definitions?: LexiconDefinitionAsset[];
+	derivation?: string;
 	occurrences?: RawOccurrence;
 	root_ref?: string;
 	root_strong?: string;
@@ -123,7 +110,8 @@ type RawCustomEntry = {
 	term_language?: "greek" | "hebrew" | "unknown";
 	canonical_strong?: string | null;
 	imported_by?: string;
-	definitions?: RawDefinition[];
+	definitions?: LexiconDefinitionAsset[];
+	derivation?: string;
 	root?: string;
 	root_strong?: string;
 	manual_instances?: string[];
@@ -187,54 +175,16 @@ export const getPolicyInstances = (
 		...(entry.nt_instances ?? []),
 	];
 
-const mapDefinitions = (
-	definitions: RawDefinition[] | undefined,
-	language: "en" | "es" | "he" | "fr",
+const localizedDefinitions = (
+	definitions: LexiconDefinitionAsset[] | undefined,
+	language: DefinitionLanguage,
+	frenchGloss?: string,
 ): DefinitionItem[] => {
-	if (!definitions?.length) return [];
-
-	const mapped: Array<DefinitionItem | null> = definitions.map((definition) => {
-		const text =
-			language === "es"
-				? definition.text_es
-				: language === "he"
-					? definition.text_he
-					: definition.text_en;
-
-		if (!text) return null;
-
-		return {
-			text: stripDefinitionControls(text),
-			source: definition.source ?? "strong",
-			language,
-			review_status: definition.review_status,
-			license: definition.license,
-			sense: definition.sense,
-			definition_kind: definition.definition_kind,
-		};
-	});
-
-	return mapped.filter(
-		(item): item is DefinitionItem => Boolean(item?.text.trim()),
-	);
-};
-
-const mergeUniqueDefinitions = (
-	...groups: DefinitionItem[][]
-): DefinitionItem[] => {
-	const seen = new Set<string>();
-	const merged: DefinitionItem[] = [];
-
-	for (const group of groups) {
-		for (const definition of group) {
-			const key = `${definition.source}:${definition.text.toLowerCase()}`;
-			if (seen.has(key)) continue;
-			seen.add(key);
-			merged.push(definition);
-		}
-	}
-
-	return merged;
+	const rows = mapLexiconDefinitions(definitions, language);
+	if (rows.length || language !== "fr") return rows;
+	if (frenchGloss?.trim())
+		return [{ text: frenchGloss, language, source: "gloss" }];
+	return mapLexiconDefinitions(definitions, "en");
 };
 
 const getRootEntry = (
@@ -266,7 +216,7 @@ const isRawCustomEntry = (
 
 const toWordAnalysis = (
 	strong: string,
-	language: "en" | "es",
+	language: DefinitionLanguage,
 	words: Record<string, RawWordEntry>,
 	roots: Record<string, RawWordEntry>,
 	custom: Record<string, RawCustomEntry>,
@@ -293,11 +243,15 @@ const toWordAnalysis = (
 		dictionaryEntry?.translit_es ??
 		dictionaryEntry?.transliteration_es;
 
-	const merged = mergeUniqueDefinitions(
-		mapDefinitions(customEntry?.definitions, language),
-		mapDefinitions(dictionaryEntry?.definitions, language),
+	const structured = structureMappedDefinitions(
+		localizedDefinitions(
+			[
+				...(customEntry?.definitions ?? []),
+				...(dictionaryEntry?.definitions ?? []),
+			],
+			language,
+		),
 	);
-	const structured = structureMappedDefinitions(merged);
 
 	const rootStrong =
 		customEntry?.root_strong ??
@@ -306,10 +260,9 @@ const toWordAnalysis = (
 		(dictionaryEntry ? strongNumber : undefined);
 	const rootEntry = getRootEntry(rootStrong, words, roots, custom);
 
-	const rootMerged = mergeUniqueDefinitions(
-		mapDefinitions(rootEntry?.definitions, language),
+	const rootStructured = structureMappedDefinitions(
+		localizedDefinitions(rootEntry?.definitions, language),
 	);
-	const rootStructured = structureMappedDefinitions(rootMerged);
 
 	const surface = instanceSurface(customEntry, dictionaryEntry?.occurrences);
 	const instances = surface.instances;
@@ -317,6 +270,7 @@ const toWordAnalysis = (
 
 	return {
 		strong_number: strongNumber,
+		derivation: customEntry?.derivation ?? dictionaryEntry?.derivation,
 		hebrew,
 		translit_en,
 		translit_es,
@@ -352,18 +306,20 @@ const toWordAnalysis = (
 
 const toWordAnalysisFromAsset = (
 	entry: LexiconEntryAsset,
-	language: "en" | "es",
+	language: DefinitionLanguage,
 ): WordAnalysis => {
-	const structured = mapStructuredLexiconDefinitions(
-		entry.definitions,
-		language,
+	const structured = structureMappedDefinitions(
+		localizedDefinitions(entry.definitions, language, entry.gloss?.fr),
 	);
 	const rootStructured = entry.root_definitions
-		? mapStructuredLexiconDefinitions(entry.root_definitions, language)
+		? structureMappedDefinitions(
+				localizedDefinitions(entry.root_definitions, language),
+			)
 		: null;
 
 	return {
 		strong_number: entry.strong_number,
+		derivation: entry.derivation,
 		hebrew: entry.hebrew,
 		translit_en: entry.translit_en,
 		translit_es: entry.translit_es,
@@ -405,7 +361,10 @@ export const loadLexiconEntryAsset = async (
 	}
 };
 
-export const loadRelatedGloss: RelatedGlossSource = async (strong, language) => {
+export const loadRelatedGloss: RelatedGlossSource = async (
+	strong,
+	language,
+) => {
 	const asset = await loadLexiconEntryAsset(strong);
 	if (!asset) return null;
 	return (
@@ -441,7 +400,7 @@ export const loadLexiconInstances = async (
 
 export const loadLexiconEntry = async (
 	strong?: string,
-	language?: "en" | "es",
+	language?: DefinitionLanguage,
 ): Promise<WordAnalysis | null> => {
 	const normalizedStrong = normalizeStrong(strong);
 	if (!normalizedStrong) return null;

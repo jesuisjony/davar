@@ -28,6 +28,8 @@ export function AccountSettings(props: SettingsScreenProps) {
 					(s.besorahLanguage !== "greek" || props.greekAvailable)
 				)
 					props.onBesorahLanguageChange(s.besorahLanguage);
+				if (typeof s.interlinear === "boolean")
+					props.onInterlinearChange(s.interlinear);
 				if (typeof s.showFullChapter === "boolean")
 					props.onFullChapterChange(s.showFullChapter);
 				if (typeof s.hebrewOnly === "boolean")
@@ -45,6 +47,7 @@ export function AccountSettings(props: SettingsScreenProps) {
 							themeMode: props.theme,
 							language: props.language,
 							besorahLanguage: props.besorahLanguage,
+							interlinear: props.interlinear,
 							besorahTextVersion: props.besorahTextVersion,
 							showFullChapter: props.showFullChapter,
 							hebrewOnly: props.hebrewOnly,

@@ -429,6 +429,10 @@
       "greek": "Griego",
       "new": "Nuevo"
     },
+    "interlinear": {
+      "title": "Interlineal",
+      "disabledReason": "Desactiva Solo traducción para ver las glosas interlineales."
+    },
     "besorahTextVersion": {
       "title": "Texto del Evangelio",
       "delitzsch": "Delitzsch",
@@ -661,6 +665,7 @@
     "lastUpdated": "Última Actualización"
   },
   "wordCard": {
+    "derivation": "Derivación",
     "selectWord": "Selecciona una palabra",
     "selectWordPrompt": "Selecciona una palabra para ver su análisis",
     "close": "Cerrar significado",

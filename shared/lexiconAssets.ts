@@ -193,11 +193,8 @@ export const mapLexiconDefinitions = (
 	const mapped: DefinitionItem[] = [];
 	for (const definition of definitions) {
 		const text =
-			language === "es"
-				? definition.text_es
-				: language === "he"
-					? definition.text_he
-					: (definition.text_en ?? definition.text);
+			definition[`text_${language}`] ??
+			(language === "en" ? definition.text : undefined);
 
 		if (!text) continue;
 
@@ -209,6 +206,7 @@ export const mapLexiconDefinitions = (
 			license: definition.license,
 			sense: definition.sense,
 			definition_kind: definition.definition_kind,
+			role: definition.definition_kind === "fuller" ? "fuller" : undefined,
 		});
 	}
 	return mapped.filter((item) => Boolean(item.text.trim()));
