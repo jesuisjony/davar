@@ -1,0 +1,201 @@
+n	testament	book	verse	index	en	fr	es	verdict	reason
+1	NT	luke	2:18	3	having heard	ayant entendu	habiendo oído	pass	
+2	NT	colossians	2:2	3	hearts	cœurs	corazones	pass	
+3	OT	isaiah	52:10	11	earth	terre	tierra	pass	
+4	NT	acts	22:23	12	air	air	aire	pass	
+5	OT	jeremiah	52:17	18	all	tout	todo	pass	
+6	NT	thessalonians2	2:9	4	according to	selon	según	pass	
+7	OT	ezekiel	40:7	2	one	seul	sola	pass	
+8	NT	matthew	10:42	10	only	seulement	solamente	pass	
+9	OT	kings1	8:63	18	house of	maison de	casa de	pass	
+10	NT	mark	15:43	8	also	aussi	también	pass	
+11	NT	acts	1:13	20	and	et	y	pass	
+12	OT	proverbs	31:14	3	from a distance	d’une distance	de una distancia	flag	FR and ES leave an unspecified distance sounding incomplete. Use de loin and de lejos for the origin of the food.
+13	OT	ezekiel	1:27	8	from appearance of	de l’apparence de	de la apariencia de	pass	
+14	OT	judges	19:23	3	master of	maître de	amo de	pass	
+15	NT	john	19:6	2	saw	ont vu	vieron	pass	
+16	NT	luke	17:24	5	from	de	de	pass	
+17	NT	mark	13:32	14	heaven	ciel	cielo	pass	
+18	NT	matthew	23:11	5	your	votre	vuestro	pass	
+19	NT	corinthians1	7:12	12	has	a	tiene	pass	
+20	OT	exodus	10:1	19	in his midst	dans son milieu	en su medio	pass	
+21	NT	matthew	23:18	18	it	cela	ello	pass	
+22	OT	samuel2	19:9	15	before	devant	delante de	pass	
+23	NT	hebrews	10:36	0	Of endurance	de persévérance	de resistencia	pass	
+24	OT	deuteronomy	2:34	5	that	celui-là	ese	flag	FR uses a standalone pronoun for the modifier of moment. Use ce or the suffix -là.
+25	OT	chronicles1	29:13	5	and are praising	et louent	y alaban	flag	FR and ES use third person for the explicit subject we. Use et nous louons and y alabamos.
+26	OT	samuel2	9:11	13	your servant	ton serviteur	tu siervo	pass	
+27	OT	chronicles2	29:22	2	and they took	et ils ont pris	y tomaron	pass	
+28	OT	exodus	28:21	13	on	sur	sobre	pass	
+29	OT	ezekiel	29:6	12	Israel	Israël	Israel	pass	
+30	OT	leviticus	13:57	9	in every	dans chaque	en cada	pass	
+31	OT	proverbs	30:3	5	I know	je sais	sé	pass	
+32	OT	genesis	28:5	8	Laban	Laban	Labán	pass	
+33	NT	luke	12:9	7	will be denied	sera nié	será negado	flag	FR denies the existence of a person instead of disowning him. Use sera renié.
+34	OT	psalms	10:9	5	to seize	saisir	apresar	flag	FR and ES omit the purpose of lying in wait. Use pour saisir and para apresar.
+35	OT	samuel2	15:10	8	direct object marker	marque du complément direct	marca de objeto directo	pass	
+36	NT	john	4:3	1	the	la	la	pass	
+37	OT	leviticus	14:13	4	where	où	donde	pass	
+38	NT	acts	2:5	6	devout	pieux	piadosos	pass	
+39	NT	john	2:10	16	have kept	as gardé	has guardado	pass	
+40	OT	genesis	17:24	2	ninety	quatre-vingt-dix	noventa	pass	
+41	OT	isaiah	65:10	5	Achor	Akor	Acor	pass	
+42	OT	chronicles2	13:2	3	in Jerusalem	à Jérusalem	en Jerusalén	pass	
+43	OT	numbers	14:36	14	by bringing out	en faisant sortir	sacando	flag	FR and ES describe taking something out. For circulating a report use en répandant and difundiendo.
+44	OT	numbers	12:14	11	days	jours	días	pass	
+45	NT	john	8:52	26	of death	de mort	de muerte	pass	
+46	OT	samuel1	14:43	14	with end of	avec fin de	con fin de	flag	FR and ES use an ending or purpose for the physical tip of the staff. Use avec le bout de and con la punta de.
+47	OT	isaiah	52:4	0	for	car	porque	pass	
+48	OT	samuel2	15:3	6	and right	et droits	y derechos	flag	FR and ES use masculine plural adjectives with singular affaire and asunto. For the justice of the case use et juste and y justo.
+49	NT	thessalonians2	3:16	5	of peace	de paix	de paz	pass	
+50	NT	james	5:8	7	because	parce que	porque	pass	
+51	NT	matthew	24:14	2	this	ceci	esto	flag	FR and ES use standalone neutral pronouns to modify gospel. Use cet and este.
+52	OT	isaiah	23:16	1	a harp	une harpe	un arpa	pass	
+53	OT	genesis	9:16	13	among all	parmi tous	entre todos	flag	FR and ES need feminine singular agreement with chair and carne. Use parmi toute and entre toda.
+54	OT	chronicles2	18:13	10	I will speak	je parlerai	hablaré	pass	
+55	OT	chronicles1	1:20	8	and	et	y	pass	
+56	OT	job	16:3	7	you will answer	tu répondras	responderás	pass	
+57	OT	ezekiel	38:17	8	in days	dans jours	en días	flag	FR lacks a determiner before jours. Use dans les jours.
+58	NT	acts	7:22	6	he was	était	era	pass	
+59	NT	revelation	18:1	5	descending	descendant	descendiendo	pass	
+60	OT	deuteronomy	1:13	6	to your tribes	à vos tribus	a vuestras tribus	flag	FR and ES treat the tribes as recipients. For men known by their tribes use de vos tribus and por vuestras tribus.
+61	OT	samuel2	17:16	20	is with him	est avec lui	está con él	pass	
+62	NT	luke	20:17	14	those	ceux	los que	pass	
+63	OT	proverbs	15:6	0	house of	maison de	casa de	pass	
+64	OT	jeremiah	1:15	9	and they will come	et ils viendront	y vendrán	pass	
+65	NT	john	14:6	15	comes	vient	viene	pass	
+66	OT	genesis	44:33	9	let him go up	qu’il monte	que suba	pass	
+67	OT	judges	10:13	6	therefore	c’est pourquoi	por tanto	pass	
+68	OT	joshua	22:11	1	people of	peuple de	pueblo de	pass	
+69	OT	samuel2	3:23	0	and Joab	et Joab	y Joab	pass	
+70	OT	samuel2	7:27	1	you	tu	tú	pass	
+71	NT	matthew	1:10	10	Amos	Amos	Amós	pass	
+72	OT	samuel2	11:25	20	your battle	ta bataille	tu batalla	pass	
+73	OT	judges	9:23	8	Shechem	Sichem	Siquem	pass	
+74	OT	deuteronomy	28:31	6	your donkey	ton âne	tu asno	pass	
+75	OT	genesis	14:19	0	and he blessed him	et il l’a béni	y lo bendijo	pass	
+76	OT	exodus	8:13	5	his hand	sa main	su mano	pass	
+77	OT	leviticus	6:5	7	and he will kindle	et il allumera	y encenderá	pass	
+78	NT	acts	12:12	10	of John	de Jean	de Juan	pass	
+79	OT	job	20:19	0	for	car	porque	pass	
+80	NT	acts	19:16	11	the	le	el	pass	
+81	NT	acts	20:6	6	of the	des	de los	pass	
+82	OT	job	37:3	2	the heavens	les cieux	los cielos	pass	
+83	OT	kings2	7:13	23	multitude of	multitude de	multitud de	pass	
+84	NT	acts	2:22	1	Israelites	Israélites	israelitas	pass	
+85	OT	joshua	8:21	4	that	que	que	pass	
+86	OT	kings2	12:15	8	Yahweh	YHWH	YHVH	pass	
+87	OT	proverbs	19:17	4	and his recompense	et sa récompense	y su recompensa	pass	
+88	OT	isaiah	49:8	13	to raise up	susciter	suscitar	flag	FR and ES use a verb for provoking or eliciting. For restoring the land use pour relever and para restaurar.
+89	OT	judges	7:13	11	and there	et voilà	y allí	pass	
+90	NT	james	4:12	0	One	un	uno	pass	
+91	OT	leviticus	16:27	14	from outside	de l’extérieur	desde fuera	flag	FR and ES reverse the movement out of the camp. After vers and a use l’extérieur and las afueras.
+92	OT	deuteronomy	31:30	7	words of	paroles de	palabras de	pass	
+93	NT	acts	4:23	4	the	les	los	pass	
+94	NT	mark	1:13	16	and	et	y	pass	
+95	OT	deuteronomy	32:1	1	O heavens	ô cieux	oh cielos	pass	
+96	NT	thessalonians1	5:13	6	because of	à cause de	a causa de	pass	
+97	OT	genesis	21:7	6	Sarah	Sara	Sara	pass	
+98	OT	jeremiah	31:11	1	he has ransomed	il a racheté	ha rescatado	pass	
+99	OT	genesis	25:23	6	are in your womb	sont dans ton sein maternel	están en tu vientre	pass	
+100	OT	leviticus	24:1	0	and he spoke	et il parla	y habló	pass	
+101	NT	mark	9:43	3	you	toi	ti	flag	FR and ES use stressed pronouns without a preposition for a direct object. Use te in both.
+102	OT	exodus	22:23	2	and I will kill	et je tuerai	y mataré	pass	
+103	OT	deuteronomy	30:20	0	by loving	en aimant	amando	pass	
+104	OT	samuel1	26:5	1	David	David	David	pass	
+105	OT	genesis	8:9	16	and he stretched out	et il a étendu	y extendió	pass	
+106	OT	daniel	2:9	8	and a word	et une parole	y una palabra	pass	
+107	NT	ephesians	1:20	5	Him	le	lo	pass	
+108	OT	daniel	8:12	3	the perpetual offering	l’offrande perpétuelle	la ofrenda continua	pass	
+109	OT	kings2	22:1	0	was a son of	était fils de	era hijo de	flag	FR and ES express parentage where the Hebrew gives Josiah’s age. Use avait and tenía.
+110	NT	corinthians1	8:6	8	the things	les choses	las cosas	pass	
+111	OT	proverbs	25:14	2	and is rain	et est pluie	y es lluvia	flag	FR and ES add a copula that conflicts with the next negative existential. Use et de pluie and y lluvia, with the negation before the noun.
+112	OT	numbers	7:24	5	Eliab	Éliab	Eliab	pass	
+113	OT	job	15:9	0	what	que	qué	pass	
+114	OT	psalms	38:4	8	because of	à cause de	a causa de	pass	
+115	OT	samuel1	17:2	0	and Saul	et Saül	y Saúl	pass	
+116	NT	matthew	17:17	19	do bring	apportez	traed	pass	
+117	NT	philippians	3:18	6	you	vous	vosotros	flag	ES uses a subject pronoun for the addressee of decía. Use os.
+118	OT	chronicles2	11:23	7	and Benjamin	et Benjamin	y Benjamín	pass	
+119	NT	corinthians2	11:8	1	churches	Églises	iglesias	pass	
+120	OT	exodus	25:26	10	the corners	les coins	los rincones	flag	ES uses interior recesses for the outer corners of the table. Use las esquinas.
+121	OT	chronicles2	11:10	10	fortifications	fortifications	fortificaciones	pass	
+122	NT	luke	19:40	6	if	si	si	pass	
+123	OT	psalms	26:8	1	I love	j’aime	amo	pass	
+124	OT	kings1	12:27	12	this	ce	este	pass	
+125	OT	numbers	15:4	7	mixed	mélangé	mezclado	pass	
+126	OT	kings1	22:42	5	when became king he	quand il devint roi	cuando llegó a ser rey	pass	
+127	OT	isaiah	15:8	11	its wailing	ses lamentations	sus lamentos	pass	
+128	OT	genesis	36:17	6	Nahath	Nahath	Nahat	pass	
+129	OT	jeremiah	38:22	21	in the mire	dans la boue	en el lodo	pass	
+130	NT	matthew	18:27	10	the	la	la	pass	
+131	OT	psalms	99:6	5	his name	son nom	su nombre	pass	
+132	NT	acts	8:27	14	over	sur	sobre	flag	FR and ES suggest physical location with était and era. Use chargé de and responsable de for authority over the treasury.
+133	OT	isaiah	60:19	9	not	pas	no	pass	
+134	OT	chronicles1	16:7	0	on the day	le jour	en el día	pass	
+135	OT	judges	19:12	10	are of people of	sont de peuple de	son de pueblo de	flag	FR and ES lack the contracted article for membership in the people of Israel. Use sont du peuple de and son del pueblo de.
+136	OT	kings1	22:53	9	and in way of	et dans le chemin de	y en el camino de	pass	
+137	OT	kings2	7:17	14	just as	tout comme	así como	pass	
+138	NT	romans	9:8	8	children	enfants	niños	flag	ES refers to young children where kinship matters. Use hijos.
+139	OT	genesis	19:5	13	so let us know	que nous sachions	que sepamos	flag	FR and ES use verbs for knowing facts with people as objects. Preserve the euphemism with que nous connaissions and que conozcamos.
+140	OT	psalms	145:5	2	your splendor	ta splendeur	tu esplendor	pass	
+141	OT	ezekiel	25:6	3	Lord	Seigneur	Señor	pass	
+142	OT	ezekiel	2:9	1	and there	et voilà	y allí	pass	
+143	OT	genesis	41:41	7	over	au-dessus de	sobre	pass	
+144	NT	mark	12:43	0	And	et	y	pass	
+145	NT	mark	14:70	14	of	de	de	pass	
+146	OT	samuel1	14:43	20	here I	me voici	aquí estoy	pass	
+147	NT	john	10:11	11	life	vie	vida	pass	
+148	OT	genesis	15:15	5	you will be buried	tu seras enterré	serás enterrado	pass	
+149	OT	ezekiel	40:26	0	and was steps	et était pas	y era pasos	flag	FR and ES use singular verbs and walking paces for seven stair steps. Use et il y avait des marches and y había escalones.
+150	OT	numbers	21:2	1	Israel	Israël	Israel	pass	
+151	OT	amos	3:11	1	thus	ainsi	así	pass	
+152	NT	luke	9:22	24	to be raised	être élevé	ser levantado	flag	FR and ES suggest elevation after death. Make resurrection clear with être ressuscité and ser resucitado.
+153	OT	deuteronomy	32:52	6	not	pas	no	pass	
+154	OT	genesis	11:25	3	fathered he	il eut engendré	hubo engendrado	pass	
+155	OT	isaiah	10:31	4	they have taken refuge	ils se sont réfugiés	se han refugiado	pass	
+156	OT	samuel2	7:6	13	and I have been	et j’ai été	y he sido	flag	FR and ES use the wrong construction with the next participle of motion. Use et j’allais and y he estado.
+157	NT	revelation	16:10	23	for	pour	para	flag	FR and ES suggest purpose where distress causes the biting. Use à cause de and por.
+158	NT	matthew	25:30	8	the	le	el	flag	FR and ES use masculine singular articles for ténèbres and tinieblas. Use les and las if retaining the repeated article.
+159	OT	songofsolomon	4:16	11	so he may eat	afin qu’il mange	para que coma	pass	
+160	NT	matthew	5:15	12	lampstand	porte-lampe	candelero	pass	
+161	NT	mark	5:30	4	having known	ayant su	habiendo sabido	pass	
+162	NT	matthew	12:40	13	nights	nuits	noches	pass	
+163	OT	ezekiel	20:3	8	thus	ainsi	así	pass	
+164	OT	samuel2	3:20	10	for Abner	pour Abner	para Abner	pass	
+165	OT	ezekiel	33:13	14	they will be remembered	on se souviendra d’elles	serán recordadas	pass	
+166	OT	amos	2:13	0	here	voici	he aquí	pass	
+167	OT	hosea	13:1	8	and he died	et il mourut	y murió	pass	
+168	OT	nehemiah	8:17	20	the day	le jour	el día	pass	
+169	NT	luke	8:37	0	And	et	y	pass	
+170	OT	lamentations	1:14	5	they have come up	ils sont montés	han subido	flag	FR uses masculine forms for transgressions. Use elles sont montées.
+171	OT	job	24:13	0	they	ils	ellos	pass	
+172	NT	hebrews	11:8	15	knowing	sachant	sabiendo	pass	
+173	OT	genesis	48:9	6	whom	que	que	pass	
+174	NT	acts	17:16	18	city	ville	ciudad	pass	
+175	OT	samuel2	4:8	10	the king	le roi	el rey	pass	
+176	NT	john	19:1	0	At that time	à ce moment-là	en aquel tiempo	pass	
+177	NT	matthew	5:25	28	prison	prison	cárcel	pass	
+178	NT	corinthians1	6:13	2	for the	pour la	para la	flag	FR and ES use feminine articles with masculine ventre and vientre. Use pour le and para el.
+179	OT	jeremiah	52:11	15	day of	jour de	día de	pass	
+180	OT	samuel1	24:2	8	saying	en disant	diciendo	pass	
+181	OT	jeremiah	6:14	10	is peace	de paix	paz	pass	
+182	OT	kings1	8:43	26	on	sur	sobre	pass	
+183	NT	corinthians2	13:5	7	yourselves	vous-mêmes	vosotros mismos	flag	ES lacks the preposition for the emphatic reflexive object of probad. Use a vosotros mismos with the reflexive clitic os on the verb.
+184	OT	hosea	8:12	5	my law	ma loi	mi ley	pass	
+185	OT	esther	2:14	10	in	dans	en	pass	
+186	OT	genesis	27:37	9	all	tous	todos	pass	
+187	OT	exodus	25:39	7	the articles	les objets	los objetos	pass	
+188	OT	job	3:25	0	for	car	porque	pass	
+189	OT	samuel2	3:27	15	for blood	pour sang	para sangre	flag	FR and ES omit the article and ES suggests purpose. For vengeance use pour le sang de and por la sangre de.
+190	OT	micah	7:12	9	Egypt	Égypte	Egipto	pass	
+191	NT	hebrews	3:10	9	in the	dans la	en la	flag	FR and ES use feminine articles with masculine cœur and corazón. Use dans le and en el.
+192	OT	deuteronomy	23:10	2	a camp	un camp	un campamento	flag	FR and ES suggest a physical campsite going out against an enemy. For the force on campaign use en campagne and en campaña.
+193	OT	micah	2:8	4	from in front of	de devant	de delante de	pass	
+194	OT	proverbs	4:24	4	and deviousness of	et déviance de	y engaño de	pass	
+195	OT	proverbs	29:21	3	and his end	et sa fin	y su fin	pass	
+196	OT	isaiah	19:17	9	to him	à lui	a él	pass	
+197	OT	job	29:21	3	and they may be silent	et ils gardent le silence	y guarden silencio	flag	FR and ES switch away from the past description of listeners, and ES introduces an unsupported subjunctive. Use et ils gardaient le silence and y guardaban silencio.
+198	OT	psalms	78:38	5	he destroyed them	il les a détruits	los destruyó	pass	
+199	NT	acts	4:6	8	and	et	y	pass	
+200	OT	isaiah	40:7	8	on it	sur cela	sobre ello	pass	
