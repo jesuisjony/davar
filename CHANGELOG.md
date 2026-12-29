@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.91.1](https://github.com/jesuisjony/davar/compare/v1.91.0...v1.91.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 1067 printed readings in Matthew ([#762](https://github.com/jesuisjony/davar/issues/762)) ([86f543f](https://github.com/jesuisjony/davar/commit/86f543f3cf78aa54a34bcd5f0706490b2eaad456))
+* **interlinear:** agree predicates and quantifiers and distinguish time and location ([#760](https://github.com/jesuisjony/davar/issues/760)) ([a559167](https://github.com/jesuisjony/davar/commit/a559167e5f925ac34fc6c7348b7811a875951cef))
+
 ## [1.91.0](https://github.com/jesuisjony/davar/compare/v1.90.0...v1.91.0) (2026-12-29)
 
 
