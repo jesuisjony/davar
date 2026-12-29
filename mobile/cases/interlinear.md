@@ -22,6 +22,10 @@ steps:
   - app.press: "בְּרֵאשִׁית"
   - app.see: "#word-card-header"
   - app.see: { testId: word-card-gloss, text: "In the beginning" }
+  - app.see: { text: "Meanings" }
+  - app.see: { testId: word-card-derivation, absent: true }
+  - app.wait: { target: "More information", scroll: true }
+  - app.press: "More information"
   - app.wait: { target: "#word-card-derivation", scroll: true }
   - app.see: { testId: word-card-derivation, text: "Derivation" }
   - app.deeplink: "davar://settings"
@@ -34,6 +38,10 @@ steps:
   - app.press: "ἀρχῇ"
   - app.see: "#word-card-header"
   - app.see: { testId: word-card-gloss, text: "beginning" }
+  - app.see: { text: "Meanings" }
+  - app.see: { testId: word-card-derivation, absent: true }
+  - app.wait: { target: "More information", scroll: true }
+  - app.press: "More information"
   - app.wait: { target: "#word-card-derivation", scroll: true }
   - app.see: { testId: word-card-derivation, text: "Derivation" }
 

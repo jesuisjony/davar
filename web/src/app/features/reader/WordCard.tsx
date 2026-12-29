@@ -34,6 +34,7 @@ interface WordInstance {
 }
 
 interface WordCardProps {
+	readingMode?: "interlinear" | "normal";
 	wordEntry?: WordEntry;
 	morph?: string;
 	word: string;
@@ -126,6 +127,7 @@ const toMeaningItems = (
 };
 
 export function WordCard({
+	readingMode = "normal",
 	wordEntry,
 	morph,
 	word,
@@ -168,6 +170,8 @@ export function WordCard({
 	verse = null,
 	rawStrong,
 }: WordCardProps) {
+	const interlinear =
+		readingMode === "interlinear" && (!isBesorah || sourceLanguage === "greek");
 	const { t, isRTL } = useTranslation(language);
 	const instanceCounts = getInstanceCounts(strongNumber);
 	const [activeTab, setActiveTab] = useState<"masoretic" | "qumran">(
@@ -261,6 +265,10 @@ export function WordCard({
 		longDefinitions,
 		morphology,
 		gloss: previewGloss,
+		word: entry,
+		remaining,
+		labels,
+		properName,
 	} = wordEntryPreview(
 		isLoading ? undefined : wordEntry,
 		{
@@ -272,11 +280,21 @@ export function WordCard({
 		},
 		dictionary,
 		showSecondaryMeanings,
+		interlinear ? "interlinear" : "normal",
 	);
 	const gloss =
 		contextualGloss ??
 		((verse || wordEntry) && !isLoading ? previewGloss : undefined);
 	const [expandDetail, setExpandDetail] = useState(false);
+	const detailItems =
+		interlinear && expandDetail
+			? toMeaningItems(
+					entry?.detail.map((block) =>
+						[block.title, ...block.paragraphs].filter(Boolean).join("\n\n"),
+					),
+					"detail",
+				)
+			: [];
 	const fullerMeaningItems = toMeaningItems(
 		orderedSenses([...longDefinitions, ...displayedData.fullerMeanings]),
 		"fuller",
@@ -338,6 +356,9 @@ export function WordCard({
 			displayedData.rootMeaning ||
 			rootStrongNumber,
 	);
+	const showRoot =
+		!interlinear &&
+		(hasRootInfo || (sourceLanguage !== "greek" && !derivation));
 	const hasQumranRootInfo = Boolean(
 		displayedData.qumranRoot ||
 			displayedData.qumranRootTransliteration ||
@@ -353,6 +374,12 @@ export function WordCard({
 	const activeTransliteration = isQumranTab
 		? (displayedData.qumranTransliteration ?? displayedData.transliteration)
 		: displayedData.transliteration;
+	const compactHeader = interlinear && !isQumranTab;
+	const lemma =
+		entry?.lemma &&
+		(showNikud || sourceLanguage === "greek"
+			? entry.lemma
+			: normalizeHebrew(entry.lemma));
 	const qumranTextColor = "var(--qumran-text)";
 	const qumranFontFamily = "'DeadSeaScrolls-Regular', 'Cardo', serif";
 	const masoreticWordFontSizePx = 64;
@@ -554,7 +581,10 @@ export function WordCard({
 						fontFamily: isQumranTab ? qumranFontFamily : "'Cardo', serif",
 						fontSize: isQumranTab ? qumranWordFontSize : masoreticWordFontSize,
 						direction: sourceLanguage === "greek" ? "ltr" : "rtl",
-						lineHeight: isQumranTab && hasMultiWordDisplay ? 1.35 : 1.8,
+						lineHeight:
+							compactHeader || (isQumranTab && hasMultiWordDisplay)
+								? 1.35
+								: 1.8,
 						letterSpacing:
 							isQumranTab && hasMultiWordDisplay ? "0.015em" : "0.05em",
 						fontWeight: 400,
@@ -582,7 +612,33 @@ export function WordCard({
 				</div>
 
 				{/* Transliteration */}
-				{activeTransliteration && (
+				{compactHeader && (
+					<>
+						<div className="flex flex-wrap items-baseline justify-center gap-x-3 text-xs text-[var(--text-secondary)]">
+							{lemma &&
+								lemma.normalize() !==
+									displayWord.replaceAll("/", "").normalize() && (
+									<bdi className="text-xl">{lemma}</bdi>
+								)}
+							<bdi>{activeTransliteration ?? entry?.transliteration}</bdi>
+							<bdi>{activeStrongNumber ?? entry?.strong}</bdi>
+							{entry?.sourceLanguage === "aramaic" && (
+								<span>{labels.aramaic}</span>
+							)}
+						</div>
+						{morphology && (
+							<p className="text-sm text-[var(--text-secondary)]">
+								{morphology}
+							</p>
+						)}
+						{contextualGloss && (
+							<p className="text-sm">
+								{labels.verse} <bdi>{previewGloss}</bdi>
+							</p>
+						)}
+					</>
+				)}
+				{!compactHeader && activeTransliteration && (
 					<div
 						style={{
 							fontFamily: "'Inter', sans-serif",
@@ -597,7 +653,7 @@ export function WordCard({
 						{activeTransliteration}
 					</div>
 				)}
-				{activeStrongNumber && (
+				{!compactHeader && activeStrongNumber && (
 					<div
 						style={{
 							fontFamily: "'Inter', sans-serif",
@@ -613,7 +669,7 @@ export function WordCard({
 					</div>
 				)}
 
-				{!isQumranTab && gloss && (
+				{!interlinear && !isQumranTab && gloss && (
 					<p dir="auto" className="pt-2 text-xl font-medium">
 						{formatMeaning(gloss)}
 					</p>
@@ -641,44 +697,110 @@ export function WordCard({
 			{activeTab === "masoretic" ? (
 				<div className="space-y-5 text-center">
 					<section className="space-y-3">
-						{morphology && (
+						{!interlinear && morphology && (
 							<p className="text-sm text-[var(--text-secondary)]">
 								{morphology}
+							</p>
+						)}
+						{(interlinear || senses.length > 0) && (
+							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
+								{interlinear ? labels.meanings : t("wordCard.senses")}
+							</h3>
+						)}
+						{interlinear && entry?.fallbackFrom && (
+							<p className="text-xs text-[var(--text-secondary)]">
+								{labels.fallback}
 							</p>
 						)}
 						{isLoading && !senses.length ? (
 							t("wordCard.loadingDefinitions")
 						) : senses.length ? (
-							<>
-								<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
-									{t("wordCard.senses")}
-								</h3>
-								<ol
-									dir={isRTL ? "rtl" : "ltr"}
-									className="mx-auto w-fit list-decimal space-y-2 ps-6 text-start text-[15px] leading-relaxed marker:text-[var(--text-secondary)]"
-								>
-									{senses.map((sense, index) => (
-										<li
-											key={sense}
-											className="border-s-2 ps-3"
-											style={{
-												borderInlineStartColor:
-													index === matched ? "var(--accent)" : "transparent",
-											}}
-										>
-											{formatMeaning(sense)}
-										</li>
-									))}
-								</ol>
-							</>
+							<ol
+								dir={isRTL ? "rtl" : "ltr"}
+								className="mx-auto w-fit list-decimal space-y-2 ps-6 text-start text-[15px] leading-relaxed marker:text-[var(--text-secondary)]"
+							>
+								{senses.map((sense, index) => (
+									<li
+										key={sense}
+										className="border-s-2 ps-3"
+										style={{
+											borderInlineStartColor:
+												index === matched ? "var(--accent)" : "transparent",
+										}}
+									>
+										{formatMeaning(sense)}
+									</li>
+								))}
+							</ol>
+						) : interlinear ? (
+							<p>
+								{labels.empty}
+								{properName && ` · ${labels.proper}`}
+							</p>
 						) : !gloss &&
 							!fullerMeaningItems.length &&
 							!studyMeaningItems.length ? (
 							t("wordCard.noMeanings")
 						) : null}
-						{hasMoreSenses ||
-						fullerMeaningItems.length > 0 ||
-						studyMeaningItems.length > 0 ? (
+						{interlinear ? (
+							<>
+								{hasMoreSenses && (
+									<button
+										type="button"
+										className="text-sm text-[var(--accent)]"
+										aria-expanded={showSecondaryMeanings}
+										onClick={() => setShowSecondaryMeanings((open) => !open)}
+									>
+										{showSecondaryMeanings
+											? t("wordCard.hideStudy")
+											: labels.moreSenses(remaining)}
+									</button>
+								)}
+								{entry && (entry.detail.length > 0 || entry.derivation) && (
+									<div className="space-y-3 pt-2">
+										<button
+											type="button"
+											className="text-xs uppercase tracking-wider font-semibold text-[var(--text-secondary)]"
+											aria-expanded={expandDetail}
+											onClick={() => setExpandDetail((open) => !open)}
+										>
+											{labels.more}
+										</button>
+										{expandDetail && (
+											<>
+												{entry.derivation && (
+													<>
+														<h3 className="text-xs font-semibold text-[var(--text-secondary)]">
+															{t("wordCard.derivation")}
+														</h3>
+														<p
+															dir="auto"
+															className="text-[15px] leading-relaxed"
+														>
+															{formatDerivationForDisplay(
+																entry.derivation.text,
+																t,
+															)}
+														</p>
+													</>
+												)}
+												{detailItems.map((item) => (
+													<p
+														key={item.key}
+														dir="auto"
+														className="whitespace-pre-wrap text-start text-[15px] leading-relaxed"
+													>
+														{item.value}
+													</p>
+												))}
+											</>
+										)}
+									</div>
+								)}
+							</>
+						) : hasMoreSenses ||
+							fullerMeaningItems.length > 0 ||
+							studyMeaningItems.length > 0 ? (
 							<div className="pt-2 space-y-2">
 								<button
 									type="button"
@@ -776,7 +898,7 @@ export function WordCard({
 							</div>
 						) : null}
 					</section>
-					{derivation?.trim() && (
+					{!interlinear && derivation?.trim() && (
 						<section className="space-y-2">
 							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
 								{t("wordCard.derivation")}
@@ -863,7 +985,7 @@ export function WordCard({
 						</div>
 					) : null}
 
-					{(hasRootInfo || (sourceLanguage !== "greek" && !derivation)) && (
+					{showRoot && (
 						<div className="pb-6">
 							<h3
 								className="mb-4"

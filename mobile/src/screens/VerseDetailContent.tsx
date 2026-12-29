@@ -1055,6 +1055,7 @@ export const VerseDetailContent = () => {
         </View>
       </SafeAreaView>
       <WordAnalysisBottomSheet
+        readingMode={interlinear && supportsGlosses ? "interlinear" : "normal"}
         ref={sheetRef}
         word={selectedWord}
         contextualGloss={occurrenceGloss(occurrence, language)}
