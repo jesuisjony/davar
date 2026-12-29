@@ -258281,9 +258281,19 @@
     "transliteration": "Kaphtôr",
     "translit_en": "kafetor",
     "translit_es": "kafetor",
-    "definitions": [],
+    "definitions": [
+      {
+        "text_en": "Caphtor, the original homeland of the Philistines",
+        "text_es": "Caftor, tierra de origen de los filisteos",
+        "source": "strongs",
+        "order": 1,
+        "review_reason": "data/dict/raw/HebrewStrong.xml#H3731 lists both spellings of the place name and identifies Caphtor as the Philistines’ homeland.",
+        "reviewed_by": "Codex (Codex-reviewed)",
+        "review_status": "approved"
+      }
+    ],
     "sources": {
-      "strongs": false,
+      "strongs": true,
       "bdb": false
     },
     "occurrences": {
