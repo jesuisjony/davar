@@ -24,6 +24,15 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("job", 16, 15, 3): ("sur", "sobre"),
+    ("psalms", 20, 6, 3): ("et au nom de", "y en nombre de"),
+    ("judges", 6, 39, 3): ("à", "a"),
+    ("jeremiah", 3, 6, 8): ("ce que", "lo que"),
+    ("genesis", 2, 17, 4): ("et le mal", "y el mal"),
+    ("chronicles2", 13, 19, 3): ("à la poursuite de", "en pos de"),
+    ("genesis", 11, 4, 14): ("sur", "sobre"),
+    ("psalms", 56, 6, 6): ("tous", "todos"),
+    ("mark", 14, 49, 3): ("j’étais", "estaba"),
     ("genesis", 1, 1, 1): ("Au commencement", "En el principio"),
     ("genesis", 1, 2, 2): ("était", "estaba"),
     ("genesis", 1, 2, 3): ("informe", "sin forma"),
@@ -159,6 +168,19 @@ PRONOUNS = {
     "3fp": ("them", "elles", "ellas"),
 }
 PREPOSITIONS = {
+    "of": ("de", "de"),
+    "among": ("parmi", "entre"),
+    "between": ("entre", "entre"),
+    "by": ("par", "por"),
+    "after": ("après", "después de"),
+    "over": ("sur", "sobre"),
+    "before": ("devant", "ante"),
+    "around": ("autour de", "alrededor de"),
+    "behind": ("derrière", "detrás de"),
+    "under": ("sous", "debajo de"),
+    "toward": ("vers", "hacia"),
+    "without": ("sans", "sin"),
+    "in place of": ("à la place de", "en lugar de"),
     "to": ("à", "a"),
     "for": ("pour", "para"),
     "on": ("sur", "sobre"),
@@ -196,11 +218,22 @@ REVIEWED_FORMS = reviewed_forms()
 
 def suffixed_preposition(morph, sense):
     suffix = morph.removeprefix("HR/Sp")
-    prep, _, pronoun = sense.partition(" ")
-    if suffix not in PRONOUNS or prep not in PREPOSITIONS:
+    prep, _, pronoun = sense.rpartition(" ")
+    if suffix not in PRONOUNS:
         return
     en, fr, es = PRONOUNS[suffix]
-    if pronoun != en:
+    if prep in {"belongs to", "belonged to"} and pronoun == en:
+        tense = "appartient" if prep == "belongs to" else "appartenait"
+        verb = "pertenece" if prep == "belongs to" else "pertenecía"
+        indirect = {
+            "moi": ("m’", "me"), "toi": ("t’", "te"),
+            "lui": ("lui ", "le"), "elle": ("lui ", "le"),
+            "nous": ("nous ", "nos"), "vous": ("vous ", "os"),
+            "eux": ("leur ", "les"), "elles": ("leur ", "les"),
+        }
+        clitic_fr, clitic_es = indirect[fr]
+        return clitic_fr + tense, f"{clitic_es} {verb}"
+    if pronoun != en or prep not in PREPOSITIONS:
         return
     fr_prep, es_prep = PREPOSITIONS[prep]
     if prep == "with" and suffix in {"1cs", "2ms", "2fs"}:
@@ -322,7 +355,7 @@ def noun_forms():
 
 
 NOUNS = noun_forms()
-NOUN_PREPOSITIONS = {**PREPOSITIONS, "of": ("de", "de"), "in": ("dans", "en")}
+NOUN_PREPOSITIONS = {**PREPOSITIONS, "in": ("dans", "en")}
 NOUN_PHRASE = re.compile(
     r"(?:(of|to|from|in|with|for) )?"
     r"(?:(the|a|an|my|your|his|her|our|their) )?([a-z]+)( of)?"
@@ -412,6 +445,12 @@ def translate(word, en, entries):
         forms = ARTICLES[sense]
         masculine, feminine = forms[2:] if number == "P" else forms[:2]
         return feminine if gender == "F" else masculine
+    if strong == "G3056" and sense == "word":
+        return "parole", "palabra"
+    if strong == "G5076" and sense == "tetrarch":
+        return "tétrarque", "tetrarca"
+    if strong == "G2962G" and sense == "to lord" and morph.startswith("N-DS"):
+        return "au Seigneur", "al Señor"
     if strong == "G1510":
         sense = re.sub(r"^(i|you|he|she|it|we|they) ", "", sense)
     if (strong, morph, sense) in VERBS:
@@ -471,6 +510,32 @@ def dictionary_phrase(strong, morph, sense, entries):
             return "la " + fr, "la " + es
 
 
+def agree_articles(words, row):
+    for i, word in enumerate(words[:-1]):
+        if word["strong"] != "G3588" or not word["morph"].startswith("T-"):
+            continue
+        article, noun = row[i], row[i + 1]
+        if not article or len(article) != 3 or not noun:
+            continue
+        forms = ARTICLES.get(article[0].lower())
+        head = words[i + 1]
+        if not forms or not head["morph"].startswith("N-" + word["morph"][2:5]):
+            continue
+        strong = re.sub(r"^(G[0-9]{4})[A-Z]$", r"\1", head["strong"])
+        number = word["morph"][3].lower()
+        form = NOUNS.get((strong, number, noun[0].lower().removeprefix("of ")))
+        if not form:
+            continue
+        gender, fr, es = form
+        if noun[1:] not in ([fr, es], ["de " + fr, "de " + es]):
+            continue
+        masculine, feminine = forms[2:] if number == "p" else forms[:2]
+        article[1] = feminine[0] if gender[0] == "f" else masculine[0]
+        article[2] = feminine[1] if gender[1] == "f" else masculine[1]
+        if number == "s" and re.match(r"[aeiouéœ]|homme|heure", fr):
+            article[1] = {"the": "l’", "of the": "de l’", "to the": "à l’"}[article[0].lower()]
+
+
 def build_book(book, index, entries, counts):
     result = {}
     for verse in verses(book):
@@ -495,6 +560,16 @@ def build_book(book, index, entries, counts):
                 reviewed = ref in REVIEWED_FR_ES or form in REVIEWED_FORMS
                 counts["reviewed_pair" if reviewed else "rules"] += 1
             row.append([en, *pair] if pair else [en])
+        if book.get("tagnt"):
+            agree_articles(verse["words"], row)
+        else:
+            for left, right in zip(row, row[1:]):
+                if left == ["there-"] and right in (["-fore"], ["fore"]):
+                    left[:] = ["for", "pour", "por"]
+                    right[:] = ["this reason", "cette raison", "esta razón"]
+                    counts["step"] -= 2
+                    counts["reviewed_en"] += 2
+                    counts["reviewed_pair"] += 2
         if any(row):
             result[f"{ch}:{vs}"] = row
     return result
