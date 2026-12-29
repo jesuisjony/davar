@@ -13,6 +13,11 @@ def test_invalid_proposal(fr):
         ai.validate(ai.compact({"index": 2, "fr": fr, "es": "rey"}), 2, "king")
 
 
+def test_partial_english_copy():
+    with pytest.raises(ValueError, match="English residue"):
+        ai.validate(ai.compact({"index": 0, "fr": "le king", "es": "el rey"}), 0, "the king")
+
+
 @pytest.mark.parametrize("index", [True, 0, 2, "1"])
 def test_shifted_proposal(index):
     with pytest.raises(ValueError):

@@ -92,10 +92,12 @@ def validate(answer, index, english):
     if type(result["index"]) is not int or result["index"] != index:
         raise ValueError("Shifted position")
     pair = [result["fr"], result["es"]]
+    source_words = set(re.findall(r"[a-z]{3,}", english.casefold()))
     for text in pair:
         if not isinstance(text, str) or len(text) > 60 or len(text.split()) > 9 or not LATIN.fullmatch(text):
             raise ValueError("Invalid gloss")
-        if text.casefold() == english.casefold() or ENGLISH.intersection(text.casefold().split()):
+        tokens = re.findall(r"[a-zà-öø-ÿœ]+", text.casefold())
+        if text.casefold() == english.casefold() or (ENGLISH | source_words).intersection(tokens):
             raise ValueError("English residue")
     return pair
 
