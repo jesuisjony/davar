@@ -26,19 +26,26 @@ export function visibleDetail(text: string, expanded: boolean) {
 }
 
 function interlinearSenses(word: WordEntry) {
-	const primary = word.primaryGloss;
-	if (!primary || primary.source === "morphology") return word.senses;
+	const { primaryGloss: primary, contextual } = word;
 	const key = (term: string) =>
 		term
 			.trim()
 			.normalize("NFC")
 			.toLowerCase()
 			.replace(/[.,;:]+$/, "");
+	const senses = contextual?.matchedSenseId
+		? word.senses.filter(
+				(sense) =>
+					sense.id === contextual.matchedSenseId ||
+					key(sense.gloss) !== key(contextual.gloss),
+			)
+		: word.senses;
+	if (!primary || primary.source === "morphology") return senses;
 	const terms = new Set(
 		word.senses.flatMap(({ gloss }) => gloss.split(/[,;]/).map(key)),
 	);
 	if (primary.text.split(/[,;]/).every((term) => terms.has(key(term))))
-		return word.senses;
+		return senses;
 	return [
 		{
 			id: "primary",
@@ -46,7 +53,7 @@ function interlinearSenses(word: WordEntry) {
 			source: primary.source,
 			kind: "lexical" as const,
 		},
-		...word.senses,
+		...senses,
 	];
 }
 

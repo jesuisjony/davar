@@ -228,7 +228,6 @@ for (const {
 						onInstanceClick={mock()}
 					/>,
 				);
-				const senses = await view.findAllByRole("listitem");
 				if (entry.contextual) {
 					const line = await view.findByText("En este versículo:");
 					expect(line.textContent).toBe(
@@ -238,6 +237,7 @@ for (const {
 				} else if (language === "es") {
 					expect(view.queryByText("En este versículo:")).toBeNull();
 				}
+				const senses = await view.findAllByRole("listitem");
 				expect(senses.map((item) => item.textContent)).toEqual(expected);
 				for (const text of excluded ?? [])
 					expect(view.container.textContent).not.toContain(text);

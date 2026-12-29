@@ -82,7 +82,7 @@ export const interlinearFixtures = [
 		morph: "HVqp3ms",
 		contextual: "Creó",
 		gloss: "formar",
-		definitions: ["crear"],
+		definitions: ["crear", "creó"],
 		expected: ["Formar", "Crear"],
 		highlighted: "Crear",
 	}),
