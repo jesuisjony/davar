@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.86.4](https://github.com/jesuisjony/davar/compare/v1.86.3...v1.86.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 398 printed readings across four letters ([#729](https://github.com/jesuisjony/davar/issues/729)) ([06b71e6](https://github.com/jesuisjony/davar/commit/06b71e617fe62b4780d677e53a1e4dd30727c0be))
+* **reader:** keep Greek headwords and mixed-language definitions in reading order ([#727](https://github.com/jesuisjony/davar/issues/727)) ([bb46ebf](https://github.com/jesuisjony/davar/commit/bb46ebf793e752353f86f300f1fcdb74f7fc12a8))
+
 ## [1.86.3](https://github.com/jesuisjony/davar/compare/v1.86.2...v1.86.3) (2026-12-29)
 
 
