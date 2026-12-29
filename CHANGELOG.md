@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.86.7](https://github.com/jesuisjony/davar/compare/v1.86.6...v1.86.7) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 549 printed readings across two letters ([#737](https://github.com/jesuisjony/davar/issues/737)) ([8368fea](https://github.com/jesuisjony/davar/commit/8368fea6544c9330b64b3414097c2ea23497bb02))
+* **interlinear:** expand French and Spanish coverage and correct article agreement ([#735](https://github.com/jesuisjony/davar/issues/735)) ([5694472](https://github.com/jesuisjony/davar/commit/5694472fa7668e5396e311be5d3a3cf8704baf58))
+
 ## [1.86.6](https://github.com/jesuisjony/davar/compare/v1.86.5...v1.86.6) (2026-12-29)
 
 
