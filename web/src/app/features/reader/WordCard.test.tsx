@@ -1,3 +1,5 @@
+import { buildWordEntry } from "@davar/shared/wordEntry";
+import { interlinearFixtures } from "@davar/shared/interlinearFixtures";
 import { afterEach, expect, mock, test } from "bun:test";
 import {
 	loadGreekLexiconEntry,
@@ -193,4 +195,116 @@ test("John 1:1 ranks matching senses, keeps long definitions available and avoid
 			expect(view.getAllByText("Parole").length).toBeGreaterThan(0);
 		},
 	);
+});
+
+for (const {
+	entry,
+	language,
+	expected,
+	excluded,
+	highlighted,
+} of interlinearFixtures) {
+	test(`interlinear card shows ${entry.strong} meanings in ${language}`, async () => {
+		await withStaticData(
+			async () =>
+				Response.json({
+					"1:1": [["English only", null, entry.contextual?.gloss]],
+				}),
+			async () => {
+				const view = render(
+					<WordCard
+						readingMode="interlinear"
+						word={entry.surface ?? entry.lemma}
+						wordEntry={entry}
+						language={language}
+						morph={entry.morph?.code}
+						sourceLanguage={
+							entry.sourceLanguage === "greek" ? "greek" : "hebrew"
+						}
+						verse={{ book_id: "genesis", chapter: 1, verse: 1 }}
+						wordIndex={0}
+						meanings={[]}
+						instances={[]}
+						onInstanceClick={mock()}
+					/>,
+				);
+				const senses = await view.findAllByRole("listitem");
+				if (entry.contextual) {
+					const line = await view.findByText("En este versículo:");
+					expect(line.textContent).toBe(
+						`En este versículo: ${entry.contextual.gloss}`,
+					);
+					expect(view.getAllByText(entry.contextual.gloss)).toHaveLength(1);
+				} else if (language === "es") {
+					expect(view.queryByText("En este versículo:")).toBeNull();
+				}
+				expect(senses.map((item) => item.textContent)).toEqual(expected);
+				for (const text of excluded ?? [])
+					expect(view.container.textContent).not.toContain(text);
+				if (highlighted)
+					expect(
+						senses
+							.filter(
+								(item) => item.style.borderInlineStartColor === "var(--accent)",
+							)
+							.map((item) => item.textContent),
+					).toEqual([highlighted]);
+				if (entry.strong === "H430") {
+					fireEvent.click(
+						view.getByRole("button", { name: "Ver más sentidos (1)" }),
+					);
+					expect(view.getByText("Magistrado")).toBeTruthy();
+				}
+				if (entry.strong === "H7462")
+					expect(view.getAllByText("Ser un amigo especial")).toHaveLength(1);
+				if (entry.strong === "H4430")
+					expect(view.getByText("Arameo")).toBeTruthy();
+				if (entry.strong === "G3056" && language === "es") {
+					fireEvent.click(
+						view.getByRole("button", { name: "Más información" }),
+					);
+					expect(view.getByText(/Detalle extenso/)).toBeTruthy();
+				}
+			},
+		);
+	});
+}
+
+test("interlinear names show a localized empty state and identify fallback text", async () => {
+	const props = {
+		word: "דָּוִד",
+		morph: "HNp",
+		language: "es" as const,
+		readingMode: "interlinear" as const,
+		meanings: [],
+		instances: [],
+		onInstanceClick: mock(),
+	};
+	const asset = {
+		strong_number: "H1732",
+		hebrew: props.word,
+		translit_en: "David",
+		occurrences_count: 1,
+		definitions: [],
+	};
+	const view = render(
+		<WordCard
+			{...props}
+			wordEntry={buildWordEntry({ language: "es", asset })}
+		/>,
+	);
+	expect(
+		await view.findByText("Definición no disponible · Nombre propio"),
+	).toBeTruthy();
+	view.rerender(
+		<WordCard
+			{...props}
+			wordEntry={buildWordEntry({
+				language: "es",
+				asset: { ...asset, gloss: { en: "David" } },
+			})}
+		/>,
+	);
+	expect(view.getByText("En inglés")).toBeTruthy();
+	expect(view.getByRole("listitem").textContent).toBe("David");
 });

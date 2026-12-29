@@ -6,7 +6,8 @@ import he from "../../../../locales/he.json";
 import { asset } from "@/scripts/staticTestAsset";
 import { act, createElement } from "react";
 import { create, type ReactTestRenderer } from "react-test-renderer";
-import { greekLexiconShardPath } from "@davar/shared/greekBesorah";
+import { interlinearFixtures } from "@davar/shared/interlinearFixtures";
+import { greekLexiconShardPath, greekStrongFamily } from "@davar/shared/greekBesorah";
 import { lexiconEntryAssetPath } from "@davar/shared/staticDataPaths";
 
 const state = {
@@ -44,10 +45,11 @@ mock.module("./ContextualRelatedSection", () => ({
 mock.module("@/src/store/useAppStore", () => ({
   useAppStore: (select: (value: typeof state) => unknown) => select(state),
 }));
+const shards = new Map<string, object>();
 const requests: Promise<unknown>[] = [];
 mock.module("@/src/services/api", () => ({
   staticDataRequest: (path: string) => {
-    const request = asset(path);
+    const request = shards.has(path) ? Promise.resolve(shards.get(path)) : asset(path);
     requests.push(request);
     return request;
   },
@@ -174,5 +176,89 @@ test("the contextual gloss leads the card and the matching sense leads the numbe
   const expand = tree.root.findByProps({ children: more.en });
   await act(async () => expand.parent!.props.onPress());
   expect(texts()).toContain(detail);
+  await act(async () => tree.unmount());
+});
+
+for (const { asset: row, entry, expected, excluded, language, highlighted } of interlinearFixtures) {
+  const { strong } = entry;
+  test(`interlinear ${language} card lists ${strong} meanings in dictionary order`, async () => {
+    state.language = language;
+    const greek = entry.sourceLanguage === "greek";
+    const family = greek ? greekStrongFamily(strong) : strong;
+    shards.set(lexiconEntryAssetPath(family), { [family]: { ...row, occurrences_count: 0 } });
+    if (greek) {
+      shards.set(greekLexiconShardPath(family), {
+        [strong]: {
+          strong,
+          lemma: entry.lemma,
+          instances: [{ book: "John", chapter: 1, verse: 1, index: 0 }],
+        },
+      });
+    }
+    let tree!: ReactTestRenderer;
+    await act(async () => {
+      tree = create(createElement(WordAnalysisBottomSheet, {
+        readingMode: "interlinear",
+        contextualGloss: entry.contextual?.gloss,
+        word: {
+          position: 0,
+          text: entry.surface ?? entry.lemma,
+          strong,
+          morph: entry.morph?.code,
+          source_language: greek ? "greek" : "hebrew",
+          translit_en: entry.transliteration,
+          translit_es: entry.transliteration,
+        },
+      }));
+    });
+    shards.clear();
+    await Promise.all(requests.splice(0));
+    const texts = () => tree.root.findAllByType("span").map(node => node.children.join(""));
+    const header = tree.root.findByProps({ testID: "word-card-header" })
+      .findAllByType("span").map(node => node.children.join(""));
+    expect(header).toContain(strong);
+    if (entry.morph) expect(header).toContain(entry.morph.label);
+    if (entry.sourceLanguage === "aramaic") expect(header).toContain("Arameo");
+    if (entry.contextual) {
+      expect(header).toContain("En este versículo:");
+      expect(texts().filter(text => text === entry.contextual?.gloss)).toHaveLength(1);
+    } else {
+      expect(tree.root.findAllByProps({ testID: "word-card-gloss" })).toHaveLength(0);
+    }
+    if (strong === "H7462") expect(header).not.toContain("Ser un amigo especial");
+    const rows = tree.root.findAllByProps({ testID: "word-card-sense" });
+    expect(rows.map(row => row.findAllByType("span")[1].children.join(""))).toEqual(expected);
+    if (highlighted) {
+      const accents = rows.map(row => Object.assign({}, ...row.props.style).borderStartColor);
+      expect(accents.filter(color => color !== "transparent")).toHaveLength(1);
+      expect(accents[expected.indexOf(highlighted)]).not.toBe("transparent");
+    }
+    for (const text of excluded ?? []) expect(texts().join(" ")).not.toContain(text);
+    if (strong === "H430") {
+      const more = tree.root.findByProps({ children: "Ver más sentidos (1)" });
+      await act(async () => more.parent!.props.onPress());
+      expect(texts()).toContain("Magistrado");
+    }
+    if (strong === "G3056" && language === "es") {
+      const more = tree.root.findByProps({ children: "Más información" });
+      await act(async () => more.parent!.props.onPress());
+      expect(texts().join(" ")).toContain("Detalle extenso");
+    }
+    await act(async () => tree.unmount());
+  });
+}
+
+test("interlinear proper names without definitions keep a localized empty message", async () => {
+  state.language = "es";
+  let tree!: ReactTestRenderer;
+  await act(async () => {
+    tree = create(createElement(WordAnalysisBottomSheet, {
+      readingMode: "interlinear",
+      contextualGloss: "De David",
+      word: { position: 0, text: "דָּוִד", morph: "HNp" },
+    }));
+  });
+  const texts = tree.root.findAllByType("span").map(node => node.children.join(""));
+  expect(texts).toContain("Definición no disponible · Nombre propio");
   await act(async () => tree.unmount());
 });

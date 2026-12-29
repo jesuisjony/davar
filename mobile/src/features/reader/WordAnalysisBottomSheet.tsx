@@ -85,6 +85,7 @@ type PrefixResponse = {
 };
 
 type WordAnalysisBottomSheetProps = {
+  readingMode?: "interlinear" | "normal";
   currentVerseId?: string;
   contextualGloss?: string;
   isBesorah?: boolean;
@@ -251,6 +252,13 @@ const createStyles = (
     headerSection: {
       alignItems: "center",
       marginBottom: spacing[6],
+    },
+    metadata: {
+      flexDirection: "row",
+      justifyContent: "center",
+      alignItems: "center",
+      flexWrap: "wrap",
+      columnGap: spacing[2],
     },
     headerWordPressable: {
       paddingHorizontal: spacing[2],
@@ -523,6 +531,7 @@ const createStyles = (
 const WordAnalysisBottomSheetComponent = (
   {
     word,
+    readingMode = "normal",
     currentVerseId,
     contextualGloss,
     isBesorah = false,
@@ -581,6 +590,7 @@ const WordAnalysisBottomSheetComponent = (
   const [isDssLoading, setIsDssLoading] = useState(false);
   const [showInstances, setShowInstances] = useState(false);
   const [showAllInstances, setShowAllInstances] = useState(false);
+  const [showAllSenses, setShowAllSenses] = useState(false);
   const [showStudyMeanings, setShowStudyMeanings] = useState(false);
   const [prefixEntries, setPrefixEntries] = useState<
     Record<string, PrefixResponse | null>
@@ -811,9 +821,10 @@ const WordAnalysisBottomSheetComponent = (
     setActiveTab(hasDssVariant ? "qumran" : "masoretic");
     setShowInstances(false);
     setShowAllInstances(false);
+    setShowAllSenses(false);
     setShowStudyMeanings(false);
     setExpandDetail(false);
-  }, [word?.strong, word?.dssStrong, hasDssVariant]);
+  }, [word?.strong, word?.position, currentVerseId, word?.dssStrong, hasDssVariant, readingMode]);
 
   useEffect(() => {
     if (!hasDssVariant && activeTab === "qumran") {
@@ -917,7 +928,7 @@ const WordAnalysisBottomSheetComponent = (
     } else if (!word) {
       return ["—"];
     } else if (word.morph?.includes("Np")) {
-      return [t("wordCard.properName")];
+      return readingMode === "interlinear" ? [] : [t("wordCard.properName")];
     } else if (!word.meanings?.length && !word.gloss) {
       return [];
     } else {
@@ -944,6 +955,7 @@ const WordAnalysisBottomSheetComponent = (
     lexiconEntry,
     word,
     language,
+    readingMode,
     t,
     formatMeaningText,
     normalizeMeaningDisplay,
@@ -1057,20 +1069,30 @@ const WordAnalysisBottomSheetComponent = (
   const occurrencesCount = lexiconEntry?.occurrences_count ?? 0;
 
   const dictionary = [...meaningsList, ...senseMeaningsList];
-  const { senses, matched, hasMoreSenses, morphology, longDefinitions, gloss: previewGloss } = wordEntryPreview(
+  const interlinear = readingMode === "interlinear" && !isQumranTab;
+  const {
+    senses, matched, hasMoreSenses, morphology, longDefinitions,
+    gloss: previewGloss, word: entry, properName, remaining, labels,
+  } = wordEntryPreview(
     isLoading ? undefined : lexiconEntry?.wordEntry,
     { language, morph: word?.morph, surface: word?.text, contextual: contextualGloss, transliteration: wordTransliteration },
     dictionary,
-    showStudyMeanings,
+    interlinear ? showAllSenses : showStudyMeanings,
+    readingMode,
   );
   const fullerMeaningsList = orderedSenses([...longDefinitions, ...fullerDefinitions]);
   const gloss = isLoading ? contextualGloss : previewGloss;
   const [expandDetail, setExpandDetail] = useState(false);
+  const transliteration = interlinear ? entry?.transliteration ?? wordTransliteration : wordTransliteration;
+  const lemma = entry?.lemma?.replace(/\//g, "");
+  const derivation = interlinear ? entry?.derivation?.text : lexiconEntry?.derivation;
+  const hasDetails = entry?.detail.length || derivation?.trim();
 
   const renderSenses = (items: readonly string[], match?: number) =>
     items.map((meaning, index) => (
       <View
         key={meaning}
+        testID="word-card-sense"
         style={[
           styles.senseRow,
           { direction: isRTL ? "rtl" : "ltr" },
@@ -1135,15 +1157,30 @@ const WordAnalysisBottomSheetComponent = (
                   )}
                 </Text>
               </Pressable>
-              {wordTransliteration ? (
-                <Text style={styles.transliteration}>
-                  {wordTransliteration}
-                </Text>
+              <View style={interlinear && styles.metadata}>
+                {interlinear && lemma && lemma.normalize() !== displayHebrew.normalize() && (
+                  <Text style={styles.definition}>{lemma}</Text>
+                )}
+                {transliteration ? (
+                  <Text style={styles.transliteration}>{transliteration}</Text>
+                ) : null}
+                {activeStrongNumber ? (
+                  <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
+                ) : null}
+                {interlinear && entry?.sourceLanguage === "aramaic" && (
+                  <Text style={styles.occurrencesText}>{labels.aramaic}</Text>
+                )}
+              </View>
+              {interlinear && morphology && (
+                <Text style={styles.occurrencesText}>{morphology}</Text>
+              )}
+              {interlinear && contextualGloss ? (
+                <View style={[styles.metadata, { direction: isRTL ? "rtl" : "ltr" }]}>
+                  <Text style={styles.senseIndex}>{labels.verse}</Text>
+                  <Text testID="word-card-gloss" style={styles.senseIndex}>{previewGloss}</Text>
+                </View>
               ) : null}
-              {activeStrongNumber ? (
-                <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
-              ) : null}
-              {!isQumranTab && gloss ? (
+              {!interlinear && !isQumranTab && gloss ? (
                 <Text testID="word-card-gloss" style={styles.meaningsText}>{gloss}</Text>
               ) : null}
             </View>
@@ -1187,22 +1224,50 @@ const WordAnalysisBottomSheetComponent = (
 
             {activeTab === "masoretic" ? (
               <>
-                {morphology && <Text style={styles.definition}>{morphology}</Text>}
-                {senses.length > 0 && !isLoading ? (
-                  <Text style={styles.sectionLabel}>{t("wordCard.senses")}</Text>
+                {!interlinear && morphology && <Text style={styles.definition}>{morphology}</Text>}
+                {(interlinear || senses.length > 0) && !isLoading ? (
+                  <Text style={styles.sectionLabel}>{interlinear ? labels.meanings : t("wordCard.senses")}</Text>
                 ) : null}
                 {isLoading ? (
                   <Text style={styles.emptyText}>
                     {t("wordCard.loadingDefinitions")}
                   </Text>
                 ) : null}
-                <View style={styles.meaningsList}>
-                  {!isLoading && !senses.length && !gloss && (
-                    <Text style={styles.emptyText}>{t("wordCard.definitionNotAvailable")}</Text>
+                <View style={[styles.meaningsList, interlinear && { gap: spacing[1] }]}>
+                  {!isLoading && !senses.length && (interlinear || !gloss) && (
+                    <Text style={styles.emptyText}>
+                      {interlinear ? labels.empty : t("wordCard.definitionNotAvailable")}
+                      {interlinear && properName ? ` · ${labels.proper}` : null}
+                    </Text>
                   )}
                   {!isLoading && renderSenses(senses, matched)}
-                  {hasMoreSenses || fullerMeaningsList.length > 0 ||
-                  studyMeaningsList.length > 0 ? (
+                  {interlinear && entry?.fallbackFrom && (
+                    <Text style={styles.occurrencesText}>{labels.fallback}</Text>
+                  )}
+                  {interlinear && hasMoreSenses && (
+                    <Pressable
+                      style={styles.showMoreButton}
+                      accessibilityRole="button"
+                      accessibilityState={{ expanded: showAllSenses }}
+                      onPress={() => setShowAllSenses(open => !open)}
+                    >
+                      <Text style={styles.showMoreText}>
+                        {showAllSenses ? t("wordCard.hideStudy") : labels.moreSenses(remaining)}
+                      </Text>
+                    </Pressable>
+                  )}
+                  {interlinear && hasDetails ? (
+                    <Pressable
+                      style={styles.showMoreButton}
+                      accessibilityRole="button"
+                      accessibilityState={{ expanded: showStudyMeanings }}
+                      onPress={() => setShowStudyMeanings(open => !open)}
+                    >
+                      <Text style={styles.showMoreText}>{labels.more}</Text>
+                    </Pressable>
+                  ) : null}
+                  {!interlinear && (hasMoreSenses || fullerMeaningsList.length > 0 ||
+                  studyMeaningsList.length > 0) ? (
                     <>
                       <Pressable
                         style={styles.showMoreButton}
@@ -1259,13 +1324,20 @@ const WordAnalysisBottomSheetComponent = (
                   ) : null}
                 </View>
 
-                {lexiconEntry?.derivation?.trim() ? (
+                {(!interlinear || showStudyMeanings) && derivation?.trim() ? (
                   <>
                     <View style={styles.sectionDivider} />
                     <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
-                    <Text style={styles.rootMeaning}>{formatDerivationForDisplay(lexiconEntry.derivation, t)}</Text>
+                    <Text style={styles.rootMeaning}>{interlinear ? derivation : formatDerivationForDisplay(derivation, t)}</Text>
                   </>
                 ) : null}
+
+                {interlinear && showStudyMeanings && entry?.detail.map((block, index) => (
+                  <View key={index}>
+                    {block.title && <Text style={styles.sectionLabel}>{block.title}</Text>}
+                    <Text style={styles.definition}>{block.paragraphs.join("\n\n")}</Text>
+                  </View>
+                ))}
 
                 <ContextualRelatedSection
                   strong={word?.strong}
@@ -1324,7 +1396,7 @@ const WordAnalysisBottomSheetComponent = (
                   </>
                 ) : null}
 
-                {word?.source_language !== "greek" && (
+                {!interlinear && word?.source_language !== "greek" && (
                   <>
                 <View style={styles.sectionDivider} />
                 {/* Root section */}

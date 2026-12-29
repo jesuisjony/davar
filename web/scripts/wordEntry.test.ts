@@ -5,7 +5,11 @@ import { structureDefinitionMeanings } from "@davar/shared/definitionMeanings";
 import { greekStrongFamily } from "@davar/shared/greekBesorah";
 import type { LexiconEntryAsset } from "@davar/shared/lexiconAssets";
 import { buildWordEntry } from "@davar/shared/wordEntry";
-import { visibleDetail, visibleSenses } from "@davar/shared/wordEntryPreview";
+import {
+	visibleDetail,
+	visibleSenses,
+	wordEntryPreview,
+} from "@davar/shared/wordEntryPreview";
 import {
 	type GreekLexiconEntry,
 	greekWordAsset,
@@ -336,5 +340,29 @@ test("contextual matches handle participles and names", () => {
 				.find((s) => s.id === entry.contextual?.matchedSenseId)
 				?.gloss.split(";")[0],
 		).toBe(expected);
+	}
+});
+
+test("interlinear previews retain dictionary order across languages", () => {
+	for (const [language, strong] of [
+		["fr", "H8306"],
+		["en", "H7225"],
+		["es", "H7225"],
+	] as const) {
+		const entry = buildWordEntry({ asset: dictionary[strong], language });
+		const preview = wordEntryPreview(
+			entry,
+			{ language },
+			[],
+			true,
+			"interlinear",
+		);
+		expect(entry.fallbackFrom).toBeUndefined();
+		expect(preview.senses.length).toBeGreaterThan(1);
+		expect(preview.senses).toEqual(entry.senses.map((s) => s.gloss));
+		if (language === "es")
+			expect(preview.senses).toEqual(
+				expect.arrayContaining(["Principio", "Primero", "Jefe"]),
+			);
 	}
 });

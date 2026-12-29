@@ -605,6 +605,7 @@ export default function App() {
 													</div>
 												) : wordForCard && isWordPanelVisible ? (
 													<WordCard
+														readingMode={interlinear ? "interlinear" : "normal"}
 														key={`${parseSourceStrong(wordForCard.strong) ?? wordForCard.text}-${wordForCard.position}-${wordContextForCard?.chapter ?? ""}-${wordContextForCard?.verse ?? ""}`}
 														word={wordForCard.text}
 														sourceLanguage={
@@ -804,6 +805,7 @@ export default function App() {
 
 						return (
 							<WordCard
+								readingMode={interlinear ? "interlinear" : "normal"}
 								key={`${parseSourceStrong(selectedWord.strong) ?? selectedWord.text}-${selectedWord.position}`}
 								word={selectedWord.text}
 								sourceLanguage={selectedWord.source_language ?? "hebrew"}
