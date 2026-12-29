@@ -33,6 +33,8 @@ HABER = ("he", "has", "ha", "hemos", "habéis", "han")
 FUTURE_FR = ("ai", "as", "a", "ons", "ez", "ont")
 FUTURE_ES = ("é", "ás", "á", "emos", "éis", "án")
 PRETERITE = {
+    "proveer": ("proveí", "proveíste", "proveyó", "proveímos", "proveísteis", "proveyeron"),
+    "gruñir": ("gruñí", "gruñiste", "gruñó", "gruñimos", "gruñisteis", "gruñeron"),
     "leer": ("leí", "leíste", "leyó", "leímos", "leísteis", "leyeron"),
     "poseer": ("poseí", "poseíste", "poseyó", "poseímos", "poseísteis", "poseyeron"),
     "desposeer": ("desposeí", "desposeíste", "desposeyó", "desposeímos", "desposeísteis", "desposeyeron"),
@@ -48,12 +50,14 @@ PRETERITE = {
     "creer": ("creí", "creíste", "creyó", "creímos", "creísteis", "creyeron"),
 }
 STRONG_STEMS = {
+    "imponer": "impus", "contener": "contuv", "sostener": "sostuv", "reducir": "reduj", "conducir": "conduj",
     "retener": "retuv", "producir": "produj", "traducir": "traduj", "querer": "quis", "andar": "anduv",
     "disponer": "dispus", "detener": "detuv", "abstener": "abstuv", "obtener": "obtuv",
     "tener": "tuv", "poner": "pus", "venir": "vin", "decir": "dij", "traer": "traj",
     "bendecir": "bendij", "maldecir": "maldij", "poder": "pud", "mantener": "mantuv", "introducir": "introduj",
 }
 THIRD_PERSON_STEMS = {
+    "corregir": "corrig", "herir": "hir", "consentir": "consint", "rendir": "rind", "pervertir": "pervirt",
     "vestir": "vist", "pedir": "pid", "gemir": "gim", "arrepentir": "arrepint", "dormir": "durm", "hervir": "hirv",
     "medir": "mid", "advertir": "advirt", "morir": "mur", "servir": "sirv", "repetir": "repit",
     "despedir": "despid", "seguir": "sigu", "perseguir": "persigu", "concebir": "concib",
@@ -208,11 +212,183 @@ SUBJUNCTIVE = {
 }
 
 
+def infinitives(v):
+    fr = v.fr.lstrip("+").removeprefix("se ").removeprefix("s’").split()[0]
+    return fr, v.es.split()[0].removesuffix("se")
+
+
+def lexical_forms(table):
+    fr, es = {}, {}
+    for base, (french, spanish) in table.items():
+        f, e = infinitives(BASE[base])
+        fr[f], es[e] = french, spanish
+    return fr, es
+
+
+PRESENT_FR, PRESENT_ES = lexical_forms(PRESENT)
+PRESENT_FR.update({
+    "être": "suis es est sommes êtes sont",
+    "asseoir": "assieds assieds assied asseyons asseyez asseyent",
+    "mourir": "meurs meurs meurt mourons mourez meurent",
+    "courir": "cours cours court courons courez courent",
+    "revenir": "reviens reviens revient revenons revenez reviennent",
+    "devenir": "deviens deviens devient devenons devenez deviennent",
+    "mettre": "mets mets met mettons mettez mettent",
+    "poursuivre": "poursuis poursuis poursuit poursuivons poursuivez poursuivent",
+    "détruire": "détruis détruis détruit détruisons détruisez détruisent",
+    "fuir": "fuis fuis fuit fuyons fuyez fuient",
+    "vouloir": "veux veux veut voulons voulez veulent",
+    "souvenir": "souviens souviens souvient souvenons souvenez souviennent",
+    "attendre": "attends attends attend attendons attendez attendent",
+    "répondre": "réponds réponds répond répondons répondez répondent",
+    "perdre": "perds perds perd perdons perdez perdent",
+    "rendre": "rends rends rend rendons rendez rendent",
+    "lire": "lis lis lit lisons lisez lisent",
+    "connaître": "connais connais connaît connaissons connaissez connaissent",
+    "reconnaître": "reconnais reconnais reconnaît reconnaissons reconnaissez reconnaissent",
+    "vaincre": "vaincs vaincs vainc vainquons vainquez vainquent",
+    "combattre": "combats combats combat combattons combattez combattent",
+    "conduire": "conduis conduis conduit conduisons conduisez conduisent",
+    "apparaître": "apparais apparais apparaît apparaissons apparaissez apparaissent",
+    "dormir": "dors dors dort dormons dormez dorment",
+    "partir": "pars pars part partons partez partent",
+})
+PRESENT_ES.update({
+    "ser": "soy eres es somos sois son",
+    "confiar": "confío confías confía confiamos confiáis confían",
+    "caer": "caigo caes cae caemos caéis caen",
+    "poner": "pongo pones pone ponemos ponéis ponen",
+    "huir": "huyo huyes huye huimos huis huyen",
+    "construir": "construyo construyes construye construimos construís construyen",
+    "destruir": "destruyo destruyes destruye destruimos destruís destruyen",
+    "querer": "quiero quieres quiere queremos queréis quieren",
+    "reunir": "reúno reúnes reúne reunimos reunís reúnen",
+    "producir": "produzco produces produce producimos producís producen",
+    "bendecir": "bendigo bendices bendice bendecimos bendecís bendicen",
+    "maldecir": "maldigo maldices maldice maldecimos maldecís maldicen",
+    "perseguir": "persigo persigues persigue perseguimos perseguís persiguen",
+    "escoger": "escojo escoges escoge escogemos escogéis escogen",
+    "actuar": "actúo actúas actúa actuamos actuáis actúan",
+    "guiar": "guío guías guía guiamos guiáis guían",
+})
+CHANGING_FR = {
+    "emmener": "emmèn", "interpréter": "interprèt", "lécher": "lèch", "persécuter": "persécut",
+    "prospérer": "prospèr", "précéder": "précèd", "prélever": "prélèv", "pénétrer": "pénètr",
+    "acheter": "achèt", "achever": "achèv", "lever": "lèv", "élever": "élèv", "enlever": "enlèv",
+    "racheter": "rachèt", "semer": "sèm", "peser": "pès", "ramener": "ramèn", "amener": "amèn",
+    "dessécher": "dessèch", "projeter": "projett", "rejeter": "rejett", "jeter": "jett", "considérer": "considèr",
+    "régner": "règn", "révéler": "révèl", "répéter": "répèt", "posséder": "possèd",
+    "déposséder": "dépossèd", "assiéger": "assièg", "libérer": "libèr", "pécher": "pèch",
+}
+CHANGING_ES = {
+    "aprobar": "aprueb", "cegar": "cieg", "defender": "defiend", "demostrar": "demuestr",
+    "descender": "desciend", "discernir": "disciern", "envolver": "envuelv", "errar": "yerr",
+    "jugar": "jueg", "pervertir": "perviert", "recomendar": "recomiend", "recostar": "recuest",
+    "regar": "rieg", "rendir": "rind", "rodar": "rued", "tronar": "truen", "verter": "viert",
+    "volar": "vuel", "volcar": "vuelc",
+    "degollar": "degüell", "gemir": "gim", "sentar": "sient", "morir": "muer", "volver": "vuelv", "pensar": "piens", "gobernar": "gobiern",
+    "acordar": "acuerd", "acostar": "acuest", "advertir": "adviert", "atravesar": "atravies",
+    "cerrar": "cierr", "comenzar": "comienz", "confesar": "confies", "consolar": "consuel",
+    "contar": "cuent", "despertar": "despiert", "dormir": "duerm", "encender": "enciend",
+    "encerrar": "encierr", "enterrar": "entierr", "extender": "extiend", "mostrar": "muestr",
+    "negar": "nieg", "perder": "pierd", "probar": "prueb", "quebrar": "quiebr", "sembrar": "siembr",
+    "soltar": "suelt", "soñar": "sueñ", "temblar": "tiembl", "tentar": "tient", "tropezar": "tropiez",
+    "avergonzar": "avergüenz", "pedir": "pid", "vestir": "vist", "medir": "mid", "repetir": "repit",
+    "despedir": "despid", "arrepentir": "arrepient", "herir": "hier", "hervir": "hierv",
+}
+
+
+def present_forms(v):
+    f, e = infinitives(v)
+    fr, es = PRESENT_FR.get(f), PRESENT_ES.get(e)
+    if not fr:
+        if (f.endswith("er") and not f.endswith(("yer", "eler", "eter")) or f in CHANGING_FR
+                or f in {"ouvrir", "couvrir", "offrir", "souffrir", "découvrir", "recouvrir"}):
+            stem = CHANGING_FR.get(f, f[:-2])
+            nous = f[:-2] + "ons" if not f.endswith(("ger", "cer")) else f[:-3] + ("geons" if f.endswith("ger") else "çons")
+            fr = f"{stem}e {stem}es {stem}e {nous} {f[:-2]}ez {stem}ent"
+        elif f.endswith("ir") and v.fr_imperfect == f[:-2] + "iss":
+            fr = " ".join(f[:-2] + suffix for suffix in ("is", "is", "it", "issons", "issez", "issent"))
+        else:
+            return
+    if not es:
+        if e in {"ejercer", "pudrir", "resplandecer", "vencer", "tejer"}:
+            return
+        if e.endswith(("ecer", "ocer")):
+            stem = e[:-2]
+            es = f"{stem[:-1]}zco {stem}es {stem}e {stem}emos {stem}éis {stem}en"
+        elif e.endswith(("ar", "er", "ir")) and not e.endswith(("uir", "cir", "ger", "gir", "tener", "poner", "venir", "traer", "iar", "uar")):
+            stem = CHANGING_ES.get(e, e[:-2])
+            ending = "a" if e.endswith("ar") else "e"
+            vosotros = {"ar": "áis", "er": "éis", "ir": "ís"}[e[-2:]]
+            es = f"{stem}o {stem}{ending}s {stem}{ending} {e[:-1]}mos {e[:-2]}{vosotros} {stem}{ending}n"
+        else:
+            return
+    return fr, es
+
+
+for verb in verbs:
+    if verb.base not in PRESENT and verb.base not in PAST and (forms := present_forms(verb)):
+        PRESENT[verb.base] = forms
+
+
+SUBJUNCTIVE_FR, SUBJUNCTIVE_ES = lexical_forms(SUBJUNCTIVE)
+SUBJUNCTIVE_FR.update({
+    "aller": "aille ailles aille allions alliez aillent",
+    "pouvoir": "puisse puisses puisse puissions puissiez puissent",
+    "vouloir": "veuille veuilles veuille voulions vouliez veuillent",
+})
+SUBJUNCTIVE_ES.update({
+    "ir": "vaya vayas vaya vayamos vayáis vayan",
+    "volver": "vuelva vuelvas vuelva volvamos volváis vuelvan",
+    "morir": "muera mueras muera muramos muráis mueran",
+    "buscar": "busque busques busque busquemos busquéis busquen",
+    "salir": "salga salgas salga salgamos salgáis salgan",
+    "perseguir": "persiga persigas persiga persigamos persigáis persigan",
+})
+
+
+def subjunctive_forms(v):
+    f, e = infinitives(v)
+    fr, es = SUBJUNCTIVE_FR.get(f), SUBJUNCTIVE_ES.get(e)
+    french, spanish = PRESENT[v.base]
+    if not fr:
+        they = french.split()[5]
+        if not they.endswith("ent"):
+            return
+        stem = they[:-3]
+        fr = f"{stem}e {stem}es {stem}e {v.fr_imperfect}ions {v.fr_imperfect}iez {they}"
+    if not es:
+        yo = spanish.split()[0]
+        if not yo.endswith("o") or e.endswith(("iar", "uar", "ger", "gir", "guir", "uir")):
+            return
+        if e in {"reunir", "seguir"} or (e.endswith("ir") and e in CHANGING_ES):
+            return
+        stem, nosotros = yo[:-1], e[:-2] if e in CHANGING_ES else yo[:-1]
+        ending, accented = ("e", "é") if e.endswith("ar") else ("a", "á")
+        if e.endswith(("car", "gar", "zar")):
+            last = {"c": "qu", "g": "gu", "z": "c"}[e[-3]]
+            stem, nosotros = stem[:-1] + last, nosotros[:-1] + last
+        es = f"{stem}{ending} {stem}{ending}s {stem}{ending} {nosotros}{ending}mos {nosotros}{accented}is {stem}{ending}n"
+    return fr, es
+
+
+for base in PRESENT:
+    if base not in SUBJUNCTIVE and (forms := subjunctive_forms(BASE[base])):
+        SUBJUNCTIVE[base] = forms
+
+def third_person(word):
+    if re.search(r"[^aeiou]y$", word):
+        return word[:-1] + "ies"
+    return word + ("es" if word.endswith(("o", "ch", "s", "sh", "x")) else "s")
+
+
 THIRD_PERSON = {
-    re.sub(r"^\w+", lambda m: m[0] + ("es" if m[0].endswith(("o", "ch", "s")) else "s"), base): BASE[base]
+    re.sub(r"^\w+", lambda m: third_person(m[0]), base): BASE[base]
     for base in PRESENT if not base.startswith("be ") and base != "have"
 }
 THIRD_PERSON["has"] = BASE["have"]
+THIRD_PERSON["is"] = BASE["be"]
 
 DIRECT_OBJECTS = {
     "accept", "baptize", "betray", "cast out", "comfort", "crucify", "crush", "deceive",
@@ -476,6 +652,256 @@ def bare_verb(morph, sense):
         return conjugate(PROGRESSIVE[root], index, "", "present", False)
 
 
+OBJECT_COMMANDS = {
+    "deliver me": ("délivre-moi", "líbrame"),
+    "show favor to me": ("fais-moi grâce", "ten piedad de mí"),
+    "answer me": ("réponds-moi", "respóndeme"),
+    "save me": ("sauve-moi", "sálvame"),
+    "teach me": ("enseigne-moi", "enséñame"),
+    "preserve alive me": ("garde-moi en vie", "consérvame con vida"),
+    "give understanding me": ("donne-moi l’intelligence", "dame entendimiento"),
+    "make known to me": ("fais-moi connaître", "dame a conocer"),
+    "vindicate me": ("rends-moi justice", "hazme justicia"),
+    "remember me": ("souviens-toi de moi", "acuérdate de mí"),
+    "keep me": ("garde-moi", "guárdame"),
+    "bless me": ("bénis-moi", "bendíceme"),
+    "kill me": ("tue-moi", "mátame"),
+    "hear me": ("écoute-moi", "óyeme"),
+    "listen to me": ("écoute-moi", "escúchame"),
+    "help me": ("aide-moi", "ayúdame"),
+    "lead me": ("conduis-moi", "guíame"),
+    "heal me": ("guéris-moi", "sáname"),
+    "give me": ("donne-moi", "dame"),
+    "let go me": ("laisse-moi partir", "déjame ir"),
+    "send me": ("envoie-moi", "envíame"),
+    "hide me": ("cache-moi", "escóndeme"),
+    "forgive me": ("pardonne-moi", "perdóname"),
+    "tell me": ("dis-moi", "dime"),
+    "show me": ("montre-moi", "muéstrame"),
+    "guard me": ("protège-moi", "protégeme"),
+    "comfort me": ("console-moi", "consuélame"),
+}
+
+
+GERUNDS = {
+    "proveer": "proveyendo", "gruñir": "gruñendo", "ser": "siendo", "ir": "yendo", "venir": "viniendo", "decir": "diciendo",
+    "bendecir": "bendiciendo", "maldecir": "maldiciendo", "poder": "pudiendo",
+    "leer": "leyendo", "caer": "cayendo", "oír": "oyendo", "creer": "creyendo",
+    "poseer": "poseyendo", "desposeer": "desposeyendo", "reír": "riendo",
+    "ceñir": "ciñendo", "ver": "viendo", "traer": "trayendo",
+}
+FRENCH_GERUNDS = {"avoir": "ayant", "être": "étant", "savoir": "sachant"}
+ABSOLUTES = {
+    "certainly": ("certainement", "ciertamente"),
+    "certainly if": ("si vraiment", "si de verdad"),
+    "really": ("vraiment", "de verdad"),
+    "surely": ("assurément", "sin duda"),
+    "completely": ("complètement", "completamente"),
+    "utterly": ("entièrement", "totalmente"),
+    "continually": ("continuellement", "continuamente"),
+    "continuously": ("sans cesse", "sin cesar"),
+    "carefully": ("avec soin", "con cuidado"),
+    "quickly": ("rapidement", "rápidamente"),
+    "thoroughly": ("à fond", "a fondo"),
+    "greatly": ("grandement", "en gran manera"),
+}
+
+
+def simultaneous(v):
+    french = v.fr.lstrip("+")
+    f, _, ft = french.removeprefix("se ").removeprefix("s’").partition(" ")
+    e, _, et = v.es.partition(" ")
+    if e.endswith("se"):
+        return
+    fr = FRENCH_GERUNDS.get(f) or imperfect_fr(v.fr_imperfect, "ant")
+    if e in GERUNDS:
+        es = GERUNDS[e]
+    elif e.endswith("ar"):
+        es = e[:-2] + "ando"
+    elif e.endswith("uir") and not e.endswith("guir"):
+        es = e[:-2] + "yendo"
+    else:
+        es = THIRD_PERSON_STEMS.get(e, e[:-2]) + "iendo"
+    return (fr + " " + ft).strip(), (es + " " + et).strip()
+
+
+def participial_phrase(morph, sense):
+    greek = re.fullmatch(r"V-2?[PAR][ADNM]P-[NAVGD]([SP])([MFN])", morph)
+    hebrew = re.search(r"V.r([mfc])([sp])[ac]$", morph)
+    if not greek and not hebrew:
+        return
+    plural = greek[1] == "P" if greek else hebrew[2] == "p"
+    index = 5 if plural else 2
+    if sense in PROGRESSIVE:
+        return simultaneous(PROGRESSIVE[sense])
+    if phrase := re.fullmatch(r"(when |already |still )?(is|are|was|were) (.+)", sense):
+        prefix, aux, root = phrase.groups()
+        v = PROGRESSIVE.get(root)
+        if not v or (aux in {"are", "were"}) != plural:
+            return
+        if aux in {"is", "are"} and v.base not in PRESENT:
+            return
+        tense = "imperfect" if aux in {"was", "were"} else "present"
+        fr, es = conjugate(v, index, "", tense, False)
+        pf, pe = {None: ("", ""), "when ": ("quand ", "cuando "), "already ": ("déjà ", "ya "), "still ": ("encore ", "aún ")}[prefix]
+        return pf + fr, pe + es
+    if not hebrew:
+        return
+    if phrase := re.fullmatch(r"(one who|the one who|those who|who|which) (.+)", sense):
+        prefix, root = phrase.groups()
+        if prefix in {"one who", "the one who", "those who"} and (prefix == "those who") != plural:
+            return
+        v = (BASE if plural else THIRD_PERSON).get(root)
+        if not v or v.base not in PRESENT:
+            return
+        fr, es = conjugate(v, index, "", "present", False)
+        if prefix in {"which", "who"}:
+            return "qui " + fr, "que " + es
+        if plural:
+            return ("celles qui " if hebrew[1] == "f" else "ceux qui ") + fr, ("las que " if hebrew[1] == "f" else "los que ") + es
+        return ("celle qui " if hebrew[1] == "f" else "celui qui ") + fr, ("la que " if hebrew[1] == "f" else "el que ") + es
+
+
+def passive_phrase(morph, sense):
+    match = re.fullmatch(r"V-2?[PRAIF]P[IS]-([123])([SP])", morph)
+    infinitive = re.fullmatch(r"V-2?[PA]PN", morph)
+    hebrew = re.search(r"V.s([mfc])([sp])[ac]$", morph)
+    if not (match or infinitive or hebrew):
+        return
+    clause = re.fullmatch(r"(to be|may be|is|are|was|were|shall be|will be|has been|have been|is being|are being) (.+)", sense)
+    if not clause:
+        return
+    aux, root = clause.groups()
+    v = PARTICIPLE.get(root)
+    if not v or v.fr.startswith("+") or " " in v.fr or " " in v.es or v.base == "be":
+        return
+    if infinitive:
+        if aux == "to be":
+            return "être " + v.fr_participle, "ser " + v.es_participle
+        return
+    if match and match[1] != "3":
+        return
+    plural = match[2] == "P" if match else hebrew[2] == "p"
+    if aux in {"is", "was", "has been", "is being"} and plural:
+        return
+    if aux in {"are", "were", "have been", "are being"} and not plural:
+        return
+    feminine = bool(hebrew and hebrew[1] == "f")
+    part = participle(v.fr_participle, feminine, plural)
+    es = v.es_participle[:-1] + ("a" if feminine else "o") + ("s" if plural else "")
+    if aux in {"is", "are", "is being", "are being"}:
+        return ("sont " if plural else "est ") + part, ("son " if plural else "es ") + es
+    if aux in {"was", "were"}:
+        return ("furent " if plural else "fut ") + part, ("fueron " if plural else "fue ") + es
+    if aux in {"has been", "have been"}:
+        return ("ont été " if plural else "a été ") + part, ("han sido " if plural else "ha sido ") + es
+    if aux in {"shall be", "will be"}:
+        return ("seront " if plural else "sera ") + part, ("serán " if plural else "será ") + es
+    if aux == "may be":
+        return ("soient " if plural else "soit ") + part, ("sean " if plural else "sea ") + es
+
+
+def volitive(morph, sense):
+    if not re.search(r"V.[ijh][123][mfc][sp]$|V-2?[PA][ADNM]S-[123][SP]$", morph):
+        return
+    purpose = sense.startswith("so ")
+    sense = sense.removeprefix("so ")
+    if clause := re.fullmatch(r"let (me|him|her|us|it|them) (.+)", sense):
+        subject = {"me": "i", "him": "he", "her": "she", "us": "we", "it": "it", "them": "they"}[clause[1]]
+        root = clause[2]
+    elif clause := re.fullmatch(r"may (i|you|he|she|it|we|they) (.+)", sense):
+        subject, root = clause.groups()
+    elif clause := re.fullmatch(r"(i|you|he|she|it|we|they) may (.+)", sense):
+        subject, root = clause.groups()
+    else:
+        return
+    if root not in SUBJUNCTIVE or not (person := subject_form(morph, subject)):
+        return
+    fr, es = conjugate(BASE[root], *person, "subjunctive", False)
+    if purpose and not sense.startswith("let "):
+        return ("afin qu’" if fr.startswith(("il", "elle")) else "afin que ") + fr, "para que " + es
+    if sense.startswith(("let ", "may ")):
+        if subject == "we" and sense.startswith("let ") and root in {"go", "come", "rise", "go up", "speak", "do", "see", "eat"}:
+            return {
+                "go": ("allons", "vayamos"), "come": ("venons", "vengamos"),
+                "rise": ("levons-nous", "levantémonos"), "go up": ("montons", "subamos"),
+                "speak": ("parlons", "hablemos"), "do": ("faisons", "hagamos"),
+                "see": ("voyons", "veamos"), "eat": ("mangeons", "comamos"),
+            }[root]
+        return ("qu’" if fr.startswith(("il", "elle")) else "que ") + fr, "que " + es
+    return fr, es
+
+
+def question(morph, sense):
+    clause = re.fullmatch(r"(will|shall|do|does|did) (i|you|he|she|it|we|they) (.+)", sense)
+    if not clause or not re.search(r"V.[piwqh][123][mfc][sp]$|V-2?[APFRI][ADNM][IS]-[123][SP]$", morph):
+        return
+    aux, subject, root = clause.groups()
+    if root not in BASE or not (person := subject_form(morph, subject)):
+        return
+    if aux in {"do", "does"} and root not in PRESENT:
+        return
+    if aux in {"do", "does"} and (aux == "does") != (person[0] == 2):
+        return
+    tense = "present" if aux in {"do", "does"} else aux
+    if tense == "present" and subject == "i":
+        return
+    fr, es = conjugate(BASE[root], person[0], "", tense, False)
+    first, space, tail = fr.partition(" ")
+    if first in {"se", "me", "te", "vous", "nous"}:
+        return
+    link = "-t-" if person[0] == 2 and not first.endswith(("d", "t")) else "-"
+    return first + link + person[1] + space + tail, es
+
+
+def imminent(morph, sense):
+    clause = re.fullmatch(r"(am|is|are) about to (.+)", sense)
+    form = re.search(r"V.r[mfc]([sp])[ac]$", morph)
+    if not clause or not form or not (v := BASE.get(clause[2])) or v.es.split()[0].endswith("se"):
+        return
+    if clause[1] == "are" and form[1] == "p":
+        return "vont " + v.fr.lstrip("+"), "van a " + v.es
+    if form[1] == "s" and clause[1] in {"am", "is"}:
+        fr, es = ("je vais ", "voy a ") if clause[1] == "am" else ("va ", "va a ")
+        return fr + v.fr.lstrip("+"), es + v.es
+
+
+def regular_command(v, plural):
+    f, e = infinitives(v)
+    if v.es.split()[0].endswith("se") or f in {"vouloir", "pouvoir", "savoir", "être"}:
+        return
+    fr, es = PRESENT[v.base]
+    if plural:
+        fr, es = fr.split()[4], e[:-1] + "d"
+    else:
+        french = fr.split()[1]
+        fr = french[:-1] if french.endswith("es") else french
+        es = {
+            "tener": "ten", "decir": "di", "hacer": "haz", "ir": "ve", "poner": "pon",
+            "salir": "sal", "ser": "sé", "venir": "ven", "mantener": "mantén",
+        }.get(e, es.split()[2])
+    if f == "avoir":
+        fr = "ayez" if plural else "aie"
+    return v.fr.lstrip("+").replace(f, fr, 1), v.es.replace(e, es, 1)
+
+
+def additional_phrase(morph, sense):
+    if pair := volitive(morph, sense) or question(morph, sense) or imminent(morph, sense):
+        return pair
+    if re.search(r"V.v2[mfc]s/Sp1cs$", morph) and sense in OBJECT_COMMANDS:
+        return OBJECT_COMMANDS[sense]
+    if re.search(r"V.[jv]2[mfc][sp]$", morph) and sense == "you be":
+        return ("soyez", "seáis") if morph.endswith("p") else ("sois", "seas")
+    if re.search(r"V.j2[mfc][sp]$", morph) and sense == "you be afraid":
+        return ("ayez peur", "tengáis miedo") if morph.endswith("p") else ("aie peur", "tengas miedo")
+    if re.search(r"V.a$", morph) and sense in ABSOLUTES:
+        return ABSOLUTES[sense]
+    if re.search(r"V.c$", morph) and sense.startswith("by ") and (v := PROGRESSIVE.get(sense[3:])):
+        if pair := simultaneous(v):
+            return "en " + pair[0], pair[1]
+    return participial_phrase(morph, sense) or passive_phrase(morph, sense)
+
+
 def verb_phrase(morph, sense):
     if not re.match(r"^(?:[HA](?:[^/]+/)*V|V-)", morph):
         return
@@ -489,6 +915,8 @@ def verb_phrase(morph, sense):
                 es = "u"
             return fr + " " + pair[0], es + " " + pair[1]
         return
+    if pair := additional_phrase(morph, sense):
+        return pair
     if form := re.fullmatch(r"V-2?[AP][ADNM]S-([123])([SP])", morph):
         clause = re.fullmatch(r"(?:(i|you|he|she|it|we|they) )?may (.+)", sense)
         if clause and clause[2] in SUBJUNCTIVE:
@@ -547,8 +975,12 @@ def verb_phrase(morph, sense):
                 return "étant " + fr, "siendo " + es
             return fr, es
     if imperative := re.fullmatch(r"(?:V-2?[AP][ADNM]M-2|[HA](?:C/)?V.v2[mfc])([SsPp])", morph):
-        if forms := IMPERATIVES.get(sense.removeprefix("do ")):
-            return forms[imperative[1].lower() == "p"]
+        root = sense.removeprefix("do ")
+        plural = imperative[1].lower() == "p"
+        if forms := IMPERATIVES.get(root):
+            return forms[plural]
+        if root in PRESENT:
+            return regular_command(BASE[root], plural)
     if clause := CLAUSE.fullmatch(sense):
         subject, tense, negative, root = clause.groups()
         if tense == "will be" and "be " + root in BASE:

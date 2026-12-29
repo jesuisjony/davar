@@ -35,6 +35,29 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("leviticus", 25, 35, 2): ("il s’appauvrit", "se empobrece"),
+    ("jeremiah", 16, 2, 6): ("tu auras", "tendrás"),
+    ("jeremiah", 16, 2, 7): ("pour toi", "para ti"),
+    ("zechariah", 4, 2, 3): ("que", "qué"),
+    ("zechariah", 4, 2, 4): ("toi", "estás"),
+    ("zechariah", 4, 2, 5): ("vois", "viendo"),
+    ("genesis", 32, 20, 2): ("aussi", "también"),
+    ("exodus", 23, 9, 5): ("vous connaissez", "conocéis"),
+    ("ezekiel", 5, 17, 5): ("sauvages", "salvajes"),
+    ("psalms", 24, 10, 3): ("est-ce", "es este"),
+    ("deuteronomy", 9, 6, 4): ("à cause de ta justice", "por tu justicia"),
+    ("micah", 5, 7, 20): ("de libérateur", "quien libre"),
+    ("samuel2", 12, 5, 4): ("contre l’homme", "contra el hombre"),
+    ("matthew", 20, 21, 18): ("à", "a"),
+    ("matthew", 20, 21, 19): ("droite", "derecha"),
+    ("matthew", 20, 21, 23): ("à", "a"),
+    ("matthew", 20, 21, 24): ("gauche", "izquierda"),
+    ("psalms", 122, 9, 6): ("le bien", "el bien"),
+    ("isaiah", 47, 14, 13): ("sera une braise", "será una brasa"),
+    ("genesis", 6, 14, 14): ("avec de la poix", "con brea"),
+    ("ecclesiastes", 2, 16, 7): ("pour longtemps", "por mucho tiempo"),
+    ("leviticus", 13, 20, 9): ("est devenu", "se volvió"),
+    ("chronicles2", 20, 21, 8): ("dans la splendeur de", "en el esplendor de"),
     ("genesis", 2, 9, 18): ("du bien", "del bien"),
     ("genesis", 2, 9, 19): ("et du mal", "y del mal"),
     ("genesis", 2, 17, 3): ("du bien", "del bien"),
@@ -318,7 +341,7 @@ def suffixed_preposition(morph, sense):
     if suffix not in PRONOUNS:
         return
     en, fr, es = PRONOUNS[suffix]
-    if prep in {"belongs to", "belonged to"} and pronoun == en:
+    if prep in {"belongs to", "belonged to", "belong to"} and (pronoun == en or (pronoun == "it" and suffix in {"3ms", "3fs"})):
         tense = "appartient" if prep == "belongs to" else "appartenait"
         verb = "pertenece" if prep == "belongs to" else "pertenecía"
         indirect = {
@@ -327,6 +350,8 @@ def suffixed_preposition(morph, sense):
             "nous": ("nous ", "nos"), "vous": ("vous ", "os"),
             "eux": ("leur ", "les"), "elles": ("leur ", "les"),
         }
+        if prep == "belong to":
+            tense, verb = "appartiennent", "pertenecen"
         clitic_fr, clitic_es = indirect[fr]
         return clitic_fr + tense, f"{clitic_es} {verb}"
     if pronoun != en or prep not in PREPOSITIONS:
@@ -731,11 +756,16 @@ def noun_forms():
 
 NOUNS = noun_forms()
 NOUN_GENDERS = {(fr.lower(), es.lower()): gender for gender, fr, es in NOUNS.values()}
-STRESSED_A = {"agua", "arca", "arpa", "alma", "águila", "área", "arma", "ala", "hacha"}
-ELISION = re.compile(r"[aeiouéèêâîôœ]|homme|heure|honneur|huile|hérit|holocauste|humanité|hospitalité|habileté|herbe|hostilité|humain|humanité|humili|humilité|hypocri|hébreu|helléniste", re.I)
-NOUN_PREPOSITIONS = {**PREPOSITIONS, "in": ("dans", "en"), "like": ("comme", "como"), "as": ("comme", "como")}
+STRESSED_A = {"asta", "ágata", "ave", "ancla", "asna", "hambre", "agua", "arca", "arpa", "alma", "águila", "área", "arma", "ala", "hacha"}
+ELISION = re.compile(r"[aeiouéèêâîôœ]|homme|heure|honneur|huile|hérit|holocauste|humanité|hospitalité|habileté|herbe|hostilité|humain|humanité|humili|humilité|hypocri|hébreu|helléniste|hiver|hameçon|horreur|hysope", re.I)
+NOUN_PREPOSITIONS = {
+    **PREPOSITIONS, "in": ("dans", "en"), "like": ("comme", "como"), "as": ("comme", "como"),
+    "according to": ("selon", "según"), "more than": ("plus que", "más que"),
+    "at": ("à", "en"), "into": ("dans", "en"), "out of": ("hors de", "fuera de"),
+    "through": ("à travers", "a través de"), "about": ("au sujet de", "acerca de"),
+}
 NOUN_PHRASE = re.compile(
-    r"(?:(of|to|from|in|with|for|like|as|on|against|over|by|before|under|among|toward) )?"
+    r"(?:(of|to|from|in|with|for|like|as|on|against|over|by|before|under|among|toward|at|according to|more than|into|through|about|out of) )?"
     r"(?:(the|a|an|my|your|his|her|our|their|its) )?([a-z]+(?: [a-z]+)*?)( of)?"
 )
 
@@ -783,20 +813,24 @@ def greek_possessives(words, row):
             gloss.extend(possessive(owner, gender, noun[1], words[j]["morph"][3] == "P"))
 
 
+FRENCH_EN_NOUNS = {"tongues", "god", "flesh", "prayer", "truth", "word", "spirit"}
+
+
 def noun_phrase(strong, morph, sense):
     greek = re.fullmatch(r"N-([NGDAV])([SP])[MFN].*", morph)
-    hebrew = re.fullmatch(r"[HA](Rd?/|Td/)?N[cg].([spd])([ac])(?:/Sp(...))?", morph)
+    hebrew = re.fullmatch(r"[HA](Rd?/|R/Td/|Td/)?N[cg].([spd])([ac])(?:/Sp(...))?", morph)
     phrase = NOUN_PHRASE.fullmatch(sense)
     if not phrase or not (greek or hebrew):
         return
     prep, article, noun, construct = phrase.groups()
     if greek:
-        if construct or (prep and {"of": "G", "to": "D"}.get(prep) != greek[1]):
+        cases = {"of": "G", "to": "D", "for": "D", "in": "D", "with": "D", "by": "D"}
+        if construct or (prep in cases and cases[prep] != greek[1]):
             return
         plural = greek[2] == "P"
         owner = None
     else:
-        if bool(prep) != (hebrew[1] in {"R/", "Rd/"}):
+        if bool(prep) != (hebrew[1] in {"R/", "Rd/", "R/Td/"}):
             return
         if construct and hebrew[3] != "c":
             return
@@ -818,25 +852,48 @@ def noun_phrase(strong, morph, sense):
         return
     gender, fr, es = form
     vowel = ELISION.match(fr)
-    if construct and prep in {"in", "for", "by", "like"} and not article:
-        article = "the"
+    if not article and (construct or not fr[0].isupper()):
+        if prep == "more than" or morph.startswith("HRd/"):
+            article = "the"
+        elif construct and prep in {"in", "for", "by", "like", "at", "according to", "into", "to", "from"}:
+            article = "the"
+        elif greek:
+            if prep in {"for", "through", "about", "out of"}:
+                article = "the"
+            if prep == "in" and noun not in FRENCH_EN_NOUNS:
+                article = "the"
+            if prep == "by" and not plural and noun not in {"nature", "day"}:
+                article = "the"
     if owner:
         det_fr, det = possessive(owner, gender, fr, plural)
         fr = det_fr + " " + fr
         es = det + " " + es
     elif article == "the":
         fr = ("les " if plural else "l’" if vowel else "la " if gender[0] == "f" else "le ") + fr
-        feminine = gender[1] == "f" and es not in STRESSED_A
+        feminine = gender[1] == "f" and es.split()[0] not in STRESSED_A
         es = ARTICLES["the"][2 * plural + feminine][1] + " " + es
     elif article in {"a", "an"} and not plural:
         fr = ("une " if gender[0] == "f" else "un ") + fr
-        es = ("una " if gender[1] == "f" and es not in STRESSED_A else "un ") + es
+        es = ("una " if gender[1] == "f" and es.split()[0] not in STRESSED_A else "un ") + es
     elif article:
         return
     if prep:
         pf, pe = NOUN_PREPOSITIONS[prep]
+        if greek and not article:
+            if prep == "in" and noun in FRENCH_EN_NOUNS:
+                pf = "en"
+            if prep in {"with", "by"} and plural:
+                pf += " des"
+            if prep == "by" and noun == "nature":
+                return "par nature", "por naturaleza"
+            if prep == "by" and noun == "day":
+                return "de jour", "de día"
+        if prep == "into" and noun not in {"tent", "city", "house", "pit", "river", "sea", "field", "prison", "land"}:
+            pf = "en"
         fr = pf + " " + fr
         es = pe + " " + es
+        if fr.startswith(("plus que un ", "plus que une ")):
+            fr = "plus qu’" + fr[9:]
         for start, replacement in (("de le ", "du "), ("de les ", "des "), ("à le ", "au "), ("à les ", "aux ")):
             if fr.startswith(start):
                 fr = replacement + fr[len(start):]
@@ -844,11 +901,57 @@ def noun_phrase(strong, morph, sense):
             fr = "d’" + fr[3:]
         elif pf == "de" and not article and vowel:
             fr = "d’" + fr[3:]
-        es = re.sub(r"^de el ", "del ", es)
+        fr = re.sub(r" de les ", " des ", fr)
+        fr = re.sub(r" de le ", " du ", fr)
+        es = re.sub(r"\bde el ", "del ", es)
         es = re.sub(r"^a el ", "al ", es)
     if construct:
         return fr + " de", es + " de"
     return fr, es
+
+
+def substantive(strong, morph, sense):
+    if sense.split(" ")[-1] in {"good", "evil"} and sense not in {"for good", "from evil", "for evil", "to evil"}:
+        return
+    if match := re.fullmatch(r"H(Td/|Rd?/)?A[aco]([mfb])([spd])([ac])", morph):
+        prep, gender, number, state = match.groups()
+        return noun_phrase(strong, f"H{prep or ''}Nc{gender}{number}{state}", sense)
+    if re.fullmatch(r"A-.[SP][MFN]", morph):
+        return noun_phrase(strong, "N" + morph[1:], sense)
+
+
+def nominal_clause(strong, morph, sense):
+    if not re.match(r"[HA](?:Rd?/|Td/)?N[cg]", morph):
+        return
+    if morph.endswith("/Sd") and sense.endswith(" towards"):
+        root = sense[:-8].removeprefix("the ")
+        return noun_phrase(strong, "HR/" + morph[1:-3].removeprefix("Td/"), "toward the " + root)
+    if morph.startswith("A") and morph.endswith("d/Td") and sense.endswith(" the"):
+        root = sense[:-4]
+        if morph.startswith("AR/"):
+            prep, _, root = root.partition(" ")
+            return noun_phrase(strong, morph[:-4] + "a", f"{prep} the {root}")
+        return noun_phrase(strong, morph[:-4] + "a", "the " + root)
+    if morph.startswith("HR/") and sense.startswith(("a ", "an ", "the ")) and "/" not in morph[3:]:
+        return noun_phrase(strong, "H" + morph[3:], sense)
+    if phrase := re.fullmatch(r"(my|our|your|his|her|their|its) (o|is|are|was|were) (.+)", sense):
+        det, verb, root = phrase.groups()
+        if pair := noun_phrase(strong, morph, det + " " + root):
+            return with_copula(verb, pair)
+    for verb in ("will be", "am", "was", "were", "is", "are", "o"):
+        if sense.startswith(verb + " ") and (pair := noun_phrase(strong, morph, sense[len(verb) + 1:])):
+            return with_copula(verb, pair)
+
+
+def with_copula(verb, pair):
+    fr, es = pair
+    vf, ve = {
+        "o": ("ô", "oh"), "am": ("suis", "soy"), "is": ("est", "es"), "are": ("sont", "son"),
+        "was": ("était", "era"), "were": ("étaient", "eran"), "will be": ("sera", "será"),
+    }[verb]
+    if es.startswith("en "):
+        ve = {"soy": "estoy", "es": "está", "son": "están", "era": "estaba", "eran": "estaban", "será": "estará"}.get(ve, ve)
+    return vf + " " + fr, ve + " " + es
 
 
 def translate(word, en, entries):
@@ -888,15 +991,10 @@ def translate(word, en, entries):
         return VERBS[strong, morph, sense]
     if (strong, sense) in SENSES:
         return SENSES[strong, sense]
-    if morph.startswith(("HN", "HR/N", "HTd/N", "HRd/N")):
-        for prefix, fr, es in (
-            ("o ", "ô ", "oh "), ("is ", "est ", "es "), ("are ", "sont ", "son "),
-            ("was ", "était ", "era "), ("were ", "étaient ", "eran "),
-        ):
-            if sense.startswith(prefix) and (pair := noun_phrase(strong, morph, sense[len(prefix):])):
-                if pair[1].startswith("en "):
-                    es = {"es ": "está ", "son ": "están ", "era ": "estaba ", "eran ": "estaban "}.get(es, es)
-                return fr + pair[0], es + pair[1]
+    if pair := substantive(strong, morph, sense):
+        return pair
+    if pair := nominal_clause(strong, morph, sense):
+        return pair
     if sense.startswith("and ") and word["strong"].startswith("Hc/"):
         root = {
             "strong": word["strong"].removeprefix("Hc/"),
@@ -956,6 +1054,12 @@ def agree_neighbors(words, row):
     for i, (left, right) in enumerate(zip(row, row[1:])):
         if not left or not right or len(left) != 3 or len(right) != 3:
             continue
+        if left[0].lower() in {"at the time", "and at the time"} and "moment" in left[1] and right[0] == "that":
+            right[1:] = ["celui-là", "ese"]
+        if words[i]["strong"] == "G4100" and right[0] == "on":
+            right[1:] = ["en", "en"]
+        if right[0] == "and its daughters" and left[0][0].isupper():
+            right[1:] = ["et ses villages", "y sus aldeas"]
         if i and row[i - 1] and [row[i - 1][0], left[0], right[0]] == ["what", "is to me", "and to you"]:
             address = {"HC/R/Sp2fs": ("avec toi", "contigo"), "HC/R/Sp2mp": ("avec vous", "con vosotros")}
             if pair := address.get(words[i + 1]["morph"]):
@@ -1018,7 +1122,7 @@ def agree_articles(words, row):
         plural = word["morph"][3] == "P"
         masculine, feminine = forms[2:] if plural else forms[:2]
         article[1] = feminine[0] if gender[0] == "f" else masculine[0]
-        article[2] = feminine[1] if gender[1] == "f" and es not in STRESSED_A else masculine[1]
+        article[2] = feminine[1] if gender[1] == "f" and es.split()[0] not in STRESSED_A else masculine[1]
         if not plural and ELISION.match(fr):
             article[1] = {"the": "l’", "of the": "de l’", "to the": "à l’"}[sense]
 
@@ -1129,6 +1233,9 @@ def build_book(book, index, entries, counts):
                     right[0] = joined
                     counts["step"] -= 1
                     counts["reviewed_en"] += 1
+                if left[0].lower() == "in-" and right[0].lower() == "deed" and len(left) == len(right) == 1:
+                    left.extend(("en", "en"))
+                    right.extend(("effet", "efecto"))
                 if left == ["there-"] and right in (["-fore"], ["fore"]):
                     left[:] = ["for", "pour", "por"]
                     right[:] = ["this reason", "cette raison", "esta razón"]

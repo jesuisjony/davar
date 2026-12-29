@@ -1,0 +1,42 @@
+import json
+
+import pytest
+
+from scripts.dict.build_contextual_glosses import INTERLINEAR, translate
+
+
+@pytest.mark.parametrize(
+    "strong,morph,en,pair",
+    [
+        ("H2493", "ANcmsd/Td", "dream the", ("le rêve", "el sueño")),
+        ("Hk/H1697", "HR/Ncmsc/Sp2ms", "according to your word", ("selon ta parole", "según tu palabra")),
+        ("Hk/H1697", "HR/Ncmsc/Sp2ms", "according to my word", None),
+        ("H776", "HNcbsc/Sd", "land of towards", ("vers le pays de", "hacia la tierra de")),
+        ("G5485", "N-DSF", "by grace", ("par la grâce", "por la gracia")),
+        ("G5485", "N-GSF", "by grace", None),
+        ("G3475", "N-DSM-P", "for Moses", ("pour Moïse", "para Moisés")),
+    ],
+)
+def test_contextual_prepositions(strong, morph, en, pair):
+    assert translate({"strong": strong, "morph": morph}, en, {}) == pair
+
+
+def test_split_adverb_keeps_both_indices():
+    genesis = json.loads((INTERLINEAR / "books/genesis.json").read_bytes())
+    row = genesis["18:15"]
+    start = row.index(["In-", "en", "en"])
+    assert row[start + 1] == ["deed", "effet", "efecto"]
+
+
+@pytest.mark.parametrize(
+    "book,verse,index,expected",
+    [
+        ("acts", "11:17", 13, ["on", "en", "en"]),
+        ("deuteronomy", "3:8", 2, ["that", "celui-là", "ese"]),
+        ("chronicles1", "7:29", 6, ["and its daughters", "et ses villages", "y sus aldeas"]),
+        ("romans", "2:1", 14, ["yourself", "toi-même", "a ti mismo"]),
+    ],
+)
+def test_phrase_sense_at_source_position(book, verse, index, expected):
+    rows = json.loads((INTERLINEAR / f"books/{book}.json").read_bytes())
+    assert rows[verse][index] == expected
