@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.89.0](https://github.com/jesuisjony/davar/compare/v1.88.0...v1.89.0) (2026-12-29)
+
+
+### Features
+
+* **interlinear:** extend French and Spanish contextual coverage past 90% in both testaments ([#747](https://github.com/jesuisjony/davar/issues/747)) ([c72c243](https://github.com/jesuisjony/davar/commit/c72c243f89a964fcd2eeb80e21eb3ada2d8f42c2)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
+
+### Bug Fixes
+
+* **hutter:** restore 674 printed readings in Mark ([#746](https://github.com/jesuisjony/davar/issues/746)) ([34639c2](https://github.com/jesuisjony/davar/commit/34639c22bfaecacaac3431501b654b06ae9de253))
+
 ## [1.88.0](https://github.com/jesuisjony/davar/compare/v1.87.0...v1.88.0) (2026-12-29)
 
 
