@@ -340,6 +340,38 @@ def test_batch_eleven_preserves_printed_repetitions_and_verse_boundaries_in_acts
     assert text(28, 31).endswith("בכל בטחון ולא יכלא׃")
 
 
+def test_batch_twelve_preserves_printed_repetitions_and_verse_boundaries_in_matthew():
+    source = dict(verses(read(ROOT / SOURCE / "matthew.json")))
+
+    def text(chapter, verse):
+        return re.sub(r"[\u0591-\u05bd\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert "לך לך אחרי השטן" in text(4, 10)
+    assert text(5, 18).startswith("אמן אמן")
+    assert "כן כן אין אין" in text(5, 37)
+    assert "אדני אדני" in text(7, 21)
+    assert "אדני אדני" in text(7, 22)
+    assert text(8, 1).endswith("הלכו אחריו עם רב׃")
+    assert text(8, 2).startswith("והנה מצורע")
+    assert "כי־לא נראתה ולא נראתה" in text(9, 33)
+    assert text(9, 34).startswith("והמפרשים אמרו בשר")
+    assert text(11, 2).count("שלח") == 1
+    assert text(15, 31).startswith("וירפא אותם")
+    assert "לך־לך" in text(19, 21)
+    assert "איש איש" in text(20, 9)
+    assert "איש איש" not in text(20, 10)
+    assert text(23, 7).endswith("רבי רבי׃")
+    assert text(23, 37).startswith("ירושלים ירושלים")
+    assert "לכן לכן" in text(25, 9)
+    assert text(25, 27).endswith("את־אשר לי בתרבית׃")
+    assert "(בזכריהו)" in text(27, 9)
+    assert text(27, 46).count("אלי אלי") == 2
+    assert "הנה הנה" in text(28, 11)
+    assert text(28, 15).endswith("עד־היום הזה׃")
+    assert "(וכאשר שלחני אבי" in text(28, 18)
+    assert text(28, 20).endswith("עד־תכלית העולם אמן׃")
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
