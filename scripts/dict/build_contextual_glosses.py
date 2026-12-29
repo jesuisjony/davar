@@ -35,6 +35,48 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("exodus", 4, 7, 10): ("et il l’a fait sortir", "y la sacó"),
+    ("exodus", 4, 7, 13): ("elle était revenue", "había vuelto"),
+    ("ezekiel", 42, 5, 5): ("elles occupaient", "ocupaban"),
+    ("ezekiel", 42, 5, 6): ("galeries", "galerías"),
+    ("acts", 15, 30, 12): ("ils ont remis", "entregaron"),
+    ("genesis", 29, 17, 1): ("et les yeux de", "y los ojos de"),
+    ("revelation", 11, 14, 3): ("le", "el"),
+    ("revelation", 11, 14, 4): ("deuxième", "segundo"),
+    ("revelation", 11, 14, 5): ("est passé", "ha pasado"),
+    ("revelation", 11, 14, 9): ("le", "el"),
+    ("revelation", 11, 14, 10): ("troisième", "tercero"),
+    ("psalms", 42, 9, 10): ("au Dieu de", "al Dios de"),
+    ("psalms", 78, 60, 6): ("parmi les hommes", "entre los hombres"),
+    ("genesis", 47, 17, 17): ("avec de la nourriture", "con comida"),
+    ("joshua", 15, 21, 3): ("à l’extrémité", "en el extremo"),
+    ("matthew", 27, 4, 6): ("eux", "ellos"),
+    ("revelation", 12, 4, 7): ("tiers", "tercio"),
+    ("hebrews", 2, 14, 13): ("aux", "de las"),
+    ("hebrews", 2, 14, 14): ("mêmes choses", "mismas cosas"),
+    ("leviticus", 4, 27, 9): ("un", "uno"),
+    ("esther", 1, 12, 14): ("brûlait", "ardía"),
+    ("exodus", 30, 13, 9): ("selon le sicle de", "según el siclo de"),
+    ("timothy1", 3, 8, 7): ("au vin", "al vino"),
+    ("kings2", 3, 25, 4): ("parcelle de terre", "parcela de tierra"),
+    ("kings2", 3, 25, 9): ("et ils l’ont remplie", "y la llenaron"),
+    ("kings2", 3, 25, 23): ("et ils l’ont entourée", "y la rodearon"),
+    ("kings2", 3, 25, 24): ("les frondeurs", "los honderos"),
+    ("kings2", 3, 25, 25): ("et ils l’ont frappée", "y la golpearon"),
+    ("romans", 3, 24, 1): ("étant justifiés", "siendo justificados"),
+    ("romans", 3, 24, 2): ("gratuitement", "gratuitamente"),
+    ("romans", 3, 24, 3): ("par", "por"),
+    ("romans", 3, 24, 4): ("sa", "su"),
+    ("romans", 3, 24, 9): ("qui", "que"),
+    ("romans", 3, 24, 10): ("est en", "está en"),
+    ("romans", 14, 10, 4): ("juges-tu", "juzgas"),
+    ("romans", 14, 10, 12): ("méprises-tu", "menosprecias"),
+    ("romans", 14, 10, 18): ("nous comparaîtrons devant", "compareceremos ante"),
+    ("john1", 3, 1, 19): ("connaît", "conoce"),
+    ("john1", 3, 1, 20): ("nous", "nos"),
+    ("luke", 24, 17, 11): ("entre", "entre"),
+    ("luke", 24, 17, 12): ("vous", "vosotros"),
+    ("luke", 22, 6, 5): ("opportunité", "oportunidad"),
     ("samuel2", 19, 18, 10): ("plus dix", "más diez"),
     ("chronicles1", 25, 22, 7): ("dix", "diez"),
     ("ezekiel", 43, 17, 2): ("mesure quatorze", "mide catorce"),
@@ -335,9 +377,106 @@ CARDINALS = {
     "seventy": ("soixante-dix", "setenta"),
     "eighty": ("quatre-vingts", "ochenta"),
     "ninety": ("quatre-vingt-dix", "noventa"),
+    "a hundred": ("cent", "cien"),
+    "a thousand": ("mille", "mil"),
+    "two thousand": ("deux mille", "dos mil"),
+    "three thousand": ("trois mille", "tres mil"),
+    "four thousand": ("quatre mille", "cuatro mil"),
+    "five thousand": ("cinq mille", "cinco mil"),
+    "ten thousand": ("dix mille", "diez mil"),
+    "eleven": ("onze", "once"),
+    "thirteen": ("treize", "trece"),
+    "fourteen": ("quatorze", "catorce"),
+    "fifteen": ("quinze", "quince"),
+    "sixteen": ("seize", "dieciséis"),
+    "seventeen": ("dix-sept", "diecisiete"),
+    "eighteen": ("dix-huit", "dieciocho"),
+    "nineteen": ("dix-neuf", "diecinueve"),
     "thousand": ("mille", "mil"),
 }
 ADJECTIVES = {
+    "better": (("meilleur", "mejor"), ("meilleure", "mejor")),
+    "greater": (("plus grand", "mayor"), ("plus grande", "mayor")),
+    "stronger": (("plus fort", "más fuerte"), ("plus forte", "más fuerte")),
+    "fruitful": (("fécond", "fecundo"), ("féconde", "fecunda")),
+    "faithless": (("infidèle", "infiel"), ("infidèle", "infiel")),
+    "desolate": (("dévasté", "desolado"), ("dévastée", "desolada")),
+    "violent": (("violent", "violento"), ("violente", "violenta")),
+    "profane": (("profane", "profano"), ("profane", "profana")),
+    "unfaithful": (("infidèle", "infiel"), ("infidèle", "infiel")),
+    "unrighteous": (("injuste", "injusto"), ("injuste", "injusta")),
+    "unjust": (("injuste", "injusto"), ("injuste", "injusta")),
+    "just": (("juste", "justo"), ("juste", "justa")),
+    "fearful": (("craintif", "temeroso"), ("craintive", "temerosa")),
+    "distant": (("lointain", "lejano"), ("lointaine", "lejana")),
+    "near": (("proche", "cercano"), ("proche", "cercana")),
+    "dry": (("sec", "seco"), ("sèche", "seca")),
+    "broad": (("large", "ancho"), ("large", "ancha")),
+    "crooked": (("tortueux", "torcido"), ("tortueuse", "torcida")),
+    "straight": (("droit", "recto"), ("droite", "recta")),
+    "sharp": (("tranchant", "afilado"), ("tranchante", "afilada")),
+    "hungry": (("affamé", "hambriento"), ("affamée", "hambrienta")),
+    "silent": (("silencieux", "silencioso"), ("silencieuse", "silenciosa")),
+    "merciful": (("miséricordieux", "misericordioso"), ("miséricordieuse", "misericordiosa")),
+    "gentle": (("doux", "manso"), ("douce", "mansa")),
+    "angry": (("irrité", "enojado"), ("irritée", "enojada")),
+    "deep": (("profond", "profundo"), ("profonde", "profunda")),
+    "dark": (("sombre", "oscuro"), ("sombre", "oscura")),
+    "heavy": (("lourd", "pesado"), ("lourde", "pesada")),
+    "sure": (("certain", "seguro"), ("certaine", "segura")),
+    "afraid": (("effrayé", "asustado"), ("effrayée", "asustada")),
+    "foreign": (("étranger", "extranjero"), ("étrangère", "extranjera")),
+    "uncertain": (("incertain", "incierto"), ("incertaine", "incierta")),
+    "many": (("nombreux", "mucho"), ("nombreuses", "mucha")),
+    "numerous": (("nombreux", "numeroso"), ("nombreuses", "numerosa")),
+    "upright": (("intègre", "recto"), ("intègre", "recta")),
+    "barren": (("stérile", "estéril"), ("stérile", "estéril")),
+    "lame": (("boiteux", "cojo"), ("boiteuse", "coja")),
+    "deaf": (("sourd", "sordo"), ("sourde", "sorda")),
+    "mute": (("muet", "mudo"), ("muette", "muda")),
+    "uncircumcised": (("incirconcis", "incircunciso"), ("incirconcise", "incircuncisa")),
+    "sick": (("malade", "enfermo"), ("malade", "enferma")),
+    "guilty": (("coupable", "culpable"), ("coupable", "culpable")),
+    "perfect": (("parfait", "perfecto"), ("parfaite", "perfecta")),
+    "false": (("faux", "falso"), ("fausse", "falsa")),
+    "weak": (("faible", "débil"), ("faible", "débil")),
+    "cold": (("froid", "frío"), ("froide", "fría")),
+    "black": (("noir", "negro"), ("noire", "negra")),
+    "red": (("rouge", "rojo"), ("rouge", "roja")),
+    "long": (("long", "largo"), ("longue", "larga")),
+    "hidden": (("caché", "oculto"), ("cachée", "oculta")),
+    "needy": (("indigent", "necesitado"), ("indigente", "necesitada")),
+    "blessed": (("béni", "bendito"), ("bénie", "bendita")),
+    "known": (("connu", "conocido"), ("connue", "conocida")),
+    "possible": (("possible", "posible"), ("possible", "posible")),
+    "bad": (("mauvais", "malo"), ("mauvaise", "mala")),
+    "large": (("grand", "grande"), ("grande", "grande")),
+    "humble": (("humble", "humilde"), ("humble", "humilde")),
+    "ready": (("prêt", "listo"), ("prête", "lista")),
+    "strange": (("étrange", "extraño"), ("étrange", "extraña")),
+    "whole": (("entier", "entero"), ("entière", "entera")),
+    "afflicted": (("affligé", "afligido"), ("affligée", "afligida")),
+    "alive": (("vivant", "vivo"), ("vivante", "viva")),
+    "bitter": (("amer", "amargo"), ("amère", "amarga")),
+    "foolish": (("insensé", "necio"), ("insensée", "necia")),
+    "heavenly": (("céleste", "celestial"), ("céleste", "celestial")),
+    "naked": (("nu", "desnudo"), ("nue", "desnuda")),
+    "spiritual": (("spirituel", "espiritual"), ("spirituelle", "espiritual")),
+    "precious": (("précieux", "precioso"), ("précieuse", "preciosa")),
+    "complete": (("complet", "completo"), ("complète", "completa")),
+    "innocent": (("innocent", "inocente"), ("innocente", "inocente")),
+    "free": (("libre", "libre"), ("libre", "libre")),
+    "alone": (("seul", "solo"), ("seule", "sola")),
+    "worthy": (("digne", "digno"), ("digne", "digna")),
+    "white": (("blanc", "blanco"), ("blanche", "blanca")),
+    "blind": (("aveugle", "ciego"), ("aveugle", "ciega")),
+    "tenth": (("dixième", "décimo"), ("dixième", "décima")),
+    "ninth": (("neuvième", "noveno"), ("neuvième", "novena")),
+    "eighth": (("huitième", "octavo"), ("huitième", "octava")),
+    "seventh": (("septième", "séptimo"), ("septième", "séptima")),
+    "sixth": (("sixième", "sexto"), ("sixième", "sexta")),
+    "fifth": (("cinquième", "quinto"), ("cinquième", "quinta")),
+    "fourth": (("quatrième", "cuarto"), ("quatrième", "cuarta")),
     "great": (("grand", "grande"), ("grande", "grande")),
     "good": (("bon", "bueno"), ("bonne", "buena")),
     "holy": (("saint", "santo"), ("sainte", "santa")),
@@ -382,19 +521,44 @@ def adjective(morph, sense):
         return CARDINALS[sense]
     if sense not in ADJECTIVES:
         return
-    if re.fullmatch(r"A-.[SP][MFN]", morph):
+    if re.fullmatch(r"A-.[SP][MFN](?:-C)?", morph):
         plural, feminine = morph[3] == "P", morph[4] == "F"
     elif match := re.fullmatch(r"H(?:Td/)?A[ao]([mf])([sp])[ac]", morph):
         plural, feminine = match[2] == "p", match[1] == "f"
     else:
         return
+    if sense in {"many", "numerous"} and not plural:
+        return
     fr, es = ADJECTIVES[sense][feminine]
     if plural:
         if not fr.endswith(("x", "s")):
             fr += "x" if fr.endswith("eau") else "s"
-        es = "jóvenes" if es == "joven" else es + ("es" if es == "fiel" else "s")
+        es = "jóvenes" if es == "joven" else es + ("es" if es.endswith(("l", "r")) else "s")
         return fr, es
     return fr, es
+
+
+def adjective_phrase(morph, sense):
+    prefix, _, root = sense.partition(" ")
+    if prefix not in {"is", "are", "was", "were"}:
+        return
+    if root in CARDINALS and morph.startswith("HAc"):
+        fr, es = CARDINALS[root]
+    elif root in ADJECTIVES and (pair := adjective(morph, root)):
+        fr, es = pair
+    else:
+        return
+    temporary = root in {"ready", "sick", "dead", "alive", "empty", "naked", "angry", "afraid", "hidden"}
+    verb_fr, verb_es = {
+        "is": ("est", "está" if temporary else "es"),
+        "are": ("sont", "están" if temporary else "son"),
+        "was": ("était", "estaba" if temporary else "era"),
+        "were": ("étaient", "estaban" if temporary else "eran"),
+    }[prefix]
+    if root == "near":
+        es = "cerca"
+        verb_es = {"is": "está", "are": "están", "was": "estaba", "were": "estaban"}[prefix]
+    return f"{verb_fr} {fr}", f"{verb_es} {es}"
 
 
 def noun_forms():
@@ -452,6 +616,8 @@ def noun_phrase(strong, morph, sense):
         return
     gender, fr, es = form
     vowel = ELISION.match(fr)
+    if construct and prep in {"in", "for", "by", "like"} and not article:
+        article = "the"
     if owner:
         _, masculine, feminine, det = owner
         if plural:
@@ -485,7 +651,8 @@ def noun_phrase(strong, morph, sense):
             fr = "d’" + fr[3:]
         elif pf == "de" and not article and vowel:
             fr = "d’" + fr[3:]
-        es = es.replace("de el ", "del ").replace("a el ", "al ")
+        es = re.sub(r"^de el ", "del ", es)
+        es = re.sub(r"^a el ", "al ", es)
     if construct:
         return fr + " de", es + " de"
     return fr, es
@@ -534,6 +701,8 @@ def translate(word, en, entries):
             ("was ", "était ", "era "), ("were ", "étaient ", "eran "),
         ):
             if sense.startswith(prefix) and (pair := noun_phrase(strong, morph, sense[len(prefix):])):
+                if pair[1].startswith("en "):
+                    es = {"es ": "está ", "son ": "están ", "era ": "estaba ", "eran ": "estaban "}.get(es, es)
                 return fr + pair[0], es + pair[1]
     if sense.startswith("and ") and word["strong"].startswith("Hc/"):
         root = {
@@ -602,6 +771,13 @@ def agree_neighbors(words, row):
                 right[1:] = pair
         if left[1] == "de" and re.match("[AEIOUÉ]", right[1]) and right[0][0].isupper():
             left[1] = "d’"
+        if words[i]["strong"] == "G3588" and words[i + 1]["strong"] == "G3759" and left[0].lower() == "the":
+            left[1:] = ["le", "el"]
+        if words[i]["strong"] == "H3605" and left[0].lower() == "all":
+            if right[1:] == ["habitants de", "habitantes de"]:
+                left[1:] = ["tous les", "todos los"]
+            elif right[1:] == ["ses ustensiles", "sus utensilios"]:
+                left[1:] = ["tous", "todos"]
         if words[i]["strong"].split("/")[-1] == "H3605" and right[0].lower().startswith("the "):
             fr = re.sub(r"^(le |la |les |l’)", "", right[1].lower())
             es = re.sub(r"^(el |la |los |las )", "", right[2].lower())
@@ -726,6 +902,7 @@ def build_book(book, index, entries, counts):
                     name_phrase(word["strong"], word["morph"], en)
                     or verb_phrase(word["morph"], en.lower())
                     or particle_phrase(*form)
+                    or adjective_phrase(word["morph"], en.lower())
                 )
             en = REVIEWED_EN.get(ref, en)
             counts["reviewed_en" if ref in REVIEWED_EN else "step"] += 1

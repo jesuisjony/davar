@@ -47,7 +47,7 @@ STRONG_STEMS = {
 }
 THIRD_PERSON_STEMS = {
     "medir": "mid", "advertir": "advirt", "morir": "mur", "servir": "sirv", "repetir": "repit",
-    "despedir": "despid", "perseguir": "persigu", "concebir": "concib",
+    "despedir": "despid", "seguir": "sigu", "perseguir": "persigu", "concebir": "concib",
 }
 
 
@@ -113,6 +113,16 @@ def imperfect_es(verb, person):
 
 
 PRESENT = {
+    "have": ("ai as a avons avez ont", "tengo tienes tiene tenemos tenéis tienen"),
+    "abide": ("demeure demeures demeure demeurons demeurez demeurent", "permanezco permaneces permanece permanecemos permanecéis permanecen"),
+    "exhort": ("exhorte exhortes exhorte exhortons exhortez exhortent", "exhorto exhortas exhorta exhortamos exhortáis exhortan"),
+    "hope": ("espère espères espère espérons espérez espèrent", "espero esperas espera esperamos esperáis esperan"),
+    "follow": ("suis suis suit suivons suivez suivent", "sigo sigues sigue seguimos seguís siguen"),
+    "desire": ("désire désires désire désirons désirez désirent", "deseo deseas desea deseamos deseáis desean"),
+    "command": ("ordonne ordonnes ordonne ordonnons ordonnez ordonnent", "ordeno ordenas ordena ordenamos ordenáis ordenan"),
+    "send": ("envoie envoies envoie envoyons envoyez envoient", "envío envías envía enviamos enviáis envían"),
+    "pray": ("prie pries prie prions priez prient", "oro oras ora oramos oráis oran"),
+    "enter": ("entre entres entre entrons entrez entrent", "entro entras entra entramos entráis entran"),
     "be able": ("peux peux peut pouvons pouvez peuvent", "puedo puedes puede podemos podéis pueden"),
     "be afraid": ("ai as a avons avez ont", "tengo tienes tiene tenemos tenéis tienen"),
     "rejoice": ("réjouis réjouis réjouit réjouissons réjouissez réjouissent", "alegro alegras alegra alegramos alegráis alegran"),
@@ -157,9 +167,9 @@ PRESENT = {
 }
 THIRD_PERSON = {
     re.sub(r"^\w+", lambda m: m[0] + ("es" if m[0].endswith(("o", "ch", "s")) else "s"), base): BASE[base]
-    for base in PRESENT if not base.startswith("be ")
+    for base in PRESENT if not base.startswith("be ") and base != "have"
 }
-
+THIRD_PERSON["has"] = BASE["have"]
 
 DIRECT_OBJECTS = {
     "put", "give", "make", "do", "send", "bring", "take", "kill", "eat", "strike",
@@ -278,6 +288,147 @@ CLAUSE = re.compile(
 )
 
 
+IMPERATIVES = {
+    "abide": (("demeure", "permanece"), ("demeurez", "permaneced")),
+    "allow": (("permets", "permite"), ("permettez", "permitid")),
+    "arise": (("lève-toi", "levántate"), ("levez-vous", "levantaos")),
+    "ascribe": (("attribue", "atribuye"), ("attribuez", "atribuid")),
+    "ask": (("demande", "pide"), ("demandez", "pedid")),
+    "awake": (("réveille-toi", "despierta"), ("réveillez-vous", "despertad")),
+    "be": (("sois", "sé"), ("soyez", "sed")),
+    "be strong": (("sois fort", "sé fuerte"), ("soyez forts", "sed fuertes")),
+    "believe": (("crois", "cree"), ("croyez", "creed")),
+    "beware": (("prends garde", "ten cuidado"), ("prenez garde", "tened cuidado")),
+    "bless": (("bénis", "bendice"), ("bénissez", "bendecid")),
+    "bring": (("apporte", "trae"), ("apportez", "traed")),
+    "bring near": (("approche", "acerca"), ("approchez", "acercad")),
+    "bring out": (("fais sortir", "saca"), ("faites sortir", "sacad")),
+    "call": (("appelle", "llama"), ("appelez", "llamad")),
+    "cease": (("cesse", "cesa"), ("cessez", "cesad")),
+    "come": (("viens", "ven"), ("venez", "venid")),
+    "come up": (("monte", "sube"), ("montez", "subid")),
+    "command": (("ordonne", "ordena"), ("ordonnez", "ordenad")),
+    "consecrate": (("consacre", "consagra"), ("consacrez", "consagrad")),
+    "consider": (("considère", "considera"), ("considérez", "considerad")),
+    "crucify": (("crucifie", "crucifica"), ("crucifiez", "crucificad")),
+    "cry out": (("crie", "grita"), ("criez", "gritad")),
+    "declare": (("déclare", "declara"), ("déclarez", "declarad")),
+    "depart": (("pars", "vete"), ("partez", "idos")),
+    "draw near": (("approche-toi", "acércate"), ("approchez-vous", "acercaos")),
+    "drink": (("bois", "bebe"), ("buvez", "bebed")),
+    "dwell": (("habite", "habita"), ("habitez", "habitad")),
+    "eat": (("mange", "come"), ("mangez", "comed")),
+    "enter": (("entre", "entra"), ("entrez", "entrad")),
+    "fear": (("crains", "teme"), ("craignez", "temed")),
+    "fill": (("remplis", "llena"), ("remplissez", "llenad")),
+    "flee": (("fuis", "huye"), ("fuyez", "huid")),
+    "follow": (("suis", "sigue"), ("suivez", "seguid")),
+    "forgive": (("pardonne", "perdona"), ("pardonnez", "perdonad")),
+    "gather": (("rassemble", "reúne"), ("rassemblez", "reunid")),
+    "give": (("donne", "da"), ("donnez", "dad")),
+    "give ear": (("prête l’oreille", "presta oído"), ("prêtez l’oreille", "prestad oído")),
+    "give thanks": (("rends grâce", "da gracias"), ("rendez grâce", "dad gracias")),
+    "go": (("va", "ve"), ("allez", "id")),
+    "go down": (("descends", "baja"), ("descendez", "bajad")),
+    "go out": (("sors", "sal"), ("sortez", "salid")),
+    "greet": (("salue", "saluda"), ("saluez", "saludad")),
+    "have mercy on": (("aie pitié de", "ten misericordia de"), ("ayez pitié de", "tened misericordia de")),
+    "hear": (("écoute", "oye"), ("écoutez", "oíd")),
+    "help": (("aide", "ayuda"), ("aidez", "ayudad")),
+    "honor": (("honore", "honra"), ("honorez", "honrad")),
+    "hurry": (("hâte-toi", "date prisa"), ("hâtez-vous", "daos prisa")),
+    "incline": (("incline", "inclina"), ("inclinez", "inclinad")),
+    "judge": (("juge", "juzga"), ("jugez", "juzgad")),
+    "keep": (("garde", "guarda"), ("gardez", "guardad")),
+    "know": (("sache", "sabe"), ("sachez", "sabed")),
+    "leave": (("laisse", "deja"), ("laissez", "dejad")),
+    "let go": (("relâche", "suelta"), ("relâchez", "soltad")),
+    "lift up": (("lève", "alza"), ("levez", "alzad")),
+    "listen": (("écoute", "escucha"), ("écoutez", "escuchad")),
+    "listen to": (("écoute", "escucha"), ("écoutez", "escuchad")),
+    "live": (("vis", "vive"), ("vivez", "vivid")),
+    "look": (("regarde", "mira"), ("regardez", "mirad")),
+    "love": (("aime", "ama"), ("aimez", "amad")),
+    "make": (("fais", "haz"), ("faites", "haced")),
+    "open": (("ouvre", "abre"), ("ouvrez", "abrid")),
+    "pass over": (("traverse", "cruza"), ("traversez", "cruzad")),
+    "pay attention": (("sois attentif", "presta atención"), ("soyez attentifs", "prestad atención")),
+    "perform": (("accomplis", "realiza"), ("accomplissez", "realizad")),
+    "pray": (("prie", "ora"), ("priez", "orad")),
+    "prepare": (("prépare", "prepara"), ("préparez", "preparad")),
+    "proclaim": (("proclame", "proclama"), ("proclamez", "proclamad")),
+    "prophesy": (("prophétise", "profetiza"), ("prophétisez", "profetizad")),
+    "put": (("mets", "pon"), ("mettez", "poned")),
+    "receive": (("reçois", "recibe"), ("recevez", "recibid")),
+    "rejoice": (("réjouis-toi", "alégrate"), ("réjouissez-vous", "alegraos")),
+    "remain": (("reste", "permanece"), ("restez", "permaneced")),
+    "remember": (("souviens-toi", "recuerda"), ("souvenez-vous", "recordad")),
+    "remove": (("enlève", "quita"), ("enlevez", "quitad")),
+    "repent": (("repens-toi", "arrepiéntete"), ("repentez-vous", "arrepentíos")),
+    "rise up": (("lève-toi", "levántate"), ("levez-vous", "levantaos")),
+    "save": (("sauve", "salva"), ("sauvez", "salvad")),
+    "say": (("dis", "di"), ("dites", "decid")),
+    "see": (("vois", "mira"), ("voyez", "mirad")),
+    "seek": (("cherche", "busca"), ("cherchez", "buscad")),
+    "send": (("envoie", "envía"), ("envoyez", "enviad")),
+    "serve": (("sers", "sirve"), ("servez", "servid")),
+    "set": (("mets", "pon"), ("mettez", "poned")),
+    "shout for joy": (("pousse un cri de joie", "grita de alegría"), ("poussez des cris de joie", "gritad de alegría")),
+    "show": (("montre", "muestra"), ("montrez", "mostrad")),
+    "sing": (("chante", "canta"), ("chantez", "cantad")),
+    "sing praises": (("chante des louanges", "canta alabanzas"), ("chantez des louanges", "cantad alabanzas")),
+    "sit": (("assieds-toi", "siéntate"), ("asseyez-vous", "sentaos")),
+    "speak": (("parle", "habla"), ("parlez", "hablad")),
+    "stand": (("tiens-toi debout", "ponte en pie"), ("tenez-vous debout", "poneos en pie")),
+    "stretch out": (("étends", "extiende"), ("étendez", "extended")),
+    "summon": (("convoque", "convoca"), ("convoquez", "convocad")),
+    "take": (("prends", "toma"), ("prenez", "tomad")),
+    "take courage": (("prends courage", "cobra ánimo"), ("prenez courage", "cobrad ánimo")),
+    "take heed": (("prends garde", "ten cuidado"), ("prenez garde", "tened cuidado")),
+    "tell": (("dis", "di"), ("dites", "decid")),
+    "trust": (("aie confiance", "confía"), ("ayez confiance", "confiad")),
+    "turn back": (("reviens", "vuelve"), ("revenez", "volved")),
+    "wail": (("lamente-toi", "laméntate"), ("lamentez-vous", "lamentaos")),
+    "wait": (("attends", "espera"), ("attendez", "esperad")),
+    "walk": (("marche", "camina"), ("marchez", "caminad")),
+    "watch": (("veille", "vela"), ("veillez", "velad")),
+    "weep": (("pleure", "llora"), ("pleurez", "llorad")),
+    "write": (("écris", "escribe"), ("écrivez", "escribid")),
+}
+
+
+def bare_verb(morph, sense):
+    aux, _, root = sense.partition(" ")
+    if match := re.fullmatch(r"V-2?([PRAIF])[ADNM]I-([123])([SP])", morph):
+        tense, person, number = match.groups()
+        index = int(person) - 1 + (3 if number == "P" else 0)
+        if tense in ("P", "R"):
+            verb = THIRD_PERSON.get(sense) if index == 2 else BASE.get(sense)
+            if verb and verb.base in PRESENT:
+                return conjugate(verb, index, "", "present", False)
+        if tense == "A" and sense in PAST:
+            return conjugate(PAST[sense], index, "", "past", False)
+        if tense == "I" and sense in PAST:
+            return conjugate(PAST[sense], index, "", "imperfect", False)
+        if tense == "F" and aux in ("will", "shall") and root in BASE:
+            return conjugate(BASE[root], index, "", aux, False)
+        if tense in ("R", "A") and aux in ("has", "have") and root in PARTICIPLE:
+            return conjugate(PARTICIPLE[root], index, "", aux, False)
+    elif match := re.fullmatch(r"[HA](?:C/)?V.r[mfc]([sp])[ac]", morph):
+        if aux in ("is", "am", "was") and match[1] == "s":
+            index = 0 if aux == "am" else 2
+        elif aux in ("are", "were") and match[1] == "p":
+            index = 5
+        else:
+            return
+    else:
+        return
+    if aux in ("was", "were") and root in PROGRESSIVE:
+        return conjugate(PROGRESSIVE[root], index, "", "imperfect", False)
+    if aux in ("is", "are", "am") and root in PROGRESSIVE and PROGRESSIVE[root].base in PRESENT:
+        return conjugate(PROGRESSIVE[root], index, "", "present", False)
+
+
 def verb_phrase(morph, sense):
     if not re.match(r"^(?:[HA](?:[^/]+/)*V|V-)", morph):
         return
@@ -307,6 +458,9 @@ def verb_phrase(morph, sense):
         fr = v.fr.replace(v.fr.split()[0], v.fr_participle, 1)
         es = v.es.replace(v.es.split()[0], v.es_participle, 1)
         return "ayant " + fr, "habiendo " + es
+    if imperative := re.fullmatch(r"(?:V-2?[AP][ADNM]M-2|[HA](?:C/)?V.v2[mfc])([SsPp])", morph):
+        if forms := IMPERATIVES.get(sense.removeprefix("do ")):
+            return forms[imperative[1].lower() == "p"]
     if clause := CLAUSE.fullmatch(sense):
         subject, tense, negative, root = clause.groups()
         if tense in ("am", "is", "are", "was", "were") and root in ("afraid", "able"):
@@ -332,6 +486,8 @@ def verb_phrase(morph, sense):
         if not (person := subject_form(morph, subject)):
             return
         if v := forms.get(root):
+            if root == "had" and morph.startswith("V-I"):
+                tense = "imperfect"
             return conjugate(v, *person, tense or "past", negative)
         if tense in (None, "will", "shall", "had", "has", "have", "did"):
             stem, _, target = root.rpartition(" ")
@@ -345,3 +501,5 @@ def verb_phrase(morph, sense):
             if obj := object_pronouns(morph, v, target):
                 feminine = target == "her" or bool(re.search(r"/Sp[12]f[sp]$|/Sp3fp$", morph))
                 return conjugate(v, *person, tense or "past", negative, (*obj, feminine))
+    else:
+        return bare_verb(morph, sense)
