@@ -1107,11 +1107,20 @@ def raise_verb(gloss, previous, following):
 def revise_verbs(words, row):
     senses = [g[0].lower() if g else "" for g in row]
     for i, gloss in enumerate(row):
-        if not gloss or len(gloss) != 3 or "V" not in words[i]["morph"]:
+        if not gloss or len(gloss) != 3:
             continue
         sense = senses[i]
-        strong = words[i]["strong"].split("/")[-1]
         morph = words[i]["morph"]
+        if "V" not in morph:
+            if morph == "HNp" and sense.startswith("is ") and i and senses[i - 1] == "there":
+                if i + 1 < len(row) and senses[i + 1].startswith("in ") and len(row[i - 1]) == 3:
+                    row[i - 1][1:] = "là", "allí"
+                    gloss[2] = gloss[2].replace("es ", "está ", 1)
+            elif morph == "HR/Np" and sense.startswith("belong to ") and i >= 2 and senses[i - 2].endswith((" brother", " sister")):
+                gloss[1] = gloss[1].replace("appartiennent à ", "de ", 1)
+                gloss[2] = gloss[2].replace("pertenecen a ", "de ", 1)
+            continue
+        strong = words[i]["strong"].split("/")[-1]
         following = senses[i + 1:i + 4]
         previous = senses[max(0, i - 5):i]
         if morph.endswith("3fs") and sense.startswith("and it will ") and gloss[1].startswith("et il "):
@@ -1119,7 +1128,23 @@ def revise_verbs(words, row):
             if j is not None and words[j]["morph"].endswith("3fs") and row[j] and len(row[j]) == 3:
                 if senses[j].startswith(("it will ", "and it will ")) and row[j][1].startswith(("elle ", "et elle ")):
                     gloss[1] = gloss[1].replace("et il ", "et elle ", 1)
-        if strong == "G1911" and sense == "were breaking" and previous[-1:] == ["waves"]:
+        if strong == "H5927" and morph == "HVhi2ms" and sense == "you will take up":
+            gloss[1:] = "tu feras monter", "harás subir"
+        elif strong == "H3212" and sense.endswith(" brought") and following[:1] in (["him"], ["her"], ["them"]):
+            gloss[1] = gloss[1].replace("apporté", "conduit")
+        elif strong == "H1961" and sense == "i was" and following and re.fullmatch(r"HV.rmsa", words[i + 1]["morph"]):
+            gloss[2] = "estaba"
+        elif strong == "H1692" and sense == "it clings" and "my self" in following:
+            gloss[1] = "s’attache"
+            subject = row[i + 1 + following.index("my self")]
+            if len(subject) == 3:
+                subject[1:] = "mon âme", "mi alma"
+        elif strong == "H1692" and sense == "it clings" and following[:1] == ["my bones"]:
+            gloss[1:] = "s’attachent", "se apegan"
+        elif sense == "to keep" and following[:1] == ["exceedingly"] and words[i + 1]["strong"] == "H3966":
+            if len(row[i + 1]) == 3:
+                row[i + 1][1:] = "avec grand soin", "con mucho cuidado"
+        elif strong == "G1911" and sense == "were breaking" and previous[-1:] == ["waves"]:
             gloss[1:] = "se brisaient", "rompían"
         elif strong == "G5420" and sense in {"may be stopped", "will be stopped"}:
             gloss[1] = gloss[1].replace("cessé", "fermé" if "mouth" in previous else "étouffé")
