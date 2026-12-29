@@ -2,7 +2,7 @@ import { cleanLexicalText } from "@davar/shared/greekText";
 import type { RelatedGlossSource } from "@davar/shared/contextualRelationships";
 import { instanceSurface } from "@davar/shared/instanceSurface";
 import {
-  mapLexiconDefinitions,
+  localizedDefinitions,
   type LexiconDefinitionAsset,
   structureMappedDefinitions,
   type LexiconEntryAsset,
@@ -87,17 +87,6 @@ const resolveStrongKey = <T,>(
   }
 
   return null;
-};
-
-const localizedDefinitions = (
-  definitions: LexiconDefinitionAsset[] | undefined,
-  language: "en" | "es" | "he" | "fr",
-  frenchGloss?: string,
-): LexiconResponse["definitions"] => {
-  const rows = mapLexiconDefinitions(definitions, language);
-  if (rows.length || language !== "fr") return rows;
-  if (frenchGloss?.trim()) return [{ text: frenchGloss, language, source: "gloss" }];
-  return mapLexiconDefinitions(definitions, "en");
 };
 
 const toResponseFromAsset = (

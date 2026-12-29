@@ -236,6 +236,18 @@ export const mapLexiconDefinitions = (
 	return mapped.filter((item) => Boolean(item.text.trim()));
 };
 
+export const localizedDefinitions = (
+	definitions: LexiconDefinitionAsset[] | undefined,
+	language: "en" | "es" | "he" | "fr",
+	frenchGloss?: string,
+): DefinitionItem[] => {
+	const rows = mapLexiconDefinitions(definitions, language);
+	if (rows.length || language !== "fr") return rows;
+	if (frenchGloss?.trim())
+		return [{ text: frenchGloss, language, source: "gloss" }];
+	return mapLexiconDefinitions(definitions, "en");
+};
+
 /** Map lexicon assets then split into primary glosses vs secondary/study. */
 export const mapPartitionedLexiconDefinitions = (
 	definitions: RawDefinition[] | undefined,

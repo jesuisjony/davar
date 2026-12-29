@@ -3,7 +3,7 @@ import type { ScriptureSourceLanguage } from "../../../../shared/greekBesorah";
 import { instanceSurface } from "../../../../shared/instanceSurface";
 import {
 	mapStructuredLexiconDefinitions,
-	mapLexiconDefinitions,
+	localizedDefinitions,
 	type LexiconDefinitionAsset,
 	structureMappedDefinitions,
 	type LexiconEntryAsset,
@@ -174,18 +174,6 @@ export const getPolicyInstances = (
 		...(entry.oe_instances ?? []),
 		...(entry.nt_instances ?? []),
 	];
-
-const localizedDefinitions = (
-	definitions: LexiconDefinitionAsset[] | undefined,
-	language: DefinitionLanguage,
-	frenchGloss?: string,
-): DefinitionItem[] => {
-	const rows = mapLexiconDefinitions(definitions, language);
-	if (rows.length || language !== "fr") return rows;
-	if (frenchGloss?.trim())
-		return [{ text: frenchGloss, language, source: "gloss" }];
-	return mapLexiconDefinitions(definitions, "en");
-};
 
 const getRootEntry = (
 	rootStrong: string | undefined,
