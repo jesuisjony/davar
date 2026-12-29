@@ -681,35 +681,35 @@ const WordAnalysisBottomSheetComponent = (
   const dssStrongNumber = useMemo(() => {
     return resolveStrongNumber(word?.dssStrong, undefined);
   }, [word?.dssStrong]);
-  // Keep in sync with web/src/app/App.tsx transliteration selection logic.
   const wordTransliteration = useMemo(() => {
+    const select = (en?: string, es?: string, he?: string) => {
+      if (language === "he") return he;
+      if (language === "es") return es;
+      if (language === "fr") return en ?? es;
+      return en;
+    };
     const masoreticTranslit =
-      language === "en"
-        ? (word?.translit_en ?? lexiconEntry?.translit_en)
-        : language === "es"
-          ? (word?.translit_es ?? lexiconEntry?.translit_es)
-          : (word?.translit_he ?? lexiconEntry?.translit_he);
+      select(word?.translit_en, word?.translit_es, word?.translit_he) ??
+      select(
+        lexiconEntry?.translit_en,
+        lexiconEntry?.translit_es,
+        lexiconEntry?.translit_he,
+      );
 
     if (activeTab === "qumran") {
-      const qumranTranslitFromWord =
-        language === "en"
-          ? word?.dss_translit_en
-          : language === "es"
-            ? word?.dss_translit_es
-            : undefined;
+      const qumranTranslitFromWord = select(
+        word?.dss_translit_en,
+        word?.dss_translit_es,
+      );
       if (qumranTranslitFromWord) return qumranTranslitFromWord;
 
       if (dssStrongNumber && strongNumber && dssStrongNumber === strongNumber) {
         return masoreticTranslit;
       }
-      const strongTranslit =
-        language === "en"
-          ? dssLexiconEntry?.translit_en
-          : language === "es"
-            ? dssLexiconEntry?.translit_es
-            : undefined;
-      if (strongTranslit) return strongTranslit;
-      return undefined;
+      return select(
+        dssLexiconEntry?.translit_en,
+        dssLexiconEntry?.translit_es,
+      );
     }
     return masoreticTranslit;
   }, [
