@@ -40,3 +40,32 @@ def test_contextual_books_preserve_word_positions():
     assert john["1:3"][7] == ["came into being", "vint à l’existence", "llegó a existir"]
     assert genesis["1:2"][10] == ["was hovering", "planait", "se movía"]
     assert genesis["1:5"][-1] is None
+
+
+@pytest.mark.parametrize(
+    "strong,morph,en,expected",
+    [
+        ("G2889", "N-DSM", "world", ("monde", "mundo")),
+        ("G2889", "N-DSM", "of world", None),
+        ("H1121", "HNcmpc/Sp3ms", "his sons", ("ses fils", "sus hijos")),
+        ("H1121", "HNcmpc/Sp3ms", "my sons", None),
+        ("H8141", "HNcfsc/Sp1cp", "our year", ("notre année", "nuestro año")),
+        ("Hd/H376", "HTd/Ncmpa", "the men", ("les hommes", "los hombres")),
+        ("Hb/H3027", "HR/Ncbsc/Sp3ms", "in his hand", ("dans sa main", "en su mano")),
+        ("H6440", "HR/Ncbpc/Sp2mp", "before you", ("devant vous", "ante vosotros")),
+        ("H7969", "HAcfsa", "three", ("trois", "tres")),
+        ("G0040G", "A-APF", "holy", ("saintes", "santas")),
+    ],
+)
+def test_inflection(entries, strong, morph, en, expected):
+    assert translate({"strong": strong, "morph": morph}, en, entries) == expected
+
+
+def test_contextual_followup_passages():
+    john = json.loads((INTERLINEAR / "books/john.json").read_bytes())
+    genesis = json.loads((INTERLINEAR / "books/genesis.json").read_bytes())
+    for verse in [john["1:10"], genesis["1:10"], genesis["2:1"]]:
+        assert all(word and len(word) == 3 for word in verse)
+    assert john["1:10"][9][1:] == ["vint à l’existence", "llegó a existir"]
+    assert john["1:10"][15][1:] == ["reconnut", "reconoció"]
+    assert genesis["2:1"][4][1:] == ["leur armée", "su ejército"]

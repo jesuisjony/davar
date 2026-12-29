@@ -1,4 +1,5 @@
 import {
+	dictionaryGloss,
 	isLongDefinition,
 	isMatchingSense,
 	orderedSenses,
@@ -246,13 +247,15 @@ export function WordCard({
 			? context?.[`${verse.chapter}:${verse.verse}`]?.[wordIndex]
 			: undefined;
 	const contextualGloss = occurrenceGloss(occurrence, language);
-	const definitions = orderedSenses(
-		[...displayedData.meanings, ...displayedData.senseMeanings],
-		contextualGloss,
-	);
+	const dictionary = [
+		...displayedData.meanings,
+		...displayedData.senseMeanings,
+	];
+	const definitions = orderedSenses(dictionary, contextualGloss);
 	const senses = definitions.filter((value) => !isLongDefinition(value));
 	const gloss =
-		contextualGloss ?? (verse && !isLoading ? senses[0] : undefined);
+		contextualGloss ??
+		(verse && !isLoading ? dictionaryGloss(dictionary) : undefined);
 	const fullerMeaningItems = toMeaningItems(
 		orderedSenses([
 			...definitions.filter(isLongDefinition),
@@ -617,7 +620,7 @@ export function WordCard({
 			)}
 
 			{activeTab === "masoretic" ? (
-				<div className="space-y-6 text-center">
+				<div className="space-y-5 text-center">
 					<section className="space-y-3">
 						{isLoading && !definitions.length ? (
 							t("wordCard.loadingDefinitions")
@@ -731,7 +734,7 @@ export function WordCard({
 						) : null}
 					</section>
 					{derivation?.trim() && (
-						<section className="space-y-2 pb-6">
+						<section className="space-y-2">
 							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
 								{t("wordCard.derivation")}
 							</h3>
@@ -742,7 +745,7 @@ export function WordCard({
 					)}
 
 					{displayedData.prefixes?.length ? (
-						<div className="text-center space-y-4 pb-6">
+						<div className="text-center space-y-4">
 							<h3
 								className="mb-2"
 								style={{
@@ -775,37 +778,41 @@ export function WordCard({
 								);
 
 								return (
-									<div key={prefixItem.key} className="space-y-2">
-										<div
-											style={{
-												fontFamily: "'Cardo', serif",
-												fontSize: "48px",
-												direction: "rtl",
-												lineHeight: 1,
-												fontWeight: 600,
-												color: "var(--text-hebrew)",
-											}}
-										>
-											{prefixText ? normalizeHebrewDisplay(prefixText) : null}
-										</div>
-										{translit ? (
+									<div key={prefixItem.key} className="flex items-center gap-4">
+										<div className="min-w-12">
 											<div
 												style={{
-													fontFamily: "'Inter', sans-serif",
-													fontSize: "11px",
-													color: "var(--text-secondary)",
-													textTransform: "uppercase",
-													letterSpacing: "0.15em",
-													fontWeight: 500,
+													fontFamily: "'Cardo', serif",
+													fontSize: "48px",
+													direction: "rtl",
+													lineHeight: 1,
+													fontWeight: 600,
+													color: "var(--text-hebrew)",
 												}}
 											>
-												{translit}
+												{prefixText ? normalizeHebrewDisplay(prefixText) : null}
 											</div>
-										) : null}
+											{translit ? (
+												<div
+													style={{
+														fontFamily: "'Inter', sans-serif",
+														fontSize: "11px",
+														color: "var(--text-secondary)",
+														textTransform: "uppercase",
+														letterSpacing: "0.15em",
+														fontWeight: 500,
+													}}
+												>
+													{translit}
+												</div>
+											) : null}
+										</div>
 										{meanings.length ? (
-											<div className="text-sm">
-												{orderedSenses(meanings).map(formatMeaning).join(" · ")}
-											</div>
+											<ul className="grid flex-1 grid-cols-2 gap-1 text-sm [&>li:last-child:nth-child(odd)]:col-span-2">
+												{orderedSenses(meanings).map((meaning) => (
+													<li key={meaning}>{formatMeaning(meaning)}</li>
+												))}
+											</ul>
 										) : null}
 									</div>
 								);

@@ -46,17 +46,27 @@ Each `data/dict/interlinear/books/{book}.json` maps `chapter:verse` to an array 
 2. [Reviewed forms](../scripts/dict/contextual_forms.tsv) supply French and Spanish when the full Strong’s code, morphology and lowercased English gloss match. Codex generated and reviewed these translations per distinct form and sense, not separately for each verse. Position-specific translations take precedence. A rule that adds a conjunction to a translated stem counts as rule-derived.
 
 - English adapts Genesis 1:1 words 1 and 2 to “In the beginning” and “created”.
-- French and Spanish adapt selected words in Genesis 1:1–5 and John 1:1–5. For example, John 1:3 uses different verb forms for the plural “all things” and singular “one thing”. The feminine pronouns in John 1:2–4 agree with “Parole” and “Palabra”.
+- French and Spanish adapt selected words in Genesis 1:1–5, 1:10 and 2:1 and John 1:1–5 and 1:10. For example, John 1:3 uses different verb forms for the plural “all things” and singular “one thing”. The feminine pronouns in John 1:2–4 agree with “Parole” and “Palabra”.
 
 Coverage uses all 443,669 reader words, including unmatched words. Dictionary fallback is excluded from the numerator.
 
 | Language | STEPBible | Rule-derived | Codex-reviewed | Contextual total |
 | --- | ---: | ---: | ---: | ---: |
 | English | 429,752 (96.8632%) | 0 | 2 (0.0005%) | 429,754 (96.8637%) |
-| French | 0 | 117,887 (26.5709%) | 77,617 (17.4943%) | 195,504 (44.0653%) |
-| Spanish | 0 | 117,887 (26.5709%) | 77,617 (17.4943%) | 195,504 (44.0653%) |
+| French | 0 | 138,428 (31.2007%) | 104,526 (23.5595%) | 242,954 (54.7602%) |
+| Spanish | 0 | 138,428 (31.2007%) | 104,526 (23.5595%) | 242,954 (54.7602%) |
 
-Against [the previous build](https://github.com/jesuisjony/davar/commit/a48bad7adfad03609db8ae81c224bc5dfce741cd), English coverage stayed at 96.8637%. French and Spanish each rose from 20.5225% to 44.0653%. The Hebrew OT rose from 47,952 to 119,525 of 306,784 words per language. The Greek NT rose from 43,100 to 75,979 of 136,885. Hebrew Besorah editions are outside this corpus.
+The [noun table](../scripts/dict/contextual_nouns.tsv) supplies inflected nouns for the rules. Each row matches a Strong’s family, singular or plural number and English sense. Hebrew dual forms use the plural. The gender column gives French then Spanish gender, so “our year” can yield “notre année” and “nuestro año”. These compositions, cardinal numbers and adjective inflections count as rule-derived.
+
+The builder reports coverage by testament. Each cell compares [#728](https://github.com/jesuisjony/davar/commit/eb2df70d33d5b4d6ca237b308522a31fd4f93523) with this build. Hebrew Besorah editions are outside this corpus.
+
+| Reader words | English | French | Spanish |
+| --- | ---: | ---: | ---: |
+| Hebrew OT (306,784) | 95.46% → 95.46% | 38.96% → 50.30% | 38.96% → 50.30% |
+| Greek NT (136,885) | 100% → 100% | 55.51% → 64.76% | 55.51% → 64.76% |
+| Both (443,669) | 96.86% → 96.86% | 44.07% → 54.76% | 44.07% → 54.76% |
+
+Reaching 90% in each testament requires another 121,798 Hebrew and 34,551 Greek occurrences per language. Of the Hebrew words, 13,915 lack aligned English. The remaining English-only slots span 65,057 Hebrew and 26,484 Greek combinations of full Strong’s code, morphology and lowercased gloss. Of these, 45,457 and 19,470 respectively occur just once. Split phrases, verb senses and target-language agreement require additional context or individual review. Counting dictionary fallbacks would hide these gaps.
 
 ## Excluded sources
 

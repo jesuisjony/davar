@@ -1,4 +1,4 @@
-import { isLongDefinition, isMatchingSense, orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
+import { dictionaryGloss, isLongDefinition, isMatchingSense, orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
 import { verseRefFromDisplayId } from "@davar/shared/contextualRelationships";
 import { formatDefinitionMeaningForDisplay, formatDerivationForDisplay } from "@davar/shared/definitionMeanings";
 import { getInstanceCounts } from "@davar/shared/instanceCounts";
@@ -337,7 +337,7 @@ const createStyles = (
     sectionDivider: {
       height: 1,
       backgroundColor: colors.border,
-      marginVertical: spacing[6],
+      marginVertical: spacing[3],
     },
     meaningsText: {
       marginTop: spacing[2],
@@ -473,7 +473,10 @@ const createStyles = (
       alignItems: "center",
     },
     prefixItem: {
+      width: "100%",
+      flexDirection: "row",
       alignItems: "center",
+      gap: spacing[4],
       marginBottom: spacing[4],
     },
     prefixHebrew: {
@@ -492,12 +495,24 @@ const createStyles = (
       letterSpacing: 2,
       marginTop: spacing[1],
     },
+    prefixForm: {
+      minWidth: spacing[12],
+      alignItems: "center",
+    },
+    prefixMeanings: {
+      flex: 1,
+      flexDirection: "row",
+      flexWrap: "wrap",
+      rowGap: spacing[1],
+    },
     prefixMeaning: {
+      flexGrow: 1,
+      flexBasis: "50%",
       fontFamily: typography.families.latinUI,
-      fontSize: typography.sizes.body,
+      fontSize: typography.sizes.bodySmall,
       color: colors.textPrimary,
+      lineHeight: 20,
       textAlign: "center",
-      marginTop: spacing[2],
     },
     prefixText: {
       fontFamily: typography.families.latinUI,
@@ -1154,10 +1169,11 @@ const WordAnalysisBottomSheetComponent = (
   const activeStrongNumber = isQumranTab ? dssStrongNumber : strongNumber;
   const occurrencesCount = lexiconEntry?.occurrences_count ?? 0;
 
-  const definitions = orderedSenses([...meaningsList, ...senseMeaningsList], contextualGloss);
+  const dictionary = [...meaningsList, ...senseMeaningsList];
+  const definitions = orderedSenses(dictionary, contextualGloss);
   const senses = definitions.filter((meaning) => !isLongDefinition(meaning));
   const fullerMeaningsList = orderedSenses([...definitions.filter(isLongDefinition), ...fullerDefinitions]);
-  const gloss = contextualGloss ?? (isLoading ? undefined : senses[0]);
+  const gloss = contextualGloss ?? (isLoading ? undefined : dictionaryGloss(dictionary));
 
   const renderSenses = (items: string[], match?: string) =>
     items.map((meaning, index) => (
@@ -1384,20 +1400,24 @@ const WordAnalysisBottomSheetComponent = (
                             key={`${prefix}-${index}`}
                             style={styles.prefixItem}
                           >
-                            <Text style={styles.prefixHebrew}>
-                              {prefixText}
-                            </Text>
-                            {transliteration ? (
-                              <Text style={styles.prefixTransliteration}>
-                                {transliteration}
+                            <View style={styles.prefixForm}>
+                              <Text style={styles.prefixHebrew}>
+                                {prefixText}
                               </Text>
-                            ) : null}
+                              {transliteration ? (
+                                <Text style={styles.prefixTransliteration}>
+                                  {transliteration}
+                                </Text>
+                              ) : null}
+                            </View>
                             {meanings.length ? (
-                              <Text style={styles.prefixMeaning}>
-                                {orderedSenses(meanings.map((meaning) =>
-                                  formatMeaningText(normalizeMeaningDisplay(meaning)),
-                                )).join(" · ")}
-                              </Text>
+                              <View style={styles.prefixMeanings}>
+                                {orderedSenses(meanings).map((meaning) => (
+                                  <Text key={meaning} style={styles.prefixMeaning}>
+                                    {formatMeaningText(normalizeMeaningDisplay(meaning))}
+                                  </Text>
+                                ))}
+                              </View>
                             ) : null}
                           </View>
                         );

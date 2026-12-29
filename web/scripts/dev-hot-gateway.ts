@@ -6,6 +6,7 @@ const gatewayHost = process.env.HOST ?? "0.0.0.0";
 const htmlPort = Number(process.env.HOT_HTML_PORT ?? 5174);
 const htmlHost = process.env.HOT_HTML_HOST ?? "localhost";
 const dataRoot = join(import.meta.dir, "..", "public", "data");
+const bymRoot = join(import.meta.dir, "..", "..", "data", "bym", "json");
 const ts2009DataRoot = join(import.meta.dir, "..", "..", "data", "ts2009");
 
 export const serveDevData = async (req: Request): Promise<Response | null> => {
@@ -20,7 +21,10 @@ export const serveDevData = async (req: Request): Promise<Response | null> => {
 			return new Response("Not Found", { status: 404 });
 		}
 
-		const file = Bun.file(join(dataRoot, relativePath));
+		const bym = /^bym\/([a-z0-9]+\.json)$/.exec(relativePath);
+		const file = Bun.file(
+			bym ? join(bymRoot, bym[1]) : join(dataRoot, relativePath),
+		);
 		if (!(await file.exists())) {
 			return new Response("Not Found", { status: 404 });
 		}

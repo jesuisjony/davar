@@ -1,0 +1,96 @@
+strong	number	gender	en	fr	es
+H1121 G5207	s	mm	son	fils	hijo
+H1121 G5207	p	mm	sons	fils	hijos
+H1121 G5043	p	mm	children	enfants	niños
+H1121	p	mm	descendants	descendants	descendientes
+H376 H120 G0444 G0435	s	mm	man	homme	hombre
+H376 H120 G0444 G0435	p	mm	men	hommes	hombres
+H376 G0444	s	ff	person	personne	persona
+H1697 G3056 G4487	s	ff	word	parole	palabra
+H1697 G3056 G4487	p	ff	words	paroles	palabras
+H1697	s	ff	thing	chose	cosa
+H1697	p	ff	things	choses	cosas
+H3027 G5495	s	ff	hand	main	mano
+H3027 G5495	p	ff	hands	mains	manos
+H1004 G3624	s	ff	house	maison	casa
+H1004 G3624	p	ff	houses	maisons	casas
+H3117 G2250	s	mm	day	jour	día
+H3117 G2250	p	mm	days	jours	días
+H5650 G1401	s	mm	servant	serviteur	siervo
+H5650 G1401	p	mm	servants	serviteurs	siervos
+H802 G1135	s	ff	woman	femme	mujer
+H802 G1135	p	ff	women	femmes	mujeres
+H802 G1135	s	ff	wife	femme	esposa
+H802 G1135	p	ff	wives	femmes	esposas
+H776 G1093	s	ff	earth	terre	tierra
+H776	s	mf	land	pays	tierra
+H5892 G4172	s	ff	city	ville	ciudad
+H5892 G4172	p	ff	cities	villes	ciudades
+H5869 G3788	p	mm	eyes	yeux	ojos
+H1 G3962	s	mm	father	père	padre
+H1 G3962	p	mm	fathers	pères	padres
+H251 G0080	s	mm	brother	frère	hermano
+H251 G0080	p	mm	brothers	frères	hermanos
+H430 G2316	p	mm	gods	dieux	dioses
+H4428 G0935	s	mm	king	roi	rey
+H4428 G0935	p	mm	kings	rois	reyes
+H1870 G3598	s	mm	way	chemin	camino
+H1870 G3598	p	mm	ways	chemins	caminos
+H5971 G2992	s	mm	people	peuple	pueblo
+H5971 G2992	p	mm	peoples	peuples	pueblos
+H7218	s	ff	head	tête	cabeza
+H7218	p	ff	heads	têtes	cabezas
+H2022	s	mm	mountain	mont	monte
+H2022	p	mm	mountains	monts	montes
+H4941	s	mm	judgment	jugement	juicio
+H4941	p	mm	judgments	jugements	juicios
+H6963 G5456	s	ff	voice	voix	voz
+H2719	s	ff	sword	épée	espada
+H6310	s	ff	mouth	bouche	boca
+H7307 G4151	s	mm	spirit	esprit	espíritu
+H1323	s	ff	daughter	fille	hija
+H1323	p	ff	daughters	filles	hijas
+H4725 G5117	s	mm	place	lieu	lugar
+H8034 G3686	s	mm	name	nom	nombre
+H8141 G2094	s	fm	year	année	año
+H8141 G2094	p	fm	years	années	años
+H6086	s	mm	tree	arbre	árbol
+H6086	p	mm	trees	arbres	árboles
+H4940	s	ff	family	famille	familia
+H4940	p	ff	families	familles	familias
+H68	s	ff	stone	pierre	piedra
+H68	p	ff	stones	pierres	piedras
+H1320 G4561	s	ff	flesh	chair	carne
+H4421	s	ff	war	guerre	guerra
+H2403 G0266	s	mm	sin	péché	pecado
+H2403 G0266	p	mm	sins	péchés	pecados
+H8179	s	ff	gate	porte	puerta
+H8179	p	ff	gates	portes	puertas
+H3220	s	fm	sea	mer	mar
+H3220	p	fm	seas	mers	mares
+H4639 G2041	s	ff	work	œuvre	obra
+H4639 G2041	p	ff	works	œuvres	obras
+H1471 G1484	s	ff	nation	nation	nación
+H1471 G1484	p	ff	nations	nations	naciones
+H520 G3384	s	ff	mother	mère	madre
+H1818	s	mf	blood	sang	sangre
+H3820 H3824 G2588	s	mm	heart	cœur	corazón
+H3548	s	mm	priest	prêtre	sacerdote
+H3548	p	mm	priests	prêtres	sacerdotes
+G4102	s	ff	faith	foi	fe
+G3551	s	ff	law	loi	ley
+G2889	s	mm	world	monde	mundo
+G0932	s	mm	kingdom	royaume	reino
+G5485	s	ff	grace	grâce	gracia
+G3101	p	mm	disciples	disciples	discípulos
+G2288	s	ff	death	mort	muerte
+G0026	s	mm	love	amour	amor
+G1577	s	ff	church	église	iglesia
+G4396	p	mm	prophets	prophètes	profetas
+G0032	p	mm	angels	anges	ángeles
+G1849	s	ff	authority	autorité	autoridad
+G0740	s	mm	bread	pain	pan
+G3793	s	ff	crowd	foule	multitud
+G4228	p	mm	feet	pieds	pies
+G2098	s	mm	gospel	évangile	evangelio
+G0652	p	mm	apostles	apôtres	apóstoles

@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
 import {
+	dictionaryGloss,
 	isLongDefinition,
 	isMatchingSense,
 	orderedSenses,
@@ -46,4 +47,29 @@ test("prefixes use localized senses when the dictionary only has English", () =>
 	expect(prefixMeanings("Hb", "fr", entry)).toContain("dans");
 	expect(prefixMeanings("Hb", "he", entry)).toContain("בתוך");
 	expect(prefixMeanings("Hb", "es", entry)).toEqual(["en"]);
+});
+
+test("keeps the fullest synonym group without merging partial overlaps", () => {
+	expect(
+		orderedSenses(
+			[
+				"Beginning",
+				"Beginning, Origin",
+				"Origin, the beginning",
+				"Origin, source",
+			],
+			"In the beginning",
+		),
+	).toEqual(["Beginning, Origin", "Origin, source"]);
+	expect(orderedSenses(["El principio, origen", "Principio"])).toEqual([
+		"El principio, origen",
+	]);
+});
+
+test("dictionary headings keep the concise leading sense", () => {
+	expect(dictionaryGloss(["Word, speech", "Say", "Word"])).toBe("Word");
+	expect(dictionaryGloss(["Beginning, origin", "Origin"])).toBe(
+		"Beginning, origin",
+	);
+	expect(dictionaryGloss(["Study text. ".repeat(10)])).toBeUndefined();
 });

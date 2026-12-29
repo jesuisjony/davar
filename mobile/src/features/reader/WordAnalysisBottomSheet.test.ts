@@ -1,4 +1,8 @@
 import { expect, mock, test } from "bun:test";
+import en from "../../../../locales/en.json";
+import es from "../../../../locales/es.json";
+import fr from "../../../../locales/fr.json";
+import he from "../../../../locales/he.json";
 import { asset } from "@/scripts/staticTestAsset";
 import { act, createElement } from "react";
 import { create, type ReactTestRenderer } from "react-test-renderer";
@@ -96,6 +100,7 @@ for (const [language, source_language, strong, meaning, transliterations, expect
           word: {
             text: entry.lemma ?? entry.hebrew,
             strong: greek ? strong : `Hb/${strong}`,
+            prefixes: greek ? undefined : ["Hb"],
             source_language,
             position: 0,
             ...transliterations,
@@ -119,7 +124,11 @@ for (const [language, source_language, strong, meaning, transliterations, expect
       .flatMap((node) => node.children);
     expect(texts).toContain(meaning);
     expect(texts).toContain(headings[language]);
+    const occurrences = { en: "Instances", es: "Instancias", fr: "Occurrences", he: "מופעים" };
+    expect(texts).toContain(occurrences[language]);
+    expect({ en, es, fr, he }[language].navigation.instances).toBe(occurrences[language]);
     if (strong === "H7225") {
+      expect(texts).toContain({ en: "Because of", es: "A causa de", fr: "À cause de" }[language]);
       expect(entry.derivation).toBe("from the same as H7218");
       expect(texts).toContain({
         en: "from the same as H7218",

@@ -25,19 +25,44 @@ export function isMatchingSense(sense: string, gloss?: string | null): boolean {
 	return !!key && senseTerms(sense).includes(key);
 }
 
+export function dictionaryGloss(meanings: readonly string[]) {
+	const first = meanings.find((text) => text.trim() && !isLongDefinition(text));
+	if (!first) return;
+	const [lead] = senseTerms(first);
+	return meanings.reduce(
+		(best, text) =>
+			text.length < best.length &&
+			!isLongDefinition(text) &&
+			senseTerms(text)[0] === lead
+				? text
+				: best,
+		first,
+	);
+}
+
 export function orderedSenses(
 	senses: readonly string[],
 	gloss?: string | null,
 ) {
-	const seen = new Set<string>();
+	const entries = senses.map((sense) => ({
+		sense,
+		terms: new Set(
+			isLongDefinition(sense)
+				? [senseKey(sense)]
+				: senseTerms(sense).filter(Boolean),
+		),
+	}));
 	const matches: string[] = [];
 	const others: string[] = [];
-	for (const sense of senses) {
-		const key = isLongDefinition(sense)
-			? senseKey(sense)
-			: senseTerms(sense).sort().join(",");
-		if (!key || seen.has(key)) continue;
-		seen.add(key);
+	for (const [index, { sense, terms }] of entries.entries()) {
+		if (!terms.size) continue;
+		const redundant = entries.some(
+			(other, i) =>
+				(other.terms.size > terms.size ||
+					(i < index && other.terms.size === terms.size)) &&
+				[...terms].every((term) => other.terms.has(term)),
+		);
+		if (redundant) continue;
 		const group = isMatchingSense(sense, gloss) ? matches : others;
 		group.push(stripDefinitionControls(sense));
 	}

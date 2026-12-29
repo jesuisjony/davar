@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { StyleSheet, Text, TextInput, View } from "react-native";
+import { Platform, StyleSheet, Text, TextInput, View } from "react-native";
 import { useProductStyle } from "../product/ui";
 import { ACCESS_CODE_LENGTH, normalizeAccessCode } from "./accessCode";
 
@@ -128,7 +128,11 @@ const styles = StyleSheet.create({
     height: "100%",
     color: "transparent",
   },
-  row: { flexDirection: "row", direction: "ltr", gap: SLOT_GAP },
+  row: {
+    flexDirection: "row",
+    gap: SLOT_GAP,
+    ...(Platform.OS === "web" ? { writingDirection: "ltr" } : { direction: "ltr" }),
+  },
   slot: {
     flex: 1,
     minWidth: 0,
