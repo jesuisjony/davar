@@ -2332,5 +2332,492 @@
       "cut_lines": [405],
       "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from 2 Corinthians 13:12 to 13:13."
     }
+  },
+  "mark": {
+    "000002.png": {
+      "content_y": [430, 1990],
+      "cut_lines": [630, 914, 1160, 1426, 1754],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 1:1 to 1:6."
+    },
+    "000004.png": {
+      "content_y": [149, 2011],
+      "cut_lines": [411, 647, 900, 1166, 1340, 1523, 1834],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 1:7 to 1:14."
+    },
+    "000006.png": {
+      "content_y": [157, 2016],
+      "cut_lines": [417, 734, 916, 1066, 1406, 1663, 1843],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 1:15 to 1:22."
+    },
+    "000008.png": {
+      "content_y": [153, 2011],
+      "cut_lines": [349, 619, 816, 1060, 1466, 1653, 1886],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 1:23 to 1:30."
+    },
+    "000010.png": {
+      "content_y": [160, 1990],
+      "cut_lines": [429, 694, 859, 1210, 1491, 1659, 1814],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 1:31 to 1:38."
+    },
+    "000012.png": {
+      "content_y": [144, 1936],
+      "cut_lines": [360, 634, 897, 1106, 1246, 1594],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 1:39 to 1:45."
+    },
+    "000014.png": {
+      "content_y": [146, 2041],
+      "cut_lines": [416, 756, 967, 1400, 1656, 1867],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 2:1 to 2:7."
+    },
+    "000016.png": {
+      "content_y": [144, 2009],
+      "cut_lines": [427, 706, 1033, 1217, 1614, 1820],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 2:8 to 2:14."
+    },
+    "000018.png": {
+      "content_y": [157, 2003],
+      "cut_lines": [530, 999, 1390, 1781],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 2:15 to 2:19."
+    },
+    "000020.png": {
+      "content_y": [149, 2014],
+      "cut_lines": [420, 757, 1174, 1511, 1780],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 2:20 to 2:25."
+    },
+    "000022.png": {
+      "content_y": [141, 1999],
+      "cut_lines": [620, 894, 1169, 1384, 1601, 1814],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 2:26 to 3:4."
+    },
+    "000024.png": {
+      "content_y": [149, 1999],
+      "cut_lines": [493, 751, 1011, 1306, 1573, 1816],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 3:5 to 3:11. The earlier correction retains its original evidence crop."
+    },
+    "000026.png": {
+      "content_y": [149, 2006],
+      "cut_lines": [323, 506, 686, 866, 999, 1247, 1507, 1696, 1887],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 3:12 to 3:21."
+    },
+    "000028.png": {
+      "content_y": [141, 2027],
+      "cut_lines": [456, 691, 866, 1037, 1201, 1593, 1856],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 3:22 to 3:29."
+    },
+    "000030.png": {
+      "content_y": [161, 2051],
+      "cut_lines": [301, 534, 796, 969, 1216, 1537, 1930],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 3:30 to 4:2."
+    },
+    "000032.png": {
+      "content_y": [140, 2024],
+      "cut_lines": [249, 494, 799, 953, 1123, 1424, 1583, 1800],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 4:3 to 4:11."
+    },
+    "000034.png": {
+      "content_y": [140, 2007],
+      "cut_lines": [417, 664, 834, 1194, 1527, 1891],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 4:12 to 4:18."
+    },
+    "000036.png": {
+      "content_y": [147, 2033],
+      "cut_lines": [491, 836, 1154, 1421, 1591, 1854],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 4:19 to 4:25."
+    },
+    "000038.png": {
+      "content_y": [146, 2039],
+      "cut_lines": [387, 571, 834, 1011, 1253, 1519, 1869],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 4:26 to 4:33."
+    },
+    "000040.png": {
+      "content_y": [136, 2013],
+      "cut_lines": [371, 597, 851, 1110, 1420, 1671, 1846],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 4:34 to 4:41."
+    },
+    "000042.png": {
+      "content_y": [161, 2046],
+      "cut_lines": [339, 601, 837, 1177, 1441, 1610, 1923],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 5:1 to 5:8."
+    },
+    "000044.png": {
+      "content_y": [146, 1950],
+      "cut_lines": [467, 727, 971, 1294, 1767],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 5:9 to 5:14."
+    },
+    "000046.png": {
+      "content_y": [143, 1966],
+      "cut_lines": [540, 854, 1086, 1389, 1777],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 5:15 to 5:20."
+    },
+    "000048.png": {
+      "content_y": [141, 2041],
+      "cut_lines": [400, 679, 1019, 1199, 1397, 1729, 1917],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 5:21 to 5:28."
+    },
+    "000050.png": {
+      "content_y": [146, 2014],
+      "cut_lines": [370, 621, 876, 1049, 1354, 1581, 1836],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 5:29 to 5:36."
+    },
+    "000052.png": {
+      "content_y": [141, 2037],
+      "cut_lines": [404, 681, 934, 1293, 1577, 1859],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 5:37 to 5:43."
+    },
+    "000054.png": {
+      "content_y": [171, 2001],
+      "cut_lines": [354, 830, 1199, 1477, 1827],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:1 to 6:6."
+    },
+    "000056.png": {
+      "content_y": [140, 2043],
+      "cut_lines": [486, 836, 1049, 1313, 1910],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:7 to 6:12."
+    },
+    "000058.png": {
+      "content_y": [140, 2044],
+      "cut_lines": [400, 776, 1051, 1314, 1671, 1914],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:13 to 6:19."
+    },
+    "000060.png": {
+      "content_y": [140, 2027],
+      "cut_lines": [497, 856, 1276, 1521, 1783],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:20 to 6:25."
+    },
+    "000062.png": {
+      "content_y": [144, 2066],
+      "cut_lines": [407, 641, 976, 1206, 1511, 1934],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:26 to 6:32."
+    },
+    "000064.png": {
+      "content_y": [149, 2047],
+      "cut_lines": [484, 856, 1143, 1480, 1857],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:33 to 6:38."
+    },
+    "000066.png": {
+      "content_y": [154, 2063],
+      "cut_lines": [381, 607, 1051, 1141, 1309, 1456, 1770, 1937],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:39 to 6:47."
+    },
+    "000068.png": {
+      "content_y": [146, 2010],
+      "cut_lines": [579, 810, 1123, 1431, 1671, 1877],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:48 to 6:54."
+    },
+    "000070.png": {
+      "content_y": [140, 1986],
+      "cut_lines": [543, 1121, 1391, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 6:55 to 7:3."
+    },
+    "000072.png": {
+      "content_y": [136, 2037],
+      "cut_lines": [549, 931, 1311, 1480, 1863],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 7:4 to 7:9."
+    },
+    "000074.png": {
+      "content_y": [147, 2019],
+      "cut_lines": [434, 713, 930, 1214, 1430, 1767, 1894],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 7:10 to 7:17."
+    },
+    "000076.png": {
+      "content_y": [146, 1999],
+      "cut_lines": [507, 783, 1000, 1281, 1564, 1756],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 7:18 to 7:24."
+    },
+    "000078.png": {
+      "content_y": [151, 2019],
+      "cut_lines": [439, 723, 1057, 1349, 1551, 1831],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 7:25 to 7:31."
+    },
+    "000080.png": {
+      "content_y": [147, 1989],
+      "cut_lines": [354, 646, 861, 1066, 1370, 1753],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 7:32 to 8:1."
+    },
+    "000082.png": {
+      "content_y": [143, 2017],
+      "cut_lines": [483, 770, 1056, 1267, 1657, 1883],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 8:2 to 8:8."
+    },
+    "000084.png": {
+      "content_y": [137, 2034],
+      "cut_lines": [390, 639, 973, 1254, 1447, 1643, 1910],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 8:9 to 8:16."
+    },
+    "000086.png": {
+      "content_y": [143, 1977],
+      "cut_lines": [486, 756, 1091, 1367, 1537, 1737],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 8:17 to 8:23."
+    },
+    "000088.png": {
+      "content_y": [146, 2064],
+      "cut_lines": [400, 693, 957, 1377, 1641, 1934],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 8:24 to 8:30."
+    },
+    "000090.png": {
+      "content_y": [161, 2031],
+      "cut_lines": [591, 767, 1170, 1537, 1857],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 8:31 to 8:36."
+    },
+    "000092.png": {
+      "content_y": [147, 2013],
+      "cut_lines": [314, 844, 1253, 1600, 1881],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 8:37 to 9:4."
+    },
+    "000094.png": {
+      "content_y": [140, 1977],
+      "cut_lines": [500, 707, 981, 1237, 1591, 1786],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 9:5 to 9:11."
+    },
+    "000096.png": {
+      "content_y": [140, 1953],
+      "cut_lines": [546, 866, 1191, 1509, 1754],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 9:12 to 9:17."
+    },
+    "000098.png": {
+      "content_y": [136, 2016],
+      "cut_lines": [480, 741, 1056, 1291, 1598, 1840],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 9:18 to 9:24."
+    },
+    "000100.png": {
+      "content_y": [144, 2007],
+      "cut_lines": [607, 953, 1218, 1570, 1867],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 9:25 to 9:30."
+    },
+    "000102.png": {
+      "content_y": [153, 1994],
+      "cut_lines": [511, 708, 975, 1206, 1542, 1746],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 9:31 to 9:37."
+    },
+    "000104.png": {
+      "content_y": [148, 1997],
+      "cut_lines": [508, 847, 1046, 1363, 1713],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 9:38 to 9:43."
+    },
+    "000106.png": {
+      "content_y": [139, 1987],
+      "cut_lines": [325, 736, 930, 1341, 1538, 1741],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 9:44 to 9:50."
+    },
+    "000108.png": {
+      "content_y": [132, 2065],
+      "cut_lines": [484, 752, 930, 1111, 1349, 1528, 1713, 1944],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:1 to 10:9."
+    },
+    "000110.png": {
+      "content_y": [138, 1999],
+      "cut_lines": [368, 630, 869, 1100, 1515, 1857],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:10 to 10:16."
+    },
+    "000112.png": {
+      "content_y": [147, 1998],
+      "cut_lines": [486, 747, 1090, 1305, 1800],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:17 to 10:22."
+    },
+    "000114.png": {
+      "content_y": [149, 1982],
+      "cut_lines": [516, 953, 1237, 1485, 1847],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:23 to 10:28."
+    },
+    "000116.png": {
+      "content_y": [148, 1980],
+      "cut_lines": [639, 1048, 1228, 1712],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:29 to 10:33."
+    },
+    "000118.png": {
+      "content_y": [149, 2001],
+      "cut_lines": [418, 736, 887, 1141, 1486, 1824],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:34 to 10:40."
+    },
+    "000120.png": {
+      "content_y": [142, 1918],
+      "cut_lines": [416, 812, 1120, 1355, 1665],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:41 to 10:46."
+    },
+    "000122.png": {
+      "content_y": [138, 2011],
+      "cut_lines": [440, 736, 1012, 1222, 1511, 1833],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 10:47 to 11:1."
+    },
+    "000124.png": {
+      "content_y": [151, 2006],
+      "cut_lines": [579, 861, 1110, 1363, 1561, 1823],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 11:2 to 11:8."
+    },
+    "000126.png": {
+      "content_y": [154, 1966],
+      "cut_lines": [436, 727, 1093, 1304, 1782],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 11:9 to 11:14."
+    },
+    "000128.png": {
+      "content_y": [144, 2030],
+      "cut_lines": [568, 744, 1081, 1410, 1555, 1721, 1917],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 11:15 to 11:22."
+    },
+    "000130.png": {
+      "content_y": [147, 1995],
+      "cut_lines": [625, 872, 1275, 1540, 1806],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 11:23 to 11:28."
+    },
+    "000132.png": {
+      "content_y": [144, 1976],
+      "cut_lines": [550, 753, 1032, 1299, 1635],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 11:29 to 12:1."
+    },
+    "000134.png": {
+      "content_y": [143, 2014],
+      "cut_lines": [427, 648, 999, 1297, 1589, 1841],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 12:2 to 12:8."
+    },
+    "000136.png": {
+      "content_y": [139, 1904],
+      "cut_lines": [414, 692, 881, 1214, 1505],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 12:9 to 12:14."
+    },
+    "000138.png": {
+      "content_y": [153, 2027],
+      "cut_lines": [408, 659, 961, 1210, 1701, 1919],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 12:15 to 12:21."
+    },
+    "000140.png": {
+      "content_y": [141, 1989],
+      "cut_lines": [411, 704, 1057, 1371, 1801],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 12:22 to 12:27."
+    },
+    "000142.png": {
+      "content_y": [143, 1998],
+      "cut_lines": [531, 832, 1168, 1425, 1724],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 12:28 to 12:33."
+    },
+    "000144.png": {
+      "content_y": [142, 2017],
+      "cut_lines": [493, 800, 1177, 1475, 1830],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 12:34 to 12:39."
+    },
+    "000146.png": {
+      "content_y": [146, 2016],
+      "cut_lines": [485, 841, 1057, 1466, 1799],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 12:40 to 13:1."
+    },
+    "000148.png": {
+      "content_y": [147, 1994],
+      "cut_lines": [471, 731, 1003, 1181, 1444, 1761],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 13:2 to 13:8."
+    },
+    "000150.png": {
+      "content_y": [150, 1929],
+      "cut_lines": [626, 911, 1437, 1737],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 13:9 to 13:13."
+    },
+    "000152.png": {
+      "content_y": [147, 2050],
+      "cut_lines": [527, 746, 909, 1070, 1234, 1586, 1883],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 13:14 to 13:21."
+    },
+    "000154.png": {
+      "content_y": [147, 1996],
+      "cut_lines": [473, 637, 884, 1056, 1281, 1584, 1826],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 13:22 to 13:29. The earlier correction retains its original evidence crop."
+    },
+    "000156.png": {
+      "content_y": [143, 2036],
+      "cut_lines": [394, 574, 893, 1077, 1419, 1736, 1910],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 13:30 to 13:37."
+    },
+    "000158.png": {
+      "content_y": [153, 1996],
+      "cut_lines": [480, 644, 1050, 1297, 1544, 1763],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:1 to 14:7."
+    },
+    "000160.png": {
+      "content_y": [143, 1994],
+      "cut_lines": [311, 649, 916, 1167, 1503, 1767],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:8 to 14:14."
+    },
+    "000162.png": {
+      "content_y": [147, 2009],
+      "cut_lines": [310, 559, 693, 937, 1177, 1406, 1784],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:15 to 14:22."
+    },
+    "000164.png": {
+      "content_y": [151, 1983],
+      "cut_lines": [331, 569, 886, 1069, 1331, 1500, 1750],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:23 to 14:30."
+    },
+    "000166.png": {
+      "content_y": [149, 2037],
+      "cut_lines": [393, 634, 856, 1071, 1319, 1629, 1867],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:31 to 14:38."
+    },
+    "000168.png": {
+      "content_y": [146, 2023],
+      "cut_lines": [357, 644, 1017, 1226, 1629, 1897],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:39 to 14:45."
+    },
+    "000170.png": {
+      "content_y": [146, 1970],
+      "cut_lines": [349, 601, 879, 1159, 1304, 1590, 1789],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:46 to 14:53."
+    },
+    "000172.png": {
+      "content_y": [140, 2004],
+      "cut_lines": [481, 777, 1003, 1219, 1616, 1819],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:54 to 14:60."
+    },
+    "000174.png": {
+      "content_y": [153, 2039],
+      "cut_lines": [496, 760, 1020, 1276, 1620, 1863],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:61 to 14:67."
+    },
+    "000176.png": {
+      "content_y": [150, 1986],
+      "cut_lines": [466, 687, 1017, 1254, 1709],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 14:68 to 15:1."
+    },
+    "000178.png": {
+      "content_y": [143, 1994],
+      "cut_lines": [383, 553, 813, 996, 1173, 1441, 1634, 1877],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 15:2 to 15:10."
+    },
+    "000180.png": {
+      "content_y": [141, 2016],
+      "cut_lines": [307, 611, 704, 930, 1236, 1489, 1660, 1847],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 15:11 to 15:19."
+    },
+    "000182.png": {
+      "content_y": [153, 2006],
+      "cut_lines": [476, 814, 1016, 1216, 1496, 1661, 1876],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 15:20 to 15:27."
+    },
+    "000184.png": {
+      "content_y": [150, 1941],
+      "cut_lines": [336, 611, 781, 1146, 1434, 1710],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 15:28 to 15:34."
+    },
+    "000186.png": {
+      "content_y": [156, 2024],
+      "cut_lines": [374, 699, 777, 936, 1243, 1563, 1861],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 15:35 to 15:42."
+    },
+    "000188.png": {
+      "content_y": [157, 2046],
+      "cut_lines": [556, 811, 981, 1321, 1570, 1879],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 15:43 to 16:2."
+    },
+    "000190.png": {
+      "content_y": [151, 1999],
+      "cut_lines": [376, 537, 789, 1147, 1454, 1771],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 16:3 to 16:9."
+    },
+    "000192.png": {
+      "content_y": [159, 1989],
+      "cut_lines": [341, 574, 806, 991, 1387, 1630, 1810],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 16:10 to 16:17."
+    },
+    "000194.png": {
+      "content_y": [156, 939],
+      "cut_lines": [449, 743],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Mark 16:18 to 16:20."
+    }
   }
 }

@@ -606,15 +606,6 @@
     "reason": "Image-reviewed defective Hutter spelling of דַּיֵּנוּ, it is sufficient for us."
   },
   {
-    "forms": ["דִּינוּ", "דִּינוֹ"],
-    "strong": "H1777",
-    "prefixes": [],
-    "references": [
-      {"book": "mark", "chapter": 14, "verse": 64}
-    ],
-    "reason": "Image-reviewed imperative/plural use of דִּין, judge him, in Mark 14:64."
-  },
-  {
     "forms": ["דִּינוֹ"],
     "strong": "H1779",
     "prefixes": [],
@@ -1059,10 +1050,9 @@
     "strong": "H8582",
     "prefixes": [],
     "references": [
-      {"book": "mark", "chapter": 12, "verse": 27},
       {"book": "matthew", "chapter": 22, "verse": 29}
     ],
-    "reason": "Image-confirmed plural participle of תָּעָה; the duplicate OCR tokens in Mark 12:27 were removed."
+    "reason": "Matthew 22:29 retains the plural participle of תָּעָה."
   },
   {
     "forms": ["אוֹחֲזֵי", "אוֹחֲזֵי־"],
@@ -3079,11 +3069,6 @@
     "reason": "Image-confirmed suffixed plural of רֵעַ, my friends, in John 15:14."
   },
   {
-    "forms": ["רֹעֵי"], "strong": "H7462", "prefixes": [],
-    "references": [{"book": "mark", "chapter": 5, "verse": 14}],
-    "reason": "Image-confirmed construct plural of רָעָה, herders, in Mark 5:14."
-  },
-  {
     "forms": ["שֶׁהֵם"], "strong": "H1992", "prefixes": [],
     "reason": "Image-confirmed relative construction meaning that/which they are."
   },
@@ -3251,24 +3236,9 @@
     "reason": "Image-confirmed suffixed form of פָּקַד, entrusted or committed them."
   },
   {
-    "forms": ["וַיַּנִּחוּהוּ"], "strong": "Hc/H3240", "prefixes": ["Hc"],
-    "references": [{"book": "mark", "chapter": 12, "verse": 12}],
-    "reason": "Image-confirmed suffixed form of יָנַח, they left him."
-  },
-  {
-    "forms": ["הַכֹּורְמִים"], "strong": "Hd/H3755", "prefixes": ["Hd"],
-    "references": [{"book": "mark", "chapter": 12, "verse": 7}],
-    "reason": "Image-confirmed plural of כֹּרֵם, the vinedressers."
-  },
-  {
     "forms": ["מִגְּבוּלוֹתָם"], "strong": "Hm/H1366", "prefixes": ["Hm"],
     "references": [{"book": "mark", "chapter": 5, "verse": 17}],
     "reason": "Image-confirmed suffixed plural of גְּבוּל, from their borders."
-  },
-  {
-    "forms": ["הַנִּיר"], "strong": "Hd/H5369", "prefixes": ["Hd"],
-    "references": [{"book": "mark", "chapter": 4, "verse": 21}],
-    "reason": "Image-confirmed definite form of נֵר, the lamp."
   },
   {
     "forms": ["הָרֵעַם"], "strong": "Hd/H7482", "prefixes": ["Hd"],
@@ -3664,11 +3634,6 @@
     "forms": ["וַיְּחַנְּקוּהוּ"], "strong": "Hc/H2614", "prefixes": ["Hc"],
     "references": [{"book": "mark", "chapter": 4, "verse": 7}],
     "reason": "Image-confirmed suffixed inflection of חָנַק with conjunction, and they choked it."
-  },
-  {
-    "forms": ["צִלְקוֹן"], "strong": "D0233", "prefixes": [],
-    "references": [{"book": "mark", "chapter": 6, "verse": 8}],
-    "reason": "Image-confirmed Hutter spelling variant of צִקְלוֹן, a travel bag."
   },
   {
     "forms": ["לְבִלְתִּיכֶם"], "strong": "Hl/H1115", "prefixes": ["Hl"],

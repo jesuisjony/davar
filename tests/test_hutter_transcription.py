@@ -271,6 +271,28 @@ def test_batch_eight_preserves_printed_repetitions_and_excludes_the_colophon():
     assert text(16, 27).endswith("לעולם ועד אמן׃")
 
 
+def test_batch_nine_preserves_printed_repetitions_and_verse_boundaries_in_mark():
+    source = dict(verses(read(ROOT / SOURCE / "mark.json")))
+
+    def text(chapter, verse):
+        return re.sub(r"[\u0591-\u05bd\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert text(3, 26).endswith("ויפרד׃")
+    assert text(3, 27).startswith("לא יוכל לקום")
+    assert "סביב סביב" in text(3, 34)
+    assert text(5, 36).split().count("ויאמר") == 1
+    assert "ערוגות ערוגות" in text(6, 40)
+    assert text(8, 17).split().count("ישוע") == 1
+    assert [text(9, v).split()[5] for v in (44, 46, 48)] == ["ואשם", "והאש", "ואש"]
+    assert "תחסר לך לך לך ומכרה" in text(10, 21)
+    assert "חנני חנני" in text(10, 48)
+    assert "יהיה יהיה" in text(11, 23)
+    assert "רבי רבי" in text(14, 45)
+    assert "אלוהי אלוהי" in text(15, 34)
+    assert "אלי אלי" in text(15, 34)
+    assert text(16, 20).endswith("באותות הבאות אמן׃")
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
