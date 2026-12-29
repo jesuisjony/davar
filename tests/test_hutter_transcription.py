@@ -447,3 +447,34 @@ def test_adjacent_galatians_readings_keep_original_dispositions_and_word_order()
     current = dict(verses(read(ROOT / SOURCE / "galatians.json")))
     assert current[(4, 16)]["text_nikud"].endswith("אֱמֶת אֲלֵיכֶם׃")
     assert "קִבַּלְתּוּנִי" in current[(4, 14)]["text_nikud"].split()
+
+
+def test_galatians_plural_preposition_has_a_published_context_only_definition():
+    from scripts.delitzsch.entry_publication import load_ledger, publication
+
+    entry = read(ROOT / "data/dict/lexicon/custom_definitions.json")["D0946"]
+    assert entry["mapping_scope"] == "instances_only"
+    assert entry["publication"] == publication("D0946", entry, load_ledger())
+    assert entry["publication"]["status"] == "approved"
+    assert entry["definitions"][0]["text_en"] == "in you (plural)"
+    assert entry["definitions"][0]["text_es"] == "en ustedes (plural)"
+
+
+def test_caphtor_has_a_sourced_place_definition_in_both_lexicons():
+    lexicon = ROOT / "data/dict/lexicon"
+    entry = read(lexicon / "words/H3731.json")
+    assert entry["definitions"] == read(lexicon / "words.json")["H3731"]["definitions"]
+    definition, = entry["definitions"]
+    assert "Caphtor" in definition["text_en"] and "Caftor" in definition["text_es"]
+    assert "HebrewStrong.xml#H3731" in definition["review_reason"]
+
+
+def test_blocked_finding_prevents_even_an_image_confirmed_assignment(monkeypatch):
+    from scripts.hutter import map_strongs
+
+    rows = read(ROOT / "data/hutter/page_lexical_reviews.json")
+    row = next(r for r in rows if r["strong"] == "D0946")
+    blocked = dict(book="galatians", chapter=4, verse=19, disposition="blocked")
+    monkeypatch.setattr(map_strongs, "load_dispositions", lambda root: ([blocked], []))
+    with pytest.raises(ValueError, match="unconfirmed"):
+        map_strongs.apply_page_reviews({}, [row], read(ROOT / LEDGER)["corrections"], disp.load_index(ROOT))

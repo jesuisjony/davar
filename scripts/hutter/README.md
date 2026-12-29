@@ -280,8 +280,16 @@ existing disposition workflow. Never infer a historical variant from OCR.
 
 The separate mapping snapshot counts methods, including provisional assignments.
 Unresolved rows use one-based word positions and consonantal search forms.
-Pending IDs identify issues in the same verse, without implying token-level
-causation. An empty ID list does not establish a reviewed reading or definition.
+Each unresolved occurrence lists `pending_findings` awaiting review and
+`blocked_findings` that a reviewer could not clear. Both lists refer to the
+whole verse. Empty lists alone do not establish a reviewed reading or definition.
+
+Page reviews require an image-confirmed correction with no blocked finding
+on that verse. For a custom whole form, use `custom_definitions.json#D…` in
+`page_lexical_reviews.json` and record the publication decision in
+`data/delitzsch/review/decisions/lexicon.jsonl`. Keep occurrence-specific
+forms out of global matching with `mapping_scope` set to `instances_only`.
+Galatians 4:19 uses D0946 for the plural prepositional form בָּכֶם׃.
 
 The [archive item](https://archive.org/details/hutter-polyglot) identifies
 the 1599 Nuremberg printed New Testament. Page 3 of its original

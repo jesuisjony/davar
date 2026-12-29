@@ -148,14 +148,14 @@
       "book": "galatians",
       "verse_count": 149,
       "word_count": 1907,
-      "mapped_count": 1856,
-      "unresolved_count": 51,
-      "coverage": 0.9732564237021499,
+      "mapped_count": 1857,
+      "unresolved_count": 50,
+      "coverage": 0.9737808075511274,
       "confidence_counts": {
-        "high": 1780,
+        "high": 1781,
         "low": 1,
         "medium": 75,
-        "unresolved": 51
+        "unresolved": 50
       },
       "mapping_method_counts": {
         "aligned_spelling_variant": 28,
@@ -165,10 +165,10 @@
         "contextual_custom_variant": 8,
         "exact_custom_lemma": 22,
         "lexicon_lemma": 17,
-        "manual_override": 52,
+        "manual_override": 53,
         "morphology_api_override": 25,
         "ocr_crosscheck": 8,
-        "unresolved": 51,
+        "unresolved": 50,
         "verse_context_custom": 17
       }
     },
@@ -771,9 +771,9 @@
   "totals": {
     "book_count": 27,
     "word_count": 108921,
-    "mapped_count": 106513,
-    "unresolved_count": 2408,
-    "coverage": 0.9778922338208427,
+    "mapped_count": 106514,
+    "unresolved_count": 2407,
+    "coverage": 0.9779014147868639,
     "mapping_method_counts": {
       "aligned_custom_name": 128,
       "aligned_spelling_variant": 2381,
@@ -783,11 +783,11 @@
       "contextual_custom_variant": 570,
       "exact_custom_lemma": 2060,
       "lexicon_lemma": 1699,
-      "manual_override": 2727,
+      "manual_override": 2728,
       "morphology_api_override": 951,
       "ocr_crosscheck": 523,
       "same_verse_spelling": 77,
-      "unresolved": 2408,
+      "unresolved": 2407,
       "verse_context_custom": 1053
     }
   },
@@ -9820,16 +9820,6 @@
       "position": 11,
       "text": "וְלִרְהַב",
       "normalized": "ולרהב",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "galatians",
-      "chapter": 4,
-      "verse": 19,
-      "position": 10,
-      "text": "בָּכֶם׃",
-      "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -28216,7 +28206,7 @@
         "בָּכֶם׃",
         "בכם"
       ],
-      "occurrence_count": 68,
+      "occurrence_count": 67,
       "books": [
         "acts",
         "colossians",
@@ -28238,7 +28228,7 @@
         "thessalonians2"
       ],
       "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 48,
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 47,
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 20
       },
       "first_occurrence": "acts 13:15#14"
