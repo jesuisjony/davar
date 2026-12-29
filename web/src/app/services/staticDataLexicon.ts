@@ -1,11 +1,10 @@
 import type { RelatedGlossSource } from "../../../../shared/contextualRelationships";
 import type { ScriptureSourceLanguage } from "../../../../shared/greekBesorah";
-import { instanceSurface } from "../../../../shared/instanceSurface";
+import type { WordEntry } from "../../../../shared/wordEntry";
+import { wordEntryResponse } from "../../../../shared/wordEntryResponse";
 import {
-	mapStructuredLexiconDefinitions,
-	localizedDefinitions,
+	buildLexiconEntryAsset,
 	type LexiconDefinitionAsset,
-	structureMappedDefinitions,
 	type LexiconEntryAsset,
 	type LexiconEntryShard,
 	type LexiconInstancesAsset,
@@ -28,6 +27,7 @@ export interface DefinitionItem {
 }
 
 export interface WordAnalysis {
+	wordEntry?: WordEntry;
 	strong_number: string;
 	hebrew?: string;
 	greek?: string;
@@ -68,7 +68,7 @@ export interface WordAnalysis {
 	has_instances_asset?: boolean;
 }
 
-type DefinitionLanguage = "en" | "es" | "fr";
+type DefinitionLanguage = "en" | "es" | "fr" | "he";
 
 type RawOccurrence = {
 	total?: number;
@@ -86,6 +86,7 @@ type RawWordEntry = {
 	transliteration_es?: string;
 	definitions?: LexiconDefinitionAsset[];
 	derivation?: string;
+	gloss?: LexiconEntryAsset["gloss"];
 	occurrences?: RawOccurrence;
 	root_ref?: string;
 	root_strong?: string;
@@ -112,6 +113,7 @@ type RawCustomEntry = {
 	imported_by?: string;
 	definitions?: LexiconDefinitionAsset[];
 	derivation?: string;
+	gloss?: LexiconEntryAsset["gloss"];
 	root?: string;
 	root_strong?: string;
 	manual_instances?: string[];
@@ -175,33 +177,6 @@ export const getPolicyInstances = (
 		...(entry.nt_instances ?? []),
 	];
 
-const getRootEntry = (
-	rootStrong: string | undefined,
-	words: Record<string, RawWordEntry>,
-	roots: Record<string, RawWordEntry>,
-	custom: Record<string, RawCustomEntry>,
-): RawWordEntry | RawCustomEntry | null => {
-	const normalizedRoot = normalizeStrong(rootStrong);
-	if (!normalizedRoot) return null;
-
-	return (
-		roots[normalizedRoot] ??
-		words[normalizedRoot] ??
-		custom[normalizedRoot] ??
-		null
-	);
-};
-
-const isRawWordEntry = (
-	value: RawWordEntry | RawCustomEntry | null,
-): value is RawWordEntry =>
-	Boolean(value && ("lemma" in value || "root_ref" in value));
-
-const isRawCustomEntry = (
-	value: RawWordEntry | RawCustomEntry | null,
-): value is RawCustomEntry =>
-	Boolean(value && ("root" in value || "compound_key" in value));
-
 const toWordAnalysis = (
 	strong: string,
 	language: DefinitionLanguage,
@@ -209,131 +184,16 @@ const toWordAnalysis = (
 	roots: Record<string, RawWordEntry>,
 	custom: Record<string, RawCustomEntry>,
 ): WordAnalysis | null => {
-	const wordEntry = words[strong];
-	const rootsEntry = roots[strong];
-	const customEntry = custom[strong];
-	const dictionaryEntry = wordEntry ?? rootsEntry;
-
-	if (!dictionaryEntry && !customEntry) {
-		return null;
-	}
-
-	const strongNumber =
-		customEntry?.strong_number ?? dictionaryEntry?.strong_number ?? strong;
-	const hebrew =
-		customEntry?.hebrew ?? dictionaryEntry?.lemma ?? dictionaryEntry?.hebrew;
-	const translit_en =
-		customEntry?.transliteration_en ??
-		dictionaryEntry?.translit_en ??
-		dictionaryEntry?.transliteration_en;
-	const translit_es =
-		customEntry?.transliteration_es ??
-		dictionaryEntry?.translit_es ??
-		dictionaryEntry?.transliteration_es;
-
-	const structured = structureMappedDefinitions(
-		localizedDefinitions(
-			[
-				...(customEntry?.definitions ?? []),
-				...(dictionaryEntry?.definitions ?? []),
-			],
-			language,
-		),
-	);
-
-	const rootStrong =
-		customEntry?.root_strong ??
-		dictionaryEntry?.root_ref ??
-		dictionaryEntry?.root_strong ??
-		(dictionaryEntry ? strongNumber : undefined);
-	const rootEntry = getRootEntry(rootStrong, words, roots, custom);
-
-	const rootStructured = structureMappedDefinitions(
-		localizedDefinitions(rootEntry?.definitions, language),
-	);
-
-	const surface = instanceSurface(customEntry, dictionaryEntry?.occurrences);
-	const instances = surface.instances;
-	const occurrencesCount = surface.total;
-
-	return {
-		strong_number: strongNumber,
-		derivation: customEntry?.derivation ?? dictionaryEntry?.derivation,
-		hebrew,
-		translit_en,
-		translit_es,
-		definitions: structured.gloss,
-		gloss: structured.gloss,
-		senses: structured.senses.length > 0 ? structured.senses : undefined,
-		fuller_definitions:
-			structured.fuller.length > 0 ? structured.fuller : undefined,
-		study_definitions:
-			structured.study.length > 0 ? structured.study : undefined,
-		root:
-			customEntry?.root ??
-			(isRawWordEntry(rootEntry) ? rootEntry.lemma : undefined) ??
-			(isRawCustomEntry(rootEntry) ? rootEntry.hebrew : undefined),
-		root_strong: rootStrong,
-		root_definitions:
-			rootStructured.gloss.length > 0 ? rootStructured.gloss : undefined,
-		root_translit_en: isRawWordEntry(rootEntry)
-			? rootEntry.translit_en
-			: rootEntry?.transliteration_en,
-		root_translit_es: isRawWordEntry(rootEntry)
-			? rootEntry.translit_es
-			: rootEntry?.transliteration_es,
-		occurrences_count: occurrencesCount,
-		instances: instances.length > 0 ? instances : undefined,
-		instance_policy_version: customEntry?.instance_policy_version,
-		instance_total: customEntry?.instance_total,
-		instance_surface_count: customEntry?.instance_surface_count,
-		instance_tier: customEntry?.instance_tier,
-		instance_omitted_count: customEntry?.instance_omitted_count,
-	};
-};
-
-const toWordAnalysisFromAsset = (
-	entry: LexiconEntryAsset,
-	language: DefinitionLanguage,
-): WordAnalysis => {
-	const structured = structureMappedDefinitions(
-		localizedDefinitions(entry.definitions, language, entry.gloss?.fr),
-	);
-	const rootStructured = entry.root_definitions
-		? structureMappedDefinitions(
-				localizedDefinitions(entry.root_definitions, language),
-			)
-		: null;
-
-	return {
-		strong_number: entry.strong_number,
-		derivation: entry.derivation,
-		hebrew: entry.hebrew,
-		translit_en: entry.translit_en,
-		translit_es: entry.translit_es,
-		definitions: structured.gloss,
-		gloss: structured.gloss,
-		senses: structured.senses.length > 0 ? structured.senses : undefined,
-		fuller_definitions:
-			structured.fuller.length > 0 ? structured.fuller : undefined,
-		study_definitions:
-			structured.study.length > 0 ? structured.study : undefined,
-		root: entry.root,
-		root_strong: entry.root_strong,
-		root_definitions: rootStructured?.gloss.length
-			? rootStructured.gloss
-			: undefined,
-		root_translit_en: entry.root_translit_en,
-		root_translit_es: entry.root_translit_es,
-		occurrences_count: entry.occurrences_count,
-		instances: entry.instances,
-		has_instances_asset: entry.has_instances_asset,
-		instance_policy_version: entry.instance_policy_version,
-		instance_total: entry.instance_total,
-		instance_surface_count: entry.instance_surface_count,
-		instance_tier: entry.instance_tier,
-		instance_omitted_count: entry.instance_omitted_count,
-	};
+	const built = buildLexiconEntryAsset(strong, words, roots, custom);
+	if (!built) return null;
+	const canonical = words[strong] ?? roots[strong];
+	return wordEntryResponse({
+		...built.entry,
+		instances: built.instances?.instances ?? built.entry.instances,
+		has_instances_asset: false,
+		derivation: custom[strong]?.derivation ?? canonical?.derivation,
+		gloss: custom[strong]?.gloss ?? canonical?.gloss,
+	}, language);
 };
 
 export const loadLexiconEntryAsset = async (
@@ -355,10 +215,8 @@ export const loadRelatedGloss: RelatedGlossSource = async (
 ) => {
 	const asset = await loadLexiconEntryAsset(strong);
 	if (!asset) return null;
-	return (
-		mapStructuredLexiconDefinitions(asset.definitions, language).gloss[0]
-			?.text ?? null
-	);
+	const { wordEntry } = wordEntryResponse(asset, language);
+	return wordEntry.fallbackFrom ? null : wordEntry.primaryGloss?.text ?? null;
 };
 
 export const loadLexiconInstances = async (
@@ -396,7 +254,7 @@ export const loadLexiconEntry = async (
 	const selectedLanguage = language ?? "en";
 	const asset = await loadLexiconEntryAsset(normalizedStrong);
 	if (asset) {
-		return toWordAnalysisFromAsset(asset, selectedLanguage);
+		return wordEntryResponse(asset, selectedLanguage);
 	}
 
 	try {

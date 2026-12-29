@@ -652,6 +652,8 @@ export default function App() {
 														showQumran={showQumran}
 														transliteration={wordTransliteration}
 														meanings={wordMeanings}
+														wordEntry={wordAnalysisForCard?.wordEntry}
+														morph={wordForCard?.morph}
 														senseMeanings={wordSenseMeanings}
 														fullerMeanings={wordFullerMeanings}
 														studyMeanings={wordStudyMeanings}
@@ -845,6 +847,8 @@ export default function App() {
 								showQumran={showQumran}
 								transliteration={selectedWordTransliteration}
 								meanings={selectedWordMeanings}
+								wordEntry={selectedWordAnalysis?.wordEntry}
+								morph={selectedWord?.morph}
 								senseMeanings={selectedWordSenseMeanings}
 								fullerMeanings={selectedWordFullerMeanings}
 								studyMeanings={selectedWordStudyMeanings}

@@ -119,6 +119,9 @@ const BDB_TECH_WORDS =
 export const isBdbTechnicalScrap = (text: string): boolean => {
 	const t = stripDefinitionControls(text).trim();
 	if (!t) return false;
+	if (/^(?:frases|phrases)\.?$|^(?:trans|intrans|niph|hiph|sq)\./i.test(t)) {
+		return true;
+	}
 
 	const abbrevs = t.match(BDB_DOT_ABBREV) ?? [];
 	const hasTechWord = BDB_TECH_WORDS.test(t);
