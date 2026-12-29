@@ -317,6 +317,29 @@ def test_batch_ten_preserves_printed_repetitions_and_page_boundaries_in_john():
     assert text(21, 25).endswith("להכתב אמן׃")
 
 
+def test_batch_eleven_preserves_printed_repetitions_and_verse_boundaries_in_acts():
+    source = dict(verses(read(ROOT / SOURCE / "acts.json")))
+
+    def text(chapter, verse):
+        return re.sub(r"[\u0591-\u05bd\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert "שמעו איש איש" in text(2, 6)
+    assert "בר־נבא זה הוא מתרגם" in text(4, 36)
+    assert "לך־לך מארצך" in text(7, 3)
+    assert text(8, 28).startswith("וישב וישב על־מרכבתו")
+    assert "קראו זה הוא כשה" in text(8, 32)
+    assert "לפני־גוזזיה" in text(8, 32)
+    assert text(11, 3).endswith("באת ואכלת אתם׃")
+    assert text(11, 6).startswith("ואביטנו להשכיל")
+    assert "על־על־צואר" in text(15, 10)
+    assert "הגרים הגרים" in text(17, 21)
+    assert text(18, 18).endswith("כי נדר נדר׃")
+    assert text(19, 40).endswith("ובדברו את־האלה התיר את־הקהל׃")
+    assert "שאול שאול" in text(22, 7)
+    assert "שאול שאול" in text(26, 14)
+    assert text(28, 31).endswith("בכל בטחון ולא יכלא׃")
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
