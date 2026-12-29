@@ -116,6 +116,8 @@ export default function SettingsScreen() {
       setLanguage: store.setLanguage,
       besorahLanguage: store.besorahLanguage,
       setBesorahLanguage: store.setBesorahLanguage,
+      interlinear: store.interlinear,
+      setInterlinear: store.setInterlinear,
       besorahTextVersion: store.besorahTextVersion,
       setBesorahTextVersion: store.setBesorahTextVersion,
       showFullChapter: store.showFullChapter,
@@ -234,7 +236,17 @@ export default function SettingsScreen() {
           </View>
         );
       case "interlinear":
-        return null;
+        return toggleRow(
+          t("settings.interlinear.title"),
+          state.interlinear,
+          state.setInterlinear,
+          state.translationOnly,
+          () =>
+            Alert.alert(
+              t("settings.interlinear.title"),
+              t("settings.interlinear.disabledReason"),
+            ),
+        );
       case "besorahTextVersion":
         if (state.besorahLanguage === "greek") return null;
         return (

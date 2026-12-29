@@ -5,6 +5,7 @@ import { getColors } from "@/src/theme";
 import { useAppStore, type AppState } from "@/src/store/useAppStore";
 import {
   loadBesorahLanguage,
+  loadInterlinear,
   loadBesorahTextVersion,
   loadBookmarks,
   loadCurrentVerseId,
@@ -20,6 +21,7 @@ import {
   saveBookmarks,
   saveBesorahTextVersion,
   saveBesorahLanguage,
+  saveInterlinear,
   saveCurrentVerseId,
   saveHebrewFontScale,
   saveHebrewOnly,
@@ -72,6 +74,8 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
   const setBesorahTextVersion = useAppStore(
     (state: AppState) => state.setBesorahTextVersion,
   );
+  const interlinear = useAppStore((state: AppState) => state.interlinear);
+  const setInterlinear = useAppStore((state: AppState) => state.setInterlinear);
   const besorahLanguage = useAppStore(
     (state: AppState) => state.besorahLanguage,
   );
@@ -139,6 +143,7 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
           savedLanguage,
           savedBesorahTextVersion,
           savedBesorahLanguage,
+          savedInterlinear,
           savedShowQumran,
           savedShowFullChapter,
           savedSeferMode,
@@ -153,6 +158,7 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
           loadStoredLanguage(),
           loadBesorahTextVersion(),
           loadBesorahLanguage(),
+          loadInterlinear(),
           loadShowQumran(),
           loadShowFullChapter(),
           loadSeferMode(),
@@ -170,6 +176,7 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
         if (savedLanguage) setLanguage(savedLanguage);
         setBesorahTextVersion(savedBesorahTextVersion);
         setBesorahLanguage(savedBesorahLanguage);
+        setInterlinear(savedInterlinear);
         // Translation-only has cascading defaults. Restore it before the
         // explicitly saved chapter and Sefer preferences.
         setTranslationOnly(savedTranslationOnly);
@@ -194,6 +201,7 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
     setLanguage,
     setBesorahTextVersion,
     setBesorahLanguage,
+    setInterlinear,
     setShowQumran,
     setShowFullChapter,
     setSeferMode,
@@ -287,6 +295,10 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
     }
     saveBesorahLanguage(besorahLanguage);
   }, [besorahLanguage]);
+
+  useEffect(() => {
+    if (shouldPersistSettings()) void saveInterlinear(interlinear);
+  }, [interlinear]);
 
   useEffect(() => {
     if (!shouldPersistSettings()) {

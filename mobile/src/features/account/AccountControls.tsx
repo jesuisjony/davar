@@ -11,6 +11,7 @@ const keys = [
 	"hebrewFontScale",
 	"besorahTextVersion",
 	"besorahLanguage",
+	"interlinear",
 	"showQumran",
 	"showFullChapter",
 	"seferMode",

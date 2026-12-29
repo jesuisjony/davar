@@ -10,6 +10,7 @@ const STORAGE_KEYS = {
   language: "davar.language",
   besorahTextVersion: "davar.besorahTextVersion",
   besorahLanguage: "davar.besorahLanguage",
+  interlinear: "davar.interlinear",
   showQumran: "davar.showQumran",
   showFullChapter: "davar.showFullChapter",
   seferMode: "davar.seferMode",
@@ -123,6 +124,15 @@ const parseBoolean = (value: string | null, fallback: boolean) => {
     return false;
   }
   return fallback;
+};
+
+export const loadInterlinear = async () => {
+  const value = await AsyncStorage.getItem(STORAGE_KEYS.interlinear);
+  return parseBoolean(value, false);
+};
+
+export const saveInterlinear = async (value: boolean) => {
+  await AsyncStorage.setItem(STORAGE_KEYS.interlinear, String(value));
 };
 
 export const loadShowQumran = async () => {

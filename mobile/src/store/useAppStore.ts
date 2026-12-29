@@ -26,6 +26,8 @@ export type AppState = {
   setBesorahTextVersion: (version: BesorahTextVersion) => void;
   besorahLanguage: BesorahLanguage;
   setBesorahLanguage: (language: BesorahLanguage) => void;
+  interlinear: boolean;
+  setInterlinear: (value: boolean) => void;
   showQumran: boolean;
   setShowQumran: (value: boolean) => void;
   showFullChapter: boolean;
@@ -81,6 +83,8 @@ export const useAppStore = create<AppState>((set) => ({
   setBesorahTextVersion: (besorahTextVersion) => set({ besorahTextVersion }),
   besorahLanguage: "hebrew",
   setBesorahLanguage: (besorahLanguage) => set({ besorahLanguage }),
+  interlinear: false,
+  setInterlinear: (interlinear) => set({ interlinear }),
   showQumran: false,
   setShowQumran: (value) =>
     set((state) => ({
