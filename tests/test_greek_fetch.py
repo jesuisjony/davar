@@ -41,3 +41,10 @@ def test_fetch_all_does_not_download_when_network_is_disabled(tmp_path, monkeypa
     monkeypatch.setattr("scripts.greek.fetch.fetch_source", boom)
     with pytest.raises(FileNotFoundError, match="network fetch is disabled"):
         fetch_all(dest_dir=tmp_path, allow_network=False)
+
+
+def test_invalid_spanish_dictionary_cannot_be_reused_offline(tmp_path, monkeypatch):
+    monkeypatch.setattr("scripts.greek.fetch.ALL_SOURCES", ())
+    (tmp_path / "UBSGreekNTDic-v1.1-es.JSON").write_bytes(b"stale")
+    with pytest.raises(FileNotFoundError, match="UBSGreekNTDic-v1.1-es.JSON"):
+        fetch_all(dest_dir=tmp_path, include_ubs=True, allow_network=False)

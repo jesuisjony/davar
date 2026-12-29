@@ -42,7 +42,7 @@ def test_spanish_file_change_is_reported(monkeypatch):
     assert report["changed"] == ["ubs-es"]
     ubs = next(source for source in report["sources"] if source["key"] == "ubs-es")
     assert ubs["recorded_blob_sha"] == UBS_ES_BLOB_SHA
-    assert UBS_ES_PATH == "dictionaries/greek/JSON/UBSGreekNTDic-v1.0-es.JSON"
+    assert UBS_ES_PATH == "dictionaries/greek/JSON/UBSGreekNTDic-v1.1-es.JSON"
     assert ubs["relative_path"] == "dictionaries/greek/JSON/UBSGreekNTDic-v1.1-es.JSON"
 
 

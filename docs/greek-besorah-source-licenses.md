@@ -206,7 +206,7 @@ Official product: [UBS Dictionary of the Greek New Testament](https://translatio
 Verified files:
 
 - English: `dictionaries/greek/JSON/UBSGreekNTDic-v1.1-en.JSON`
-- Spanish: `dictionaries/greek/JSON/UBSGreekNTDic-v1.0-es.JSON` (no v1.1 Spanish file at repository HEAD `3a6edd8212df2e1189037ad39687726990c80d56`, 2026-07-09)
+- Spanish: `dictionaries/greek/JSON/UBSGreekNTDic-v1.1-es.JSON` at `cead258c2b143966d9890bbe8e38d375b5fff6a7` (Git blob `1c8d179c6f0e5bf174e992f5b6713d41b722abce`)
 - Lexical domains include a Spanish file at v1.0
 
 Adaptations of UBS material, including translations and reformatting, must remain CC BY-SA 4.0 and credit United Bible Societies. Do not assume a matching Strong’s number or identical lemma spelling is the same sense. Unmapped Spanish entries are translated from the TBESG English baseline and stay `draft` until a reviewer approves them.

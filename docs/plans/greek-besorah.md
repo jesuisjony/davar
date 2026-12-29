@@ -72,7 +72,7 @@ Implement one issue at a time through focused PRs. First implementation branch a
 | Language | Source and preparation |
 | --- | --- |
 | English | Preserve STEPBible TBESG definitions as the baseline. |
-| Spanish | Import the openly licensed UBS Greek dictionary (`UBSGreekNTDic-v1.0-es.JSON`) where lemma and sense mapping can be verified. Translate the English baseline for uncovered entries. |
+| Spanish | Import the openly licensed UBS Greek dictionary (`UBSGreekNTDic-v1.1-es.JSON`) where lemma and sense mapping can be verified. Translate the English baseline for uncovered entries. |
 | Hebrew | Translate the English baseline into modern Hebrew, checking the original Greek lemma and senses. |
 
 - Match UBS entries using Greek lemmas and sense information.
