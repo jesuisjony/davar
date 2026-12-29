@@ -1,6 +1,7 @@
 const STRONG_PATTERN = /^[HGD]\d+$/;
 
 export const STATIC_DATA_VERSION_PATH = "data/version.json";
+export const interlinearGlossesPath = (): string => "interlinear/glosses.json";
 export const LEXICON_ENTRY_DIR = "dict/entries";
 export const LEXICON_INSTANCE_DIR = "dict/instances";
 

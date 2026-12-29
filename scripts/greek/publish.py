@@ -11,6 +11,7 @@ from scripts.greek.books import BESORAH_BOOK_COUNT
 from scripts.greek.definitions import build_definitions
 from scripts.greek.fetch import fetch_all
 from scripts.greek.importer import build_bundle, default_source_paths
+from scripts.greek.parse_tagnt import strong_family
 from scripts.greek.parse_tbesg import parse_tbesg_file
 from scripts.greek.parse_ubs import parse_ubs_file
 from scripts.greek.sources import STEPBIBLE_COMMIT
@@ -322,6 +323,36 @@ def validate_release_tree(release_dir: Path, manifest: dict | None = None) -> di
     return release_manifest
 
 
+def publish_lexicon(staging_dir: Path, lexicon: dict) -> dict:
+    entries = read_json(ROOT / "data/dict/interlinear/entries.json")
+    for strong, row in lexicon.items():
+        extra = entries.get(strong_family(strong), {})
+        for field in ("derivation", "gloss"):
+            if field in extra:
+                row[field] = extra[field]
+            else:
+                row.pop(field, None)
+        if row["definitions"].get("fr", {}).get("source") == "ubs-greek":
+            del row["definitions"]["fr"]
+        if "fr" in extra:
+            row["definitions"]["fr"] = {
+                **extra["fr"],
+                "license": "CC-BY-SA-4.0",
+                "review_status": "imported",
+                "source": "ubs-greek",
+            }
+    write_published_json(staging_dir / "lexicon.json", lexicon)
+    assert_public_file_size(staging_dir / "lexicon.json")
+    lexicon_index: dict[str, dict[str, str]] = {}
+    for key, payload in lexicon_shard_payloads(lexicon).items():
+        relative = f"lexicon/{key}.json"
+        shard_path = staging_dir / relative
+        write_published_json(shard_path, payload)
+        assert_public_file_size(shard_path)
+        lexicon_index[key] = {"checksum": checksum(payload), "path": relative}
+    return lexicon_index
+
+
 def publish_preview(
     bundle: dict,
     definitions: dict,
@@ -374,15 +405,7 @@ def publish_preview(
         bundle["lexicon"],
         bundle["occurrences"],
     )
-    write_published_json(staging_dir / "lexicon.json", lexicon)
-    assert_public_file_size(staging_dir / "lexicon.json")
-    lexicon_index: dict[str, dict[str, str]] = {}
-    for key, payload in lexicon_shard_payloads(lexicon).items():
-        relative = f"lexicon/{key}.json"
-        shard_path = staging_dir / relative
-        write_published_json(shard_path, payload)
-        assert_public_file_size(shard_path)
-        lexicon_index[key] = {"checksum": checksum(payload), "path": relative}
+    lexicon_index = publish_lexicon(staging_dir, lexicon)
     shard_index: dict[str, dict[str, str]] = {}
     for key, payload in occurrence_shards(bundle["occurrences"]).items():
         shard_path = staging_dir / "occurrences" / f"{key}.json"

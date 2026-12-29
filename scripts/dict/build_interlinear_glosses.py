@@ -133,7 +133,7 @@ def add_greek(entries):
     revision = json.loads((preview / "manifest.json").read_bytes())["revision"]
     lexicon = preview / "releases/sblgnt" / revision / "lexicon.json"
     for strong, word in json.loads(lexicon.read_bytes()).items():
-        key = strong[:5]
+        key = re.match(r"G[0-9]+", strong).group()
         row = entries.setdefault(key, {"gloss": {}})
         for lang in ("en", "es"):
             short = concise(word["definitions"].get(lang, {}).get("short"))

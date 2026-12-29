@@ -20,6 +20,7 @@ export type LexiconDefinitionAsset = {
 	text?: string;
 	text_en?: string;
 	text_es?: string;
+	text_fr?: string;
 	text_he?: string;
 	source?: string;
 	review_status?: "approved" | "imported" | "draft" | "blocked";
@@ -33,6 +34,8 @@ export type LexiconDefinitionAsset = {
 
 export type LexiconEntryAsset = {
 	strong_number: string;
+	derivation?: string;
+	gloss?: { en?: string; es?: string; fr?: string };
 	hebrew?: string;
 	translit_en?: string;
 	translit_es?: string;
