@@ -23,15 +23,15 @@
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 12,
-        "blocked": 15,
-        "requires_review": 7452
+        "blocked": 84,
+        "requires_review": 7382
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 12,
-        "blocked": 15,
-        "requires_review": 7452
+        "blocked": 84,
+        "requires_review": 7382
       }
     },
     "pointing_punctuation_or_segmentation_disagreement": {
@@ -39,15 +39,15 @@
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 5,
-        "blocked": 6,
-        "requires_review": 410
+        "blocked": 7,
+        "requires_review": 408
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 5,
-        "blocked": 6,
-        "requires_review": 410
+        "blocked": 7,
+        "requires_review": 408
       }
     },
     "pointing_unverified": {
@@ -55,15 +55,15 @@
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 8,
-        "requires_review": 13
+        "blocked": 28,
+        "requires_review": 0
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 8,
-        "requires_review": 13
+        "blocked": 28,
+        "requires_review": 0
       }
     },
     "possible_duplicated_verse": {
@@ -104,15 +104,15 @@
       "verified_current": 13,
       "historical_variant": 0,
       "corrected": 17,
-      "blocked": 29,
-      "requires_review": 8047
+      "blocked": 119,
+      "requires_review": 7962
     },
     "verses": {
       "verified_current": 13,
       "historical_variant": 0,
       "corrected": 15,
-      "blocked": 23,
-      "requires_review": 7863
+      "blocked": 96,
+      "requires_review": 7790
     }
   }
 }

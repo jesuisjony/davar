@@ -141,10 +141,12 @@ def test_duplicate_page_decision_requires_both_hashes():
 
 def test_page_queue_mapping_tracks_reviewed_text_and_pointing_status():
     ledger = read(ROOT / LEDGER)["corrections"]
-    rows = [r for r in ledger if r.get("issue") == 622]
+    rows = [r for r in ledger if r.get("issue") in (157, 622)]
     assert {(r["book"], r["chapter"], r["verse"]) for r in rows} >= {
         ("acts", 2, 42), ("acts", 8, 32), ("acts", 19, 33), ("acts", 24, 22),
         ("ephesians", 5, 6), ("galatians", 4, 19),
+        ("john3", 1, 4), ("john3", 1, 7), ("john3", 1, 14), ("john3", 1, 15),
+        ("philemon", 1, 10), ("philemon", 1, 11), ("philemon", 1, 24),
     }
     for row in rows:
         mapping = read(ROOT / f"data/hutter/strong_mappings/{row['book']}.json")

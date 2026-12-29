@@ -16,6 +16,244 @@
       },
       "rationale": "Lower edge does not establish all points in the final phrase.",
       "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:9ca979d8c4c4ab4b",
+      "text_sha256": "b169518acfb51395978b54a1b275a6837995bad2a51c146177912f7139bfa58e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000002.png",
+        "sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e"
+      },
+      "rationale": "The decorated he precedes zayin, qof and final nun. Line two has a short pronoun before the love verb. The dot on the decorated he merges with the frame. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:d24a068b4f1200b8",
+      "text_sha256": "cac5d3c20cd1a31d59ba0f8e9b92fd316b93676df4c888bcaba0d7784364d729",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000002.png",
+        "sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e"
+      },
+      "rationale": "Line two begins with ani and has two successive verbs. The small mark above the last letter of the first line runs into the adjacent stroke. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:05b68342f60a8d1b",
+      "text_sha256": "f6585e0cc6953f59f6f0f1a478ee5245d81d283e1478d57b03feff82878288e5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000002.png",
+        "sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e"
+      },
+      "rationale": "Line two ends with aleph, yod and final kaf. The narrow strokes in the testimony verb are broken and the lower dots run together. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:a6528f999245f504",
+      "text_sha256": "198fece3980fc15a4279da0ad3c78502fa1a60c7c969fe29c7f5bdc347f7583b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000002.png",
+        "sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e"
+      },
+      "rationale": "The first line ends in a single word beginning with mem and shin. The second begins with a joined pair. The shin dot is crowded against the upper stroke. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:cd477e5e6ac4a578",
+      "text_sha256": "e3244ab1b9dea84b185a8c1db3a906f884a806f33364030d0924c77e98aa05f2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000002.png",
+        "sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e"
+      },
+      "rationale": "The short third word on line one ends in taw. The second line has a separate conditional before the verb. A raised character above the taw needs a clearer impression to distinguish an abbreviation from a point. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:50fc6e27844f44dd",
+      "text_sha256": "47276ee906ea3851654b06dd4c5ba93d888a06b93ea342d23fc972ede4d3d949",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000002.png",
+        "sha256": "1876b02b3792daf88e27105fefd6046a1de94bc283d3d5e6cf6f093fb9774d2e"
+      },
+      "rationale": "The join at the end of line two continues into the sending verb. Ink touches the first strokes of the preceding verb and obscures the vowel under its prefix. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:be3f180d1bc3c806",
+      "text_sha256": "e3613313f327d68d397c3a70fa1bd8dcf085d9dc438e3dac1143511e1e7dad15",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000004.png",
+        "sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b"
+      },
+      "rationale": "Line one joins the opening pair and line two joins min to the following noun. The small points inside the last word of line one overlap the outlined strokes. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:f554019b3b1811a9",
+      "text_sha256": "e3613313f327d68d397c3a70fa1bd8dcf085d9dc438e3dac1143511e1e7dad15",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000004.png",
+        "sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b"
+      },
+      "rationale": "Line one joins the opening pair and line two joins min to the following noun. The small points inside the last word of line one overlap the outlined strokes. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:6a4441134724ddba",
+      "text_sha256": "5900ff33f99741ac3939fce4bd7b9a65a4cf998a3e73004cb8f6c5010c6591f4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000004.png",
+        "sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b"
+      },
+      "rationale": "The first line ends with asher. The reception verb has two adjacent outlined verticals whose lower marks are indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:67ff019852534650",
+      "text_sha256": "e2a20b5d9af26e873e7adc6a5b6d33f5a993402b40607dadd6b88bd1aca44ce5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000004.png",
+        "sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b"
+      },
+      "rationale": "The name occurs once at the left of line two. The first word on that line has adjoining outlined letters with broken crossbars. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:ff2e62653724dd21",
+      "text_sha256": "8a6d7116a313e7945a453bac58230bb4a1b3301be0de46066111d84afb677398",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000004.png",
+        "sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b"
+      },
+      "rationale": "Line three ends with a join after yesh. Lines four through six include the brothers and the expulsion clause missing from staging. Bleed obscures the internal strokes of the last word on line five. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:342c7fc74f1d3c01",
+      "text_sha256": "ccd8b828a19c9f86e6a4bdba142d5053728b8454b93a270efb90b63dc847fd38",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000004.png",
+        "sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b"
+      },
+      "rationale": "Line two contrasts the final word of line one with tovah. The interior of the verb following al on line one is filled with ink. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:33b29853bc84ba95",
+      "text_sha256": "b60c019d32ad83e0eb53191244f42e169bdaf6a462f9dbc9545a93841f1e4a77",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000004.png",
+        "sha256": "b8ef7c5a23affeec5564c91f93e5a8b6e342172fbddbbdfb159e88d979af845b"
+      },
+      "rationale": "Line two starts with a prefixed truth noun. The narrow letters inside the name on line one run together near the baseline. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:e004b20c5ea90bc0",
+      "text_sha256": "b38c79da309549353b3203546027e03d3d18252fe5c4efa8e97cde9e25f90290",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000006.png",
+        "sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103"
+      },
+      "rationale": "The opening word starts with waw and mem. Line two separates the object and joins the mouth pair. The small upper mark at the head of the shin is indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:db7bdd66521539b8",
+      "text_sha256": "b38c79da309549353b3203546027e03d3d18252fe5c4efa8e97cde9e25f90290",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000006.png",
+        "sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103"
+      },
+      "rationale": "The opening word starts with waw and mem. Line two separates the object and joins the mouth pair. The small upper mark at the head of the shin is indistinct. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:6ed5b8571e62473c",
+      "text_sha256": "7d148b047180200e3865f51e2e815d4b262557a74c346884df7fc4ce30fb2099",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000006.png",
+        "sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103"
+      },
+      "rationale": "Two greeting verbs occur on separate lines before the final names phrase. The first verb has a final waw and the second ends in lamed. The upper dot of the first shin touches the type. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:ff9251e5ee5f4aab",
+      "text_sha256": "7d148b047180200e3865f51e2e815d4b262557a74c346884df7fc4ce30fb2099",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/john3/000006.png",
+        "sha256": "e3ce1c1ed7e1afb43908b9da4ca612c863799d10dd82c431811ee1da6ed51103"
+      },
+      "rationale": "Two greeting verbs occur on separate lines before the final names phrase. The first verb has a final waw and the second ends in lamed. The upper dot of the first shin touches the type. A sharper impression is needed to resolve the reading.",
+      "disposition": "blocked"
     }
   ]
 }
