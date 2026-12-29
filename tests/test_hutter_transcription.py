@@ -372,6 +372,38 @@ def test_batch_twelve_preserves_printed_repetitions_and_verse_boundaries_in_matt
     assert text(28, 20).endswith("עד־תכלית העולם אמן׃")
 
 
+def test_batch_thirteen_preserves_printed_repetitions_and_verse_boundaries_in_luke():
+    source = dict(verses(read(ROOT / SOURCE / "luke.json")))
+
+    def text(chapter, verse):
+        return re.sub(r"[\u0591-\u05bd\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert text(1, 1).startswith("כי־רבים הואילו להכין")
+    assert "סביב סביב" in text(1, 65)
+    assert text(1, 73).endswith("(לתת לנו)׃")
+    assert "איש איש" in text(2, 3)
+    assert "סביב סביב" in text(2, 9)
+    assert "פנטיוס פילטוס" in text(3, 1)
+    assert "לך לך אחרי השטן" in text(4, 8)
+    assert "ויעלו על־הגג" in text(5, 19)
+    assert text(5, 39).startswith("ואיש איש")
+    assert "שבר אנכי כי זה" in text(7, 43)
+    assert text(7, 45).startswith("נשיקה לא נתת לי")
+    assert text(8, 24).count("רבינו") == 1
+    assert "שנים שנים" in text(10, 1)
+    assert "מרתא מרתא" in text(10, 41)
+    assert "אדוננו אדוננו" in text(13, 25)
+    assert text(13, 34).startswith("ירושלים ירושלים")
+    assert text(14, 5).endswith("יפול בבור׃")
+    assert text(14, 6).startswith("ולא כרגע ימשה אותו בו")
+    assert text(17, 36) == "(שנים יהיו בשדה אחד ילקח ואחד יעזב)׃"
+    assert "ולך לך" in text(18, 22)
+    assert "יום יום" in text(19, 47)
+    assert "שמעון שמעון" in text(22, 31)
+    assert "וינשקהו (כי את־האות" in text(22, 47)
+    assert text(24, 53).endswith("את־אלהים אמן׃")
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
