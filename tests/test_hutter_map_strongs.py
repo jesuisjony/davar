@@ -415,7 +415,7 @@ def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
 
 def test_scan_review_repairs_hutter_transcriptions_and_maps_restored_forms() -> None:
     cases = [
-        ("hebrews", 7, 14, "אֲדוֹנֵינוּ", "H113"),
+        ("hebrews", 7, 14, "אֲדֹנֵינוּ", "H136"),
         ("hebrews", 8, 7, "הָרִאשׁוֹנָה", "Hd/H7223"),
         ("mark", 2, 14, "וַיַּעֲבֹר", "Hc/H5674"),
         ("mark", 2, 14, "וַיַּרְא", "Hc/H7200"),
@@ -438,7 +438,7 @@ def test_continued_scan_review_maps_restored_words_and_clauses() -> None:
     cases = [
         ("acts", 28, 4, "רֵעֵהוּ", "H7453"),
         ("acts", 28, 4, "רוֹצֵחַ", "H7523"),
-        ("corinthians2", 10, 5, "הַמִּתְרוֹמֵם", "Hd/H3035"),
+        ("corinthians2", 10, 5, "הַמִּתְרוֹמֵם", "Hd/H7311"),
         ("corinthians2", 11, 31, "הַמְבֹרָךְ", "Hd/H1288"),
         ("john1", 1, 6, "נֹאמַר", "H559"),
         ("luke", 21, 24, "הַגּוֹיִם", "Hd/H1471"),
@@ -498,6 +498,12 @@ def test_scan_review_maps_verified_hutter_inflections() -> None:
 
     for book, chapter, verse, text, strong in cases:
         assert mapped_words(book, chapter, verse)[text] == strong
+
+
+def test_batch_six_rejects_superseded_ocr_and_mapping() -> None:
+    assert "אֲדוֹנֵינוּ" not in mapped_words("hebrews", 7, 14)
+    assert "Hd/H3035" not in mapped_words("corinthians2", 10, 5).values()
+    assert "נִגְלִים" not in mapped_words("corinthians2", 5, 11)
 
 
 def test_first_timothy_preserves_one_printed_occurrence_at_the_line_break() -> None:

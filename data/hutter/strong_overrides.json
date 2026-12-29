@@ -1192,13 +1192,6 @@
     "reason": "Image-confirmed noun מַסְגֵּר with preposition, prison, in Acts 12:4-5."
   },
   {
-    "forms": ["בַּמָּצוּי"],
-    "strong": "Hb/H4672",
-    "prefixes": ["Hb"],
-    "references": [{"book": "hebrews", "chapter": 13, "verse": 5}],
-    "reason": "Image-confirmed participial form of מָצָא with preposition in Hebrews 13:5; Luke 14:8 was an OCR substitution."
-  },
-  {
     "forms": ["בְּנַחֲמוֹת", "בִּנְחֻמוֹת"],
     "strong": "Hb/H5150",
     "prefixes": ["Hb"],
@@ -1900,13 +1893,6 @@
     "reason": "Image-confirmed plural forms of מִפְעָל in Luke 8:27 and Romans 11:6."
   },
   {
-    "forms": ["נִגְלִים"],
-    "strong": "H1540",
-    "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 5, "verse": 11}],
-    "reason": "Image-confirmed plural passive of גָּלָה twice in 2 Corinthians 5:11; the Acts occurrence prints גלילים and was corrected."
-  },
-  {
     "forms": ["מִקְדִּימִים", "מַקְדִּימִים", "מִקַּדְמִים", "מְקַדְּמִים"],
     "strong": "H6923",
     "prefixes": [],
@@ -2032,13 +2018,6 @@
     "strong": "H1961",
     "prefixes": [],
     "reason": "Image-confirmed plural forms of הָיָה in John 1:28 and Mark 6:2."
-  },
-  {
-    "forms": ["נִילָד"],
-    "strong": "H3205",
-    "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 11, "verse": 12}],
-    "reason": "Image-confirmed passive form of יָלַד in Hebrews 11:12; Ephesians 5:30 was an OCR substitution."
   },
   {
     "forms": ["נֶהְדָּר"],
@@ -3423,11 +3402,6 @@
     "reason": "Image-confirmed suffixed form of מָחָר in לְיוֹם מֵחֳרוֹ, on the following day."
   },
   {
-    "forms": ["זְרִיקָ"], "strong": "H2236", "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 9, "verse": 13}],
-    "reason": "Image-confirmed form of זָרַק, sprinkling or scattering."
-  },
-  {
     "forms": ["עֵדָיו"], "strong": "H5707", "prefixes": [],
     "references": [{"book": "acts", "chapter": 10, "verse": 39}],
     "reason": "Image-confirmed suffixed plural of עֵד, his witnesses."
@@ -3456,21 +3430,6 @@
     "forms": ["חֶסְרוֹנְכֶם"], "strong": "H2642", "prefixes": [],
     "references": [{"book": "corinthians1", "chapter": 16, "verse": 17}],
     "reason": "Image-confirmed suffixed form of חֶסְרוֹן, your lack or absence."
-  },
-  {
-    "forms": ["צָרָתֵנוּ"], "strong": "H6869", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 1, "verse": 4}],
-    "reason": "Image-confirmed suffixed form of צָרָה, our affliction."
-  },
-  {
-    "forms": ["תַּנְחוּמֵינוּ"], "strong": "H8575", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 1, "verse": 5}],
-    "reason": "Image-confirmed suffixed plural of תַּנְחוּם, our consolations."
-  },
-  {
-    "forms": ["נְדִיבוּתְכֶם"], "strong": "H5081", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 9, "verse": 13}],
-    "reason": "Image-confirmed abstract inflection of נָדִיב, your generosity."
   },
   {
     "forms": ["מִבְטַחֲכֶם"], "strong": "H4009", "prefixes": [],
@@ -3566,11 +3525,6 @@
     "forms": ["מִסְכְּנוּתָם"], "strong": "H4542", "prefixes": [],
     "references": [{"book": "corinthians2", "chapter": 8, "verse": 2}],
     "reason": "Image-confirmed abstract suffixed form from מִסְכֵּן, their poverty."
-  },
-  {
-    "forms": ["מְרִיבֵיהֶם"], "strong": "H7379", "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 6, "verse": 16}],
-    "reason": "Image and verse context confirm the suffixed noun רִיב, their disputes."
   },
   {
     "forms": ["מֵתּוֹלְדוֹתָם"], "strong": "Hm/H8435", "prefixes": ["Hm"],
@@ -3693,11 +3647,6 @@
     "reason": "Image-confirmed suffixed plural of מִקָּח, their merchandise."
   },
   {
-    "forms": ["חַטָּאֵיהֶם"], "strong": "H2399", "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 7, "verse": 27}],
-    "reason": "Image-confirmed suffixed plural of חֵטְא, their sins."
-  },
-  {
     "forms": ["מִזְרֵהוּ"], "strong": "H4214", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 3, "verse": 12}],
     "reason": "Image-confirmed suffixed form of מִזְרֶה, his winnowing fan."
@@ -3773,19 +3722,9 @@
     "reason": "Image-confirmed suffixed מַחְלָה with preposition, from your sickness."
   },
   {
-    "forms": ["מִצּוּקוֹתֵיכֶם"], "strong": "H4691", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 7, "verse": 4}],
-    "reason": "Image-confirmed suffixed plural of מְצוּקָה, your tribulations."
-  },
-  {
     "forms": ["לְשָׁרְתֵנוּ"], "strong": "Hl/H8334", "prefixes": ["Hl"],
     "references": [{"book": "corinthians2", "chapter": 8, "verse": 19}],
     "reason": "Image-confirmed suffixed infinitive of שָׁרַת with preposition, to minister with us."
-  },
-  {
-    "forms": ["לְהַרְסִיכֶם"], "strong": "Hl/H2040", "prefixes": ["Hl"],
-    "references": [{"book": "corinthians2", "chapter": 10, "verse": 8}],
-    "reason": "Image-confirmed suffixed infinitive of הָרַס with preposition, to tear you down."
   },
   {
     "forms": ["סִבְלוֹ׃"], "strong": "H5447", "prefixes": [],
