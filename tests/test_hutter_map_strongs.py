@@ -398,7 +398,7 @@ def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
     cases = [
         ("acts", 4, 37, "מְחִירוֹ", "H4242"),
         ("acts", 20, 15, "בָּאֳנִיָּם", "Hb/H591"),
-        ("ephesians", 4, 26, "כַּעַסְכֶם", "H3708"),
+        ("ephesians", 4, 26, "כַּעַסְכֶם׃", "H3708"),
         ("galatians", 6, 5, "סִבְלוֹ׃", "H5447"),
         ("john", 5, 6, "מִמַּחֲלָתֶךָ", "Hm/H4244"),
         ("luke", 2, 28, "זְרוֹעָיו", "H2220"),
@@ -461,7 +461,7 @@ def test_expanded_clause_review_maps_image_confirmed_inflections_and_names() -> 
     cases = [
         ("ephesians", 4, 16, "נֶעֶרְכָה", "H6186"),
         ("ephesians", 4, 18, "הַחֲשׁוּכִים", "Hd/H2821"),
-        ("ephesians", 4, 18, "בְּעָרְלַת", "Hb/H6190"),
+        ("ephesians", 4, 18, "בְּכֵהוּת", "Hb/H3544"),
         ("galatians", 6, 14, "הוּקַעְתִּי", "H3363"),
         ("jude", 1, 6, "הָאֹפֶל", "Hd/H652"),
         ("jude", 1, 6, "נְצָרָם", "H5341"),
@@ -498,6 +498,19 @@ def test_scan_review_maps_verified_hutter_inflections() -> None:
 
     for book, chapter, verse, text, strong in cases:
         assert mapped_words(book, chapter, verse)[text] == strong
+
+
+def test_first_timothy_preserves_one_printed_occurrence_at_the_line_break() -> None:
+    mapping = json.loads(Path("data/hutter/strong_mappings/timothy1.json").read_text())
+    chapter = next(item for item in mapping["chapters"] if item["chapter"] == 3)
+    verse = next(item for item in chapter["verses"] if item["verse"] == 1)
+    assert [word["text"] for word in verse["words"]].count("יִשֶּׁה") == 1
+
+
+def test_ephesians_rejects_superseded_ocr_form_and_its_mapping() -> None:
+    words = mapped_words("ephesians", 4, 18)
+    assert "בְּעָרְלַת" not in words
+    assert "Hb/H6190" not in words.values()
 
 
 def test_first_peter_rejects_superseded_ocr_forms_and_their_mappings() -> None:
@@ -586,7 +599,7 @@ def test_false_repeated_forms_are_removed_by_image_corrections() -> None:
     assert "שֶׁל־" not in mapped_words("hebrews", 8, 6)
     assert "יִכְלֶה" not in mapped_words("timothy1", 1, 17)
     assert "נֹדִים" not in mapped_words("john1", 5, 6)
-    assert "יִשֶּׁה" not in mapped_words("timothy1", 3, 1)
+    assert "יִשְׁאַף" not in mapped_words("timothy1", 3, 1)
     assert "לִגְּלוֹת" not in mapped_words("corinthians1", 7, 5)
     assert "נִבְהָלִים" not in mapped_words("john", 5, 21)
     assert "הַבְּחִירִים" not in mapped_words("john", 12, 18)

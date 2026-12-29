@@ -205,6 +205,19 @@ def test_four_letters_preserve_printed_repetitions_and_verse_boundaries():
     assert "מוסד מוסד" in text("peter1", 2, 6)
 
 
+def test_batch_five_distinguishes_printed_repetitions_from_ocr_duplicates():
+    def text(book, chapter, verse):
+        source = dict(verses(read(ROOT / SOURCE / f"{book}.json")))
+        return re.sub(r"[\u05b0-\u05bc\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert "לא בצע בצע כי־אם" in text("timothy1", 3, 3)
+    assert "גם אתם נבניתם" in text("ephesians", 2, 22)
+    assert "כלכם איש איש" in text("ephesians", 5, 33)
+    assert "איש איש באהבה" in text("galatians", 5, 13)
+    assert "והזורע ברוח מרוח" in text("galatians", 6, 8)
+    assert "לא ניגע ולא ניעף" in text("galatians", 6, 9)
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
