@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.86.1](https://github.com/jesuisjony/davar/compare/v1.86.0...v1.86.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **reader:** stabilize WordAnalysisBottomSheet tests and show Latin transliteration in French ([#720](https://github.com/jesuisjony/davar/issues/720)) ([dfbefa2](https://github.com/jesuisjony/davar/commit/dfbefa2b365c5bebcb39e12134119d84dc871f69))
+
 ## [1.86.0](https://github.com/jesuisjony/davar/compare/v1.85.0...v1.86.0) (2026-12-29)
 
 
