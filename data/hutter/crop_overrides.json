@@ -1,104 +1,834 @@
 {
   "acts": {
     "000002.png": {
-      "content_y": [478, 2049],
-      "cut_lines": [690, 975, 1345, 1770]
+      "content_y": [467, 1973],
+      "cut_lines": [724, 986, 1376, 1681],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 1:1 to 1:5."
     },
     "000004.png": {
-      "content_y": [88, 2012],
-      "cut_lines": [441, 676, 1052, 1260, 1540]
+      "content_y": [204, 1929],
+      "cut_lines": [447, 681, 1051, 1293, 1554],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 1:6 to 1:11."
+    },
+    "000006.png": {
+      "content_y": [203, 1940],
+      "cut_lines": [464, 907, 1220, 1520],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 1:12 to 1:16."
+    },
+    "000008.png": {
+      "content_y": [219, 1966],
+      "cut_lines": [411, 670, 963, 1260, 1599],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 1:17 to 1:22."
+    },
+    "000010.png": {
+      "content_y": [216, 1967],
+      "cut_lines": [430, 697, 919, 1191, 1347, 1589, 1737],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 1:23 to 2:4."
+    },
+    "000012.png": {
+      "content_y": [216, 1953],
+      "cut_lines": [444, 737, 973, 1181, 1410, 1646],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 2:5 to 2:11."
+    },
+    "000014.png": {
+      "content_y": [236, 1977],
+      "cut_lines": [399, 567, 931, 1147, 1319, 1706],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 2:12 to 2:18."
+    },
+    "000016.png": {
+      "content_y": [197, 1946],
+      "cut_lines": [451, 721, 906, 1367, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 2:19 to 2:24."
+    },
+    "000018.png": {
+      "content_y": [214, 1956],
+      "cut_lines": [449, 627, 789, 963, 1321, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 2:25 to 2:31."
+    },
+    "000020.png": {
+      "content_y": [197, 1940],
+      "cut_lines": [363, 656, 890, 1046, 1330, 1563],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 2:32 to 2:38."
+    },
+    "000022.png": {
+      "content_y": [210, 1931],
+      "cut_lines": [479, 726, 1029, 1233, 1484, 1663],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 2:39 to 2:45. The earlier correction retains its original evidence crop."
+    },
+    "000024.png": {
+      "content_y": [213, 1949],
+      "cut_lines": [524, 907, 1093, 1504, 1763],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 2:46 to 3:4."
     },
     "000026.png": {
-      "content_y": [44, 2161],
-      "cut_lines": [433, 730, 920, 1165, 1351, 1650]
+      "content_y": [247, 1996],
+      "cut_lines": [437, 736, 927, 1160, 1359, 1691],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 3:5 to 3:11."
+    },
+    "000030.png": {
+      "content_y": [246, 1994],
+      "cut_lines": [649, 1086, 1327, 1599],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 3:12 to 3:16."
+    },
+    "000032.png": {
+      "content_y": [256, 2001],
+      "cut_lines": [424, 680, 853, 1279, 1616],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 3:17 to 3:22."
+    },
+    "000034.png": {
+      "content_y": [259, 2000],
+      "cut_lines": [490, 753, 1089, 1463, 1723],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 3:23 to 4:2."
+    },
+    "000036.png": {
+      "content_y": [224, 1971],
+      "cut_lines": [464, 764, 976, 1226, 1480, 1717],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 4:3 to 4:9."
     },
     "000038.png": {
-      "content_y": [112, 2049],
-      "cut_lines": [560, 850, 1185, 1480, 1765]
+      "content_y": [213, 1963],
+      "cut_lines": [649, 891, 1186, 1547, 1791],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 4:10 to 4:15."
     },
-    "000078.png": {
-      "content_y": [42, 2112],
-      "cut_lines": [515, 790, 1065, 1380, 1790]
+    "000040.png": {
+      "content_y": [207, 1951],
+      "cut_lines": [531, 797, 1056, 1370, 1573],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 4:16 to 4:21."
     },
-    "000080.png": {
-      "content_y": [116, 2081],
-      "cut_lines": [465, 800, 1060, 1320, 1620]
+    "000042.png": {
+      "content_y": [216, 1967],
+      "cut_lines": [450, 691, 1089, 1351, 1590],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 4:22 to 4:27."
     },
-    "000082.png": {
-      "content_y": [126, 2049],
-      "cut_lines": [530, 850, 1140, 1390, 1520, 1760]
+    "000044.png": {
+      "content_y": [216, 1969],
+      "cut_lines": [414, 693, 967, 1320, 1674],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 4:28 to 4:33."
     },
-    "000084.png": {
-      "content_y": [41, 2049],
-      "cut_lines": [410, 725, 995, 1280, 1515, 1805]
-    },
-    "000088.png": {
-      "content_y": [109, 2049],
-      "cut_lines": [430, 690, 940, 1190, 1460, 1615]
-    },
-    "000094.png": {
-      "content_y": [75, 2067],
-      "cut_lines": [455, 805, 1170, 1450, 1725]
-    },
-    "000096.png": {
-      "content_y": [72, 2075],
-      "cut_lines": [430, 690, 970, 1235, 1560, 1800]
-    },
-    "000122.png": {
-      "content_y": [97, 2066],
-      "cut_lines": [470, 755, 1045, 1360, 1715]
-    },
-    "000126.png": {
-      "content_y": [110, 2200],
-      "cut_lines": [570, 865, 1110, 1400, 1730]
-    },
-    "000128.png": {
-      "content_y": [120, 2102],
-      "cut_lines": [430, 650, 1050, 1400, 1610, 1870]
+    "000048.png": {
+      "content_y": [257, 1989],
+      "cut_lines": [579, 850, 1153, 1516, 1707],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 4:34 to 5:2."
     },
     "000050.png": {
-      "content_y": [120, 2082],
-      "cut_lines": [560, 1000, 1410, 1680, 1930]
+      "content_y": [241, 1986],
+      "cut_lines": [516, 934, 1263, 1456, 1731],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 5:3 to 5:8."
+    },
+    "000052.png": {
+      "content_y": [217, 1961],
+      "cut_lines": [627, 909, 1154, 1459, 1733],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 5:9 to 5:14."
+    },
+    "000054.png": {
+      "content_y": [217, 1966],
+      "cut_lines": [571, 933, 1207, 1409, 1684],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 5:15 to 5:20."
+    },
+    "000056.png": {
+      "content_y": [230, 1984],
+      "cut_lines": [627, 783, 1133, 1471, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 5:21 to 5:26."
+    },
+    "000058.png": {
+      "content_y": [219, 1966],
+      "cut_lines": [430, 864, 1147, 1420, 1679],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 5:27 to 5:32."
+    },
+    "000060.png": {
+      "content_y": [231, 1973],
+      "cut_lines": [421, 834, 1104, 1604],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 5:33 to 5:37."
+    },
+    "000062.png": {
+      "content_y": [216, 1969],
+      "cut_lines": [541, 819, 1067, 1311, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 5:38 to 6:1."
+    },
+    "000064.png": {
+      "content_y": [217, 1970],
+      "cut_lines": [504, 846, 999, 1416, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 6:2 to 6:7."
+    },
+    "000066.png": {
+      "content_y": [209, 1969],
+      "cut_lines": [457, 811, 1016, 1293, 1587],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 6:8 to 6:13."
+    },
+    "000068.png": {
+      "content_y": [214, 1971],
+      "cut_lines": [523, 851, 1047, 1383, 1626],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 6:14 to 7:4."
+    },
+    "000070.png": {
+      "content_y": [234, 1987],
+      "cut_lines": [594, 967, 1260, 1689],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:5 to 7:9."
+    },
+    "000072.png": {
+      "content_y": [231, 1966],
+      "cut_lines": [559, 803, 1014, 1201, 1451, 1614],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:10 to 7:16."
+    },
+    "000074.png": {
+      "content_y": [213, 1967],
+      "cut_lines": [463, 690, 964, 1211, 1444, 1701],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:17 to 7:23."
+    },
+    "000076.png": {
+      "content_y": [201, 1944],
+      "cut_lines": [424, 684, 941, 1186, 1380, 1634],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:24 to 7:30."
+    },
+    "000078.png": {
+      "content_y": [219, 1989],
+      "cut_lines": [546, 814, 1061, 1367, 1709],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:31 to 7:36."
+    },
+    "000080.png": {
+      "content_y": [241, 2004],
+      "cut_lines": [507, 793, 1010, 1351, 1621],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:37 to 7:42."
+    },
+    "000082.png": {
+      "content_y": [241, 1986],
+      "cut_lines": [597, 903, 1206, 1420, 1509, 1731],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:43 to 7:49."
+    },
+    "000084.png": {
+      "content_y": [227, 1979],
+      "cut_lines": [343, 643, 1001, 1190, 1393, 1719],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:50 to 7:56."
+    },
+    "000086.png": {
+      "content_y": [221, 1963],
+      "cut_lines": [410, 706, 914, 1287, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 7:57 to 8:2."
+    },
+    "000088.png": {
+      "content_y": [219, 1953],
+      "cut_lines": [476, 663, 851, 1164, 1476, 1589],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 8:3 to 8:9."
+    },
+    "000090.png": {
+      "content_y": [223, 1961],
+      "cut_lines": [457, 621, 926, 1240, 1533, 1700],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 8:10 to 8:16."
+    },
+    "000092.png": {
+      "content_y": [201, 1951],
+      "cut_lines": [384, 644, 946, 1214, 1441, 1706],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 8:17 to 8:23."
+    },
+    "000094.png": {
+      "content_y": [227, 1966],
+      "cut_lines": [556, 856, 1213, 1556, 1753],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 8:24 to 8:29."
+    },
+    "000096.png": {
+      "content_y": [220, 1967],
+      "cut_lines": [480, 710, 1014, 1249, 1529, 1726],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 8:30 to 8:36. The earlier correction retains its original evidence crop."
+    },
+    "000098.png": {
+      "content_y": [201, 1929],
+      "cut_lines": [507, 746, 1063, 1397, 1606],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 8:37 to 9:2."
+    },
+    "000100.png": {
+      "content_y": [220, 1960],
+      "cut_lines": [461, 677, 910, 1273, 1509, 1796],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 9:3 to 9:9."
+    },
+    "000102.png": {
+      "content_y": [221, 1973],
+      "cut_lines": [520, 859, 1130, 1386, 1650],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 9:10 to 9:15."
+    },
+    "000104.png": {
+      "content_y": [237, 1981],
+      "cut_lines": [409, 854, 1100, 1360, 1539],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 9:16 to 9:21."
+    },
+    "000106.png": {
+      "content_y": [254, 2007],
+      "cut_lines": [519, 709, 976, 1239, 1553],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 9:22 to 9:27."
+    },
+    "000108.png": {
+      "content_y": [281, 2020],
+      "cut_lines": [529, 713, 929, 1241, 1480, 1767],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 9:28 to 9:34."
+    },
+    "000110.png": {
+      "content_y": [241, 1974],
+      "cut_lines": [449, 816, 1099, 1521],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 9:35 to 9:39."
+    },
+    "000112.png": {
+      "content_y": [220, 1957],
+      "cut_lines": [587, 854, 1056, 1326, 1603],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 9:40 to 10:2."
+    },
+    "000114.png": {
+      "content_y": [227, 1983],
+      "cut_lines": [541, 884, 1149, 1463, 1773],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 10:3 to 10:8."
+    },
+    "000116.png": {
+      "content_y": [223, 1971],
+      "cut_lines": [484, 744, 1063, 1317, 1499, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 10:9 to 10:15."
+    },
+    "000118.png": {
+      "content_y": [229, 1971],
+      "cut_lines": [471, 881, 1074, 1314, 1557],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 10:16 to 10:21."
+    },
+    "000120.png": {
+      "content_y": [221, 1957],
+      "cut_lines": [634, 913, 1283, 1550],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 10:28 to 10:32."
+    },
+    "000122.png": {
+      "content_y": [219, 1980],
+      "cut_lines": [553, 804, 1021, 1329, 1597],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 10:33 to 10:38."
+    },
+    "000124.png": {
+      "content_y": [223, 1979],
+      "cut_lines": [554, 763, 1120, 1394, 1664],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 10:39 to 10:44."
+    },
+    "000126.png": {
+      "content_y": [226, 1977],
+      "cut_lines": [566, 829, 1100, 1454, 1719],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 10:45 to 11:2."
+    },
+    "000128.png": {
+      "content_y": [243, 1989],
+      "cut_lines": [427, 620, 1031, 1359, 1550, 1791],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 11:3 to 11:9."
+    },
+    "000130.png": {
+      "content_y": [233, 1957],
+      "cut_lines": [443, 723, 1063, 1419, 1671],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 11:10 to 11:15."
+    },
+    "000132.png": {
+      "content_y": [226, 1977],
+      "cut_lines": [487, 877, 1207, 1623],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 11:16 to 11:20."
+    },
+    "000134.png": {
+      "content_y": [223, 1967],
+      "cut_lines": [460, 774, 1097, 1367, 1547],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 11:21 to 11:26."
+    },
+    "000136.png": {
+      "content_y": [257, 1979],
+      "cut_lines": [457, 857, 1151, 1453, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 11:27 to 12:2."
+    },
+    "000138.png": {
+      "content_y": [269, 2001],
+      "cut_lines": [543, 906, 1174, 1604],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 12:3 to 12:7."
+    },
+    "000140.png": {
+      "content_y": [270, 2019],
+      "cut_lines": [579, 891, 1324, 1683],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 12:8 to 12:12."
+    },
+    "000142.png": {
+      "content_y": [276, 2010],
+      "cut_lines": [533, 853, 1117, 1317, 1729],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 12:13 to 12:18."
+    },
+    "000144.png": {
+      "content_y": [251, 1971],
+      "cut_lines": [593, 1069, 1307, 1494, 1814],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 12:19 to 12:24."
+    },
+    "000146.png": {
+      "content_y": [249, 1971],
+      "cut_lines": [631, 1124, 1484, 1691],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 12:25 to 13:4."
+    },
+    "000148.png": {
+      "content_y": [236, 1971],
+      "cut_lines": [490, 806, 1117, 1429, 1616],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:5 to 13:10."
+    },
+    "000150.png": {
+      "content_y": [251, 1993],
+      "cut_lines": [653, 923, 1241, 1566],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:11 to 13:15. The earlier correction retains its original evidence crop."
+    },
+    "000152.png": {
+      "content_y": [264, 1986],
+      "cut_lines": [489, 851, 1066, 1327, 1620],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:16 to 13:21."
+    },
+    "000154.png": {
+      "content_y": [264, 1991],
+      "cut_lines": [656, 920, 1251, 1681],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:22 to 13:26."
+    },
+    "000156.png": {
+      "content_y": [259, 1993],
+      "cut_lines": [660, 944, 1261, 1424, 1747],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:27 to 13:32."
+    },
+    "000158.png": {
+      "content_y": [244, 1986],
+      "cut_lines": [561, 870, 1100, 1396, 1569, 1883],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:33 to 13:39."
+    },
+    "000160.png": {
+      "content_y": [264, 2020],
+      "cut_lines": [450, 721, 1027, 1450, 1701],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:40 to 13:45."
+    },
+    "000162.png": {
+      "content_y": [251, 1971],
+      "cut_lines": [691, 931, 1200, 1363, 1731],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:46 to 13:51."
+    },
+    "000164.png": {
+      "content_y": [249, 1987],
+      "cut_lines": [501, 836, 1101, 1461, 1707],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 13:52 to 14:5."
+    },
+    "000166.png": {
+      "content_y": [231, 1954],
+      "cut_lines": [661, 906, 1126, 1413, 1720],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 14:6 to 14:11."
+    },
+    "000168.png": {
+      "content_y": [247, 1990],
+      "cut_lines": [580, 844, 1384, 1576],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 14:12 to 14:16."
+    },
+    "000170.png": {
+      "content_y": [229, 1966],
+      "cut_lines": [393, 774, 1007, 1266, 1639],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 14:17 to 14:22."
+    },
+    "000172.png": {
+      "content_y": [254, 2000],
+      "cut_lines": [450, 654, 994, 1350, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 14:23 to 15:1."
+    },
+    "000174.png": {
+      "content_y": [250, 1927],
+      "cut_lines": [734, 1094, 1450, 1800],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 15:2 to 15:6."
+    },
+    "000176.png": {
+      "content_y": [257, 1879],
+      "cut_lines": [694, 936, 1141, 1429, 1666],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 15:7 to 15:12."
+    },
+    "000178.png": {
+      "content_y": [231, 1914],
+      "cut_lines": [394, 621, 784, 1069, 1363, 1514, 1743],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 15:13 to 15:20."
+    },
+    "000180.png": {
+      "content_y": [254, 1931],
+      "cut_lines": [483, 936, 1294, 1727],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 15:21 to 15:25."
+    },
+    "000182.png": {
+      "content_y": [240, 1887],
+      "cut_lines": [397, 634, 923, 1349, 1571, 1729],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 15:26 to 15:32."
+    },
+    "000184.png": {
+      "content_y": [257, 1916],
+      "cut_lines": [466, 671, 953, 1307, 1477, 1760],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 15:33 to 15:39."
+    },
+    "000186.png": {
+      "content_y": [239, 1879],
+      "cut_lines": [440, 716, 1040, 1243, 1649],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 15:40 to 16:4."
+    },
+    "000188.png": {
+      "content_y": [240, 1917],
+      "cut_lines": [431, 693, 929, 1100, 1423, 1747],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 16:5 to 16:11."
+    },
+    "000190.png": {
+      "content_y": [260, 1859],
+      "cut_lines": [586, 903, 1316, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 16:12 to 16:16."
+    },
+    "000192.png": {
+      "content_y": [270, 1920],
+      "cut_lines": [587, 973, 1279, 1534, 1759],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 16:17 to 16:22."
+    },
+    "000194.png": {
+      "content_y": [241, 1890],
+      "cut_lines": [490, 760, 1001, 1343, 1724],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 16:23 to 16:28."
+    },
+    "000196.png": {
+      "content_y": [243, 1856],
+      "cut_lines": [529, 724, 914, 1113, 1389, 1671],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 16:29 to 16:35."
+    },
+    "000198.png": {
+      "content_y": [251, 1897],
+      "cut_lines": [561, 987, 1217, 1434, 1736],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 16:36 to 17:1."
+    },
+    "000200.png": {
+      "content_y": [240, 1854],
+      "cut_lines": [493, 829, 1140, 1586],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 17:2 to 17:6."
+    },
+    "000202.png": {
+      "content_y": [254, 1889],
+      "cut_lines": [496, 660, 823, 1110, 1467, 1684],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 17:7 to 17:13."
+    },
+    "000204.png": {
+      "content_y": [253, 1849],
+      "cut_lines": [529, 891, 1173, 1450],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 17:14 to 17:18."
+    },
+    "000206.png": {
+      "content_y": [257, 1909],
+      "cut_lines": [537, 744, 1031, 1314, 1694],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 17:19 to 17:24."
+    },
+    "000208.png": {
+      "content_y": [229, 1849],
+      "cut_lines": [454, 793, 1030, 1271, 1637],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 17:25 to 17:30."
+    },
+    "000210.png": {
+      "content_y": [247, 1876],
+      "cut_lines": [620, 906, 1016, 1399, 1569],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 17:31 to 18:2."
+    },
+    "000212.png": {
+      "content_y": [261, 1913],
+      "cut_lines": [511, 726, 1041, 1427, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 18:3 to 18:8."
+    },
+    "000214.png": {
+      "content_y": [253, 1883],
+      "cut_lines": [503, 783, 1040, 1371, 1614],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 18:9 to 18:14."
+    },
+    "000216.png": {
+      "content_y": [236, 1846],
+      "cut_lines": [567, 690, 1024, 1466, 1711],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 18:15 to 18:20."
+    },
+    "000218.png": {
+      "content_y": [220, 1861],
+      "cut_lines": [571, 781, 1064, 1300, 1591],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 18:21 to 18:26."
+    },
+    "000220.png": {
+      "content_y": [226, 1851],
+      "cut_lines": [543, 879, 1177, 1474, 1636],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 18:27 to 19:4."
+    },
+    "000222.png": {
+      "content_y": [221, 1899],
+      "cut_lines": [391, 631, 789, 1034, 1480, 1781],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 19:5 to 19:11."
+    },
+    "000224.png": {
+      "content_y": [226, 1841],
+      "cut_lines": [583, 1067, 1317, 1591],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 19:12 to 19:16."
+    },
+    "000226.png": {
+      "content_y": [226, 1879],
+      "cut_lines": [536, 697, 1101, 1267, 1657],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 19:17 to 19:22."
+    },
+    "000228.png": {
+      "content_y": [214, 1790],
+      "cut_lines": [406, 716, 1037, 1479],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 19:23 to 19:27."
     },
     "000230.png": {
-      "content_y": [80, 2200],
-      "cut_lines": [415, 770, 1005, 1522, 1740]
+      "content_y": [206, 1840],
+      "cut_lines": [506, 874, 1083, 1344, 1624],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 19:28 to 19:33. The earlier correction retains its original evidence crop."
     },
-    "000288.png": {
-      "content_y": [80, 2082],
-      "cut_lines": [495, 872, 1149, 1580]
+    "000232.png": {
+      "content_y": [219, 1887],
+      "cut_lines": [479, 907, 1144, 1361, 1714],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 19:34 to 19:39."
     },
-    "000332.png": {
-      "content_y": [100, 2082],
-      "cut_lines": [800, 1120, 1460, 1810]
+    "000234.png": {
+      "content_y": [224, 1860],
+      "cut_lines": [729, 1033, 1284, 1594],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 19:40 to 20:4."
+    },
+    "000236.png": {
+      "content_y": [247, 1896],
+      "cut_lines": [397, 736, 1124, 1310, 1721],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 20:5 to 20:10."
+    },
+    "000238.png": {
+      "content_y": [261, 1880],
+      "cut_lines": [490, 664, 1021, 1223, 1607],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 20:11 to 20:16."
+    },
+    "000240.png": {
+      "content_y": [231, 1877],
+      "cut_lines": [391, 703, 947, 1237, 1471, 1713],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 20:17 to 20:23."
+    },
+    "000242.png": {
+      "content_y": [221, 1859],
+      "cut_lines": [603, 884, 1084, 1256, 1691],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 20:24 to 20:29."
+    },
+    "000244.png": {
+      "content_y": [200, 1804],
+      "cut_lines": [453, 771, 1114, 1309, 1531],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 20:30 to 20:35."
+    },
+    "000246.png": {
+      "content_y": [213, 1911],
+      "cut_lines": [410, 614, 957, 1240, 1396, 1703],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 20:36 to 21:4."
+    },
+    "000248.png": {
+      "content_y": [213, 1881],
+      "cut_lines": [620, 867, 1156, 1507, 1703],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 21:5 to 21:10."
+    },
+    "000250.png": {
+      "content_y": [230, 1876],
+      "cut_lines": [737, 1079, 1500, 1740],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 21:11 to 21:15."
+    },
+    "000252.png": {
+      "content_y": [173, 1800],
+      "cut_lines": [504, 727, 926, 1193, 1523],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 21:16 to 21:21."
+    },
+    "000254.png": {
+      "content_y": [207, 1847],
+      "cut_lines": [430, 631, 1114, 1530],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 21:22 to 21:26."
+    },
+    "000256.png": {
+      "content_y": [197, 1919],
+      "cut_lines": [463, 924, 1150, 1440, 1656],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 21:27 to 21:32."
     },
     "000258.png": {
-      "content_y": [84, 2069],
-      "cut_lines": [425, 755, 850, 1020, 1360, 1600]
+      "content_y": [187, 1849],
+      "cut_lines": [404, 690, 924, 1071, 1354, 1633],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 21:33 to 21:39."
+    },
+    "000260.png": {
+      "content_y": [210, 1823],
+      "cut_lines": [591, 826, 1091, 1591],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 21:40 to 22:4."
+    },
+    "000262.png": {
+      "content_y": [196, 1837],
+      "cut_lines": [599, 837, 1103, 1367, 1604],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 22:5 to 22:10."
     },
     "000264.png": {
-      "content_y": [73, 2153],
-      "cut_lines": [440, 675, 1010, 1320, 1560, 1680]
+      "content_y": [186, 1871],
+      "cut_lines": [443, 693, 984, 1247, 1476, 1681],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 22:11 to 22:17."
+    },
+    "000266.png": {
+      "content_y": [191, 1840],
+      "cut_lines": [427, 649, 946, 1111, 1399, 1626],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 22:18 to 22:24."
     },
     "000268.png": {
-      "content_y": [44, 2098],
-      "cut_lines": [470, 760, 1075, 1400, 1690]
+      "content_y": [193, 1820],
+      "cut_lines": [520, 790, 990, 1207, 1506],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 22:25 to 22:30."
     },
     "000270.png": {
-      "content_y": [170, 2146],
-      "cut_lines": [470, 760, 985, 1175, 1630]
+      "content_y": [191, 1791],
+      "cut_lines": [484, 716, 1033, 1183, 1480],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 23:1 to 23:6."
+    },
+    "000272.png": {
+      "content_y": [213, 1807],
+      "cut_lines": [467, 733, 1167, 1569],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 23:7 to 23:11."
+    },
+    "000274.png": {
+      "content_y": [200, 1874],
+      "cut_lines": [493, 644, 981, 1441, 1649],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 23:12 to 23:17."
+    },
+    "000276.png": {
+      "content_y": [196, 1851],
+      "cut_lines": [551, 809, 1179, 1671],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 23:18 to 23:22."
+    },
+    "000278.png": {
+      "content_y": [179, 1869],
+      "cut_lines": [593, 829, 1106, 1364, 1694],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 23:23 to 23:28."
+    },
+    "000280.png": {
+      "content_y": [206, 1867],
+      "cut_lines": [489, 864, 1079, 1241, 1477, 1696],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 23:29 to 23:35."
     },
     "000282.png": {
-      "content_y": [85, 2066],
-      "cut_lines": [520, 820, 1280, 1605]
+      "content_y": [216, 1800],
+      "cut_lines": [567, 771, 1279, 1557],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 24:1 to 24:5."
+    },
+    "000284.png": {
+      "content_y": [226, 1861],
+      "cut_lines": [480, 726, 1053, 1289, 1696],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 24:6 to 24:11."
+    },
+    "000286.png": {
+      "content_y": [213, 1849],
+      "cut_lines": [469, 687, 1097, 1440, 1714],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 24:12 to 24:17."
+    },
+    "000288.png": {
+      "content_y": [223, 1809],
+      "cut_lines": [494, 844, 1146, 1519],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 24:18 to 24:22. The earlier correction retains its original evidence crop."
+    },
+    "000290.png": {
+      "content_y": [193, 1817],
+      "cut_lines": [511, 884, 1229, 1549],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 24:23 to 24:27."
+    },
+    "000292.png": {
+      "content_y": [191, 1856],
+      "cut_lines": [393, 624, 849, 1067, 1289, 1594],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 25:1 to 25:7."
+    },
+    "000294.png": {
+      "content_y": [196, 1896],
+      "cut_lines": [433, 743, 1067, 1471, 1674],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 25:8 to 25:13."
+    },
+    "000296.png": {
+      "content_y": [211, 1894],
+      "cut_lines": [473, 767, 1186, 1476, 1689],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 25:14 to 25:19."
+    },
+    "000298.png": {
+      "content_y": [217, 1821],
+      "cut_lines": [496, 763, 1054, 1470],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 25:20 to 25:24."
+    },
+    "000300.png": {
+      "content_y": [200, 1794],
+      "cut_lines": [524, 930, 1286, 1543],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 25:25 to 26:2."
+    },
+    "000302.png": {
+      "content_y": [179, 1821],
+      "cut_lines": [484, 701, 1043, 1281, 1700],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 26:3 to 26:8."
+    },
+    "000304.png": {
+      "content_y": [200, 1799],
+      "cut_lines": [480, 859, 1280, 1546],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 26:9 to 26:13."
+    },
+    "000306.png": {
+      "content_y": [193, 1851],
+      "cut_lines": [559, 794, 1111, 1294, 1671],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 26:14 to 26:19."
     },
     "000308.png": {
-      "content_y": [80, 2069],
-      "cut_lines": [500, 760, 1170, 1600]
+      "content_y": [190, 1816],
+      "cut_lines": [607, 844, 1263, 1589],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 26:20 to 26:24."
     },
     "000310.png": {
-      "content_y": [89, 2166],
-      "cut_lines": [455, 865, 1090, 1365, 1850]
+      "content_y": [191, 1859],
+      "cut_lines": [480, 860, 1090, 1317, 1690],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 26:25 to 26:30."
+    },
+    "000312.png": {
+      "content_y": [186, 1806],
+      "cut_lines": [443, 771, 1140, 1540],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 26:31 to 27:3."
+    },
+    "000314.png": {
+      "content_y": [199, 1814],
+      "cut_lines": [367, 587, 824, 1231, 1569],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 27:4 to 27:9."
+    },
+    "000316.png": {
+      "content_y": [230, 1850],
+      "cut_lines": [546, 779, 1240, 1500, 1681],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 27:10 to 27:15."
+    },
+    "000318.png": {
+      "content_y": [233, 1817],
+      "cut_lines": [454, 746, 971, 1194, 1494],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 27:16 to 27:21."
+    },
+    "000320.png": {
+      "content_y": [244, 1901],
+      "cut_lines": [520, 717, 1010, 1237, 1387, 1681],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 27:22 to 27:28."
+    },
+    "000322.png": {
+      "content_y": [233, 1887],
+      "cut_lines": [509, 786, 1071, 1224, 1624],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 27:29 to 27:34."
+    },
+    "000324.png": {
+      "content_y": [236, 1906],
+      "cut_lines": [460, 616, 767, 973, 1270, 1633],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 27:35 to 27:41."
+    },
+    "000326.png": {
+      "content_y": [230, 1864],
+      "cut_lines": [453, 801, 1180, 1470, 1700],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 27:42 to 28:3."
+    },
+    "000328.png": {
+      "content_y": [210, 1896],
+      "cut_lines": [556, 760, 1121, 1413, 1726],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 28:4 to 28:9."
+    },
+    "000330.png": {
+      "content_y": [200, 1869],
+      "cut_lines": [373, 643, 784, 1024, 1249, 1613],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 28:10 to 28:16."
+    },
+    "000332.png": {
+      "content_y": [226, 1853],
+      "cut_lines": [787, 1010, 1273, 1580],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 28:17 to 28:21."
+    },
+    "000334.png": {
+      "content_y": [220, 1834],
+      "cut_lines": [451, 907, 1073, 1370, 1603],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 28:22 to 28:27."
+    },
+    "000336.png": {
+      "content_y": [201, 1041],
+      "cut_lines": [384, 617, 866],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Acts 28:28 to 28:31."
     }
   },
   "colossians": {

@@ -887,7 +887,6 @@
     "strong": "Hd/H972",
     "prefixes": ["Hd"],
     "references": [
-      {"book": "acts", "chapter": 10, "verse": 41},
       {"book": "timothy1", "chapter": 5, "verse": 21}
     ],
     "reason": "Image-confirmed plural of בָּחִיר, the chosen or elect; John 12:18 was a copied wrong verse and was repaired from its crop."
@@ -1352,13 +1351,6 @@
     "reason": "Image-confirmed plural of תְּפִלָּה with conjunction and preposition in Acts 2:42 and Luke 2:37."
   },
   {
-    "forms": ["וּדְבָר"],
-    "strong": "Hc/H1697",
-    "prefixes": ["Hc"],
-    "references": [{"book": "acts", "chapter": 10, "verse": 36}],
-    "reason": "Image-confirmed noun דָּבָר with conjunction in Acts 10:36; 1 Corinthians 15:56 instead prints עוקץ and was corrected."
-  },
-  {
     "forms": ["וּבְדַעְתָּם", "וּבְדַעְתָּם"],
     "strong": "Hc/Hb/H1847",
     "prefixes": ["Hc", "Hb"],
@@ -1555,13 +1547,6 @@
     "prefixes": [],
     "references": [{"book": "matthew", "chapter": 22, "verse": 11}],
     "reason": "Image-confirmed noun חֲתֻנָּה in Matthew 22:11; 2 Thessalonians 1:2 instead prints חנינה and was corrected."
-  },
-  {
-    "forms": ["וַיִּסְבְּלוּ"],
-    "strong": "Hc/H5445",
-    "prefixes": ["Hc"],
-    "references": [{"book": "acts", "chapter": 8, "verse": 2}],
-    "reason": "Image-confirmed plural form of סָבַל in Acts 8:2; the Revelation occurrence was an OCR substitution and was corrected."
   },
   {
     "forms": ["וּמִתְחַנְּנִים", "וּמַתְחַנְּנִים"],
@@ -1970,13 +1955,6 @@
     "strong": "H6680",
     "prefixes": [],
     "reason": "Image-confirmed forms of צָוָה in Acts 6:4 and 1 Corinthians 7:10."
-  },
-  {
-    "forms": ["נִרְאֵי"],
-    "strong": "H3373",
-    "prefixes": [],
-    "references": [{"book": "acts", "chapter": 17, "verse": 17}],
-    "reason": "Image-confirmed construct plural of יָרֵא in Acts 17:17; Acts 26:13 was an OCR substitution."
   },
   {
     "forms": ["נַחַתָּ", "נֹחַת"],
@@ -3270,34 +3248,9 @@
     "reason": "Image-confirmed participial form of נָפַח, puff up."
   },
   {
-    "forms": ["צָרִיכִי"], "strong": "H6878", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 19, "verse": 21}],
-    "reason": "Image-confirmed inflection of צֹרֶךְ, I must or need."
-  },
-  {
     "forms": ["סָפֵקוּ"], "strong": "D0232", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 28, "verse": 17}],
     "reason": "Image-confirmed plural of Hutter's סָפֵק, they doubted."
-  },
-  {
-    "forms": ["עֵדָיו"], "strong": "H5707", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 10, "verse": 39}],
-    "reason": "Image-confirmed suffixed plural of עֵד, his witnesses."
-  },
-  {
-    "forms": ["בְּתַלְמוּדְכֶם"], "strong": "Hb/D0220", "prefixes": ["Hb"],
-    "references": [{"book": "acts", "chapter": 5, "verse": 28}],
-    "reason": "Image-confirmed suffixed form of Hutter's תַּלְמוּד, by your teaching."
-  },
-  {
-    "forms": ["דַּעְתֵּנוּ"], "strong": "H1847", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 15, "verse": 28}],
-    "reason": "Image-confirmed suffixed form of דַּעַת, our judgment or understanding."
-  },
-  {
-    "forms": ["בַּעֲדֵיכֶם"], "strong": "H1157", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 23, "verse": 24}],
-    "reason": "Image-confirmed suffixed form of בְּעַד, for or on behalf of you."
   },
   {
     "forms": ["חֶסְרוֹנְכֶם"], "strong": "H2642", "prefixes": [],
@@ -3358,36 +3311,6 @@
     "forms": ["בִּלְבַבְכֶם"], "strong": "Hb/H3824", "prefixes": ["Hb"],
     "references": [{"book": "peter2", "chapter": 1, "verse": 19}],
     "reason": "Image-confirmed source correction to suffixed לֵבָב with preposition, in your hearts; prevents the root lamed from being treated as a second prefix."
-  },
-  {
-    "forms": ["נַגִּידֵיהֶם"], "strong": "H5057", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 14, "verse": 5}],
-    "reason": "Image-confirmed suffixed plural of נָגִיד, their leaders."
-  },
-  {
-    "forms": ["בַּעֲדָהָם"], "strong": "H1157", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 23, "verse": 28}],
-    "reason": "Image-confirmed suffixed form of בְּעַד, concerning or on behalf of them."
-  },
-  {
-    "forms": ["לְהַרְאוֹתָֽן"], "strong": "Hl/H7200", "prefixes": ["Hl"],
-    "references": [{"book": "acts", "chapter": 25, "verse": 7}],
-    "reason": "Image-confirmed infinitive of רָאָה with object suffix, to prove or show them."
-  },
-  {
-    "forms": ["קֻשְׁטוֹתֶם"], "strong": "H7189", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 25, "verse": 20}],
-    "reason": "Image-confirmed suffixed plural derived from קֹשֶׁט, their questions or matters of truth."
-  },
-  {
-    "forms": ["הֹרְדֹפְנוּ"], "strong": "H7291", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 26, "verse": 15}],
-    "reason": "Image-confirmed suffixed participial form of רָדַף, whom you persecute."
-  },
-  {
-    "forms": ["בְּיֵינוֹתָם"], "strong": "H996", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 26, "verse": 31}],
-    "reason": "The image reads בֵּינוֹתָם, among themselves; this verse-scoped mapping avoids the false suffix match to wine caused by the extracted extra yod."
   },
   {
     "forms": ["מִסְכְּנוּתָם"], "strong": "H4542", "prefixes": [],
@@ -3515,24 +3438,9 @@
     "reason": "Image-confirmed inflection of טָבַל with conjunction, and baptize or immerse."
   },
   {
-    "forms": ["הַלְוִיִּים"], "strong": "Hd/H3881", "prefixes": ["Hd"],
-    "references": [{"book": "acts", "chapter": 4, "verse": 36}],
-    "reason": "Image-confirmed plural of לֵוִיִּי with article, the Levites."
-  },
-  {
     "forms": ["מְחִירוֹ"], "strong": "H4242", "prefixes": [],
     "references": [{"book": "acts", "chapter": 4, "verse": 37}],
     "reason": "Image-confirmed suffixed form of מְחִיר, its price."
-  },
-  {
-    "forms": ["וַיֻּנָּחוּ"], "strong": "Hc/H3240", "prefixes": ["Hc"],
-    "references": [{"book": "acts", "chapter": 7, "verse": 16}],
-    "reason": "Image-confirmed passive inflection of יָנַח with conjunction, and they were laid."
-  },
-  {
-    "forms": ["בָּאֳנִיָּם"], "strong": "Hb/H591", "prefixes": ["Hb"],
-    "references": [{"book": "acts", "chapter": 20, "verse": 15}],
-    "reason": "Image-confirmed plural of אֳנִיָּה with preposition, in ships."
   },
   {
     "forms": ["נִפְּלְנוּ"], "strong": "H5307", "prefixes": [],
@@ -3603,16 +3511,6 @@
     "forms": ["וַיִּדְעוּהוּ"], "strong": "Hc/H3045", "prefixes": ["Hc"],
     "references": [{"book": "acts", "chapter": 3, "verse": 10}],
     "reason": "Image-confirmed suffixed inflection of יָדַע with conjunction, and they recognized him."
-  },
-  {
-    "forms": ["הַחֲלוּשִׁים"], "strong": "Hd/H2523", "prefixes": ["Hd"],
-    "references": [{"book": "acts", "chapter": 20, "verse": 35}],
-    "reason": "Image-confirmed plural of חַלָּשׁ with article, the weak."
-  },
-  {
-    "forms": ["נִכְלָא"], "strong": "H3607", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 28, "verse": 31}],
-    "reason": "Image-confirmed passive inflection of כָּלָא, restrained or hindered."
   },
   {
     "forms": ["וּבִבְרָכוֹתָם"], "strong": "Hc/Hb/H1293", "prefixes": ["Hc", "Hb"],

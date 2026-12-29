@@ -23,15 +23,15 @@
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 12,
-        "blocked": 3733,
-        "requires_review": 3008
+        "blocked": 4570,
+        "requires_review": 2073
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 12,
-        "blocked": 3733,
-        "requires_review": 3008
+        "blocked": 4570,
+        "requires_review": 2073
       }
     },
     "pointing_punctuation_or_segmentation_disagreement": {
@@ -39,15 +39,15 @@
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 5,
-        "blocked": 697,
-        "requires_review": 192
+        "blocked": 820,
+        "requires_review": 145
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 5,
-        "blocked": 697,
-        "requires_review": 192
+        "blocked": 820,
+        "requires_review": 145
       }
     },
     "pointing_unverified": {
@@ -55,48 +55,48 @@
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 4497,
+        "blocked": 5487,
         "requires_review": 0
       },
       "verses": {
         "verified_current": 0,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 4497,
+        "blocked": 5487,
         "requires_review": 0
       }
     },
     "possible_duplicated_word": {
       "findings": {
-        "verified_current": 9,
+        "verified_current": 7,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 105,
-        "requires_review": 54
+        "blocked": 124,
+        "requires_review": 39
       },
       "verses": {
-        "verified_current": 9,
+        "verified_current": 7,
         "historical_variant": 0,
         "corrected": 0,
-        "blocked": 105,
-        "requires_review": 54
+        "blocked": 124,
+        "requires_review": 39
       }
     }
   },
   "overall": {
     "findings": {
-      "verified_current": 11,
+      "verified_current": 9,
       "historical_variant": 0,
       "corrected": 17,
-      "blocked": 9032,
-      "requires_review": 3254
+      "blocked": 11001,
+      "requires_review": 2257
     },
     "verses": {
-      "verified_current": 11,
+      "verified_current": 9,
       "historical_variant": 0,
       "corrected": 15,
-      "blocked": 4688,
-      "requires_review": 3200
+      "blocked": 5679,
+      "requires_review": 2218
     }
   }
 }
