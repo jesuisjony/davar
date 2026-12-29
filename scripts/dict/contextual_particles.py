@@ -404,6 +404,9 @@ NEUTER_PARTICIPLES = {
 
 
 def revise_relative(words, row, strongs, i):
+    if strongs[i + 1:i + 3] == ["H3605", "H8085"]:
+        row[i][1] = "que"
+        return
     j = i + 1
     if j < len(row) and words[j]["morph"] == "HTn":
         j += 1
@@ -491,6 +494,19 @@ def revise_particles(words, row):
                 gloss[1:] = ("leur", "les") if morph[3] == "P" else ("lui", "le")
             elif sense == "to it" and strongs[i - 1] == "G1325" and morph == "P-DSN":
                 gloss[1:] = "lui", "le"
+        elif strong == "G0302" and sense == "when" and previous and previous[1:] == ["jusqu’à", "hasta"]:
+            gloss[1:] = "ce que", "que"
+        elif strong == "G3753" and sense == "when" and previous and len(previous) == 3:
+            if previous[1].split()[-1] in {"jour", "jours", "heure", "temps"}:
+                gloss[1] = "où"
+        elif strong == "G4413G" and morph == "A-ASN" and sense == "first":
+            if not previous or not previous[0].endswith("the"):
+                gloss[1] = "d’abord"
+        elif strong == "G4771" and morph == "P-2GP" and sense == "of you" and previous and previous[1:] == ["tous", "todos"]:
+            gloss[1:] = "vous", "vosotros"
+        elif strong == "G3588" and sense == "which" and following and following[0].startswith(("is ", "are ")):
+            if words[i + 1]["morph"].endswith("P-" + morph[2:]):
+                gloss[1] = "qui"
         elif strong == "G3588" and sense == "who" and morph[3:4] == "P":
             gloss[2] = "que"
         elif strong == "G0846" and morph.startswith("P-A") and i and words[i - 1]["morph"].startswith("V-"):
@@ -509,6 +525,12 @@ def revise_particles(words, row):
         elif strong in {"H4100", "G5101"} and fr == "quoi" and following and len(following) == 3:
             if re.search(r"-(je|tu|il|elle|on|nous|vous|ils|elles|ce)\b", following[1]):
                 gloss[1] = "qu’" if re.match("[aeiouéèêî]", following[1]) else "que"
+        elif strong == "H834" and sense == "that" and previous and len(previous) == 3 and following:
+            if previous[1].split()[-1] == "tout" and previous[2].split()[-1] == "todo":
+                if following[0].startswith(("is ", "was ", "belongs ", "belonged ", "will be ")):
+                    gloss[1:] = "ce qui", "lo que"
+                elif following[0].startswith(("he ", "she ", "they ", "you ", "we ", "I ")):
+                    gloss[1:] = "ce qu’" if len(following) == 3 and re.match("[aeiouéèêî]", following[1], re.I) else "ce que", "lo que"
         elif strong == "H834" and sense in {"which", "that which"} and fr.endswith("qui"):
             revise_relative(words, row, strongs, i)
         elif strong == "G3588" and morph in {"T-ASN", "T-NSN"} and sense == "that":
@@ -516,6 +538,13 @@ def revise_particles(words, row):
                 if pair := NEUTER_PARTICIPLES.get(following[0].lower()):
                     gloss[1:] = ["ce qui", "lo que"]
                     following[1:] = pair
+        elif strong == "H2088" and sense == "from this" and following and following[0] == "and from this" and len(following) == 3:
+            gloss[1:] = "de ce côté", "de este lado"
+            following[1:] = "et de l’autre", "y del otro"
+        elif strong == "G1519" and sense == "over" and previous and previous[0].endswith("breaking"):
+            gloss[1] = "sur"
+        elif strong == "G1519" and sense == "to" and following and strongs[i + 1] == "G2917":
+            gloss[1:] = "pour", "para"
         elif strong == "G1519" and strongs[i + 1:i + 3] == ["G3588", "G0165H"]:
             gloss[1:] = ["pour", "por"]
             age = row[i + 2]

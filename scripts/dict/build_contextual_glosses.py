@@ -1107,7 +1107,16 @@ def negative_existence(left, right):
 
 
 def hebrew_expression(first, second, left, right):
-    if (first, second) == ("H3318", "H4264") and right[0] == "a camp":
+    if first == "H6256" and left[0] == "about the time":
+        if right[0] == "living":
+            left[1:] = ["vers cette époque", "por estas fechas"]
+            right[1:] = ["l’an prochain", "el año próximo"]
+        elif right[0] == "this":
+            left[1:] = ["vers la même heure", "a la misma hora"]
+            right[1:] = ["qu’aujourd’hui", "que hoy"]
+        else:
+            left[1:] = ["au moment où", "cuando"]
+    elif (first, second) == ("H3318", "H4264") and right[0] == "a camp":
         right[1:] = ["en campagne", "en campaña"]
     elif (first, second) == ("H1653", "H369") and right[0] == "there not":
         left[1:] = ["mais de pluie", "pero lluvia"]
@@ -1174,9 +1183,42 @@ def agree_passive(words, row, i):
             return
 
 
+def agree_greek_passive(words, row, i):
+    verb = row[i]
+    if not verb or len(verb) != 3:
+        return
+    if not re.fullmatch(r"(?:soit|est|sera|fut|a été) \w+é", verb[1]) or not re.fullmatch(r"(?:sea|es|será|fue|ha sido) \w+o", verb[2]):
+        return
+    start = i + 1
+    if start < len(row) and words[start]["morph"].startswith("T-NS"):
+        start += 1
+    if start < len(row) and words[start]["morph"].startswith("N-NS"):
+        if any(w["morph"].startswith("N-NS") for w in words[max(0, i - 4):i]):
+            return
+    for j in (start, *range(i - 1, max(-1, i - 7), -1)):
+        if j >= len(row):
+            continue
+        morph = words[j]["morph"]
+        if j < i and (morph.startswith("V-") or words[j]["strong"] == "G2443"):
+            return
+        if not morph.startswith("N-NS"):
+            continue
+        noun = row[j]
+        if noun and len(noun) == 3:
+            gender = NOUN_GENDERS.get((noun[1].lower(), noun[2].lower()))
+            if gender:
+                if gender[0] == "f":
+                    verb[1] += "e"
+                if gender[1] == "f":
+                    verb[2] = verb[2][:-1] + "a"
+        return
+
+
 def agree_neighbors(words, row):
     for i, word in enumerate(words):
-        if re.fullmatch(r"HV[NPu][pi]3fs", word["morph"]):
+        if re.fullmatch(r"V-2?.P.-3S", word["morph"]):
+            agree_greek_passive(words, row, i)
+        elif re.fullmatch(r"HV[NPu][pi]3fs", word["morph"]):
             agree_passive(words, row, i)
         if word["morph"] != "HR/Ncmpc" or i + 1 >= len(row) or words[i + 1]["morph"] != "HNp":
             continue
@@ -1227,9 +1269,28 @@ def agree_neighbors(words, row):
             left[1] = "d’"
         if words[i]["strong"] == "G3588" and words[i + 1]["strong"] == "G3759" and left[0].lower() == "the":
             left[1:] = ["le", "el"]
-        if words[i]["strong"] == "H3605" and left[0].lower() == "all":
-            if tuple(right[1:]) in {("habitants de", "habitantes de"), ("jours de", "días de")}:
+        if words[i]["strong"] == "G5101" and left[1] == "quoi" and words[i + 1]["morph"] == "N-" + words[i]["morph"][2:]:
+            if gender := NOUN_GENDERS.get((right[1].lower(), right[2].lower())):
+                left[1] = ("quelle" if gender[0] == "f" else "quel") + ("s" if words[i]["morph"][3] == "P" else "")
+        if words[i]["morph"] in {"HAamsa", "HAafsa"} and left[0].startswith("is "):
+            adj = left[0][3:]
+            head = hebrew_head(words[i + 1], right)
+            if head and re.match(r"HNc[" + words[i]["morph"][3] + "b]s", words[i + 1]["morph"]) and (base := adjective(words[i]["morph"], adj)):
+                for lang, gender in enumerate(head[0]):
+                    prefix = ("est ", "es ")[lang]
+                    if left[lang + 1] == prefix + base[lang]:
+                        left[lang + 1] = prefix + adjective_form(adj, False, gender == "f")[lang]
+        if words[i]["strong"].split("/")[-1] == "H3605" and left[0].lower().endswith("all") and not left[2].endswith("en total"):
+            if tuple(right[1:]) == ("habitants de", "habitantes de") and left[0] == "all":
                 left[1:] = ["tous les", "todos los"]
+            elif left[1:] == ["le tout", "el todo"] and right[0].startswith(("were ", "are ")):
+                left[1:] = ["tous", "todos"]
+            elif right[0].endswith(" of") and re.fullmatch(r"HNc[mfb]pc", words[i + 1]["morph"]):
+                if head := hebrew_head(words[i + 1], right):
+                    fr = "toutes les" if head[0][0] == "f" else "tous les"
+                    es = "todas las" if head[0][1] == "f" else "todos los"
+                    left[1] = re.sub(r"\b(?:tout|tous|toutes?)$", fr, left[1])
+                    left[2] = re.sub(r"\btod[oa]s?$", es, left[2])
             elif right[1:] == ["ses ustensiles", "sus utensilios"]:
                 left[1:] = ["tous", "todos"]
         if words[i]["strong"].split("/")[-1] == "H3605" and re.match(r"^(?:the|my|your|his|her|our|their|its) ", right[0].lower()):
