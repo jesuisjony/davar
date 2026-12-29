@@ -1,0 +1,2 @@
+round	hypothesis	change	before	after	tests	verdict
+9	Clause roles and translated heads predict agreement	#760 a559167e5	22/200	19/200	verify passed	merged, above target
