@@ -1114,7 +1114,33 @@ def revise_verbs(words, row):
         morph = words[i]["morph"]
         following = senses[i + 1:i + 4]
         previous = senses[max(0, i - 5):i]
-        if strong == "G1453" and "rais" in sense:
+        if morph.endswith("3fs") and sense.startswith("and it will ") and gloss[1].startswith("et il "):
+            j = next((j for j in range(i - 1, max(-1, i - 6), -1) if "V" in words[j]["morph"]), None)
+            if j is not None and words[j]["morph"].endswith("3fs") and row[j] and len(row[j]) == 3:
+                if senses[j].startswith(("it will ", "and it will ")) and row[j][1].startswith(("elle ", "et elle ")):
+                    gloss[1] = gloss[1].replace("et il ", "et elle ", 1)
+        if strong == "G1911" and sense == "were breaking" and previous[-1:] == ["waves"]:
+            gloss[1:] = "se brisaient", "rompían"
+        elif strong == "G5420" and sense in {"may be stopped", "will be stopped"}:
+            gloss[1] = gloss[1].replace("cessé", "fermé" if "mouth" in previous else "étouffé")
+            gloss[2] = gloss[2].replace("cesad", "cerrad" if "mouth" in previous else "silenciad")
+        elif strong == "H7665" and morph == "HVNp3ms" and sense == "it is broken":
+            gloss[2] = "se ha roto"
+        elif strong == "H1961" and morph == "HR/Vqc" and sense == "to be" and following:
+            if following[0] == "on":
+                gloss[1:] = "pour être", "para estar"
+            elif following[0].split(" ")[0] in {"in", "with"}:
+                gloss[2] = "estar"
+        elif strong == "H995" and morph == "HVhrmsa" and sense == "understanding" and i and row[i - 1] and len(row[i - 1]) == 3:
+            if previous[-1].endswith((" man", " person", " son")):
+                gloss[1] = "avisée" if row[i - 1][1].endswith(" personne") else "avisé"
+                gloss[2] = "entendida" if row[i - 1][2].endswith(" persona") else "entendido"
+        elif strong == "G1510" and morph == "V-FDI-3S" and sense == "will be":
+            if previous[-1:] == ["there"] and following[:2] == ["the", "weeping"]:
+                gloss[1:] = "il y aura", "habrá"
+            elif "there" in previous:
+                gloss[2] = "estará"
+        elif strong == "G1453" and "rais" in sense:
             raise_verb(gloss, previous, senses[i + 1:i + 6])
         elif strong == "G0533":
             if "himself" in following:

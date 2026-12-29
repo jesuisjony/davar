@@ -31,6 +31,13 @@ def test_split_adverb_keeps_both_indices():
 @pytest.mark.parametrize(
     "book,verse,index,expected",
     [
+        ("isaiah", "55:12", 10, ["and all", "et tous les", "y todos los"]),
+        ("psalms", "33:4", 1, ["is upright", "est intègre", "es recta"]),
+        ("ephesians", "6:19", 5, ["may be given", "soit donnée", "sea dada"]),
+        ("luke", "15:8", 1, ["what", "quelle", "qué"]),
+        ("luke", "12:34", 11, ["will be", "sera", "estará"]),
+        ("mark", "4:37", 8, ["were breaking", "se brisaient", "rompían"]),
+        ("kings2", "4:16", 3, ["about the time", "vers cette époque", "por estas fechas"]),
         ("acts", "11:17", 13, ["on", "en", "en"]),
         ("deuteronomy", "3:8", 1, ["at the time", "à ce moment", "en el momento"]),
         ("deuteronomy", "3:8", 2, ["that", "-là", "aquel"]),
