@@ -49,7 +49,7 @@ Coverage uses all 443,669 reader words, including unmatched words. Dictionary fa
 
 | Language | STEPBible | Rule-derived | Codex-reviewed | Contextual total |
 | --- | ---: | ---: | ---: | ---: |
-| English | 429,752 (96.8632%) | 0 | 2 (0.0005%) | 429,754 (96.8636%) |
+| English | 429,752 (96.8632%) | 0 | 2 (0.0005%) | 429,754 (96.8637%) |
 | French | 0 | 91,047 (20.5214%) | 5 (0.0011%) | 91,052 (20.5225%) |
 | Spanish | 0 | 91,047 (20.5214%) | 5 (0.0011%) | 91,052 (20.5225%) |
 
