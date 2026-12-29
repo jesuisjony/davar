@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.86.0](https://github.com/jesuisjony/davar/compare/v1.85.0...v1.86.0) (2026-12-29)
+
+
+### Features
+
+* **mobile:** add Interlinear reading and localized word derivations ([#715](https://github.com/jesuisjony/davar/issues/715)) ([3be71ac](https://github.com/jesuisjony/davar/commit/3be71ac38a7401cfab6389baaf682a6851ff0b1f))
+
+
+### Bug Fixes
+
+* **greek:** restore UBS v1.1 references in the Spanish preview ([#711](https://github.com/jesuisjony/davar/issues/711)) ([c386ea5](https://github.com/jesuisjony/davar/commit/c386ea543e419ad702d91f11dfe80aef2dd108d9))
+* **hutter:** review three letters and repair 64 printed readings ([#717](https://github.com/jesuisjony/davar/issues/717)) ([687a5e6](https://github.com/jesuisjony/davar/commit/687a5e607f0a306083f197799ac166a306c6aece))
+* **pilot:** map compound and grouped Romans references to pinned TTH spans ([#716](https://github.com/jesuisjony/davar/issues/716)) ([0babbe6](https://github.com/jesuisjony/davar/commit/0babbe6db609500fa1c34c05b57503cdb278e386)), closes [#601](https://github.com/jesuisjony/davar/issues/601) [#193](https://github.com/jesuisjony/davar/issues/193)
+
 ## [1.85.0](https://github.com/jesuisjony/davar/compare/v1.84.0...v1.85.0) (2026-12-29)
 
 
