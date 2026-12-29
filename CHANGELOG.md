@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.92.5](https://github.com/jesuisjony/davar/compare/v1.92.4...v1.92.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** resolve Galatians 4:19 and expose blocked findings ([#777](https://github.com/jesuisjony/davar/issues/777)) ([49a4871](https://github.com/jesuisjony/davar/commit/49a48718af6e473bfd51aa684c62a6f08474683a))
+* **interlinear:** apply 3,526 reviewed French and Spanish corrections across the corpus ([#778](https://github.com/jesuisjony/davar/issues/778)) ([e2b8c30](https://github.com/jesuisjony/davar/commit/e2b8c3005eb53b8aefc7025bf6bca94680d07aa4)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
 ## [1.92.4](https://github.com/jesuisjony/davar/compare/v1.92.3...v1.92.4) (2026-12-29)
 
 
