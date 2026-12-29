@@ -1031,3 +1031,116 @@ def verb_phrase(morph, sense):
                 return conjugate(v, *person, tense or "past", negative, (*obj, feminine))
     else:
         return bare_verb(morph, sense)
+
+
+SUBORDINATE_FORMS = {
+    "present": {
+        "he will belong": ("il appartient", "pertenece"),
+        "she will belong": ("elle appartient", "pertenece"),
+        "he will sell": ("il vend", "vende"),
+        "he will cut off": ("il retranche", "corta"),
+        "he shall repent": ("il se repent", "se arrepiente"),
+        "it will reach": ("il atteint", "alcanza"),
+        "it will be born": ("il naît", "nace"),
+        "he will be willing": ("il consent", "acepta"),
+        "she will be willing": ("elle consent", "acepta"),
+    },
+    "subjunctive": {
+        "you should take back": ("tu reprennes", "recuperes"),
+        "he should stretch out": ("il étende", "extienda"),
+        "you should act corruptly": ("vous agissiez avec corruption", "actuéis con corrupción"),
+        "i should sleep": ("je dorme", "duerma"),
+        "you should learn": ("tu apprennes", "aprendas"),
+        "they shall repent": ("ils se repentent", "se arrepientan"),
+        "they shall continue": ("ils continuent", "continúen"),
+    },
+}
+
+
+def subordinate_verb(morph, sense, mood):
+    clause = CLAUSE.fullmatch(sense)
+    if not clause or clause[2] not in ("will", "shall", "should", "will be"):
+        return
+    subject, tense, negative, root = clause.groups()
+    person = subject_form(morph, subject)
+    if not person:
+        return
+    if tense == "will be":
+        root = "be " + root
+    if pair := SUBORDINATE_FORMS[mood].get(sense):
+        return pair
+    if root == "repent" and subject == "you" and mood == "subjunctive":
+        return ("vous vous repentiez", "os arrepintáis") if person[0] == 4 else ("tu te repentes", "te arrepientas")
+    if root == "be willing" and subject == "you" and mood == "present":
+        return ("vous consentez", "aceptáis") if person[0] == 4 else ("tu consens", "aceptas")
+    forms = PRESENT if mood == "present" else SUBJUNCTIVE
+    if root in forms:
+        return conjugate(BASE[root], *person, mood, negative)
+    if tense == "will be" and (verb := PARTICIPLE.get(clause[4])):
+        passive = conjugate(verb, *person, "is", negative)
+        if passive and mood == "present":
+            return passive
+        if passive:
+            fr, es = conjugate(BASE["be"], *person, mood, negative)
+            return fr + " " + passive[0].split()[-1], es + " " + passive[1].split()[-1]
+    stem, _, target = root.rpartition(" ")
+    if stem in forms and stem in DIRECT_OBJECTS | INDIRECT_OBJECTS and (stem != "bring" or target == "it"):
+        if obj := object_pronouns(morph, BASE[stem], target):
+            return conjugate(BASE[stem], *person, mood, negative, (*obj, target == "her"))
+
+
+def revise_verbs(words, row):
+    senses = [g[0].lower() if g else "" for g in row]
+    for i, gloss in enumerate(row):
+        if not gloss or len(gloss) != 3 or "V" not in words[i]["morph"]:
+            continue
+        sense = senses[i]
+        strong = words[i]["strong"].split("/")[-1]
+        morph = words[i]["morph"]
+        following = senses[i + 1:i + 4]
+        if strong == "H5413" and sense == "it will pour out" and "my rage" in following:
+            gloss[1:] = "elle se déversera", "se derramará"
+        elif strong == "H7760" and sense == "you appointed" and "compassion" in following:
+            gloss[1:] = "tu as montré", "mostraste"
+        elif strong == "H1961" and sense == "and they belonged" and following[:1] == ["shearers"]:
+            gloss[1:] = "et ils travaillaient", "y trabajaban"
+            if len(following) > 1 and following[1].startswith("to ") and len(row[i + 2]) == 3:
+                owner = row[i + 2]
+                owner[1:] = "pour " + owner[1].removeprefix("à "), "para " + owner[2].removeprefix("a ")
+        elif strong == "G3860" and "betrayed" in sense and any(s in following for s in ("to the", "into", "to you")):
+            gloss[1] = gloss[1].replace("trahi", "livré")
+            gloss[2] = gloss[2].replace("traicionado", "entregado")
+        elif sense == "were stirring up":
+            if "crowd" in following:
+                gloss[1:] = "ameutaient", "alborotaban"
+            elif "sea the" in following:
+                gloss[1:] = "agitaient", "agitaban"
+        elif sense == "stirring up" and strong == "G4531":
+            gloss[1:] = "agitant", "agitando"
+        elif sense.endswith((" knew", " belonged")) and gloss[1].endswith((" su", " appartenu")):
+            subject, _, action = sense.removeprefix("and ").partition(" ")
+            if action in ("knew", "belonged") and subject in PERSON and (person := subject_form(morph, subject)):
+                fr, es = conjugate(PAST[action], *person, "imperfect", False)
+                gloss[1:] = ("et " + fr, "y " + es) if sense.startswith("and ") else (fr, es)
+        elif i and (" will " in sense or " shall " in sense or " should " in sense):
+            j = i - 1
+            if j and senses[j] == "not":
+                j -= 1
+            link = senses[j].removeprefix("and ")
+            if link in ("if", "certainly if"):
+                mood = "present"
+            elif link in ("lest", "unless", "so that", "in order that", "before", "until"):
+                mood = "subjunctive"
+            elif link == "that" and "who" in senses[:j] and "am i" in senses[:j]:
+                mood = "subjunctive"
+                if sense == "i will be":
+                    sense = "i will become"
+            else:
+                continue
+            if pair := subordinate_verb(morph, sense, mood):
+                fr, es = pair
+                if gloss[1].startswith("cela ") and fr.startswith("il "):
+                    fr = "cela " + fr[3:]
+                gloss[1:] = fr, es
+                if link in ("before", "until") and len(row[j]) == 3:
+                    row[j][1:] = ("avant que", "antes de que") if link == "before" else ("jusqu’à ce que", "hasta que")
