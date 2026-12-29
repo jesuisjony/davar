@@ -218,6 +218,9 @@ export function FullChapterView({
 			const wordContent = renderInterlinear?.(
 				displayText,
 				variantEntry ? variantEntry.strong : word.strong ?? word.lemma,
+				verse.chapter,
+				verse.verse,
+				variantEntry ? undefined : wordIdx,
 			) ?? displayText;
 
 			// Always compare against the original Masoretic word text, not the

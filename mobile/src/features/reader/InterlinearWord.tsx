@@ -1,12 +1,18 @@
-import { type Glosses, resolveGloss } from "@davar/shared/interlinear";
+import { type BookGlosses, type Glosses, resolveGloss } from "@davar/shared/interlinear";
 import type { AppLanguage } from "@davar/shared/translationConfig";
 import type { ReactElement } from "react";
 import { Text, View } from "react-native";
 import { typography } from "@/src/theme";
 
+export type ReaderGlosses = {
+  fallback: Glosses;
+  book?: BookGlosses;
+};
+
 type InterlinearWordProps = {
   children: ReactElement;
-  glosses: Glosses;
+  glosses: ReaderGlosses;
+  occurrence?: BookGlosses[string][number];
   strong?: string;
   language: AppLanguage;
   scale: number;
@@ -16,12 +22,13 @@ type InterlinearWordProps = {
 export function InterlinearWord({
   children,
   glosses,
+  occurrence,
   strong,
   language,
   scale,
   color,
 }: InterlinearWordProps) {
-  const gloss = resolveGloss(glosses, strong, language);
+  const gloss = resolveGloss(glosses.fallback, strong, language, occurrence);
   if (!gloss) return children;
   const fontSize = typography.sizes.caption * Math.max(1, scale);
   return (

@@ -82,6 +82,7 @@ export function VerseDisplay({
 	translationPending = false,
 	onCommentary,
 	verseNumber,
+	book,
 	bookName,
 	bookNameHebrew,
 	chapter,
@@ -130,6 +131,7 @@ export function VerseDisplay({
 	const renderInterlinear = useInterlinear(
 		interlinear && showSourceText,
 		language,
+		isBesorah && sourceLanguage !== "greek" ? undefined : book,
 	);
 	const dssInlineFontScale = "1.70em";
 	const dssInlineBaselineShift = "-0.08em";
@@ -259,6 +261,9 @@ export function VerseDisplay({
 				renderInterlinear?.(
 					displayText,
 					variantEntry ? variantEntry.strong : (word.strong ?? word.lemma),
+					chapter,
+					verseNumber,
+					variantEntry || !words?.length ? undefined : index,
 				) ?? displayText;
 
 			// Always compare against the original Masoretic word text, not the

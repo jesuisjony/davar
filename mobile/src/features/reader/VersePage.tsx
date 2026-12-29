@@ -1,4 +1,4 @@
-import type { Glosses } from "@davar/shared/interlinear";
+import type { ReaderGlosses } from "./InterlinearWord";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Animated, Pressable, useWindowDimensions } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
@@ -22,7 +22,7 @@ import type { DisplayVerse } from "@/src/services/scripture";
 
 type VersePageProps = {
   item: DisplayVerse;
-  glosses?: Glosses;
+  glosses?: ReaderGlosses;
   bookLabel: string;
   pillVisibility: Animated.Value;
   pillVisible: boolean;
@@ -88,7 +88,7 @@ const VersePageComponent = ({
   const layout = getResponsiveLayout(width, height);
   const horizontalPadding = layout.isTablet ? layout.horizontalPadding : spacing[4];
   const canScroll = contentHeight > viewportHeight + EDGE_EPSILON;
-  const effectiveTopPadding = canScroll ? topPadding : spacing[6];
+  const effectiveTopPadding = canScroll && !glosses ? topPadding : spacing[6];
   const lastHebrewPressInRef = useRef(0);
   // A swipe ending over a word must not also open its analysis sheet.
   const isSwipingRef = useRef(false);
@@ -241,7 +241,7 @@ const VersePageComponent = ({
         width: "100%",
         maxWidth: layout.contentMaxWidth,
         alignSelf: "center",
-        justifyContent: canScroll ? "flex-start" : "center",
+        justifyContent: canScroll || glosses ? "flex-start" : "center",
         paddingHorizontal: horizontalPadding,
         paddingTop: effectiveTopPadding,
         paddingBottom: bottomPadding,

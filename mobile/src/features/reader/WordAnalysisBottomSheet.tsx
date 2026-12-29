@@ -1,5 +1,5 @@
 import { verseRefFromDisplayId } from "@davar/shared/contextualRelationships";
-import { formatDefinitionMeaningForDisplay } from "@davar/shared/definitionMeanings";
+import { formatDefinitionMeaningForDisplay, formatDerivationForDisplay } from "@davar/shared/definitionMeanings";
 import { getInstanceCounts } from "@davar/shared/instanceCounts";
 import { instanceSurface } from "@davar/shared/instanceSurface";
 import {
@@ -1037,7 +1037,7 @@ const WordAnalysisBottomSheetComponent = (
       }
       Alert.alert(message);
     } catch {
-      Alert.alert("Clipboard module unavailable on this build.");
+      Alert.alert(t("wordCard.copyFailed"));
     }
   }, [displayHebrew, t]);
 
@@ -1503,7 +1503,7 @@ const WordAnalysisBottomSheetComponent = (
                   <>
                     <View style={styles.sectionDivider} />
                     <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
-                    <Text style={styles.rootMeaning}>{lexiconEntry.derivation}</Text>
+                    <Text style={styles.rootMeaning}>{formatDerivationForDisplay(lexiconEntry.derivation, t)}</Text>
                   </>
                 ) : null}
 

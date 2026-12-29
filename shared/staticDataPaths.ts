@@ -2,6 +2,8 @@ const STRONG_PATTERN = /^[HGD]\d+$/;
 
 export const STATIC_DATA_VERSION_PATH = "data/version.json";
 export const interlinearGlossesPath = (): string => "interlinear/glosses.json";
+export const interlinearBookPath = (book: string): string =>
+	`interlinear/books/${book.toLowerCase()}.json`;
 export const LEXICON_ENTRY_DIR = "dict/entries";
 export const LEXICON_INSTANCE_DIR = "dict/instances";
 
@@ -100,6 +102,7 @@ export const shouldVersionStaticPath = (path: string): boolean => {
 	}
 	return (
 		normalized.startsWith("data/") ||
+		normalized.startsWith("interlinear/") ||
 		normalized.startsWith("dict/") ||
 		normalized.startsWith("translit/") ||
 		normalized.startsWith("dss/") ||

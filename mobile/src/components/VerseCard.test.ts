@@ -3,8 +3,8 @@ import { asset } from "@/scripts/staticTestAsset";
 import { act, createElement } from "react";
 import { create, type ReactTestRenderer } from "react-test-renderer";
 import { greekChapterPath } from "@davar/shared/greekBesorah";
-import { type Glosses, resolveGloss } from "@davar/shared/interlinear";
-import { interlinearGlossesPath } from "@davar/shared/staticDataPaths";
+import { type BookGlosses, type Glosses, resolveGloss } from "@davar/shared/interlinear";
+import { interlinearBookPath, interlinearGlossesPath } from "@davar/shared/staticDataPaths";
 import type { DisplayVerse, DisplayWord } from "../services/scriptureDisplay";
 
 const state = {
@@ -57,11 +57,14 @@ for (const book of ["genesis", "john"]) {
       ? (await asset(greekChapterPath(book, 1))).verses[0]
       : (await asset("oe/genesis/1.json"))[0];
     const glosses: Glosses = await asset(interlinearGlossesPath());
+    const context: BookGlosses = await asset(interlinearBookPath(book));
     const verse: DisplayVerse = {
       ...source,
       book,
       bookId: book,
       id: `${book}-1-1`,
+      sourceChapter: 1,
+      sourceVerse: 1,
       translation: "",
       sourceLanguage: greek ? "greek" : "hebrew",
       words: source.words.map((word: DisplayWord, position: number) => ({
@@ -71,12 +74,12 @@ for (const book of ["genesis", "john"]) {
     };
     const onWordPress = mock();
     let tree: ReactTestRenderer;
-    const render = async (entries?: Glosses) => {
+    const render = async (entries?: Glosses, occurrences?: BookGlosses) => {
       await act(async () => {
         const card = createElement(VerseCard, {
           variant: "detail",
           verse,
-          glosses: entries,
+          glosses: entries && { fallback: entries, book: occurrences },
           onWordPress,
         });
         if (tree) tree.update(card);
@@ -103,6 +106,14 @@ for (const book of ["genesis", "john"]) {
         button.props.onPress();
         expect(onWordPress).toHaveBeenLastCalledWith(word);
       }
+      const contextual = await render(glosses, context);
+      const target = greek
+        ? { en: "was", fr: "était", es: "era" }
+        : { en: "In the beginning", fr: "Au commencement", es: "En el principio" };
+      const index = greek ? 2 : 0;
+      expect(
+        contextual[index].findAllByType("span").map((text) => text.children.join("")),
+      ).toEqual([originals[index], target[language]]);
     }
     state.translationOnly = true;
     expect(await render(glosses)).toHaveLength(0);

@@ -334,3 +334,13 @@ export const meaningTexts = (
 	definitions: DefinitionMeaningInput[],
 ): string[] =>
 	definitions.map((definition) => definition.text).filter(Boolean);
+
+export function formatDerivationForDisplay(
+	value: string,
+	t: (key: string) => string,
+): string {
+	return value
+		.replace(/^Related:/, () => t("wordCard.derivationRelated"))
+		.replace(/^From:/, () => t("wordCard.derivationFrom"))
+		.replace(/(^|\. )Root:/, (_, prefix) => prefix + t("wordCard.derivationRoot"));
+}

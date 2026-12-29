@@ -7,7 +7,7 @@ import { execFileSync } from "node:child_process";
 import { interlinearGlossesPath } from "../../shared/staticDataPaths";
 import { createHash } from "crypto";
 import { existsSync } from "fs";
-import { mkdir, readdir, readFile, rm, writeFile } from "fs/promises";
+import { cp, mkdir, readdir, readFile, rm, writeFile } from "fs/promises";
 import { extname, join } from "path";
 import {
   buildLexiconAssets,
@@ -423,6 +423,12 @@ const generateDictionary = async (): Promise<{
   await writeFile(
     join(WEB_PUBLIC_DATA_ROOT, interlinearGlossesPath()),
     JSON.stringify(glosses),
+  );
+
+  await cp(
+    join(DATA_ROOT, "dict", "interlinear", "books"),
+    join(WEB_PUBLIC_DATA_ROOT, "interlinear", "books"),
+    { recursive: true },
   );
 
   const customDefinitions = publishedCustomEntries(

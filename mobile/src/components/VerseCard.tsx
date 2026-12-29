@@ -1,5 +1,4 @@
-import type { Glosses } from "@davar/shared/interlinear";
-import { InterlinearWord } from "@/src/features/reader/InterlinearWord";
+import { InterlinearWord, type ReaderGlosses } from "@/src/features/reader/InterlinearWord";
 import { router } from "expo-router";
 import { Sparkles } from "lucide-react-native";
 import { destinationOpen } from "@davar/shared/destinations";
@@ -225,7 +224,7 @@ const normalizeQumranHebrewForDisplay = (value: string): string => {
 
 type VerseCardProps = {
   verse: DisplayVerse;
-  glosses?: Glosses;
+  glosses?: ReaderGlosses;
   onWordPress?: (word: DisplayVerse["words"][number]) => void;
   onVersePress?: () => void;
   onHebrewPressIn?: () => void;
@@ -656,6 +655,7 @@ export const VerseCard = ({
             const wordContent = glosses ? (
               <InterlinearWord
                 glosses={glosses}
+                occurrence={hasVisibleQumranVariant ? undefined : glosses.book?.[`${verse.sourceChapter}:${verse.sourceVerse}`]?.[index]}
                 strong={hasVisibleQumranVariant ? word.dssStrong : word.strong}
                 language={language}
                 scale={hebrewFontScale * layout.textScale}

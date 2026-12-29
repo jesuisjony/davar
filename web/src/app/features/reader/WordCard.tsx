@@ -1,4 +1,4 @@
-import { formatDefinitionMeaningForDisplay } from "@davar/shared/definitionMeanings";
+import { formatDefinitionMeaningForDisplay, formatDerivationForDisplay } from "@davar/shared/definitionMeanings";
 import type { VerseRef } from "@davar/shared/contextualRelationships";
 import { formatVerseRef } from "@davar/shared/formatVerseRef";
 import { getInstanceCounts } from "@davar/shared/instanceCounts";
@@ -920,7 +920,7 @@ export function WordCard({
 								{t("wordCard.derivation")}
 							</h3>
 							<p dir="auto" className="text-[15px] leading-relaxed">
-								{derivation}
+								{formatDerivationForDisplay(derivation, t)}
 							</p>
 						</section>
 					)}
