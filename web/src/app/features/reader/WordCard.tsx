@@ -785,7 +785,7 @@ export function WordCard({
 													fontFamily: "'Cardo', serif",
 													fontSize: "48px",
 													direction: "rtl",
-													lineHeight: 1,
+													lineHeight: 1.4,
 													fontWeight: 600,
 													color: "var(--text-hebrew)",
 												}}
