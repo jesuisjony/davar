@@ -839,6 +839,7 @@ const WordAnalysisBottomSheetComponent = (
     let cancelled = false;
     const loadDssLexicon = async () => {
       if (!dssStrongNumber) {
+        setIsDssLoading(false);
         setDssLexiconEntry(null);
         return;
       }
@@ -1034,18 +1035,14 @@ const WordAnalysisBottomSheetComponent = (
     const normalizeForDisplay = (value: string) =>
       stripCantillation(stripNikud(value)).trim();
 
-    if (!dssLexiconEntry?.definitions?.length) {
-      return ["—"];
-    }
-
-    const rawMeanings = dssLexiconEntry.definitions
+    const rawMeanings = (dssLexiconEntry?.definitions ?? [])
       .map((item) => (item.text ? normalizeForDisplay(item.text) : ""))
       .filter(Boolean);
 
     const formatted = rawMeanings.map((item) =>
       formatDefinitionMeaningForDisplay(item),
     );
-    return formatted.length ? formatted : ["—"];
+    return orderedSenses(formatted);
   }, [dssLexiconEntry]);
 
   const formatRootMeaningText = (text: string) => {
@@ -1308,7 +1305,7 @@ const WordAnalysisBottomSheetComponent = (
                     <View key={index}>
                       {interlinear ? (
                         block.title && <Text style={styles.sectionLabel}>{block.title}</Text>
-                      ) : details[index - 1]?.kind !== block.kind ? (
+                      ) : index === 0 || details[index - 1].kind !== block.kind ? (
                         <Text style={styles.sectionLabel}>
                           {t(block.kind === "fuller" ? "wordCard.fullerMeaning" : "wordCard.studyNotes")}
                         </Text>
@@ -1450,10 +1447,13 @@ const WordAnalysisBottomSheetComponent = (
                   <Text style={styles.emptyText}>
                     {t("wordCard.loadingDefinitions")}
                   </Text>
-                ) : null}
-                <View style={styles.meaningsList}>
-                  {renderSenses(orderedSenses(dssMeaningsList))}
-                </View>
+                ) : dssMeaningsList.length ? (
+                  <View style={styles.meaningsList}>
+                    {renderSenses(dssMeaningsList)}
+                  </View>
+                ) : (
+                  <Text style={styles.emptyText}>{labels.empty}</Text>
+                )}
 
                 <View style={styles.sectionDivider} />
                 <View style={styles.rootSection}>
@@ -1501,7 +1501,7 @@ const WordAnalysisBottomSheetComponent = (
               </>
             ) : null}
 
-            {!normal && (
+            {interlinear && (
               <>
                 <View style={styles.sectionDivider} />
                 <Pressable
@@ -1519,7 +1519,7 @@ const WordAnalysisBottomSheetComponent = (
                 </Pressable>
               </>
             )}
-            {(normal ? activeTab === "instances" : showInstances) && (
+            {(normal ? activeTab === "instances" : interlinear && showInstances) && (
               <>
                 {normal && occurrencesCount > 0 && !instanceCounts ? (
                   <Text style={styles.occurrencesText}>
