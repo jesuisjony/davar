@@ -33,29 +33,29 @@
     {
       "book": "colossians",
       "verse_count": 95,
-      "word_count": 1194,
-      "mapped_count": 1166,
-      "unresolved_count": 28,
-      "coverage": 0.9765494137353434,
+      "word_count": 1204,
+      "mapped_count": 1161,
+      "unresolved_count": 43,
+      "coverage": 0.9642857142857143,
       "confidence_counts": {
-        "high": 1060,
-        "low": 2,
-        "medium": 104,
-        "unresolved": 28
+        "high": 1093,
+        "medium": 68,
+        "unresolved": 43
       },
       "mapping_method_counts": {
-        "aligned_spelling_variant": 23,
-        "attested_pointed_surface": 765,
-        "attested_prefixed_form": 126,
-        "attested_surface": 96,
-        "exact_custom_lemma": 26,
-        "lexicon_lemma": 26,
-        "manual_override": 35,
-        "morphology_api_override": 53,
-        "ocr_crosscheck": 9,
+        "aligned_spelling_variant": 15,
+        "attested_pointed_surface": 844,
+        "attested_prefixed_form": 96,
+        "attested_surface": 90,
+        "contextual_custom_variant": 5,
+        "exact_custom_lemma": 28,
+        "lexicon_lemma": 15,
+        "manual_override": 36,
+        "morphology_api_override": 15,
+        "ocr_crosscheck": 5,
         "same_verse_spelling": 1,
-        "unresolved": 28,
-        "verse_context_custom": 6
+        "unresolved": 43,
+        "verse_context_custom": 11
       }
     },
     {
@@ -620,28 +620,29 @@
     {
       "book": "thessalonians1",
       "verse_count": 89,
-      "word_count": 1188,
-      "mapped_count": 1169,
-      "unresolved_count": 19,
-      "coverage": 0.984006734006734,
+      "word_count": 1204,
+      "mapped_count": 1159,
+      "unresolved_count": 45,
+      "coverage": 0.9626245847176079,
       "confidence_counts": {
-        "high": 1069,
-        "medium": 100,
-        "unresolved": 19
+        "high": 1099,
+        "medium": 60,
+        "unresolved": 45
       },
       "mapping_method_counts": {
-        "aligned_spelling_variant": 26,
-        "attested_pointed_surface": 765,
-        "attested_prefixed_form": 145,
-        "attested_surface": 99,
-        "exact_custom_lemma": 5,
-        "lexicon_lemma": 16,
-        "manual_override": 59,
-        "morphology_api_override": 41,
-        "ocr_crosscheck": 9,
-        "same_verse_spelling": 3,
-        "unresolved": 19,
-        "verse_context_custom": 1
+        "aligned_spelling_variant": 20,
+        "attested_pointed_surface": 858,
+        "attested_prefixed_form": 80,
+        "attested_surface": 98,
+        "contextual_custom_variant": 4,
+        "exact_custom_lemma": 7,
+        "lexicon_lemma": 10,
+        "manual_override": 52,
+        "morphology_api_override": 17,
+        "ocr_crosscheck": 4,
+        "same_verse_spelling": 1,
+        "unresolved": 45,
+        "verse_context_custom": 8
       }
     },
     {
@@ -703,30 +704,29 @@
     {
       "book": "timothy2",
       "verse_count": 83,
-      "word_count": 1066,
-      "mapped_count": 1044,
-      "unresolved_count": 22,
-      "coverage": 0.9793621013133208,
+      "word_count": 1108,
+      "mapped_count": 1076,
+      "unresolved_count": 32,
+      "coverage": 0.9711191335740073,
       "confidence_counts": {
-        "high": 942,
-        "low": 1,
-        "medium": 101,
-        "unresolved": 22
+        "high": 1017,
+        "medium": 59,
+        "unresolved": 32
       },
       "mapping_method_counts": {
-        "aligned_spelling_variant": 25,
-        "attested_pointed_surface": 648,
-        "attested_prefixed_form": 97,
-        "attested_surface": 129,
-        "contextual_custom_variant": 3,
-        "exact_custom_lemma": 26,
-        "lexicon_lemma": 22,
-        "manual_override": 44,
-        "morphology_api_override": 38,
-        "ocr_crosscheck": 7,
-        "same_verse_spelling": 2,
-        "unresolved": 22,
-        "verse_context_custom": 3
+        "aligned_spelling_variant": 10,
+        "attested_pointed_surface": 779,
+        "attested_prefixed_form": 72,
+        "attested_surface": 95,
+        "contextual_custom_variant": 10,
+        "exact_custom_lemma": 24,
+        "lexicon_lemma": 17,
+        "manual_override": 37,
+        "morphology_api_override": 11,
+        "ocr_crosscheck": 5,
+        "same_verse_spelling": 1,
+        "unresolved": 32,
+        "verse_context_custom": 15
       }
     },
     {
@@ -760,25 +760,25 @@
   ],
   "totals": {
     "book_count": 27,
-    "word_count": 107781,
-    "mapped_count": 106312,
-    "unresolved_count": 1469,
-    "coverage": 0.9863705105723644,
+    "word_count": 107849,
+    "mapped_count": 106329,
+    "unresolved_count": 1520,
+    "coverage": 0.9859062207345455,
     "mapping_method_counts": {
       "aligned_custom_name": 3,
-      "aligned_spelling_variant": 3142,
-      "attested_pointed_surface": 74557,
-      "attested_prefixed_form": 9178,
-      "attested_surface": 8672,
-      "contextual_custom_variant": 38,
-      "exact_custom_lemma": 2160,
-      "lexicon_lemma": 2124,
-      "manual_override": 2960,
-      "morphology_api_override": 2538,
-      "ocr_crosscheck": 577,
-      "same_verse_spelling": 164,
-      "unresolved": 1469,
-      "verse_context_custom": 199
+      "aligned_spelling_variant": 3113,
+      "attested_pointed_surface": 74860,
+      "attested_prefixed_form": 9058,
+      "attested_surface": 8631,
+      "contextual_custom_variant": 54,
+      "exact_custom_lemma": 2162,
+      "lexicon_lemma": 2102,
+      "manual_override": 2947,
+      "morphology_api_override": 2449,
+      "ocr_crosscheck": 566,
+      "same_verse_spelling": 161,
+      "unresolved": 1520,
+      "verse_context_custom": 223
     }
   },
   "unresolved": [
@@ -3112,36 +3112,32 @@
     {
       "book": "colossians",
       "chapter": 1,
-      "verse": 5,
-      "position": 4,
-      "text": "נוֹצְרָה",
-      "normalized": "נוצרה",
+      "verse": 3,
+      "position": 2,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 1,
-      "verse": 9,
-      "position": 9,
-      "text": "מָרַפְנוּ",
-      "normalized": "מרפנו",
+      "verse": 6,
+      "position": 12,
+      "text": "בְּכֶם",
+      "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 1,
-      "verse": 14,
-      "position": 7,
-      "text": "וְנוֹשַׂאת",
-      "normalized": "ונושאת",
-      "aligned_delitzsch_word": {
-        "text": "סְלִיחַת",
-        "strong": "H3925",
-        "prefixes": []
-      },
-      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+      "verse": 12,
+      "position": 5,
+      "text": "הִשְׁוָה",
+      "normalized": "השוה",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
@@ -3169,11 +3165,45 @@
     },
     {
       "book": "colossians",
+      "chapter": 1,
+      "verse": 23,
+      "position": 13,
+      "text": "שְׁמַעְתּוּהָ",
+      "normalized": "שמעתוה",
+      "aligned_delitzsch_word": {
+        "text": "שְׁמַעְתֶּם",
+        "strong": "H8085",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "colossians",
       "chapter": 2,
       "verse": 2,
       "position": 4,
-      "text": "הַנֶּאֱסָרִים",
-      "normalized": "הנאסרימ",
+      "text": "הַנֶּאֱחָדִים",
+      "normalized": "הנאחדימ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 4,
+      "position": 6,
+      "text": "יְפַתְּכֶם",
+      "normalized": "יפתכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 5,
+      "position": 14,
+      "text": "מַעֲרַכְתְּכֶם",
+      "normalized": "מערכתכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3195,9 +3225,39 @@
       "book": "colossians",
       "chapter": 2,
       "verse": 8,
+      "position": 3,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 8,
+      "position": 6,
+      "text": "יְבַלֵּק",
+      "normalized": "יבלק",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 8,
+      "position": 16,
+      "text": "כִּיסוֹדוֹת",
+      "normalized": "כיסודות",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 11,
       "position": 9,
-      "text": "בְּפִילוֹלִיעַ",
-      "normalized": "בפילוליע",
+      "text": "בְּהַעֲדוֹתְכֶם",
+      "normalized": "בהעדותכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3205,19 +3265,29 @@
       "book": "colossians",
       "chapter": 2,
       "verse": 12,
-      "position": 13,
-      "text": "הֲקִימוֹהוּ",
-      "normalized": "הקימוהו",
+      "position": 1,
+      "text": "בְּהִקָּבֶרְכֶם",
+      "normalized": "בהקברכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 2,
-      "verse": 13,
-      "position": 10,
-      "text": "וְנָם",
-      "normalized": "ונמ",
+      "verse": 14,
+      "position": 4,
+      "text": "חוֹבוֹתֵינוּ",
+      "normalized": "חובותינו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 14,
+      "position": 11,
+      "text": "וַיְחַיֵּב",
+      "normalized": "ויחיב",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3225,9 +3295,9 @@
       "book": "colossians",
       "chapter": 2,
       "verse": 15,
-      "position": 7,
-      "text": "וַיִּשְׂמָם",
-      "normalized": "וישממ",
+      "position": 6,
+      "text": "וְשִׁלְטֹנוֹת",
+      "normalized": "ושלטנות",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3235,9 +3305,9 @@
       "book": "colossians",
       "chapter": 2,
       "verse": 15,
-      "position": 9,
-      "text": "לְהַרְאוֹעָ",
-      "normalized": "להראוע",
+      "position": 8,
+      "text": "לְהִתְרוֹעֵעַ",
+      "normalized": "להתרועע",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3245,19 +3315,69 @@
       "book": "colossians",
       "chapter": 2,
       "verse": 18,
-      "position": 21,
-      "text": "וְסָרְנִיקָהוּ",
-      "normalized": "וסרניקהו",
+      "position": 3,
+      "text": "יָזֹם",
+      "normalized": "יזמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 2,
-      "verse": 23,
-      "position": 1,
-      "text": "הַנֵּרָא",
-      "normalized": "הנרא",
+      "verse": 18,
+      "position": 17,
+      "text": "מִתְיַפֵּחַ",
+      "normalized": "מתיפח",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 19,
+      "position": 12,
+      "text": "וְנֶאֱפְדָה",
+      "normalized": "ונאפדה",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 20,
+      "position": 5,
+      "text": "מִיסוֹדוֹת",
+      "normalized": "מיסודות",
+      "aligned_delitzsch_word": {
+        "text": "לִיסוֹדֹת",
+        "strong": "H3247",
+        "prefixes": [
+          "Hl"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "colossians",
+      "chapter": 2,
+      "verse": 21,
+      "position": 2,
+      "text": "תְמַשֵּׁשׁ",
+      "normalized": "תמשש",
+      "aligned_delitzsch_word": {
+        "text": "תֹּאחֵז",
+        "strong": "H270",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "verse": 2,
+      "position": 4,
+      "text": "תֶּחְכְּמוּ",
+      "normalized": "תחכמו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3266,8 +3386,8 @@
       "chapter": 3,
       "verse": 5,
       "position": 5,
-      "text": "נִתּוֹתֵיכֶם",
-      "normalized": "נתותיכמ",
+      "text": "נִתְחֵיכֶם",
+      "normalized": "נתחיכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3276,18 +3396,45 @@
       "chapter": 3,
       "verse": 5,
       "position": 12,
-      "text": "עֲכִידוֹת",
-      "normalized": "עכידות",
+      "text": "עֲכִירוּת",
+      "normalized": "עכירות",
+      "aligned_delitzsch_word": {
+        "text": "וְהַזִּמָּה",
+        "strong": "Hc/Hd/D0737",
+        "prefixes": [
+          "Hc",
+          "Hd"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "verse": 8,
+      "position": 14,
+      "text": "עֲלִילוֹת",
+      "normalized": "עלילות",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 3,
-      "verse": 15,
-      "position": 3,
-      "text": "וְיִצֶן",
-      "normalized": "ויצנ",
+      "verse": 14,
+      "position": 5,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "verse": 16,
+      "position": 4,
+      "text": "בְּכֶם",
+      "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3296,18 +3443,28 @@
       "chapter": 3,
       "verse": 16,
       "position": 17,
-      "text": "פְּצוּרִים",
-      "normalized": "פצורימ",
+      "text": "פֹּצְחִים",
+      "normalized": "פצחימ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 3,
-      "verse": 20,
-      "position": 9,
-      "text": "תּוֹיָא",
-      "normalized": "תויא",
+      "verse": 18,
+      "position": 2,
+      "text": "תִּכָּנַעְנָה",
+      "normalized": "תכנענה",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "verse": 23,
+      "position": 5,
+      "text": "פְּעָלוּ",
+      "normalized": "פעלו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3315,25 +3472,29 @@
       "book": "colossians",
       "chapter": 4,
       "verse": 2,
-      "position": 3,
-      "text": "שָׁקוֹד",
-      "normalized": "שקוד",
-      "aligned_delitzsch_word": {
-        "text": "וְשִׁקְדוּ־",
-        "strong": "H8245",
-        "prefixes": [
-          "Hc"
-        ]
-      },
-      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+      "position": 2,
+      "text": "תְּעוֹדְדוּ",
+      "normalized": "תעודדו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 4,
       "verse": 4,
-      "position": 2,
-      "text": "בַּטֶּה",
-      "normalized": "בטה",
+      "position": 1,
+      "text": "לְגַלּוֹתִי",
+      "normalized": "לגלותי",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 4,
+      "verse": 4,
+      "position": 3,
+      "text": "כַּשָּׁוֶה",
+      "normalized": "כשוה",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3341,29 +3502,29 @@
       "book": "colossians",
       "chapter": 4,
       "verse": 6,
-      "position": 4,
-      "text": "יוּמְבַה",
-      "normalized": "יומבה",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "colossians",
-      "chapter": 4,
-      "verse": 7,
-      "position": 13,
-      "text": "צְבוּחַת",
-      "normalized": "צבוחת",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "colossians",
-      "chapter": 4,
-      "verse": 8,
       "position": 6,
-      "text": "נֶדְבּוֹ",
-      "normalized": "נדבו",
+      "text": "נִמְלָח",
+      "normalized": "נמלח",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 4,
+      "verse": 6,
+      "position": 10,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 4,
+      "verse": 9,
+      "position": 4,
+      "text": "אֱמוּנִים",
+      "normalized": "אמונימ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3372,28 +3533,18 @@
       "chapter": 4,
       "verse": 10,
       "position": 4,
-      "text": "הַנֶאֱסָר",
-      "normalized": "הנאסר",
+      "text": "הַנִּשְׁבָּה",
+      "normalized": "הנשבה",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "colossians",
       "chapter": 4,
-      "verse": 13,
-      "position": 9,
-      "text": "עֲבוֹתְכֶם",
-      "normalized": "עבותכמ",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "colossians",
-      "chapter": 4,
-      "verse": 15,
-      "position": 6,
-      "text": "וְלִנוּמְפָא",
-      "normalized": "ולנומפא",
+      "verse": 16,
+      "position": 17,
+      "text": "בָּכֶם",
+      "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -3401,11 +3552,27 @@
       "book": "colossians",
       "chapter": 4,
       "verse": 17,
-      "position": 5,
-      "text": "הַבְּרִיתָה",
-      "normalized": "הבריתה",
+      "position": 9,
+      "text": "לְמַלֹּאתָה׃",
+      "normalized": "למלאתה",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "colossians",
+      "chapter": 4,
+      "verse": 18,
+      "position": 2,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": {
+        "text": "הַשָּׁלוֹם",
+        "strong": "Hd/H7965",
+        "prefixes": [
+          "Hd"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "corinthians1",
@@ -16385,8 +16552,8 @@
       "chapter": 1,
       "verse": 5,
       "position": 22,
-      "text": "פְּלֵאֶם",
-      "normalized": "פלאמ",
+      "text": "בְּכֶם",
+      "normalized": "בכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -16394,9 +16561,19 @@
       "book": "thessalonians1",
       "chapter": 2,
       "verse": 2,
-      "position": 2,
-      "text": "סָבַלְנוּ",
-      "normalized": "סבלנו",
+      "position": 3,
+      "text": "נְגוּעִים",
+      "normalized": "נגועימ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 2,
+      "position": 14,
+      "text": "הוֹפַעְנוּ",
+      "normalized": "הופענו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -16404,112 +16581,303 @@
       "book": "thessalonians1",
       "chapter": 2,
       "verse": 3,
-      "position": 10,
-      "text": "בְּרוּז",
-      "normalized": "ברוז",
+      "position": 2,
+      "text": "תַנְחוּמֵינוּ",
+      "normalized": "תנחומינו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "thessalonians1",
       "chapter": 2,
-      "verse": 4,
-      "position": 21,
-      "text": "צָה",
-      "normalized": "צה",
+      "verse": 8,
+      "position": 3,
+      "text": "בְּיַחְמֵנוּ",
+      "normalized": "ביחמנו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "thessalonians1",
-      "chapter": 3,
-      "verse": 1,
-      "position": 5,
-      "text": "וְנֵהָאַפְקוּ",
-      "normalized": "ונהאפקו",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "thessalonians1",
-      "chapter": 3,
-      "verse": 1,
-      "position": 8,
-      "text": "בְּאַטוּנָאוֹס",
-      "normalized": "באטונאוס",
+      "chapter": 2,
+      "verse": 8,
+      "position": 20,
+      "text": "אֲהוּבֵינוּ",
+      "normalized": "אהובינו",
       "aligned_delitzsch_word": {
-        "text": "בְּאַתִּינָס׃",
-        "strong": "H3905",
-        "prefixes": [
-          "Hb"
-        ]
+        "text": "הֱיִיתֶם",
+        "strong": "H1961",
+        "prefixes": []
       },
       "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "thessalonians1",
-      "chapter": 3,
-      "verse": 3,
-      "position": 5,
-      "text": "צָרוֹתֵינוּ",
-      "normalized": "צרותינו",
+      "chapter": 2,
+      "verse": 12,
+      "position": 2,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 12,
+      "position": 3,
+      "text": "וְנִחַמְנוּכֶם",
+      "normalized": "ונחמנוכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 12,
+      "position": 12,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 14,
+      "position": 18,
+      "text": "מַטֵּיכֶם",
+      "normalized": "מטיכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 16,
+      "position": 6,
+      "text": "לְהוֹשִׁעָם",
+      "normalized": "להושעמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 16,
+      "position": 9,
+      "text": "תִּמָּלְאוּן",
+      "normalized": "תמלאונ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 17,
+      "position": 5,
+      "text": "שָׁכַלְנוּכֶם",
+      "normalized": "שכלנוכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 17,
+      "position": 19,
+      "text": "חֶמְדָתִי׃",
+      "normalized": "חמדתי",
+      "aligned_delitzsch_word": {
+        "text": "רַבָּה׃",
+        "strong": "H7227",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 18,
+      "position": 4,
+      "text": "נִכְסַפְנוּ",
+      "normalized": "נכספנו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 2,
+      "verse": 18,
+      "position": 14,
+      "text": "וַיִּכְלָאֵנוּ",
+      "normalized": "ויכלאנו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 1,
+      "position": 3,
+      "text": "נִלְאֵינוּ",
+      "normalized": "נלאינו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 1,
+      "position": 5,
+      "text": "וַנִּתְאַפֵּק",
+      "normalized": "ונתאפק",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 1,
+      "position": 6,
+      "text": "וַנַּעֲזוֹב",
+      "normalized": "ונעזוב",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 1,
+      "position": 9,
+      "text": "בְּאַטִינָאוֹס׃",
+      "normalized": "באטינאוס",
+      "aligned_delitzsch_word": {
+        "text": "בְּאַתִּינָס׃",
+        "strong": "Hb/D0305",
+        "prefixes": [
+          "Hb"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "thessalonians1",
       "chapter": 3,
       "verse": 4,
       "position": 6,
-      "text": "נָאַג",
-      "normalized": "נאג",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "thessalonians1",
-      "chapter": 4,
-      "verse": 6,
-      "position": 7,
-      "text": "בַּעֵסֶק",
-      "normalized": "בעסק",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "thessalonians1",
-      "chapter": 4,
-      "verse": 12,
-      "position": 8,
-      "text": "וְנָרֵאשׁ",
-      "normalized": "ונראש",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "thessalonians1",
-      "chapter": 4,
-      "verse": 17,
-      "position": 14,
-      "text": "בְּאֲוִיר",
-      "normalized": "באויר",
+      "text": "לָכֶם",
+      "normalized": "לכמ",
       "aligned_delitzsch_word": {
-        "text": "וּבְכֵן",
-        "strong": "Hc/Hb/H3651",
+        "text": "אֶצְלְכֶם",
+        "strong": "H681",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 4,
+      "position": 10,
+      "text": "לְעֻנִּית",
+      "normalized": "לענית",
+      "aligned_delitzsch_word": {
+        "text": "לְהִלָּחֵץ",
+        "strong": "H3905",
         "prefixes": [
-          "Hc",
-          "Hb"
+          "Hl"
         ]
       },
       "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 7,
+      "position": 8,
+      "text": "וּמְצוּקַתְכֶם",
+      "normalized": "ומצוקתכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 12,
+      "position": 2,
+      "text": "יַרְבְּכֶם",
+      "normalized": "ירבכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 12,
+      "position": 3,
+      "text": "וְיוֹתִרְכֶם",
+      "normalized": "ויותרכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 3,
+      "verse": 12,
+      "position": 5,
+      "text": "לְעַצְמוֹתֵיכֶם",
+      "normalized": "לעצמותיכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 4,
+      "verse": 9,
+      "position": 5,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": {
+        "text": "צֹרֶךְ",
+        "strong": "D0063",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 4,
+      "verse": 11,
+      "position": 1,
+      "text": "וְתַגְבִּירוּ",
+      "normalized": "ותגבירו",
+      "aligned_delitzsch_word": {
+        "text": "וְתִשְׁתַּדְּלוּ",
+        "strong": "D0103",
+        "prefixes": [
+          "Hc"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 4,
+      "verse": 14,
+      "position": 13,
+      "text": "יָשְׁנוּ",
+      "normalized": "ישנו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
       "chapter": 5,
       "verse": 4,
       "position": 9,
-      "text": "וִיכַשְּׁכֶם",
-      "normalized": "ויכשכמ",
+      "text": "וְיִחְטָפְכֶם׃",
+      "normalized": "ויחטפכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -16517,19 +16885,29 @@
       "book": "thessalonians1",
       "chapter": 5,
       "verse": 6,
-      "position": 11,
-      "text": "לִצְפֹּת",
-      "normalized": "לצפת",
+      "position": 10,
+      "text": "נִתְעוֹרֵר",
+      "normalized": "נתעורר",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "thessalonians1",
       "chapter": 5,
-      "verse": 9,
-      "position": 9,
-      "text": "לִבְקַת",
-      "normalized": "לבקת",
+      "verse": 7,
+      "position": 8,
+      "text": "יִשְׁתַּכָּרוּ׃",
+      "normalized": "ישתכרו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 8,
+      "position": 7,
+      "text": "נִשְׁתַּכֵּר",
+      "normalized": "נשתכר",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -16542,7 +16920,7 @@
       "normalized": "ושואלימ",
       "aligned_delitzsch_word": {
         "text": "וְהִנְנוּ",
-        "strong": "H7368",
+        "strong": "Hc/H2009",
         "prefixes": [
           "Hc"
         ]
@@ -16558,7 +16936,7 @@
       "normalized": "היוגעימ",
       "aligned_delitzsch_word": {
         "text": "הָעֲמֵלִים",
-        "strong": "H5998",
+        "strong": "Hd/H6001",
         "prefixes": [
           "Hd"
         ]
@@ -16569,9 +16947,78 @@
       "book": "thessalonians1",
       "chapter": 5,
       "verse": 13,
+      "position": 3,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 13,
       "position": 7,
-      "text": "וְחֹכְבִים",
-      "normalized": "וחכבימ",
+      "text": "וַחֲבוּבִים",
+      "normalized": "וחבובימ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 14,
+      "position": 3,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 15,
+      "position": 3,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 18,
+      "position": 12,
+      "text": "בָּכֶם׃",
+      "normalized": "בכמ",
+      "aligned_delitzsch_word": {
+        "text": "יֵשׁוּעַ׃",
+        "strong": "H3442",
+        "prefixes": [],
+        "possible_proper_name": true
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 20,
+      "position": 4,
+      "text": "תָנִיאוּ׃",
+      "normalized": "תניאו",
+      "aligned_delitzsch_word": {
+        "text": "תִמְאָסוּ׃",
+        "strong": "D0908",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 22,
+      "position": 5,
+      "text": "לָכֶם׃",
+      "normalized": "לכמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -16579,9 +17026,23 @@
       "book": "thessalonians1",
       "chapter": 5,
       "verse": 23,
-      "position": 16,
-      "text": "שׁוֹנֵג",
-      "normalized": "שונג",
+      "position": 7,
+      "text": "יוֹפִי",
+      "normalized": "יופי",
+      "aligned_delitzsch_word": {
+        "text": "שְׁלֵמָה",
+        "strong": "H8003",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "thessalonians1",
+      "chapter": 5,
+      "verse": 23,
+      "position": 18,
+      "text": "תִּנָּצֵר׃",
+      "normalized": "תנצר",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -16589,11 +17050,15 @@
       "book": "thessalonians1",
       "chapter": 5,
       "verse": 24,
-      "position": 3,
-      "text": "מְקוֹדָא",
-      "normalized": "מקודא",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+      "position": 4,
+      "text": "לָכֶם",
+      "normalized": "לכמ",
+      "aligned_delitzsch_word": {
+        "text": "אֶתְכֶם",
+        "strong": "H853",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "thessalonians2",
@@ -17207,10 +17672,10 @@
     {
       "book": "timothy2",
       "chapter": 1,
-      "verse": 3,
-      "position": 9,
-      "text": "טַמֵּי",
-      "normalized": "טמי",
+      "verse": 5,
+      "position": 14,
+      "text": "בְּאֵוְנִיקְיָא",
+      "normalized": "באוניקיא",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -17218,9 +17683,33 @@
       "book": "timothy2",
       "chapter": 1,
       "verse": 8,
-      "position": 16,
-      "text": "גְּבוּעָה",
-      "normalized": "גבועה",
+      "position": 11,
+      "text": "אֲסוּרוֹ",
+      "normalized": "אסורו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 1,
+      "verse": 9,
+      "position": 8,
+      "text": "וְצִדְקוֹתֵינוּ",
+      "normalized": "וצדקותינו",
+      "aligned_delitzsch_word": {
+        "text": "מַעֲשֵׂינוּ",
+        "strong": "H4639",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 1,
+      "verse": 9,
+      "position": 12,
+      "text": "גְּזֵרָתוֹ",
+      "normalized": "גזרתו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -17233,9 +17722,73 @@
       "normalized": "החביל",
       "aligned_delitzsch_word": {
         "text": "בִּטֵּל",
-        "strong": "Hb/H988",
+        "strong": "H988",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 1,
+      "verse": 16,
+      "position": 14,
+      "text": "הִתְבּוֹשָׁשׁ׃",
+      "normalized": "התבושש",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 2,
+      "verse": 4,
+      "position": 12,
+      "text": "סְגָנוֹ׃",
+      "normalized": "סגנו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 2,
+      "verse": 5,
+      "position": 6,
+      "text": "נִצְחוֹ",
+      "normalized": "נצחו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 2,
+      "verse": 16,
+      "position": 3,
+      "text": "עֲלִילוֹת",
+      "normalized": "עלילות",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 2,
+      "verse": 16,
+      "position": 9,
+      "text": "יִגְּפוּ",
+      "normalized": "יגפו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 2,
+      "verse": 23,
+      "position": 1,
+      "text": "קוּשִׁיּוֹת",
+      "normalized": "קושיות",
+      "aligned_delitzsch_word": {
+        "text": "וְתִרְחַק",
+        "strong": "Hc/H7368",
         "prefixes": [
-          "Hb"
+          "Hc"
         ]
       },
       "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
@@ -17243,110 +17796,40 @@
     {
       "book": "timothy2",
       "chapter": 2,
-      "verse": 3,
-      "position": 8,
-      "text": "חֲלוּחוֹת",
-      "normalized": "חלוחות",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+      "verse": 25,
+      "position": 4,
+      "text": "מְהַקוֹמְמִין",
+      "normalized": "מהקוממינ",
+      "aligned_delitzsch_word": {
+        "text": "הַמִּתְנַגְּדִים",
+        "strong": "Hd/D0915",
+        "prefixes": [
+          "Hd"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "timothy2",
-      "chapter": 2,
-      "verse": 13,
-      "position": 10,
-      "text": "לְהִכָּחֵשׁ",
-      "normalized": "להכחש",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 2,
-      "verse": 14,
+      "chapter": 3,
+      "verse": 2,
       "position": 2,
-      "text": "תּוֹזְהֵר",
-      "normalized": "תוזהר",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 2,
-      "verse": 14,
-      "position": 3,
-      "text": "וְתָעֵד",
-      "normalized": "ותעד",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 2,
-      "verse": 15,
-      "position": 1,
-      "text": "נִדְרַאֵנִי",
-      "normalized": "נדראני",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 2,
-      "verse": 18,
-      "position": 11,
-      "text": "דְּהִיתָה",
-      "normalized": "דהיתה",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 2,
-      "verse": 18,
-      "position": 14,
-      "text": "לְבַלְבֵּל",
-      "normalized": "לבלבל",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 2,
-      "verse": 19,
-      "position": 8,
-      "text": "תַדֹּשׁ",
-      "normalized": "תדש",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 3,
-      "verse": 2,
-      "position": 10,
-      "text": "מִתְרַבְּרִפִים",
-      "normalized": "מתרברפימ",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 3,
-      "verse": 2,
-      "position": 15,
-      "text": "יְבוֹכְדוּ",
-      "normalized": "יבוכדו",
-      "aligned_delitzsch_word": null,
-      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+      "text": "יִהוּ",
+      "normalized": "יהו",
+      "aligned_delitzsch_word": {
+        "text": "יִהְיוּ",
+        "strong": "H1961",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "timothy2",
       "chapter": 3,
       "verse": 3,
       "position": 5,
-      "text": "בַּקּוֹבְיֵהֶם",
-      "normalized": "בקוביהמ",
+      "text": "בִּשְׁלוֹמֵיהֶם",
+      "normalized": "בשלומיהמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -17355,8 +17838,8 @@
       "chapter": 3,
       "verse": 4,
       "position": 3,
-      "text": "נְשׁוּקֵים",
-      "normalized": "נשוקימ",
+      "text": "פּוֹשְׁקִים",
+      "normalized": "פושקימ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -17365,30 +17848,168 @@
       "chapter": 3,
       "verse": 4,
       "position": 4,
-      "text": "בַּפִּיזְים",
-      "normalized": "בפיזימ",
+      "text": "מְפִיחִים",
+      "normalized": "מפיחימ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "timothy2",
       "chapter": 3,
-      "verse": 12,
+      "verse": 4,
+      "position": 10,
+      "text": "מֵחֲפוֹץ",
+      "normalized": "מחפוצ",
+      "aligned_delitzsch_word": {
+        "text": "מֵאַחֲרֵי",
+        "strong": "H310",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 3,
+      "verse": 5,
+      "position": 9,
+      "text": "גְּבוּרָתָה",
+      "normalized": "גבורתה",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 3,
+      "verse": 6,
+      "position": 12,
+      "text": "הַנִּשְׁבוֹת",
+      "normalized": "הנשבות",
+      "aligned_delitzsch_word": {
+        "text": "וְנִתְעוֹת",
+        "strong": "Hc/H8582",
+        "prefixes": [
+          "Hc"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 3,
+      "verse": 9,
       "position": 4,
-      "text": "בֵּרַדְסְקָא",
-      "normalized": "ברדסקא",
+      "text": "יִפְרוּ",
+      "normalized": "יפרו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
     {
       "book": "timothy2",
       "chapter": 3,
-      "verse": 16,
-      "position": 8,
-      "text": "בְּרוּעֵל",
-      "normalized": "ברועל",
+      "verse": 13,
+      "position": 6,
+      "text": "יִפְרוּ",
+      "normalized": "יפרו",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 3,
+      "verse": 15,
+      "position": 9,
+      "text": "לְחַכֶּמְךָ",
+      "normalized": "לחכמכ",
+      "aligned_delitzsch_word": {
+        "text": "אֶל־",
+        "strong": "H413",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 3,
+      "verse": 17,
+      "position": 3,
+      "text": "יוּכַן",
+      "normalized": "יוכנ",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 4,
+      "verse": 2,
+      "position": 7,
+      "text": "עֵא",
+      "normalized": "עא",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 4,
+      "verse": 3,
+      "position": 15,
+      "text": "יִתְעוֹלְלוּ",
+      "normalized": "יתעוללו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 4,
+      "verse": 3,
+      "position": 16,
+      "text": "עֲלִילוֹת",
+      "normalized": "עלילות",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 4,
+      "verse": 3,
+      "position": 20,
+      "text": "פּוֹעֲלֵי",
+      "normalized": "פועלי",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 4,
+      "verse": 3,
+      "position": 24,
+      "text": "עֲלִילוֹת",
+      "normalized": "עלילות",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 4,
+      "verse": 4,
+      "position": 7,
+      "text": "וְיִתְהַפְּכוּ",
+      "normalized": "ויתהפכו",
+      "aligned_delitzsch_word": null,
+      "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "timothy2",
+      "chapter": 4,
+      "verse": 8,
+      "position": 2,
+      "text": "נֶאֱצַר",
+      "normalized": "נאצר",
+      "aligned_delitzsch_word": {
+        "text": "שָׁמוּר",
+        "strong": "H8104",
+        "prefixes": []
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "timothy2",
@@ -17403,42 +18024,12 @@
     {
       "book": "timothy2",
       "chapter": 4,
-      "verse": 17,
+      "verse": 11,
       "position": 8,
-      "text": "תֻהֹפִיעָה",
-      "normalized": "תהפיעה",
+      "text": "וְתוֹבִיל",
+      "normalized": "ותוביל",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 4,
-      "verse": 19,
-      "position": 3,
-      "text": "לְפְרִסְקָא",
-      "normalized": "לפרסקא",
-      "aligned_delitzsch_word": {
-        "text": "פְּרִיסְקָה",
-        "strong": "H5178",
-        "prefixes": []
-      },
-      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
-    },
-    {
-      "book": "timothy2",
-      "chapter": 4,
-      "verse": 21,
-      "position": 12,
-      "text": "הַקְלַוּדִיָּא",
-      "normalized": "הקלודיא",
-      "aligned_delitzsch_word": {
-        "text": "וּקְלוֹדְיָה",
-        "strong": "H2969",
-        "prefixes": [
-          "Hc"
-        ]
-      },
-      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "titus",
@@ -17568,38 +18159,76 @@
   ],
   "unresolved_queue": [
     {
+      "normalized": "לכמ",
+      "forms": [
+        "לָכֶם",
+        "לָכֶם׃"
+      ],
+      "occurrence_count": 18,
+      "books": [
+        "colossians",
+        "john2",
+        "thessalonians1",
+        "thessalonians2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 13,
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 5
+      },
+      "first_occurrence": "colossians 1:3#2"
+    },
+    {
       "normalized": "בכמ",
       "forms": [
+        "בְּכֶם",
         "בָּכֶם",
+        "בָּכֶם׃",
         "בָכֶם",
         "בָּכֶם׃"
       ],
-      "occurrence_count": 4,
+      "occurrence_count": 9,
       "books": [
+        "colossians",
         "galatians",
+        "thessalonians1",
         "thessalonians2"
       ],
       "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 3,
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 7,
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 2
       },
-      "first_occurrence": "galatians 4:17#4"
+      "first_occurrence": "colossians 1:6#12"
     },
     {
-      "normalized": "לכמ",
+      "normalized": "עלילות",
       "forms": [
-        "לָכֶם"
+        "עֲלִילוֹת"
       ],
       "occurrence_count": 4,
       "books": [
-        "john2",
-        "thessalonians2"
+        "colossians",
+        "timothy2"
       ],
       "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 3,
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 4
       },
-      "first_occurrence": "john2 1:11#10"
+      "first_occurrence": "colossians 3:8#14"
+    },
+    {
+      "normalized": "ונעזוב",
+      "forms": [
+        "וְנַעֲזוֹב",
+        "וַנַּעֲזוֹב"
+      ],
+      "occurrence_count": 2,
+      "books": [
+        "john",
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 2
+      },
+      "first_occurrence": "john 16:28#7"
     },
     {
       "normalized": "ושואלימ",
@@ -17617,6 +18246,35 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "thessalonians1 5:12#1"
+    },
+    {
+      "normalized": "יפרו",
+      "forms": [
+        "יִפְרוּ"
+      ],
+      "occurrence_count": 2,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 2
+      },
+      "first_occurrence": "timothy2 3:9#4"
+    },
+    {
+      "normalized": "יפתכמ",
+      "forms": [
+        "יְפַתְּכֶם"
+      ],
+      "occurrence_count": 2,
+      "books": [
+        "colossians",
+        "thessalonians2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 2
+      },
+      "first_occurrence": "colossians 2:4#6"
     },
     {
       "normalized": "רמה",
@@ -17762,6 +18420,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "acts 16:12#12"
+    },
+    {
+      "normalized": "אהובינו",
+      "forms": [
+        "אֲהוּבֵינוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "thessalonians1 2:8#20"
     },
     {
       "normalized": "אוגר",
@@ -17988,6 +18660,20 @@
       "first_occurrence": "timothy1 4:1#3"
     },
     {
+      "normalized": "אמונימ",
+      "forms": [
+        "אֱמוּנִים"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 4:9#4"
+    },
+    {
       "normalized": "אנל",
       "forms": [
         "אֲנֵל"
@@ -18014,6 +18700,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "acts 26:20#7"
+    },
+    {
+      "normalized": "אסורו",
+      "forms": [
+        "אֲסוּרוֹ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 1:8#11"
     },
     {
       "normalized": "אסליחה",
@@ -18310,18 +19010,18 @@
       "first_occurrence": "acts 21:3#9"
     },
     {
-      "normalized": "באויר",
+      "normalized": "באוניקיא",
       "forms": [
-        "בְּאֲוִיר"
+        "בְּאֵוְנִיקְיָא"
       ],
       "occurrence_count": 1,
       "books": [
-        "thessalonians1"
+        "timothy2"
       ],
       "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
-      "first_occurrence": "thessalonians1 4:17#14"
+      "first_occurrence": "timothy2 1:5#14"
     },
     {
       "normalized": "באופטימ",
@@ -18352,9 +19052,9 @@
       "first_occurrence": "revelation 13:15#5"
     },
     {
-      "normalized": "באטונאוס",
+      "normalized": "באטינאוס",
       "forms": [
-        "בְּאַטוּנָאוֹס"
+        "בְּאַטִינָאוֹס׃"
       ],
       "occurrence_count": 1,
       "books": [
@@ -18363,7 +19063,7 @@
       "reason_counts": {
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
-      "first_occurrence": "thessalonians1 3:1#8"
+      "first_occurrence": "thessalonians1 3:1#9"
     },
     {
       "normalized": "באכאיא",
@@ -18604,6 +19304,34 @@
       "first_occurrence": "acts 26:25#7"
     },
     {
+      "normalized": "בהעדותכמ",
+      "forms": [
+        "בְּהַעֲדוֹתְכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:11#9"
+    },
+    {
+      "normalized": "בהקברכמ",
+      "forms": [
+        "בְּהִקָּבֶרְכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:12#1"
+    },
+    {
       "normalized": "בואר",
       "forms": [
         "בּוֹאֵר"
@@ -18772,20 +19500,6 @@
       "first_occurrence": "ephesians 6:14#7"
     },
     {
-      "normalized": "בטה",
-      "forms": [
-        "בַּטֶּה"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 4:4#2"
-    },
-    {
       "normalized": "בטהו",
       "forms": [
         "בִּטֵּהוּ"
@@ -18868,6 +19582,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "acts 4:27#5"
+    },
+    {
+      "normalized": "ביחמנו",
+      "forms": [
+        "בְּיַחְמֵנוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:8#3"
     },
     {
       "normalized": "ביראלמ",
@@ -19304,20 +20032,6 @@
       "first_occurrence": "ephesians 4:17#18"
     },
     {
-      "normalized": "בעסק",
-      "forms": [
-        "בַּעֵסֶק"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 4:6#7"
-    },
-    {
       "normalized": "בעצידימ",
       "forms": [
         "בַעֲצִידִים"
@@ -19372,34 +20086,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "titus 3:10#3"
-    },
-    {
-      "normalized": "בפיזימ",
-      "forms": [
-        "בַּפִּיזְים"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 3:4#4"
-    },
-    {
-      "normalized": "בפילוליע",
-      "forms": [
-        "בְּפִילוֹלִיעַ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 2:8#9"
     },
     {
       "normalized": "בפכורת",
@@ -19500,20 +20186,6 @@
       "first_occurrence": "acts 26:6#10"
     },
     {
-      "normalized": "בקוביהמ",
-      "forms": [
-        "בַּקּוֹבְיֵהֶם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 3:3#5"
-    },
-    {
       "normalized": "בקללי",
       "forms": [
         "בְּקִלְלֵי"
@@ -19584,20 +20256,6 @@
       "first_occurrence": "romans 2:15#13"
     },
     {
-      "normalized": "ברדסקא",
-      "forms": [
-        "בֵּרַדְסְקָא"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 3:12#4"
-    },
-    {
       "normalized": "ברהובה",
       "forms": [
         "בְּרַהוּבָה"
@@ -19624,34 +20282,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "romans 1:9#9"
-    },
-    {
-      "normalized": "ברוז",
-      "forms": [
-        "בְּרוּז"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 2:3#10"
-    },
-    {
-      "normalized": "ברועל",
-      "forms": [
-        "בְּרוּעֵל"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 3:16#8"
     },
     {
       "normalized": "בריכת",
@@ -19750,6 +20380,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "luke 23:25#8"
+    },
+    {
+      "normalized": "בשלומיהמ",
+      "forms": [
+        "בִּשְׁלוֹמֵיהֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 3:3#5"
     },
     {
       "normalized": "בשקיפיל",
@@ -19906,9 +20550,9 @@
       "first_occurrence": "romans 4:25#4"
     },
     {
-      "normalized": "גבועה",
+      "normalized": "גבורתה",
       "forms": [
-        "גְּבוּעָה"
+        "גְּבוּרָתָה"
       ],
       "occurrence_count": 1,
       "books": [
@@ -19917,7 +20561,7 @@
       "reason_counts": {
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
-      "first_occurrence": "timothy2 1:8#16"
+      "first_occurrence": "timothy2 3:5#9"
     },
     {
       "normalized": "גבות",
@@ -20086,6 +20730,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "ephesians 2:5#8"
+    },
+    {
+      "normalized": "גזרתו",
+      "forms": [
+        "גְּזֵרָתוֹ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 1:9#12"
     },
     {
       "normalized": "גילד",
@@ -20380,20 +21038,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "galatians 6:12#6"
-    },
-    {
-      "normalized": "דהיתה",
-      "forms": [
-        "דְּהִיתָה"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:18#11"
     },
     {
       "normalized": "דוא",
@@ -20844,20 +21488,6 @@
       "first_occurrence": "philemon 1:20#8"
     },
     {
-      "normalized": "הבריתה",
-      "forms": [
-        "הַבְּרִיתָה"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 4:17#5"
-    },
-    {
       "normalized": "הגויא",
       "forms": [
         "הַגְּוִיָּא"
@@ -21024,6 +21654,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 14:38#10"
+    },
+    {
+      "normalized": "הופענו",
+      "forms": [
+        "הוֹפַעְנוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:2#14"
     },
     {
       "normalized": "הוצאותיו",
@@ -21768,23 +22412,9 @@
       "first_occurrence": "peter2 2:13#13"
     },
     {
-      "normalized": "הנאסר",
+      "normalized": "הנאחדימ",
       "forms": [
-        "הַנֶאֱסָר"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 4:10#4"
-    },
-    {
-      "normalized": "הנאסרימ",
-      "forms": [
-        "הַנֶּאֱסָרִים"
+        "הַנֶּאֱחָדִים"
       ],
       "occurrence_count": 1,
       "books": [
@@ -22104,9 +22734,9 @@
       "first_occurrence": "corinthians1 10:22#1"
     },
     {
-      "normalized": "הנרא",
+      "normalized": "הנשבה",
       "forms": [
-        "הַנֵּרָא"
+        "הַנִּשְׁבָּה"
       ],
       "occurrence_count": 1,
       "books": [
@@ -22115,7 +22745,21 @@
       "reason_counts": {
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
-      "first_occurrence": "colossians 2:23#1"
+      "first_occurrence": "colossians 4:10#4"
+    },
+    {
+      "normalized": "הנשבות",
+      "forms": [
+        "הַנִּשְׁבוֹת"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 3:6#12"
     },
     {
       "normalized": "הנשש",
@@ -22594,20 +23238,6 @@
       "first_occurrence": "galatians 4:6#10"
     },
     {
-      "normalized": "הקימוהו",
-      "forms": [
-        "הֲקִימוֹהוּ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 2:12#13"
-    },
-    {
       "normalized": "הקיסל",
       "forms": [
         "הַקֵּיסָל"
@@ -22634,20 +23264,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "romans 7:21#5"
-    },
-    {
-      "normalized": "הקלודיא",
-      "forms": [
-        "הַקְלַוּדִיָּא"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "timothy2 4:21#12"
     },
     {
       "normalized": "הקנועו",
@@ -22888,6 +23504,20 @@
       "first_occurrence": "acts 26:7#14"
     },
     {
+      "normalized": "השוה",
+      "forms": [
+        "הִשְׁוָה"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 1:12#5"
+    },
+    {
       "normalized": "השחותח",
       "forms": [
         "הַשְׁחוֹתַח"
@@ -22984,6 +23614,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "luke 5:16#2"
+    },
+    {
+      "normalized": "התבושש",
+      "forms": [
+        "הִתְבּוֹשָׁשׁ׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 1:16#14"
     },
     {
       "normalized": "התבל",
@@ -24148,6 +24792,20 @@
       "first_occurrence": "acts 5:28#13"
     },
     {
+      "normalized": "וחבובימ",
+      "forms": [
+        "וַחֲבוּבִים"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 5:13#7"
+    },
+    {
       "normalized": "וחביבי",
       "forms": [
         "וַחֲבִיבֵי"
@@ -24174,20 +24832,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "romans 15:1#1"
-    },
-    {
-      "normalized": "וחכבימ",
-      "forms": [
-        "וְחֹכְבִים"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 5:13#7"
     },
     {
       "normalized": "ויאריכמ",
@@ -24344,6 +24988,20 @@
       "first_occurrence": "ephesians 2:6#2"
     },
     {
+      "normalized": "ויותרכמ",
+      "forms": [
+        "וְיוֹתִרְכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 3:12#3"
+    },
+    {
       "normalized": "ויחו",
       "forms": [
         "וַיֵּחָו"
@@ -24384,6 +25042,34 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "ephesians 2:16#1"
+    },
+    {
+      "normalized": "ויחטפכמ",
+      "forms": [
+        "וְיִחְטָפְכֶם׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 5:4#9"
+    },
+    {
+      "normalized": "ויחיב",
+      "forms": [
+        "וַיְחַיֵּב"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:14#11"
     },
     {
       "normalized": "ויחכירהו",
@@ -24484,6 +25170,20 @@
       "first_occurrence": "acts 14:3#2"
     },
     {
+      "normalized": "ויכלאנו",
+      "forms": [
+        "וַיִּכְלָאֵנוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:18#14"
+    },
+    {
       "normalized": "ויכמד",
       "forms": [
         "וַיִּכְמַד"
@@ -24510,20 +25210,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 12:7#1"
-    },
-    {
-      "normalized": "ויכשכמ",
-      "forms": [
-        "וִיכַשְּׁכֶם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 5:4#9"
     },
     {
       "normalized": "וילא",
@@ -24736,20 +25422,6 @@
       "first_occurrence": "luke 8:23#11"
     },
     {
-      "normalized": "ויצנ",
-      "forms": [
-        "וְיִצֶן"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 3:15#3"
-    },
-    {
       "normalized": "ויצעיקו",
       "forms": [
         "וַיַּצְעִיקוּ"
@@ -24904,20 +25576,6 @@
       "first_occurrence": "luke 5:36#12"
     },
     {
-      "normalized": "וישממ",
-      "forms": [
-        "וַיִּשְׂמָם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 2:15#7"
-    },
-    {
       "normalized": "וישתוחח",
       "forms": [
         "וַיִּשְׁתּוֹחַחַ"
@@ -24944,6 +25602,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "acts 2:6#8"
+    },
+    {
+      "normalized": "ויתהפכו",
+      "forms": [
+        "וְיִתְהַפְּכוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 4:4#7"
     },
     {
       "normalized": "ויתחאמ",
@@ -25212,20 +25884,6 @@
       "first_occurrence": "romans 16:12#4"
     },
     {
-      "normalized": "ולנומפא",
-      "forms": [
-        "וְלִנוּמְפָא"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 4:15#6"
-    },
-    {
       "normalized": "ולנצרימ",
       "forms": [
         "וּלְנֹצְרִים"
@@ -25436,6 +26094,20 @@
       "first_occurrence": "mark 6:8#1"
     },
     {
+      "normalized": "ומצוקתכמ",
+      "forms": [
+        "וּמְצוּקַתְכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 3:7#8"
+    },
+    {
       "normalized": "ומקבילה",
       "forms": [
         "וּמַקְבִּילָה"
@@ -25532,6 +26204,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "matthew 25:37#10"
+    },
+    {
+      "normalized": "ונאפדה",
+      "forms": [
+        "וְנֶאֱפְדָה"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:19#12"
     },
     {
       "normalized": "ונאשקימ",
@@ -25660,20 +26346,6 @@
       "first_occurrence": "jude 1:7#16"
     },
     {
-      "normalized": "ונהאפקו",
-      "forms": [
-        "וְנֵהָאַפְקוּ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 3:1#5"
-    },
-    {
       "normalized": "ונהוקימ",
       "forms": [
         "וּנְהוּקִים"
@@ -25700,20 +26372,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "john 19:12#23"
-    },
-    {
-      "normalized": "ונושאת",
-      "forms": [
-        "וְנוֹשַׂאת"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "colossians 1:14#7"
     },
     {
       "normalized": "ונושר",
@@ -25786,6 +26444,20 @@
       "first_occurrence": "acts 10:42#11"
     },
     {
+      "normalized": "ונחמנוכמ",
+      "forms": [
+        "וְנִחַמְנוּכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:12#3"
+    },
+    {
       "normalized": "ונכדתלמי",
       "forms": [
         "וְנַכְדִּתַלְמַי"
@@ -25842,20 +26514,6 @@
       "first_occurrence": "mark 15:11#8"
     },
     {
-      "normalized": "ונמ",
-      "forms": [
-        "וְנָם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 2:13#10"
-    },
-    {
       "normalized": "ונמימימ",
       "forms": [
         "וּנְמִימִים"
@@ -25910,20 +26568,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "matthew 11:5#3"
-    },
-    {
-      "normalized": "ונעזוב",
-      "forms": [
-        "וְנַעֲזוֹב"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "john"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "john 16:28#7"
     },
     {
       "normalized": "ונעילימ",
@@ -26024,20 +26668,6 @@
       "first_occurrence": "romans 9:4#9"
     },
     {
-      "normalized": "ונראש",
-      "forms": [
-        "וְנָרֵאשׁ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 4:12#8"
-    },
-    {
       "normalized": "ונש",
       "forms": [
         "וְנָשׁ"
@@ -26136,6 +26766,20 @@
       "first_occurrence": "matthew 6:17#7"
     },
     {
+      "normalized": "ונתאפק",
+      "forms": [
+        "וַנִּתְאַפֵּק"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 3:1#5"
+    },
+    {
       "normalized": "ונתביש",
       "forms": [
         "וְנִתְבַּיֵּשׁ"
@@ -26190,20 +26834,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "corinthians1 15:24#7"
-    },
-    {
-      "normalized": "וסרניקהו",
-      "forms": [
-        "וְסָרְנִיקָהוּ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 2:18#21"
     },
     {
       "normalized": "ועבדני",
@@ -26402,6 +27032,20 @@
       "first_occurrence": "matthew 23:19#2"
     },
     {
+      "normalized": "וצדקותינו",
+      "forms": [
+        "וְצִדְקוֹתֵינוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 1:9#8"
+    },
+    {
       "normalized": "וצועק",
       "forms": [
         "וְצוֹעֵק"
@@ -26570,6 +27214,20 @@
       "first_occurrence": "corinthians2 10:2#1"
     },
     {
+      "normalized": "ושלטנות",
+      "forms": [
+        "וְשִׁלְטֹנוֹת"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:15#6"
+    },
+    {
       "normalized": "ושפיר",
       "forms": [
         "וְשָׁפִיר"
@@ -26598,6 +27256,20 @@
       "first_occurrence": "peter1 5:4#9"
     },
     {
+      "normalized": "ותגבירו",
+      "forms": [
+        "וְתַגְבִּירוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "thessalonians1 4:11#1"
+    },
+    {
       "normalized": "ותדי",
       "forms": [
         "וְתַדַּי"
@@ -26624,6 +27296,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "john 11:2#1"
+    },
+    {
+      "normalized": "ותוביל",
+      "forms": [
+        "וְתוֹבִיל"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 4:11#8"
     },
     {
       "normalized": "ותותירה",
@@ -26708,20 +27394,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 6:11#11"
-    },
-    {
-      "normalized": "ותעד",
-      "forms": [
-        "וְתָעֵד"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:14#3"
     },
     {
       "normalized": "ותעזוב",
@@ -27200,6 +27872,20 @@
       "first_occurrence": "luke 18:2#14"
     },
     {
+      "normalized": "חובותינו",
+      "forms": [
+        "חוֹבוֹתֵינוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:14#4"
+    },
+    {
       "normalized": "חוטב",
       "forms": [
         "חוֹטָב"
@@ -27410,20 +28096,6 @@
       "first_occurrence": "timothy1 6:14#5"
     },
     {
-      "normalized": "חלוחות",
-      "forms": [
-        "חֲלוּחוֹת"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:3#8"
-    },
-    {
       "normalized": "חלוקות",
       "forms": [
         "חֲלוּקוֹת"
@@ -27478,6 +28150,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "mark 14:71#2"
+    },
+    {
+      "normalized": "חמדתי",
+      "forms": [
+        "חֶמְדָתִי׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "thessalonians1 2:17#19"
     },
     {
       "normalized": "חמוסט",
@@ -27830,20 +28516,6 @@
       "first_occurrence": "timothy1 5:22#16"
     },
     {
-      "normalized": "טמי",
-      "forms": [
-        "טַמֵּי"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 1:3#9"
-    },
-    {
       "normalized": "טסט",
       "forms": [
         "טֶסֶט"
@@ -27970,20 +28642,6 @@
       "first_occurrence": "romans 7:16#7"
     },
     {
-      "normalized": "יבוכדו",
-      "forms": [
-        "יְבוֹכְדוּ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 3:2#15"
-    },
-    {
       "normalized": "יבוססו",
       "forms": [
         "יְבוֹסְסוּ"
@@ -28012,6 +28670,20 @@
       "first_occurrence": "mark 14:15#6"
     },
     {
+      "normalized": "יבלק",
+      "forms": [
+        "יְבַלֵּק"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:8#6"
+    },
+    {
       "normalized": "יבעיד",
       "forms": [
         "יַבְעִיד"
@@ -28024,6 +28696,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "luke 8:16#3"
+    },
+    {
+      "normalized": "יגפו",
+      "forms": [
+        "יִגְּפוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 2:16#9"
     },
     {
       "normalized": "ידוא",
@@ -28122,6 +28808,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "philippians 3:16#6"
+    },
+    {
+      "normalized": "יהו",
+      "forms": [
+        "יִהוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 3:2#2"
     },
     {
       "normalized": "יהודא",
@@ -28264,18 +28964,18 @@
       "first_occurrence": "acts 26:8#9"
     },
     {
-      "normalized": "יומבה",
+      "normalized": "יוכנ",
       "forms": [
-        "יוּמְבַה"
+        "יוּכַן"
       ],
       "occurrence_count": 1,
       "books": [
-        "colossians"
+        "timothy2"
       ],
       "reason_counts": {
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
-      "first_occurrence": "colossians 4:6#4"
+      "first_occurrence": "timothy2 3:17#3"
     },
     {
       "normalized": "יומד",
@@ -28348,6 +29048,20 @@
       "first_occurrence": "acts 10:8#9"
     },
     {
+      "normalized": "יופי",
+      "forms": [
+        "יוֹפִי"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "thessalonians1 5:23#7"
+    },
+    {
       "normalized": "יוריד",
       "forms": [
         "יּוֹרִיד"
@@ -28388,6 +29102,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "corinthians2 1:5#10"
+    },
+    {
+      "normalized": "יזמ",
+      "forms": [
+        "יָזֹם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:18#3"
     },
     {
       "normalized": "יזק",
@@ -28726,20 +29454,6 @@
       "first_occurrence": "romans 2:2#11"
     },
     {
-      "normalized": "יפתכמ",
-      "forms": [
-        "יְפַתְּכֶם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians2 2:3#3"
-    },
-    {
       "normalized": "יצטריכ",
       "forms": [
         "יִצְטָרֵיךְ"
@@ -28808,6 +29522,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "john 12:34#10"
+    },
+    {
+      "normalized": "ירבכמ",
+      "forms": [
+        "יַרְבְּכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 3:12#2"
     },
     {
       "normalized": "ירבענו",
@@ -28978,6 +29706,20 @@
       "first_occurrence": "john 14:24#7"
     },
     {
+      "normalized": "ישנו",
+      "forms": [
+        "יָשְׁנוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 4:14#13"
+    },
+    {
       "normalized": "ישעדה",
       "forms": [
         "יִשְׁעֲדָה"
@@ -29048,6 +29790,20 @@
       "first_occurrence": "john 14:27#19"
     },
     {
+      "normalized": "ישתכרו",
+      "forms": [
+        "יִשְׁתַּכָּרוּ׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 5:7#8"
+    },
+    {
       "normalized": "יתבושש",
       "forms": [
         "יִתְבּוֹשֵׁשׁ"
@@ -29088,6 +29844,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "galatians 6:7#6"
+    },
+    {
+      "normalized": "יתעוללו",
+      "forms": [
+        "יִתְעוֹלְלוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 4:3#15"
     },
     {
       "normalized": "יתענע",
@@ -29286,6 +30056,20 @@
       "first_occurrence": "corinthians2 11:19#6"
     },
     {
+      "normalized": "כיסודות",
+      "forms": [
+        "כִּיסוֹדוֹת"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:8#16"
+    },
+    {
       "normalized": "ככשות",
       "forms": [
         "כִּכְשַׁוְת"
@@ -29426,6 +30210,20 @@
       "first_occurrence": "revelation 19:10#12"
     },
     {
+      "normalized": "כשוה",
+      "forms": [
+        "כַּשָּׁוֶה"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 4:4#3"
+    },
+    {
       "normalized": "כתובב",
       "forms": [
         "כְּתוֹבֵב"
@@ -29552,34 +30350,6 @@
       "first_occurrence": "peter2 2:18#4"
     },
     {
-      "normalized": "לבלבל",
-      "forms": [
-        "לְבַלְבֵּל"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:18#14"
-    },
-    {
-      "normalized": "לבקת",
-      "forms": [
-        "לִבְקַת"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 5:9#9"
-    },
-    {
       "normalized": "לגברא",
       "forms": [
         "לְגַבְרָא"
@@ -29606,6 +30376,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "peter1 5:1#1"
+    },
+    {
+      "normalized": "לגלותי",
+      "forms": [
+        "לְגַלּוֹתִי"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 4:4#1"
     },
     {
       "normalized": "לדבנקא",
@@ -29790,6 +30574,20 @@
       "first_occurrence": "hebrews 11:13#17"
     },
     {
+      "normalized": "להושעמ",
+      "forms": [
+        "לְהוֹשִׁעָם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:16#6"
+    },
+    {
       "normalized": "להזחב",
       "forms": [
         "לְהִזְחֵב"
@@ -29886,20 +30684,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "revelation 13:11#13"
-    },
-    {
-      "normalized": "להכחש",
-      "forms": [
-        "לְהִכָּחֵשׁ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:13#10"
     },
     {
       "normalized": "להליצ",
@@ -30042,20 +30826,6 @@
       "first_occurrence": "ephesians 5:27#1"
     },
     {
-      "normalized": "להראוע",
-      "forms": [
-        "לְהַרְאוֹעָ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 2:15#9"
-    },
-    {
       "normalized": "להרודיאונ",
       "forms": [
         "לְהֵרוֹדִיאוֹן"
@@ -30196,6 +30966,20 @@
       "first_occurrence": "luke 12:58#13"
     },
     {
+      "normalized": "להתרועע",
+      "forms": [
+        "לְהִתְרוֹעֵעַ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:15#8"
+    },
+    {
       "normalized": "לזונימ",
       "forms": [
         "לַזּוֹנִים"
@@ -30264,6 +31048,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "romans 12:19#7"
+    },
+    {
+      "normalized": "לחכמכ",
+      "forms": [
+        "לְחַכֶּמְךָ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 3:15#9"
     },
     {
       "normalized": "לחפשהו",
@@ -30446,6 +31244,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "galatians 2:7#13"
+    },
+    {
+      "normalized": "למלאתה",
+      "forms": [
+        "לְמַלֹּאתָה׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 4:17#9"
     },
     {
       "normalized": "למפרע",
@@ -30686,6 +31498,34 @@
       "first_occurrence": "acts 8:31#18"
     },
     {
+      "normalized": "לענית",
+      "forms": [
+        "לְעֻנִּית"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "thessalonians1 3:4#10"
+    },
+    {
+      "normalized": "לעצמותיכמ",
+      "forms": [
+        "לְעַצְמוֹתֵיכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 3:12#5"
+    },
+    {
       "normalized": "לערוב",
       "forms": [
         "לַעֲרוֹב"
@@ -30756,20 +31596,6 @@
       "first_occurrence": "romans 16:12#9"
     },
     {
-      "normalized": "לפרסקא",
-      "forms": [
-        "לְפְרִסְקָא"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "timothy2 4:19#3"
-    },
-    {
       "normalized": "לפרעינ",
       "forms": [
         "לִפְרָעִין"
@@ -30810,20 +31636,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "corinthians1 10:6#2"
-    },
-    {
-      "normalized": "לצפת",
-      "forms": [
-        "לִצְפֹּת"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 5:6#11"
     },
     {
       "normalized": "לצריקימ",
@@ -31190,6 +32002,20 @@
       "first_occurrence": "john 12:2#11"
     },
     {
+      "normalized": "מהקוממינ",
+      "forms": [
+        "מְהַקוֹמְמִין"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 2:25#4"
+    },
+    {
       "normalized": "מזאל",
       "forms": [
         "מְזַאֶל"
@@ -31246,6 +32072,20 @@
       "first_occurrence": "corinthians2 5:19#6"
     },
     {
+      "normalized": "מחפוצ",
+      "forms": [
+        "מֵחֲפוֹץ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 3:4#10"
+    },
+    {
       "normalized": "מחתוא",
       "forms": [
         "מִחֲתוֹא"
@@ -31260,6 +32100,20 @@
       "first_occurrence": "corinthians1 7:9#11"
     },
     {
+      "normalized": "מטיכמ",
+      "forms": [
+        "מַטֵּיכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:14#18"
+    },
+    {
       "normalized": "מיוחני",
       "forms": [
         "מִיּוֹחָנִי"
@@ -31272,6 +32126,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "john 1:40#11"
+    },
+    {
+      "normalized": "מיסודות",
+      "forms": [
+        "מִיסוֹדוֹת"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "colossians 2:20#5"
     },
     {
       "normalized": "מיר",
@@ -31624,6 +32492,20 @@
       "first_occurrence": "luke 23:13#2"
     },
     {
+      "normalized": "מערכתכמ",
+      "forms": [
+        "מַעֲרַכְתְּכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:5#14"
+    },
+    {
       "normalized": "מפוק",
       "forms": [
         "מִפּוֹק"
@@ -31636,6 +32518,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "revelation 3:16#2"
+    },
+    {
+      "normalized": "מפיחימ",
+      "forms": [
+        "מְפִיחִים"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 3:4#4"
     },
     {
       "normalized": "מפעיל",
@@ -31720,20 +32616,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "mark 8:2#4"
-    },
-    {
-      "normalized": "מקודא",
-      "forms": [
-        "מְקוֹדָא"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 5:24#3"
     },
     {
       "normalized": "מקירודי",
@@ -31946,20 +32828,6 @@
       "first_occurrence": "hebrews 11:38#8"
     },
     {
-      "normalized": "מרפנו",
-      "forms": [
-        "מָרַפְנוּ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 1:9#9"
-    },
-    {
       "normalized": "מרתא",
       "forms": [
         "מָרְתָא"
@@ -32114,6 +32982,20 @@
       "first_occurrence": "acts 4:21#2"
     },
     {
+      "normalized": "מתיפח",
+      "forms": [
+        "מִתְיַפֵּחַ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 2:18#17"
+    },
+    {
       "normalized": "מתעלפ",
       "forms": [
         "מִתְעַלֵּף"
@@ -32156,34 +33038,6 @@
       "first_occurrence": "thessalonians2 3:11#14"
     },
     {
-      "normalized": "מתרברפימ",
-      "forms": [
-        "מִתְרַבְּרִפִים"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 3:2#10"
-    },
-    {
-      "normalized": "נאג",
-      "forms": [
-        "נָאַג"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 3:4#6"
-    },
-    {
       "normalized": "נאטב",
       "forms": [
         "נֶאֱטַב"
@@ -32196,6 +33050,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "john 18:11#14"
+    },
+    {
+      "normalized": "נאצר",
+      "forms": [
+        "נֶאֱצַר"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 4:8#2"
     },
     {
       "normalized": "נבד",
@@ -32380,6 +33248,20 @@
       "first_occurrence": "luke 10:13#12"
     },
     {
+      "normalized": "נגועימ",
+      "forms": [
+        "נְגוּעִים"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:2#3"
+    },
+    {
       "normalized": "נגל",
       "forms": [
         "נָגַל"
@@ -32464,20 +33346,6 @@
       "first_occurrence": "matthew 2:11#4"
     },
     {
-      "normalized": "נדבו",
-      "forms": [
-        "נֶדְבּוֹ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 4:8#6"
-    },
-    {
       "normalized": "נדופ",
       "forms": [
         "נִדּוּף"
@@ -32532,20 +33400,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "luke 1:22#5"
-    },
-    {
-      "normalized": "נדראני",
-      "forms": [
-        "נִדְרַאֵנִי"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:15#1"
     },
     {
       "normalized": "נהמ",
@@ -32770,20 +33624,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "hebrews 13:11#5"
-    },
-    {
-      "normalized": "נוצרה",
-      "forms": [
-        "נוֹצְרָה"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 1:5#4"
     },
     {
       "normalized": "נוצרת",
@@ -33262,6 +34102,20 @@
       "first_occurrence": "john1 3:19#10"
     },
     {
+      "normalized": "נכספנו",
+      "forms": [
+        "נִכְסַפְנוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:18#4"
+    },
+    {
       "normalized": "נכעיסמ",
       "forms": [
         "נַכְעִיסֶם"
@@ -33302,6 +34156,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "luke 13:17#6"
+    },
+    {
+      "normalized": "נלאינו",
+      "forms": [
+        "נִלְאֵינוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 3:1#3"
     },
     {
       "normalized": "נלאנו",
@@ -33372,6 +34240,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "john 16:32#18"
+    },
+    {
+      "normalized": "נמלח",
+      "forms": [
+        "נִמְלָח"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 4:6#6"
     },
     {
       "normalized": "נמללימ",
@@ -33640,6 +34522,20 @@
       "first_occurrence": "corinthians2 12:16#9"
     },
     {
+      "normalized": "נצחו",
+      "forms": [
+        "נִצְחוֹ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 2:5#6"
+    },
+    {
       "normalized": "נציקתי",
       "forms": [
         "נִצְיַקְתִּי"
@@ -33850,20 +34746,6 @@
       "first_occurrence": "romans 14:23#4"
     },
     {
-      "normalized": "נשוקימ",
-      "forms": [
-        "נְשׁוּקֵים"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 3:4#3"
-    },
-    {
       "normalized": "נשחבי",
       "forms": [
         "נִשְׁחָבֵי"
@@ -33960,6 +34842,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "matthew 20:20#9"
+    },
+    {
+      "normalized": "נשתכר",
+      "forms": [
+        "נִשְׁתַּכֵּר"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 5:8#7"
     },
     {
       "normalized": "נשתלה",
@@ -34060,9 +34956,9 @@
       "first_occurrence": "matthew 14:3#7"
     },
     {
-      "normalized": "נתותיכמ",
+      "normalized": "נתחיכמ",
       "forms": [
-        "נִתּוֹתֵיכֶם"
+        "נִתְחֵיכֶם"
       ],
       "occurrence_count": 1,
       "books": [
@@ -34144,6 +35040,20 @@
       "first_occurrence": "romans 5:10#11"
     },
     {
+      "normalized": "נתעורר",
+      "forms": [
+        "נִתְעוֹרֵר"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 5:6#10"
+    },
+    {
       "normalized": "נתפה",
       "forms": [
         "נִתְפֶּה"
@@ -34186,18 +35096,18 @@
       "first_occurrence": "corinthians2 12:4#10"
     },
     {
-      "normalized": "סבלנו",
+      "normalized": "סגנו",
       "forms": [
-        "סָבַלְנוּ"
+        "סְגָנוֹ׃"
       ],
       "occurrence_count": 1,
       "books": [
-        "thessalonians1"
+        "timothy2"
       ],
       "reason_counts": {
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
-      "first_occurrence": "thessalonians1 2:2#2"
+      "first_occurrence": "timothy2 2:4#12"
     },
     {
       "normalized": "סדיר",
@@ -34522,18 +35432,18 @@
       "first_occurrence": "hebrews 12:3#6"
     },
     {
-      "normalized": "עבותכמ",
+      "normalized": "עא",
       "forms": [
-        "עֲבוֹתְכֶם"
+        "עֵא"
       ],
       "occurrence_count": 1,
       "books": [
-        "colossians"
+        "timothy2"
       ],
       "reason_counts": {
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
-      "first_occurrence": "colossians 4:13#9"
+      "first_occurrence": "timothy2 4:2#7"
     },
     {
       "normalized": "עברה",
@@ -34718,16 +35628,16 @@
       "first_occurrence": "revelation 21:2#14"
     },
     {
-      "normalized": "עכידות",
+      "normalized": "עכירות",
       "forms": [
-        "עֲכִידוֹת"
+        "עֲכִירוּת"
       ],
       "occurrence_count": 1,
       "books": [
         "colossians"
       ],
       "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "colossians 3:5#12"
     },
@@ -35096,6 +36006,20 @@
       "first_occurrence": "philippians 3:13#12"
     },
     {
+      "normalized": "פועלי",
+      "forms": [
+        "פּוֹעֲלֵי"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 4:3#20"
+    },
+    {
       "normalized": "פורזת",
       "forms": [
         "פוֹרַזְתָּ"
@@ -35122,6 +36046,20 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "acts 24:27#5"
+    },
+    {
+      "normalized": "פושקימ",
+      "forms": [
+        "פּוֹשְׁקִים"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "timothy2 3:4#3"
     },
     {
       "normalized": "פיבה",
@@ -35220,20 +36158,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "revelation 9:5#5"
-    },
-    {
-      "normalized": "פלאמ",
-      "forms": [
-        "פְּלֵאֶם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 1:5#22"
     },
     {
       "normalized": "פלוקמ",
@@ -35404,6 +36328,20 @@
       "first_occurrence": "peter1 5:1#7"
     },
     {
+      "normalized": "פעלו",
+      "forms": [
+        "פְּעָלוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 3:23#5"
+    },
+    {
       "normalized": "פעלישוע",
       "forms": [
         "פְּעָלִישׁוּעַ"
@@ -35432,9 +36370,9 @@
       "first_occurrence": "ephesians 2:2#3"
     },
     {
-      "normalized": "פצורימ",
+      "normalized": "פצחימ",
       "forms": [
-        "פְּצוּרִים"
+        "פֹּצְחִים"
       ],
       "occurrence_count": 1,
       "books": [
@@ -35740,34 +36678,6 @@
       "first_occurrence": "mark 5:18#10"
     },
     {
-      "normalized": "צבוחת",
-      "forms": [
-        "צְבוּחַת"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 4:7#13"
-    },
-    {
-      "normalized": "צה",
-      "forms": [
-        "צָה"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 2:4#21"
-    },
-    {
       "normalized": "צחור",
       "forms": [
         "צָחוֹר"
@@ -35892,20 +36802,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "revelation 2:9#5"
-    },
-    {
-      "normalized": "צרותינו",
-      "forms": [
-        "צָרוֹתֵינוּ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 3:3#5"
     },
     {
       "normalized": "קבלתוני",
@@ -36046,6 +36942,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "john 15:15#3"
+    },
+    {
+      "normalized": "קושיות",
+      "forms": [
+        "קוּשִׁיּוֹת"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "timothy2"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "timothy2 2:23#1"
     },
     {
       "normalized": "קיד",
@@ -36706,20 +37616,6 @@
       "first_occurrence": "titus 1:2#2"
     },
     {
-      "normalized": "שונג",
-      "forms": [
-        "שׁוֹנֵג"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "thessalonians1"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "thessalonians1 5:23#16"
-    },
-    {
       "normalized": "שותק",
       "forms": [
         "שׁוֹתֵק"
@@ -36762,6 +37658,20 @@
       "first_occurrence": "acts 26:9#3"
     },
     {
+      "normalized": "שכלנוכמ",
+      "forms": [
+        "שָׁכַלְנוּכֶם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:17#5"
+    },
+    {
       "normalized": "שמעינא",
       "forms": [
         "שָׁמְעִינָא"
@@ -36774,6 +37684,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 6:13#2"
+    },
+    {
+      "normalized": "שמעתוה",
+      "forms": [
+        "שְׁמַעְתּוּהָ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "colossians 1:23#13"
     },
     {
       "normalized": "שנינות",
@@ -36802,20 +37726,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "revelation 17:6#11"
-    },
-    {
-      "normalized": "שקוד",
-      "forms": [
-        "שָׁקוֹד"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "colossians 4:2#3"
     },
     {
       "normalized": "תאבודנ",
@@ -37000,20 +37910,6 @@
       "first_occurrence": "corinthians1 4:4#13"
     },
     {
-      "normalized": "תדש",
-      "forms": [
-        "תַדֹּשׁ"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:19#8"
-    },
-    {
       "normalized": "תהובות",
       "forms": [
         "תְּהוּבוֹת"
@@ -37084,20 +37980,6 @@
       "first_occurrence": "matthew 26:44#10"
     },
     {
-      "normalized": "תהפיעה",
-      "forms": [
-        "תֻהֹפִיעָה"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 4:17#8"
-    },
-    {
       "normalized": "תהקימ",
       "forms": [
         "תְּהִקִּים"
@@ -37126,20 +38008,6 @@
       "first_occurrence": "luke 17:27#3"
     },
     {
-      "normalized": "תוזהר",
-      "forms": [
-        "תּוֹזְהֵר"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "timothy2"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "timothy2 2:14#2"
-    },
-    {
       "normalized": "תוחח",
       "forms": [
         "תּוֹחַח"
@@ -37152,20 +38020,6 @@
         "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
       },
       "first_occurrence": "hebrews 4:12#7"
-    },
-    {
-      "normalized": "תויא",
-      "forms": [
-        "תּוֹיָא"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "colossians"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "colossians 3:20#9"
     },
     {
       "normalized": "תוכרני",
@@ -37364,6 +38218,20 @@
       "first_occurrence": "mark 9:33#13"
     },
     {
+      "normalized": "תחכמו",
+      "forms": [
+        "תֶּחְכְּמוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 3:2#4"
+    },
+    {
       "normalized": "תחריטו",
       "forms": [
         "תַּחְרִיטוּ"
@@ -37504,6 +38372,20 @@
       "first_occurrence": "galatians 3:10#10"
     },
     {
+      "normalized": "תכנענה",
+      "forms": [
+        "תִּכָּנַעְנָה"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 3:18#2"
+    },
+    {
       "normalized": "תלמדנה",
       "forms": [
         "תְּלַמֵּדְנָה"
@@ -37532,6 +38414,20 @@
       "first_occurrence": "mark 4:24#7"
     },
     {
+      "normalized": "תמלאונ",
+      "forms": [
+        "תִּמָּלְאוּן"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:16#9"
+    },
+    {
       "normalized": "תמסתורתימ",
       "forms": [
         "תְּמִסְתּוֹרְתִים"
@@ -37546,6 +38442,20 @@
       "first_occurrence": "luke 6:35#8"
     },
     {
+      "normalized": "תמשש",
+      "forms": [
+        "תְמַשֵּׁשׁ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "colossians 2:21#2"
+    },
+    {
       "normalized": "תנגל",
       "forms": [
         "תִּנָּגֵל"
@@ -37558,6 +38468,48 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "mark 4:29#6"
+    },
+    {
+      "normalized": "תנחומינו",
+      "forms": [
+        "תַנְחוּמֵינוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 2:3#2"
+    },
+    {
+      "normalized": "תניאו",
+      "forms": [
+        "תָנִיאוּ׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "thessalonians1 5:20#4"
+    },
+    {
+      "normalized": "תנצר",
+      "forms": [
+        "תִּנָּצֵר׃"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "thessalonians1"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "thessalonians1 5:23#18"
     },
     {
       "normalized": "תסבדו",
@@ -37628,6 +38580,20 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "galatians 4:14#9"
+    },
+    {
+      "normalized": "תעודדו",
+      "forms": [
+        "תְּעוֹדְדוּ"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "colossians"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "colossians 4:2#2"
     },
     {
       "normalized": "תעלוצ",

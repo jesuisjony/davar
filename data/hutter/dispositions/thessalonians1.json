@@ -1,0 +1,2471 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "thessalonians1",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:a0cf81ad110b1ceb",
+      "text_sha256": "4c8e978d00913daf6b76f0e406e9dc8b206abcc6ea6cbc3f0b234b8bbcc7e9fb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000002.png",
+        "sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424"
+      },
+      "rationale": "The framed pe joins ולוס. Line two reads לעדת התסלוניקים, followed immediately by באלהים. The greeting reads תחנה לכם ושלום, then מאלהים. Both titles lack waw after dalet. Two dots follow the last המשיח. The marks around the outlined taw in the greeting need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:466d03138ff57b67",
+      "text_sha256": "4c8e978d00913daf6b76f0e406e9dc8b206abcc6ea6cbc3f0b234b8bbcc7e9fb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000002.png",
+        "sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424"
+      },
+      "rationale": "The framed pe joins ולוס. Line two reads לעדת התסלוניקים, followed immediately by באלהים. The greeting reads תחנה לכם ושלום, then מאלהים. Both titles lack waw after dalet. Two dots follow the last המשיח. The marks around the outlined taw in the greeting need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:2d515dd8e0f7d0c2",
+      "text_sha256": "4184f2c8a30697c9d93bfeff663b0c852941054888350c81977248d9e9863fed",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000002.png",
+        "sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424"
+      },
+      "rationale": "The second line ends at את. The next line starts שמותכם with an outlined taw directly before kaf. Two dots follow לנצח. The tiny upper marks around the lamed in בתפלותינו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:fc81b739a6db5919",
+      "text_sha256": "4184f2c8a30697c9d93bfeff663b0c852941054888350c81977248d9e9863fed",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000002.png",
+        "sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424"
+      },
+      "rationale": "The second line ends at את. The next line starts שמותכם with an outlined taw directly before kaf. Two dots follow לנצח. The tiny upper marks around the lamed in בתפלותינו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:3d70b050c29dc557",
+      "text_sha256": "cc853ec5fdaf406c7f2d04108d11b281b44af66f9395dc2ec85f4ac58116733b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000002.png",
+        "sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424"
+      },
+      "rationale": "The first line includes a short yod after kaf in מזכירים. In the last line ואדנינו has dalet directly before nun and a double stop follows. The dots above the adjacent letters in מעשה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:0f4a792d549ad766",
+      "text_sha256": "cc853ec5fdaf406c7f2d04108d11b281b44af66f9395dc2ec85f4ac58116733b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000002.png",
+        "sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424"
+      },
+      "rationale": "The first line includes a short yod after kaf in מזכירים. In the last line ואדנינו has dalet directly before nun and a double stop follows. The dots above the adjacent letters in מעשה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:f17f46736f603731",
+      "text_sha256": "ed063bf8bc69d0943e92d63843960a0e5d8124c7eaf02c9fc19e7bf55ef0221c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000002.png",
+        "sha256": "8ecc715bd3eb5e7aa4b7873f5d6a875f7bc6f42ee778ee83da062461fa40a424"
+      },
+      "rationale": "The first word begins with a full waw before yod. A bar joins את to מבחרכם and two dots close the line. A sharper scan is needed for the mark above the yod in אחינו.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:b1048f22a8fa8f40",
+      "text_sha256": "a73709b50305daea458896bfbb8bae649f0f07900e3e62e863efeff49fa7bfc0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "Long bars follow both occurrences of כי. Line two has לבדה, line three starts גם בגבורה and the fourth reads רבה and יודעים. The last line ends בכם עליכם and a double stop. A sharper scan is needed for the small marks over נהיתה.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:4054dc05a1a6370a",
+      "text_sha256": "a73709b50305daea458896bfbb8bae649f0f07900e3e62e863efeff49fa7bfc0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "Long bars follow both occurrences of כי. Line two has לבדה, line three starts גם בגבורה and the fourth reads רבה and יודעים. The last line ends בכם עליכם and a double stop. A sharper scan is needed for the small marks over נהיתה.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:a60cfebeaa96f778",
+      "text_sha256": "c7cffbb032ced0d5bde78f8efa8b50db88493d8252fff0c1af86bfc45645f08f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The second line shows a bet, descending qof, het and outlined taw in בקחתכם. Both occurrences of את have a bar. The third line starts במצוקה and the last word has two dots after it. The small marks under the outlined taw in בקחתכם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:d1e75a1e187a3a0f",
+      "text_sha256": "c7cffbb032ced0d5bde78f8efa8b50db88493d8252fff0c1af86bfc45645f08f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The second line shows a bet, descending qof, het and outlined taw in בקחתכם. Both occurrences of את have a bar. The third line starts במצוקה and the last word has two dots after it. The small marks under the outlined taw in בקחתכם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:d013758df4b44ad9",
+      "text_sha256": "80bf8caf61222f3b44adf5da8a6537baf58410c4b892d611381474af4a436700",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The second line has a bar followed by an outlined mem in לכל־מאמינים. The two dots fit tightly against the last he. The short strokes above the yods of היינו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:d4f50e71264c438c",
+      "text_sha256": "80bf8caf61222f3b44adf5da8a6537baf58410c4b892d611381474af4a436700",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The second line has a bar followed by an outlined mem in לכל־מאמינים. The two dots fit tightly against the last he. The short strokes above the yods of היינו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:5b1bae7a9ffd4b1d",
+      "text_sha256": "6fea14c33df9e94286c84674dea1c8459e227cfbbfb5367aa598be775790414e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The waw after dalet in לבדו is visible. The second line ends כי with a bar, and line three starts אם גם. Line four ends הגיעה. Two dots follow מאומה. The faint ink inside אמונתכם needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:b929060458a6a8ed",
+      "text_sha256": "6fea14c33df9e94286c84674dea1c8459e227cfbbfb5367aa598be775790414e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The waw after dalet in לבדו is visible. The second line ends כי with a bar, and line three starts אם גם. Line four ends הגיעה. Two dots follow מאומה. The faint ink inside אמונתכם needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:aa1d076bf595a838",
+      "text_sha256": "ddfefeb022ea932c73d06f516f197fa5115b5ba7955749aea95b6e92c9711a9e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The joined opening כי־המה leads directly to עלינו. Line one ends כמה, line two begins מבואה and line three ends מאלילים after אל־אלהים. Two dots follow ונאמן. A clearer scan is needed for the marks over היתה.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:fd4673519f2b04e7",
+      "text_sha256": "ddfefeb022ea932c73d06f516f197fa5115b5ba7955749aea95b6e92c9711a9e",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000004.png",
+        "sha256": "51fb3f26fc9666b3af120ce65793dfbe47a55ce0604ae39245d550bcc992d548"
+      },
+      "rationale": "The joined opening כי־המה leads directly to עלינו. Line one ends כמה, line two begins מבואה and line three ends מאלילים after אל־אלהים. Two dots follow ונאמן. A clearer scan is needed for the marks over היתה.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:2466a2532f616707",
+      "text_sha256": "d457757c064b7d7c4af74ab5bf494c8640d8874023b3fc8dd9288d6a84c97019",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The last line separates מאף from הבא. The descending final pe and two terminal dots are clear. The close upper strokes in ולקוות need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:e594da16201f8917",
+      "text_sha256": "d457757c064b7d7c4af74ab5bf494c8640d8874023b3fc8dd9288d6a84c97019",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The last line separates מאף from הבא. The descending final pe and two terminal dots are clear. The close upper strokes in ולקוות need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:8a6f3e88b0f2a26e",
+      "text_sha256": "cf22d115ebe8a8911eedbedeaa480e34d1de3f9fa10197e633571a5c49a3e89b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The first line ends with a bar after את and the second has כי־לא. The last line reads לשוא היה with two dots. A sharper scan is needed for the marks above the waw in לשוא.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:e4dd63ecc6e7b88e",
+      "text_sha256": "cf22d115ebe8a8911eedbedeaa480e34d1de3f9fa10197e633571a5c49a3e89b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The first line ends with a bar after את and the second has כי־לא. The last line reads לשוא היה with two dots. A sharper scan is needed for the marks above the waw in לשוא.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:6c8f45857b7124ae",
+      "text_sha256": "50778a8664a46f07b267a23babdc6acfcc111c36fa2926e6e4e9f9e7c8da3542",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The five lines begin כי־אם, ומגדפים, יודעים, הופענו and את־בשורת. The place name ends with final mem in בפילפים. בבטחון precedes הופענו across the break. A double stop follows קרב. A sharper scan is needed for the grouped points under מכים ומענים.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:358700e6641ab95b",
+      "text_sha256": "50778a8664a46f07b267a23babdc6acfcc111c36fa2926e6e4e9f9e7c8da3542",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The five lines begin כי־אם, ומגדפים, יודעים, הופענו and את־בשורת. The place name ends with final mem in בפילפים. בבטחון precedes הופענו across the break. A double stop follows קרב. A sharper scan is needed for the grouped points under מכים ומענים.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:69a470280f9fdee4",
+      "text_sha256": "a8e17ffd127c47a8f3483ab057a962cf1bcda70cef9566af75e49e84bc4930a3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The first line has כי־תנחומינו אינם הבל ומעשה. Two taw and ayin pairs open the second line. מטמאה lies between two instances of ולא. The third line ends ומרמה followed by two dots. The upper stroke over the final kaf before ומרמה needs a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:8e0835bd40918134",
+      "text_sha256": "a8e17ffd127c47a8f3483ab057a962cf1bcda70cef9566af75e49e84bc4930a3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The first line has כי־תנחומינו אינם הבל ומעשה. Two taw and ayin pairs open the second line. מטמאה lies between two instances of ולא. The third line ends ומרמה followed by two dots. The upper stroke over the final kaf before ומרמה needs a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:26ab8f804cd889a8",
+      "text_sha256": "c71aa40a78ea85742af4941763ec3ae6b9db463d5571bab3a78a79e31aec5fd9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The first two lines end מאלהים and מדברים. The second starts להאמן הבשורה כן. Line three has כמוהם and ends יבקשו. חן בעיני האדם precedes כי־אם across the break, then להתרצות. A double stop follows לבותינו. A sharper scan is needed for the dots above the waw in להתרצות. The original indexed crop missed part or all of the first two lines beside 4. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:7acab8e4e7de093f",
+      "text_sha256": "c71aa40a78ea85742af4941763ec3ae6b9db463d5571bab3a78a79e31aec5fd9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "The first two lines end מאלהים and מדברים. The second starts להאמן הבשורה כן. Line three has כמוהם and ends יבקשו. חן בעיני האדם precedes כי־אם across the break, then להתרצות. A double stop follows לבותינו. A sharper scan is needed for the dots above the waw in להתרצות. The original indexed crop missed part or all of the first two lines beside 4. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:75c0ac786f978961",
+      "text_sha256": "6adb64dfb0991ef732552ce3be187a4fb5ec80dae9d5c8854f16dbafac0431a6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "A bar joins בכל־עת. The first line closes בדבר חנפה and the next reads היינו כמו ידעתם ולא בעלילת. The last starts הבצע and ends with a double stop after הוא. The lower marks under חנפה need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:275342bb3391d892",
+      "text_sha256": "6adb64dfb0991ef732552ce3be187a4fb5ec80dae9d5c8854f16dbafac0431a6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000006.png",
+        "sha256": "1ed701954907ff52a2cfa5ffd04d5634349b60565973bd5c4935155ddf6eb849"
+      },
+      "rationale": "A bar joins בכל־עת. The first line closes בדבר חנפה and the next reads היינו כמו ידעתם ולא בעלילת. The last starts הבצע and ends with a double stop after הוא. The lower marks under חנפה need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:772207ff948949de",
+      "text_sha256": "ea06d35ba1d15dec66f90c85cf814e253e9e7fa860b72e374cb95f5a635745f3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "The third line has a short yod before kaf in יכלת and ends את with a long bar. The fourth begins עלכם and ends with two dots after המשיח. The small raised marks over עלכם need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:8d487d124f4ae7a6",
+      "text_sha256": "ea06d35ba1d15dec66f90c85cf814e253e9e7fa860b72e374cb95f5a635745f3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "The third line has a short yod before kaf in יכלת and ends את with a long bar. The fourth begins עלכם and ends with two dots after המשיח. The small raised marks over עלכם need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:9d5680043d27238a",
+      "text_sha256": "4a34dc4399570731ccc3a8684ab19c9abd72e6e7a4b167fd393b259a737b946c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "After כי־אם the line reads נהיינו ענוים בתוככם. The second line has a samekh and one kaf in הסכנת, then לבני־בטנה with two dots. The upper marks over the yods in נהיינו need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:0b9dd7a7710f4727",
+      "text_sha256": "4a34dc4399570731ccc3a8684ab19c9abd72e6e7a4b167fd393b259a737b946c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "After כי־אם the line reads נהיינו ענוים בתוככם. The second line has a samekh and one kaf in הסכנת, then לבני־בטנה with two dots. The upper marks over the yods in נהיינו need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:b09602b50aec385b",
+      "text_sha256": "344fffa287031114913a67deda9603fc4a07e12ae883069febf25b739fc2ad7e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "Line one shows a short yod in ביחמנו followed by אתכם. Line three has כי־אם and the next has את־נפשותינו בעבור כן אהובינו. The last line reads נהייתם לנו and a double stop. The lower strokes near the yod and het in ביחמנו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:33c1eb094bb8fb21",
+      "text_sha256": "344fffa287031114913a67deda9603fc4a07e12ae883069febf25b739fc2ad7e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "Line one shows a short yod in ביחמנו followed by אתכם. Line three has כי־אם and the next has את־נפשותינו בעבור כן אהובינו. The last line reads נהייתם לנו and a double stop. The lower strokes near the yod and het in ביחמנו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:ac62c32fb237ce37",
+      "text_sha256": "7188cfbea53865bca158a631f327608095e1cef1d3a1b073cab7101fcf7d4261",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "The two bars in line one precede זכרתם and עמלנו. Line two reads ויגיע כפינו כי־יומם ולילה. Line three reads פעלנו פן נכבד איש ממכם. ובשרנו and את־בשורת are on line four, with אלהים and a double stop below. The marks over כפינו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:d350fc5df698d70c",
+      "text_sha256": "7188cfbea53865bca158a631f327608095e1cef1d3a1b073cab7101fcf7d4261",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "The two bars in line one precede זכרתם and עמלנו. Line two reads ויגיע כפינו כי־יומם ולילה. Line three reads פעלנו פן נכבד איש ממכם. ובשרנו and את־בשורת are on line four, with אלהים and a double stop below. The marks over כפינו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:f30bab5fc8b77263",
+      "text_sha256": "0ea070efdc65f2657c015c6334a8c163a36b9db0b95713c27e2158f46ebefb6f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "The ayin of עדים follows the number before אתם. Line two starts איככה with two kafs. The last line has היינו followed by two dots. The points around the two kafs need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:11479058bf93b225",
+      "text_sha256": "0ea070efdc65f2657c015c6334a8c163a36b9db0b95713c27e2158f46ebefb6f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "The ayin of עדים follows the number before אתם. Line two starts איככה with two kafs. The last line has היינו followed by two dots. The points around the two kafs need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:7c3aca14c2bae07f",
+      "text_sha256": "5c123d0da1efb5e1211db54ec68e69e36602f16bf684a4dec2de6771b7b1be7f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "Three short bars at the end of line one carry כי־את־כל־ into איש ממכם on line two. Two dots follow בניו. The upper marks above the join at כל need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:e30659533175153c",
+      "text_sha256": "5c123d0da1efb5e1211db54ec68e69e36602f16bf684a4dec2de6771b7b1be7f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000008.png",
+        "sha256": "7600a0a2bce03953facf8bcb71083d0ef7b9460984e523ecca2534590e87b19a"
+      },
+      "rationale": "Three short bars at the end of line one carry כי־את־כל־ into איש ממכם on line two. Two dots follow בניו. The upper marks above the join at כל need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:2117eef4eb3dc331",
+      "text_sha256": "65be95acf3b94251fceef6bd67375115e441208b271b0d1721582f0531a95fdb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The first line closes with one word ונחמנוכם. The second reads והעד להתהלך ולהיות תמימים. The last line separates אל־מלכות from כבודו and ends with two dots. The tiny marks over the opening התחננו need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:f9aba96d2bbb3ec2",
+      "text_sha256": "65be95acf3b94251fceef6bd67375115e441208b271b0d1721582f0531a95fdb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The first line closes with one word ונחמנוכם. The second reads והעד להתהלך ולהיות תמימים. The last line separates אל־מלכות from כבודו and ends with two dots. The tiny marks over the opening התחננו need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:3080bd0745b1aa93",
+      "text_sha256": "91b695635eb70a0e5d9466085092501bd533e0082c6adbbbe4d023c6fe83e1c8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The opening reads על־כן, then line two has לנצח כי־בלקחתכם. Line three has את־דבר and the fourth starts לקחתם. The bar after כי leads into אם כמוהו. The final double stop is tight against the mem. The lower marks within בלקחתכם need sharper separation.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:a74f26e220820667",
+      "text_sha256": "91b695635eb70a0e5d9466085092501bd533e0082c6adbbbe4d023c6fe83e1c8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The opening reads על־כן, then line two has לנצח כי־בלקחתכם. Line three has את־דבר and the fourth starts לקחתם. The bar after כי leads into אם כמוהו. The final double stop is tight against the mem. The lower marks within בלקחתכם need sharper separation.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:468cdc954c4307c9",
+      "text_sha256": "5abf87f2bde292c8521cb2f02f3861cd065bb00de3f593188c0b2439cd7c8691",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The first line reads כי־אתם מדמים נהייתם. The second starts אחי לעדות. The bar in כי־ככה and the two words מחברי מטיכם are clear. The last line ends מיהודים with two dots. The strokes over the yods in נהייתם need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:ec7f8a3686d579cc",
+      "text_sha256": "5abf87f2bde292c8521cb2f02f3861cd065bb00de3f593188c0b2439cd7c8691",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The first line reads כי־אתם מדמים נהייתם. The second starts אחי לעדות. The bar in כי־ככה and the two words מחברי מטיכם are clear. The last line ends מיהודים with two dots. The strokes over the yods in נהייתם need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:ccb0c423d1320da6",
+      "text_sha256": "eec15ac15c4e0a956a9e1d0e6dcc56be147909e550d0c82ad67f27e5c64d6ef6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The first bar joins את־אדנינו. The second line has המיתו ונביאיהם ורדפונו and the third begins ואינם. The fourth reads ויהי־בהם הפך מכל־בני, with אדם and two dots below. The upper marks on המיתו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:4c204e324c70c5f9",
+      "text_sha256": "eec15ac15c4e0a956a9e1d0e6dcc56be147909e550d0c82ad67f27e5c64d6ef6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000010.png",
+        "sha256": "68a5aff734cde1b6eb31dd000a60f8b4ebe47711af0b24a3899b67681f30ead0"
+      },
+      "rationale": "The first bar joins את־אדנינו. The second line has המיתו ונביאיהם ורדפונו and the third begins ואינם. The fourth reads ויהי־בהם הפך מכל־בני, with אדם and two dots below. The upper marks on המיתו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:05c508999c8a6f9c",
+      "text_sha256": "8290a105a7716c05c52e45621bb3eb7c60fc18e2bff766657feabbe92c8f927f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The opening reads הכלאים אותנו מדבר אל־. Line two has להושעם and עד־אשר תמלאון. The next lines have עונתם, ותקדים and ותתך. The last line reads עד־כלה ונחרצה לנצח with a double stop. The crowded lower marks in ונחרצה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:01b33a5582c8b62e",
+      "text_sha256": "8290a105a7716c05c52e45621bb3eb7c60fc18e2bff766657feabbe92c8f927f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The opening reads הכלאים אותנו מדבר אל־. Line two has להושעם and עד־אשר תמלאון. The next lines have עונתם, ותקדים and ותתך. The last line reads עד־כלה ונחרצה לנצח with a double stop. The crowded lower marks in ונחרצה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:9498f5ce6e3b26bd",
+      "text_sha256": "37b68d4d530a9c3a5eee5691cf69a73da1e9452e3c0e0d7ca73f17614bf4c081",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The first line ends כי־שכל. The next starts שכלנוכם and includes לעת־השעה. The third ends על־יתר מהרנו and the fourth ends ברב חמדתי with two dots. A sharper scan is needed for the upper marks over יתר.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:1b3099f3ca8cb570",
+      "text_sha256": "37b68d4d530a9c3a5eee5691cf69a73da1e9452e3c0e0d7ca73f17614bf4c081",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The first line ends כי־שכל. The next starts שכלנוכם and includes לעת־השעה. The third ends על־יתר מהרנו and the fourth ends ברב חמדתי with two dots. A sharper scan is needed for the upper marks over יתר.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:0567243f61c0be9b",
+      "text_sha256": "21592c64dbafed40ae3b1db626a5880a03946d7feea827a9668afdec4d52ca1d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The first line has נכסף נכספנו. Parentheses enclose אני פולוס and אחת follows גם. The third line reads פעם וגם פעמים ויכלאנו. Two dots follow השטן. The marks under the first waw in the parenthesized name need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:ee67e891567eb542",
+      "text_sha256": "21592c64dbafed40ae3b1db626a5880a03946d7feea827a9668afdec4d52ca1d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The first line has נכסף נכספנו. Parentheses enclose אני פולוס and אחת follows גם. The third line reads פעם וגם פעמים ויכלאנו. Two dots follow השטן. The marks under the first waw in the parenthesized name need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:e14d763f7e06647a",
+      "text_sha256": "b0736065b5ea0b8b83222d2f0bf94fa9cacd910366a76b7ccbed39cf6ee50a65",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The first line reads ומי־תקותנו או־שמחה. The second has תהְלות ending in taw. The last reads בביאתו with a double stop. The marks above the lamed of תהלות need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:9ef79c7e05c4bad7",
+      "text_sha256": "b0736065b5ea0b8b83222d2f0bf94fa9cacd910366a76b7ccbed39cf6ee50a65",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "The first line reads ומי־תקותנו או־שמחה. The second has תהְלות ending in taw. The last reads בביאתו with a double stop. The marks above the lamed of תהלות need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:8e82967107352fc9",
+      "text_sha256": "7c3ccca3c884d8e9cfb4743d57f0642a6911b3ab653cf007aeb790551f0f8e80",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "A long bar joins כי־אתם. The longer waw in הוים comes before the short yod. The second line ends with two dots. The stray flecks before כבודנו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:57e06cecda4a057b",
+      "text_sha256": "7c3ccca3c884d8e9cfb4743d57f0642a6911b3ab653cf007aeb790551f0f8e80",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "A long bar joins כי־אתם. The longer waw in הוים comes before the short yod. The second line ends with two dots. The stray flecks before כבודנו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:968a981b8e912a46",
+      "text_sha256": "e5551562d2ca1fcb63491c81b26c5a03b074101af7cae575cbb5e21d73a49216",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "Under the gimel heading the first line reads על־כן נלאינו להכיל ונתאפק. The second starts ונעזוב לנו and ends with the name באטינאוס and two dots. The crowded dots below the name need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:bc4f1fb73c30bbeb",
+      "text_sha256": "e5551562d2ca1fcb63491c81b26c5a03b074101af7cae575cbb5e21d73a49216",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000012.png",
+        "sha256": "82190ada6d84f5c9249f4896ff8752e77213372e30740d018d7ee99985ae7445"
+      },
+      "rationale": "Under the gimel heading the first line reads על־כן נלאינו להכיל ונתאפק. The second starts ונעזוב לנו and ends with the name באטינאוס and two dots. The crowded dots below the name need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:0824e662fdf4f1d3",
+      "text_sha256": "8836009fff2f03bec02e5d82d7a00cdf5097d222eadee05f3520813c6b509068",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The first word is ושלחנו with waw directly before shin. The second line has ועזרנו with resh directly before nun. The last line has על־אמונתכם and two dots. A sharper scan is needed for the upper marks in טימותאוס.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:a22098b0ae649d43",
+      "text_sha256": "8836009fff2f03bec02e5d82d7a00cdf5097d222eadee05f3520813c6b509068",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The first word is ושלחנו with waw directly before shin. The second line has ועזרנו with resh directly before nun. The last line has על־אמונתכם and two dots. A sharper scan is needed for the upper marks in טימותאוס.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:d98ecd013a80342d",
+      "text_sha256": "561461d1fd9fe235b4353d819cb79fd8c908a524f212aa859a928df816817997",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The word after פן reads יחרד. Line one ends על־צרותי, line two starts ומצוקותי and line three starts ידעים. Two dots follow הושמנו. The marks beside the outlined taw in צרותי need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:ed3d189e29a62ade",
+      "text_sha256": "561461d1fd9fe235b4353d819cb79fd8c908a524f212aa859a928df816817997",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The word after פן reads יחרד. Line one ends על־צרותי, line two starts ומצוקותי and line three starts ידעים. Two dots follow הושמנו. The marks beside the outlined taw in צרותי need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:c95622eaa29ac24f",
+      "text_sha256": "7741b888a8a14b8bc9ba195dd2339ae6b985827c8a1f69d915847bc31e1f8720",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The first two lines begin וכי־עודנו and נבאנו. The second contains כי־עתידים. Line three reads לענית איככה גם נהיה ויודעים. Two dots follow אתם. The clustered lower dots under ayin in לענית need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:07ffeeaba61c4abb",
+      "text_sha256": "7741b888a8a14b8bc9ba195dd2339ae6b985827c8a1f69d915847bc31e1f8720",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The first two lines begin וכי־עודנו and נבאנו. The second contains כי־עתידים. Line three reads לענית איככה גם נהיה ויודעים. Two dots follow אתם. The clustered lower dots under ayin in לענית need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:b0376b3f28cf851d",
+      "text_sha256": "d429164e65dec9a30e4a034f0ca6ed4ea14b9f9b55ce6eeefabbc4ea41bbc859",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "A short bar joins גם־אני. The third line has ינסה between פן and אתכם. The last reads המנסה ולשוא תהי־יגיעתנו followed by two dots. The crowded marks under the outlined taw in יגיעתנו need a sharper impression. The original indexed crop missed part or all of the first line beside 5. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:9259df9444887996",
+      "text_sha256": "d429164e65dec9a30e4a034f0ca6ed4ea14b9f9b55ce6eeefabbc4ea41bbc859",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "A short bar joins גם־אני. The third line has ינסה between פן and אתכם. The last reads המנסה ולשוא תהי־יגיעתנו followed by two dots. The crowded marks under the outlined taw in יגיעתנו need a sharper impression. The original indexed crop missed part or all of the first line beside 5. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:08e3ca4be6e09469",
+      "text_sha256": "af702e2418969c594ea3f7ecbf7f0f25ff13a92168e2d5b6f4e9605e67e14ecb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The opening reads ומעת בבוא and the second line begins ממכם. Two consecutive lines end וכי with a bar. Between them is תזכרו לנו בטוב תמיד. The penultimate line has אתנו כמונו גם, followed by אתכם and two dots. The upper marks on תתאוו need a clearer scan. The original indexed crop missed part or all of the opening line beside 6. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:8e100584c6677a63",
+      "text_sha256": "af702e2418969c594ea3f7ecbf7f0f25ff13a92168e2d5b6f4e9605e67e14ecb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000014.png",
+        "sha256": "dafe770f575a01a46ceddc7cc5dd57169a1ca3ded20907ff28ddaea592da00c1"
+      },
+      "rationale": "The opening reads ומעת בבוא and the second line begins ממכם. Two consecutive lines end וכי with a bar. Between them is תזכרו לנו בטוב תמיד. The penultimate line has אתנו כמונו גם, followed by אתכם and two dots. The upper marks on תתאוו need a clearer scan. The original indexed crop missed part or all of the opening line beside 6. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:f4ed62227374b12d",
+      "text_sha256": "730e2b4a3aa263e4e33e7117fb4ffea97dd91a7f2846d9ceda1b407e7f2044db",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first line has התנחמנו אחי. Both nouns in line two end in kaf and mem, צרתכם ומצוקתכם. The last line ends with two dots after באמונתכם. The lower marks under the outlined taw of מצוקתכם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:b334810803895fe3",
+      "text_sha256": "730e2b4a3aa263e4e33e7117fb4ffea97dd91a7f2846d9ceda1b407e7f2044db",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first line has התנחמנו אחי. Both nouns in line two end in kaf and mem, צרתכם ומצוקתכם. The last line ends with two dots after באמונתכם. The lower marks under the outlined taw of מצוקתכם need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:bc3f312a2e5b07c3",
+      "text_sha256": "beb059a8b4f8548de218df49159aa051ace0bdd4b6ad93c2c9da4f4a86a6dd6f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first bar leads to עת. The next word closes with final mem in חיים. A space separates אם אתם. The second line closes with two dots. A sharper scan is needed for the upper mark over the taw of עת.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:2042a237763d7922",
+      "text_sha256": "beb059a8b4f8548de218df49159aa051ace0bdd4b6ad93c2c9da4f4a86a6dd6f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first bar leads to עת. The next word closes with final mem in חיים. A space separates אם אתם. The second line closes with two dots. A sharper scan is needed for the upper mark over the taw of עת.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:3af3dd786352fc8c",
+      "text_sha256": "54d2301439216875f04d29efa9f43bf3ccb249dced798883511122b4ea627f47",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "A short bar follows כי. Line one ends לשלם with a clear shin between the lameds. The last line ends with two dots against אלהינו. The faint marks over תודה need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:01749e73e2af64df",
+      "text_sha256": "54d2301439216875f04d29efa9f43bf3ccb249dced798883511122b4ea627f47",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "A short bar follows כי. Line one ends לשלם with a clear shin between the lameds. The last line ends with two dots against אלהינו. The faint marks over תודה need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:47db4633b2b8b905",
+      "text_sha256": "def8612a354515b3acf4529d9af2491364472354820e77659bb421a3041e21b5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first line reads יומם ולילה על־יתר. After את־פניכם the next line begins אל־פנים לשלם ולכלות. A bar carries את into מחסורי אמונתכם with a double stop. A sharper impression is needed over מחסורי.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:6746a3dc5f20e2ad",
+      "text_sha256": "def8612a354515b3acf4529d9af2491364472354820e77659bb421a3041e21b5",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first line reads יומם ולילה על־יתר. After את־פניכם the next line begins אל־פנים לשלם ולכלות. A bar carries את into מחסורי אמונתכם with a double stop. A sharper impression is needed over מחסורי.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:e32afea3cdc7b0b6",
+      "text_sha256": "ece4de924ee59c42d34bd96428e89a3dfb85f5d39a29e2203ce1aa8d7a6a8b99",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The last word of line one has dalet directly before nun in ואדנינו. Two dots follow אליכם. The marks on the shin in יישר need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:ff6a05ffcb55f63a",
+      "text_sha256": "ece4de924ee59c42d34bd96428e89a3dfb85f5d39a29e2203ce1aa8d7a6a8b99",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The last word of line one has dalet directly before nun in ואדנינו. Two dots follow אליכם. The marks on the shin in יישר need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:9f536b7233d437dd",
+      "text_sha256": "2d5d6d368c4f5e3380d984ee507af41afa9656d913207b2c6a7fd2140e0ad8ef",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first line reads ויהוה ירבכם ויותרכם. The second has לעצמותיכם ולכלם. There is a gap between גם and אנחנו and two dots after אליכם. The thin ink over the opening name needs a sharper scan. The original indexed crop missed part or all of the first line beside 12. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:a19ca47523572d57",
+      "text_sha256": "2d5d6d368c4f5e3380d984ee507af41afa9656d913207b2c6a7fd2140e0ad8ef",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000016.png",
+        "sha256": "ba1f849a0d105120a5e7717ca5a7b920116818248b870817a00e02f9bdd37fe2"
+      },
+      "rationale": "The first line reads ויהוה ירבכם ויותרכם. The second has לעצמותיכם ולכלם. There is a gap between גם and אנחנו and two dots after אליכם. The thin ink over the opening name needs a sharper scan. The original indexed crop missed part or all of the first line beside 12. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:6663f54bc38028ed",
+      "text_sha256": "3d8b5c47040075ef11e33e58621f2d26e2ed8f13f51481b7b3cec6620893c3b6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The lamed in לקים follows the number directly. The last bar in line one leads from בבלי to מום. The last line reads כל־קדושיו and two dots. The marks near the outlined taw of לבותיכם need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:217cfcef741caa9f",
+      "text_sha256": "3d8b5c47040075ef11e33e58621f2d26e2ed8f13f51481b7b3cec6620893c3b6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The lamed in לקים follows the number directly. The last bar in line one leads from בבלי to מום. The last line reads כל־קדושיו and two dots. The marks near the outlined taw of לבותיכם need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:3d845a5ad3bd9836",
+      "text_sha256": "746c6f3c258f4050a775ca5e994a54f1fe934c38dc10d7e428c435bb0e49a099",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "After the heading the opening reads והנשאר אחי נשאל ממכם. Line two begins ונתחנן. The third has וכשרה לכם להלך and the fifth תותירו במאד מאד with a double stop. The upper marks in תותירו need a clearer image. The original indexed crop missed part or all of the lower lines beside 1. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:89babaa1ed73e9e7",
+      "text_sha256": "746c6f3c258f4050a775ca5e994a54f1fe934c38dc10d7e428c435bb0e49a099",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "After the heading the opening reads והנשאר אחי נשאל ממכם. Line two begins ונתחנן. The third has וכשרה לכם להלך and the fifth תותירו במאד מאד with a double stop. The upper marks in תותירו need a clearer image. The original indexed crop missed part or all of the lower lines beside 1. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:b2c67b7c2f794618",
+      "text_sha256": "757efe9292b8ae7a26860850e91e2d4b09fa5fdc9b54a227bab5713ff39e8cca",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The bar before ידעתם joins the first two words. A double stop follows ישוע. The marks over the last two letters of מצות need a sharper scan. The original indexed crop missed part or all of both lines beside 2. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:40fd8d210e5a464a",
+      "text_sha256": "40157d5223d4016e36ff06eb78b19ff96b0ca9dea59e43137afe795d8e2a6bc1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The first bar leads to zayin in זאת. The second line starts קדשיכם with a short yod and ends מהזנות with two dots. The marks around the outlined he of מהזנות need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:15ed3cb5f99b4e40",
+      "text_sha256": "40157d5223d4016e36ff06eb78b19ff96b0ca9dea59e43137afe795d8e2a6bc1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The first bar leads to zayin in זאת. The second line starts קדשיכם with a short yod and ends מהזנות with two dots. The marks around the outlined he of מהזנות need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:516dedad5527bdbe",
+      "text_sha256": "f48567b8680fa9ac8c217f5099fa775d062e24f059cb9fb1d39341f785a9a92c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The first line prints איש twice between לדעתכם and ממכם. Only one לקנות appears, after את־כלי נפשו. The third line ends with two dots after ובכבוד. The upper marks near the taw in לקנות need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:6bced9ddde1ac9a1",
+      "text_sha256": "f48567b8680fa9ac8c217f5099fa775d062e24f059cb9fb1d39341f785a9a92c",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The first line prints איש twice between לדעתכם and ממכם. Only one לקנות appears, after את־כלי נפשו. The third line ends with two dots after ובכבוד. The upper marks near the taw in לקנות need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:d0f3115fcfde68ce",
+      "text_sha256": "f48567b8680fa9ac8c217f5099fa775d062e24f059cb9fb1d39341f785a9a92c",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The first line prints איש twice between לדעתכם and ממכם. Only one לקנות appears, after את־כלי נפשו. The third line ends with two dots after ובכבוד. The upper marks near the taw in לקנות need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:8cb3ca6da2e82845",
+      "text_sha256": "26c1df72068f681b9ea57c5086074eb0e8b6bc69b9df667fcc8c1871d93c6de5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The third word starts with an outlined he before mem, followed by חמדִים. Two dots follow אלהים. The raised mark over בתאוה needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:f8b0926dd37f2ec2",
+      "text_sha256": "26c1df72068f681b9ea57c5086074eb0e8b6bc69b9df667fcc8c1871d93c6de5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000018.png",
+        "sha256": "d0beb3f87584f7e7a35f15345618931f005dad2d5dd308d96dc5aad57b9d4628"
+      },
+      "rationale": "The third word starts with an outlined he before mem, followed by חמדִים. Two dots follow אלהים. The raised mark over בתאוה needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:e09b6a1ba52897b8",
+      "text_sha256": "2446fefb432be9f81511c68d5621b658ee8305e3714c5dd04d63e459478f7514",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "A descending final nun closes the opening פן. Two distinct groups follow the bar after כי, נקם נקם. A sharper scan is needed for the different marks under the two nuns.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:4ba630535a405969",
+      "text_sha256": "2446fefb432be9f81511c68d5621b658ee8305e3714c5dd04d63e459478f7514",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "A descending final nun closes the opening פן. Two distinct groups follow the bar after כי, נקם נקם. A sharper scan is needed for the different marks under the two nuns.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:71ddc6aa059f6aca",
+      "text_sha256": "e11f3b0ef1fbfafd6230696cf8b7662598a6ef7a674c5079296795bc299a8d06",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "A bar follows כי at the start of each line. The lower marks under tet and mem in לטמאה need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:850d93c99564b310",
+      "text_sha256": "e11f3b0ef1fbfafd6230696cf8b7662598a6ef7a674c5079296795bc299a8d06",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "A bar follows כי at the start of each line. The lower marks under tet and mem in לטמאה need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:9808ffb22ab954b3",
+      "text_sha256": "dcee6db8c765891427cac03ca09b7ea05b94eaab546dc903c934dced40bd67cd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The second line has a bar joining כי־אם. The first line fades through the middle, so the thin strokes in הבוזה and the points below איננו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:26a466e8d30f30f5",
+      "text_sha256": "dcee6db8c765891427cac03ca09b7ea05b94eaab546dc903c934dced40bd67cd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The second line has a bar joining כי־אם. The first line fades through the middle, so the thin strokes in הבוזה and the points below איננו need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:1f497fb37a6260df",
+      "text_sha256": "c0a48308a231ddfb0ba6a93e545353904c2444ccf740f9d177e5f554917b8945",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The first bar leads to האחוה with a connected het. Another bar joins כי־אתם. In הוים the long waw precedes the short yod. The marks above the first het need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:a73fe8fbf36c8532",
+      "text_sha256": "c0a48308a231ddfb0ba6a93e545353904c2444ccf740f9d177e5f554917b8945",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The first bar leads to האחוה with a connected het. Another bar joins כי־אתם. In הוים the long waw precedes the short yod. The marks above the first het need a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:818b4390d8ac9f58",
+      "text_sha256": "dfcee160ea81a4cf0fc1b6fa126e17ca948f569207db7fab17e6f88581ce2a3e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The first line reads וכי־תעשו זאת בכל־האחים. A long bar leads from בכל to כתים. The final line prints מאד twice in distinct groups before the stop. The marks above the yod in אחינו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:e26510b834ce70e0",
+      "text_sha256": "dfcee160ea81a4cf0fc1b6fa126e17ca948f569207db7fab17e6f88581ce2a3e",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The first line reads וכי־תעשו זאת בכל־האחים. A long bar leads from בכל to כתים. The final line prints מאד twice in distinct groups before the stop. The marks above the yod in אחינו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:e19f8687fb35169b",
+      "text_sha256": "dfcee160ea81a4cf0fc1b6fa126e17ca948f569207db7fab17e6f88581ce2a3e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The first line reads וכי־תעשו זאת בכל־האחים. A long bar leads from בכל to כתים. The final line prints מאד twice in distinct groups before the stop. The marks above the yod in אחינו need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:3e03a1e535a75758",
+      "text_sha256": "9b98b647ac9cdfa46c54841feecd3938cf0360b05bfd0a0ed022c5802f06035e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The first line reads ותגבירו לשלות ולעשות את. The next begins דברי־נפשכם and has a waw after ayin in ולפעול. The marks around the faint outlined taw in לשלות need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:b9826baac9233cc8",
+      "text_sha256": "9b98b647ac9cdfa46c54841feecd3938cf0360b05bfd0a0ed022c5802f06035e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000020.png",
+        "sha256": "f43f4e768eb0144f2c8ef79d099261e70d2d6d003c4bbd7db59f9863609cf625"
+      },
+      "rationale": "The first line reads ותגבירו לשלות ולעשות את. The next begins דברי־נפשכם and has a waw after ayin in ולפעול. The marks around the faint outlined taw in לשלות need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:92ca6888a4f439f7",
+      "text_sha256": "2af6c2c6f51db9e8655f425b6e9308019a61e961456d3c823521489d1105f29f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "Line one reads אשר תהלכו בהגינה אל־. The next has מחוץ ואיש לא. The last begins תצטרכו and ends דבר with two dots. A blot under tsadi needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:234d5e232e363866",
+      "text_sha256": "2af6c2c6f51db9e8655f425b6e9308019a61e961456d3c823521489d1105f29f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "Line one reads אשר תהלכו בהגינה אל־. The next has מחוץ ואיש לא. The last begins תצטרכו and ends דבר with two dots. A blot under tsadi needs a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:e3077cd712d8b887",
+      "text_sha256": "2160f54a8f307fc5230e6836b68b5c03c7838b2da1677b914029c3c13cc54a77",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line ends בשיחם with one short yod between shin and het. A bar joins יש־להם before השברה and two dots. The small marks under the shin need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:ae6c69fb1e3494b8",
+      "text_sha256": "2160f54a8f307fc5230e6836b68b5c03c7838b2da1677b914029c3c13cc54a77",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line ends בשיחם with one short yod between shin and het. A bar joins יש־להם before השברה and two dots. The small marks under the shin need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:107f5a23e50d09b5",
+      "text_sha256": "bf287e6e2a6533f49a7a2f1fc49ca46ca5018a4b84d4dee85e3a9affc690eda0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "Two bars follow כי in line one. Line two begins וקם ככה. The last line has a waw after nun in ישנו, then a double stop after עמו. The upper marks on וקם need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:246dd72063ba4648",
+      "text_sha256": "bf287e6e2a6533f49a7a2f1fc49ca46ca5018a4b84d4dee85e3a9affc690eda0",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "Two bars follow כי in line one. Line two begins וקם ככה. The last line has a waw after nun in ישנו, then a double stop after עמו. The upper marks on וקם need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:8842a655dd737617",
+      "text_sha256": "758fc508f8ba32c4c7718a7a5157f6884de0fefcebf27453761274fbfd5451c5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line ends כי־אנחנו החיים. The next begins הנשארים בביאת. The last bar joins את־הישנים before the double stop. The marks above בביאת need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:32b670316ebc6b97",
+      "text_sha256": "758fc508f8ba32c4c7718a7a5157f6884de0fefcebf27453761274fbfd5451c5",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line ends כי־אנחנו החיים. The next begins הנשארים בביאת. The last bar joins את־הישנים before the double stop. The marks above בביאת need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:47a7792f8c6aa5b6",
+      "text_sha256": "8f6e0cd7370bd2399505eb36d3bbf347d55c41f0eb5891e7ec2b2951a068d457",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line has מלאך הראש בשופר תרועת. The final line closes with two distinct dots after בראשונה. A sharper scan is needed for the small marks over the yod in בהידד.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:a0061e68c1705aae",
+      "text_sha256": "8f6e0cd7370bd2399505eb36d3bbf347d55c41f0eb5891e7ec2b2951a068d457",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line has מלאך הראש בשופר תרועת. The final line closes with two distinct dots after בראשונה. A sharper scan is needed for the small marks over the yod in בהידד.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:5e2eb624c36f1308",
+      "text_sha256": "877f04a6d07e6d0ab25764040fd49a8d41d187c79a520ee37a9a112c827da4d8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line ends ונלקח with nun immediately before lamed. The last line ends with two dots close against the final he. The slanted dots under the lamed need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:d092845b5d214c59",
+      "text_sha256": "877f04a6d07e6d0ab25764040fd49a8d41d187c79a520ee37a9a112c827da4d8",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000022.png",
+        "sha256": "ddb4a939e6fc1a148a4a9ec6aab92f6d37cc214ba441f8efc3de6f19cc8c72a7"
+      },
+      "rationale": "The second line ends ונלקח with nun immediately before lamed. The last line ends with two dots close against the final he. The slanted dots under the lamed need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:eabb57de734e967d",
+      "text_sha256": "bc18e1d2f11c3ae30c4d457a0b2ec15acd9cdfb86b23f92d26f66344e92bdca4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "A short bar joins את־רעהו and two dots close the second line after האלה. The points below the outlined taw in התנחמו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:2d4760bed295cc81",
+      "text_sha256": "bc18e1d2f11c3ae30c4d457a0b2ec15acd9cdfb86b23f92d26f66344e92bdca4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "A short bar joins את־רעהו and two dots close the second line after האלה. The points below the outlined taw in התנחמו need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:f805eb4e37d364fd",
+      "text_sha256": "0484e40951ac04fc76f995379ab05f32ba957bdf053f256ce609c8f95106552f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first line has ומועדים and the second has a short yod in צריך. The second line ends with two dots after אליכם. A sharper scan is needed for the points over העתות.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:bb30ab4a5de3f363",
+      "text_sha256": "0484e40951ac04fc76f995379ab05f32ba957bdf053f256ce609c8f95106552f",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first line has ומועדים and the second has a short yod in צריך. The second line ends with two dots after אליכם. A sharper scan is needed for the points over העתות.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:fe5058174e3c52a2",
+      "text_sha256": "8b82f417110ba7d9f8fa66e0cc1a679127918a8a757337ce8acbe2db4ecaa3c4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "Line one reads כי־אתם היטיב תדעו כי־. Line two opens יום יהוה and closes כן יבוא with two dots. The marks above the yods in היטיב need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:8fd9b33d613ad364",
+      "text_sha256": "8b82f417110ba7d9f8fa66e0cc1a679127918a8a757337ce8acbe2db4ecaa3c4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "Line one reads כי־אתם היטיב תדעו כי־. Line two opens יום יהוה and closes כן יבוא with two dots. The marks above the yods in היטיב need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:dcc6099fb39bd45d",
+      "text_sha256": "4fc6f6392d03791fddbfe07f2b1a436943b75351ed8a8b0b73bf267fc2bfdf51",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "Two instances of כי with bars appear on the first line. The second reads ושלוה אז־ברגע תבוא עליהם. The third begins האבדה ונבהלו and the last יאחזון כיולדה יחילון with two dots after יברחו. The pale strokes around the waw in כיולדה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:86ab2cfe76ace5b5",
+      "text_sha256": "4fc6f6392d03791fddbfe07f2b1a436943b75351ed8a8b0b73bf267fc2bfdf51",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "Two instances of כי with bars appear on the first line. The second reads ושלוה אז־ברגע תבוא עליהם. The third begins האבדה ונבהלו and the last יאחזון כיולדה יחילון with two dots after יברחו. The pale strokes around the waw in כיולדה need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:d9619c914f72a47c",
+      "text_sha256": "b408023aa3a24bccb26a9df698387881226b72071d69b843f5e4416ff781fa16",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first line shows אחינו ending in nun and waw. The final line has het, tet and pe in ויחטפכם before two dots. The marks below the pe need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:365ab17dc134ae73",
+      "text_sha256": "b408023aa3a24bccb26a9df698387881226b72071d69b843f5e4416ff781fa16",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first line shows אחינו ending in nun and waw. The final line has het, tet and pe in ויחטפכם before two dots. The marks below the pe need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:45894690ec4af2d6",
+      "text_sha256": "ca24f1bb8abc458f4ac24189b4d0b1b0fa08cd969a5981ed3d356f989fe3c18b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first word after 5 is כלכם. The second line reads יום לא הוים אנחנו בני לילה. A bar joins בני־חשך before the double stop. The upper marks over the yod of הוים need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:a7357ab61e2d549d",
+      "text_sha256": "ca24f1bb8abc458f4ac24189b4d0b1b0fa08cd969a5981ed3d356f989fe3c18b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first word after 5 is כלכם. The second line reads יום לא הוים אנחנו בני לילה. A bar joins בני־חשך before the double stop. The upper marks over the yod of הוים need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:d6edf662b776a6fe",
+      "text_sha256": "9c49f2f53d283b73bfe926c6f1d607dab66e3cd425a5f5a7a9ac1c2f99b12159",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first line has נישן and closes כמו גם. Line two has כי־אם נתעורר ונשקד and line three לנצח with two dots. The marks near the two resh letters need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:3e51b4b34a900786",
+      "text_sha256": "9c49f2f53d283b73bfe926c6f1d607dab66e3cd425a5f5a7a9ac1c2f99b12159",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000024.png",
+        "sha256": "44cc69dfaaf8ea36f4fa5851e2a2fb47bf1863ca2ca25ac87a600d18c2833e50"
+      },
+      "rationale": "The first line has נישן and closes כמו גם. Line two has כי־אם נתעורר ונשקד and line three לנצח with two dots. The marks near the two resh letters need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:fa48c109c8afce6e",
+      "text_sha256": "b2bbbf4e75e9bf3880af2ec553920b48cc0bb41cf493f64d6d9f011d7d621ab1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The same initial bet opens בלילה in the two lines. The last word has an outlined taw in ישתכרו before two dots. The marks above shin in והשכורים need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:b1a47ddea76cfe88",
+      "text_sha256": "b2bbbf4e75e9bf3880af2ec553920b48cc0bb41cf493f64d6d9f011d7d621ab1",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The same initial bet opens בלילה in the two lines. The last word has an outlined taw in ישתכרו before two dots. The marks above shin in והשכורים need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:997c14087702dd05",
+      "text_sha256": "01a252f08fd21519b305cefb8d53a325db12adb5fbacb1b4494661328d24c195",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first line ends יום היינו לא. The second has נשתכר and לנצח before נלבש, then את with a bar. The third has שריון אמונה ואהבה ואת־כובע. The last reads שברת הישועה and two dots. The dots over שריון need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:248fa36eb2488ac5",
+      "text_sha256": "01a252f08fd21519b305cefb8d53a325db12adb5fbacb1b4494661328d24c195",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first line ends יום היינו לא. The second has נשתכר and לנצח before נלבש, then את with a bar. The third has שריון אמונה ואהבה ואת־כובע. The last reads שברת הישועה and two dots. The dots over שריון need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:dec0623cb15079be",
+      "text_sha256": "d5d1bfa0b815aaab4759827dd240945e7659234a8cab6d633a4619e6ca5bb250",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first line ends לחרון and the second starts אפו כי־אם למקנת. The last word is המשיח with two dots. The crowded marks around qof in למקנת need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:f6e282ea06f53a7f",
+      "text_sha256": "d5d1bfa0b815aaab4759827dd240945e7659234a8cab6d633a4619e6ca5bb250",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first line ends לחרון and the second starts אפו כי־אם למקנת. The last word is המשיח with two dots. The crowded marks around qof in למקנת need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:f5e7c2681e9a1d71",
+      "text_sha256": "057cdc4ddd8fd2d283f80f1b86a7cb500c0ebc4c276e9ee94b31e803f2c33d66",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The second line starts או־נישן with a short yod after nun. Two dots follow נחיה. The upper marks on the first taw of המת need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:610b154a2482f6d7",
+      "text_sha256": "057cdc4ddd8fd2d283f80f1b86a7cb500c0ebc4c276e9ee94b31e803f2c33d66",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The second line starts או־נישן with a short yod after nun. Two dots follow נחיה. The upper marks on the first taw of המת need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:fb70d09e7bd0e723",
+      "text_sha256": "873fc90e7d6470fbc08ce118a33707e5a1e6bc641728d9427f40437ff21655e5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "Line one has התנחמו directly after על־כן. The second reads ובנו איש את רעהו כמו גם. The third ends תעשון with a double stop. The upper marks on the last waw need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:861f36ccbaf29262",
+      "text_sha256": "873fc90e7d6470fbc08ce118a33707e5a1e6bc641728d9427f40437ff21655e5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "Line one has התנחמו directly after על־כן. The second reads ובנו איש את רעהו כמו גם. The third ends תעשון with a double stop. The upper marks on the last waw need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:2faed88589ea5a2e",
+      "text_sha256": "d1958650be746cf6c6ae9d77e5b2b09b720b82e1fd015b72b3270389d200c118",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first word ושואלים has a widely spaced final mem before אנחנו. The last line ends ומלמדים אתכם with a double stop. The diagonal marks below mem in והמצבים need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:1962fc286a840cea",
+      "text_sha256": "d1958650be746cf6c6ae9d77e5b2b09b720b82e1fd015b72b3270389d200c118",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first word ושואלים has a widely spaced final mem before אנחנו. The last line ends ומלמדים אתכם with a double stop. The diagonal marks below mem in והמצבים need a clearer image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:f22850d932647309",
+      "text_sha256": "8bef8c3cb7d2531409ed278976858a24f7739331a1417a61491038ed92f7b8ac",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first line reads והמה יהיו לכם על־יתר. The second starts אהובים וחבובים. Two dots close the third line after ביניכם. The small points below יתר need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:a20e0b061e5ba448",
+      "text_sha256": "8bef8c3cb7d2531409ed278976858a24f7739331a1417a61491038ed92f7b8ac",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000026.png",
+        "sha256": "58899b74c68870a4bf9c46cf716ef681f1efdbe80594c97a70c5a207e3f356fb"
+      },
+      "rationale": "The first line reads והמה יהיו לכם על־יתר. The second starts אהובים וחבובים. Two dots close the third line after ביניכם. The small points below יתר need a sharper image.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:aa24cd5472afbca9",
+      "text_sha256": "c6ebbe28ebca52086951a1964fcd89bb2a09eee0384f8c4f44a8b5e2146d411b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The second line ends את־הפתיים. The fourth reads רוח נשברה לב נשבר ונדכה and the sixth ends אדם with two dots. The small marks above החולים need a sharper impression. The original indexed crop missed part or all of the lower four lines beside 14. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:683f8c695a599fa4",
+      "text_sha256": "c6ebbe28ebca52086951a1964fcd89bb2a09eee0384f8c4f44a8b5e2146d411b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The second line ends את־הפתיים. The fourth reads רוח נשברה לב נשבר ונדכה and the sixth ends אדם with two dots. The small marks above החולים need a sharper impression. The original indexed crop missed part or all of the lower four lines beside 14. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:fb7b19a42dcce3c0",
+      "text_sha256": "a3d473555136223eb01ec4beaf997eed6f7f7ef9bda702f4fe7a7fc9983fe3d6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The first line has והשמרו and פן איש. The next begins רעה. Line four contains בקשו שלום and the last ends לכלם followed by two dots. The marks over the ayin in רעה need a clearer image. The original indexed crop missed part or all of all five lines beside 15. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:66e4d446966a4a2b",
+      "text_sha256": "a3d473555136223eb01ec4beaf997eed6f7f7ef9bda702f4fe7a7fc9983fe3d6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The first line has והשמרו and פן איש. The next begins רעה. Line four contains בקשו שלום and the last ends לכלם followed by two dots. The marks over the ayin in רעה need a clearer image. The original indexed crop missed part or all of all five lines beside 15. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:bf07456019f2f993",
+      "text_sha256": "df9b8f8f81876328afe6b99b5509ec698bd9d1203842415e517218f23e7afeac",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The one line next to 16 has שמחו תמיד and two terminal dots. The faint upper point on shin needs a sharper scan. The original indexed crop missed part or all of the line beside 16 at y=910. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:192fe16cfec4736f",
+      "text_sha256": "df9b8f8f81876328afe6b99b5509ec698bd9d1203842415e517218f23e7afeac",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The one line next to 16 has שמחו תמיד and two terminal dots. The faint upper point on shin needs a sharper scan. The original indexed crop missed part or all of the line beside 16 at y=910. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:bd377fa18fef2616",
+      "text_sha256": "052f97c6050a8f2cd5b3ad6cafdc3a71281880f2595ca3b549ae0dea448edffd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The line beside 17 starts with he and ends לנצח with two dots. The points beside the outlined taw in התפללו need a sharper image. The original indexed crop missed part or all of the line beside 17 at y=985. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:5628c52f0f545ede",
+      "text_sha256": "052f97c6050a8f2cd5b3ad6cafdc3a71281880f2595ca3b549ae0dea448edffd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The line beside 17 starts with he and ends לנצח with two dots. The points beside the outlined taw in התפללו need a sharper image. The original indexed crop missed part or all of the line beside 17 at y=985. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:9f07d9761d516b7f",
+      "text_sha256": "803b6cc72d62c953674fb0600e5d023646185204551498f67bf8b705ea0bfcb9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The first line reads בכל־דבר הודו ליהוה כי־. The second begins זאת היא רצון and the third ends בכם with two dots. The marks around the faint waw in הודו need a sharper scan. The original indexed crop missed part or all of the three lines beside 18 at y=1045 to 1170. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:522982b496cd52aa",
+      "text_sha256": "803b6cc72d62c953674fb0600e5d023646185204551498f67bf8b705ea0bfcb9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The first line reads בכל־דבר הודו ליהוה כי־. The second begins זאת היא רצון and the third ends בכם with two dots. The marks around the faint waw in הודו need a sharper scan. The original indexed crop missed part or all of the three lines beside 18 at y=1045 to 1170. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:c9a99cbeae3b4f4d",
+      "text_sha256": "c306664d5e6abfb7e5806efd08229b8c56093c1b0aa984a38ce530840aabc497",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The single line beside 19 prints את־רוח לא תכבו with two terminal dots. The small mark above the last waw of תכבו needs a clearer image. The original indexed crop missed part or all of the line beside 19 at y=1280. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:6ca9d165ee2218da",
+      "text_sha256": "c306664d5e6abfb7e5806efd08229b8c56093c1b0aa984a38ce530840aabc497",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The single line beside 19 prints את־רוח לא תכבו with two terminal dots. The small mark above the last waw of תכבו needs a clearer image. The original indexed crop missed part or all of the line beside 19 at y=1280. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:0cf57c11fa01866c",
+      "text_sha256": "11cee6583123a2ef64cb86363b2940db60050668d5ef8eaf1fa96ad8ab2941b3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "An outlined he follows the first bar in את־הנבואות. The final word has nun, yod and aleph in תניאו before the double stop. The mark above aleph needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:803665fdcf6300d5",
+      "text_sha256": "11cee6583123a2ef64cb86363b2940db60050668d5ef8eaf1fa96ad8ab2941b3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "An outlined he follows the first bar in את־הנבואות. The final word has nun, yod and aleph in תניאו before the double stop. The mark above aleph needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:80394f0e9dcd7c47",
+      "text_sha256": "4b12b5a0c8de39c833ed553083e6b458ea266a12f44ba02dd23a0f5a6bc72a85",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The opening has two bars in את־כל־דברים. The second line reads אחזו with zayin directly after het and two dots after waw. The smudge around the last dots needs a sharper image to distinguish stray ink.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:07a532ae6132200c",
+      "text_sha256": "4b12b5a0c8de39c833ed553083e6b458ea266a12f44ba02dd23a0f5a6bc72a85",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The opening has two bars in את־כל־דברים. The second line reads אחזו with zayin directly after het and two dots after waw. The smudge around the last dots needs a sharper image to distinguish stray ink.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 22,
+      "finding_id": "hutter:3bfc1bc39018d612",
+      "text_sha256": "0dfc4e005f23f777b03ddfa68decb14ff7b6ac233a16f2065bd45cb68742f442",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The fourth word starts with outlined he in השמרו. Two dots follow לכם. The mark above the ayin of רע needs a sharper impression. The original indexed crop missed part or all of the line beside 22 at y=1540. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:f80aa25c1fb69c0a",
+      "text_sha256": "eac895341206bbf804a8d8fec829949c8d3fc52e6d2b42d96e05d00348efabe3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The second line has לכלילת־יופי ורוחכם. The next starts כלה ונפשכם וגויתכם and ends בבלי. Line four reads מום לביאת אדנינו ישוע המשיח, followed by תנצר and two dots below. The pale marks in the opening ואלהי need a clearer image. The original indexed crop missed part or all of the first four lines beside 23. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:cfe87f01eec97538",
+      "text_sha256": "eac895341206bbf804a8d8fec829949c8d3fc52e6d2b42d96e05d00348efabe3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000028.png",
+        "sha256": "a01f2ef21b4be23d062facf8d6d460123e6987ac4448dd8257be5399ceb36262"
+      },
+      "rationale": "The second line has לכלילת־יופי ורוחכם. The next starts כלה ונפשכם וגויתכם and ends בבלי. Line four reads מום לביאת אדנינו ישוע המשיח, followed by תנצר and two dots below. The pale marks in the opening ואלהי need a clearer image. The original indexed crop missed part or all of the first four lines beside 23. The numbered page supplies the full reading.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:c7d8dabcbe46cea7",
+      "text_sha256": "483f95add3fbd88e93c650393eddc0424a3b6b95ca3589ac7e72d36a366c3ab2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "An outlined waw precedes נאמן and an outlined he opens הקורא. Two dots follow יעשה. The fading points below ונאמן need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:1a6223ec64e9d8e4",
+      "text_sha256": "483f95add3fbd88e93c650393eddc0424a3b6b95ca3589ac7e72d36a366c3ab2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "An outlined waw precedes נאמן and an outlined he opens הקורא. Two dots follow יעשה. The fading points below ונאמן need a sharper scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:177eb7038aba4f60",
+      "text_sha256": "c9e6bad7c0d9f81e191c206416a37e911facc5360f3f8637bebf076aff656bec",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "The first word ends in short yod in אחי and two dots follow עלינו. The raised marks over the two yods need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:d0db446cf20a29c2",
+      "text_sha256": "c9e6bad7c0d9f81e191c206416a37e911facc5360f3f8637bebf076aff656bec",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "The first word ends in short yod in אחי and two dots follow עלינו. The raised marks over the two yods need a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 26,
+      "finding_id": "hutter:0576cde669e48d85",
+      "text_sha256": "c4fe04f975adfade4a5358ab6c777bef775414b367ed490f0503f5e0ebf25bb7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "The first line ends כלם. The second has בנשיקת הקדש and two dots. The raised mark over kaf in כלם needs a clearer impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 27,
+      "finding_id": "hutter:8a0c9c132c505a93",
+      "text_sha256": "a319993310ad6be7c8e75318c0f2a0ba2a45e323206c6bb5112f51f3123fec1a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "The second line starts תקראו את־אגרת הזאת and the third has כל־אחים הקדושים with a double stop. The marks on the outlined taw of אגרת need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 27,
+      "finding_id": "hutter:ac8c2d3355186c57",
+      "text_sha256": "a319993310ad6be7c8e75318c0f2a0ba2a45e323206c6bb5112f51f3123fec1a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "The second line starts תקראו את־אגרת הזאת and the third has כל־אחים הקדושים with a double stop. The marks on the outlined taw of אגרת need a clearer scan.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 28,
+      "finding_id": "hutter:c6199dd672c409eb",
+      "text_sha256": "021dbd5979a896a6d1754c9761ada21ce5fd5d0f54e746a0cb7e477dd65c71e3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "The line beside 28 begins תחנת. The second reads עם כלכם אמן with two dots above the rule. The small raised mark over nun in תחנת needs a sharper impression.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 28,
+      "finding_id": "hutter:ee5d28f865d7c760",
+      "text_sha256": "021dbd5979a896a6d1754c9761ada21ce5fd5d0f54e746a0cb7e477dd65c71e3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/thessalonians1/000030.png",
+        "sha256": "fa79f1746e09455c978cb6a5d86abeab65b1de35595b7903ea07aef677faae17"
+      },
+      "rationale": "The line beside 28 begins תחנת. The second reads עם כלכם אמן with two dots above the rule. The small raised mark over nun in תחנת needs a sharper impression.",
+      "disposition": "blocked"
+    }
+  ]
+}
