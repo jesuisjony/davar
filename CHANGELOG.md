@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.86.8](https://github.com/jesuisjony/davar/compare/v1.86.7...v1.86.8) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 816 printed readings in 1 Corinthians and Revelation ([#739](https://github.com/jesuisjony/davar/issues/739)) ([29ccea6](https://github.com/jesuisjony/davar/commit/29ccea6b3239137d97c35c38dfd4a7e5f8ee5943))
+
 ## [1.86.7](https://github.com/jesuisjony/davar/compare/v1.86.6...v1.86.7) (2026-12-29)
 
 
