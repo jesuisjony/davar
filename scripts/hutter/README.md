@@ -199,6 +199,37 @@ The 2 John crops on Hugging Face predate the #411 crop overrides. Until they
 are regenerated and the index revision moves, `--fetch john2` replaces the local
 crops cut from the current manifest with the old ones.
 
+### Sharper scans for #157
+
+The [Bayerische Staatsbibliothek manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10621608/manifest)
+identifies Elias Hutter’s 1599 polyglot, volume 1. It covers Matthew through
+Acts. The Hebrew column sits above the Spanish text for each verse.
+
+`data/hutter/mdz_bsb10621608.json` pairs HF page hashes with MDZ JPEG names
+and hashes. The page number in the JPEG name is the IIIF scan number. For
+example, HF Matthew pages 2, 4 and 40 match scans 22, 24 and 66. The offsets
+change within books. The first pass matched local image features with SIFT
+and retained page transforms with at least 20 RANSAC inliers. Six HF pages
+with blocked findings lacked a reliable match. They are Matthew 64, John
+84, 242, 244 and 252, and Acts 18.
+
+An index entry records page alignment only. An `mdz` field on a disposition
+records a visual check of that finding. A verified repetition or consonant
+reading leaves the separate pointing decision intact. When a repair removes
+an OCR disagreement, the ledger keeps its original finding ID in the
+evidence. A remaining disagreement about marks gets its own ID.
+
+To check a local copy, run these commands in the directory containing the
+1,470 original JPEGs. The list digest must match `sha256_list` in the index.
+
+```bash
+LC_ALL=C sha256sum [0-9][0-9][0-9][0-9][0-9].jpg | sha256sum
+```
+
+Fetch individual scans using the five-digit number in the IIIF URL, for
+example [scan 00022](https://api.digitale-sammlungen.de/iiif/image/v2/bsb10621608_00022/full/full/0/default.jpg).
+Keep the images outside Git.
+
 ## API morphology review (audit-only)
 
 The deterministic queue can be sent to an OpenAI-compatible endpoint for a

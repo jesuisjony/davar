@@ -59,7 +59,7 @@ def apply_ledger(root=ROOT, ledger_path=LEDGER):
     for position, row in enumerate(rows):
         if row.get("review_status") not in disp.LEDGER_REVIEWS or not row.get("evidence"):
             raise ValueError("Only explicit image-reviewed decisions can be applied")
-        disp.require_indexed(index, row["source_image"], row["source_image_sha256"])
+        disp.require_correction_images(index, row)
         book = row["book"]
         payload = pending.setdefault(book, read(root / SOURCE / f"{book}.json"))
         matches = [v for key, v in verses(payload) if key == (row["chapter"], row["verse"])]
@@ -91,6 +91,9 @@ def audit(root=ROOT):
     texts = {}
     index = disp.load_index(root)
     corrections = read(root / LEDGER)["corrections"]
+    for correction in corrections:
+        if "mdz" in correction:
+            disp.require_correction_images(index, correction)
     governing = {(r["book"], r["chapter"], r["verse"]): r for r in corrections}
     for book in books:
         source = root / SOURCE / f"{book}.json"

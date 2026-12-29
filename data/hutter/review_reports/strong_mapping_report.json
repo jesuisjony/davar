@@ -4,14 +4,14 @@
       "book": "acts",
       "verse_count": 999,
       "word_count": 14542,
-      "mapped_count": 14181,
-      "unresolved_count": 361,
-      "coverage": 0.9751753541466098,
+      "mapped_count": 14180,
+      "unresolved_count": 362,
+      "coverage": 0.975106587814606,
       "confidence_counts": {
-        "high": 13263,
+        "high": 13262,
         "low": 2,
         "medium": 916,
-        "unresolved": 361
+        "unresolved": 362
       },
       "mapping_method_counts": {
         "aligned_custom_name": 22,
@@ -21,12 +21,12 @@
         "attested_surface": 2098,
         "contextual_custom_variant": 88,
         "exact_custom_lemma": 219,
-        "lexicon_lemma": 255,
+        "lexicon_lemma": 254,
         "manual_override": 455,
         "morphology_api_override": 120,
         "ocr_crosscheck": 75,
         "same_verse_spelling": 7,
-        "unresolved": 361,
+        "unresolved": 362,
         "verse_context_custom": 221
       }
     },
@@ -374,23 +374,23 @@
       "unresolved_count": 323,
       "coverage": 0.9782857142857143,
       "confidence_counts": {
-        "high": 13479,
+        "high": 13478,
         "low": 2,
-        "medium": 1071,
+        "medium": 1072,
         "unresolved": 323
       },
       "mapping_method_counts": {
         "aligned_custom_name": 33,
         "aligned_spelling_variant": 457,
-        "attested_pointed_surface": 9070,
-        "attested_prefixed_form": 855,
-        "attested_surface": 2756,
+        "attested_pointed_surface": 9068,
+        "attested_prefixed_form": 854,
+        "attested_surface": 2758,
         "contextual_custom_variant": 74,
         "exact_custom_lemma": 296,
         "lexicon_lemma": 269,
         "manual_override": 349,
         "morphology_api_override": 104,
-        "ocr_crosscheck": 101,
+        "ocr_crosscheck": 102,
         "same_verse_spelling": 7,
         "unresolved": 323,
         "verse_context_custom": 181
@@ -404,15 +404,15 @@
       "unresolved_count": 169,
       "coverage": 0.9806081468732071,
       "confidence_counts": {
-        "high": 8001,
+        "high": 8002,
         "low": 2,
-        "medium": 543,
+        "medium": 542,
         "unresolved": 169
       },
       "mapping_method_counts": {
         "aligned_custom_name": 18,
-        "aligned_spelling_variant": 213,
-        "attested_pointed_surface": 5830,
+        "aligned_spelling_variant": 212,
+        "attested_pointed_surface": 5831,
         "attested_prefixed_form": 485,
         "attested_surface": 1157,
         "contextual_custom_variant": 47,
@@ -444,13 +444,13 @@
         "aligned_spelling_variant": 526,
         "attested_pointed_surface": 8727,
         "attested_prefixed_form": 810,
-        "attested_surface": 2486,
+        "attested_surface": 2485,
         "contextual_custom_variant": 75,
         "exact_custom_lemma": 267,
         "lexicon_lemma": 256,
         "manual_override": 273,
         "morphology_api_override": 104,
-        "ocr_crosscheck": 87,
+        "ocr_crosscheck": 88,
         "same_verse_spelling": 9,
         "unresolved": 235,
         "verse_context_custom": 141
@@ -771,23 +771,23 @@
   "totals": {
     "book_count": 27,
     "word_count": 108921,
-    "mapped_count": 106514,
-    "unresolved_count": 2407,
-    "coverage": 0.9779014147868639,
+    "mapped_count": 106513,
+    "unresolved_count": 2408,
+    "coverage": 0.9778922338208427,
     "mapping_method_counts": {
       "aligned_custom_name": 128,
-      "aligned_spelling_variant": 2382,
-      "attested_pointed_surface": 73348,
-      "attested_prefixed_form": 6759,
-      "attested_surface": 14238,
+      "aligned_spelling_variant": 2381,
+      "attested_pointed_surface": 73347,
+      "attested_prefixed_form": 6758,
+      "attested_surface": 14239,
       "contextual_custom_variant": 570,
       "exact_custom_lemma": 2060,
-      "lexicon_lemma": 1700,
+      "lexicon_lemma": 1699,
       "manual_override": 2727,
       "morphology_api_override": 951,
-      "ocr_crosscheck": 521,
+      "ocr_crosscheck": 523,
       "same_verse_spelling": 77,
-      "unresolved": 2407,
+      "unresolved": 2408,
       "verse_context_custom": 1053
     }
   },
@@ -3892,6 +3892,22 @@
       "normalized": "מכפירת",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
+    },
+    {
+      "book": "acts",
+      "chapter": 24,
+      "verse": 6,
+      "position": 1,
+      "text": "ויהו",
+      "normalized": "ויהו",
+      "aligned_delitzsch_word": {
+        "text": "וְהוּא",
+        "strong": "Hc/H1931",
+        "prefixes": [
+          "Hc"
+        ]
+      },
+      "reason": "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ."
     },
     {
       "book": "acts",
@@ -17383,8 +17399,8 @@
       "chapter": 24,
       "verse": 15,
       "position": 3,
-      "text": "ובקשם",
-      "normalized": "ובקשמ",
+      "text": "ובבעותם",
+      "normalized": "ובבעותמ",
       "aligned_delitzsch_word": null,
       "reason": "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported."
     },
@@ -20241,8 +20257,8 @@
       "chapter": 12,
       "verse": 23,
       "position": 1,
-      "text": "ותתפעמו",
-      "normalized": "ותתפעמו",
+      "text": "ותפעמו",
+      "normalized": "ותפעמו",
       "aligned_delitzsch_word": {
         "text": "וַיִּשְׁתּוֹמְמוּ",
         "strong": "Hc/H8074",
@@ -29900,6 +29916,22 @@
       "first_occurrence": "luke 1:41#8"
     },
     {
+      "normalized": "ויהו",
+      "forms": [
+        "ויהו"
+      ],
+      "occurrence_count": 2,
+      "books": [
+        "acts",
+        "mark"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1,
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "acts 24:6#1"
+    },
+    {
       "normalized": "ויוליכמ",
       "forms": [
         "ויוליכם"
@@ -37010,6 +37042,20 @@
       "first_occurrence": "acts 18:23#1"
     },
     {
+      "normalized": "ובבעותמ",
+      "forms": [
+        "ובבעותם"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "luke"
+      ],
+      "reason_counts": {
+        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
+      },
+      "first_occurrence": "luke 24:15#3"
+    },
+    {
       "normalized": "ובבצעמ",
       "forms": [
         "וּבְבִצְעָם"
@@ -37372,20 +37418,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "luke 21:5#9"
-    },
-    {
-      "normalized": "ובקשמ",
-      "forms": [
-        "ובקשם"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "luke"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "luke 24:15#3"
     },
     {
       "normalized": "ובראבא",
@@ -38324,20 +38356,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "timothy1 1:19#9"
-    },
-    {
-      "normalized": "ויהו",
-      "forms": [
-        "ויהו"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "mark"
-      ],
-      "reason_counts": {
-        "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
-      },
-      "first_occurrence": "mark 11:13#5"
     },
     {
       "normalized": "ויוביעו",
@@ -41546,6 +41564,20 @@
       "first_occurrence": "matthew 15:6#7"
     },
     {
+      "normalized": "ותפעמו",
+      "forms": [
+        "ותפעמו"
+      ],
+      "occurrence_count": 1,
+      "books": [
+        "matthew"
+      ],
+      "reason_counts": {
+        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
+      },
+      "first_occurrence": "matthew 12:23#1"
+    },
+    {
       "normalized": "ותפצונ",
       "forms": [
         "ותפצון"
@@ -41684,20 +41716,6 @@
         "No reliable attested form, lexicon lemma, custom verse-context match, or aligned Delitzsch token; automatic assignment would be unsupported.": 1
       },
       "first_occurrence": "luke 23:56#1"
-    },
-    {
-      "normalized": "ותתפעמו",
-      "forms": [
-        "ותתפעמו"
-      ],
-      "occurrence_count": 1,
-      "books": [
-        "matthew"
-      ],
-      "reason_counts": {
-        "The available Delitzsch token is not a sufficiently similar spelling; positional borrowing was rejected because wording or word order may differ.": 1
-      },
-      "first_occurrence": "matthew 12:23#1"
     },
     {
       "normalized": "ותתשו",

@@ -106909,7 +106909,7 @@
       },
       "source_image_sha256": "9a304f4dc75c6554a038979fb8c58d8a1c8752df33cb9a950e17537cccc77b4c",
       "before": "וְאַחֵד נָפַל עַל־הַסֶּלַע אֲשֶׁר לֹא הָיָה שָׁם אֶרֶץ רַבָּה וּמִתְּחִלָּה צָמַח כִּי לֹא הָיָה לוֹ עֹמֶק הָאָרֶץ",
-      "after": "וְאַחֵד נָפַל עַל־הַסֶּלַע אֲשֶׁר לֹא הָיָה שָׁם אֶרֶץ רַבָּה וּפִתְאֹם צָמַח עַל־כִּי לֹא הָיָה לוֹ עֹמֶק הָאָרֶץ׃",
+      "after": "וְאַחֵר נָפַל עַל־הַסֶּלַע אֲשֶׁר לֹא הָיָה שָׁם אֶרֶץ רַבָּה וּפִתְאֹם צָמַח עַל־כִּי לֹא הָיָה לוֹ עֹמֶק הָאָרֶץ׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -106926,8 +106926,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads רבה ופתאם צמח and ends with עמק הארץ׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "וְאַחֵד נָפַל עַל־הַסֶּלַע אֲשֶׁר לֹא הָיָה שָׁם אֶרֶץ רַבָּה וּפִתְאֹם צָמַח עַל־כִּי לֹא הָיָה לוֹ עֹמֶק הָאָרֶץ׃",
+          "after": "וְאַחֵר נָפַל עַל־הַסֶּלַע אֲשֶׁר לֹא הָיָה שָׁם אֶרֶץ רַבָּה וּפִתְאֹם צָמַח עַל־כִּי לֹא הָיָה לוֹ עֹמֶק הָאָרֶץ׃",
+          "evidence": "The last letter has the rounded shoulder of resh. The two dots under het remain visible.",
+          "reviewed_finding_ids": [
+            "hutter:656c85ec2a9ec172"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00362.jpg",
+        "sha256": "b7f2e2a094045bd7707b7f409172f5be90776ecccf0bf04aeb388e0892f25e2f"
+      }
     },
     {
       "issue": 157,
@@ -119241,7 +119254,7 @@
       },
       "source_image_sha256": "3b883b0156f068942c9de2222e1e271a1ef6b348ec80e60c4035471148f3a5d7",
       "before": "וַיַּכְרִיחֻ הַכֹּורְמִים וַאָּלְהֵ אֲבַד כִּי זֶה הוּא יֵלֶךְ וּבִהַרְגֵּנוּ תִּהְיֶה יְרֻשָּׁה",
-      "after": "והכורמים הָאֵלֶּה אָמְרוּ בְּקִרְבָּם כִּי זֶה הוּא הַיּוֹרֵשׁ לְכוּ וְנַהַרְגֵהוּ וְלָנוּ תִּהְיֶה הַיְּרֻשָּׁה׃",
+      "after": "והכרמים הָאֵלֶּה אָמְרוּ בְּקִרְבָּם כִּי זֶה הוּא הַיֹּרֵשׁ לְכוּ וְנַהַרְגֵהוּ וְלָנוּ תִּהְיֶה הַיְּרֻשָּׁה׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -119258,8 +119271,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads והכורמים האלה אמרו בקרבם כי and ends with תהיה הירשה׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "והכורמים הָאֵלֶּה אָמְרוּ בְּקִרְבָּם כִּי זֶה הוּא הַיּוֹרֵשׁ לְכוּ וְנַהַרְגֵהוּ וְלָנוּ תִּהְיֶה הַיְּרֻשָּׁה׃",
+          "after": "והכרמים הָאֵלֶּה אָמְרוּ בְּקִרְבָּם כִּי זֶה הוּא הַיֹּרֵשׁ לְכוּ וְנַהַרְגֵהוּ וְלָנוּ תִּהְיֶה הַיְּרֻשָּׁה׃",
+          "evidence": "The holam is over the gap between kaf and resh. There is no intervening vav. On line two the holam sits over yod in הירש with no separate vav.",
+          "reviewed_finding_ids": [
+            "hutter:a3ba33852ce65406"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00464.jpg",
+        "sha256": "e7dab52ebdc178ff696f4d9c4f00597111f77631c7d7e8f22a94ec7945427ef8"
+      }
     },
     {
       "issue": 157,
@@ -186583,7 +186609,7 @@
       },
       "source_image_sha256": "c4b54215dfb3b08d60a2649e541723e87bb189d7270cab198ee35e7424f6352c",
       "before": "וְהוּא גַּם הוּא לִנְבֹא לְפָנֵינוּ אֶחָד אֲשֶׁר תְּחַשְּׁבֵנוּ לְהִשָּׁפְטוֹ כַּתּוֹרָתֵנוּ",
-      "after": "והו גַּם הוּא לְטַמֵּא אֶת־הַהֵיכָל אֲשֶׁר תְּפַשְׂנוּהוּ לְהִשָּׁפְטוֹ כַּתּוֹרָתֵנוּ׃",
+      "after": "ויהו גַּם הוּא לְטַמֵּא אֶת־הַהֵיכָל אֲשֶׁר תְּפַשְׂנוּהוּ לְהִשָּׁפְטוֹ כַּתּוֹרָתֵנוּ׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -186600,8 +186626,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads הוא לטמא את־ההיכל אשר and ends with להשפטו כתורתנו׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "והו גַּם הוּא לְטַמֵּא אֶת־הַהֵיכָל אֲשֶׁר תְּפַשְׂנוּהוּ לְהִשָּׁפְטוֹ כַּתּוֹרָתֵנוּ׃",
+          "after": "ויהו גַּם הוּא לְטַמֵּא אֶת־הַהֵיכָל אֲשֶׁר תְּפַשְׂנוּהוּ לְהִשָּׁפְטוֹ כַּתּוֹרָתֵנוּ׃",
+          "evidence": "A short yod follows the initial vav before he and the final vav in ויהו גם הוא.",
+          "reviewed_finding_ids": [
+            "hutter:0e6d39bfe444ae86"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "01410.jpg",
+        "sha256": "77216937b44c92f6b8bad7f67137e7a8c1dbfa4679bc4580e1dd43118dacc196"
+      }
     },
     {
       "issue": 157,
@@ -204824,7 +204863,7 @@
       },
       "source_image_sha256": "52a39477f04dd85aeae365f6b2b891558f8c848e9ad922960e5f75da41730be0",
       "before": "וַיִּתְמְהוּ כָּל־הָעָם וַיֹּאמְרוּ הֲלֹא הוּא הוּא בֶן־דָּוִד",
-      "after": "ותתפעמו כָּל הָעָם וַיֹּאמְרוּ הֲלֹא זה הוּא בֶן דָּוִד׃",
+      "after": "ותפעמו כָּל הָעָם וַיֹּאמְרוּ הֲלֹא זה הוּא בֶן דָּוִד׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -204842,8 +204881,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The second line reads הלא זה הוא בן דוד. The print has only one הוא. The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "ותתפעמו כָּל הָעָם וַיֹּאמְרוּ הֲלֹא זה הוּא בֶן דָּוִד׃",
+          "after": "ותפעמו כָּל הָעָם וַיֹּאמְרוּ הֲלֹא זה הוּא בֶן דָּוִד׃",
+          "evidence": "Only one tav appears between the initial vav and pe.",
+          "reviewed_finding_ids": [
+            "hutter:fdad52e0a81c99a9"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00132.jpg",
+        "sha256": "f6e61c802a3472a0a457c608e0ebd95586883d91e93bd198a34523cdd39ba611"
+      }
     },
     {
       "issue": 157,
@@ -207240,7 +207292,7 @@
       },
       "source_image_sha256": "2a2016a833fc5799a975c16997eff0767204604453e5c7f375e1b83cf3247154",
       "before": "וְיַשְׁלִיכוּם אֶל־תַּנּוּר הָאֵשׁ שָׁם יִהְיֶה בְּכִי וַחֲרוֹק שִׁנַּיִם",
-      "after": "וישלכו אֶל־תַּנּוּר הָאֵשׁ ושם יִהְיֶה בְּכִי וַחֲרוֹק שִׁנַּיִם׃",
+      "after": "וישלכום אֶל־תַּנּוּר הָאֵשׁ ושם יִהְיֶה בְּכִי וַחֲרוֹק שִׁנַּיִם׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -207257,8 +207309,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads וישלכו אל־תנור and ends with וחרוק שנים׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "וישלכו אֶל־תַּנּוּר הָאֵשׁ ושם יִהְיֶה בְּכִי וַחֲרוֹק שִׁנַּיִם׃",
+          "after": "וישלכום אֶל־תַּנּוּר הָאֵשׁ ושם יִהְיֶה בְּכִי וַחֲרוֹק שִׁנַּיִם׃",
+          "evidence": "The outlined final mem closes the verb before אל־תנור.",
+          "reviewed_finding_ids": [
+            "hutter:8cec31e70731c88c"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00154.jpg",
+        "sha256": "0dc1da51a3f002ac61ef06e8ceb107251d844d90be147e18a006698f0b4f2121"
+      }
     },
     {
       "issue": 157,
@@ -212806,7 +212871,7 @@
       },
       "source_image_sha256": "3e571eb294001b08b5fed0cb3ca47f0f9c323232e8b286eca289ea85012296ff",
       "before": "וְאִם יִמְצָאֶהָ אָמֵן אֹמֵר לָכֶם כִּי יִשְׂמַח עָלֶיהָ יִתֵּר מִשְּׁמָחוֹ עַל־הַתִּשְׁעִים וְהַתֵּשַׁע אֲשֶׁר לֹא תָעוּ",
-      "after": "והי־אם ימצאנה אָמֵן אֹמֵר לָכֶם כִּי יִשְׂמַח עָלֶיהָ יותר מתשעים ותשע אֲשֶׁר לֹא תָעוּ׃",
+      "after": "ויהי־אם ימצאנה אָמֵן אֹמֵר לָכֶם כִּי יִשְׂמַח עָלֶיהָ יותר מתשעים ותשע אֲשֶׁר לֹא תָעוּ׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -212823,8 +212888,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads עליה יותר מתשעים ותשע אשר and ends with לא תעו׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "והי־אם ימצאנה אָמֵן אֹמֵר לָכֶם כִּי יִשְׂמַח עָלֶיהָ יותר מתשעים ותשע אֲשֶׁר לֹא תָעוּ׃",
+          "after": "ויהי־אם ימצאנה אָמֵן אֹמֵר לָכֶם כִּי יִשְׂמַח עָלֶיהָ יותר מתשעים ותשע אֲשֶׁר לֹא תָעוּ׃",
+          "evidence": "A short yod follows the initial vav. Another precedes the maqaf before אם.",
+          "reviewed_finding_ids": [
+            "hutter:e04b2c3dff6899e8"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00198.jpg",
+        "sha256": "0015778cbade2c232bfcfdd2412616b33dce4f079374d05adfd5384e0fb11d55"
+      }
     },
     {
       "issue": 157,
@@ -214731,7 +214809,7 @@
       },
       "source_image_sha256": "47213e8c81c83266e621108077dbf34dbf9abd91da8076d28da09203dcf87831",
       "before": "וַיֵּצֵא בִּשְׁעַת הַשְּׁלִישִׁית וַיַּרְא אֲחֵרִים עֹמְדִים בַּשּׁוּק וּבַטְּלִים",
-      "after": "וַיֵּצֵא בשעה הַשְּׁלִישִׁית וַיַּרְא אֲחֵרִים עֹמְדִים בַּשּׁוּק בטילים׃",
+      "after": "וַיֵּצֵא בשעה הַשְּׁלִישִׁית וַיַּרְא אֲחֵרִים עֹמְדִים בַּשּׁוּק ובטילים׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -214748,8 +214826,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads ויצא בשעה השלישית and ends with בשוק בטילים׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "וַיֵּצֵא בשעה הַשְּׁלִישִׁית וַיַּרְא אֲחֵרִים עֹמְדִים בַּשּׁוּק בטילים׃",
+          "after": "וַיֵּצֵא בשעה הַשְּׁלִישִׁית וַיַּרְא אֲחֵרִים עֹמְדִים בַּשּׁוּק ובטילים׃",
+          "evidence": "An outlined vav precedes bet at the end of the second line.",
+          "reviewed_finding_ids": [
+            "hutter:7f611259e2b7c4ec"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00214.jpg",
+        "sha256": "1e0fb0179e0887a507e42ec73a79eb7deef29fccbcf9c810b860045f0258693d"
+      }
     },
     {
       "issue": 157,
@@ -240012,7 +240103,7 @@
       },
       "source_image_sha256": "db92820f4bf87a7abd433086db2441ee48a881fde12364cf93642a5242df499b",
       "before": "וַיִּשְׁמַע עַל יֵשׁוּעַ שְׁלֹשֶׁת זִקְנֵי הַיְּהוּדִים לִשְׁאוֹל מִמֶּנּוּ אֲשֶׁר יָבוֹא וְיִרְפָּא אֶת־עַבְדּוֹ",
-      "after": "וַיִּשְׁמַע עַל יֵשׁוּעַ שלח אליו אֶת זִקְנֵי יהודים לִשְׁאוֹל מִמֶּנּוּ אֲשֶׁר יָבוֹא וְיִרְפָּא אֶת־עַבְדּוֹ׃",
+      "after": "ובשמעו עַל יֵשׁוּעַ שלח אליו אֶת זִקְנֵי יהודים לִשְׁאוֹל מִמֶּנּוּ אֲשֶׁר יָבוֹא וְיִרְפָּא אֶת־עַבְדּוֹ׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -240029,8 +240120,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads ישוע שלח אליו את זקני and ends with וירפא את־עבדו׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "וַיִּשְׁמַע עַל יֵשׁוּעַ שלח אליו אֶת זִקְנֵי יהודים לִשְׁאוֹל מִמֶּנּוּ אֲשֶׁר יָבוֹא וְיִרְפָּא אֶת־עַבְדּוֹ׃",
+          "after": "ובשמעו עַל יֵשׁוּעַ שלח אליו אֶת זִקְנֵי יהודים לִשְׁאוֹל מִמֶּנּוּ אֲשֶׁר יָבוֹא וְיִרְפָּא אֶת־עַבְדּוֹ׃",
+          "evidence": "The outlined bet follows vav, and a final vav follows ayin before על.",
+          "reviewed_finding_ids": [
+            "hutter:4e2c3da77c039a63"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00614.jpg",
+        "sha256": "b7c02695e69cfa0d944c18ea4a1edf9ac1d2b60608fc551cf9e49595676cabe1"
+      }
     },
     {
       "issue": 157,
@@ -247645,7 +247749,7 @@
       },
       "source_image_sha256": "f9791d5da719ea6338350fdfaaf2d3ba0c0c8545e0536bff592771ffff8baa62",
       "before": "כִּי־מִי־בָכֶם אֲשֶׁר יִשְׁאַל מֵאָבִיו לֶחֶם וְיִתֵּן לוֹ אֶבֶן אוֹ דָּגִים וְתַחַת הַדָּגִים יִתֵּן לוֹ נַחַשׁ תַּחְתָּיו",
-      "after": "כִּי־מִי־בָכֶם אֲשֶׁר יִשְׁאַל מֵאָבִיו לֶחֶם וְיִתֵּן לוֹ אֶבֶן אוֹ־יִשְׁאַל דגה וְיִתֵּן לוֹ נַחַשׁ תחתיה׃",
+      "after": "כִּי־מִי־בָכֶם אֲשֶׁר יִשְׁאַל מֵאָבִיו לֶחֶם וְיִתֵּן לוֹ אֶבֶן אוֹ־יִשְׁאַל דגה וְיִתֵּן לוֹ נַחַשׁ תחתנה׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -247662,8 +247766,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads אבן או־ישאל דגה ויתן לו and ends with נחש תחתיה׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "כִּי־מִי־בָכֶם אֲשֶׁר יִשְׁאַל מֵאָבִיו לֶחֶם וְיִתֵּן לוֹ אֶבֶן אוֹ־יִשְׁאַל דגה וְיִתֵּן לוֹ נַחַשׁ תחתיה׃",
+          "after": "כִּי־מִי־בָכֶם אֲשֶׁר יִשְׁאַל מֵאָבִיו לֶחֶם וְיִתֵּן לוֹ אֶבֶן אוֹ־יִשְׁאַל דגה וְיִתֵּן לוֹ נַחַשׁ תחתנה׃",
+          "evidence": "The dot and foot of nun are visible between the second tav and final he.",
+          "reviewed_finding_ids": [
+            "hutter:49fffb41e7e4c317"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00682.jpg",
+        "sha256": "eacf6c01b3ed25da2649938523afd5d804fa26042bd4eb109ffc8196004869ff"
+      }
     },
     {
       "issue": 157,
@@ -249605,7 +249722,7 @@
       },
       "source_image_sha256": "246dcc94b8e4e874808e3340a7e330ab117b4fac119a1c72d81872f6858989d2",
       "before": "וַיֹּאמֶר אֵלָיו אֶחָד מִן־הֶעָם רַבִּי אֱמֹר לְאָחִי לַחֲלֹק אִתִּי אֶת־הַנַּחֲלָה",
-      "after": "וַיֹּאמֶר אֵלָיו אֶחָד מִן־הֶעָם רַבִּי אֱמֹר לְאָחִי לַחֲלֹק אִתִּי אֶת־הַנַּחֲלָה׃",
+      "after": "וַיֹּאמֶר אֵלָיו אֶחָד מִן־הֶעָם רַבִּי אֱמֹר לְאָחִי לַחֲלֹק אִתִּי אֶת־נחלתו׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -249622,8 +249739,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads אתי את־הנחלה׃ and ends with אתי את־הנחלה׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "וַיֹּאמֶר אֵלָיו אֶחָד מִן־הֶעָם רַבִּי אֱמֹר לְאָחִי לַחֲלֹק אִתִּי אֶת־הַנַּחֲלָה׃",
+          "after": "וַיֹּאמֶר אֵלָיו אֶחָד מִן־הֶעָם רַבִּי אֱמֹר לְאָחִי לַחֲלֹק אִתִּי אֶת־נחלתו׃",
+          "evidence": "After the maqaf the word starts with nun and ends in tav and vav.",
+          "reviewed_finding_ids": [
+            "hutter:c96744fa8c1b546a"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00700.jpg",
+        "sha256": "5e883faebb5f00122c16f8e57b2238ceb8ddd3d689e0e125546ca905c2a4a474"
+      }
     },
     {
       "issue": 157,
@@ -267884,7 +268014,7 @@
       },
       "source_image_sha256": "c1f84e6c877587d355f86fc656f94788a01dc6b7e235e7d6270b9a4aafd16e4d",
       "before": "וּבְבוֹאָהּ בַּקֶּ֫בֶר לֹא מָצְאוּ אֶת־גְּוִיַּת אֲדוֹן יֵשׁוּעַ",
-      "after": "ובבאנה בַּקֶּ֫בֶר לֹא מָצְאוּ אֶת־גְּוִיַּת אֲדוֹן יֵשׁוּעַ׃",
+      "after": "ובבואנה בַּקֶּ֫בֶר לֹא מָצְאוּ אֶת־גְּוִיַּת אֲדוֹן יֵשׁוּעַ׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -267901,8 +268031,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads ובבאנה בקבר and ends with אדון ישוע׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "ובבאנה בַּקֶּ֫בֶר לֹא מָצְאוּ אֶת־גְּוִיַּת אֲדוֹן יֵשׁוּעַ׃",
+          "after": "ובבואנה בַּקֶּ֫בֶר לֹא מָצְאוּ אֶת־גְּוִיַּת אֲדוֹן יֵשׁוּעַ׃",
+          "evidence": "The letter bearing the holam stands between the second bet and aleph. Nun precedes the final he.",
+          "reviewed_finding_ids": [
+            "hutter:0b8c6477a8f3177a"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00850.jpg",
+        "sha256": "af861fb976fa6055e12147fc6988ac9ac1b8df9bb423e719451e5c17918a6945"
+      }
     },
     {
       "issue": 157,
@@ -268304,7 +268447,7 @@
       },
       "source_image_sha256": "7a54414601359f0ebda3abe2c6d6684065a690eccc42b1f0fc65c025d553ae2d",
       "before": "עוֹדְנָה מְמַלְּלִם וְנַעֲשִׂים אִישׁ נִקְרַב יֵשׁוּעַ גַּם הוּא וַיֵּהָלֵךְ אוֹתָם",
-      "after": "ויהי־כמללם ובקשם אִישׁ לאיש ויקרב יֵשׁוּעַ גַּם הוּא וילך איתם׃",
+      "after": "ויהי־כמללם ובבעותם אִישׁ לאיש ויקרב יֵשׁוּעַ גַּם הוּא ויתהלך אתם׃",
       "review_status": "letters_confirmed",
       "reviewer": "Codex (Codex-reviewed)",
       "confidence": "high",
@@ -268321,8 +268464,21 @@
         {
           "error_class": "pointing_unverified",
           "evidence": "The printed text reads ויהי־כמללם ובקשם איש and ends with וילך איתם׃ The pointing remains unverified."
+        },
+        {
+          "error_class": "wrong_letters",
+          "before": "ויהי־כמללם ובקשם אִישׁ לאיש ויקרב יֵשׁוּעַ גַּם הוּא וילך איתם׃",
+          "after": "ויהי־כמללם ובבעותם אִישׁ לאיש ויקרב יֵשׁוּעַ גַּם הוּא ויתהלך אתם׃",
+          "evidence": "The last line has tav and he before lamed in ויתהלך and no yod between aleph and tav in אתם. Line one has two successive bets followed by ayin and an outlined vav in ובבעותם.",
+          "reviewed_finding_ids": [
+            "hutter:323d73f4fb8e4e4a"
+          ]
         }
-      ]
+      ],
+      "mdz": {
+        "page": "00854.jpg",
+        "sha256": "7628ee33ee7a68af8ba5361321fc97a1410b0fce22589b81485b27514ab18540"
+      }
     },
     {
       "issue": 157,

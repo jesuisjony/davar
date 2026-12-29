@@ -1442,8 +1442,12 @@
         "path": "hebrew/matthew/000018.png",
         "sha256": "395b6989ed19f371071515a83dc7ad15643f1f5da11b112fe23f7316aec7e236"
       },
-      "rationale": "The printed text reads שוה תשובה׃ and ends with שוה תשובה׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "A dot appears in pe of פרי. The space between the bowls of shin and the raised type above it makes the full pointing of שוה uncertain.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00038.jpg",
+        "sha256": "f4534bc4d2762653971b441970545b57386f4ac10085b632841d3093127500e8"
+      }
     },
     {
       "chapter": 3,
@@ -1456,8 +1460,12 @@
         "path": "hebrew/matthew/000018.png",
         "sha256": "395b6989ed19f371071515a83dc7ad15643f1f5da11b112fe23f7316aec7e236"
       },
-      "rationale": "The printed text reads שוה תשובה׃ and ends with שוה תשובה׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "A dot appears in pe of פרי. The space between the bowls of shin and the raised type above it makes the full pointing of שוה uncertain.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00038.jpg",
+        "sha256": "f4534bc4d2762653971b441970545b57386f4ac10085b632841d3093127500e8"
+      }
     },
     {
       "chapter": 3,
@@ -1764,8 +1772,12 @@
         "path": "hebrew/matthew/000022.png",
         "sha256": "96ff1c3ff474d398342f2cb42dcfd58acd94cbc98f679f963809674708b99ada"
       },
-      "rationale": "The printed text reads וכאשר צם ארבעים and ends with אז רעב׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads וכאשר. The alternate OCR reads ובאשר. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00050.jpg",
+        "sha256": "41f8708e95067dab06a72f2fe2f1d5f9d5eea83f6a02dfbce9c7d9c02d362736"
+      }
     },
     {
       "chapter": 4,
@@ -1988,8 +2000,12 @@
         "path": "hebrew/matthew/000024.png",
         "sha256": "9a7e339ea9e0b39134b8fcd67050dbbbf8a0c5ae6e927a4d15eeecfcb56be704"
       },
-      "rationale": "The first line repeats לך לך after ישוע. The next line begins אחרי השטן. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints לך לך. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00052.jpg",
+        "sha256": "30c7cc7b0106bf65823f92a32129111b629bdd9c7ee29057d2a23583dbadc003"
+      }
     },
     {
       "chapter": 4,
@@ -2086,8 +2102,12 @@
         "path": "hebrew/matthew/000024.png",
         "sha256": "9a7e339ea9e0b39134b8fcd67050dbbbf8a0c5ae6e927a4d15eeecfcb56be704"
       },
-      "rationale": "The printed text reads בגבול זבלון ונפתלי׃ and ends with זבלון ונפתלי׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads ויעזוב. The alternate OCR reads ויעזב. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00052.jpg",
+        "sha256": "30c7cc7b0106bf65823f92a32129111b629bdd9c7ee29057d2a23583dbadc003"
+      }
     },
     {
       "chapter": 4,
@@ -2114,8 +2134,12 @@
         "path": "hebrew/matthew/000024.png",
         "sha256": "9a7e339ea9e0b39134b8fcd67050dbbbf8a0c5ae6e927a4d15eeecfcb56be704"
       },
-      "rationale": "The printed text reads להמלא הנאמר and ends with הנביא לאמר׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads להמלא. The alternate OCR reads למלא. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00052.jpg",
+        "sha256": "30c7cc7b0106bf65823f92a32129111b629bdd9c7ee29057d2a23583dbadc003"
+      }
     },
     {
       "chapter": 4,
@@ -2422,8 +2446,12 @@
         "path": "hebrew/matthew/000028.png",
         "sha256": "c941b704ed98d4722ec9d58b4db9dbf695990c80f42b800f4dacc647d98fba9f"
       },
-      "rationale": "The printed text reads אחריו עם רב מגלילה and ends with ומעבר הירדן׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads ויבואו. The alternate OCR reads ויבאו. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00054.jpg",
+        "sha256": "b43de5d21cdc6eb0365d4a39ac541c80736cd166c5bf462df59f5a1b0e3bcb52"
+      }
     },
     {
       "chapter": 5,
@@ -2912,8 +2940,12 @@
         "path": "hebrew/matthew/000032.png",
         "sha256": "3d163365d0af8c194ad8ea3bf613bfbc2c1e0725d879cc30884e1dd21115a7e2"
       },
-      "rationale": "The first two words are אמן אמן before אמר אנכי לכם. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints אמן אמן. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00058.jpg",
+        "sha256": "2530caba28fce7a805af614a574522e26ab7dc0e6f8344da714749f468216dd2"
+      }
     },
     {
       "chapter": 5,
@@ -2926,8 +2958,12 @@
         "path": "hebrew/matthew/000032.png",
         "sha256": "3d163365d0af8c194ad8ea3bf613bfbc2c1e0725d879cc30884e1dd21115a7e2"
       },
-      "rationale": "The first two words are אמן אמן before אמר אנכי לכם. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The disputed consonants read אנכי in the Hebrew column. Pointing is reviewed separately.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00058.jpg",
+        "sha256": "2530caba28fce7a805af614a574522e26ab7dc0e6f8344da714749f468216dd2"
+      }
     },
     {
       "chapter": 5,
@@ -2954,8 +2990,12 @@
         "path": "hebrew/matthew/000032.png",
         "sha256": "3d163365d0af8c194ad8ea3bf613bfbc2c1e0725d879cc30884e1dd21115a7e2"
       },
-      "rationale": "The printed text reads המבטל אחת מן־המצות הקטנות and ends with במלכות השמים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads וכל. The alternate OCR reads כל. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00058.jpg",
+        "sha256": "2530caba28fce7a805af614a574522e26ab7dc0e6f8344da714749f468216dd2"
+      }
     },
     {
       "chapter": 5,
@@ -3458,8 +3498,12 @@
         "path": "hebrew/matthew/000038.png",
         "sha256": "85d2b5e91a661193de0775439f147cd7255e75c986c782ea0996ca26a8e51e99"
       },
-      "rationale": "The first line repeats כן כן and ends with אין. The next line starts with a second אין. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints כן כן and אין אין. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00064.jpg",
+        "sha256": "ab2349829447ab0970396a84dcb88d19dcf386653122ee3949e181af98268ec5"
+      }
     },
     {
       "chapter": 5,
@@ -3472,8 +3516,12 @@
         "path": "hebrew/matthew/000038.png",
         "sha256": "85d2b5e91a661193de0775439f147cd7255e75c986c782ea0996ca26a8e51e99"
       },
-      "rationale": "The first line repeats כן כן and ends with אין. The next line starts with a second אין. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The disputed consonants read אין וכל in the Hebrew column. Pointing is reviewed separately.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00064.jpg",
+        "sha256": "ab2349829447ab0970396a84dcb88d19dcf386653122ee3949e181af98268ec5"
+      }
     },
     {
       "chapter": 5,
@@ -3500,8 +3548,12 @@
         "path": "hebrew/matthew/000038.png",
         "sha256": "85d2b5e91a661193de0775439f147cd7255e75c986c782ea0996ca26a8e51e99"
       },
-      "rationale": "The printed text reads תחת שן׃ and ends with תחת שן׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "A sof pasuq follows the second שן.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00064.jpg",
+        "sha256": "ab2349829447ab0970396a84dcb88d19dcf386653122ee3949e181af98268ec5"
+      }
     },
     {
       "chapter": 5,
@@ -4746,8 +4798,12 @@
         "path": "hebrew/matthew/000050.png",
         "sha256": "7cc7b4ff1d849dbb29c789aacb4abf3b2446ad5ffbdc4442c0b0737a6f00d87a"
       },
-      "rationale": "The printed text reads אל־תשפטו ולא־תשפטו׃ and ends with אל־תשפטו ולא־תשפטו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "Both maqafs and the final sof pasuq are clear. The cluster on shin in the second verb does not securely distinguish every dot.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00076.jpg",
+        "sha256": "3a1336d32eb2579b6d24c788551d70c096e8f965ac3cae6a0693b004e93eac28"
+      }
     },
     {
       "chapter": 7,
@@ -4760,8 +4816,12 @@
         "path": "hebrew/matthew/000050.png",
         "sha256": "7cc7b4ff1d849dbb29c789aacb4abf3b2446ad5ffbdc4442c0b0737a6f00d87a"
       },
-      "rationale": "The printed text reads אל־תשפטו ולא־תשפטו׃ and ends with אל־תשפטו ולא־תשפטו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "Both maqafs and the final sof pasuq are clear. The cluster on shin in the second verb does not securely distinguish every dot.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00076.jpg",
+        "sha256": "3a1336d32eb2579b6d24c788551d70c096e8f965ac3cae6a0693b004e93eac28"
+      }
     },
     {
       "chapter": 7,
@@ -5320,8 +5380,12 @@
         "path": "hebrew/matthew/000056.png",
         "sha256": "23528ddca8f7012c2f1b5274b457fb8f9e96ff2f9290423ad9881a40ec6d1c4c"
       },
-      "rationale": "The first line ends אדני and the next begins אדני יבוא. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints אדני אדני. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00082.jpg",
+        "sha256": "22bcd59a0a0902c71f288e9ca2effb119339b4c8dcd898aaf6c3b7cbcb4bfc0e"
+      }
     },
     {
       "chapter": 7,
@@ -5334,8 +5398,12 @@
         "path": "hebrew/matthew/000056.png",
         "sha256": "23528ddca8f7012c2f1b5274b457fb8f9e96ff2f9290423ad9881a40ec6d1c4c"
       },
-      "rationale": "The first line ends אדני and the next begins אדני יבוא. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The disputed consonants read אומר אלי אדני אדני יבוא in the Hebrew column. Pointing is reviewed separately.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00082.jpg",
+        "sha256": "22bcd59a0a0902c71f288e9ca2effb119339b4c8dcd898aaf6c3b7cbcb4bfc0e"
+      }
     },
     {
       "chapter": 7,
@@ -5362,8 +5430,12 @@
         "path": "hebrew/matthew/000056.png",
         "sha256": "23528ddca8f7012c2f1b5274b457fb8f9e96ff2f9290423ad9881a40ec6d1c4c"
       },
-      "rationale": "The second line starts אדני אדני before הלא בשמך. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints אדני אדני. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00082.jpg",
+        "sha256": "22bcd59a0a0902c71f288e9ca2effb119339b4c8dcd898aaf6c3b7cbcb4bfc0e"
+      }
     },
     {
       "chapter": 7,
@@ -5544,8 +5616,12 @@
         "path": "hebrew/matthew/000058.png",
         "sha256": "59d2634ad28aca7c14064b75cae2e1ed9d59c4d20f5da0c2cf7854aa9d596f91"
       },
-      "rationale": "The printed text reads ויהי־ככלות ישוע and ends with העם על־תלמודו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads תלמודו. The alternate OCR reads תלמדו. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00084.jpg",
+        "sha256": "202bd9080a74b28a47e7bda360844e8af398b748d28c566f41cc53de4f1c3aa5"
+      }
     },
     {
       "chapter": 7,
@@ -5684,8 +5760,12 @@
         "path": "hebrew/matthew/000060.png",
         "sha256": "e602acc4b5f262a5b36194613788b5dfb9c06898dc0c8aab951cd70067075dfe"
       },
-      "rationale": "The second line prints לך לך after כי־אם. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints לך לך. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00086.jpg",
+        "sha256": "279092394a6e5c018d7a09ae6b58dfd5da759eeb9196d86a44f580559d568dc4"
+      }
     },
     {
       "chapter": 8,
@@ -5782,8 +5862,12 @@
         "path": "hebrew/matthew/000060.png",
         "sha256": "e602acc4b5f262a5b36194613788b5dfb9c06898dc0c8aab951cd70067075dfe"
       },
-      "rationale": "The printed text reads אני אבא וארפא and ends with וארפא אותו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads אותו. The alternate OCR reads אתו. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00086.jpg",
+        "sha256": "279092394a6e5c018d7a09ae6b58dfd5da759eeb9196d86a44f580559d568dc4"
+      }
     },
     {
       "chapter": 8,
@@ -5838,8 +5922,12 @@
         "path": "hebrew/matthew/000062.png",
         "sha256": "bb0faaadea5fcbaf80ad2ce4dc3ee6e5b89093707c7cfd9f0ad1baa38e9b373d"
       },
-      "rationale": "Page 62 repeats לך לך between לזה and וילך. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints לך לך. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00088.jpg",
+        "sha256": "1da8a7d35bf911855ca8e0e407517fa22fde67ffb3e3afb96d5da7a10c88416b"
+      }
     },
     {
       "chapter": 8,
@@ -5852,8 +5940,12 @@
         "path": "hebrew/matthew/000062.png",
         "sha256": "bb0faaadea5fcbaf80ad2ce4dc3ee6e5b89093707c7cfd9f0ad1baa38e9b373d"
       },
-      "rationale": "Page 62 repeats לך לך between לזה and וילך. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The disputed consonants read לזה לך לך וילך in the Hebrew column. Pointing is reviewed separately.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00088.jpg",
+        "sha256": "1da8a7d35bf911855ca8e0e407517fa22fde67ffb3e3afb96d5da7a10c88416b"
+      }
     },
     {
       "chapter": 8,
@@ -6440,8 +6532,12 @@
         "path": "hebrew/matthew/000068.png",
         "sha256": "ab19d82c5669d36abbfe0ced6d3b1a94b91652af10f251af37ead2f0f9bd8717"
       },
-      "rationale": "The printed text reads ויהי־רחוק מהם עדר and ends with רבים רועה׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads רועה. The alternate OCR reads רעה. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00094.jpg",
+        "sha256": "127d86c4d4ce3b029394e7d0ca5bfe6ae891c8c656211779183df7fd76d92a8d"
+      }
     },
     {
       "chapter": 8,
@@ -6930,8 +7026,12 @@
         "path": "hebrew/matthew/000072.png",
         "sha256": "8f7a1be62c4dad6c9840db108c94e68facf82a0c27ed757720a89cc9673d0e01"
       },
-      "rationale": "The printed text reads ותלמידיך לא צמו׃ and ends with לא צמו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads צמו. The alternate OCR reads צמים. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00098.jpg",
+        "sha256": "ca4a870bfbfa32d43e5d0874e7e0328f83a8fd9d31679403554a40b32f10bc6a"
+      }
     },
     {
       "chapter": 9,
@@ -7476,8 +7576,12 @@
         "path": "hebrew/matthew/000078.png",
         "sha256": "c4d1546e5a5e39b4d65eb62d6e77baf13c4b726b3931c482918cbe9c9589761d"
       },
-      "rationale": "The first line below verse 33 reads והמפרשים אמרו בשר. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads והמפרשים. The alternate OCR reads והפרושים. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00104.jpg",
+        "sha256": "5f9560220d6962f5c95fea5d4f6c90740607614ecf920496a239452b5cdcc5ff"
+      }
     },
     {
       "chapter": 9,
@@ -8680,8 +8784,12 @@
         "path": "hebrew/matthew/000090.png",
         "sha256": "dec80c177bacd928cfe75da7d956978bf2a4fc85c8ffd8f0465761d3ce1d44b4"
       },
-      "rationale": "The printed text reads את־נפשו למעני ימצאנה׃ and ends with למעני ימצאנה׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads ימצאנה. The alternate OCR reads ימצאה. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00116.jpg",
+        "sha256": "fb6890dd8f651c4eaced0c47015cba8055e9b69d4310389273a1f118b3c774c5"
+      }
     },
     {
       "chapter": 10,
@@ -9856,8 +9964,12 @@
         "path": "hebrew/matthew/000102.png",
         "sha256": "f0e782c4963a9411fff4273ef591153f22e72d8b26d7857b8a3499ab688cb6fb"
       },
-      "rationale": "The printed text reads ויבא בבית כנשתם׃ and ends with בבית כנשתם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads כנשתם. The alternate OCR reads כנסתם. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00128.jpg",
+        "sha256": "701cfa86236764eacf1903b53b5ea39704260760f726857cd80dbd394c57f08f"
+      }
     },
     {
       "chapter": 12,
@@ -10038,8 +10150,12 @@
         "path": "hebrew/matthew/000104.png",
         "sha256": "3291855909c679adef5ba4826a0ffbbce2c64cb8c558e49218b5d807e0ebd8bc"
       },
-      "rationale": "The short line reads ויצום פן יגלוהו with a visible dagesh and segol on the pe of פן. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The middle word has a dotted pe and segol. The sparse marks around the final he and vav of יגלוהו do not secure the complete pointing.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00130.jpg",
+        "sha256": "26656a0df0619a08d05e668b402d41e51939f785f29728352f76014b4a23d218"
+      }
     },
     {
       "chapter": 12,
@@ -10052,8 +10168,12 @@
         "path": "hebrew/matthew/000104.png",
         "sha256": "3291855909c679adef5ba4826a0ffbbce2c64cb8c558e49218b5d807e0ebd8bc"
       },
-      "rationale": "The short line reads ויצום פן יגלוהו with a visible dagesh and segol on the pe of פן. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The middle word begins with pe, not mem. The final word starts with yod. The printed consonants read ויצום פן יגלוהו.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00130.jpg",
+        "sha256": "26656a0df0619a08d05e668b402d41e51939f785f29728352f76014b4a23d218"
+      }
     },
     {
       "chapter": 12,
@@ -10227,29 +10347,37 @@
       "chapter": 12,
       "verse": 23,
       "finding_id": "hutter:aff2bdd390128bbb",
-      "text_sha256": "d52f49464c209ab7becc45ef9cb2fe2a4c264638e1e5c4976f35a177a20cc07f",
+      "text_sha256": "64e46fc1fb14a318f8ab4abb7dab8f14db40f72641bd48f448088b626c7525b7",
       "error_class": "pointing_unverified",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000106.png",
         "sha256": "52a39477f04dd85aeae365f6b2b891558f8c848e9ad922960e5f75da41730be0"
       },
-      "rationale": "The second line reads הלא זה הוא בן דוד. The print has only one הוא. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "Only one tav appears between the initial vav and pe. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00132.jpg",
+        "sha256": "f6e61c802a3472a0a457c608e0ebd95586883d91e93bd198a34523cdd39ba611"
+      }
     },
     {
       "chapter": 12,
       "verse": 23,
       "finding_id": "hutter:fdad52e0a81c99a9",
-      "text_sha256": "d52f49464c209ab7becc45ef9cb2fe2a4c264638e1e5c4976f35a177a20cc07f",
+      "text_sha256": "64e46fc1fb14a318f8ab4abb7dab8f14db40f72641bd48f448088b626c7525b7",
       "error_class": "ocr_disagreement",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000106.png",
         "sha256": "52a39477f04dd85aeae365f6b2b891558f8c848e9ad922960e5f75da41730be0"
       },
-      "rationale": "The second line reads הלא זה הוא בן דוד. The print has only one הוא. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "Only one tav appears between the initial vav and pe. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00132.jpg",
+        "sha256": "f6e61c802a3472a0a457c608e0ebd95586883d91e93bd198a34523cdd39ba611"
+      }
     },
     {
       "chapter": 12,
@@ -11116,8 +11244,12 @@
         "path": "hebrew/matthew/000116.png",
         "sha256": "db7ee5aaa052f7589ee80df14ac7d3a88d71a572794f0ddd4390cda8e5df85e0"
       },
-      "rationale": "The printed text reads השמים ויאכל אותם׃ and ends with ויאכל אותם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads אותם. The alternate OCR reads אתם. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00142.jpg",
+        "sha256": "1ec8245ad4be6d1edfe42d44b5eee170b10c07874f041126c7828fe6a5de2171"
+      }
     },
     {
       "chapter": 13,
@@ -11508,8 +11640,12 @@
         "path": "hebrew/matthew/000120.png",
         "sha256": "5daf8d801217ea2576dd16d491f9ee1e832c675cb5f1bf14ce3ca149ce8744b6"
       },
-      "rationale": "The printed text reads את־משל הזורע׃ and ends with את־משל הזורע׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads הזורע. The alternate OCR reads הזרע. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00146.jpg",
+        "sha256": "0853bf8111ccf6fe9693b990141b2bc48e9ba5dff02a6fae307525885ad0ad91"
+      }
     },
     {
       "chapter": 13,
@@ -11984,8 +12120,12 @@
         "path": "hebrew/matthew/000126.png",
         "sha256": "abde16302f5913e1ff4be5a50e698c4a9301f32872f96a8c69dfd638e3af4826"
       },
-      "rationale": "The printed text reads אשר נאמר בנביא לאמר and ends with מני קדם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads להמלא. The alternate OCR reads למלא. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00152.jpg",
+        "sha256": "4602c780ba6929c05b8fd70c21c1e5beb9c8ba1f2de78134d4147921b890998b"
+      }
     },
     {
       "chapter": 13,
@@ -12159,29 +12299,37 @@
       "chapter": 13,
       "verse": 42,
       "finding_id": "hutter:6e0c599076bc91ca",
-      "text_sha256": "8178893aeccedb3baf5c5bfc74856ba27b49c35a3a6dd1af19254ad2bd3c28cc",
+      "text_sha256": "e9343e4244f1e8acfddd47ebb76249b80ef635c5192a58bbb2cf4af848a47065",
       "error_class": "pointing_unverified",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000128.png",
         "sha256": "2a2016a833fc5799a975c16997eff0767204604453e5c7f375e1b83cf3247154"
       },
-      "rationale": "The printed text reads וישלכו אל־תנור and ends with וחרוק שנים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The outlined final mem closes the verb before אל־תנור. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00154.jpg",
+        "sha256": "0dc1da51a3f002ac61ef06e8ceb107251d844d90be147e18a006698f0b4f2121"
+      }
     },
     {
       "chapter": 13,
       "verse": 42,
       "finding_id": "hutter:8cec31e70731c88c",
-      "text_sha256": "8178893aeccedb3baf5c5bfc74856ba27b49c35a3a6dd1af19254ad2bd3c28cc",
+      "text_sha256": "e9343e4244f1e8acfddd47ebb76249b80ef635c5192a58bbb2cf4af848a47065",
       "error_class": "ocr_disagreement",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000128.png",
         "sha256": "2a2016a833fc5799a975c16997eff0767204604453e5c7f375e1b83cf3247154"
       },
-      "rationale": "The printed text reads וישלכו אל־תנור and ends with וחרוק שנים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The outlined final mem closes the verb before אל־תנור. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00154.jpg",
+        "sha256": "0dc1da51a3f002ac61ef06e8ceb107251d844d90be147e18a006698f0b4f2121"
+      }
     },
     {
       "chapter": 13,
@@ -12908,8 +13056,12 @@
         "path": "hebrew/matthew/000134.png",
         "sha256": "22c198542caec61fcf3581defe631ca4409f60df4e544a8ec7e9c1132ae8e394"
       },
-      "rationale": "The printed text reads וישלח וישא את־ראש מעל־יוחנן and ends with בבית הסוהר׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads הסוהר. The alternate OCR reads הסהר. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00160.jpg",
+        "sha256": "8dac3c27b2296bb9bdf975b989132901d18677995a0ddec50205bd7827db4106"
+      }
     },
     {
       "chapter": 14,
@@ -13216,8 +13368,12 @@
         "path": "hebrew/matthew/000138.png",
         "sha256": "4b41d61316aa1967f6908e8644512a8177e975fd10ff6be275eb5731e40c6f8e"
       },
-      "rationale": "The printed text reads איש בלתי הנשים והטף׃ and ends with הנשים והטף׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads והאוכלים. The alternate OCR reads והאכלים. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00164.jpg",
+        "sha256": "215af354b37e3bce59ab65415bda9d66ad9e078bcc0b06915a5d352aa25fcae7"
+      }
     },
     {
       "chapter": 14,
@@ -14112,8 +14268,12 @@
         "path": "hebrew/matthew/000146.png",
         "sha256": "187740f0587cee1f965ed69125ea219a878ad2ac7a2091f06ad142a1db072586"
       },
-      "rationale": "The printed text reads אל־הבטן ובמחרא ישלח׃ and ends with ובמחרא ישלח׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads ישלח. The alternate OCR reads ישלך. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00172.jpg",
+        "sha256": "ac5a78fcba200d7a0054fccbf6501a3a7501437e0de98db91d7b808eca43aaeb"
+      }
     },
     {
       "chapter": 15,
@@ -14616,8 +14776,12 @@
         "path": "hebrew/matthew/000150.png",
         "sha256": "f4ef9ee4df35b532150b4098866ff29e8279abea4e2552a676b7b301d4fe18b7"
       },
-      "rationale": "The printed text reads ויצעק את־העם and ends with לשבת על־הארץ׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads ויצעק. The alternate OCR reads ויצו. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00176.jpg",
+        "sha256": "5b92d90236ce698f6443fdbc7d9abe465d01d73cd3735b1ab1d98b093b0345b0"
+      }
     },
     {
       "chapter": 15,
@@ -15372,8 +15536,12 @@
         "path": "hebrew/matthew/000158.png",
         "sha256": "e9c21ff93e0e95b286ec28b2ca751387c03487d7f146000d1ed1e45ef7e2f56d"
       },
-      "rationale": "The first Hebrew line ends לכיפה לך לך. The following line starts אחרי השטן. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints לך לך. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00184.jpg",
+        "sha256": "dffdfb16b37765b0b9a3beaccff7eb1a028383e69f98c62700f9d2b0f26ebc98"
+      }
     },
     {
       "chapter": 16,
@@ -15498,8 +15666,12 @@
         "path": "hebrew/matthew/000160.png",
         "sha256": "1dae49bd6758f6a15b73f568ee90d5533952ea08a67e99971fbfa3c1f65fee85"
       },
-      "rationale": "The printed text reads אביו את המלאכים ואז and ends with לאיש כמעשיו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads כמעשיו. The alternate OCR reads כמעשיהו. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00186.jpg",
+        "sha256": "69519dde8ac8bee886f4c9fab742f77fb38f6557afbda3f3c8f9537fea8e330f"
+      }
     },
     {
       "chapter": 16,
@@ -16170,8 +16342,12 @@
         "path": "hebrew/matthew/000166.png",
         "sha256": "90e1b29b13a8f768ea19deefa895f5a8a91693214bb0e5810604e2441c1c1dc6"
       },
-      "rationale": "The printed text reads ויהרגוהו וביום and ends with ויתעצבו מאד׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads ויהרגוהו. The alternate OCR reads והמיתוהו. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00192.jpg",
+        "sha256": "a3d6e2b5a5063e4e03ad2e4c3b82ed6a0a65a146c34911fe7e6ac412b2987f46"
+      }
     },
     {
       "chapter": 17,
@@ -16226,8 +16402,12 @@
         "path": "hebrew/matthew/000168.png",
         "sha256": "b39d18c766c0a507e027b4bb996a543407a4d785b5e7bd6e49abcdc8b061a882"
       },
-      "rationale": "The printed text reads ויאמר גם וכאשר בא and ends with או מן־הנכריים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads הנכריים. The alternate OCR reads הנכרים. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00194.jpg",
+        "sha256": "16a58cddb05ea829337245f3b41facf520a2ce560bb5316841472f79e53087da"
+      }
     },
     {
       "chapter": 17,
@@ -16590,8 +16770,12 @@
         "path": "hebrew/matthew/000172.png",
         "sha256": "3e571eb294001b08b5fed0cb3ca47f0f9c323232e8b286eca289ea85012296ff"
       },
-      "rationale": "The printed text reads להושיע את־האובד׃ and ends with להושיע את־האובד׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads האובד. The alternate OCR reads האבד. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00198.jpg",
+        "sha256": "0015778cbade2c232bfcfdd2412616b33dce4f079374d05adfd5384e0fb11d55"
+      }
     },
     {
       "chapter": 18,
@@ -16625,29 +16809,37 @@
       "chapter": 18,
       "verse": 13,
       "finding_id": "hutter:3fdc7d2c96fa8840",
-      "text_sha256": "3f0a8ffde731ef6a3e578ef7700bc515c0c6c4ee745d71b815d5fe5b85c15acd",
+      "text_sha256": "6c978a0689344435b3dca470d7f296ad8a3d985fad4bcbd3172b50444865a7c2",
       "error_class": "pointing_unverified",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000172.png",
         "sha256": "3e571eb294001b08b5fed0cb3ca47f0f9c323232e8b286eca289ea85012296ff"
       },
-      "rationale": "The printed text reads עליה יותר מתשעים ותשע אשר and ends with לא תעו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "A short yod follows the initial vav. Another precedes the maqaf before אם. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00198.jpg",
+        "sha256": "0015778cbade2c232bfcfdd2412616b33dce4f079374d05adfd5384e0fb11d55"
+      }
     },
     {
       "chapter": 18,
       "verse": 13,
-      "finding_id": "hutter:e04b2c3dff6899e8",
-      "text_sha256": "3f0a8ffde731ef6a3e578ef7700bc515c0c6c4ee745d71b815d5fe5b85c15acd",
-      "error_class": "ocr_disagreement",
+      "finding_id": "hutter:1eddc18d916f5c73",
+      "text_sha256": "6c978a0689344435b3dca470d7f296ad8a3d985fad4bcbd3172b50444865a7c2",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000172.png",
         "sha256": "3e571eb294001b08b5fed0cb3ca47f0f9c323232e8b286eca289ea85012296ff"
       },
-      "rationale": "The printed text reads עליה יותר מתשעים ותשע אשר and ends with לא תעו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "A short yod follows the initial vav. Another precedes the maqaf before אם. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00198.jpg",
+        "sha256": "0015778cbade2c232bfcfdd2412616b33dce4f079374d05adfd5384e0fb11d55"
+      }
     },
     {
       "chapter": 18,
@@ -17262,8 +17454,12 @@
         "path": "hebrew/matthew/000178.png",
         "sha256": "d0622fd0e5f2eb2e1ad2681f53b262ab5087d1d1f69fe45d487061419c890abb"
       },
-      "rationale": "The printed text reads וככה אבי and ends with מלבבכם את־שגיאותם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads שגיאותם. The alternate OCR reads משאותם. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00204.jpg",
+        "sha256": "3c68c5401138ea48b47640288fe264d22f29890521f9145de8b6c9cdce1cb952"
+      }
     },
     {
       "chapter": 19,
@@ -17458,8 +17654,12 @@
         "path": "hebrew/matthew/000180.png",
         "sha256": "d2c0682bf72c6766e81bed19f9d2f168cc6f82e4a93b36745e1be6f23bbc48c5"
       },
-      "rationale": "The printed text reads כריתות ולשלח אותה׃ and ends with ולשלח אותה׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads אותה. The alternate OCR reads אתה. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00206.jpg",
+        "sha256": "54ddb91a7a3484c09a5162aadb3e9403c438b545cc6f8f6f06c456a3bd380d0b"
+      }
     },
     {
       "chapter": 19,
@@ -17682,8 +17882,12 @@
         "path": "hebrew/matthew/000184.png",
         "sha256": "d56674f61de33eb148c021b47f87518241d6d66d1fedb2210190a9cf7ac4c9cd"
       },
-      "rationale": "The printed text reads וכאשר שם עליהם and ends with וילך משם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads וכאשר. The alternate OCR reads ובאשר. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00210.jpg",
+        "sha256": "499922241dfa997132eb55402de888e164b653d14ca647d0b9dc0225c76b40d7"
+      }
     },
     {
       "chapter": 19,
@@ -18165,29 +18369,37 @@
       "chapter": 20,
       "verse": 3,
       "finding_id": "hutter:f57f8cdcd8da6bc4",
-      "text_sha256": "9f25457a7e1274980b6df206fd7fefa404b7628192093c9c1a0f789e24890cff",
+      "text_sha256": "6002bc2d3b09230bc42e9f5e0034b91f77aaed7069380886c2f6929fc951090d",
       "error_class": "pointing_unverified",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000188.png",
         "sha256": "47213e8c81c83266e621108077dbf34dbf9abd91da8076d28da09203dcf87831"
       },
-      "rationale": "The printed text reads ויצא בשעה השלישית and ends with בשוק בטילים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "An outlined vav precedes bet at the end of the second line. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00214.jpg",
+        "sha256": "1e0fb0179e0887a507e42ec73a79eb7deef29fccbcf9c810b860045f0258693d"
+      }
     },
     {
       "chapter": 20,
       "verse": 3,
       "finding_id": "hutter:7f611259e2b7c4ec",
-      "text_sha256": "9f25457a7e1274980b6df206fd7fefa404b7628192093c9c1a0f789e24890cff",
+      "text_sha256": "6002bc2d3b09230bc42e9f5e0034b91f77aaed7069380886c2f6929fc951090d",
       "error_class": "ocr_disagreement",
       "reviewer": "Codex (Codex-reviewed)",
       "image": {
         "path": "hebrew/matthew/000188.png",
         "sha256": "47213e8c81c83266e621108077dbf34dbf9abd91da8076d28da09203dcf87831"
       },
-      "rationale": "The printed text reads ויצא בשעה השלישית and ends with בשוק בטילים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "An outlined vav precedes bet at the end of the second line. The disputed letters are repaired. The remaining marks have not been verified across the verse.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00214.jpg",
+        "sha256": "1e0fb0179e0887a507e42ec73a79eb7deef29fccbcf9c810b860045f0258693d"
+      }
     },
     {
       "chapter": 20,
@@ -18354,8 +18566,12 @@
         "path": "hebrew/matthew/000190.png",
         "sha256": "305b920e94b2db1470a57eeb6ed5e364c1d95dc2a686604d8ff12c97f5c3349b"
       },
-      "rationale": "The second line prints איש איש between באו and את־זוזתו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints איש איש. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00216.jpg",
+        "sha256": "d3ba73387e30b09cdcec0a89bedf0bc14204ee475a41cbe0c78441f349afee23"
+      }
     },
     {
       "chapter": 20,
@@ -19460,8 +19676,12 @@
         "path": "hebrew/matthew/000202.png",
         "sha256": "76fcfb8e9d3545f51ace8fda87ddfe608cdbe5680038656581faaa9b7aee7af1"
       },
-      "rationale": "The printed text reads וירפא אותם׃ and ends with וירפא אותם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads אותם. The alternate OCR reads אתם. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00228.jpg",
+        "sha256": "dd7519bb28a6142aec631ed26fad3da5f290efa87ab8555d08331a514ff9a8a3"
+      }
     },
     {
       "chapter": 21,
@@ -20902,8 +21122,12 @@
         "path": "hebrew/matthew/000216.png",
         "sha256": "ff2d48d5294a87c166f4c923bf3d04fd527c7255ae932745beee0236bba0716b"
       },
-      "rationale": "The printed text reads למי יש־הצלם הזה and ends with הזה והכתבה׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads והכתבה. The alternate OCR reads והמכתב. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00242.jpg",
+        "sha256": "c347981699fb32ac6b5f96bb0a6b366bd282ff58bb268933f01af34bb5320d6a"
+      }
     },
     {
       "chapter": 22,
@@ -21266,8 +21490,12 @@
         "path": "hebrew/matthew/000220.png",
         "sha256": "5d39f56ee01eb4ddca54cb53cd5e8498926e30ed8476d09e6912bc2055bff77e"
       },
-      "rationale": "The printed text reads העם תמהו על־תלמודו׃ and ends with תמהו על־תלמודו׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads וכאשר. The alternate OCR reads ובאשר. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00246.jpg",
+        "sha256": "c2d4238d9b54c01167ba72fead043bd953052fffed9c1d0f835a660d8f49398e"
+      }
     },
     {
       "chapter": 22,
@@ -21672,8 +21900,12 @@
         "path": "hebrew/matthew/000222.png",
         "sha256": "759cb12730e02eb7a4b51d480cdcacef4dcffabe840459eb70442baf34014825"
       },
-      "rationale": "The printed text reads לאמר על־מושב משה and ends with הסופרים והמפרשים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads והמפרשים. The alternate OCR reads והפרושים. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00248.jpg",
+        "sha256": "db89a5499198bfda2372ac9f9ee51b43e89fb98546759fa780f27a8977e1d856"
+      }
     },
     {
       "chapter": 23,
@@ -21812,8 +22044,12 @@
         "path": "hebrew/matthew/000224.png",
         "sha256": "8f2940d0b5ed3ad78d90c07e94bab060ef8d3c98780a2ed50048a57d1ae6f5fb"
       },
-      "rationale": "The second Hebrew line reads מאנשים רבי רבי above the Spanish text. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints רבי רבי. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00250.jpg",
+        "sha256": "b2ca0781aa8857cd461219841304438e0879e4fe938a9e8d31c2d8df0242a681"
+      }
     },
     {
       "chapter": 23,
@@ -21826,8 +22062,12 @@
         "path": "hebrew/matthew/000224.png",
         "sha256": "8f2940d0b5ed3ad78d90c07e94bab060ef8d3c98780a2ed50048a57d1ae6f5fb"
       },
-      "rationale": "The second Hebrew line reads מאנשים רבי רבי above the Spanish text. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The disputed consonants read ברכות in the Hebrew column. Pointing is reviewed separately.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00250.jpg",
+        "sha256": "b2ca0781aa8857cd461219841304438e0879e4fe938a9e8d31c2d8df0242a681"
+      }
     },
     {
       "chapter": 23,
@@ -22078,8 +22318,12 @@
         "path": "hebrew/matthew/000226.png",
         "sha256": "7298042c88e984a5d5b0a05ddc35375dae59928f76c976745f90399c471ca093"
       },
-      "rationale": "The printed text reads בהיכל אינו מאומה ואשר and ends with הוא נחבל׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads נחבל. The alternate OCR reads נתחבל. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00252.jpg",
+        "sha256": "f70ff9be120ba5a87e3f0c4b1585da78fa3dee370ea04976ca469abb989db75d"
+      }
     },
     {
       "chapter": 23,
@@ -22302,8 +22546,12 @@
         "path": "hebrew/matthew/000228.png",
         "sha256": "d6afc3516ded261836c478f65a82e30497f355d2c7f09dab862b37d349c15823"
       },
-      "rationale": "The printed text reads את־בקא ותבלעו את־הגמל׃ and ends with ותבלעו את־הגמל׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads הגמל. The alternate OCR reads גמל. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00254.jpg",
+        "sha256": "57d9f4cf7c7438b4b9ccb43e253a9fb0eb97666cba71de7dcb8a3d5a40e5ef3b"
+      }
     },
     {
       "chapter": 23,
@@ -22666,8 +22914,12 @@
         "path": "hebrew/matthew/000232.png",
         "sha256": "ba4feddea0c78f42c578fd15d6dd9793aa0d7f053ead028d94dd5b6d0751ff6b"
       },
-      "rationale": "The first Hebrew line repeats ירושלים ירושלים before אשר. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints ירושלים ירושלים. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00258.jpg",
+        "sha256": "3e9c4ebfee06f7cbd744509fe38282360ca08f38c8715cac4ae26127bfe3575b"
+      }
     },
     {
       "chapter": 23,
@@ -22708,8 +22960,12 @@
         "path": "hebrew/matthew/000234.png",
         "sha256": "4b67038a340fec6f569db9bffb5156d51326c3cd8fa7e169ae4ad4e6bdab6e7a"
       },
-      "rationale": "The printed text reads ביתכם שומם׃ and ends with ביתכם שומם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads שומם. The alternate OCR reads שמם. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00260.jpg",
+        "sha256": "cc9c6e7c8f0ec97a9ad0558ff5e420a4164a4625312de2063b096449040fa324"
+      }
     },
     {
       "chapter": 23,
@@ -23408,8 +23664,12 @@
         "path": "hebrew/matthew/000240.png",
         "sha256": "6f7dde48fa66d1916c987cef2e3088f542e216519fafada789016d41b55cdd25"
       },
-      "rationale": "The printed text reads לאמר לכם׃ and ends with לאמר לכם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The dot under qof and the two points under lamed favor the alternate vowels. The top of dalet is too dark to distinguish the proposed dagesh reliably.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00266.jpg",
+        "sha256": "15826746089156748b0cf2e65b0df64f4789f48f2f5debb94c88363ccb80c135"
+      }
     },
     {
       "chapter": 24,
@@ -23422,8 +23682,12 @@
         "path": "hebrew/matthew/000240.png",
         "sha256": "6f7dde48fa66d1916c987cef2e3088f542e216519fafada789016d41b55cdd25"
       },
-      "rationale": "The printed text reads לאמר לכם׃ and ends with לאמר לכם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The dot under qof and the two points under lamed favor the alternate vowels. The top of dalet is too dark to distinguish the proposed dagesh reliably.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00266.jpg",
+        "sha256": "15826746089156748b0cf2e65b0df64f4789f48f2f5debb94c88363ccb80c135"
+      }
     },
     {
       "chapter": 24,
@@ -23590,8 +23854,12 @@
         "path": "hebrew/matthew/000242.png",
         "sha256": "3a2e65d8b652b7d56c74d9c3232910b590c7cc11dda52435da2506753ab491f2"
       },
-      "rationale": "The printed text reads השמים עד קצותם׃ and ends with עד קצותם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads קצותם. The alternate OCR reads קציהם. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00268.jpg",
+        "sha256": "16bce1b5bff53d63ed24c9f79cac202741583cef6b5fef15660c8ce2bf7ea40b"
+      }
     },
     {
       "chapter": 24,
@@ -23646,8 +23914,12 @@
         "path": "hebrew/matthew/000242.png",
         "sha256": "3a2e65d8b652b7d56c74d9c3232910b590c7cc11dda52435da2506753ab491f2"
       },
-      "rationale": "The printed text reads ככה גם and ends with הוא בדלתים׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads בדלתים. The alternate OCR reads בפתחים. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00268.jpg",
+        "sha256": "16bce1b5bff53d63ed24c9f79cac202741583cef6b5fef15660c8ce2bf7ea40b"
+      }
     },
     {
       "chapter": 24,
@@ -23856,8 +24128,12 @@
         "path": "hebrew/matthew/000244.png",
         "sha256": "aa91a9adfd5aaee99cb1507f5a9ba27b22c6f975266fbfa71ec87ef7c284d42b"
       },
-      "rationale": "The parenthesis starts with שנים בערש. Its last line reads אחד אחד ילקח ואחד יעזב. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints אחד אחד. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00270.jpg",
+        "sha256": "7b32189d494f91316d0124d41c622fc978dfb08880bcc3f57b8a9f1630b7d245"
+      }
     },
     {
       "chapter": 24,
@@ -24402,8 +24678,12 @@
         "path": "hebrew/matthew/000248.png",
         "sha256": "7c6f66a271db1db9a78d194fde40822d90eccf6c0a50c1775877db45214cfa9e"
       },
-      "rationale": "The middle line reads יספיק לנו לכן לכן לכנה. Both instances of לכן are printed. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints לכן לכן. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00274.jpg",
+        "sha256": "09a057bd47de20784b6a4e1b0e5360c7cfd9ec189614171fe99cc336e4e6f923"
+      }
     },
     {
       "chapter": 25,
@@ -24472,8 +24752,12 @@
         "path": "hebrew/matthew/000250.png",
         "sha256": "f5614aabe3baa432864d470672c5ad8b97314b1ec5373b11343f5604feb6436e"
       },
-      "rationale": "The second line repeats אדני אדני before פתח לנו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints אדני אדני. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00276.jpg",
+        "sha256": "9bfe382e3c73f2f34cec5b84d411d6f2d11bebb02d43865bc527653b2109d6e1"
+      }
     },
     {
       "chapter": 25,
@@ -24598,8 +24882,12 @@
         "path": "hebrew/matthew/000250.png",
         "sha256": "f5614aabe3baa432864d470672c5ad8b97314b1ec5373b11343f5604feb6436e"
       },
-      "rationale": "איש איש appears after אחת on the third Hebrew line. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints איש איש. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00276.jpg",
+        "sha256": "9bfe382e3c73f2f34cec5b84d411d6f2d11bebb02d43865bc527653b2109d6e1"
+      }
     },
     {
       "chapter": 25,
@@ -24612,8 +24900,12 @@
         "path": "hebrew/matthew/000250.png",
         "sha256": "f5614aabe3baa432864d470672c5ad8b97314b1ec5373b11343f5604feb6436e"
       },
-      "rationale": "איש איש appears after אחת on the third Hebrew line. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The disputed consonants read כחילו in the Hebrew column. Pointing is reviewed separately.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00276.jpg",
+        "sha256": "9bfe382e3c73f2f34cec5b84d411d6f2d11bebb02d43865bc527653b2109d6e1"
+      }
     },
     {
       "chapter": 25,
@@ -25172,8 +25464,12 @@
         "path": "hebrew/matthew/000256.png",
         "sha256": "162791966fa63e3f3db370216f1c746e328a1c27be99b1960baf5ab2cbd12f5e"
       },
-      "rationale": "The printed text reads כי רעבתי ותתנו and ends with הייתי ותאספונני׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads ותאספונני. The alternate OCR reads ותאספוני. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00282.jpg",
+        "sha256": "a194637640337904663e230d9a70a86cf0c40c07d161293ae893366694492ac8"
+      }
     },
     {
       "chapter": 25,
@@ -25368,8 +25664,12 @@
         "path": "hebrew/matthew/000258.png",
         "sha256": "8cb62a486cb2a1d4f7c81f90d4b9b7d07298237b1c92e7bf908a46f0c97dd327"
       },
-      "rationale": "The printed text reads ולא השקיתוני׃ and ends with ולא השקיתוני׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads השקיתוני. The alternate OCR reads השקיתני. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00284.jpg",
+        "sha256": "4d51e5c8f6ce2460e9d63733f6bc0326271799b6199c5300778695be5126ddaf"
+      }
     },
     {
       "chapter": 25,
@@ -25592,8 +25892,12 @@
         "path": "hebrew/matthew/000260.png",
         "sha256": "2e6f74323c060f3cfb1e1ac4697e3818629f914d761758f1d8cbe3fa46fc5451"
       },
-      "rationale": "The printed text reads ויועצו לתפש את־ישוע במרמה and ends with במרמה ולהרג׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads ולהרג. The alternate OCR reads ולהרגו. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00286.jpg",
+        "sha256": "1523bf446ad9c47a34311efd9ef1ab0de7397cde067d135de3b5c279c2bea396"
+      }
     },
     {
       "chapter": 26,
@@ -25648,8 +25952,12 @@
         "path": "hebrew/matthew/000260.png",
         "sha256": "2e6f74323c060f3cfb1e1ac4697e3818629f914d761758f1d8cbe3fa46fc5451"
       },
-      "rationale": "The printed text reads וכאשר היה ישוע and ends with שמעון המצורע׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads המצורע. The alternate OCR reads המצרע. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00286.jpg",
+        "sha256": "1523bf446ad9c47a34311efd9ef1ab0de7397cde067d135de3b5c279c2bea396"
+      }
     },
     {
       "chapter": 26,
@@ -26096,8 +26404,12 @@
         "path": "hebrew/matthew/000264.png",
         "sha256": "f474af823517fa38a657082a3d305d317da1bb7ca33a7a02751e509b34411578"
       },
-      "rationale": "The first line ends with איש. The second starts with איש מהם before לאמר אליו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints איש איש. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00290.jpg",
+        "sha256": "e3803ba8b5c22992556c87e06148424928a1179b085a4f5d8796e78eebc239c3"
+      }
     },
     {
       "chapter": 26,
@@ -26110,8 +26422,12 @@
         "path": "hebrew/matthew/000264.png",
         "sha256": "f474af823517fa38a657082a3d305d317da1bb7ca33a7a02751e509b34411578"
       },
-      "rationale": "The first line ends with איש. The second starts with איש מהם before לאמר אליו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The disputed consonants read ויעצבו in the Hebrew column. Pointing is reviewed separately.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00290.jpg",
+        "sha256": "e3803ba8b5c22992556c87e06148424928a1179b085a4f5d8796e78eebc239c3"
+      }
     },
     {
       "chapter": 26,
@@ -27118,8 +27434,12 @@
         "path": "hebrew/matthew/000276.png",
         "sha256": "a26dfd144dcf939cb7c96bdd5b71513c1e6a0d61f3c2b483e7b0c9d8c537c48a"
       },
-      "rationale": "The printed text reads הגדול ויבא ביתה וישב עם and ends with לראות את־הקץ׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads וכיפה. The alternate OCR reads ופטר. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00302.jpg",
+        "sha256": "47c1f3758a420f82836222a24750ee86331fe86df0d44cd02a9ce03fb157df1e"
+      }
     },
     {
       "chapter": 26,
@@ -28070,8 +28390,12 @@
         "path": "hebrew/matthew/000284.png",
         "sha256": "f80466caa56b8f111f850bf95ab4eca7abc2bf8a3aabc3e2617c68fcfaab19ff"
       },
-      "rationale": "The text reads כי־ידע כי בשנאה מסרו with אותו alone on the next line, matching staging. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads אותו. The alternate OCR reads אתו. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00310.jpg",
+        "sha256": "e585cb85644127d0c45672c16d065fdb4568d69d67b37b79f51c4dc755464471"
+      }
     },
     {
       "chapter": 27,
@@ -28294,8 +28618,12 @@
         "path": "hebrew/matthew/000286.png",
         "sha256": "4416b864e3faf17b88eae88e16e7108bada519ffca38b659d747eb3d5bbf6c34"
       },
-      "rationale": "The printed text reads ואת־ישוע יסר בשוטים ומסרו and ends with ומסרו להתלות׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The closing word reads להתלות. The alternate OCR reads לתלות. This check covers the consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00312.jpg",
+        "sha256": "0f495916c948a51f4328859f4ee1608f46f4d976be1017812037d9a55aa8c1b5"
+      }
     },
     {
       "chapter": 27,
@@ -28490,8 +28818,12 @@
         "path": "hebrew/matthew/000288.png",
         "sha256": "ae5ba0a9c2999eff5fd5329859ac35adb31c92270f1b5a1df4143aa05976c617"
       },
-      "rationale": "The printed text reads ויבואו אל־מקום הנאמר גלגלתא אשר and ends with מקום גלגלת׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The opening word reads ויבואו. The alternate OCR reads ויבאו. This resolves the consonant difference only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00314.jpg",
+        "sha256": "c8df495a7fc1ef9f4c64ac0d4e53cf7c008857bf1c6b13d1d68a09e55276b1aa"
+      }
     },
     {
       "chapter": 27,
@@ -28560,8 +28892,12 @@
         "path": "hebrew/matthew/000288.png",
         "sha256": "ae5ba0a9c2999eff5fd5329859ac35adb31c92270f1b5a1df4143aa05976c617"
       },
-      "rationale": "The printed text reads וישמרוהו שם׃ and ends with וישמרוהו שם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The consonants ending in הו are clear. The dots touching the inside of shin in the second verb make the full pointing uncertain.",
+      "disposition": "blocked",
+      "mdz": {
+        "page": "00314.jpg",
+        "sha256": "c8df495a7fc1ef9f4c64ac0d4e53cf7c008857bf1c6b13d1d68a09e55276b1aa"
+      }
     },
     {
       "chapter": 27,
@@ -28574,8 +28910,12 @@
         "path": "hebrew/matthew/000288.png",
         "sha256": "ae5ba0a9c2999eff5fd5329859ac35adb31c92270f1b5a1df4143aa05976c617"
       },
-      "rationale": "The printed text reads וישמרוהו שם׃ and ends with וישמרוהו שם׃ The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The ending of the middle verb includes he followed by vav before שם. The shorter OCR omits this ending.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00314.jpg",
+        "sha256": "c8df495a7fc1ef9f4c64ac0d4e53cf7c008857bf1c6b13d1d68a09e55276b1aa"
+      }
     },
     {
       "chapter": 27,
@@ -28840,8 +29180,12 @@
         "path": "hebrew/matthew/000292.png",
         "sha256": "ced2d18d2c382b417808a93eefb94428420d2fca76765666ccfa7ad50bd225c8"
       },
-      "rationale": "Page 292 prints אלי אלי twice, once before למה שבקתני and again after זהו. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints אלי אלי. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00318.jpg",
+        "sha256": "7bf31ea9a6589b46dd6ee8f10a37327f44779dcff33c1eb7e6648754e668bf2f"
+      }
     },
     {
       "chapter": 27,
@@ -29708,8 +30052,12 @@
         "path": "hebrew/matthew/000300.png",
         "sha256": "919ef56dbc83a274b526ded3e7685f4b035a945466e23cc4ab4adf2640a80c7d"
       },
-      "rationale": "Page 300 repeats הנה הנה on the first line before קצת משומרים. The pointing remains unverified.",
-      "disposition": "blocked"
+      "rationale": "The Hebrew column prints הנה הנה. Retain the repetition. This check covers the repeated consonants only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00326.jpg",
+        "sha256": "c6636b79f82e31dc142d7ca137c0c2cf1ef8b68e76ed98837b4962f31c62eabc"
+      }
     },
     {
       "chapter": 28,
