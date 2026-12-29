@@ -66,3 +66,58 @@ def test_paid_requests_reserve_before_sending_and_require_usage(tmp_path, monkey
     monkeypatch.setenv("OPENROUTER_BUDGET_USD", "0")
     with pytest.raises(RuntimeError, match="budget exhausted"):
         client.complete(client.MODELS[0], [], ledger)
+
+
+def test_batch_groups_verses_replays_and_skips_cached_targets(tmp_path, monkeypatch):
+    monkeypatch.setattr(ai, "CACHE", tmp_path / "cache")
+    monkeypatch.setattr(ai, "REVIEW", tmp_path / "review")
+    targets = tmp_path / "targets"
+    responses = [
+        {"ref": "john/14:21", "index": 1, "fr": "a", "es": "tiene"},
+        {"ref": "revelation/3:12", "index": 10, "fr": "mon", "es": "mi"},
+        {"ref": "revelation/3:12", "index": 1, "fr": "vainc", "es": "vence"},
+    ]
+
+    with targets.open("w") as stream:
+        print("book", "verse", "index", "en", "fr", "es", "verdict", "focus", sep="\t", file=stream)
+        for item in reversed(responses):
+            book, verse = item["ref"].split("/")
+            index = item["index"]
+            row = json.loads((ai.INTERLINEAR / "books" / f"{book}.json").read_bytes())[verse]
+            print(book, verse, index, *row[index], "flag", "agreement", sep="\t", file=stream)
+
+    def respond(model, request, ledger, size):
+        assert size == 3
+        verses = json.loads(request[1]["content"])
+        assert list(verses) == ["john/14:21", "revelation/3:12"]
+        assert [t["index"] for t in verses["revelation/3:12"]["targets"]] == [1, 10]
+        return ai.compact({"glosses": responses})
+
+    monkeypatch.setattr(client, "complete", respond)
+    ai.generate(targets, client.MODELS[0], tmp_path / "ledger", 1, 3)
+    cached = ai.CACHE.read_bytes()
+    records = json.loads(cached)
+    assert len(records) == 3
+    monkeypatch.setattr(client, "complete", lambda *args: pytest.fail("cache miss"))
+    ai.generate(targets, client.MODELS[0], tmp_path / "ledger", 3, 1)
+    assert ai.CACHE.read_bytes() == cached
+    ai.REVIEW.write_text(ai.compact({k: ai.digest(r) for k, r in records.items()}))
+    approvals = ai.reviewed()
+    for book in ai.load_books():
+        name = book["id"]
+        if name in approvals:
+            rows = json.loads((ai.INTERLINEAR / "books" / f"{name}.json").read_bytes())
+            ai.apply_review(book, rows, approvals.pop(name))
+            for item in responses:
+                ref, verse = item["ref"].split("/")
+                if ref == name:
+                    assert rows[verse][item["index"]][1:] == [item["fr"], item["es"]]
+    assert not approvals
+
+
+@pytest.mark.parametrize("indices", [[0], [0, 0], [0, 2], [0, True], [0, "1"], [0, 1, 2]])
+def test_batch_rejects_missing_duplicate_or_shifted_indices(indices):
+    proposals = [ai.Proposal("model", "john", "1:1", i, None) for i in range(2)]
+    glosses = [{"ref": "john/1:1", "index": i, "fr": "roi", "es": "rey"} for i in indices]
+    with pytest.raises(ValueError):
+        ai.unpack(ai.compact({"glosses": glosses}), proposals)

@@ -14,6 +14,23 @@ SCHEMA = {
 }
 
 
+BATCH_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "glosses": {
+            "type": "array",
+            "items": {
+                **SCHEMA,
+                "properties": {"ref": {"type": "string"}, **SCHEMA["properties"]},
+                "required": ["ref", *SCHEMA["required"]],
+            },
+        },
+    },
+    "required": ["glosses"],
+    "additionalProperties": False,
+}
+
+
 def save_ledger(path, spent, reserved):
     with NamedTemporaryFile(mode="w", dir=path.parent, delete=False) as file:
         json.dump({"spent": str(spent), "reserved": str(reserved)}, file)
@@ -22,7 +39,7 @@ def save_ledger(path, spent, reserved):
     os.replace(file.name, path)
 
 
-def complete(model: str, messages: list, ledger: Path) -> str:
+def complete(model: str, messages: list, ledger: Path, batch_size: int = 0) -> str:
     if model not in MODELS:
         raise ValueError("Unknown re-gloss model")
     if ledger.resolve().is_relative_to(Path(__file__).resolve().parents[2]):
@@ -33,19 +50,21 @@ def complete(model: str, messages: list, ledger: Path) -> str:
     spent, reserved = Decimal(state["spent"]), Decimal(state["reserved"])
     if not all(value.is_finite() and value >= 0 for value in (budget, spent, reserved)):
         raise ValueError("Invalid budget or usage ledger")
+    max_tokens = 512 + 80 * batch_size
+    schema = BATCH_SCHEMA if batch_size else SCHEMA
     body = json.dumps({
         "model": model,
         "messages": messages,
         "temperature": 0,
         **({"reasoning": {"enabled": False}} if model.startswith("qwen/") else {}),
-        "max_tokens": 512,
+        "max_tokens": max_tokens,
         "provider": {"require_parameters": True, "max_price": {"prompt": 1, "completion": 1}},
         "response_format": {
             "type": "json_schema",
-            "json_schema": {"name": "gloss", "strict": True, "schema": SCHEMA},
+            "json_schema": {"name": "gloss", "strict": True, "schema": schema},
         },
     }).encode()
-    allowance = Decimal(len(body) + 2048 + 512) / 1_000_000
+    allowance = Decimal(len(body) + 2048 + max_tokens) / 1_000_000
     if spent + reserved + allowance >= budget:
         raise RuntimeError("OpenRouter budget exhausted")
     request = Request("https://openrouter.ai/api/v1/chat/completions", body, {"Content-Type": "application/json"})

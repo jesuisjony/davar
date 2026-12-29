@@ -23,6 +23,26 @@ python3 -m scripts.dict.ai_regloss review.tsv --limit 10 \
   --model google/gemini-2.5-flash-lite --ledger "$HOME/.davar-regloss.json"
 ```
 
+To scan the published paired cells, run the detector from the repository root.
+It ranks likely errors and keeps targets from the same verse together.
+A flag requests a proposal. Only a D60 approval changes the build.
+
+```sh
+python3 -m scripts.dict.regloss_targets --focused > /tmp/regloss-targets.tsv
+python3 -m scripts.dict.ai_regloss /tmp/regloss-targets.tsv --batch-size 24 --limit 10 \
+  --model google/gemini-2.5-flash-lite --ledger "$HOME/.davar-regloss.json"
+```
+
+Omit `--focused` to include pronoun roles, verb forms, prepositions and word
+senses alongside agreement, articles, blessings and Spanish relative clauses.
+`--limit` counts new requests. A batch includes up to 64 targets across verses.
+The generator rejects a batch with missing, extra or duplicate positions.
+Retry with a smaller batch. The ledger retains charges for rejected batches.
+Each cached batch entry hashes the model and its individual request with the
+versioned batch prompt, verse and target. Changing the batch size or order
+reuses completed entries. The `batch:` prefix in the stored focus selects this
+format during offline replay.
+
 Use a tab-separated D60 review with headers `book verse index en fr es verdict`.
 Only `flag` rows matching the published triplet qualify. Indices start at zero.
 An optional `focus` column can describe a suspected error. Keep hints public

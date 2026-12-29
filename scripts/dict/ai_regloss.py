@@ -6,6 +6,7 @@ import json
 import re
 from collections import defaultdict
 from functools import cache
+from itertools import islice
 from pathlib import Path
 from typing import NamedTuple
 
@@ -13,6 +14,7 @@ from scripts.dict.build_contextual_glosses import DATA, INTERLINEAR, load_books,
 
 CACHE = Path(__file__).with_name("regloss.json")
 PROMPT = """Interlinear FR/ES v1. Translate only the requested zero-based index into short natural French and Spanish glosses. Return the same index. The verse lists [original, STEP English] in order. Interpret the original in context, using the lemma, morphology and definition. English may mislead. Include attached prefixes and suffixes but never absorb a neighboring word. Resolve pronoun role, modifier vs standalone, purpose vs cause, gender, number, articles and verb person and tense in context. No explanations or alternatives."""
+BATCH_PROMPT = """Interlinear FR/ES batch v1. Each ref lists [original, STEP English] words in order and targets with zero-based indices. Return JSON glosses, one per target with exact ref and index. Translate ONLY the marked word into short natural French and Spanish. Include attached prefixes and suffixes, never a neighbor. Prefer original morphology and verse sense over English. Check hints against context. Resolve article, modifier vs standalone pronoun, purpose vs cause, gender, number, verb person and tense. No explanations or alternatives."""
 
 
 class Proposal(NamedTuple):
@@ -63,6 +65,14 @@ def messages(book, verse, index, words, row, model, focus=""):
         "lemma": word["lemma"] if greek else entry["lemma"],
         "strong": word["strong"], "morph": word["morph"], "definition": meaning[:500],
     }
+    if focus.startswith("batch:"):
+        context["focus"] = focus.removeprefix("batch:")
+        context["target"] = context["words"][index]
+        context["definition"] = meaning[:150]
+        ref = book + "/" + verse
+        target = {k: v for k, v in context.items() if k not in ("book", "verse", "words")}
+        context = {ref: {"words": context["words"], "targets": [target]}}
+        return [{"role": "system", "content": BATCH_PROMPT}, {"role": "user", "content": compact(context)}]
     prompt = PROMPT
     if model.startswith("qwen/"):
         prompt += " Return JSON."
@@ -72,6 +82,17 @@ def messages(book, verse, index, words, row, model, focus=""):
     if model == "qwen/qwen3.8-flash" or focus:
         context["target"] = context["words"][index]
     return [{"role": "system", "content": prompt}, {"role": "user", "content": compact(context)}]
+
+
+def batch_messages(requests):
+    grouped = {}
+    for request in requests:
+        for ref, verse in json.loads(request[1]["content"]).items():
+            if ref in grouped:
+                grouped[ref]["targets"].extend(verse["targets"])
+            else:
+                grouped[ref] = verse
+    return [{"role": "system", "content": BATCH_PROMPT}, {"role": "user", "content": compact(grouped)}]
 
 
 def digest(value):
@@ -128,42 +149,85 @@ def apply_review(book, rows, approvals):
         row[index][1:] = validate(proposal.answer, index, row[index][0])
 
 
-def generate(review, model, ledger, limit):
-    from scripts.dict.regloss_client import complete
-
-    records = json.loads(CACHE.read_bytes()) if CACHE.exists() else {}
+def pending(review, model, records, batched):
     books = {b["id"]: b for b in load_books()}
-    targets = defaultdict(list)
-    with review.open() as stream:
-        for item in csv.DictReader(stream, delimiter="\t"):
-            if item["verdict"] == "flag":
-                targets[item["book"]].append(item)
-    for book, items in targets.items():
+
+    @cache
+    def load(book):
         rows = json.loads((INTERLINEAR / "books" / f"{book}.json").read_bytes())
         source = {f"{v['chapter']}:{v['verse']}": v["words"] for v in verses(books[book])}
-        for item in items:
-            verse, index = item["verse"], int(item["index"])
+        return rows, source
+
+    seen = set()
+    with review.open() as stream:
+        for item in csv.DictReader(stream, delimiter="\t"):
+            if item["verdict"] != "flag":
+                continue
+            book, verse, index = item["book"], item["verse"], int(item["index"])
+            rows, source = load(book)
             row = rows[verse]
             if not 0 <= index < len(row) or row[index] != [item[k] for k in ("en", "fr", "es")]:
                 continue
-            focus = item.get("focus", "")
+            if any("H3731" in (word.get("strong") or "") for word in source[verse]):
+                continue
+            focus = ("batch:" if batched else "") + item.get("focus", "")
             try:
                 request = messages(book, verse, index, source[verse], row, model, focus)
-            except KeyError as error:
+            except (KeyError, ValueError) as error:
                 print("Missing lexicon entry", book, verse, index, error)
                 continue
             key = digest([model, request])
-            if key in records:
+            position = book, verse, index
+            if key in records or position in seen:
                 continue
-            if limit <= 0:
-                return
-            answer = complete(model, request, ledger)
-            records[key] = Proposal(model, book, verse, index, answer, focus)
-            temp = CACHE.with_suffix(".tmp")
-            temp.write_text(compact(records) + "\n")
-            temp.replace(CACHE)
-            limit -= 1
-            print(book, verse, index, answer, key, digest(records[key]), flush=True)
+            seen.add(position)
+            yield key, Proposal(model, book, verse, index, None, focus), request
+
+
+def unpack(answer, proposals):
+    result = json.loads(answer)
+    if not isinstance(result, dict) or set(result) != {"glosses"} or not isinstance(result["glosses"], list):
+        raise ValueError("Expected batch glosses")
+    answers = {}
+    for item in result["glosses"]:
+        if not isinstance(item, dict) or set(item) != {"ref", "index", "fr", "es"}:
+            raise ValueError("Expected one indexed gloss per target")
+        ref = item.pop("ref")
+        if not isinstance(ref, str) or type(item["index"]) is not int:
+            raise ValueError("Invalid position")
+        position = ref, item["index"]
+        if position in answers:
+            raise ValueError("Duplicate position")
+        answers[position] = compact(item)
+    expected = [(p.book + "/" + p.verse, p.index) for p in proposals]
+    if answers.keys() != set(expected):
+        raise ValueError("Missing or shifted position")
+    return [answers[position] for position in expected]
+
+
+def generate(review, model, ledger, limit, batch_size=0):
+    from scripts.dict.regloss_client import complete
+
+    records = json.loads(CACHE.read_bytes()) if CACHE.exists() else {}
+    targets = pending(review, model, records, batch_size > 0)
+    for _ in range(limit):
+        batch = list(islice(targets, batch_size or 1))
+        if not batch:
+            return
+        keys, proposals, requests = zip(*batch)
+        if batch_size:
+            answer = complete(model, batch_messages(requests), ledger, len(batch))
+            answers = unpack(answer, proposals)
+        else:
+            answers = [complete(model, requests[0], ledger)]
+        for key, proposal, answer in zip(keys, proposals, answers, strict=True):
+            records[key] = proposal._replace(answer=answer)
+        temp = CACHE.with_suffix(".tmp")
+        temp.write_text(compact(records) + "\n")
+        temp.replace(CACHE)
+        for key in keys:
+            p = records[key]
+            print(p.book, p.verse, p.index, p.answer, key, digest(p), flush=True)
 
 
 if __name__ == "__main__":
@@ -172,6 +236,7 @@ if __name__ == "__main__":
     parser.add_argument("--model", required=True)
     parser.add_argument("--ledger", type=Path, required=True)
     parser.add_argument("--limit", type=int, default=10)
+    parser.add_argument("--batch-size", type=int, choices=range(1, 65), default=0, metavar="1-64")
     args = parser.parse_args()
     with Path(__file__).open() as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
