@@ -15,7 +15,7 @@ type Fixture = {
 	excluded?: string[];
 };
 
-function fixture({
+export function fixture({
 	strong,
 	language = "es",
 	lemma,

@@ -1,3 +1,4 @@
+import { formatDefinitionMeaningForDisplay } from "./definitionMeanings";
 import { interlinearLabels } from "./interlinearLabels";
 import {
 	contextualSense,
@@ -64,15 +65,26 @@ export function wordEntryPreview(
 	expanded: boolean,
 	readingMode: "interlinear" | "normal" = "normal",
 ) {
-	const word = entry && withWordOccurrence(entry, occurrence);
 	const interlinear = readingMode === "interlinear";
+	const word =
+		entry &&
+		withWordOccurrence(
+			entry,
+			interlinear ? occurrence : { ...occurrence, contextual: undefined },
+		);
 	const verseGloss =
 		occurrence.language === "es"
 			? occurrence.contextual?.replace(/^./u, (initial) =>
 					initial.toUpperCase(),
 				)
 			: occurrence.contextual;
-	const items = word && interlinear ? interlinearSenses(word) : word?.senses;
+	const primary = word ? word.primaryGloss?.text : dictionaryGloss(dictionary);
+	const items =
+		interlinear && word
+			? interlinearSenses(word)
+			: word?.senses
+					.slice()
+					.sort((a, b) => (a.bdbOrder ?? Infinity) - (b.bdbOrder ?? Infinity));
 	const matchedId =
 		word?.contextual?.matchedSenseId ??
 		(interlinear && items && occurrence.contextual
@@ -81,18 +93,31 @@ export function wordEntryPreview(
 			: undefined);
 	const definitions = items
 		? items.map((sense) => sense.gloss)
-		: orderedSenses(
-				dictionary,
-				interlinear ? undefined : occurrence.contextual,
-			);
-	const allSenses = word
+		: orderedSenses(dictionary);
+	const short = word
 		? definitions
 		: definitions.filter((text) => !isLongDefinition(text));
-	const matched = items
-		? items.findIndex((sense) => sense.id === matchedId)
-		: allSenses.findIndex((text) =>
-				isMatchingSense(text, occurrence.contextual),
+	const terms = primary
+		?.split(/[,;]/)
+		.map((term) => formatDefinitionMeaningForDisplay(term.trim()));
+	const gloss =
+		terms && terms.length > 1 && terms.every((term) => short.includes(term))
+			? terms[0]
+			: primary && formatDefinitionMeaningForDisplay(primary);
+	const allSenses = interlinear
+		? short
+		: short.filter(
+				(text) =>
+					formatDefinitionMeaningForDisplay(text).toLowerCase() !==
+					gloss?.toLowerCase(),
 			);
+	const matched = !interlinear
+		? -1
+		: items
+			? items.findIndex((sense) => sense.id === matchedId)
+			: allSenses.findIndex((text) =>
+					isMatchingSense(text, occurrence.contextual),
+				);
 	return {
 		word,
 		labels: interlinearLabels(occurrence.language, word?.fallbackFrom),
@@ -101,10 +126,7 @@ export function wordEntryPreview(
 		senses: visibleSenses(allSenses, expanded),
 		hasMoreSenses: allSenses.length > MAX_VISIBLE_SENSES,
 		matched,
-		gloss: interlinear
-			? verseGloss
-			: (occurrence.contextual ??
-				(word ? word.primaryGloss?.text : dictionaryGloss(dictionary))),
+		gloss: interlinear ? verseGloss : gloss,
 		longDefinitions: word ? [] : definitions.filter(isLongDefinition),
 		morphology: word?.morph?.label,
 	};

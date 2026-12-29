@@ -126,6 +126,39 @@ const toMeaningItems = (
 		});
 };
 
+function DetailText({
+	text,
+	more,
+	less,
+}: {
+	text: string;
+	more: string;
+	less: string;
+}) {
+	const [expanded, setExpanded] = useState(false);
+	const preview = visibleDetail(text, false);
+	return (
+		<div className="space-y-2">
+			<p
+				dir="auto"
+				className="whitespace-pre-wrap text-start text-[15px] leading-relaxed"
+			>
+				{expanded ? text : preview}
+			</p>
+			{preview !== text && (
+				<button
+					type="button"
+					className="text-sm text-[var(--accent)]"
+					aria-expanded={expanded}
+					onClick={() => setExpanded(!expanded)}
+				>
+					{expanded ? less : more}
+				</button>
+			)}
+		</div>
+	);
+}
+
 export function WordCard({
 	readingMode = "normal",
 	wordEntry,
@@ -174,10 +207,10 @@ export function WordCard({
 		readingMode === "interlinear" && (!isBesorah || sourceLanguage === "greek");
 	const { t, isRTL } = useTranslation(language);
 	const instanceCounts = getInstanceCounts(strongNumber);
-	const [activeTab, setActiveTab] = useState<"masoretic" | "qumran">(
-		"masoretic",
-	);
-	const [showSecondaryMeanings, setShowSecondaryMeanings] = useState(false);
+	const [activeTab, setActiveTab] = useState<
+		"masoretic" | "qumran" | "instances"
+	>("masoretic");
+	const [showAllSenses, setShowAllSenses] = useState(false);
 	const isTransitioning = false;
 	const resolvedSenseMeanings =
 		senseMeanings.length > 0 ? senseMeanings : EMPTY_MEANINGS;
@@ -243,9 +276,7 @@ export function WordCard({
 	>({});
 
 	const context = useBookGlosses(
-		wordIndex === undefined ||
-			language === "he" ||
-			(isBesorah && sourceLanguage !== "greek")
+		!interlinear || wordIndex === undefined || language === "he"
 			? undefined
 			: verse?.book_id,
 	);
@@ -279,30 +310,39 @@ export function WordCard({
 			contextual: contextualGloss ?? undefined,
 		},
 		dictionary,
-		showSecondaryMeanings,
+		showAllSenses,
 		interlinear ? "interlinear" : "normal",
 	);
-	const gloss =
-		contextualGloss ??
-		((verse || wordEntry) && !isLoading ? previewGloss : undefined);
+	const formatMeaning = (text: string) =>
+		formatDefinitionMeaningForDisplay(stripMeteg(stripCantillation(text)));
+
 	const [expandDetail, setExpandDetail] = useState(false);
-	const detailItems =
-		interlinear && expandDetail
-			? toMeaningItems(
-					entry?.detail.map((block) =>
-						[block.title, ...block.paragraphs].filter(Boolean).join("\n\n"),
-					),
-					"detail",
-				)
-			: [];
-	const fullerMeaningItems = toMeaningItems(
-		orderedSenses([...longDefinitions, ...displayedData.fullerMeanings]),
-		"fuller",
-	);
-	const studyMeaningItems = useMemo(
-		() => toMeaningItems(displayedData.studyMeanings, "study"),
-		[displayedData.studyMeanings],
-	);
+	const derivationText = entry ? entry.derivation?.text : derivation?.trim();
+	const detailBlocks = entry
+		? entry.detail
+		: [
+				...orderedSenses([
+					...longDefinitions,
+					...displayedData.fullerMeanings,
+				]).map((text) => ({
+					kind: "fuller",
+					paragraphs: [formatMeaning(text)],
+					title: undefined,
+				})),
+				...displayedData.studyMeanings.map((text) => ({
+					kind: "study",
+					paragraphs: [formatMeaning(text)],
+					title: undefined,
+				})),
+			];
+	const detailItems = expandDetail
+		? toMeaningItems(
+				detailBlocks.map((block) =>
+					[block.title, ...block.paragraphs].filter(Boolean).join("\n\n"),
+				),
+				"detail",
+			)
+		: [];
 
 	const prefixItems = useMemo(() => {
 		const counts = new Map<string, number>();
@@ -325,9 +365,6 @@ export function WordCard({
 			};
 		});
 	}, [displayedData.instances]);
-
-	const formatMeaning = (text: string) =>
-		formatDefinitionMeaningForDisplay(stripMeteg(stripCantillation(text)));
 
 	const prefixSegments = useMemo(() => {
 		if (!displayedData.wordFromVerse || !displayedData.prefixes?.length) {
@@ -370,10 +407,10 @@ export function WordCard({
 	const isQumranTab = showQumranTab && activeTab === "qumran";
 	const activeStrongNumber = isQumranTab
 		? displayedData.qumranStrong
-		: strongNumber;
+		: (strongNumber ?? entry?.strong);
 	const activeTransliteration = isQumranTab
 		? (displayedData.qumranTransliteration ?? displayedData.transliteration)
-		: displayedData.transliteration;
+		: (displayedData.transliteration ?? entry?.transliteration);
 	const compactHeader = interlinear && !isQumranTab;
 	const lemma =
 		entry?.lemma &&
@@ -445,7 +482,7 @@ export function WordCard({
 		if (!identityChanged && !enrichmentChanged) return undefined;
 
 		if (identityChanged) {
-			setShowSecondaryMeanings(false);
+			setShowAllSenses(false);
 			setExpandDetail(false);
 			setDisplayedData({
 				word,
@@ -527,26 +564,66 @@ export function WordCard({
 	]);
 
 	useEffect(() => {
-		if (tabResetKey === undefined) return;
 		setActiveTab(defaultTab);
-	}, [defaultTab, tabResetKey]);
+		setShowAllSenses(false);
+		setExpandDetail(false);
+	}, [defaultTab, tabResetKey, interlinear, strongNumber, word, language]);
 
-	useEffect(() => {
-		setActiveTab(defaultTab);
-	}, [defaultTab]);
-
-	useEffect(() => {
-		if (showQumran && showQumranTab) {
-			setActiveTab("qumran");
-		}
-	}, [showQumran, showQumranTab]);
-
-	useEffect(() => {
-		if (!hasQumranVariant && activeTab === "qumran") {
-			setActiveTab("masoretic");
-		}
-	}, [activeTab, hasQumranVariant]);
-
+	const instancesPanel = (
+		<div className="pb-6" dir={isRTL ? "rtl" : "ltr"}>
+			<h3
+				className="mb-4"
+				style={{
+					fontFamily: "'Inter', sans-serif",
+					fontSize: "11px",
+					color: "var(--text-secondary)",
+					fontWeight: 700,
+					letterSpacing: "0.15em",
+					textTransform: "uppercase",
+				}}
+			>
+				{t("wordCard.tapToNavigate")}
+			</h3>
+			{instanceCounts && (
+				<p className="mb-3 text-xs text-[var(--text-secondary)]">
+					{t("wordCard.instanceCounts", instanceCounts)}
+				</p>
+			)}
+			<div className="flex flex-wrap gap-2">
+				{displayedData.instances.length > 0 ? (
+					instanceItems.map((item) => (
+						<button
+							type="button"
+							key={item.key}
+							onClick={() => onInstanceClick(item.value.verse)}
+							className="rounded-full bg-[var(--muted)] px-2 py-1 text-xs font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--accent)] hover:text-[var(--accent-foreground)]"
+						>
+							{formatVerseRef(item.value.verse, language)}
+						</button>
+					))
+				) : (
+					<div
+						className="text-sm text-[var(--text-secondary)]"
+						style={{ fontFamily: "'Inter', sans-serif" }}
+					>
+						{t("wordCard.noInstances")}
+					</div>
+				)}
+			</div>
+		</div>
+	);
+	const tabs = [
+		...(showQumranTab
+			? [{ id: "qumran" as const, label: t("wordCard.qumran") }]
+			: []),
+		{
+			id: "masoretic" as const,
+			label: showQumranTab ? t("wordCard.masoretic") : labels.meanings,
+		},
+		...(!interlinear
+			? [{ id: "instances" as const, label: t("wordCard.instances") }]
+			: []),
+	];
 	return (
 		<div
 			className="space-y-4 py-2"
@@ -638,21 +715,6 @@ export function WordCard({
 						)}
 					</>
 				)}
-				{!compactHeader && activeTransliteration && (
-					<div
-						style={{
-							fontFamily: "'Inter', sans-serif",
-							fontSize: "11px",
-							color: "var(--text-secondary)",
-							textTransform: "uppercase",
-							letterSpacing: "0.15em",
-							fontWeight: 500,
-							marginTop: "12px",
-						}}
-					>
-						{activeTransliteration}
-					</div>
-				)}
 				{!compactHeader && activeStrongNumber && (
 					<div
 						style={{
@@ -669,26 +731,47 @@ export function WordCard({
 					</div>
 				)}
 
-				{!interlinear && !isQumranTab && gloss && (
-					<p dir="auto" className="pt-2 text-xl font-medium">
-						{formatMeaning(gloss)}
-					</p>
+				{!compactHeader && activeTransliteration && (
+					<div
+						style={{
+							fontFamily: "'Inter', sans-serif",
+							fontSize: "11px",
+							color: "var(--text-secondary)",
+							textTransform: "uppercase",
+							letterSpacing: "0.15em",
+							fontWeight: 500,
+							marginTop: "12px",
+						}}
+					>
+						{activeTransliteration}
+					</div>
+				)}
+				{!interlinear && !isQumranTab && morphology && (
+					<p className="text-sm text-[var(--text-secondary)]">{morphology}</p>
 				)}
 			</div>
 
-			{showQumranTab && (
-				<div className="flex justify-center gap-4">
-					{(["qumran", "masoretic"] as const).map((tab) => (
+			{tabs.length > 1 && (
+				<div
+					className={
+						interlinear
+							? "flex justify-center gap-4"
+							: "flex w-fit mx-auto gap-0.5 border border-[var(--accent)] rounded-full p-0.5"
+					}
+				>
+					{tabs.map(({ id, label }) => (
 						<button
-							key={tab}
+							key={id}
 							type="button"
-							aria-pressed={activeTab === tab}
-							onClick={() => setActiveTab(tab)}
-							className="border-b-2 border-transparent py-1 text-xs font-semibold uppercase tracking-wider aria-pressed:border-[var(--accent)]"
+							aria-pressed={activeTab === id}
+							onClick={() => setActiveTab(id)}
+							className={
+								interlinear
+									? "border-b-2 border-transparent py-1 text-xs font-semibold uppercase tracking-wider aria-pressed:border-[var(--accent)]"
+									: "rounded-full py-1 px-3 text-[10px] tracking-wider uppercase font-bold text-[var(--text-secondary)] aria-pressed:bg-[var(--accent)] aria-pressed:text-[var(--accent-foreground)]"
+							}
 						>
-							{t(
-								tab === "masoretic" ? "wordCard.masoretic" : "wordCard.qumran",
-							)}
+							{label}
 						</button>
 					))}
 				</div>
@@ -697,23 +780,39 @@ export function WordCard({
 			{activeTab === "masoretic" ? (
 				<div className="space-y-5 text-center">
 					<section className="space-y-3">
-						{!interlinear && morphology && (
-							<p className="text-sm text-[var(--text-secondary)]">
-								{morphology}
-							</p>
-						)}
-						{(interlinear || senses.length > 0) && (
-							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
-								{interlinear ? labels.meanings : t("wordCard.senses")}
-							</h3>
-						)}
-						{interlinear && entry?.fallbackFrom && (
+						<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
+							{interlinear ? labels.meanings : t("wordCard.senses")}
+						</h3>
+						{entry?.fallbackFrom && (
 							<p className="text-xs text-[var(--text-secondary)]">
 								{labels.fallback}
 							</p>
 						)}
 						{isLoading && !senses.length ? (
 							t("wordCard.loadingDefinitions")
+						) : !interlinear ? (
+							previewGloss || senses.length ? (
+								<ul
+									dir={isRTL ? "rtl" : "ltr"}
+									className="flex flex-wrap justify-center items-center gap-2"
+								>
+									{previewGloss && (
+										<li className="rounded bg-[var(--accent-light)] text-[var(--accent-darker)] px-3 py-1 text-[15px] font-medium">
+											{formatMeaning(previewGloss)}
+										</li>
+									)}
+									{senses.map((sense) => (
+										<li
+											key={sense}
+											className="rounded-full px-2.5 py-1 text-sm bg-[var(--surface-elevated)] text-[var(--text-primary)]"
+										>
+											{formatMeaning(sense)}
+										</li>
+									))}
+								</ul>
+							) : (
+								<p>{properName ? labels.proper : labels.empty}</p>
+							)
 						) : senses.length ? (
 							<ol
 								dir={isRTL ? "rtl" : "ltr"}
@@ -732,183 +831,81 @@ export function WordCard({
 									</li>
 								))}
 							</ol>
-						) : interlinear ? (
+						) : (
 							<p>
 								{labels.empty}
 								{properName && ` · ${labels.proper}`}
 							</p>
-						) : !gloss &&
-							!fullerMeaningItems.length &&
-							!studyMeaningItems.length ? (
-							t("wordCard.noMeanings")
-						) : null}
-						{interlinear ? (
-							<>
-								{hasMoreSenses && (
-									<button
-										type="button"
-										className="text-sm text-[var(--accent)]"
-										aria-expanded={showSecondaryMeanings}
-										onClick={() => setShowSecondaryMeanings((open) => !open)}
-									>
-										{showSecondaryMeanings
-											? t("wordCard.hideStudy")
-											: labels.moreSenses(remaining)}
-									</button>
-								)}
-								{entry && (entry.detail.length > 0 || entry.derivation) && (
-									<div className="space-y-3 pt-2">
-										<button
-											type="button"
-											className="text-xs uppercase tracking-wider font-semibold text-[var(--text-secondary)]"
-											aria-expanded={expandDetail}
-											onClick={() => setExpandDetail((open) => !open)}
-										>
-											{labels.more}
-										</button>
-										{expandDetail && (
-											<>
-												{entry.derivation && (
-													<>
-														<h3 className="text-xs font-semibold text-[var(--text-secondary)]">
-															{t("wordCard.derivation")}
-														</h3>
-														<p
-															dir="auto"
-															className="text-[15px] leading-relaxed"
-														>
-															{formatDerivationForDisplay(
-																entry.derivation.text,
-																t,
-															)}
-														</p>
-													</>
-												)}
-												{detailItems.map((item) => (
-													<p
-														key={item.key}
-														dir="auto"
-														className="whitespace-pre-wrap text-start text-[15px] leading-relaxed"
-													>
-														{item.value}
-													</p>
-												))}
-											</>
-										)}
-									</div>
-								)}
-							</>
-						) : hasMoreSenses ||
-							fullerMeaningItems.length > 0 ||
-							studyMeaningItems.length > 0 ? (
-							<div className="pt-2 space-y-2">
+						)}
+						{hasMoreSenses && (
+							<button
+								type="button"
+								className="text-sm text-[var(--accent)]"
+								aria-expanded={showAllSenses}
+								onClick={() => setShowAllSenses((open) => !open)}
+							>
+								{showAllSenses
+									? t("wordCard.hideStudy")
+									: labels.moreSenses(remaining)}
+							</button>
+						)}
+						{(detailBlocks.length > 0 || derivationText) && (
+							<div className="space-y-3 pt-2">
 								<button
 									type="button"
-									className="text-[11px] uppercase tracking-[0.15em] font-semibold"
-									style={{
-										fontFamily: "'Inter', sans-serif",
-										color: "var(--text-secondary)",
-									}}
-									aria-expanded={showSecondaryMeanings}
-									onClick={() => setShowSecondaryMeanings((open) => !open)}
+									className="text-xs uppercase tracking-wider font-semibold text-[var(--text-secondary)]"
+									aria-expanded={expandDetail}
+									onClick={() => setExpandDetail((open) => !open)}
 								>
-									{showSecondaryMeanings
-										? t("wordCard.hideStudy")
-										: t("wordCard.moreStudy")}
+									{interlinear ? labels.more : t("wordCard.moreStudy")}
 								</button>
-								{showSecondaryMeanings ? (
+								{expandDetail && (
 									<>
-										{fullerMeaningItems.length > 0 ? (
-											<div className="space-y-2 pt-1">
-												<div
-													className="text-[11px] uppercase tracking-[0.15em] font-semibold"
-													style={{
-														fontFamily: "'Inter', sans-serif",
-														color: "var(--text-secondary)",
-													}}
+										{derivationText && (
+											<>
+												<h3 className="text-xs font-semibold text-[var(--text-secondary)]">
+													{t("wordCard.derivation")}
+												</h3>
+												<p dir="auto" className="text-[15px] leading-relaxed">
+													{formatDerivationForDisplay(derivationText, t)}
+												</p>
+											</>
+										)}
+										{detailItems.map((item, index) =>
+											interlinear ? (
+												<p
+													key={item.key}
+													dir="auto"
+													className="whitespace-pre-wrap text-start text-[15px] leading-relaxed"
 												>
-													{t("wordCard.fullerMeaning")}
+													{item.value}
+												</p>
+											) : (
+												<div key={item.key} className="space-y-2">
+													{(index === 0 ||
+														detailBlocks[index].kind !==
+															detailBlocks[index - 1].kind) && (
+														<h3 className="text-xs font-semibold text-[var(--text-secondary)]">
+															{t(
+																detailBlocks[index].kind === "fuller"
+																	? "wordCard.fullerMeaning"
+																	: "wordCard.studyNotes",
+															)}
+														</h3>
+													)}
+													<DetailText
+														text={item.value}
+														more={labels.moreDetail}
+														less={t("wordCard.lessDetail")}
+													/>
 												</div>
-												{fullerMeaningItems.map((item) => (
-													<div
-														key={item.key}
-														style={{
-															whiteSpace: "pre-wrap",
-															unicodeBidi:
-																isRTL && sourceLanguage === "greek"
-																	? "plaintext"
-																	: undefined,
-															fontSize: "15px",
-															opacity: 0.85,
-															textAlign: "start",
-														}}
-													>
-														{formatMeaning(
-															visibleDetail(item.value, expandDetail),
-														)}
-													</div>
-												))}
-											</div>
-										) : null}
-										{studyMeaningItems.length > 0 ? (
-											<div className="space-y-2 pt-1">
-												<div
-													className="text-[11px] uppercase tracking-[0.15em] font-semibold"
-													style={{
-														fontFamily: "'Inter', sans-serif",
-														color: "var(--text-secondary)",
-													}}
-												>
-													{t("wordCard.studyNotes")}
-												</div>
-												{studyMeaningItems.map((item) => (
-													<div
-														key={item.key}
-														style={{
-															whiteSpace: "pre-wrap",
-															fontSize: "15px",
-															opacity: 0.85,
-															textAlign: "start",
-														}}
-													>
-														{formatMeaning(
-															visibleDetail(item.value, expandDetail),
-														)}
-													</div>
-												))}
-											</div>
-										) : null}
-										{[...fullerMeaningItems, ...studyMeaningItems].some(
-											({ value }) => visibleDetail(value, false) !== value,
-										) && (
-											<button
-												type="button"
-												aria-expanded={expandDetail}
-												onClick={() => setExpandDetail((open) => !open)}
-											>
-												{t(
-													expandDetail
-														? "wordCard.lessDetail"
-														: "wordCard.moreDetail",
-												)}
-											</button>
+											),
 										)}
 									</>
-								) : null}
+								)}
 							</div>
-						) : null}
+						)}
 					</section>
-					{!interlinear && derivation?.trim() && (
-						<section className="space-y-2">
-							<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
-								{t("wordCard.derivation")}
-							</h3>
-							<p dir="auto" className="text-[15px] leading-relaxed">
-								{formatDerivationForDisplay(derivation, t)}
-							</p>
-						</section>
-					)}
-
 					{displayedData.prefixes?.length ? (
 						<div className="text-center space-y-4">
 							<h3
@@ -998,11 +995,7 @@ export function WordCard({
 									textTransform: "uppercase",
 								}}
 							>
-								{t(
-									hasRootInfo && !derivation
-										? "wordCard.derivation"
-										: "wordCard.root",
-								)}
+								{t("wordCard.root")}
 							</h3>
 							<div className="space-y-2">
 								{hasRootInfo ? (
@@ -1112,7 +1105,7 @@ export function WordCard({
 						language={language}
 					/>
 				</div>
-			) : (
+			) : isQumranTab ? (
 				<div className="space-y-6 text-center">
 					<div className="pb-6">
 						<h3
@@ -1297,53 +1290,17 @@ export function WordCard({
 						</div>
 					</div>
 				</div>
+			) : null}
+			{interlinear ? (
+				<details className="space-y-4 text-center pb-6">
+					<summary className="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+						{t("wordCard.instances")}
+					</summary>
+					{instancesPanel}{" "}
+				</details>
+			) : (
+				activeTab === "instances" && instancesPanel
 			)}
-			<details className="space-y-4 text-center pb-6">
-				<summary className="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
-					{t("wordCard.instances")}
-				</summary>
-				<div className="pb-6" dir={isRTL ? "rtl" : "ltr"}>
-					<h3
-						className="mb-4"
-						style={{
-							fontFamily: "'Inter', sans-serif",
-							fontSize: "11px",
-							color: "var(--text-secondary)",
-							fontWeight: 700,
-							letterSpacing: "0.15em",
-							textTransform: "uppercase",
-						}}
-					>
-						{t("wordCard.tapToNavigate")}
-					</h3>
-					{instanceCounts && (
-						<p className="mb-3 text-xs text-[var(--text-secondary)]">
-							{t("wordCard.instanceCounts", instanceCounts)}
-						</p>
-					)}
-					<div className="flex flex-wrap gap-2">
-						{displayedData.instances.length > 0 ? (
-							instanceItems.map((item) => (
-								<button
-									type="button"
-									key={item.key}
-									onClick={() => onInstanceClick(item.value.verse)}
-									className="rounded-full bg-[var(--muted)] px-2 py-1 text-xs font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--accent)] hover:text-[var(--accent-foreground)]"
-								>
-									{formatVerseRef(item.value.verse, language)}
-								</button>
-							))
-						) : (
-							<div
-								className="text-sm text-[var(--text-secondary)]"
-								style={{ fontFamily: "'Inter', sans-serif" }}
-							>
-								{t("wordCard.noInstances")}
-							</div>
-						)}
-					</div>
-				</div>
-			</details>
 		</div>
 	);
 }

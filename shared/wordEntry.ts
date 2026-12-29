@@ -26,6 +26,7 @@ export type Sense = {
 	id: string;
 	gloss: string;
 	detail?: string;
+	bdbOrder?: number;
 	source: string;
 	kind: "lexical" | "proper-name" | "grammatical";
 };
@@ -170,6 +171,7 @@ function meanings(
 		.sort((a, b) => rank(a) - rank(b));
 	const sources = new Map<string, SourceAttribution>();
 	const detail: DetailBlock[] = [];
+	const bdbOrder = new Map<string, number>();
 	const candidates = new Map<string, string>();
 	const entryGloss = language === "he" ? undefined : asset.gloss?.[language];
 	const gloss = clean(
@@ -189,6 +191,8 @@ function meanings(
 		};
 		for (const form of forms) {
 			const display = formatDefinitionMeaningForDisplay(form);
+			if (source === "bdb" && !bdbOrder.has(display))
+				bdbOrder.set(display, bdbOrder.size);
 			if (display && !candidates.has(display)) candidates.set(display, source);
 		}
 		return forms.length > 1 || forms[0] === text;
@@ -240,6 +244,7 @@ function meanings(
 		(text, index): Sense => ({
 			id: `${strong}-${language}-${index}`,
 			gloss: text,
+			bdbOrder: bdbOrder.get(text),
 			source: candidates.get(text) ?? "gloss",
 			kind: /\b(?:marca del acusativo|marca de objeto|object marker|article|artículo|preposition)\b/i.test(
 				text,

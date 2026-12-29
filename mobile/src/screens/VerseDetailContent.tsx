@@ -246,7 +246,7 @@ export const VerseDetailContent = () => {
     }
   }, [showGlosses, loadedGlosses, isConnected]);
 
-  const needsCardGloss = supportsGlosses && selectedWord && language !== "he";
+  const needsCardGloss = interlinear && supportsGlosses && selectedWord && language !== "he";
   const glossBook = showGlosses || needsCardGloss ? bookId : undefined;
   const [context, setContext] = useState<{ name: string; book: BookGlosses }>();
   useEffect(() => {

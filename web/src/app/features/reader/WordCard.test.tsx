@@ -1,5 +1,6 @@
 import { buildWordEntry } from "@davar/shared/wordEntry";
 import { interlinearFixtures } from "@davar/shared/interlinearFixtures";
+import { normalWordFixtures } from "@davar/shared/normalWordFixtures";
 import { afterEach, expect, mock, test } from "bun:test";
 import {
 	loadGreekLexiconEntry,
@@ -92,6 +93,10 @@ for (const [sourceLanguage, strong, expected] of [
 				);
 				expect(await view.findByText(expected)).toBeTruthy();
 				expect(
+					view.queryByRole("heading", { name: "Étymologie / Dérivation" }),
+				).toBeNull();
+				fireEvent.click(view.getByRole("button", { name: "En savoir plus" }));
+				expect(
 					view.getByRole("heading", { name: "Étymologie / Dérivation" }),
 				).toBeTruthy();
 				if (strong === "H7225") {
@@ -138,14 +143,15 @@ for (const [language, related, from, root, more] of [
 			onInstanceClick: mock(),
 		};
 		const view = render(<WordCard {...props} derivation="Related: ἄρχω" />);
+		expect(view.queryByText(`${related} ἄρχω`)).toBeNull();
+		fireEvent.click(view.getByRole("button", { name: more }));
 		expect(await view.findByText(`${related} ἄρχω`)).toBeTruthy();
-		expect(view.getByRole("button", { name: more })).toBeTruthy();
 		view.rerender(<WordCard {...props} derivation="From: H1. Root: אב" />);
 		expect(view.getByText(`${from} H1. ${root} אב`)).toBeTruthy();
 	});
 }
 
-test("John 1:1 ranks matching senses, keeps long definitions available and avoids Greek glosses on Hutter", async () => {
+test("John 1:1 keeps long definitions available and shows the Greek verse gloss only in interlinear mode", async () => {
 	await withStaticData(
 		async (path) => {
 			return Response.json(
@@ -175,23 +181,32 @@ test("John 1:1 ranks matching senses, keeps long definitions available and avoid
 				onInstanceClick: mock(),
 			};
 			const view = render(<WordCard {...props} sourceLanguage="greek" />);
-			expect(await view.findByText("Était")).toBeTruthy();
+			expect(view.queryByText(/^était$/i)).toBeNull();
 			expect(
 				view.getAllByRole("listitem").map((item) => item.textContent),
-			).toEqual(["Était, existait", "Être"]);
+			).toEqual(["Être", "Était, existait"]);
 			expect(view.queryByText(long)).toBeNull();
 			fireEvent.click(view.getByRole("button", { name: "En savoir plus" }));
 			expect(view.getByText(long)).toBeTruthy();
 			view.rerender(
 				<WordCard
 					{...props}
+					readingMode="interlinear"
+					sourceLanguage="greek"
+				/>,
+			);
+			expect(await view.findByText("était")).toBeTruthy();
+			view.rerender(
+				<WordCard
+					{...props}
+					readingMode="interlinear"
 					sourceLanguage="hebrew"
 					word="הַדָּבָר"
 					meanings={["parole"]}
 					senseMeanings={[]}
 				/>,
 			);
-			expect(view.queryByText("Était")).toBeNull();
+			expect(view.queryByText(/^était$/i)).toBeNull();
 			expect(view.getAllByText("Parole").length).toBeGreaterThan(0);
 		},
 	);
@@ -307,4 +322,103 @@ test("interlinear names show a localized empty state and identify fallback text"
 	);
 	expect(view.getByText("En inglés")).toBeTruthy();
 	expect(view.getByRole("listitem").textContent).toBe("David");
+});
+
+for (const { entry, language, expected, excluded } of normalWordFixtures) {
+	test(`normal card shows ${entry.strong} meanings in ${language}`, async () => {
+		const view = render(
+			<WordCard
+				word={entry.surface ?? entry.lemma}
+				wordEntry={entry}
+				strongNumber={entry.strong}
+				transliteration={entry.transliteration}
+				language={language}
+				morph={entry.morph?.code}
+				sourceLanguage={entry.sourceLanguage === "greek" ? "greek" : "hebrew"}
+				meanings={[]}
+				instances={[]}
+				onInstanceClick={mock()}
+			/>,
+		);
+		expect(
+			(await view.findAllByRole("listitem")).map((item) => item.textContent),
+		).toEqual(expected);
+		for (const text of excluded)
+			expect(view.container.textContent).not.toContain(text);
+		if (entry.contextual)
+			expect(view.queryByText(entry.contextual.gloss)).toBeNull();
+		if (language === "he") expect(view.getByText("באנגלית")).toBeTruthy();
+		else {
+			expect(
+				view.getByRole("button", { name: "Significados", pressed: true }),
+			).toBeTruthy();
+			expect(
+				view.getByRole("button", { name: "Instancias", pressed: false }),
+			).toBeTruthy();
+		}
+		if (entry.strong === "G3056") {
+			expect(view.container.textContent).toContain("λόγοςG3056logosSustantivo");
+			fireEvent.click(view.getByRole("button", { name: "Más información" }));
+			const preview = view.getByText(/Detalle extenso/).textContent;
+			expect(preview.length).toBeLessThanOrEqual(600);
+			expect(preview).toEndWith("…");
+			fireEvent.click(view.getByRole("button", { name: "Ver más" }));
+			expect(view.getByText(/Detalle extenso/).textContent).toBe(
+				entry.detail[0].paragraphs.join("\n\n"),
+			);
+		}
+	});
+}
+
+test("normal card switches from Masoretic to Qumran and back", async () => {
+	const view = render(
+		<WordCard
+			word="ראשית"
+			strongNumber="H7225"
+			language="es"
+			meanings={["principio"]}
+			hasQumranVariant
+			qumranWord="דבר"
+			qumranStrong="H1697"
+			qumranMeanings={["palabra"]}
+			instances={[]}
+			onInstanceClick={mock()}
+		/>,
+	);
+	fireEvent.click(view.getByRole("button", { name: "Qumrán" }));
+	expect(view.getByText("H1697")).toBeTruthy();
+	expect(view.getByText("Palabra")).toBeTruthy();
+	expect(view.queryByText("Principio")).toBeNull();
+	fireEvent.click(view.getByRole("button", { name: "Masorético" }));
+	expect(view.getByText("H7225")).toBeTruthy();
+	expect(await view.findByText("Principio")).toBeTruthy();
+	expect(view.queryByText("Palabra")).toBeNull();
+});
+
+test("normal card shows eight senses in addition to the gloss before expansion", async () => {
+	const view = render(
+		<WordCard
+			word="אֵל"
+			language="es"
+			meanings={["dios"]}
+			senseMeanings={[
+				"juez",
+				"poderoso",
+				"señor",
+				"autoridad",
+				"ángel",
+				"gobernante",
+				"divinidad",
+				"magistrado",
+				"fuerte",
+			]}
+			instances={[]}
+			onInstanceClick={mock()}
+		/>,
+	);
+	expect(await view.findAllByRole("listitem")).toHaveLength(9);
+	expect(view.getByText("Magistrado")).toBeTruthy();
+	expect(view.queryByText("Fuerte")).toBeNull();
+	fireEvent.click(view.getByRole("button", { name: "Ver más sentidos (1)" }));
+	expect(view.getByText("Fuerte")).toBeTruthy();
 });

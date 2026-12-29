@@ -1,7 +1,7 @@
 import { wordEntryPreview, visibleDetail } from "@davar/shared/wordEntryPreview";
 import { orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
 import { verseRefFromDisplayId } from "@davar/shared/contextualRelationships";
-import { formatDefinitionMeaningForDisplay, formatDerivationForDisplay } from "@davar/shared/definitionMeanings";
+import { formatDefinitionMeaningForDisplay } from "@davar/shared/definitionMeanings";
 import { getInstanceCounts } from "@davar/shared/instanceCounts";
 import { instanceSurface } from "@davar/shared/instanceSurface";
 import {
@@ -114,7 +114,7 @@ type WordAnalysisBottomSheetProps = {
   onClosed?: () => void;
 };
 
-type TabType = "masoretic" | "qumran";
+type TabType = "masoretic" | "qumran" | "instances";
 
 const SUFFIX_MORPH_TO_STRONG: Record<string, string> = {
   Sp1cs: "H589",
@@ -310,6 +310,7 @@ const createStyles = (
       gap: 2,
     },
     toggleButton: {
+      flexShrink: 1,
       paddingVertical: spacing[1],
       paddingHorizontal: spacing[3],
       borderRadius: 999,
@@ -343,13 +344,39 @@ const createStyles = (
       backgroundColor: colors.border,
       marginVertical: spacing[3],
     },
-    meaningsText: {
-      marginTop: spacing[2],
+    meaningsChipRow: {
+      flexDirection: "row",
+      flexWrap: "wrap",
+      justifyContent: "center",
+      gap: spacing[2],
+    },
+    glossChip: {
+      backgroundColor: colors.primaryLight,
+      borderRadius: 4,
+      paddingHorizontal: 12,
+      paddingVertical: 5,
+      maxWidth: "100%",
+    },
+    glossChipText: {
+      fontFamily: typography.families.latinUIMedium,
+      fontSize: typography.sizes.bodySmall,
+      color: colors.primaryDarker,
+      textAlign: "center",
+      lineHeight: 20,
+    },
+    senseChip: {
+      backgroundColor: colors.surfaceElevated,
+      borderRadius: radii.full,
+      paddingHorizontal: 10,
+      paddingVertical: 4,
+      maxWidth: "100%",
+    },
+    senseChipText: {
       fontFamily: typography.families.latinMeaning,
-      fontSize: typography.sizes.h3,
+      fontSize: typography.sizes.bodySmall,
       color: colors.textPrimary,
       textAlign: "center",
-      lineHeight: 28,
+      lineHeight: 20,
     },
     meaningsList: {
       gap: spacing[3],
@@ -527,6 +554,31 @@ const createStyles = (
     },
   });
 };
+
+function DetailBlock({ text, styles, more }: {
+  text: string;
+  styles: ReturnType<typeof createStyles>;
+  more: string;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const { t } = useTranslation();
+  const preview = visibleDetail(text, false);
+  return (
+    <View>
+      <Text style={styles.definition}>{expanded ? text : preview}</Text>
+      {preview !== text && (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityState={{ expanded }}
+          style={styles.showMoreButton}
+          onPress={() => setExpanded(open => !open)}
+        >
+          <Text style={styles.showMoreText}>{expanded ? t("wordCard.lessDetail") : more}</Text>
+        </Pressable>
+      )}
+    </View>
+  );
+}
 
 const WordAnalysisBottomSheetComponent = (
   {
@@ -715,6 +767,7 @@ const WordAnalysisBottomSheetComponent = (
     const requestedStrong = strongNumber;
     const loadLexicon = async () => {
       if (!requestedStrong) {
+        setIsLoading(false);
         setLexiconEntry(null);
         return;
       }
@@ -823,7 +876,6 @@ const WordAnalysisBottomSheetComponent = (
     setShowAllInstances(false);
     setShowAllSenses(false);
     setShowStudyMeanings(false);
-    setExpandDetail(false);
   }, [word?.strong, word?.position, currentVerseId, word?.dssStrong, hasDssVariant, readingMode]);
 
   useEffect(() => {
@@ -974,32 +1026,6 @@ const WordAnalysisBottomSheetComponent = (
       .filter(Boolean);
   }, [lexiconEntry, formatMeaningText, normalizeMeaningDisplay]);
 
-  const fullerDefinitions = useMemo(() => {
-    if (!lexiconEntry?.fuller_definitions?.length) {
-      return [];
-    }
-    return lexiconEntry.fuller_definitions
-      .map((item) =>
-        item.text
-          ? formatMeaningText(normalizeMeaningDisplay(item.text))
-          : "",
-      )
-      .filter(Boolean);
-  }, [lexiconEntry, formatMeaningText, normalizeMeaningDisplay]);
-
-  const studyMeaningsList = useMemo(() => {
-    if (!lexiconEntry?.study_definitions?.length) {
-      return [];
-    }
-    return lexiconEntry.study_definitions
-      .map((item) =>
-        item.text
-          ? formatMeaningText(normalizeMeaningDisplay(item.text))
-          : "",
-      )
-      .filter(Boolean);
-  }, [lexiconEntry, formatMeaningText, normalizeMeaningDisplay]);
-
   const dssMeaningsList = useMemo(() => {
     const normalizeForDisplay = (value: string) =>
       stripCantillation(stripNikud(value)).trim();
@@ -1077,16 +1103,26 @@ const WordAnalysisBottomSheetComponent = (
     isLoading ? undefined : lexiconEntry?.wordEntry,
     { language, morph: word?.morph, surface: word?.text, contextual: contextualGloss, transliteration: wordTransliteration },
     dictionary,
-    interlinear ? showAllSenses : showStudyMeanings,
+    showAllSenses,
     readingMode,
   );
-  const fullerMeaningsList = orderedSenses([...longDefinitions, ...fullerDefinitions]);
-  const gloss = isLoading ? contextualGloss : previewGloss;
-  const [expandDetail, setExpandDetail] = useState(false);
   const transliteration = interlinear ? entry?.transliteration ?? wordTransliteration : wordTransliteration;
   const lemma = entry?.lemma?.replace(/\//g, "");
-  const derivation = interlinear ? entry?.derivation?.text : lexiconEntry?.derivation;
-  const hasDetails = entry?.detail.length || derivation?.trim();
+  const derivation = entry?.derivation?.text;
+  const details = entry?.detail ?? longDefinitions.map(text => ({
+    kind: "fuller", paragraphs: [text], title: undefined,
+  }));
+  const hasDetails = details.length > 0 || derivation?.trim();
+  const normal = readingMode === "normal";
+  const tabs: TabType[] = [];
+  if (hasDssVariant) tabs.push("qumran");
+  if (hasDssVariant || normal) tabs.push("masoretic");
+  if (normal) tabs.push("instances");
+  const tabLabels = {
+    qumran: t("wordCard.qumran"),
+    masoretic: hasDssVariant ? t("wordCard.masoretic") : labels.meanings,
+    instances: t("wordCard.instances"),
+  };
 
   const renderSenses = (items: readonly string[], match?: number) =>
     items.map((meaning, index) => (
@@ -1161,17 +1197,20 @@ const WordAnalysisBottomSheetComponent = (
                 {interlinear && lemma && lemma.normalize() !== displayHebrew.normalize() && (
                   <Text style={styles.definition}>{lemma}</Text>
                 )}
+                {normal && activeStrongNumber ? (
+                  <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
+                ) : null}
                 {transliteration ? (
                   <Text style={styles.transliteration}>{transliteration}</Text>
                 ) : null}
-                {activeStrongNumber ? (
+                {!normal && activeStrongNumber ? (
                   <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
                 ) : null}
                 {interlinear && entry?.sourceLanguage === "aramaic" && (
                   <Text style={styles.occurrencesText}>{labels.aramaic}</Text>
                 )}
               </View>
-              {interlinear && morphology && (
+              {!isQumranTab && morphology && (
                 <Text style={styles.occurrencesText}>{morphology}</Text>
               )}
               {interlinear && contextualGloss ? (
@@ -1180,71 +1219,64 @@ const WordAnalysisBottomSheetComponent = (
                   <Text testID="word-card-gloss" style={styles.senseIndex}>{previewGloss}</Text>
                 </View>
               ) : null}
-              {!interlinear && !isQumranTab && gloss ? (
-                <Text testID="word-card-gloss" style={styles.meaningsText}>{gloss}</Text>
-              ) : null}
             </View>
 
-            {hasDssVariant ? (
+            {tabs.length > 0 && (
               <View style={styles.toggleContainer}>
-                <Pressable
-                  style={[
-                    styles.toggleButton,
-                    activeTab === "qumran" && styles.toggleButtonActive,
-                  ]}
-                  onPress={() => setActiveTab("qumran")}
-                >
-                  <Text
-                    style={[
-                      styles.toggleText,
-                      activeTab === "qumran" && styles.toggleTextActive,
-                    ]}
+                {tabs.map(tab => (
+                  <Pressable
+                    key={tab}
+                    accessibilityRole="tab"
+                    accessibilityState={{ selected: activeTab === tab }}
+                    style={[styles.toggleButton, activeTab === tab && styles.toggleButtonActive]}
+                    onPress={() => setActiveTab(tab)}
                   >
-                    {t("wordCard.qumran")}
-                  </Text>
-                </Pressable>
-                <Pressable
-                  style={[
-                    styles.toggleButton,
-                    activeTab === "masoretic" && styles.toggleButtonActive,
-                  ]}
-                  onPress={() => setActiveTab("masoretic")}
-                >
-                  <Text
-                    style={[
-                      styles.toggleText,
-                      activeTab === "masoretic" && styles.toggleTextActive,
-                    ]}
-                  >
-                    {t("wordCard.masoretic")}
-                  </Text>
-                </Pressable>
+                    <Text style={[styles.toggleText, activeTab === tab && styles.toggleTextActive]}>
+                      {tabLabels[tab]}
+                    </Text>
+                  </Pressable>
+                ))}
               </View>
-            ) : null}
+            )}
 
             {activeTab === "masoretic" ? (
               <>
-                {!interlinear && morphology && <Text style={styles.definition}>{morphology}</Text>}
-                {(interlinear || senses.length > 0) && !isLoading ? (
+                {!isLoading && (
                   <Text style={styles.sectionLabel}>{interlinear ? labels.meanings : t("wordCard.senses")}</Text>
-                ) : null}
+                )}
                 {isLoading ? (
                   <Text style={styles.emptyText}>
                     {t("wordCard.loadingDefinitions")}
                   </Text>
                 ) : null}
                 <View style={[styles.meaningsList, interlinear && { gap: spacing[1] }]}>
-                  {!isLoading && !senses.length && (interlinear || !gloss) && (
+                  {!isLoading && !senses.length && (interlinear || !previewGloss) && (
                     <Text style={styles.emptyText}>
-                      {interlinear ? labels.empty : t("wordCard.definitionNotAvailable")}
+                      {normal && properName ? labels.proper : labels.empty}
                       {interlinear && properName ? ` · ${labels.proper}` : null}
                     </Text>
                   )}
-                  {!isLoading && renderSenses(senses, matched)}
-                  {interlinear && entry?.fallbackFrom && (
+                  {!isLoading && normal && previewGloss && (
+                    <View style={styles.meaningsChipRow}>
+                      <View style={styles.glossChip}>
+                        <Text testID="word-card-gloss" style={styles.glossChipText}>{previewGloss}</Text>
+                      </View>
+                    </View>
+                  )}
+                  {!isLoading && normal && senses.length > 0 && (
+                    <View style={styles.meaningsChipRow}>
+                      {senses.map(sense => (
+                        <View key={sense} style={styles.senseChip}>
+                          <Text testID="word-card-sense" style={styles.senseChipText}>{sense}</Text>
+                        </View>
+                      ))}
+                    </View>
+                  )}
+                  {!isLoading && interlinear && renderSenses(senses, matched)}
+                  {entry?.fallbackFrom && (
                     <Text style={styles.occurrencesText}>{labels.fallback}</Text>
                   )}
-                  {interlinear && hasMoreSenses && (
+                  {!isLoading && hasMoreSenses && (
                     <Pressable
                       style={styles.showMoreButton}
                       accessibilityRole="button"
@@ -1256,79 +1288,33 @@ const WordAnalysisBottomSheetComponent = (
                       </Text>
                     </Pressable>
                   )}
-                  {interlinear && hasDetails ? (
+                  {!isLoading && hasDetails ? (
                     <Pressable
                       style={styles.showMoreButton}
                       accessibilityRole="button"
                       accessibilityState={{ expanded: showStudyMeanings }}
                       onPress={() => setShowStudyMeanings(open => !open)}
                     >
-                      <Text style={styles.showMoreText}>{labels.more}</Text>
+                      <Text style={styles.showMoreText}>{interlinear ? labels.more : t("wordCard.moreStudy")}</Text>
                     </Pressable>
                   ) : null}
-                  {!interlinear && (hasMoreSenses || fullerMeaningsList.length > 0 ||
-                  studyMeaningsList.length > 0) ? (
-                    <>
-                      <Pressable
-                        style={styles.showMoreButton}
-                        onPress={() =>
-                          setShowStudyMeanings((open) => !open)
-                        }
-                      >
-                        <Text style={styles.showMoreText}>
-                          {showStudyMeanings
-                            ? t("wordCard.hideStudy")
-                            : t("wordCard.moreStudy")}
+                  {normal && showStudyMeanings && details.map((block, index) => (
+                    <View key={index}>
+                      {details[index - 1]?.kind !== block.kind || index === 0 ? (
+                        <Text style={styles.sectionLabel}>
+                          {t(block.kind === "fuller" ? "wordCard.fullerMeaning" : "wordCard.studyNotes")}
                         </Text>
-                      </Pressable>
-                      {showStudyMeanings ? (
-                        <>
-                          {fullerMeaningsList.length > 0 ? (
-                            <>
-                              <Text style={styles.sectionLabel}>
-                                {t("wordCard.fullerMeaning")}
-                              </Text>
-                              {fullerMeaningsList.map((meaning, index) => (
-                                <Text
-                                  key={`fuller-${meaning}-${index}`}
-                                  style={styles.definition}
-                                >
-                                  {visibleDetail(meaning, expandDetail)}
-                                </Text>
-                              ))}
-                            </>
-                          ) : null}
-                          {studyMeaningsList.length > 0 ? (
-                            <>
-                              <Text style={styles.sectionLabel}>
-                                {t("wordCard.studyNotes")}
-                              </Text>
-                              {studyMeaningsList.map((meaning, index) => (
-                                <Text
-                                  key={`study-${meaning}-${index}`}
-                                  style={styles.definition}
-                                >
-                                  {visibleDetail(meaning, expandDetail)}
-                                </Text>
-                              ))}
-                            </>
-                          ) : null}
-                          {[...fullerMeaningsList, ...studyMeaningsList].some(value => visibleDetail(value, false) !== value) && (
-                            <Pressable style={styles.showMoreButton} onPress={() => setExpandDetail(open => !open)}>
-                              <Text style={styles.showMoreText}>{t(expandDetail ? "wordCard.lessDetail" : "wordCard.moreDetail")}</Text>
-                            </Pressable>
-                          )}
-                        </>
                       ) : null}
-                    </>
-                  ) : null}
+                      <DetailBlock text={block.paragraphs.join("\n\n")} styles={styles} more={labels.moreDetail} />
+                    </View>
+                  ))}
                 </View>
 
-                {(!interlinear || showStudyMeanings) && derivation?.trim() ? (
+                {showStudyMeanings && derivation?.trim() ? (
                   <>
                     <View style={styles.sectionDivider} />
                     <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
-                    <Text style={styles.rootMeaning}>{interlinear ? derivation : formatDerivationForDisplay(derivation, t)}</Text>
+                    <Text style={styles.rootMeaning}>{derivation}</Text>
                   </>
                 ) : null}
 
@@ -1374,7 +1360,10 @@ const WordAnalysisBottomSheetComponent = (
                               <Text style={styles.prefixHebrew}>
                                 {prefixText}
                               </Text>
-                              {transliteration ? (
+                              {normal && activeStrongNumber ? (
+                  <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
+                ) : null}
+                {transliteration ? (
                                 <Text style={styles.prefixTransliteration}>
                                   {transliteration}
                                 </Text>
@@ -1446,7 +1435,7 @@ const WordAnalysisBottomSheetComponent = (
                   </>
                 )}
               </>
-            ) : (
+            ) : isQumranTab ? (
               <>
                 <Text style={styles.sectionLabel}>
                   {t("wordCard.commentary")}
@@ -1512,24 +1501,33 @@ const WordAnalysisBottomSheetComponent = (
                   )}
                 </View>
               </>
-            )}
+            ) : null}
 
-            <View style={styles.sectionDivider} />
-            <Pressable
-              accessibilityRole="button"
-              accessibilityState={{ expanded: showInstances }}
-              style={styles.showMoreButton}
-              onPress={() => setShowInstances((open) => !open)}
-            >
-              <Text style={styles.showMoreText}>{t("wordCard.instances")}</Text>
-              {occurrencesCount > 0 && !instanceCounts ? (
-                <Text style={styles.occurrencesText}>
-                  {t("wordCard.appearsCount", { count: occurrencesCount })}
-                </Text>
-              ) : null}
-            </Pressable>
-            {showInstances && (
+            {!normal && (
               <>
+                <View style={styles.sectionDivider} />
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityState={{ expanded: showInstances }}
+                  style={styles.showMoreButton}
+                  onPress={() => setShowInstances((open) => !open)}
+                >
+                  <Text style={styles.showMoreText}>{t("wordCard.instances")}</Text>
+                  {occurrencesCount > 0 && !instanceCounts ? (
+                    <Text style={styles.occurrencesText}>
+                      {t("wordCard.appearsCount", { count: occurrencesCount })}
+                    </Text>
+                  ) : null}
+                </Pressable>
+              </>
+            )}
+            {(normal ? activeTab === "instances" : showInstances) && (
+              <>
+                {normal && occurrencesCount > 0 && !instanceCounts ? (
+                  <Text style={styles.occurrencesText}>
+                    {t("wordCard.appearsCount", { count: occurrencesCount })}
+                  </Text>
+                ) : null}
                 <Text style={styles.sectionLabel}>
                   {t("wordCard.appearsIn")}
                 </Text>

@@ -6,6 +6,7 @@ import he from "../../../../locales/he.json";
 import { asset } from "@/scripts/staticTestAsset";
 import { act, createElement } from "react";
 import { create, type ReactTestRenderer } from "react-test-renderer";
+import { normalWordFixtures } from "@davar/shared/normalWordFixtures";
 import { interlinearFixtures } from "@davar/shared/interlinearFixtures";
 import { greekLexiconShardPath, greekStrongFamily } from "@davar/shared/greekBesorah";
 import { lexiconEntryAssetPath } from "@davar/shared/staticDataPaths";
@@ -121,6 +122,8 @@ for (const [language, source_language, strong, meaning, transliterations, expect
     expect(Object.assign({}, ...word.props.style).writingDirection).toBe(
       greek ? "ltr" : "rtl",
     );
+    expect(tree.root.findAllByProps({ testID: "word-card-derivation" })).toHaveLength(0);
+    await act(async () => tree.root.findByProps({ children: more[language] }).parent!.props.onPress());
     const texts = tree.root
       .findAllByType("span")
       .flatMap((node) => node.children);
@@ -147,7 +150,7 @@ for (const [language, source_language, strong, meaning, transliterations, expect
   });
 }
 
-test("the contextual gloss leads the card and the matching sense leads the numbered list", async () => {
+test("normal mode keeps dictionary chips in order and the contextual gloss out of the header", async () => {
   state.language = "en";
   const detail = "A longer explanation of the word in this particular construction belongs with the study material.";
   let tree!: ReactTestRenderer;
@@ -165,36 +168,40 @@ test("the contextual gloss leads the card and the matching sense leads the numbe
     );
   });
   const texts = () => tree.root.findAllByType("span").map((node) => node.children.join(""));
-  const content = texts();
-  expect(content.indexOf("Word")).toBeGreaterThan(content.indexOf("λόγος"));
-  expect(content.indexOf("Word")).toBeLessThan(content.indexOf("1."));
-  expect(content.slice(content.indexOf("1."), content.indexOf("1.") + 4)).toEqual([
-    "1.", "Word", "2.", "Speech",
-  ]);
-  expect(content).not.toContain("3.");
-  expect(content).not.toContain(detail);
+  const header = tree.root.findByProps({ testID: "word-card-header" });
+  expect(header.findAllByType("span").map(node => node.children.join(""))).toEqual(["λόγος"]);
+  expect(tree.root.findByProps({ testID: "word-card-gloss" }).children).toEqual(["Speech"]);
+  expect(tree.root.findAllByProps({ testID: "word-card-sense" }).map(node => node.children.join(""))).toEqual(["Word"]);
+  expect(texts()).not.toContain("1.");
+  expect(texts()).not.toContain(detail);
   const expand = tree.root.findByProps({ children: more.en });
   await act(async () => expand.parent!.props.onPress());
   expect(texts()).toContain(detail);
   await act(async () => tree.unmount());
 });
 
+function loadFixture(entry: (typeof normalWordFixtures)[number]["entry"], row: object) {
+  const { strong } = entry;
+  const greek = entry.sourceLanguage === "greek";
+  const family = greek ? greekStrongFamily(strong) : strong;
+  shards.set(lexiconEntryAssetPath(family), { [family]: { ...row, occurrences_count: 0 } });
+  if (greek) {
+    shards.set(greekLexiconShardPath(family), {
+      [strong]: {
+        strong,
+        lemma: entry.lemma,
+        instances: [{ book: "John", chapter: 1, verse: 1, index: 0 }],
+      },
+    });
+  }
+}
+
 for (const { asset: row, entry, expected, excluded, language, highlighted } of interlinearFixtures) {
   const { strong } = entry;
   test(`interlinear ${language} card lists ${strong} meanings in dictionary order`, async () => {
     state.language = language;
+    loadFixture(entry, row);
     const greek = entry.sourceLanguage === "greek";
-    const family = greek ? greekStrongFamily(strong) : strong;
-    shards.set(lexiconEntryAssetPath(family), { [family]: { ...row, occurrences_count: 0 } });
-    if (greek) {
-      shards.set(greekLexiconShardPath(family), {
-        [strong]: {
-          strong,
-          lemma: entry.lemma,
-          instances: [{ book: "John", chapter: 1, verse: 1, index: 0 }],
-        },
-      });
-    }
     let tree!: ReactTestRenderer;
     await act(async () => {
       tree = create(createElement(WordAnalysisBottomSheet, {
@@ -260,5 +267,81 @@ test("interlinear proper names without definitions keep a localized empty messag
   });
   const texts = tree.root.findAllByType("span").map(node => node.children.join(""));
   expect(texts).toContain("Definición no disponible · Nombre propio");
+  await act(async () => tree.unmount());
+});
+
+for (const { asset: row, entry, expected, excluded, language } of normalWordFixtures) {
+  test(`normal ${language} card shows dictionary chips for ${entry.strong}`, async () => {
+    state.language = language;
+    loadFixture(entry, row);
+    let tree!: ReactTestRenderer;
+    await act(async () => {
+      tree = create(createElement(WordAnalysisBottomSheet, {
+        readingMode: "normal",
+        contextualGloss: "Context only",
+        word: {
+          position: 0,
+          text: entry.surface ?? entry.lemma,
+          strong: entry.strong,
+          morph: entry.morph?.code,
+          source_language: entry.sourceLanguage === "greek" ? "greek" : "hebrew",
+          translit_es: entry.transliteration,
+        },
+      }));
+    });
+    shards.clear();
+    await Promise.all(requests.splice(0));
+    const texts = () => tree.root.findAllByType("span").map(node => node.children.join(""));
+    const header = tree.root.findByProps({ testID: "word-card-header" })
+      .findAllByType("span").map(node => node.children.join(""));
+    expect(texts()).not.toContain("Context only");
+    expect(header).toContain(entry.strong);
+    if (entry.transliteration) expect(header[header.indexOf(entry.strong) + 1]).toBe(entry.transliteration);
+    if (entry.morph) expect(header.at(-1)).toBe(entry.morph.label);
+    expect(texts()).toContain(language === "he" ? "מופעים" : "Instancias");
+    expect(texts()).toContain(language === "he" ? "משמעויות" : "Significados");
+    if (language === "he") expect(texts()).toContain("באנגלית");
+    expect(tree.root.findByProps({ testID: "word-card-gloss" }).children).toEqual([expected[0]]);
+    const senses = tree.root.findAllByProps({ testID: "word-card-sense" });
+    expect(senses.map(node => node.children.join(""))).toEqual(expected.slice(1));
+    expect(senses.length).toBeLessThanOrEqual(8);
+    for (const text of excluded) expect(texts().join(" ")).not.toContain(text);
+    if (entry.strong === "G3056") {
+      await act(async () => tree.root.findByProps({ children: more.es }).parent!.props.onPress());
+      const preview = texts().find(text => text.startsWith("Detalle extenso"));
+      expect(preview?.length).toBeLessThanOrEqual(600);
+      expect(preview?.endsWith("…")).toBe(true);
+      await act(async () => tree.root.findByProps({ children: "Ver más" }).parent!.props.onPress());
+      expect(texts()).toContain(entry.detail[0].paragraphs.join("\n\n"));
+    }
+    await act(async () => tree.unmount());
+  });
+}
+
+test("normal card switches between Qumran, Masoretic and instances", async () => {
+  state.language = "es";
+  let tree!: ReactTestRenderer;
+  await act(async () => {
+    tree = create(createElement(WordAnalysisBottomSheet, {
+      word: {
+        position: 0,
+        text: "דבר",
+        dssWord: "דברים",
+        dssCommentaryEs: "Variante",
+        meanings: ["Palabra"],
+        instances: [{ verse: "Genesis 1:1", text: "דבר" }],
+      },
+    }));
+  });
+  const texts = () => tree.root.findAllByType("span").map(node => node.children.join(""));
+  const press = (label: string) => act(async () => tree.root.findByProps({ children: label }).parent!.props.onPress());
+  expect(texts()).toContain("Variante");
+  await press("Masorético");
+  expect(texts()).toContain("Palabra");
+  expect(texts()).not.toContain("Variante");
+  await press("Instancias");
+  expect(texts()).toContain("Gén 1:1");
+  await press("Qumrán");
+  expect(texts()).toContain("Variante");
   await act(async () => tree.unmount());
 });
