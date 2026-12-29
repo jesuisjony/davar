@@ -244,7 +244,7 @@ H3196	s	mm	wine	vin	vino
 H1581	p	mm	camels	chameaux	camellos
 H5608	s	mm	scribe	scribe	escriba
 H2459	s	ff	fat	graisse	grasa
-H6453	s	ff	passover	Pâque	Pascua
+H6453 G3957	s	ff	passover	Pâque	Pascua
 H899	p	mf	clothes	vêtements	ropas
 H3754	p	fm	vineyards	vignes	viñedos
 H8057	s	ff	joy	joie	alegría
@@ -289,3 +289,623 @@ H7023	s	mm	wall	mur	muro
 G5610	s	ff	hour	heure	hora
 G2968	s	mf	village	village	aldea
 G1108	s	fm	knowledge	connaissance	conocimiento
+G2316 H410 H426 H430 H433	s	mm	god	Dieu	Dios
+G4383 H600 H639 H6440	s	mm	face	visage	rostro
+G4263 H3775 H6792 H7716	s	ff	sheep	brebis	oveja
+G0444 G1218 G1484 G3686 G3793 H1121 H1123 H120 H376 H3816 H5315 H5972	s	mm	people	peuple	pueblo
+H4503	s	ff	grain offering	offrande de céréales	ofrenda de cereal
+H5930	s	mm	burnt offering	holocauste	holocausto
+G2479 G2904 H1369 H1679 H205 H2176 H2220 H2391 H2392 H2394 H3581 H3966 H5794 H5797 H6978 H8632	s	ff	strength	force	fuerza
+G0979 G2222 G5590 H2416 H2417 H5315	s	ff	life	vie	vida
+H2401 H2403	s	mm	sin offering	sacrifice pour le péché	sacrificio por el pecado
+H2617	s	ff	covenant loyalty	fidélité à l’alliance	fidelidad al pacto
+G2819 H5159	s	mf	inheritance	héritage	herencia
+H1459 H7130 H8432	s	mm	midst	milieu	medio
+G2226 H1165 H2416 H2423 H929	p	mm	animals	animaux	animales
+G3042 H3720 H7458	s	ff	famine	famine	hambruna
+H2022	s	ff	hill country	région montagneuse	región montañosa
+G2041 G4234 H1578 H4566 H4567 H4611 H4639 H5652 H5949 H5950 H6467 H6468	p	ff	deeds	œuvres	obras
+G1203 G2962 H113 H1167 H1169 H136 H1376	s	mm	lord	Seigneur	Señor
+G5204 H108 H4325	s	ff	water	eau	agua
+G1271 G3563 G4907 G5428 H4486 H7922 H8394 H998	s	mf	understanding	discernement	comprensión
+H1116 H4791 H7413	p	mm	high places	hauts lieux	lugares altos
+G5092 H1926 H1935 H3366 H3367 H3519 H8597	s	mm	honor	honneur	honor
+G3313 G4125 H3027 H3409 H3411 H3802 H5676 H6654 H6655 H6763 H7023 H7307 H7859	s	mm	side	côté	lado
+G3495 H3206 H5288 H970	p	mm	young men	jeunes hommes	jóvenes
+G0323 G1491 G2397 G3056 G3667 G3706 G3799 G4383 H4758 H5869 H7299 H8389	s	ff	appearance	apparence	apariencia
+G5313 H1363 H4791 H5131 H5920 H6967 H7312 H7314 H7315 H7419	s	ff	height	hauteur	altura
+G0902 G2798 G2814 G4746 H1808 H2156 H4294 H4731 H5552 H5585 H5688 H6056 H6057 H6288 H7070 H7105 H7730 H8299	p	ff	branches	branches	ramas
+G5327 H1237 H1516 H3603 H5158 H6010	s	fm	valley	vallée	valle
+G3646 H5928 H5930	p	mm	burnt offerings	holocaustes	holocaustos
+G3813 G3816 G5043 H1121 H2056 H3206 H5288 H5768	s	mm	child	enfant	niño
+G2549 G2873 H202 H205 H4497 H5999 H6869 H7451	s	ff	trouble	détresse	angustia
+G3793 G4128 H4393 H7230 H8229	s	ff	multitude	multitude	multitud
+G1013 G1939 G2107 G3715 H185 H2531 H2532 H2656 H2837 H4261 H5315 H7522 H8378 H8669	s	mm	desire	désir	deseo
+G3688 G5268 H2543 H860	s	mm	donkey	âne	asno
+G4376 H4503 H4504 H7133	s	ff	offering	offrande	ofrenda
+G0706 G3793 G4128 H4373 H4557	s	mm	number	nombre	número
+G2142 G3126 H1952 H1995 H202 H2428 H2633 H3502 H3581 H6239	s	ff	wealth	richesse	riqueza
+H155 H1925 H1926 H1935 H2122 H3314 H3519 H6643 H8597	s	fm	splendor	splendeur	esplendor
+G1403 G1859 H2282 H3740 H3900 H4960	s	ff	feast	fête	fiesta
+H3225	s	ff	right hand	main droite	mano derecha
+H5331 H5703 H5704 H5769 H5957 H6783	s	ff	perpetuity	perpétuité	perpetuidad
+H2676 H2677 H380 H4276 H7130 H8432	s	mm	middle	milieu	medio
+G4661 H1500 H4933 H7998 H957 H961	s	mm	plunder	butin	botín
+G3310 G3313 H2256 H2506 H2508 H2513 H4480 H4490 H4521 H4864 H4888 H6595 H737	s	ff	portion	part	porción
+H8002	p	mm	peace offerings	sacrifices de paix	sacrificios de paz
+H6499	s	mm	young bull	jeune taureau	novillo
+G1411 G1849 G2479 H1370 H202 H2429 H2632 H3581 H410 H5794 H6109 H8592 H8633	s	mm	power	pouvoir	poder
+G1064 G3388 H7356 H7358 H990	s	mm	womb	sein maternel	vientre
+G4464 H4294 H4731 H4938 H7626	s	mm	staff	bâton	bastón
+H6944	p	ff	holy things	choses saintes	cosas sagradas
+G5590 H5315	s	ff	soul	âme	alma
+G2590 G6013 H4 H5108 H6529 H8570	s	mf	fruit	fruit	fruta
+G2819 H1486	s	mm	lot	sort	destino
+G2825 G2895 H4296 H4702 H4903 H4904 H6210	s	mf	bed	lit	cama
+G1637 G3464 H4887 H8081	s	fm	oil	huile	aceite
+H1621 H1627 H4665 H5315 H6203 H6676 H6677	s	mm	neck	cou	cuello
+G2441 G5509 H3830 H3831 H4403 H8071 H899	s	mf	clothing	vêtement	ropa
+G0206 G5056 H319 H320 H5490 H6118 H7098 H7117 H7118	s	fm	end	fin	fin
+G3314 H1864 H3225 H5045 H8486	s	mm	south	sud	sur
+G2968 G2969 H2333 H2334 H2691 H2699 H3723 H3724 H6519	p	mf	villages	villages	aldeas
+G1016 G5022 H1241 H7794 H8450	p	mm	oxen	bœufs	bueyes
+G1023 H2220 H248 H7070	s	mm	arm	bras	brazo
+G3701 G3705 H2376 H2377 H2380 H2384 H4236 H4758 H4759 H7203	s	ff	vision	vision	visión
+G4592 G4953 H226 H4159	s	mf	sign	signe	señal
+G3507 H5387 H5645 H6050 H6051 H6160 H7834	p	mf	clouds	nuages	nubes
+G0975 G0976 H5609 H5612	s	mm	book	livre	libro
+H1344 H1346 H1347 H1348 H1467 H2087 H7296 H7312 H7830	s	mm	pride	orgueil	orgullo
+H519 H8198	s	ff	maidservant	servante	sierva
+G2692 G3639 G5356 H13 H1942 H2035 H2041 H2256 H2721 H4288 H4889 H4892 H6986 H7667 H7670 H7701 H7722 H7843 H8399	s	ff	destruction	destruction	destrucción
+G0093 G0458 H2154 H4209 H4849 H7451 H7455 H7562 H7564	s	ff	wickedness	méchanceté	maldad
+G0539 G1388 G4106 H4820 H7423	s	fm	deceit	tromperie	engaño
+G3813 G3816 G4690 H3206 H5288 H5768	p	mm	children	enfants	hijos
+H2981 H3018 H3581 H6529 H6631 H8393 H8570	s	mm	produce	produit	producto
+G3494 G3495 H3206 H5288 H5289 H5958 H970	s	mm	young man	jeune homme	joven
+G2768 H7161 H8443	p	ff	horns	cornes	astas
+H520	s	fm	cubit	coudée	codo
+G4106 G5579 H3577 H7723 H8267	s	ff	falsehood	fausseté	falsedad
+G3503 H3206 H3208 H5271 H5288 H5290 H5934 H979	s	ff	youth	jeunesse	juventud
+G0746 G0758 G1413 G2232 H1167 H4474 H5057 H5633 H7101 H8269	p	mm	rulers	dirigeants	gobernantes
+G3418 G3419 G5028 H1430 H6913	s	mf	tomb	tombeau	tumba
+G2540 G5550 G5610 H2165 H2166 H4150 H5732 H6471	s	mm	time	temps	tiempo
+G5559 H1539 H2085 H2573 H5035 H5785	s	ff	skin	peau	piel
+H120 H376 H582 H606	s	ff	humankind	humanité	humanidad
+H5712	s	ff	congregation	assemblée	congregación
+G4521 H7676	p	mm	sabbaths	sabbats	sábados
+H7622 H7628 H7633	s	fm	captivity	captivité	cautiverio
+G0792 G0798 H3556	p	ff	stars	étoiles	estrellas
+H217 H4217 H6921 H6924	s	mm	east	est	este
+G0331 G2652 G2671 H3994 H423 H7045 H7621 H8381	s	ff	curse	malédiction	maldición
+G1435 G5486 H4503 H4864 H4976 H4979 H4991 H5078 H5083 H7810 H7862 H814	s	mm	gift	don	don
+G2934 H1165 H1241 H504 H929	s	mm	cattle	bétail	ganado
+G3751 H2504 H2783 H3410 H3689 H4975	p	mm	loins	reins	lomos
+G3952 G4383 H6440	s	ff	presence	présence	presencia
+G1742 G2066 G2440 H4055 H7289 H7897 H8008 H8071 H899	s	mf	garment	vêtement	vestidura
+G4464 H4294 H7626	s	ff	rod	verge	vara
+G0206 G4009 G5056 H657 H7078 H7097 H7098 H7099 H7117	p	mm	ends	confins	confines
+G4151 G4157 H1892 H5315 H5397 H7307	s	mm	breath	souffle	aliento
+H5676	s	ff	other side	autre rive	otra orilla
+G1922 H1843 H1847 H4093	s	fm	knowledge	connaissance	conocimiento
+H8163 H8495	s	mm	male goat	bouc	macho cabrío
+G3174 H1420 H1433 H4768 H7227 H7230	s	ff	greatness	grandeur	grandeza
+G4215 H5104 H5158	p	mm	rivers	fleuves	ríos
+G2246 H2535 H2775 H8121	s	mm	sun	soleil	sol
+G4991 G4992 H3468 H8668	s	mf	salvation	salut	salvación
+H1165 H4735	s	mm	livestock	bétail	ganado
+G0331 G3727 G3728 H422 H423 H7621	s	mm	oath	serment	juramento
+G4923 H2256 H2274 H3862 H4264 H5712 H6951 H7218	s	ff	company	troupe	compañía
+G0189 G2279 G3056 G5334 G5345 H1681 H8052 H8088	s	mm	report	rapport	informe
+G1401 G4983 H5650	p	mm	slaves	esclaves	esclavos
+G0286 G0721 H2924 H3532 H3733 H7716	s	mm	lamb	agneau	cordero
+G0716 G4480 H4818 H7393	p	mm	chariots	chars	carros
+G5007 H3603 H3604	p	mm	talents	talents	talentos
+G2050 H1326 H2721 H2723 H4875 H8047 H8077	s	ff	desolation	désolation	desolación
+G0133 G1868 H4110 H8416 H8426	s	ff	praise	louange	alabanza
+G0922 G3591 H3514 H4946 H4948 H5192 H68	s	mm	weight	poids	peso
+H5739 H6629	p	mm	flocks	troupeaux	rebaños
+G2460 H6571	p	mm	horsemen	cavaliers	jinetes
+G5059 H4159 H6382 H8540	p	ff	wonders	merveilles	maravillas
+G2776 H441 H5057 H7218 H7249 H7262 H8269	s	mm	chief	chef	jefe
+G2487 H1978 H4609 H4703 H6806 H838	p	mm	steps	pas	pasos
+H2622 H4268 H4581 H4733 H4869 H5520	s	mm	refuge	refuge	refugio
+G1497 H457 H6091 H6456	p	fm	idols	idoles	ídolos
+G3732 G4071 H1257 H5775 H6833 H6853	p	mf	birds	oiseaux	aves
+G0968 H753	s	ff	length	longueur	longitud
+H8255	p	mm	shekels	sicles	siclos
+H441 H7218 H7227 H8269	p	mm	chiefs	chefs	jefes
+H1852 H3407 H6532	s	mf	curtain	rideau	cortina
+H6944	s	ff	holy thing	chose sainte	cosa sagrada
+G3491 G4632 H3627	s	mm	vessel	récipient	recipiente
+G1319 G1322 G3056 H3948	s	mf	teaching	enseignement	enseñanza
+G5428 H2451 H2452	s	ff	wisdom	sagesse	sabiduría
+H5775 H5776 H6833	s	mm	bird	oiseau	pájaro
+H2543 H5895 H860	p	mm	donkeys	ânes	asnos
+G0173 H2336 H5518 H5544 H6791 H6796 H6975 H7063 H7899 H8068	p	ff	thorns	épines	espinas
+G3598 G5147 G5163 H1870 H5410 H734 H7635	p	mm	paths	chemins	caminos
+G4116 G4505 H2351 H7784	p	ff	streets	rues	calles
+G5160 H1267 H1279 H2964 H396 H3978 H402 H4202 H6718 H6720 H7607	s	ff	food	nourriture	comida
+G3141 G3144 H3307 H5707 H5713 H7717	s	mm	witness	témoin	testigo
+G1248 G2999 G3009 H4399 H4931 H5657 H5673 H6635 H8335	s	mm	service	service	servicio
+G2836 H1512 H2570 H6897 H990	s	mm	belly	ventre	vientre
+H2945	p	mm	little ones	petits	pequeños
+G0318 G4192 H4689 H4712 H6695 H6862 H6869 H7451	s	ff	distress	détresse	angustia
+G4430 G4983 H1320 H1472 H1610 H1655 H193 H7607	s	mm	body	corps	cuerpo
+H8255	s	mm	shekel	sicle	siclo
+G5038 H1447 H1448 H2346 H7023	p	mm	walls	murs	muros
+G4536 H2689 H7782	p	ff	trumpets	trompettes	trompetas
+H5257 H5387 H8269	p	mm	princes	princes	príncipes
+G5503 H490	s	ff	widow	veuve	viuda
+H730	s	mm	cedar	cèdre	cedro
+G3144 H5707	p	mm	witnesses	témoins	testigos
+G1504 H5566 H6459 H6754 H6755 H8403	s	ff	image	image	imagen
+G1249 G3011 G3610 G3816 G5257 H5288 H5649	p	mm	servants	serviteurs	siervos
+G1098 H8492	s	mm	new wine	vin nouveau	vino nuevo
+G0288 H1612	s	ff	vine	vigne	vid
+G3599 H4459 H6374 H8127	p	fm	teeth	dents	dientes
+G5357 H101 H1375 H1543 H3713 H4219 H4518	p	mm	bowls	bols	cuencos
+H3407 H7050	p	mf	curtains	rideaux	cortinas
+G0092 G0093 H5771	p	ff	iniquities	iniquités	iniquidades
+G0152 G0808 G1791 H1322 H7036	s	ff	shame	honte	vergüenza
+G2486 H1709 H1710	s	mm	fish	poisson	pez
+G0093 H2555 H5766 H5930 H5932	s	ff	injustice	injustice	injusticia
+G0034 H1241 H5712 H5739	s	mm	herd	troupeau	rebaño
+G1529 H3996 H6607	s	ff	entrance	entrée	entrada
+G4769 H352 H4676 H4678 H4690 H5333 H5982	s	fm	pillar	colonne	pilar
+H3802 H7926 H7929	s	fm	shoulder	épaule	hombro
+G1401 H5650	s	mm	slave	esclave	esclavo
+G0068 G5561 H7704 H7709	p	mm	fields	champs	campos
+G0747 G0758 H5057 H5139 H5387 H8269	s	mm	prince	prince	príncipe
+G4735 H3804 H5145 H5850	s	ff	crown	couronne	corona
+G4592 H226 H4159 H852	p	mf	signs	signes	señales
+G2779 H1588 H1593 H1594	s	mm	garden	jardin	jardín
+G0956 H2671 H2678 H2687 H4294	p	ff	arrows	flèches	flechas
+G0290 H3754	s	fm	vineyard	vigne	viñedo
+G1424 G6091 H268 H3220 H4628	s	mm	west	ouest	oeste
+G1093 G5561 H127 H6083	s	mm	ground	sol	suelo
+G0922 G5413 H2960 H3053 H4614 H4853 H5447 H5448	s	mf	burden	fardeau	carga
+G4102 H530	s	ff	faithfulness	fidélité	fidelidad
+G4487 H262	s	ff	declaration	déclaration	declaración
+G2697 G4047 G5223 H2506 H2508 H3424 H3425 H4180 H4181 H4736 H5459 H7075	s	ff	possession	possession	posesión
+H517	s	ff	mother	mère	madre
+G3696 H2021 H3627 H7973	p	ff	weapons	armes	armas
+G2201 G2218 H5923	s	mm	yoke	joug	yugo
+G2540 G5550 H2166 H4150 H4489 H5732 H6256	p	mm	times	temps	tiempos
+G1378 H1882 H2706 H2940 H2941 H2942 H561 H6599	s	mm	decree	décret	decreto
+G4109 H3871	p	ff	tablets	tables	tablas
+G0372 G0425 G2663 G2838 H1824 H3498 H4494 H4496 H5183 H6314 H7605 H7611	s	mm	rest	repos	descanso
+G1390 G1435 G5486 H1890 H4864 H4978 H4979	p	mm	gifts	dons	dones
+H4818 H7393 H7398	s	mm	chariot	char	carro
+G2848 G6079 H1250 H1715 H7383 H7641 H7668	s	mm	grain	grain	grano
+G4143 H590 H591 H6716 H7914	p	mm	ships	navires	barcos
+G2041 G2873 H3018 H5656 H5999 H6089	s	mm	labor	travail	trabajo
+G3168 G3172 H1346 H1347 H1348 H1923 H1926 H1935 H7613	s	ff	majesty	majesté	majestad
+H3028 H3709	s	ff	hand	main	mano
+G4151 H7307	p	mm	spirits	esprits	espíritus
+G3141 H5713 H5715	p	mm	testimonies	témoignages	testimonios
+G0938 H1377 H1404 H4436 H4446	s	ff	queen	reine	reina
+G1577	p	ff	churches	Églises	iglesias
+G4383 H120 H376 H5315	p	ff	persons	personnes	personas
+G4738 H2243 H2436 H2683 H2684	s	mm	bosom	sein	seno
+G2347 G3148 H4157 H6040	s	ff	affliction	affliction	aflicción
+G4077 G5421 H875 H877 H953	s	mm	well	puits	pozo
+G5401 G6015 H2731 H3373 H3374 H4034 H4172 H6343	s	fm	fear	crainte	temor
+G3598 H1870 H5410 H734	s	mm	path	chemin	camino
+G1261 G1270 G1271 G1761 G3053 H4209 H4284 H4609 H7454 H7476	p	fm	thoughts	pensées	pensamientos
+H1397 H1400 H4962	p	mm	men	hommes	hombres
+H6499	p	mm	young bulls	jeunes taureaux	novillos
+G0254 G1199 G4577 H246 H4189 H7577 H8331 H8333	p	ff	chains	chaînes	cadenas
+G4061	s	ff	circumcision	circoncision	circuncisión
+G1119 H1290 H1291 H755	p	mm	knees	genoux	rodillas
+G0020 G2167 H1525 H8057	s	ff	gladness	joie	alegría
+G5485 H2580 H2617 H5278 H7522 H8467	s	fm	favor	faveur	favor
+G0536 H6924 H6927 H7218 H7225 H8462	s	mm	beginning	commencement	principio
+G0293 H2764 H4364 H4685 H4686 H7568	s	mf	net	filet	red
+G2440 G4018 G4749 G5511 H4055 H4598 H6614 H8509	s	ff	robe	robe	túnica
+H1698	s	ff	pestilence	peste	peste
+G4172 H7151 H7176	s	fm	town	ville	pueblo
+H3476 H3483 H4334 H4339	s	ff	uprightness	droiture	rectitud
+G0999 G5421 H1475 H4379 H6354 H7745 H7845 H7882 H875	s	ff	pit	fosse	fosa
+G0092 G0093 H5766	s	ff	unrighteousness	injustice	injusticia
+G1008 H1877 H6212	s	ff	vegetation	végétation	vegetación
+G4114 H7341	s	ff	breadth	largeur	anchura
+H2844 H367 H6343	s	fm	dread	terreur	terror
+H4283	s	mm	next day	lendemain	día siguiente
+G3419 G5028 H6900 H6913	s	ff	grave	tombe	tumba
+H2951 H5461 H5631 H7860	p	mm	officials	fonctionnaires	funcionarios
+G0859 G4991 H3444 H3467 H6413 H8668	s	ff	deliverance	délivrance	liberación
+G2372 G3709 H2534 H5678 H7110 H7267	s	ff	wrath	colère	ira
+G0200 H1357 H1462 H1501 H2625 H3218 H6767 H697	p	ff	locusts	sauterelles	langostas
+H260 H5488 H6169 H7070	p	mm	reeds	roseaux	juncos
+G4750 H7097 H8193	s	mm	edge	bord	borde
+G1378 H1881 H2706 H2708 H2711	p	mm	decrees	décrets	decretos
+G2985 G3088 H5216	p	ff	lamps	lampes	lámparas
+H4720 H6944	s	mm	holy place	lieu saint	lugar santo
+H1472 H5038 H5315 H6297	s	mm	corpse	cadavre	cadáver
+G3057 H2595 H6767 H7420	s	ff	spear	lance	lanza
+G2055 G2056 G5131 H5796 H6260 H8163	p	ff	goats	chèvres	cabras
+G3925 G4753 H2428 H4264 H6635	p	fm	armies	armées	ejércitos
+H1116 H4791 H7413	s	mm	high place	haut lieu	lugar alto
+G1106 G2917 H1779 H1780 H8196 H8201	s	mm	judgment	jugement	juicio
+H4082 H4083	s	ff	province	province	provincia
+G1074 H1859	s	ff	generation	génération	generación
+G0740	p	mm	loaves	pains	panes
+H1330 H5291 H5959	s	ff	young woman	jeune femme	joven
+G2873 G3449 H3018 H5999 H8383	s	mm	toil	labeur	trabajo
+G3803 G4625 H4170 H6341 H6782	s	mm	snare	piège	lazo
+G0746 G1137 H2106 H3671 H4740 H6285 H6434 H6438	p	mm	corners	coins	rincones
+G5208 H2793 H3293 H6508	s	fm	forest	forêt	bosque
+G1012 G4824 H5475 H5843 H6098 H8458	s	mm	counsel	conseil	consejo
+G2479 G2904 H1369 H5807 H6108	s	fm	might	puissance	poder
+G2031 H1699 H4405 H4406 H562 H565	s	ff	word	parole	palabra
+G1121 G1992 H107 H5612	p	ff	letters	lettres	cartas
+G4864	s	ff	synagogue	synagogue	sinagoga
+G0068 G3968 H2256 H7704	s	ff	region	région	región
+G2374 H1817 H6607 H8651	s	ff	door	porte	puerta
+H4931	s	mm	duty	devoir	deber
+G2462 H5483	s	mm	horse	cheval	caballo
+G4077 H1543 H4002 H4161 H4599 H5033 H5869	p	ff	springs	sources	fuentes
+H3027 H3802 H5676 H6654 H6763 H7023 H7253 H7307	p	mm	sides	côtés	lados
+H3629	p	mm	kidneys	reins	riñones
+H5315	s	mm	appetite	appétit	apetito
+G2344 H1596 H214 H4301 H4362	p	mm	treasures	trésors	tesoros
+G1162 H8467	s	ff	supplication	supplication	súplica
+H1906 H7440 H8643	s	mm	shout of joy	cri de joie	grito de júbilo
+G0749	p	mm	chief priests	grands prêtres	principales sacerdotes
+G4487	p	ff	declarations	déclarations	declaraciones
+G0156 H5771 H817 H819	s	ff	guilt	culpabilité	culpa
+H3899 H3901	s	mm	bread	pain	pan
+G5506 H7101 H8269	s	mm	commander	commandant	comandante
+G2871 G5408 H19 H2027 H2028 H2874 H2878 H4046 H4347 H6993 H7821	s	mf	slaughter	massacre	matanza
+G1656 G3628 H2550 H7356	s	ff	compassion	compassion	compasión
+H4455 H5706 H7998	s	mm	booty	butin	botín
+H3308 H6643 H8597	s	ff	beauty	beauté	belleza
+H2932	s	ff	uncleanness	impureté	impureza
+G4073 H5553	s	mf	rock	rocher	roca
+H6635 H7128 H7129	s	ff	war	guerre	guerra
+G2231 H4437 H4438 H4467 H4468	s	mm	reign	règne	reinado
+G3809 H4148 H4561	s	ff	discipline	discipline	disciplina
+G3196 H3338	p	mm	members	membres	miembros
+G2848 G4690 G4701	s	ff	seed	semence	semilla
+G4893	s	ff	conscience	conscience	conciencia
+H2706 H2708	s	mm	statute	décret	estatuto
+G4824 G4892 H5475	s	mm	council	conseil	consejo
+G3149 G4738 H1717 H2373 H7699 H7705	p	mm	breasts	seins	pechos
+G0769 G3119 H2483 H4245	s	ff	sickness	maladie	enfermedad
+H2053 H2336 H2397 H5518 H7165 H8240	p	mm	hooks	crochets	ganchos
+G2202 G4979 H2256 H4340 H5688	p	ff	ropes	cordes	cuerdas
+H6629 G4263	p	ff	sheep	brebis	ovejas
+G0001	s	mm	alpha	alpha	alfa
+G0012	s	mm	abyss	abîme	abismo
+G0022	s	mm	unmarried	non-marié	soltero
+G0031	s	mm	message	message	mensaje
+G0032	s	mm	angel	ange	ángel
+G0041	s	ff	holiness	sainteté	santidad
+G0068	s	mm	field	champ	campo
+G0079	s	ff	sister	sœur	hermana
+G0081	s	ff	brotherhood	fraternité	hermandad
+G0100	s	ff	abundance	abondance	abundancia
+G0105	s	mf	eagle	aigle	águila
+G0109	s	mm	air	air	aire
+G0129	s	mf	blood	sang	sangre
+G0167	s	ff	impurity	impureté	impureza
+G0192	s	mf	lack of self-control	manque de maîtrise de soi	falta de autocontrol
+G0201	s	mf	audience hall	hall d'audience	sala de audiencias
+G0217	s	mf	salt	sel	sal
+G0225	s	ff	truth	vérité	verdad
+G0254	s	ff	chain	chaîne	cadena
+G0257	s	fm	threshing floor	aire de battage	piso de trilla
+G0258	s	mm	fox	renard	zorro
+G0285	s	mf	sand	sable	arena
+G0289	s	mm	vinedresser	vigneron	viñador
+G0395	s	mm	east	est	este
+G0417	s	mm	wind	vent	viento
+G0431	s	mm	cousin	cousin	primo
+G0432	s	mm	dill	aneth	eneldo
+G0438	s	ff	flower	fleur	flor
+G0446	s	mm	proconsul	proconsul	procónsul
+G0476	s	mm	accuser	accusateur	adversario
+G0489	s	ff	recompense	récompense	recompensa
+G0500	s	mm	antichrist	antichrist	anticristo
+G0580	s	mm	rejection	rejet	rechazo
+G0596	s	fm	barn	grange	granero
+G0612	s	ff	answer	réponse	respuesta
+G0627	s	ff	defense	défense	defensa
+G0651	s	mm	apostleship	apostolat	apostolado
+G0652	s	mm	apostle	apôtre	apóstol
+G0684	s	ff	destruction	destruction	destrucción
+G0696	s	mf	silver	argent	plata
+G0716	s	mm	chariot	char	carruaje
+G0743	s	mm	archangel	archange	arcángel
+G0746	s	mm	beginning	commencement	principio
+G0749	s	mm	high priest	grand-prêtre	sumo sacerdote
+G0750	s	mm	chief shepherd	berger en chef	pastor principal
+G0758	s	mm	ruler	dirigeant	rey
+G0792	s	ff	star	étoile	estrella
+G0796	s	mm	lightning	éclair	relámpago
+G0798	s	ff	star	étoile	estrella
+G0833	s	fm	courtyard	cour	patio
+G0929	s	mm	torment	tourment	tormento
+G0931	s	mm	torment	tourment	tormento
+G0975	s	mm	scroll	rouleau	rollo
+G1012	s	mm	plan	plan	proponer
+G1017	s	mm	prize	prix	premio
+G1025	s	mm	baby	bébé	bebé
+G1028	s	ff	rain	pluie	lluvia
+G1035	s	fm	food	nourriture	alimento
+G1051	s	mf	milk	lait	leche
+G1062	s	mf	wedding	mariage	boda
+G1071	s	mf	laughter	rire	risa
+G1085	s	ff	race	race	raza
+G1092	s	mm	farmer	cultivateur	agricultor
+G1106	s	fm	purpose	intention	propósito
+G1132	s	ff	nakedness	nudité	desnudez
+G1140	s	mm	demon	démon	demonio
+G1147	s	mm	finger	doigt	dedo
+G1160	s	mm	cost	coût	costo
+G1173	s	mf	supper	dîner	cena
+G1186	s	mm	tree	arbre	árbol
+G1198	s	mm	prisoner	prisonnier	prisionero
+G1200	s	mm	jailer	geôlier	carcelero
+G1203	s	mm	master	maître	jefe
+G1248	s	mm	ministry	ministère	ministerio
+G1249	s	mm	servant	serviteur	sirviente
+G1271	s	ff	mind	intelligence	mente
+G1320	s	mm	teacher	maître	maestro
+G1343	s	ff	righteousness	justice	justicia
+G1350	s	mf	net	filet	red
+G1385	s	ff	beam	poutre	viga
+G1390	s	mm	gift	don	regalo
+G1391	s	ff	glory	gloire	gloria
+G1404	s	mm	dragon	dragon	dragón
+G1406	s	ff	drachma	drachme	dracma
+G1407	s	ff	sickle	faucille	hoz
+G1430	s	mf	housetop	toit	azotea
+G1431	s	mm	gift	don	regalo
+G1434	s	mm	gift	don	regalo
+G1475	s	mm	ground	sol	suelo
+G1485	s	ff	custom	coutume	costumbre
+G1495	s	ff	idolatry	idolâtrie	idolatría
+G1497	s	fm	idol	idole	ídolo
+G1504	s	ff	likeness	effigie	semejanza
+G1515	s	ff	peace	paix	paz
+G1529	s	ff	coming	venue	venida
+G1543	s	mm	centurion	centurion	centurión
+G1577	s	ff	congregation	assemblée	congregación
+G1636	s	mm	olive tree	olivier	árbol del olivo
+G1742	s	mf	clothing	vêtement	ropa
+G1775	s	ff	unity	unité	unidad
+G1785	s	mm	commandment	commandement	mandamiento
+G1860	s	ff	promise	promesse	promesa
+G1862	s	ff	promise	promesse	promesa
+G1885	s	ff	province	province	provincia
+G1886	s	ff	homestead	propriété	habitación
+G1917	s	mm	plot	complot	complot
+G1923	s	ff	inscription	inscription	inscripción
+G1992	s	ff	letter	lettre	carta
+G2012	s	mm	foreman	contremaître	mayordomo
+G2099	s	mm	evangelist	évangéliste	evangelista
+G2135	s	mm	eunuch	eunuque	eunuco
+G2143	s	ff	beauty	beauté	belleza
+G2169	s	ff	thanksgiving	reconnaissance	acción de gracias
+G2209	s	ff	loss	perte	pérdida
+G2223	s	fm	belt	ceinture	cinto
+G2238	s	ff	mint	menthe	menta
+G2281	s	fm	sea	mer	mar
+G2307	s	ff	will	volonté	voluntad
+G2310	s	fm	foundation	fondation	fundamento
+G2320	s	ff	deity	divinité	deidad
+G2326	s	ff	harvest	moisson	cosecha
+G2329	s	fm	heat	chaleur	calor
+G2330	s	mm	summer	été	verano
+G2335	s	mm	spectacle	spectacle	espectáculo
+G2336	s	mf	sheath	fourreau	vaina
+G2344	s	mm	treasure	trésor	tesoro
+G2356	s	ff	religion	religion	piedad
+G2362	s	mm	throne	trône	trono
+G2364	s	ff	daughter	fille	hija
+G2365	s	ff	little daughter	petite fille	pequeña hija
+G2368	s	mm	incense	encens	incienso
+G2372	s	fm	anger	colère	furor
+G2375	s	mm	shield	bouclier	escudo
+G2376	s	ff	window	fenêtre	ventana
+G2377	s	mm	doorkeeper	gardien	portero
+G2378	s	mm	sacrifice	sacrifice	sacrificio
+G2379	s	mm	altar	autel	altar
+G2382	s	ff	breastplate	cuirasse	coraza
+G2395	s	mm	physician	médecin	médico
+G2402	s	fm	sweat	sueur	sudor
+G2405	s	fm	priesthood	prêtrise	sacerdocio
+G2409	s	mm	priest	prêtre	sacerdote
+G2420	s	fm	priesthood	prêtrise	sacerdocio
+G2438	s	ff	strap	lanière	correa
+G2440	s	mf	clothing	vêtement	ropa
+G2454	s	mm	judaism	judaïsme	judaísmo
+G2512	s	ff	cleansing	purification	limpieza
+G2549	s	ff	wickedness	méchanceté	malicia
+G2563	s	mf	reed	roseau	caña
+G2571	s	mm	veil	voile	velo
+G2575	s	mm	furnace	four	horno
+G2581	s	mm	zealot	zélote	zelote
+G2583	s	mf	area	périmètre	área
+G2586	s	fm	smoke	fumée	humo
+G2627	s	ff	flood	inondation	inundación
+G2760	s	mm	centurion	centurion	centurión
+G2763	s	mm	potter	potier	alfarero
+G2776	s	ff	head	tête	cabeza
+G2780	s	mm	gardener	jardinier	jardinero
+G2782	s	ff	preaching	proclamation	predicación
+G2812	s	mm	thief	voleur	ladrón
+G2817	s	mf	inheritance	héritage	herencia
+G2818	s	mm	heir	héritier	heredero
+G2836	s	mm	womb	sein	útero
+G2845	s	mf	bed	lit	cama
+G2859	s	mm	bosom	sein	seno
+G2877	s	ff	girl	fille	señorita
+G2892	s	ff	guard	garde	guardia
+G2899	s	ff	fringe	frange	franja
+G2904	s	fm	power	puissance	poder
+G2923	s	mm	judge	juge	juez
+G2937	s	ff	creation	création	creación
+G2951	s	mm	cumin	cumin	comino
+G2971	s	mm	gnat	moustique	mosquito
+G2987	s	mm	brightness	éclat	brillo
+G3014	s	ff	leprosy	lèpre	lepra
+G3023	s	mm	lion	lion	león
+G3031	s	mm	censer	encensoir	incensario
+G3037	s	ff	stone	pierre	piedra
+G3040	s	mm	harbor	port	puerto
+G3048	s	ff	collection	collecte	colecta
+G3074	s	mm	wolf	loup	lobo
+G3087	s	mm	lampstand	porte-lampe	candelero
+G3088	s	ff	lamp	lampe	lámpara
+G3101	s	mm	disciple	disciple	discípulo
+G3115	s	ff	patience	patience	paciencia
+G3125	s	ff	grandmother	grand-mère	abuela
+G3131	s	fm	manna	manne	maná
+G3141	s	mm	testimony	témoignage	testimonio
+G3162	s	ff	sword	épée	espada
+G3308	s	ff	anxiety	inquiétude	ansiedad
+G3310	s	ff	share	part	parte
+G3313	s	ff	part	partie	parte
+G3317	s	mf	midnight	minuit	medianoche
+G3358	s	ff	measure	mesure	medida
+G3359	s	mf	forehead	front	frente
+G3372	s	ff	length	longueur	longitud
+G3376	s	mm	month	mois	mes
+G3382	s	fm	thigh	cuisse	muslo
+G3405	s	fm	reward	rétribution	galardón
+G3408	s	fm	reward	récompense	galardón
+G3426	s	mm	basket	panier	almud
+G3446	s	mf	embodiment	mode de réalisation	personificación
+G3448	s	mm	calf	veau	becerro
+G3458	s	fm	mill	meule	molino
+G3472	s	ff	foolishness	sottise	necedad
+G3485	s	mm	temple	temple	templo
+G3507	s	mf	cloud	nuage	nube
+G3520	s	ff	island	île	isla
+G3546	s	mf	coin	argent	moneda
+G3563	s	ff	mind	intelligence	mente
+G3565	s	ff	bride	mariée	esposa
+G3566	s	mm	bridegroom	marié	novio
+G3571	s	ff	night	nuit	noche
+G3586	s	mm	tree	arbre	árbol
+G3598	s	fm	road	route	camino
+G3614	s	ff	house	maison	casa
+G3625	s	ff	earth	terre	tierra
+G3631	s	mm	wine	vin	vino
+G3644	s	mm	destroyer	destructeur	destructor
+G3671	s	ff	confession	confession	confesión
+G3690	s	mm	sour wine	vin aigre	vino agrio
+G3703	s	mf	ripe fruit	fruit mûr	fruta
+G3706	s	ff	vision	vision	visión
+G3735	s	ff	mountain	montagne	montaña
+G3769	s	ff	tail	queue	cola
+G3772	s	mm	heaven	ciel	cielo
+G3775	s	fm	ear	oreille	oído
+G3776	s	ff	property	propriété	propiedad
+G3782	s	ff	debt	dette	deuda
+G3788	s	mm	eye	œil	ojo
+G3795	s	mm	fish	poisson	pescado
+G3799	s	fm	face	face	rostro
+G3834	s	ff	craftiness	ruse	astucia
+G3850	s	ff	parable	parabole	parábola
+G3857	s	mm	paradise	paradis	paraíso
+G3933	s	ff	virgin	vierge	virgen
+G3966	s	mm	patriarch	patriarche	patriarca
+G3986	s	ff	temptation	tentation	tentación
+G3994	s	ff	mother-in-law	belle-mère	suegra
+G4030	s	mm	helmet	casque	casco
+G4066	s	ff	surrounding region	région voisine	región vecina
+G4076	s	ff	rue	rue	ruda
+G4077	s	fm	spring	source	manantial
+G4127	s	mf	plague	fléau	plaga
+G4128	s	ff	crowd	foule	muchedumbre
+G4143	s	fm	boat	barque	bote
+G4166	s	mm	shepherd	berger	pastor
+G4167	s	mm	flock	troupeau	rebaño
+G4171	s	ff	war	guerre	guerra
+G4174	s	ff	citizenship	citoyenneté	ciudadanía
+G4204	s	ff	prostitute	prostituée	prostituta
+G4215	s	mm	river	fleuve	río
+G4221	s	ff	cup	coupe	copa
+G4245	s	mm	elder	ancien	anciano
+G4335	s	ff	prayer	prière	oración
+G4344	s	mm	cushion	coussin	cojín
+G4356	s	mf	acceptance	accueil	aceptación
+G4396	s	mm	prophet	prophète	profeta
+G4403	s	ff	stern	poupe	popa
+G4418	s	mm	heel	talon	talón
+G4419	s	mm	pinnacle	pinacle	pináculo
+G4432	s	ff	poverty	pauvreté	pobreza
+G4434	s	mm	poor	pauvre	pobre
+G4442	s	mm	fire	feu	fuego
+G4443	s	mm	fire	feu	fuego
+G4444	s	ff	tower	tour	torre
+G4476	s	ff	needle	aiguille	aguja
+G4491	s	ff	root	racine	raíz
+G4501	s	ff	sword	épée	espada
+G4536	s	ff	trumpet	trompette	trompeta
+G4578	s	mm	earthquake	tremblement de terre	terremoto
+G4582	s	ff	moon	lune	luna
+G4600	s	ff	cheek	joue	mejilla
+G4616	s	mf	linen cloth	tissu en lin	tela de lino
+G4621	s	mm	grain	grain	grano
+G4639	s	ff	shadow	ombre	sombra
+G4653	s	ff	darkness	ténèbres	tinieblas
+G4655	s	ff	darkness	ténèbres	tinieblas
+G4673	s	mm	bier	cercueil	féretro
+G4686	s	ff	cohort	cohorte	cohorte
+G4703	s	ff	seed	graine	semilla
+G4714	s	ff	insurrection	insurrection	insurrección
+G4716	s	ff	cross	croix	cruz
+G4745	s	mf	porch	portique	entrada
+G4750	s	ff	mouth	bouche	boca
+G4751	s	mm	stomach	estomac	estómago
+G4753	s	fm	army	armée	ejército
+G4807	s	mm	mulberry tree	mûrier	sicómoro
+G4808	s	mf	fig tree	figuier	higuera
+G4869	s	mm	fellow prisoner	compagnon de captivité	compañero de prisión
+G4973	s	mm	seal	sceau	sello
+G4981	s	ff	lecture hall	salle de cours	escuela
+G5007	s	mm	talent	talent	talento
+G5054	s	ff	death	mort	muerte
+G5057	s	mm	tax collector	collecteur d'impôts	recaudador de impuestos
+G5076	s	mm	tetrarch	tétrarque	tetrarca
+G5094	s	ff	wealth	richesse	riqueza
+G5132	s	ff	table	table	mesa
+G5137	s	mm	neck	cou	cuello
+G5165	s	mm	bowl	plat	plato
+G5205	s	ff	rain	pluie	lluvia
+G5266	s	ff	sandal	sandale	sandalia
+G5281	s	ff	endurance	persévérance	resistencia
+G5286	s	mm	footstool	marchepied	estrado
+G5311	s	ff	height	hauteur	altura
+G5338	s	ff	light	lumière	luz
+G5341	s	mm	cloak	manteau	manto
+G5357	s	fm	bowl	coupe	tazón
+G5381	s	ff	hospitality	hospitalité	hospitalidad
+G5395	s	ff	flame	flamme	llama
+G5418	s	ff	fence	clôture	cerca
+G5443	s	ff	tribe	tribu	tribu
+G5449	s	ff	nature	nature	naturaleza
+G5457	s	ff	light	lumière	luz
+G5464	s	fm	hail	grêle	granizo
+G5479	s	fm	joy	joie	gozo
+G5480	s	ff	mark	marque	marca
+G5509	s	ff	tunic	tunique	túnica
+G5522	s	fm	dust	poussière	polvo
+G5557	s	mm	gold	or	oro
+G5561	s	ff	region	région	región
+G5564	s	mm	field	champ	campo
+G5578	s	mm	false prophet	faux prophète	falso profeta
+G5583	s	mm	liar	menteur	mentiroso
+G5598	s	mm	omega	oméga	omega
+G5603	s	mf	song	chant	canción
+G5621	s	fm	ear	oreille	oído
+G1124	s	ff	scripture	Écriture	Escritura
+G3003	s	ff	legion	Légion	Legión
+G4005	s	fm	pentecost	Pentecôte	Pentecostés
+G2166	s	mm	euphrates	Euphrate	Éufrates
+G2437	s	fm	illyricum	Illyrie	Ilírico
+G3475	s	mm	moses	Moïse	Moisés

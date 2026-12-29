@@ -39,6 +39,8 @@ def test_contextual_form(entries, strong, morph, en, expected):
 def test_contextual_books_preserve_word_positions():
     john = json.loads((INTERLINEAR / "books/john.json").read_bytes())
     genesis = json.loads((INTERLINEAR / "books/genesis.json").read_bytes())
+    for position in (3, 6, 15):
+        assert john["1:1"][position] == ["the", "la", "la"]
     assert john["1:3"][3] == ["came into being", "vinrent à l’existence", "llegaron a existir"]
     assert john["1:3"][7] == ["came into being", "vint à l’existence", "llegó a existir"]
     assert genesis["1:2"][10] == ["was hovering", "planait", "se movía"]
@@ -81,7 +83,13 @@ def test_contextual_followup_passages():
         ("mark", "11:2", 5, ["the", "le", "la"]),
         ("matthew", "15:28", 22, ["the", "l’", "la"]),
         ("romans", "2:20", 7, ["the", "la", "el"]),
-        ("john", "1:1", 3, ["the", "le", "el"]),
+        ("john", "1:1", 3, ["the", "la", "la"]),
+        ("acts", "1:16", 4, ["the", "l’", "la"]),
+        ("acts", "10:47", 1, ["the", "l’", "el"]),
+        ("acts", "14:15", 30, ["the", "la", "el"]),
+        ("mark", "5:15", 15, ["the", "la", "la"]),
+        ("matthew", "23:2", 2, ["the", "le", "el"]),
+        ("corinthians1", "1:17", 15, ["the", "la", "la"]),
     ],
 )
 def test_adjacent_articles(book, verse, index, expected):
@@ -100,3 +108,29 @@ def test_split_conjunction_preserves_both_positions():
 def test_contextual_lord_in_romans():
     romans = json.loads((INTERLINEAR / "books/romans.json").read_bytes())
     assert romans["14:6"][9] == ["to Lord", "au Seigneur", "al Señor"]
+
+
+def test_contextual_agreement_and_fragments():
+    def verse(book, reference):
+        return json.loads((INTERLINEAR / f"books/{book}.json").read_bytes())[reference]
+
+    assert verse("genesis", "11:25")[6:8] == [
+        ["nine", "neuf", "nueve"],
+        ["plus ten", "plus dix", "más diez"],
+    ]
+    assert verse("luke", "2:41")[11:13] == [
+        ["of the", "de la", "de la"],
+        ["Passover", "Pâque", "Pascua"],
+    ]
+    assert verse("luke", "1:56")[5] == ["about", "environ", "aproximadamente"]
+    assert verse("luke", "11:41")[8] == ["clean", "pures", "limpias"]
+    assert verse("ezekiel", "48:20")[0] == ["all", "toute", "toda"]
+    assert verse("joshua", "9:21")[9] == ["for all", "pour toute", "para toda"]
+
+
+def test_qere_preserves_written_slot_and_following_words():
+    genesis = json.loads((INTERLINEAR / "books/genesis.json").read_bytes())
+    verse = genesis["13:3"]
+    assert verse[11] is None
+    assert verse[12] == ["his tent", "sa tente", "su tienda"]
+    assert [token[0] for token in verse[13:17]] == ["at the beginning", "between", "Beth-", "el"]
