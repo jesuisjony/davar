@@ -85,3 +85,18 @@ for (const [sourceLanguage, strong, expected] of [
 		}
 	});
 }
+
+test("WordCard preserves separators between Greek meanings", () => {
+	const view = render(
+		<WordCard
+			word="ὁ"
+			strongNumber="G3588"
+			sourceLanguage="greek"
+			language="en"
+			meanings={["the/this/who"]}
+			instances={[]}
+			onInstanceClick={mock()}
+		/>,
+	);
+	expect(view.getByText("The/this/who")).toBeTruthy();
+});

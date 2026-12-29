@@ -708,7 +708,7 @@ export function WordCard({
 														whiteSpace: "normal",
 													}}
 												>
-													{formatMeaning(item.value).replace(/\//g, "")}
+													{formatMeaning(item.value)}
 												</span>
 											))}
 										</div>
@@ -728,7 +728,7 @@ export function WordCard({
 														color: "var(--text-primary)",
 													}}
 												>
-													{formatMeaning(item.value).replace(/\//g, "")}
+													{formatMeaning(item.value)}
 												</span>
 											))}
 										</div>
@@ -776,10 +776,7 @@ export function WordCard({
 																		textAlign: "start",
 																	}}
 																>
-																	{formatMeaning(item.value).replace(
-																		/\//g,
-																		"",
-																	)}
+																	{formatMeaning(item.value)}
 																</div>
 															))}
 														</div>
@@ -805,10 +802,7 @@ export function WordCard({
 																		textAlign: "start",
 																	}}
 																>
-																	{formatMeaning(item.value).replace(
-																		/\//g,
-																		"",
-																	)}
+																	{formatMeaning(item.value)}
 																</div>
 															))}
 														</div>
@@ -909,7 +903,7 @@ export function WordCard({
 															color: "var(--text-primary)",
 														}}
 													>
-														{formatMeaning(item.value).replace(/\//g, "")}
+														{formatMeaning(item.value)}
 													</span>
 												))}
 											</div>
@@ -1119,7 +1113,7 @@ export function WordCard({
 												whiteSpace: "normal",
 											}}
 										>
-											{formatMeaning(item.value).replace(/\//g, "")}
+											{formatMeaning(item.value)}
 										</span>
 									))}
 								</div>
