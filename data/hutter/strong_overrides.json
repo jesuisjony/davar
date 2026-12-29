@@ -509,13 +509,12 @@
     "prefixes": [],
     "references": [
       {"book": "acts", "chapter": 1, "verse": 21},
-      {"book": "corinthians1", "chapter": 1, "verse": 18},
       {"book": "luke", "chapter": 24, "verse": 29},
       {"book": "matthew", "chapter": 1, "verse": 23},
       {"book": "matthew", "chapter": 20, "verse": 12},
       {"book": "thessalonians2", "chapter": 1, "verse": 7}
     ],
-    "reason": "Image-reviewed Hutter spelling in 1 Corinthians 1:18; similar OCR confusions with אוֹתָנוּ and אַתֶּם were corrected in their source verses."
+    "reason": "The remaining occurrences use the preposition with a first-person plural suffix."
   },
   {
     "forms": ["מַתִּיָּא"],
@@ -1493,13 +1492,6 @@
     "reason": "Image-confirmed conjugated forms of טָמֵא with conjunction in Acts 21:28 and Mark 7:23."
   },
   {
-    "forms": ["וַיַּתְעֶה"],
-    "strong": "Hc/H8582",
-    "prefixes": ["Hc"],
-    "references": [{"book": "revelation", "chapter": 13, "verse": 15}],
-    "reason": "Image-confirmed causative form of תָּעָה in Revelation 13:15; Hebrews 12:13 was an OCR substitution and was corrected."
-  },
-  {
     "forms": ["וַיְשַׁלְּחוּהוּ"],
     "strong": "Hc/H7971",
     "prefixes": ["Hc"],
@@ -1580,13 +1572,6 @@
     "strong": "H2666",
     "prefixes": [],
     "reason": "Image-confirmed suffixed forms of חָפַשׁ, our freedom or made us free, in Galatians 2:4 and 5:1."
-  },
-  {
-    "forms": ["חֻרְבַּה"],
-    "strong": "H2717",
-    "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 18, "verse": 16}],
-    "reason": "Image-confirmed passive form of חָרַב in Revelation 18:16; Mark 12:41 instead prints הרבה and was corrected."
   },
   {
     "forms": ["חִתּוּנָה"],
@@ -1957,13 +1942,6 @@
     "strong": "Hl/H6960",
     "prefixes": ["Hl"],
     "reason": "Image-confirmed prefixed infinitive of קָוָה in 2 Peter 3:12 and Titus 2:13."
-  },
-  {
-    "forms": ["מָרָה"],
-    "strong": "H4751",
-    "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 16, "verse": 2}],
-    "reason": "Image-confirmed feminine adjective מָרָה in Revelation 16:2; Acts 27:12 instead prints מערבה and was corrected."
   },
   {
     "forms": ["נוֹלַדְנוּ"],
@@ -3168,11 +3146,6 @@
     "reason": "Image-confirmed suffixed forms of כָּחַשׁ, deny me."
   },
   {
-    "forms": ["תֻּכְלוּ"], "strong": "H3201", "prefixes": [],
-    "references": [{"book": "corinthians1", "chapter": 10, "verse": 13}],
-    "reason": "Image-confirmed form of יָכֹל, be able, in 1 Corinthians 10:13."
-  },
-  {
     "forms": ["תָּמְמוּ", "תָּמֵמוּ"], "strong": "H8552", "prefixes": [],
     "reason": "Image-confirmed plural forms of תָּמַם, be completed."
   },
@@ -3282,19 +3255,9 @@
     "reason": "Image-confirmed infinitive of חָרַף, remain through the harvest or winter season."
   },
   {
-    "forms": ["הָשְׁקַדְתָ"], "strong": "H8245", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 3, "verse": 3}],
-    "reason": "Image-confirmed form of שָׁקַד, keep watch or remain awake."
-  },
-  {
     "forms": ["לְרָגְמֵם"], "strong": "Hl/H7275", "prefixes": ["Hl"],
     "references": [{"book": "john", "chapter": 11, "verse": 8}],
     "reason": "Image-confirmed suffixed infinitive of רָגַם, stone them."
-  },
-  {
-    "forms": ["עֲבוֹדֵי"], "strong": "H5647", "prefixes": [],
-    "references": [{"book": "corinthians1", "chapter": 5, "verse": 10}],
-    "reason": "Image-confirmed construct participle of עָבַד, servants or worshippers of idols."
   },
   {
     "forms": ["וְהִפְקִידוּם"], "strong": "Hc/H6485", "prefixes": ["Hc"],
@@ -3382,11 +3345,6 @@
     "reason": "Image-confirmed inflection of צֹרֶךְ, I must or need."
   },
   {
-    "forms": ["שֵׁכֹּר"], "strong": "H7937", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 17, "verse": 6}],
-    "reason": "Image-confirmed form of שָׁכַר, drunk or intoxicated."
-  },
-  {
     "forms": ["סָפֵקוּ"], "strong": "D0232", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 28, "verse": 17}],
     "reason": "Image-confirmed plural of Hutter's סָפֵק, they doubted."
@@ -3405,11 +3363,6 @@
     "forms": ["עֵדָיו"], "strong": "H5707", "prefixes": [],
     "references": [{"book": "acts", "chapter": 10, "verse": 39}],
     "reason": "Image-confirmed suffixed plural of עֵד, his witnesses."
-  },
-  {
-    "forms": ["נְפוּשָׁה"], "strong": "H5315", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 2, "verse": 20}],
-    "reason": "Image-confirmed suffixed form of נֶפֶשׁ, herself or her soul."
   },
   {
     "forms": ["בְּתַלְמוּדְכֶם"], "strong": "Hb/D0220", "prefixes": ["Hb"],
@@ -3632,21 +3585,6 @@
     "reason": "Image-confirmed suffixed plural of רָשָׁע, their wicked people."
   },
   {
-    "forms": ["עֲטָרְךָ"], "strong": "H5850", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 3, "verse": 11}],
-    "reason": "Image-confirmed suffixed form of עֲטָרָה, your crown."
-  },
-  {
-    "forms": ["מִיגִיעֵיהֶם"], "strong": "Hm/H3018", "prefixes": ["Hm"],
-    "references": [{"book": "revelation", "chapter": 14, "verse": 13}],
-    "reason": "Image-confirmed suffixed יְגִיעַ with preposition, from their labors."
-  },
-  {
-    "forms": ["מִקְחוֹתָם"], "strong": "H4727", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 18, "verse": 11}],
-    "reason": "Image-confirmed suffixed plural of מִקָּח, their merchandise."
-  },
-  {
     "forms": ["מִזְרֵהוּ"], "strong": "H4214", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 3, "verse": 12}],
     "reason": "Image-confirmed suffixed form of מִזְרֶה, his winnowing fan."
@@ -3782,11 +3720,6 @@
     "reason": "Image-confirmed passive inflection of כָּלָא, restrained or hindered."
   },
   {
-    "forms": ["שְׁלוּטוֹן"], "strong": "H7983", "prefixes": [],
-    "references": [{"book": "corinthians1", "chapter": 9, "verse": 18}],
-    "reason": "Image-confirmed spelling variant of שִׁלְטוֹן, authority or right."
-  },
-  {
     "forms": ["עוֹשֶׂהוּ"], "strong": "H6213", "prefixes": [],
     "references": [{"book": "romans", "chapter": 7, "verse": 20}],
     "reason": "Image-confirmed suffixed participle of עָשָׂה, doing it."
@@ -3892,11 +3825,6 @@
     "reason": "Image-confirmed plural of בָּרָק with preposition, in shining or flashing garments."
   },
   {
-    "forms": ["הַנְּגָעִים"], "strong": "Hd/H5061", "prefixes": ["Hd"],
-    "references": [{"book": "revelation", "chapter": 16, "verse": 9}],
-    "reason": "Image-confirmed plural of נֶגַע with article, the plagues."
-  },
-  {
     "forms": ["הֲלִיכוֹתַי"], "strong": "H1979", "prefixes": [],
     "references": [{"book": "timothy2", "chapter": 3, "verse": 10}],
     "reason": "Image-confirmed suffixed plural of הֲלִיכָה, my conduct."
@@ -3935,11 +3863,6 @@
     "forms": ["וַעֲטָרָתִי"], "strong": "Hc/H5850", "prefixes": ["Hc"],
     "references": [{"book": "philippians", "chapter": 4, "verse": 1}],
     "reason": "Image-confirmed suffixed form of עֲטָרָה with conjunction, and my crown."
-  },
-  {
-    "forms": ["הַתַּעֲנוּגוֹת"], "strong": "Hd/H8588", "prefixes": ["Hd"],
-    "references": [{"book": "revelation", "chapter": 14, "verse": 8}],
-    "reason": "Image-confirmed plural of תַּעֲנוּג with article, the pleasures."
   },
 {
   "forms": [

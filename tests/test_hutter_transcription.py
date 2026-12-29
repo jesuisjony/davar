@@ -234,6 +234,25 @@ def test_batch_six_preserves_printed_repetitions_and_restores_titus_passage():
     assert text("hebrews", 13, 25) == "התחנה עם כלכם אמן׃"
 
 
+def test_batch_seven_preserves_printed_repetitions_and_distinct_forms():
+    def text(book, chapter, verse):
+        source = dict(verses(read(ROOT / SOURCE / f"{book}.json")))
+        return re.sub(r"[\u05b0-\u05bc\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert text("corinthians1", 3, 13).count("איש איש") == 2
+    assert "איש איש ידבק באשתו ואשה אשה" in text("corinthians1", 7, 2)
+    assert text("corinthians1", 15, 31).startswith("יום יום מת אנכי")
+    assert "פועל פעל יהוה" in text("corinthians1", 16, 10)
+    assert "קדוש קדוש קדוש" in text("revelation", 4, 8)
+    assert "אוי אוי אוי" in text("revelation", 8, 13)
+    assert "לך לך קח" in text("revelation", 10, 8)
+    assert "מספר שמה׃ ופה היא חכמה" in text("revelation", 13, 18)
+    assert text("revelation", 13, 18).endswith("שש מאות ששים ושש׃")
+    assert "נפלה נפלה בבל" in text("revelation", 14, 8)
+    assert "נפלה נפלה בבל" in text("revelation", 18, 2)
+    assert "וישפטו איש איש כמעשיהם" in text("revelation", 20, 13)
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 
