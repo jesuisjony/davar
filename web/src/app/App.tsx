@@ -550,7 +550,9 @@ export default function App() {
 												(item) => item.text,
 											) ?? [];
 										const wordTransliteration =
-											getTransliterationForLanguage(wordForCard) ??
+											(showQumran && wordForCard?.has_dss_variant
+												? undefined
+												: getTransliterationForLanguage(wordForCard)) ??
 											getAnalysisTransliterationForLanguage(
 												wordAnalysisForCard,
 											);
@@ -563,13 +565,10 @@ export default function App() {
 											: undefined;
 										const qumranTransliteration =
 											qumranTransliterationFromWord ??
-											(dssAnalysisForCard
-												? language === "en"
-													? dssAnalysisForCard.translit_en
-													: language === "es"
-														? dssAnalysisForCard.translit_es
-														: undefined
-												: undefined);
+											getAnalysisTransliterationForLanguage(
+												dssAnalysisForCard,
+											) ??
+											dssAnalysisForCard?.wordEntry?.transliteration;
 										const dssCommentary = getDssCommentaryForLanguage(
 											language,
 											dssVariantForCard,
@@ -778,15 +777,10 @@ export default function App() {
 								: language === "es"
 									? selectedWord.dss_translit_es
 									: undefined;
-						const qumranTransliteration = selectedDssAnalysis
-							? (qumranTransliterationFromWord ??
-								(language === "en"
-									? selectedDssAnalysis.translit_en
-									: language === "es"
-										? selectedDssAnalysis.translit_es
-										: undefined))
-							: qumranTransliterationFromWord;
-
+						const qumranTransliteration =
+							qumranTransliterationFromWord ??
+							getAnalysisTransliterationForLanguage(selectedDssAnalysis) ??
+							selectedDssAnalysis?.wordEntry?.transliteration;
 						const selectedWordMeanings =
 							selectedWordAnalysis?.definitions?.map((item) => item.text) ?? [];
 						const selectedWordSenseMeanings =
@@ -800,7 +794,9 @@ export default function App() {
 								(item) => item.text,
 							) ?? [];
 						const selectedWordTransliteration =
-							getTransliterationForLanguage(selectedWord) ??
+							(showQumran && selectedWord?.has_dss_variant
+								? undefined
+								: getTransliterationForLanguage(selectedWord)) ??
 							getAnalysisTransliterationForLanguage(selectedWordAnalysis);
 
 						return (

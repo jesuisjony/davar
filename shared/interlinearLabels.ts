@@ -2,6 +2,7 @@ import type { WordEntry } from "./wordEntry";
 
 const labels = {
 	en: {
+		moreDetail: "Show more",
 		meanings: "Meanings",
 		verse: "In this verse:",
 		more: "More information",
@@ -12,6 +13,7 @@ const labels = {
 		fallback: { en: "In English", es: "In Spanish", fr: "In French" },
 	},
 	es: {
+		moreDetail: "Ver más",
 		meanings: "Significados",
 		verse: "En este versículo:",
 		more: "Más información",
@@ -22,6 +24,7 @@ const labels = {
 		fallback: { en: "En inglés", es: "En español", fr: "En francés" },
 	},
 	fr: {
+		moreDetail: "Voir plus",
 		meanings: "Sens",
 		verse: "Dans ce verset :",
 		more: "Plus d’informations",
@@ -32,6 +35,7 @@ const labels = {
 		fallback: { en: "En anglais", es: "En espagnol", fr: "En français" },
 	},
 	he: {
+		moreDetail: "הצג עוד",
 		meanings: "משמעויות",
 		verse: "בפסוק זה:",
 		more: "מידע נוסף",

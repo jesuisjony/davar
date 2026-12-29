@@ -366,3 +366,27 @@ test("interlinear previews retain dictionary order across languages", () => {
 			);
 	}
 });
+
+test("normal cards show the BDB senses before supplementary material", () => {
+	const preview = wordEntryPreview(
+		spanish("H7225"),
+		{ language: "es", contextual: "En el principio" },
+		[],
+		false,
+	);
+	expect(preview.gloss).toBe("Principio");
+	expect(preview.senses.slice(0, 2)).toEqual(["Jefe", "Primero"]);
+	expect(preview.senses).not.toContain("Principio");
+	expect(preview.senses).toHaveLength(8);
+	expect(preview.matched).toBe(-1);
+});
+
+test("normal cards show each term of a split Greek gloss once", () => {
+	const preview = wordEntryPreview(
+		spanish("G1510"),
+		{ language: "es" },
+		[],
+		false,
+	);
+	expect([preview.gloss, ...preview.senses]).toEqual(["Ser", "Estar"]);
+});
