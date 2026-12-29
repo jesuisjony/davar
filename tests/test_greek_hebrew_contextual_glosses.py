@@ -26,6 +26,9 @@ def entries():
         ("H5973", "HR/Sp1cs", "with me", ("avec moi", "conmigo")),
         ("H413", "HR/Sp3ms", "to him", ("à lui", "a él")),
         ("H413", "HR/Sp3ms", "to them", None),
+        ("Hl", "HR/Sp1cs", "belongs to me", ("m’appartient", "me pertenece")),
+        ("H8478", "HR/Sp3ms", "in place of him", ("à la place de lui", "en lugar de él")),
+        ("H4480", "HR/Sp1cp", "from him", None),
         ("Hc/H1121", "HC/Ncmpc", "and sons of", ("et fils de", "e hijos de")),
     ],
 )
@@ -69,3 +72,31 @@ def test_contextual_followup_passages():
     assert john["1:10"][9][1:] == ["vint à l’existence", "llegó a existir"]
     assert john["1:10"][15][1:] == ["reconnut", "reconoció"]
     assert genesis["2:1"][4][1:] == ["leur armée", "su ejército"]
+
+
+@pytest.mark.parametrize(
+    "book,verse,index,expected",
+    [
+        ("revelation", "18:10", 25, ["the", "le", "el"]),
+        ("mark", "11:2", 5, ["the", "le", "la"]),
+        ("matthew", "15:28", 22, ["the", "l’", "la"]),
+        ("romans", "2:20", 7, ["the", "la", "el"]),
+        ("john", "1:1", 3, ["the", "le", "el"]),
+    ],
+)
+def test_adjacent_articles(book, verse, index, expected):
+    rows = json.loads((INTERLINEAR / f"books/{book}.json").read_bytes())
+    assert rows[verse][index] == expected
+
+
+def test_split_conjunction_preserves_both_positions():
+    genesis = json.loads((INTERLINEAR / "books/genesis.json").read_bytes())
+    assert genesis["10:9"][6:8] == [
+        ["for", "pour", "por"],
+        ["this reason", "cette raison", "esta razón"],
+    ]
+
+
+def test_contextual_lord_in_romans():
+    romans = json.loads((INTERLINEAR / "books/romans.json").read_bytes())
+    assert romans["14:6"][9] == ["to Lord", "au Seigneur", "al Señor"]
