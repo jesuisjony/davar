@@ -158,21 +158,12 @@ export function useWordSelection({
 	const [isWordPanelVisible, setIsWordPanelVisible] = useState(false);
 
 	const getTransliterationForLanguage = useCallback(
-		(word?: WordResponse | null) => {
+		(word?: WordResponse | WordAnalysis | null) => {
 			if (!word) return undefined;
-			if (language === "en") return word.translit_en;
+			if (language === "he") return word.translit_he;
 			if (language === "es") return word.translit_es;
-			return word.translit_he;
-		},
-		[language],
-	);
-
-	const getAnalysisTransliterationForLanguage = useCallback(
-		(analysis?: WordAnalysis | null) => {
-			if (!analysis) return undefined;
-			if (language === "en") return analysis.translit_en;
-			if (language === "es") return analysis.translit_es;
-			return analysis.translit_he;
+			if (language === "fr") return word.translit_en ?? word.translit_es;
+			return word.translit_en;
 		},
 		[language],
 	);
@@ -776,7 +767,7 @@ export function useWordSelection({
 		handleWordClick,
 		handleNavigateToVerse,
 		getTransliterationForLanguage,
-		getAnalysisTransliterationForLanguage,
+		getAnalysisTransliterationForLanguage: getTransliterationForLanguage,
 		resolveRenderableDssWord,
 		highlightedWord,
 		highlightedWordContext,
