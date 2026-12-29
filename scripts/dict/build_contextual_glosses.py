@@ -35,6 +35,8 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("romans", 12, 9, 2): ("amour", "amor"),
+    ("romans", 12, 9, 3): ("soit sincère", "sea sincero"),
     ("leviticus", 25, 35, 2): ("il s’appauvrit", "se empobrece"),
     ("jeremiah", 16, 2, 6): ("tu auras", "tendrás"),
     ("jeremiah", 16, 2, 7): ("pour toi", "para ti"),

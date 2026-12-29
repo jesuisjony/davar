@@ -171,6 +171,8 @@ def test_contextual_agreement(book, verse, index, expected):
         ("luke", "23:47", 4, ["that", "ce qui", "lo que"]),
         ("romans", "11:36", 14, ["to", "pour", "por"]),
         ("romans", "12:9", 0, ["the", "l’", "el"]),
+        ("romans", "12:9", 1, ["Let love be", "amour", "amor"]),
+        ("romans", "12:9", 2, ["unfeigned", "soit sincère", "sea sincero"]),
     ],
 )
 def test_gloss_in_clause(book, verse, index, expected):
