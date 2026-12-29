@@ -1,5 +1,7 @@
+import type { Glosses } from "@davar/shared/interlinear";
+import { InterlinearWord } from "./InterlinearWord";
 import { useCallback } from "react";
-import { Pressable, Text } from "react-native";
+import { Pressable, Text, View, type TextStyle } from "react-native";
 import { getColors, typography } from "@/src/theme";
 import type { TranslationFootnote } from "@/src/types/api";
 import type { DisplayVerse } from "@/src/services/scripture";
@@ -11,6 +13,7 @@ import { createStyles } from "@/src/features/reader/verseDetailStyles";
 
 type ChapterFlowProps = {
   flowItems: DisplayVerse[];
+  glosses?: Glosses;
   translationOnly: boolean;
   language: AppLanguage;
   styles: ReturnType<typeof createStyles>;
@@ -33,6 +36,7 @@ type ChapterFlowProps = {
 
 export const ChapterFlow = ({
   flowItems,
+  glosses,
   translationOnly,
   language,
   styles,
@@ -64,6 +68,77 @@ export const ChapterFlow = ({
     [showCantillation, showNikud],
   );
 
+  const greek = (flowItems[0]?.sourceLanguage ?? besorahLanguage) === "greek";
+  const scale = hebrewFontScale * textScale;
+  const fontSize = typography.sizes.hebrewVerseMedium * scale;
+  const sourceStyle: TextStyle[] = [
+    styles.chapterHebrewFlowText,
+    {
+      fontSize: fontSize * 1.06,
+      lineHeight: fontSize * typography.lineHeights.hebrewScripture,
+      textAlign: greek ? "left" : "right",
+      writingDirection: greek ? "ltr" : "rtl",
+    },
+  ];
+
+  const renderSource = () => {
+    const words = flowItems.flatMap((item) => {
+      if (item.available === false || !item.words.length) {
+        return (
+          <Text key={item.id} style={sourceStyle}>
+            {item.available === false
+              ? t("verse.greekUnavailable")
+              : normalizeFlowHebrew(item.hebrew)}{" "}
+          </Text>
+        );
+      }
+      return item.words.map((word, index) => {
+        const text = normalizeFlowHebrew(word.text);
+        const key = `${item.id}-${word.position}-${index}`;
+        const props = {
+          testID: `sefer-${item.id}-${word.position}`,
+          accessibilityRole: "button" as const,
+          onPress: () => onWordPress(word, item.id),
+          style:
+            selectedWordVerseId === item.id &&
+            selectedWord?.position === word.position
+              ? { backgroundColor: colors.primaryLight }
+              : undefined,
+        };
+        return glosses ? (
+          <Pressable key={key} {...props}>
+            <InterlinearWord
+              glosses={glosses}
+              strong={word.strong}
+              language={language}
+              scale={scale}
+              color={colors.textSecondary}
+            >
+              <Text style={sourceStyle}>{text}</Text>
+            </InterlinearWord>
+          </Pressable>
+        ) : (
+          <Text key={key} accessibilityLabel={text} {...props}>
+            {text}{" "}
+          </Text>
+        );
+      });
+    });
+    return glosses ? (
+      <View
+        style={{
+          flexDirection: greek ? "row" : "row-reverse",
+          flexWrap: "wrap",
+          gap: 8,
+        }}
+      >
+        {words}
+      </View>
+    ) : (
+      <Text style={sourceStyle}>{words}</Text>
+    );
+  };
+
   return (
     <Pressable onPress={onTogglePills}>
       {translationOnly ? (
@@ -87,55 +162,7 @@ export const ChapterFlow = ({
           ))}
         </Text>
       ) : (
-        <Text
-          style={[
-            styles.chapterHebrewFlowText,
-            {
-              fontSize:
-                typography.sizes.hebrewVerseMedium *
-                hebrewFontScale *
-                1.06 *
-                textScale,
-              lineHeight:
-                typography.sizes.hebrewVerseMedium *
-                hebrewFontScale *
-                textScale *
-                typography.lineHeights.hebrewScripture,
-            },
-            besorahLanguage === "greek"
-              ? {
-                  textAlign: "left",
-                  writingDirection: "ltr",
-                }
-              : undefined,
-          ]}
-        >
-          {flowItems.flatMap((item) =>
-            item.available === false ? (
-              <Text key={item.id}>{t("verse.greekUnavailable")} </Text>
-            ) : item.words.length ? (
-              item.words.map((word, wordIndex) => (
-                <Text
-                  key={`${item.id}-${word.position}-${wordIndex}`}
-                  testID={`sefer-${item.id}-${word.position}`}
-                  accessibilityRole="button"
-                  accessibilityLabel={normalizeFlowHebrew(word.text)}
-                  onPress={() => onWordPress(word, item.id)}
-                  style={
-                    selectedWordVerseId === item.id &&
-                    selectedWord?.position === word.position
-                      ? { backgroundColor: colors.primaryLight }
-                      : undefined
-                  }
-                >
-                  {normalizeFlowHebrew(word.text)}{" "}
-                </Text>
-              ))
-            ) : (
-              <Text key={item.id}>{normalizeFlowHebrew(item.hebrew)} </Text>
-            ),
-          )}
-        </Text>
+        renderSource()
       )}
     </Pressable>
   );

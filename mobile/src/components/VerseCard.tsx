@@ -1,3 +1,5 @@
+import type { Glosses } from "@davar/shared/interlinear";
+import { InterlinearWord } from "@/src/features/reader/InterlinearWord";
 import { router } from "expo-router";
 import { Sparkles } from "lucide-react-native";
 import { destinationOpen } from "@davar/shared/destinations";
@@ -223,6 +225,7 @@ const normalizeQumranHebrewForDisplay = (value: string): string => {
 
 type VerseCardProps = {
   verse: DisplayVerse;
+  glosses?: Glosses;
   onWordPress?: (word: DisplayVerse["words"][number]) => void;
   onVersePress?: () => void;
   onHebrewPressIn?: () => void;
@@ -461,6 +464,7 @@ const createStyles = (
 
 export const VerseCard = ({
   verse,
+  glosses,
   onWordPress,
   onVersePress,
   onHebrewPressIn,
@@ -638,23 +642,28 @@ export const VerseCard = ({
               wordStyles.push(styles.wordHintPressable);
             }
 
-            const renderWordContent = () => {
-              return (
-                <Text
-                  style={
-                    hasVisibleQumranVariant
-                      ? [
-                          styles.hebrewWord,
-                          sourceWordStyle,
-                          styles.hebrewWordQumran,
-                        ]
-                      : [styles.hebrewWord, sourceWordStyle]
-                  }
-                >
-                  {displayText}
-                </Text>
-              );
-            };
+            const source = (
+              <Text
+                style={[
+                  styles.hebrewWord,
+                  sourceWordStyle,
+                  hasVisibleQumranVariant && styles.hebrewWordQumran,
+                ]}
+              >
+                {displayText}
+              </Text>
+            );
+            const wordContent = glosses ? (
+              <InterlinearWord
+                glosses={glosses}
+                strong={hasVisibleQumranVariant ? word.dssStrong : word.strong}
+                language={language}
+                scale={hebrewFontScale * layout.textScale}
+                color={colors.textSecondary}
+              >
+                {source}
+              </InterlinearWord>
+            ) : source;
 
             if (isFirst) {
               return (
@@ -685,7 +694,7 @@ export const VerseCard = ({
                         : null,
                     ]}
                   >
-                    {renderWordContent()}
+                    {wordContent}
                   </Pressable>
                 </View>
               );
@@ -704,7 +713,7 @@ export const VerseCard = ({
                   pressed && isSelectedWord ? styles.selectedWordPressed : null,
                 ]}
               >
-                {renderWordContent()}
+                {wordContent}
               </Pressable>
             );
             });

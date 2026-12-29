@@ -1,3 +1,4 @@
+import { interlinearGlossesPath } from "@davar/shared/staticDataPaths";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import {
   emptyStaticPayloadStore,
@@ -8,6 +9,7 @@ import {
   type StaticPayloadStore,
 } from "@davar/shared/staticPayloadStore";
 
+const GLOSSES_KEY = "davar.interlinear.v1";
 const STORAGE_KEY = "davar.staticPayloads.v1";
 
 let memoryStore: StaticPayloadStore | null = null;
@@ -37,13 +39,33 @@ const writeStore = (store: StaticPayloadStore): void => {
 
 export const recallStaticPayload = async <T>(
   cacheKey: string,
-): Promise<T | null> => readPayloadEntry<T>(await readStore(), cacheKey);
+): Promise<T | null> => {
+  const store = await readStore();
+  if (cacheKey !== interlinearGlossesPath())
+    return readPayloadEntry<T>(store, cacheKey);
+  try {
+    const raw = await AsyncStorage.getItem(GLOSSES_KEY);
+    if (!raw) return null;
+    const cached = JSON.parse(raw);
+    return cached.version === store.version ? cached.glosses : null;
+  } catch {
+    return null;
+  }
+};
 
 export const rememberStaticPayload = async (
   cacheKey: string,
   value: unknown,
 ): Promise<void> => {
-  const next = rememberPayloadEntry(await readStore(), cacheKey, value);
+  const store = await readStore();
+  if (cacheKey === interlinearGlossesPath()) {
+    await AsyncStorage.setItem(
+      GLOSSES_KEY,
+      JSON.stringify({ version: store.version, glosses: value }),
+    ).catch(() => undefined);
+    return;
+  }
+  const next = rememberPayloadEntry(store, cacheKey, value);
   if (next) writeStore(next);
 };
 

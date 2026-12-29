@@ -1,3 +1,4 @@
+import type { Glosses } from "@davar/shared/interlinear";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Animated, Pressable, useWindowDimensions } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
@@ -21,6 +22,7 @@ import type { DisplayVerse } from "@/src/services/scripture";
 
 type VersePageProps = {
   item: DisplayVerse;
+  glosses?: Glosses;
   bookLabel: string;
   pillVisibility: Animated.Value;
   pillVisible: boolean;
@@ -58,6 +60,7 @@ const HEBREW_PRESS_SUPPRESSION_MS = 250;
 
 const VersePageComponent = ({
   item,
+  glosses,
   bookLabel,
   pillVisibility,
   pillVisible,
@@ -259,6 +262,7 @@ const VersePageComponent = ({
       </Animated.View>
       <VerseCard
         verse={item}
+        glosses={glosses}
         variant="detail"
         translationPending={translationPending}
         showWordHint={showWordHint && isSelectedVerse}
@@ -315,6 +319,7 @@ const VersePageComponent = ({
 export const VersePage = memo(
   VersePageComponent,
   (prevProps, nextProps) =>
+    prevProps.glosses === nextProps.glosses &&
     prevProps.item.id === nextProps.item.id &&
     prevProps.item.translation === nextProps.item.translation &&
     prevProps.item.words === nextProps.item.words &&
