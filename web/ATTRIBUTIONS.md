@@ -19,6 +19,8 @@ The Westminster Leningrad Codex and the dictionary texts of Brown-Driver-Briggs 
 
 ## Interlinear dictionaries
 
+Davar adapts contextual English translations from TAGNT and TAHOT by Tyndale House, Cambridge, and [STEPBible.org](https://STEPBible.github.io/STEPBible-Data) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Davar aligns the words to its editions, cleans translation marks and adapts selected readings. See [source revisions and changes](../docs/interlinear-source-licenses.md).
+
 Davar adapts English, Spanish, and French glosses, French definitions, and related words from the following [UBS dictionaries](https://github.com/ubsicap/ubs-open-license/tree/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries). The Greek lexicon also includes adapted Spanish definitions.
 
 - UBS Dictionary of Biblical Hebrew v0.9.4 © United Bible Societies, 2023. Adapted from the Semantic Dictionary of Biblical Hebrew © 2000-2023 United Bible Societies.

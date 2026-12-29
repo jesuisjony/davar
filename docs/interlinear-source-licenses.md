@@ -1,6 +1,6 @@
 # Interlinear sources and licenses
 
-Davar indexes glosses by Strong's number. The [reader credits](../web/ATTRIBUTIONS.md) cover the source texts and the adapted dictionary entries.
+Davar looks up glosses by word position and falls back to Strong's numbers. The [reader credits](../web/ATTRIBUTIONS.md) cover the source texts and the adapted dictionary entries.
 
 ## United Bible Societies dictionaries
 
@@ -28,6 +28,31 @@ Davar's primary Greek reading is the [SBL Greek New Testament](https://github.co
 
 Greek word tags (TAGNT) and English lexical data (TBESG) come from Tyndale House, Cambridge, and [STEPBible.org](https://STEPBible.github.io/STEPBible-Data) under CC BY 4.0. Davar aligns TAGNT tags with SBLGNT and extracts short glosses and etymological notes from the Greek preview lexicon. The preview in `data/greek/preview/` uses [STEPBible-Data revision 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c](https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c). Its Spanish definitions include adaptations of UBS Greek v1.0.
 
+## Contextual glosses
+
+Tyndale House, Cambridge, and [STEPBible.org](https://STEPBible.github.io/STEPBible-Data) provide TAGNT and TAHOT under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both use [revision 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c](https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT).
+
+The build matches TAGNT by SBL edition and word reference using `parse_tagnt_line`. Like the readers, it uses the last record for each numeric Greek verse. For TAHOT, it matches Leningrad and Qere readings to OSHB by Hebrew chapter and verse, word position and consonants. Unmatched tokens keep their positions.
+
+English drops verse labels, punctuation at word boundaries and supplied articles such as `[the]`. It keeps other supplied text without brackets. It omits angle-bracketed text when another word remains, keeps standalone articles and expands `<obj.>` to “direct object marker”. It joins Hebrew segments and moves a final possessive before its noun.
+
+French and Spanish rules use the English sense, Strong's family, morphology and the lexicons above. They select verb forms by person, tense and voice, select articles by gender, number and case, and handle selected prepositions, Hebrew prefixes and construct nouns. A matching English sense can select the existing dictionary gloss unchanged. These rules cover a subset of forms. UBS adaptations remain under CC BY-SA 4.0.
+
+### Provenance and coverage
+
+Each `data/dict/interlinear/books/{book}.json` maps `chapter:verse` to an array in reader word order. A null slot or absent language uses the dictionary. Each populated slot contains `[en]` or `[en, fr, es]`. English defaults to STEPBible and French and Spanish default to rule-derived. The build records exceptions by one-based word position in `REVIEWED_EN` and `REVIEWED_FR_ES`. These are Codex-reviewed (D60), with no human review claimed.
+
+- English adapts Genesis 1:1 words 1 and 2 to “In the beginning” and “created”.
+- French and Spanish adapt Genesis 1:1 word 1 and John 1:1 words 1, 5, 8 and 17 for the opening phrase and the title “Parole” or “Palabra”.
+
+Coverage uses all 443,669 reader words, including unmatched words. Dictionary fallback is excluded from the numerator.
+
+| Language | STEPBible | Rule-derived | Codex-reviewed | Contextual total |
+| --- | ---: | ---: | ---: | ---: |
+| English | 429,752 (96.8632%) | 0 | 2 (0.0005%) | 429,754 (96.8636%) |
+| French | 0 | 91,047 (20.5214%) | 5 (0.0011%) | 91,052 (20.5225%) |
+| Spanish | 0 | 91,047 (20.5214%) | 5 (0.0011%) | 91,052 (20.5225%) |
+
 ## Excluded sources
 
 [Tischendorf 8th edition, morphgnt/tischendorf-data v2.8](https://github.com/morphgnt/tischendorf-data/blob/master/word-per-line/2.8/README.txt) is public domain. Davar could offer it as a separate edition later.
@@ -37,3 +62,5 @@ Do not scrape logosklogos.com. The site reserves all rights and includes the cop
 ## Reproduction
 
 Run `python3 scripts/dict/build_interlinear_glosses.py` at the repository root to regenerate `data/dict/interlinear/entries.json`. For an offline build, pass `--source-dir` with a directory containing all six pinned JSON files. Keep the raw downloads outside the repository.
+
+Run `python3 -m scripts.dict.build_contextual_glosses` from the same directory to build the book files and report coverage. For offline use, pass `--source-dir` with the six original TAGNT and TAHOT text files from the pinned revision's `Translators Amalgamated OT+NT` folder.

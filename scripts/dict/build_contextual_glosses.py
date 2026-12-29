@@ -99,7 +99,7 @@ def sources(source_dir, template, spans):
 
 
 def english(text):
-    text = re.sub(r"\{[\d.]+\}|\[([Tt]he|[Aa]n?)\]", "", text)
+    text = re.sub(r"\{[\d.]+\}|\[([Tt]he|[Aa]n?|[\d.]+)\]", "", text)
     text = re.sub(r"^\s*\(?[\d.]+[ab]?\)? ", "", text)
     visible = re.sub(r"<[^>]+>", "", text)
     if visible.strip(" /"):
@@ -109,7 +109,7 @@ def english(text):
     possessive = re.fullmatch(r"(.*?/ )?([^/]+)/ (my|your|his|her|its|our|their)", text)
     if possessive:
         text = f"{possessive[1] or ''}{possessive[3]} {possessive[2]}"
-    return " ".join(text.replace("/", " ").split()).strip(" .,;:?!—") or None
+    return " ".join(text.replace("/", " ").split()).strip(" .,;:?!—‘’") or None
 
 
 def step_index(source_dir):
