@@ -41,13 +41,16 @@ def build(cache=None):
     pages = {}
     queue = []
     pending = defaultdict(list)
+    blocked = defaultdict(list)
     for f in report["findings"]:
         keys = sorted(disp.image_key(p) for p in f["page_images"])
         for key in keys:
             pages[key] = index["files"][key]["sha256"]
+        ref = (f["book"], f["chapter"], f["verse"])
+        if f["status"] == "blocked":
+            blocked[ref].append(f["finding_id"])
         if f["status"] != disp.REQUIRES_REVIEW:
             continue
-        ref = (f["book"], f["chapter"], f["verse"])
         pending[ref].append(f["finding_id"])
         queue.append({k: f[k] for k in ("book", "chapter", "verse", "finding_id", "text_sha256",
                                        "error_class", "crops", "status")} | {
@@ -77,6 +80,7 @@ def build(cache=None):
                     if not word.get("strong"):
                         unresolved.append({"book": book, "reference": key, "position": position,
                                            "form": letters(word["text"]), "evidence": word["mapping_evidence"],
+                                           "blocked_findings": blocked.get((book, *key), []),
                                            "pending_findings": pending.get((book, *key), [])})
         if source:
             raise ValueError(f"Missing mapped verses: {book}")

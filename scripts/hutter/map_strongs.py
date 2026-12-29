@@ -16,7 +16,7 @@ T = TypeVar("T")
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REVIEWED_ISSUES = frozenset({127, 155, 157, 411, 622, 626})
 
-from scripts.hutter.dispositions import LEDGER_REVIEWS, load_index, require_correction_images, require_indexed, sha256_text
+from scripts.hutter.dispositions import LEDGER_REVIEWS, load_dispositions, load_index, require_correction_images, require_indexed, sha256_text
 from scripts.translit.local_translit import LocalTransliterator
 
 
@@ -276,11 +276,15 @@ def load_exact_custom_lemmas() -> dict[str, Counter[str]]:
 
 def apply_page_reviews(contextual, rows, corrections, image_index):
     governing = {(r["book"], r["chapter"], r["verse"]): r for r in corrections}
+    dispositions, errors = load_dispositions(REPO_ROOT)
+    if errors:
+        raise ValueError("\n".join(errors))
+    blocked = {(r["book"], r["chapter"], r["verse"]) for r in dispositions if r["disposition"] == "blocked"}
     seen = set()
     for row in rows:
         ref = row["book"], row["chapter"], row["verse"]
         review = governing.get(ref)
-        if (not review or review.get("issue") not in REVIEWED_ISSUES
+        if (ref in blocked or not review or review.get("issue") not in REVIEWED_ISSUES
                 or review["review_status"] != "image_confirmed"
                 or review["source_image_sha256"] != row["source_image_sha256"]
                 or sha256_text(review["after"]) != row["text_sha256"]):
@@ -293,17 +297,29 @@ def apply_page_reviews(contextual, rows, corrections, image_index):
             raise ValueError(f"Ambiguous or stale lexical form at {ref}")
         seen.add(key)
         identity = base_strong(row["strong"])
-        if (row["definition"] not in {f"words/{identity}.json", f"roots/{identity}.json"}
-                or row["prefixes"] != row["strong"].split("/")[:-1]):
-            raise ValueError(f"Invalid definition or prefix at {ref}")
-        definition = load_json(LEXICON_WORDS_ROOT.parent / row["definition"])
-        if (definition["strong_number"] != identity
-                or definition["lemma"] != row["morphology"]["lemma"]
+        if not identity or row["prefixes"] != row["strong"].split("/")[:-1]:
+            raise ValueError(f"Invalid prefix at {ref}")
+        if identity.startswith("D"):
+            if row["definition"] != f"custom_definitions.json#{identity}" or row.get("decision") != "approved":
+                raise ValueError(f"Invalid custom review at {ref}")
+            definition = load_json(CUSTOM_DEFINITIONS_PATH).get(identity, {})
+            lemma = definition.get("hebrew")
+            if (definition.get("publication", {}).get("status") != "approved"
+                    or not lemma or normalize_pointed_hebrew(lemma) != normalize_pointed_hebrew(row["form"])):
+                raise ValueError(f"Unpublished or mismatched custom form at {ref}")
+            source = "Hutter review"
+        else:
+            if row["definition"] not in {f"words/{identity}.json", f"roots/{identity}.json"}:
+                raise ValueError(f"Invalid definition at {ref}")
+            definition = load_json(LEXICON_WORDS_ROOT.parent / row["definition"])
+            lemma = definition["lemma"]
+            source = "BDB"
+        if (definition["strong_number"] != identity or lemma != row["morphology"]["lemma"]
                 or not definition["definitions"]):
             raise ValueError(f"Missing or mismatched lexical definition at {ref}")
         contextual[key] = {
             **row,
-            "reason": f'{row["reviewer"]} (page_lexical_reviews.json). {row["reason"]} BDB via {row["definition"]}',
+            "reason": f'{row["reviewer"]} (page_lexical_reviews.json). {row["reason"]} {source} via {row["definition"]}',
         }
 
 
