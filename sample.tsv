@@ -1,0 +1,201 @@
+draw	testament	book	verse	index	strong	morph	en	fr	es	Codex review
+1	OT	esther	1:22	12	Hc/H5971	HC/Ncmsa	and people	et peuple	y pueblo	OK
+2	OT	jeremiah	32:18	1	H2617	HNcmsa	covenant loyalty	fidélité à l’alliance	fidelidad al pacto	OK
+3	OT	ezekiel	16:12	8	H8597	HNcfsa	beauty	beauté	belleza	OK
+4	OT	songofsolomon	7:2	10	H4639	HNcmsc	work of	œuvre de	obra de	OK
+5	OT	numbers	7:57	5	H259	HAcmsa	one	un	uno	OK
+6	OT	samuel2	10:11	1	H518	HC	if	si	si	OK
+7	OT	psalms	78:61	2	H5797	HNcmsc/Sp3ms	his strength	sa force	su fuerza	OK
+8	OT	samuel2	12:24	10	Hc/H3205	HC/Vqw3fs	and she bore	et elle enfanta	y dio a luz	OK
+9	OT	exodus	32:13	9	Hc/H1696	HC/Vpw2ms	and you said	et tu as dit	y dijiste	OK
+10	OT	psalms	80:13	0	Hl/H4100	HR/Ti	why	pourquoi	por qué	OK
+11	NT	luke	22:35	0	G2532	CONJ	And	et	y	OK
+12	OT	samuel2	23:5	6	H3588	HC	for	car	porque	OK
+13	OT	genesis	23:13	9	H859	HPp2ms	you	tu	tú	OK
+14	OT	leviticus	15:6	4	H3427	HVqi3ms	he will sit	il s’assiéra	se sentará	OK
+15	NT	matthew	13:15	7	G2532	CONJ	and	et	y	OK
+16	OT	judges	11:13	18	Hd/H3383	HTd/Np	the Jordan	le Jourdain	el Jordán	OK
+17	NT	hebrews	10:12	7	G1519	PREP	in	dans	en	OK
+18	OT	genesis	19:10	10	Hd/H1817	HTd/Ncfsa	the door	la porte	la puerta	OK
+19	OT	micah	7:14	4	H5159	HNcfsc/Sp2ms	your inheritance	ton héritage	tu herencia	OK
+20	OT	zechariah	11:14	4	H853	HTo	direct object marker	marque du complément direct	marca de objeto directo	OK
+21	OT	joshua	15:7	20	H5885	HNp	En	En	En	OK
+22	OT	numbers	5:29	5	H802	HNcfsa	a wife	une femme	una esposa	OK
+23	NT	romans	3:24	2	G3588	T-DSF	by the	par la	por la	Flagged both languages. An intervening possessive makes the article phrase awkward.
+24	OT	psalms	116:3	8	H4672	HVqi1cs	I found	j’ai trouvé	encontré	OK
+25	OT	jeremiah	51:18	6	H6	HVqi3mp	they will perish	ils périront	perecerán	OK
+26	OT	joshua	6:3	10	H259	HAcfsa	one	une	una	OK
+27	OT	numbers	19:12	5	Hc/Hb/H3117	HC/Rd/Ncmsa	and on the day	et le jour	y en el día	OK
+28	OT	habakkuk	1:14	1	H120	HNcmsa	humankind	humanité	humanidad	OK
+29	OT	job	36:20	2	Hd/H3915	HTd/Ncmsa	the night	la nuit	la noche	OK
+30	OT	job	15:25	2	H413	HR	against	contre	contra	OK
+31	NT	luke	16:28	0	G2192	V-PAI-1S	I have	j’ai	tengo	OK
+32	OT	genesis	1:29	15	Hc/H853	HC/To	and	et	y	OK
+33	OT	genesis	10:15	2	H853	HTo	direct object marker	marque du complément direct	marca de objeto directo	OK
+34	OT	genesis	42:15	4	H518	HC	if	si	si	OK
+35	OT	chronicles2	33:16	6	H5921	HR/Sp3ms	on it	dessus	encima	OK
+36	OT	genesis	41:35	12	H6547	HNp	Pharaoh	Pharaon	Faraón	OK
+37	NT	ephesians	3:17	6	G1722	PREP	in	dans	en	OK
+38	OT	numbers	13:29	14	H3027	HNcbsc	side of	côté de	lado de	OK
+39	OT	judges	6:22	7	H1439	HNp	Gideon	Gédéon	Gedeón	OK
+40	OT	ezekiel	24:27	14	H3588	HC	that	que	que	OK
+41	OT	chronicles2	20:21	17	H2617	HNcmsc/Sp3ms	his covenant loyalty	sa fidélité à l’alliance	su fidelidad al pacto	OK
+42	OT	samuel1	27:1	9	H7586	HNp	Saul	Saül	Saúl	OK
+43	NT	matthew	20:14	8	G3588	T-DSM	the	le	el	OK
+44	OT	joshua	13:21	28	H5257	HNcmpc	princes of	princes de	príncipes de	OK
+45	NT	corinthians1	10:4	0	G2532	CONJ	and	et	y	OK
+46	OT	deuteronomy	12:31	17	Hc/H853	HC/To	and	et	y	OK
+47	OT	deuteronomy	2:13	0	H6258	HD	now	maintenant	ahora	OK
+48	NT	matthew	13:22	25	G3056	N-ASM	word	parole	palabra	OK
+49	OT	ezekiel	9:6	7	Hc/H5921	HC/R	and to	et vers	y a	OK
+50	NT	acts	23:20	2	G3754G	CONJ	that	que	que	OK
+51	NT	corinthians1	14:35	2	G5100	X-ASN	anything	quoi que ce soit	cualquier cosa	OK
+52	OT	exodus	40:3	0	Hc/H7760	HC/Vqq2ms	and you will put	et tu mettras	y pondrás	OK
+53	NT	jude	1:14	2	G2532	CONJ	also	aussi	también	OK
+54	OT	ezekiel	21:27	18	Hl/H1129	HR/Vqc	to build	bâtir	construir	OK
+55	NT	luke	2:22	7	G0846	P-GPM	of them	d’eux	de ellos	OK
+56	NT	revelation	14:2	4	G3588	T-GSM	the	le	el	OK
+57	NT	john	10:8	2	G2064	V-2AAI-3P	came	vinrent	vinieron	OK
+58	OT	jeremiah	48:28	1	H5892	HNcfpa	cities	villes	ciudades	OK
+59	OT	psalms	35:18	2	H7227	HAamsa	great	grand	grande	OK
+60	NT	thessalonians1	3:6	5	G3165	P-1AP	us	nous	nosotros	OK
+61	OT	genesis	39:22	12	Hc/H853	HC/To	and	et	y	OK
+62	OT	genesis	1:1	4	Hd/H8064	HTd/Ncmpa	the heavens	les cieux	los cielos	OK
+63	OT	proverbs	11:28	2	H1931	HPp3ms	he	il	él	OK
+64	OT	ezekiel	35:5	4	H5769	HNcmsa	antiquity	antiquité	antigüedad	OK
+65	OT	numbers	1:50	0	Hc/H859	HC/Pp2ms	and you	et tu	y tú	OK
+66	OT	kings1	17:11	2	Hc/H7121	HC/Vqw3ms	and he called out	et il a crié	y gritó	OK
+67	OT	chronicles2	11:4	16	Hd/H2088	HTd/Pdxms	this	celui-ci	este	OK
+68	OT	kings1	22:28	10	Hc/H559	HC/Vqw3ms	and he said	et il dit	y dijo	OK
+69	OT	daniel	3:26	10	H4336	ANp	Meshach	Méschac	Mesac	OK
+70	NT	luke	9:5	21	G0846	P-APM	them	eux	ellos	OK
+71	OT	samuel2	12:11	1	H559	HVqp3ms	he says	dit	dice	OK
+72	OT	samuel1	28:20	3	H4393	HNcmsc	fullness of	plénitude de	plenitud de	OK
+73	OT	deuteronomy	15:6	13	Hc/H4910	HC/Vqq2ms	and you will rule	et tu gouverneras	y gobernarás	OK
+74	OT	songofsolomon	7:6	1	H5921	HR/Sp2fs	on you	sur toi	sobre ti	OK
+75	OT	kings1	14:10	15	H310	HR	behind	derrière	detrás de	OK
+76	NT	john	20:25	40	G3588	T-ASF	the	le	el	OK
+77	OT	kings2	15:14	2	H1121	HNcmsc	son of	fils de	hijo de	OK
+78	NT	ephesians	1:4	16	G0026	N-DSF	love	amour	amor	OK
+79	NT	mark	16:6	1	G1161	CONJ	And	et	y	OK
+80	OT	psalms	106:7	11	H5921	HR	at	à	en	OK
+81	OT	exodus	2:15	18	Hd/H875	HTd/Ncfsa	the well	le puits	el pozo	OK
+82	NT	colossians	1:21	11	G2041	N-DPN	deeds	œuvres	obras	OK
+83	OT	joshua	6:1	6	H369	HTn	there not	il n’y a pas	no hay	OK
+84	OT	genesis	21:14	13	Hc/H853	HC/To	and	et	y	OK
+85	NT	peter2	1:9	2	G3361	PRT-N	not	pas	no	OK
+86	OT	jeremiah	25:19	9	H3605	HNcmsc	all	tout	todo	OK
+87	NT	acts	22:13	5	G2036	V-2AAI-3S	he said	il dit	dijo	OK
+88	OT	genesis	5:19	8	H8141	HNcfsa	years	années	años	OK
+89	NT	john	11:23	6	G0080	N-NSM	brother	frère	hermano	OK
+90	NT	corinthians1	11:22	8	G2532	CONJ	and	et	y	OK
+91	OT	proverbs	31:14	4	H935	HVhi3fs	she brings	elle apporte	trae	OK
+92	OT	samuel1	4:5	0	Hc/H1961	HC/Vqw3ms	and it was	et il arriva	y sucedió	OK
+93	OT	samuel1	17:13	16	Hd/H1060	HTd/Ncmsa	the firstborn	le premier-né	el primogénito	OK
+94	OT	genesis	41:39	11	H369	HTn	there not	il n’y a pas	no hay	OK
+95	OT	chronicles1	21:17	19	H3068	HNp	O Yahweh	ô YHWH	oh YHVH	OK
+96	OT	genesis	31:12	20	Hl	HR/Sp2fs	to you	à toi	a ti	OK
+97	OT	chronicles2	24:16	4	Hd/H4428	HTd/Ncmpa	the kings	les rois	los reyes	OK
+98	OT	numbers	15:20	3	H7311	HVhi2mp	you will offer up	vous offrirez	ofreceréis	OK
+99	OT	chronicles1	28:18	1	Hd/H7004	HTd/Ncfsa	incense	encens	incienso	OK
+100	OT	isaiah	49:15	1	H802	HNcfsa	a woman	une femme	una mujer	OK
+101	OT	chronicles1	29:12	3	Hc/H859	HC/Pp2ms	and you	et tu	y tú	OK
+102	NT	matthew	8:15	0	G2532	CONJ	And	et	y	OK
+103	OT	samuel2	2:8	11	H1121	HNcmsc	son of	fils de	hijo de	OK
+104	OT	isaiah	8:8	1	Hb/H3063	HR/Np	in Judah	en Juda	en Judá	OK
+105	NT	peter1	2:25	5	G0235	CONJ	but	mais	pero	OK
+106	OT	ezekiel	11:19	13	Hl	HR/Sp3mp	to them	à eux	a ellos	OK
+107	NT	john	21:9	13	G0740	N-ASM	bread	pain	pan	OK
+108	OT	numbers	19:2	0	H2063	HPdxfs	this	celle-ci	esta	OK
+109	OT	exodus	16:15	0	Hc/H7200	HC/Vqw3mp	and they saw	et ils virent	y vieron	OK
+110	NT	mark	4:27	2	G2532	CONJ	and	et	y	OK
+111	NT	john	16:29	2	G3101	N-NPM	disciples	disciples	discípulos	OK
+112	OT	chronicles2	22:7	13	H1121	HNcmsc	son of	fils de	hijo de	OK
+113	OT	jeremiah	28:9	7	H3045	HVNi3ms	he will be recognized	il sera reconnu	será reconocido	OK
+114	OT	jeremiah	23:19	2	H3068	HNp	Yahweh	YHWH	YHVH	OK
+115	NT	john	4:50	7	G4771	P-2GS	of you	de toi	de ti	OK
+116	OT	samuel2	21:19	0	Hc/H1961	HC/Vqw3fs	and it was	et c’était	y era	OK
+117	NT	matthew	21:9	3	G3588	T-NPM	which	qui	que	OK
+118	OT	isaiah	38:1	14	H559	HVqp3ms	he says	dit	dice	OK
+119	OT	kings1	20:21	10	H4347	HNcfsa	a slaughter	un massacre	una matanza	OK
+120	NT	revelation	10:8	32	G3588	T-GSF	the	la	la	OK
+121	OT	kings1	18:18	11	H853	HTo	direct object marker	marque du complément direct	marca de objeto directo	OK
+122	OT	proverbs	14:7	0	H3212	HVqv2ms	go	va	ve	OK
+123	OT	jeremiah	37:7	11	H853	HTo/Sp2mp	you	vous	os	OK
+124	OT	chronicles1	8:36	7	H5964	HNp	Alemeth	Alèmeth	Alémet	OK
+125	OT	judges	9:48	11	H853	HTo	direct object marker	marque du complément direct	marca de objeto directo	OK
+126	OT	ezekiel	18:21	15	H2421	HVqa	certainly	certainement	ciertamente	OK
+127	OT	joshua	15:19	11	H4325	HNcmpa	water	eau	agua	OK
+128	NT	revelation	11:13	17	G3588	T-DSM	the	le	el	OK
+129	OT	jonah	1:7	3	H7453	HNcmsc/Sp3ms	his neighbor	son prochain	su prójimo	OK
+130	NT	romans	1:18	15	G1722	PREP	by	par	por	OK
+131	OT	proverbs	23:2	6	H859	HPp2ms	you	tu	tú	OK
+132	OT	kings2	4:38	1	H7725	HVqp3ms	he returned	il est revenu	volvió	OK
+133	OT	genesis	31:1	7	H3290	HNp	Jacob	Jacob	Jacob	OK
+134	OT	exodus	22:8	15	H834	HTr	which	qui	que	OK
+135	OT	joshua	9:21	9	Hl/H3605	HR/Ncmsc	for all	pour toute	para toda	Corrected both languages. The quantifier agrees with the feminine congregation.
+136	NT	luke	14:1	17	G0846	P-NPM	they themselves	eux-mêmes	ellos mismos	OK
+137	NT	acts	5:35	10	G0444	N-DPM	men	hommes	hombres	OK
+138	OT	micah	4:3	18	H1471	HNcmsa	nation	nation	nación	OK
+139	OT	numbers	23:14	12	Hb/H4196	HRd/Ncmsa	on the altar	sur l’autel	sobre el altar	OK
+140	OT	chronicles1	12:37	0	Hc/Hm/H836	HC/R/Np	and of Asher	et d’Aser	y de Aser	OK
+141	OT	judges	6:10	1	Hl	HR/Sp2mp	to you	à vous	a vosotros	OK
+142	NT	corinthians2	11:31	6	G2424G	N-GSM-P	Jesus	Jésus	Jesús	OK
+143	NT	corinthians2	11:31	15	G3756	PRT-N	not	pas	no	OK
+144	NT	matthew	22:29	13	G1411	N-ASF	power	pouvoir	poder	OK
+145	OT	ezekiel	8:13	4	H7200	HVqi2ms	you will see	tu verras	verás	OK
+146	NT	luke	7:8	10	G1473	F-1ASM	myself	moi-même	yo mismo	OK
+147	OT	numbers	29:37	5	Hb/H4557	HR/Ncmsc/Sp3mp	by their number	par leur nombre	por su número	OK
+148	OT	kings1	21:14	1	H413	HR	to	vers	a	OK
+149	NT	john	5:14	20	G4771	P-2DS	to you	à toi	a ti	OK
+150	NT	timothy1	5:5	13	G2532	CONJ	and	et	y	OK
+151	OT	ezekiel	14:19	1	H1698	HNcmsa	pestilence	peste	pestilencia	OK
+152	NT	matthew	14:19	24	G3588	T-DPM	to the	aux	a los	OK
+153	OT	kings2	23:17	1	H4100	HTi	what	quoi	qué	OK
+154	OT	joshua	18:11	13	H1121	HNcmpc	descendants of	descendants de	descendientes de	OK
+155	OT	judges	12:5	15	H1568	HNp	Gilead	Galaad	Galaad	OK
+156	OT	chronicles2	30:27	3	Hc/H1288	HC/Vpw3mp	and they blessed	et ils ont béni	y bendijeron	OK
+157	NT	luke	10:20	5	G3754G	CONJ	that	que	que	OK
+158	NT	matthew	9:13	13	G2564G	V-AAN	to call	appeler	llamar	OK
+159	NT	john	21:24	18	G3141	N-NSF	testimony	témoignage	testimonio	OK
+160	OT	chronicles1	8:6	5	H7218	HNcmpc	were the chiefs of	étaient les chefs de	eran los jefes de	OK
+161	OT	ezekiel	22:11	11	Hc/H376	HC/Ncmsa	and a man	et un homme	y un hombre	OK
+162	OT	samuel2	20:16	12	H5704	HR	to	jusqu’à	hasta	OK
+163	OT	kings2	3:25	24	Hc/H5221	HC/Vhw3mp/Sp3fs	and they struck it	et ils l’ont frappé	y lo golpearon	Flagged both languages. The city likely needs a feminine object.
+164	NT	matthew	12:39	9	G4592	N-ASN	a sign	un signe	una señal	OK
+165	OT	kings1	4:1	5	H3605	HNcmsc	all	tout	todo	OK
+166	NT	peter1	4:14	15	G1909	PREP	upon	sur	sobre	OK
+167	OT	job	8:14	3	Hc/H1004	HC/Ncmsc	and is the house of	et est la maison de	y es la casa de	OK
+168	NT	corinthians1	9:14	12	G2198	V-PAN	to live	vivre	vivir	OK
+169	OT	judges	20:15	16	H7651	HAcfsa	seven	sept	siete	OK
+170	OT	job	6:8	0	H4310	HTi	who	qui	quién	OK
+171	OT	proverbs	14:34	5	H2403	HNcfsa	sin	péché	pecado	OK
+172	NT	acts	20:32	11	G5485	N-GSF	grace	grâce	gracia	OK
+173	NT	matthew	26:50	12	G3588	T-APF	the	les	las	OK
+174	OT	nehemiah	11:12	19	H1121	HNcmsc	son of	fils de	hijo de	OK
+175	OT	chronicles2	32:32	8	H1121	HNcmsc	son of	fils de	hijo de	OK
+176	OT	genesis	46:10	4	Hc/H161	HC/Np	and Ohad	et Ohad	y Ohad	OK
+177	OT	daniel	7:12	9	H2166	ANcmsa	a time	un temps	un tiempo	OK
+178	OT	psalms	39:13	11	H595	HPp1cs	I	je	yo	OK
+179	OT	zephaniah	3:11	1	Hd/H1931	HTd/Pp3ms	that	celui-là	ese	OK
+180	OT	psalms	73:23	0	Hc/H589	HC/Pp1cs	and I	et je	y yo	OK
+181	NT	acts	26:18	9	G2532	CONJ	and	et	y	OK
+182	OT	samuel2	1:11	9	H854	HR/Sp3ms	were with him	étaient avec lui	estaban con él	OK
+183	NT	matthew	27:43	11	G3754G	CONJ	that	que	que	OK
+184	NT	romans	14:10	20	G3588	T-GSM	the	le	el	Flagged both languages. The genitive gloss after the article reads awkwardly.
+185	NT	revelation	11:4	6	G3588	T-NPF	the	les	las	OK
+186	NT	john	14:13	6	G3588	T-DSN	the	le	el	OK
+187	OT	chronicles2	13:5	15	H1285	HNcfsc	a covenant of	une alliance de	un pacto de	OK
+188	OT	joshua	10:22	12	H4480	HR	from	de	de	OK
+189	OT	nehemiah	2:1	3	H8141	HNcfsc	year	an	año	OK
+190	OT	numbers	33:8	3	Hc/H5674	HC/Vqw3mp	and they passed	et ils ont passé	y pasaron	OK
+191	OT	exodus	32:11	12	H834	HTr	which	qui	que	OK
+192	OT	kings1	14:26	3	H1004	HNcmsc	house of	maison de	casa de	OK
+193	OT	isaiah	36:20	10	H3588	HC	that	que	que	OK
+194	NT	peter2	2:6	0	G2532	CONJ	and	et	y	OK
+195	NT	mark	9:18	0	G2532	CONJ	and	et	y	OK
+196	OT	ezra	8:28	10	Hl/H3068	HR/Np	to Yahweh	à YHWH	a YHVH	OK
+197	NT	luke	2:7	12	G0846	P-ASM	Him	lui	él	OK
+198	OT	deuteronomy	12:28	5	Hd/H428	HTd/Pdxcp	these	ceux-ci	estos	OK
+199	OT	kings2	3:2	8	Hc/H5493	HC/Vhw3ms	and he removed	et il a enlevé	y quitó	OK
+200	OT	joshua	24:8	5	Hd/H567	HTd/Ngmsa	the Amorites	les Amoréens	los amorreos	OK
