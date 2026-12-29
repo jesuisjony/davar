@@ -35,6 +35,17 @@ REVIEWED_EN = {
     ("genesis", 1, 1, 2): "created",
 }
 REVIEWED_FR_ES = {
+    ("exodus", 4, 7, 10): ("et il l’a fait sortir", "y la sacó"),
+    ("exodus", 4, 7, 13): ("elle était revenue", "había vuelto"),
+    ("ezekiel", 42, 5, 5): ("elles occupaient", "ocupaban"),
+    ("ezekiel", 42, 5, 6): ("galeries", "galerías"),
+    ("acts", 15, 30, 12): ("ils ont remis", "entregaron"),
+    ("genesis", 29, 17, 1): ("et les yeux de", "y los ojos de"),
+    ("revelation", 11, 14, 3): ("le", "el"),
+    ("revelation", 11, 14, 4): ("deuxième", "segundo"),
+    ("revelation", 11, 14, 5): ("est passé", "ha pasado"),
+    ("revelation", 11, 14, 9): ("le", "el"),
+    ("revelation", 11, 14, 10): ("troisième", "tercero"),
     ("psalms", 42, 9, 10): ("au Dieu de", "al Dios de"),
     ("psalms", 78, 60, 6): ("parmi les hommes", "entre los hombres"),
     ("genesis", 47, 17, 17): ("avec de la nourriture", "con comida"),
@@ -605,7 +616,7 @@ def noun_phrase(strong, morph, sense):
         return
     gender, fr, es = form
     vowel = ELISION.match(fr)
-    if construct and prep in {"in", "for", "by"} and not article:
+    if construct and prep in {"in", "for", "by", "like"} and not article:
         article = "the"
     if owner:
         _, masculine, feminine, det = owner
@@ -760,6 +771,13 @@ def agree_neighbors(words, row):
                 right[1:] = pair
         if left[1] == "de" and re.match("[AEIOUÉ]", right[1]) and right[0][0].isupper():
             left[1] = "d’"
+        if words[i]["strong"] == "G3588" and words[i + 1]["strong"] == "G3759" and left[0].lower() == "the":
+            left[1:] = ["le", "el"]
+        if words[i]["strong"] == "H3605" and left[0].lower() == "all":
+            if right[1:] == ["habitants de", "habitantes de"]:
+                left[1:] = ["tous les", "todos los"]
+            elif right[1:] == ["ses ustensiles", "sus utensilios"]:
+                left[1:] = ["tous", "todos"]
         if words[i]["strong"].split("/")[-1] == "H3605" and right[0].lower().startswith("the "):
             fr = re.sub(r"^(le |la |les |l’)", "", right[1].lower())
             es = re.sub(r"^(el |la |los |las )", "", right[2].lower())

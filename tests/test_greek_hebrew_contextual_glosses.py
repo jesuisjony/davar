@@ -140,6 +140,8 @@ def test_qere_preserves_written_slot_and_following_words():
     "book,verse,index,expected",
     [
         ("jeremiah", "7:31", 4, ["est dans la vallée de", "está en el valle de"]),
+        ("joshua", "2:24", 12, ["tous les", "todos los"]),
+        ("revelation", "11:14", 6, ["le", "el"]),
         ("genesis", "47:17", 12, ["et pour le bétail de", "y para el ganado de"]),
         ("kings2", "16:3", 1, ["dans le chemin de", "en el camino de"]),
         ("kings2", "3:25", 22, ["et ils l’ont entourée", "y la rodearon"]),
