@@ -8,9 +8,13 @@ import {
   greekOccurrencesShardPath,
   greekSourceIdentity,
   greekStrongFamily,
+  parseSourceStrong,
 } from "@davar/shared/greekBesorah";
-import { cleanLexicalText } from "@davar/shared/greekText";
-import { structureMappedDefinitions } from "@davar/shared/lexiconAssets";
+import {
+  isCurrentLexiconResult,
+  mapLexiconDefinitions,
+  structureMappedDefinitions,
+} from "@davar/shared/lexiconAssets";
 import React, {
   useCallback,
   useEffect,
@@ -55,10 +59,11 @@ import {
 import { staticDataRequest } from "@/src/services/api";
 import {
   loadLexiconEntryFromStatic,
+  loadLexiconEntryAsset,
+  type GreekLexiconEntry,
+  toGreekLexiconResponse,
   loadLexiconInstances,
 } from "@/src/services/lexicon";
-import { lexiconEntryAssetPath } from "@davar/shared/staticDataPaths";
-import { isCurrentLexiconResult } from "@davar/shared/lexiconAssets";
 import type { LexiconResponse } from "@/src/types/api";
 import { useTranslation } from "@/src/i18n/useTranslation";
 import { ContextualRelatedSection } from "./ContextualRelatedSection";
@@ -110,48 +115,6 @@ type WordAnalysisBottomSheetProps = {
 
 type TabType = "masoretic" | "qumran" | "instances";
 
-type StaticDictionaryDefinition = {
-  text?: string;
-  text_en?: string;
-  text_es?: string;
-  text_he?: string;
-  source?: string;
-  review_status?: "approved" | "imported" | "draft" | "blocked";
-  license?: string;
-  term_language?: "greek" | "hebrew" | "unknown";
-  source_file?: string;
-  source_row?: string;
-  source_url?: string;
-  context?: string;
-  sense?: string;
-  definition_kind?: string;
-  order?: number;
-};
-
-type StaticCustomDefinition = {
-  instance_total?: number;
-  surface_instances?: { book?: string; chapter?: number; verse?: number; text?: string }[];
-  instances?: { book?: string; chapter?: number; verse?: number; text?: string }[];
-  oe_instances?: { book?: string; chapter?: number; verse?: number; text?: string }[];
-  strong_number?: string;
-  hebrew?: string;
-  transliteration_en?: string;
-  transliteration_es?: string;
-  term_language?: "greek" | "hebrew" | "unknown";
-  canonical_strong?: string | null;
-  imported_by?: string;
-  definitions?: StaticDictionaryDefinition[];
-  root?: string;
-  root_strong?: string;
-  manual_instances?: string[];
-  nt_instances?: {
-    book?: string;
-    chapter?: number;
-    verse?: number;
-    text?: string;
-  }[];
-};
-
 const SUFFIX_MORPH_TO_STRONG: Record<string, string> = {
   Sp1cs: "H589",
   Sp1cp: "H587",
@@ -169,12 +132,11 @@ const resolveStrongNumber = (
   strong?: string,
   morph?: string,
 ): string | null => {
-  if (strong) {
-    const parts = strong.split("/").map((part) => part.trim());
-    const strongPart = parts.find((part) => /^[HGD]\d+$/.test(part));
-    if (strongPart) {
-      return strongPart;
-    }
+  const source = parseSourceStrong(strong);
+  if (source) {
+    return source.startsWith("H")
+      ? source.replace(/^H0*/, "H").replace(/[a-z]$/i, "")
+      : source;
   }
 
   if (!morph) {
@@ -191,145 +153,6 @@ const resolveStrongNumber = (
   }
 
   return SUFFIX_MORPH_TO_STRONG[suffixPart] ?? null;
-};
-
-type MappedDefinition = {
-  text: string;
-  source: string;
-  language: "en" | "es" | "he" | "fr";
-  review_status?: "approved" | "imported" | "draft" | "blocked";
-  license?: string;
-  sense?: string;
-  definition_kind?: string;
-  role?: "short" | "fuller" | "gloss";
-};
-
-const mapStaticDefinitions = (
-  definitions: StaticDictionaryDefinition[] | undefined,
-  language: "en" | "es" | "he" | "fr",
-): MappedDefinition[] => {
-  const definitionLanguage = language;
-  return (definitions ?? [])
-    .map((definition): MappedDefinition | null => {
-      const text =
-        definitionLanguage === "es"
-          ? definition.text_es
-          : definitionLanguage === "he"
-            ? definition.text_he
-            : definition.text_en;
-      if (!text) {
-        return null;
-      }
-      return {
-        text,
-        source: definition.source ?? "static",
-        language: definitionLanguage,
-        review_status: definition.review_status,
-        license: definition.license,
-        sense: definition.sense,
-        definition_kind: definition.definition_kind,
-      };
-    })
-    .filter((value): value is MappedDefinition => value !== null);
-};
-
-type GreekLexiconEntry = {
-  strong?: string;
-  lemma?: string;
-  translit_en?: string;
-  translit_es?: string;
-  translit_he?: string;
-  definitions?: Partial<
-    Record<
-      "en" | "es" | "he" | "fr",
-      {
-        short?: string | null;
-        fuller?: string | null;
-        source?: string;
-        review_status?: "approved" | "imported" | "draft" | "blocked";
-        license?: string;
-      }
-    >
-  >;
-  occurrences_count?: number;
-  instances?: Array<{
-    book: string;
-    chapter: number;
-    verse?: number | null;
-    verse_id?: string;
-    index: number;
-  }>;
-};
-
-const toGreekLexiconResponse = (
-  entry: GreekLexiconEntry,
-  strong: string,
-  language: "en" | "es" | "he" | "fr",
-  customEntry?: StaticCustomDefinition,
-): LexiconResponse => {
-  const localized = entry.definitions?.[language];
-  const english = entry.definitions?.en;
-  const selected =
-    localized && (localized.short || localized.fuller) ? localized : english;
-  const merged: LexiconResponse["definitions"] = [
-    ...mapStaticDefinitions(customEntry?.definitions, language),
-  ];
-  if (selected?.short) {
-    merged.push({
-      language: selected === localized ? language : "en",
-      license: selected.license,
-      review_status: selected.review_status,
-      role: "short",
-      source: selected.source ?? "stepbible-tbesg",
-      text: cleanLexicalText(selected.short),
-    });
-  }
-  if (selected?.fuller && selected.fuller !== selected.short) {
-    merged.push({
-      language: selected === localized ? language : "en",
-      license: selected.license,
-      review_status: selected.review_status,
-      role: "fuller",
-      source: selected.source ?? "stepbible-tbesg",
-      text: cleanLexicalText(selected.fuller),
-    });
-  }
-  const structured = structureMappedDefinitions(merged);
-  const surface = instanceSurface({
-    instance_total: entry.occurrences_count,
-    instances: entry.instances?.map((row) => ({
-      book: row.book,
-      chapter: row.chapter,
-      verse: row.verse ?? undefined,
-    })),
-  });
-  return {
-    definitions: structured.gloss,
-    full_definition: selected?.fuller
-      ? cleanLexicalText(selected.fuller)
-      : undefined,
-    fuller_definitions:
-      structured.fuller.length > 0 ? structured.fuller : undefined,
-    gloss: structured.gloss,
-    greek: entry.lemma,
-    instances: surface.instances,
-    lemma: entry.lemma,
-    lemma_translit_en: entry.translit_en,
-    lemma_translit_es: entry.translit_es,
-    lemma_translit_he: entry.translit_he,
-    occurrences_count: surface.total,
-    senses: structured.senses.length > 0 ? structured.senses : undefined,
-    short_meaning: selected?.short
-      ? cleanLexicalText(selected.short)
-      : undefined,
-    source_language: "greek",
-    strong_number: entry.strong ?? strong,
-    study_definitions:
-      structured.study.length > 0 ? structured.study : undefined,
-    translit_en: entry.translit_en,
-    translit_es: entry.translit_es,
-    translit_he: entry.translit_he,
-  };
 };
 
 const loadGreekOccurrenceInstances = async (
@@ -362,70 +185,30 @@ const loadGreekLexiconEntry = async (
   const revision = GREEK_RECORDED_REVISION;
   try {
     const family = greekStrongFamily(strong);
-    const [lexicon, customShard] = await Promise.all([
+    const [lexicon, customEntry] = await Promise.all([
       staticDataRequest<Record<string, GreekLexiconEntry>>(
         greekLexiconShardPath(family, revision),
       ),
-      staticDataRequest<
-        Record<string, { definitions?: StaticDictionaryDefinition[] }>
-      >(lexiconEntryAssetPath(strong)).catch(
-        () =>
-          ({}) as Record<
-            string,
-            { definitions?: StaticDictionaryDefinition[] }
-          >,
-      ),
+      loadLexiconEntryAsset(family),
     ]);
     const entry = lexicon[strong] ?? lexicon[family];
     if (!entry) return null;
-    return toGreekLexiconResponse(
-      entry,
-      strong,
-      language,
-      customShard[entry.strong ?? strong] ?? customShard[family],
-    );
+    return toGreekLexiconResponse(entry, strong, language, {
+      derivation: customEntry?.derivation,
+      definitions: mapLexiconDefinitions(customEntry?.definitions, language),
+    });
   } catch {
     const offline = (await fetchSourceLexiconEntry(
       greekSourceIdentity(revision),
       strong,
     )) as GreekLexiconEntry | null;
-    const offlineCustom = await fetchLexiconEntry(strong);
-    const customEntry: StaticCustomDefinition | undefined = offlineCustom
-      ? {
-          definitions: (offlineCustom.definitions as Record<string, unknown>[]).reduce<
-            StaticDictionaryDefinition[]
-          >((definitions, definition) => {
-            const text = typeof definition.text === "string" ? definition.text : "";
-            const language = String(definition.language ?? "");
-            if (!text) return definitions;
-            definitions.push({
-              ...(language === "es" ? { text_es: text } : {}),
-              ...(language === "he" ? { text_he: text } : {}),
-              ...(language === "en" ? { text_en: text } : {}),
-              source: typeof definition.source === "string" ? definition.source : undefined,
-              review_status:
-                definition.review_status === "approved" ||
-                definition.review_status === "imported" ||
-                definition.review_status === "draft" ||
-                definition.review_status === "blocked"
-                  ? definition.review_status
-                  : undefined,
-              license: typeof definition.license === "string" ? definition.license : undefined,
-            });
-            return definitions;
-          }, []),
-        }
-      : undefined;
-    return offline
-      ? toGreekLexiconResponse(offline, strong, language, customEntry)
-      : customEntry
-        ? toGreekLexiconResponse(
-            { strong, lemma: "", definitions: {} },
-            strong,
-            language,
-            customEntry,
-          )
-        : null;
+    const custom = await fetchLexiconEntry(greekStrongFamily(strong));
+    if (!offline && !custom) return null;
+    return toGreekLexiconResponse(offline ?? { strong }, strong, language, {
+      derivation: custom?.derivation,
+      definitions: ((custom?.definitions ?? []) as LexiconResponse["definitions"])
+        .filter((item) => item.language === language),
+    });
   }
 };
 
@@ -1031,6 +814,7 @@ const WordAnalysisBottomSheetComponent = (
                 hebrew: offlineEntry.hebrew
                   ? String(offlineEntry.hebrew)
                   : undefined,
+                derivation: offlineEntry.derivation,
                 definitions: structured.gloss,
                 gloss: structured.gloss,
                 senses:
@@ -1118,7 +902,9 @@ const WordAnalysisBottomSheetComponent = (
             if (offlineEntry) {
               const instances = normalizeOfflineInstances(offlineEntry.occurrences);
               const offlineDefs = Array.isArray(offlineEntry.definitions)
-                ? (offlineEntry.definitions as LexiconResponse["definitions"])
+                ? (offlineEntry.definitions as LexiconResponse["definitions"]).filter(
+                    (definition) => definition.language === language,
+                  )
                 : [];
               const structured = structureMappedDefinitions(offlineDefs);
               entry = {
@@ -1126,6 +912,7 @@ const WordAnalysisBottomSheetComponent = (
                 hebrew: offlineEntry.hebrew
                   ? String(offlineEntry.hebrew)
                   : undefined,
+                derivation: offlineEntry.derivation,
                 definitions: structured.gloss,
                 gloss: structured.gloss,
                 senses:
@@ -1709,6 +1496,14 @@ const WordAnalysisBottomSheetComponent = (
                         );
                       })}
                     </View>
+                  </>
+                ) : null}
+
+                {lexiconEntry?.derivation?.trim() ? (
+                  <>
+                    <View style={styles.sectionDivider} />
+                    <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
+                    <Text style={styles.rootMeaning}>{lexiconEntry.derivation}</Text>
                   </>
                 ) : null}
 
