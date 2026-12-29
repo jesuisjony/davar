@@ -1606,21 +1606,335 @@
     }
   },
   "romans": {
+    "000002.png": {
+      "content_y": [476, 1950],
+      "cut_lines": [766, 1003, 1253, 1620],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 1:1 to 1:5."
+    },
+    "000004.png": {
+      "content_y": [183, 1940],
+      "cut_lines": [371, 739, 1076, 1400, 1686],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 1:6 to 1:11."
+    },
+    "000006.png": {
+      "content_y": [164, 1920],
+      "cut_lines": [427, 841, 1036, 1301, 1649],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 1:12 to 1:17."
+    },
+    "000008.png": {
+      "content_y": [194, 1931],
+      "cut_lines": [564, 829, 1266, 1694],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 1:18 to 1:22."
+    },
+    "000010.png": {
+      "content_y": [170, 1929],
+      "cut_lines": [487, 767, 1063, 1359],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 1:23 to 1:27."
+    },
+    "000012.png": {
+      "content_y": [176, 1924],
+      "cut_lines": [489, 741, 980, 1144, 1586],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 1:28 to 2:1."
+    },
+    "000014.png": {
+      "content_y": [187, 1943],
+      "cut_lines": [424, 739, 1050, 1316, 1456, 1691],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 2:2 to 2:8."
+    },
+    "000016.png": {
+      "content_y": [187, 1937],
+      "cut_lines": [421, 633, 780, 1011, 1246, 1596],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 2:9 to 2:15."
+    },
+    "000018.png": {
+      "content_y": [191, 1936],
+      "cut_lines": [427, 593, 809, 1024, 1274, 1506, 1734],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 2:16 to 2:23."
+    },
+    "000020.png": {
+      "content_y": [177, 1923],
+      "cut_lines": [400, 730, 1004, 1333, 1576],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 2:24 to 2:29."
+    },
+    "000022.png": {
+      "content_y": [176, 1930],
+      "cut_lines": [366, 567, 833, 1166, 1480, 1663],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 3:1 to 3:7."
+    },
+    "000024.png": {
+      "content_y": [167, 1910],
+      "cut_lines": [544, 839, 1023, 1211, 1434, 1703],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 3:8 to 3:14."
+    },
+    "000026.png": {
+      "content_y": [163, 1924],
+      "cut_lines": [290, 419, 529, 676, 1003, 1253, 1500, 1733],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 3:15 to 3:23."
+    },
+    "000028.png": {
+      "content_y": [164, 1913],
+      "cut_lines": [330, 631, 946, 1187, 1414, 1656],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 3:24 to 3:30."
+    },
+    "000030.png": {
+      "content_y": [163, 1911],
+      "cut_lines": [481, 666, 910, 1147, 1346, 1647],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 3:31 to 4:6."
+    },
+    "000032.png": {
+      "content_y": [163, 1909],
+      "cut_lines": [314, 500, 837, 1097, 1497],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 4:7 to 4:12."
+    },
+    "000034.png": {
+      "content_y": [166, 1921],
+      "cut_lines": [474, 696, 900, 1284, 1639],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 4:13 to 4:18."
+    },
+    "000036.png": {
+      "content_y": [170, 1910],
+      "cut_lines": [521, 814, 1031, 1176, 1390, 1673],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 4:19 to 4:25."
+    },
     "000038.png": {
-      "content_y": [160, 1940],
-      "cut_lines": [420, 780, 1040, 1240, 1510, 1660]
+      "content_y": [180, 1930],
+      "cut_lines": [421, 797, 1061, 1227, 1484, 1663],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 5:1 to 5:7."
+    },
+    "000040.png": {
+      "content_y": [176, 1910],
+      "cut_lines": [444, 697, 964, 1253, 1606],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 5:8 to 5:13."
+    },
+    "000042.png": {
+      "content_y": [169, 1907],
+      "cut_lines": [480, 914, 1223, 1583],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 5:14 to 5:18."
+    },
+    "000044.png": {
+      "content_y": [177, 1900],
+      "cut_lines": [527, 816, 1203, 1419, 1616],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 5:19 to 6:3."
+    },
+    "000046.png": {
+      "content_y": [184, 1931],
+      "cut_lines": [521, 770, 1047, 1220, 1443, 1686],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 6:4 to 6:10."
+    },
+    "000048.png": {
+      "content_y": [174, 1907],
+      "cut_lines": [414, 649, 1034, 1276, 1519],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 6:11 to 6:16."
+    },
+    "000050.png": {
+      "content_y": [190, 1937],
+      "cut_lines": [493, 694, 1150, 1391, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 6:17 to 6:22."
+    },
+    "000052.png": {
+      "content_y": [181, 1931],
+      "cut_lines": [510, 786, 1153, 1570],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 6:23 to 7:4."
+    },
+    "000054.png": {
+      "content_y": [183, 1919],
+      "cut_lines": [431, 701, 1141, 1443, 1690],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 7:5 to 7:10."
+    },
+    "000056.png": {
+      "content_y": [194, 1943],
+      "cut_lines": [420, 633, 1063, 1279, 1507, 1724],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 7:11 to 7:17."
     },
     "000058.png": {
-      "content_y": [83, 2005],
-      "cut_lines": [410, 620, 870, 1085, 1295, 1615, 1815]
+      "content_y": [186, 1950],
+      "cut_lines": [507, 703, 900, 1096, 1250, 1506, 1660],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 7:18 to 7:25."
+    },
+    "000060.png": {
+      "content_y": [183, 1921],
+      "cut_lines": [506, 783, 1194, 1457, 1726],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 8:1 to 8:6."
+    },
+    "000062.png": {
+      "content_y": [187, 1919],
+      "cut_lines": [426, 584, 897, 1136, 1516, 1681],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 8:7 to 8:13."
+    },
+    "000064.png": {
+      "content_y": [180, 1919],
+      "cut_lines": [357, 690, 861, 1194, 1464, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 8:14 to 8:20."
+    },
+    "000066.png": {
+      "content_y": [180, 1943],
+      "cut_lines": [430, 623, 1031, 1327, 1551],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 8:21 to 8:26."
+    },
+    "000068.png": {
+      "content_y": [177, 1896],
+      "cut_lines": [456, 683, 954, 1216, 1436, 1711],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 8:27 to 8:33."
+    },
+    "000070.png": {
+      "content_y": [180, 1616],
+      "cut_lines": [530, 793, 963, 1111, 1384],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 8:34 to 8:39."
+    },
+    "000072.png": {
+      "content_y": [180, 1931],
+      "cut_lines": [344, 574, 856, 1141, 1379, 1593],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 9:2 to 9:8."
+    },
+    "000074.png": {
+      "content_y": [174, 1933],
+      "cut_lines": [363, 587, 850, 1096, 1276, 1447, 1691],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 9:9 to 9:16. The earlier correction retains its original evidence crop."
+    },
+    "000076.png": {
+      "content_y": [170, 1929],
+      "cut_lines": [473, 679, 827, 1093, 1361, 1707],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 9:17 to 9:23."
+    },
+    "000078.png": {
+      "content_y": [176, 1924],
+      "cut_lines": [437, 756, 1041, 1329, 1606],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 9:24 to 9:29."
+    },
+    "000080.png": {
+      "content_y": [173, 1926],
+      "cut_lines": [509, 759, 1039, 1383, 1670],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 9:30 to 10:2."
+    },
+    "000082.png": {
+      "content_y": [174, 1943],
+      "cut_lines": [474, 647, 889, 1173, 1344, 1639],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 10:3 to 10:9."
     },
     "000084.png": {
-      "content_y": [170, 1880],
-      "cut_lines": [360, 550, 790, 990, 1290, 1640]
+      "content_y": [174, 1924],
+      "cut_lines": [377, 567, 819, 1004, 1314, 1666],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 10:10 to 10:16."
     },
     "000086.png": {
-      "content_y": [160, 1910],
-      "cut_lines": [360, 630, 980, 1230, 1550]
+      "content_y": [167, 1930],
+      "cut_lines": [360, 646, 987, 1249, 1597],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 10:17 to 11:1."
+    },
+    "000088.png": {
+      "content_y": [174, 1939],
+      "cut_lines": [494, 757, 1033, 1180, 1447, 1669],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 11:2 to 11:8."
+    },
+    "000090.png": {
+      "content_y": [173, 1929],
+      "cut_lines": [366, 564, 870, 1157, 1437, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 11:9 to 11:15."
+    },
+    "000092.png": {
+      "content_y": [181, 1930],
+      "cut_lines": [417, 731, 954, 1121, 1360, 1570],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 11:16 to 11:22."
+    },
+    "000094.png": {
+      "content_y": [170, 1929],
+      "cut_lines": [464, 883, 1236, 1503, 1679],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 11:23 to 11:28."
+    },
+    "000096.png": {
+      "content_y": [170, 1926],
+      "cut_lines": [334, 590, 839, 1054, 1344, 1561, 1726],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 11:29 to 11:36."
+    },
+    "000098.png": {
+      "content_y": [177, 1940],
+      "cut_lines": [531, 844, 1267, 1501, 1709],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 12:1 to 12:6."
+    },
+    "000100.png": {
+      "content_y": [180, 1941],
+      "cut_lines": [347, 604, 781, 984, 1177, 1370, 1567, 1750],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 12:7 to 12:15."
+    },
+    "000102.png": {
+      "content_y": [174, 1926],
+      "cut_lines": [439, 669, 814, 1099, 1377, 1593],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 12:16 to 13:1."
+    },
+    "000104.png": {
+      "content_y": [186, 1866],
+      "cut_lines": [469, 814, 1171, 1393, 1617],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 13:2 to 13:7."
+    },
+    "000106.png": {
+      "content_y": [179, 1820],
+      "cut_lines": [481, 881, 1106, 1407, 1661],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 13:8 to 13:13."
+    },
+    "000108.png": {
+      "content_y": [179, 1781],
+      "cut_lines": [434, 583, 726, 996, 1263, 1483],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 13:14 to 14:6."
+    },
+    "000110.png": {
+      "content_y": [180, 1830],
+      "cut_lines": [341, 571, 853, 1133, 1429, 1630],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 14:7 to 14:13."
+    },
+    "000112.png": {
+      "content_y": [183, 1883],
+      "cut_lines": [476, 801, 926, 1180, 1416, 1631],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 14:14 to 14:20."
+    },
+    "000114.png": {
+      "content_y": [180, 1806],
+      "cut_lines": [499, 814, 1193, 1457, 1649],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 14:21 to 15:3."
+    },
+    "000116.png": {
+      "content_y": [190, 1883],
+      "cut_lines": [501, 740, 949, 1186, 1471, 1780],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 15:4 to 15:10."
+    },
+    "000118.png": {
+      "content_y": [180, 1796],
+      "cut_lines": [379, 640, 947, 1309, 1581],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 15:11 to 15:16."
+    },
+    "000120.png": {
+      "content_y": [173, 1850],
+      "cut_lines": [367, 640, 973, 1241, 1501, 1686],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 15:17 to 15:23."
+    },
+    "000122.png": {
+      "content_y": [193, 1823],
+      "cut_lines": [576, 770, 1100, 1443, 1664],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 15:24 to 15:29."
+    },
+    "000124.png": {
+      "content_y": [181, 1873],
+      "cut_lines": [489, 771, 964, 1207, 1443, 1763],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 15:30 to 16:3."
+    },
+    "000126.png": {
+      "content_y": [196, 1843],
+      "cut_lines": [426, 659, 821, 1126, 1270, 1479, 1690],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 16:4 to 16:11."
+    },
+    "000128.png": {
+      "content_y": [193, 1859],
+      "cut_lines": [464, 606, 827, 1096, 1293, 1613],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 16:12 to 16:18."
+    },
+    "000130.png": {
+      "content_y": [184, 1843],
+      "cut_lines": [489, 771, 979, 1186, 1481, 1643],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 16:19 to 16:25."
+    },
+    "000132.png": {
+      "content_y": [180, 631],
+      "cut_lines": [461],
+      "review_note": "Printed numerals and Hebrew line endings on the full page establish the boundaries from Romans 16:26 to 16:27."
     }
   },
   "thessalonians1": {

@@ -253,6 +253,24 @@ def test_batch_seven_preserves_printed_repetitions_and_distinct_forms():
     assert "וישפטו איש איש כמעשיהם" in text("revelation", 20, 13)
 
 
+def test_batch_eight_preserves_printed_repetitions_and_excludes_the_colophon():
+    source = dict(verses(read(ROOT / SOURCE / "romans.json")))
+
+    def text(chapter, verse):
+        return re.sub(r"[\u0591-\u05bd\u05c1\u05c2]", "", source[chapter, verse]["text_nikud"])
+
+    assert "איש איש" in text(6, 13)
+    assert "חטאת חטאת" in text(7, 13)
+    assert "לא לבשר לחיות כבשר" in text(8, 12)
+    assert "אלהים ויהוה הוא המצדיק" in text(8, 33)
+    assert "איש איש" in text(12, 3)
+    assert "ואיש איש" in text(12, 5)
+    assert "איש איש" in text(14, 5)
+    assert "איש איש" in text(15, 2)
+    assert "סביב סביב" in text(15, 19)
+    assert text(16, 27).endswith("לעולם ועד אמן׃")
+
+
 def test_page_lexical_reviews_require_confirmed_unique_readings():
     from scripts.hutter.map_strongs import apply_page_reviews, normalize_hebrew
 

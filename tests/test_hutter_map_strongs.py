@@ -329,7 +329,10 @@ def test_image_reviewed_titus_names_use_custom_mappings() -> None:
 def test_short_custom_clitics_map_exactly_without_leaking_into_longer_words() -> None:
     assert mapped_words("acts", 1, 6)["לוֹ"] == "D0266"
     assert mapped_words("romans", 2, 12)["בְּלִי"] == "H1097"
-    assert mapped_words("romans", 12, 1)["לוֹבָה"] == "Hl/Hc/D0271"
+    words = mapped_words("romans", 12, 1)
+    assert "לוֹבָה" not in words
+    assert words["לאלהים"] == "Hl/H430"
+    assert words["לָכֶם"] is None
 
 
 def test_image_reviewed_pronominal_forms_use_exact_custom_mappings() -> None:
@@ -426,7 +429,7 @@ def test_scan_review_repairs_hutter_transcriptions_and_maps_restored_forms() -> 
         ("revelation", 16, 13, "נָבִיא", "H5030"),
         ("revelation", 17, 4, "וְאַרְגָּמָן", "Hc/H713"),
         ("romans", 1, 18, "רִשְׁעָה", "H7564"),
-        ("romans", 9, 5, "וְהַמָּשִׁיחַ", "Hc/Hd/H4899"),
+        ("romans", 9, 5, "הַמָּשִׁיחַ", "Hd/H4899"),
         ("thessalonians1", 1, 5, "בְּשׂוֹרָתֵנוּ", "H1309"),
     ]
 
@@ -493,7 +496,7 @@ def test_scan_review_maps_verified_hutter_inflections() -> None:
         ("peter1", 3, 9, "תִּנְחֲלוּ", "H5157"),
         ("philemon", 1, 20, "רַחֲמַי", "H7356"),
         ("revelation", 3, 19, "קְנָא", "H7065"),
-        ("romans", 7, 20, "עוֹשֶׂהוּ", "H6213"),
+        ("romans", 7, 20, "עושה", "H6213"),
     ]
 
     for book, chapter, verse, text, strong in cases:
@@ -513,6 +516,12 @@ def test_batch_seven_rejects_superseded_ocr_and_leaves_unresolved_forms_open() -
     words = mapped_words("revelation", 18, 11)
     assert "מִקְחוֹתָם" not in words
     assert words["מלקחותם׃"] is None
+
+
+def test_batch_eight_rejects_superseded_ocr_and_mapping() -> None:
+    assert "עוֹשֶׂהוּ" not in mapped_words("romans", 7, 20)
+    assert "וְהַמָּשִׁיחַ" not in mapped_words("romans", 9, 5)
+    assert "Hl/Hc/D0271" not in mapped_words("romans", 12, 1).values()
 
 
 def test_first_timothy_preserves_one_printed_occurrence_at_the_line_break() -> None:
