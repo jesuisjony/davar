@@ -53,9 +53,9 @@ describe("shared settings order", () => {
 		expect(SHARED_SETTINGS_ORDER[gospel + 1]).toBe("interlinear");
 	});
 
-	test("mobile keeps the shared order without the web-only Interlinear switch", () => {
+	test("mobile settings order includes every shared setting", () => {
 		expect(extractOrder("mobile/app/(tabs)/settings.tsx")).toEqual(
-			SHARED_SETTINGS_ORDER.filter((id) => id !== "interlinear"),
+			[...SHARED_SETTINGS_ORDER],
 		);
 	});
 

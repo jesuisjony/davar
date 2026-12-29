@@ -1,5 +1,5 @@
 import { expect, mock, test } from "bun:test";
-import { join } from "node:path";
+import { asset } from "@/scripts/staticTestAsset";
 import { act, createElement } from "react";
 import { create, type ReactTestRenderer } from "react-test-renderer";
 import { greekChapterPath } from "@davar/shared/greekBesorah";
@@ -49,8 +49,6 @@ test("glosses normalize prefixes and padded numbers and fall back to English", (
   expect(resolveGloss(entries, "Hb", "fr")).toBeUndefined();
 });
 
-const asset = (path: string) =>
-  Bun.file(join(import.meta.dir, "../../../web/public/data", path)).json();
 
 for (const book of ["genesis", "john"]) {
   test(`${book} 1:1 stacks each localized gloss inside its word button`, async () => {

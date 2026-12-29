@@ -1,5 +1,5 @@
 import { expect, mock, test } from "bun:test";
-import { join } from "node:path";
+import { asset } from "@/scripts/staticTestAsset";
 import { act, createElement } from "react";
 import { create, type ReactTestRenderer } from "react-test-renderer";
 import { greekLexiconShardPath } from "@davar/shared/greekBesorah";
@@ -12,8 +12,6 @@ const state = {
   showNikud: true,
   showCantillation: true,
 };
-const asset = (path: string) =>
-  Bun.file(join(import.meta.dir, "../../../../web/public/data", path)).json();
 
 Object.assign(globalThis, { IS_REACT_ACT_ENVIRONMENT: true });
 mock.module("react-native", () => ({
