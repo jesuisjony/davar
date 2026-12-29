@@ -365,6 +365,7 @@ test("interlinear fallback details expand on the Masoretic tab only", async () =
         dssWord: "דברים",
         dssCommentaryEs: "Variante",
         translit_es: "davar",
+        instances: [{ verse: "Genesis 1:1", text: "דבר" }],
         meanings: ["Palabra", detail],
       },
     }));
@@ -375,6 +376,7 @@ test("interlinear fallback details expand on the Masoretic tab only", async () =
   const press = (label: string) => act(async () => tree.root.findByProps({ children: label }).parent!.props.onPress());
   expect(texts()).toContain("Variante");
   expect(texts()).not.toContain(more.es);
+  expect(texts()).toContain("Definición no disponible");
   expect(texts()).not.toContain("davar");
   await press("Masorético");
   expect(texts()).toContain("Palabra");
@@ -385,7 +387,11 @@ test("interlinear fallback details expand on the Masoretic tab only", async () =
   expect(preview?.length).toBeLessThanOrEqual(600);
   await press("Ver más");
   expect(texts()).toContain(detail);
+  await press("Instancias");
+  expect(texts()).toContain("Gén 1:1");
   await press("Qumrán");
+  expect(texts()).not.toContain("Instancias");
+  expect(texts()).not.toContain("Gén 1:1");
   expect(texts()).toContain("Variante");
   expect(texts()).not.toContain(detail);
   expect(texts()).not.toContain(more.es);
