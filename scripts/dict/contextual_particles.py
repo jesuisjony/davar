@@ -478,8 +478,17 @@ def revise_particles(words, row):
                     following[1] = "de nombreuses"
             elif following[0].endswith(" time") or following[0] == "a denarius":
                 gloss[2] = "por"
-        elif strong == "H2351" and sense == "from outside" and previous and previous[0] == "to":
-            gloss[1:] = "l’extérieur", "las afueras"
+        elif strong == "H2351" and sense == "from outside":
+            if previous and previous[0] == "to":
+                gloss[1:] = "l’extérieur", "las afueras"
+            elif following and following[0].startswith("of ") and not (previous and previous[0].endswith("measure")):
+                gloss[1:] = "à l’extérieur", "fuera"
+        elif strong == "H589" and sense == "i" and previous and previous[0].lower() in {"also", "and also"}:
+            if not following or not following[0].startswith("am "):
+                gloss[1] = "moi"
+        elif strong == "Hl" and previous and previous[1:2] == ["souviens-toi"]:
+            if sense in {"to me", "to them"}:
+                gloss[1] = "de moi" if sense == "to me" else "d’eux"
         elif strong == "H7626" and sense == "to your tribes" and previous and previous[0].endswith("known"):
             gloss[1:] = "de vos tribus", "por vuestras tribus"
         if strong == "H1121" and sense == "o children":
@@ -494,6 +503,14 @@ def revise_particles(words, row):
                 gloss[1:] = ("leur", "les") if morph[3] == "P" else ("lui", "le")
             elif sense == "to it" and strongs[i - 1] == "G1325" and morph == "P-DSN":
                 gloss[1:] = "lui", "le"
+        elif strong in {"G0891", "G2193", "G3360"} and sense == "until" and following:
+            if re.fullmatch(r"V-2?..S-[123][SP]", words[i + 1]["morph"]):
+                elide = len(following) == 3 and re.match("[aeiouéèêî]", following[1], re.I)
+                gloss[1:] = "jusqu’à ce qu’" if elide else "jusqu’à ce que", "hasta que"
+        elif strong == "G3756" and sense == "neither" and following and words[i + 1]["morph"].endswith("I-2P"):
+            gloss[1:] = "ne… pas", "no"
+            if following[1:2] == ["savez-vous"]:
+                following[1] = "vous savez"
         elif strong == "G0302" and sense == "when" and previous and previous[1:] == ["jusqu’à", "hasta"]:
             gloss[1:] = "ce que", "que"
         elif strong == "G3753" and sense == "when" and previous and len(previous) == 3:
@@ -538,7 +555,7 @@ def revise_particles(words, row):
                 if pair := NEUTER_PARTICIPLES.get(following[0].lower()):
                     gloss[1:] = ["ce qui", "lo que"]
                     following[1:] = pair
-        elif strong == "H2088" and sense == "from this" and following and following[0] == "and from this" and len(following) == 3:
+        elif (strong, sense) in {("H2088", "from this"), ("H6311", "from here")} and following and following[0] == "and " + sense and len(following) == 3:
             gloss[1:] = "de ce côté", "de este lado"
             following[1:] = "et de l’autre", "y del otro"
         elif strong == "G1519" and sense == "over" and previous and previous[0].endswith("breaking"):

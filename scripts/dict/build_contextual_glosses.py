@@ -1064,7 +1064,9 @@ def dictionary_phrase(strong, morph, sense, entries):
     if morph.startswith("N-GS") and sense == "of " + lemma:
         if strong in {"G2962", "G3772"}:
             return "du " + fr, "del " + es
-        prefix = "d’" if re.match(r"[aeioué]", fr, re.I) else "de "
+        if strong == "G0435" and lemma == "man":
+            return "de l’homme", "del hombre"
+        prefix = "d’" if ELISION.match(fr) else "de "
         return prefix + fr, "de " + es
     if morph.startswith("N-DS") and sense == "to " + lemma:
         return "à " + fr, "a " + es
@@ -1107,7 +1109,10 @@ def negative_existence(left, right):
 
 
 def hebrew_expression(first, second, left, right):
-    if first == "H6256" and left[0] == "about the time":
+    if first == "H3701" and left[0] == "for money" and right[0] == "full":
+        left[1:] = ["au prix", "por el precio"]
+        right[1:] = ["fort", "completo"]
+    elif first == "H6256" and left[0] == "about the time":
         if right[0] == "living":
             left[1:] = ["vers cette époque", "por estas fechas"]
             right[1:] = ["l’an prochain", "el año próximo"]
@@ -1214,8 +1219,29 @@ def agree_greek_passive(words, row, i):
         return
 
 
+def agree_dative(word, gloss, previous):
+    strong = re.sub(r"^(G[0-9]{4})[A-Z]$", r"\1", word["strong"])
+    if word["morph"][3] == "S" and strong not in {"G0444", "G0435", "G0266", "G1343", "G4335", "G0572", "G0766", "G0458", "G3874"}:
+        return
+    noun = gloss[0][3:].lower()
+    form = NOUNS.get((strong, word["morph"][3].lower(), noun))
+    if not form or gloss[1:] not in (["à " + form[1], "a " + form[2]], ["aux " + form[1], "a los " + form[2]]):
+        return
+    pair = noun_phrase(strong, word["morph"], "to the " + noun)
+    if not pair:
+        return
+    if previous and len(previous) == 3 and previous[0].lower() == "the":
+        previous[1:] = [value.removesuffix(root).rstrip() for value, root in zip(pair, form[1:])]
+        gloss[1:] = form[1:]
+    else:
+        gloss[1:] = pair
+
+
 def agree_neighbors(words, row):
     for i, word in enumerate(words):
+        gloss = row[i]
+        if word["morph"].startswith("N-D") and gloss and len(gloss) == 3 and gloss[0].lower().startswith("to "):
+            agree_dative(word, gloss, row[i - 1] if i else None)
         if re.fullmatch(r"V-2?.P.-3S", word["morph"]):
             agree_greek_passive(words, row, i)
         elif re.fullmatch(r"HV[NPu][pi]3fs", word["morph"]):
@@ -1229,6 +1255,14 @@ def agree_neighbors(words, row):
     for i, (left, right) in enumerate(zip(row, row[1:])):
         if not left or not right or len(left) != 3 or len(right) != 3:
             continue
+        if i and right[0] == "one" and words[i + 1]["strong"] == "H259":
+            first = row[i - 1]
+            if first and first[0].endswith(" of") and re.search(r"\ba(?:n)? ", first[0]) and words[i]["morph"].startswith("HNc"):
+                if head := hebrew_head(words[i - 1], first):
+                    right[1:] = ["une seule" if head[0][0] == "f" else "un seul", "una sola" if head[0][1] == "f" else "uno solo"]
+        if words[i]["strong"] == "H835" and left[0] == "how blessed":
+            if head := hebrew_head(words[i + 1], right):
+                left[1:] = ["heureuse" if head[0][0] == "f" else "heureux", "dichosa" if head[0][1] == "f" else "dichoso"]
         if right[0] == "one" and words[i + 1]["morph"].startswith("HTd/Ac"):
             if head := hebrew_head(words[i], left):
                 right[1:] = ["une" if head[0][0] == "f" else "un", "una" if head[0][1] == "f" else "un"]
