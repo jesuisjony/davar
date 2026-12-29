@@ -1,7 +1,7 @@
 strong	number	gender	en	fr	es
 H1121 G5207	s	mm	son	fils	hijo
 H1121 G5207	p	mm	sons	fils	hijos
-H1121 G5043	p	mm	children	enfants	niños
+H1121 G5043	p	mm	children	enfants	hijos
 H1121 H6529 H6631 H8435	p	mm	descendants	descendants	descendientes
 H376 H120 G0444 G0435 H1397	s	mm	man	homme	hombre
 H376 H120 G0444 G0435	p	mm	men	hommes	hombres
@@ -407,7 +407,7 @@ H5739 H6629	p	mm	flocks	troupeaux	rebaños
 G2460 H6571	p	mm	horsemen	cavaliers	jinetes
 G5059 H4159 H6382 H8540	p	ff	wonders	merveilles	maravillas
 G2776 H441 H5057 H7218 H7249 H7262 H8269	s	mm	chief	chef	jefe
-G2487 H1978 H4609 H4703 H6806 H838	p	mm	steps	pas	pasos
+G2487 H1978 H4703 H6806 H838	p	mm	steps	pas	pasos
 H2622 H4268 H4581 H4733 H4869 H5520	s	mm	refuge	refuge	refugio
 G1497 H457 H6091 H6456	p	fm	idols	idoles	ídolos
 G3732 G4071 H1257 H5775 H6833 H6853	p	mf	birds	oiseaux	aves
@@ -533,7 +533,7 @@ G0740	p	mm	loaves	pains	panes
 H1330 H5291 H5959	s	ff	young woman	jeune femme	joven
 G2873 G3449 H3018 H5999 H8383	s	mm	toil	labeur	trabajo
 G3803 G4625 H4170 H6341 H6782	s	mm	snare	piège	lazo
-G0746 G1137 H2106 H3671 H4740 H6285 H6434 H6438	p	mm	corners	coins	rincones
+G0746 G1137 H2106 H3671 H4740 H6434 H6438	p	mm	corners	coins	rincones
 G5208 H2793 H3293 H6508	s	fm	forest	forêt	bosque
 G1012 G4824 H5475 H5843 H6098 H8458	s	mm	counsel	conseil	consejo
 G2479 G2904 H1369 H5807 H6108	s	fm	might	puissance	poder
@@ -4268,3 +4268,5 @@ G2478	s	mm	strong man	homme fort	hombre fuerte
 H1368	s	mm	warrior	guerrier	guerrero
 H7563	s	mm	wicked person	méchant	malvado
 H2450	s	mm	wise person	sage	sabio
+H4609	p	fm	steps	marches	escalones
+H6285	p	mf	corners	coins	esquinas
