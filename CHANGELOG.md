@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.90.0](https://github.com/jesuisjony/davar/compare/v1.89.1...v1.90.0) (2026-12-29)
+
+
+### Features
+
+* **reader:** share buildWordEntry across web and mobile ([#755](https://github.com/jesuisjony/davar/issues/755)) ([131519a](https://github.com/jesuisjony/davar/commit/131519a7eeec09156e91399afc68ccd247dd6d41))
+
+
+### Bug Fixes
+
+* **hutter:** restore 991 printed readings in Acts ([#756](https://github.com/jesuisjony/davar/issues/756)) ([d03088d](https://github.com/jesuisjony/davar/commit/d03088d3a9d7ba5bb0550c20d9b505ab3e25ab40))
+* **interlinear:** match French and Spanish modifiers, pronouns and senses to context ([#757](https://github.com/jesuisjony/davar/issues/757)) ([ed4d271](https://github.com/jesuisjony/davar/commit/ed4d271782fbebdabbdbfba14bfb4a83c616a743))
+
 ## [1.89.1](https://github.com/jesuisjony/davar/compare/v1.89.0...v1.89.1) (2026-12-29)
 
 
