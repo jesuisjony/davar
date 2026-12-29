@@ -221,6 +221,8 @@ def pronoun_phrase(person, feminine, sense):
     if feminine and person.startswith("2"):
         es = es.replace("vosotros", "vosotras")
         reflexive_es = reflexive_es.replace("vosotros", "vosotras").replace("mismo", "misma")
+    if sense == "more than " + obj:
+        return ("plus qu’" if fr.startswith("e") else "plus que ") + fr, "más que " + {"mí": "yo", "ti": "tú"}.get(es, es)
     if sense in SUBJECTS.get(person, {}):
         subject_fr, subject_es = SUBJECTS[person][sense]
         return subject_fr, subject_es.replace("vosotros", es)
@@ -258,7 +260,39 @@ def pronoun_phrase(person, feminine, sense):
     return verb_fr + (fr_prep + " " + fr).replace("de e", "d’e"), verb_es + es_phrase
 
 
+def object_particle(strong, morph, sense):
+    if strong in {"Hl", "Hb"} and morph.startswith("HR/Sp"):
+        key = morph[-3:]
+        pronouns = {
+            "1cs": ("me", "me", "me"), "1cp": ("us", "nous", "nos"),
+            "2ms": ("you", "te", "te"), "2fs": ("you", "te", "te"),
+            "2mp": ("you", "vous", "os"), "2fp": ("you", "vous", "os"),
+            "3ms": ("him", "le", "lo"), "3fs": ("her", "la", "la"),
+            "3mp": ("them", "les", "los"), "3fp": ("them", "les", "las"),
+        }
+        if key in pronouns:
+            en, fr, es = pronouns[key]
+            if sense == en or (sense == "it" and key in {"3ms", "3fs"}):
+                return fr, es
+    if strong == "G0846":
+        if sense == "it" and morph in {"P-DSF", "P-DSM", "P-DSN", "P-GSF", "P-GSN", "P-GSM"}:
+            return "cela", "ello"
+        if sense == "them" and morph in {"P-GPN", "P-GPF", "P-DPF"}:
+            return ("elles", "ellas") if morph.endswith("F") else ("eux", "ellos")
+    if strong in {"G3367", "G3762"}:
+        if sense in {"no one", "none", "not one"}:
+            if morph.endswith("N"):
+                return "rien", "nada"
+            if sense == "no one":
+                return "personne", "nadie"
+            return ("aucune", "ninguna") if morph.endswith("F") else ("aucun", "ninguno")
+        if sense == "nothing":
+            return "rien", "nada"
+
+
 def particle_phrase(strong, morph, sense):
+    if pair := object_particle(strong, morph, sense):
+        return pair
     if strong.startswith("Hc/") and morph.startswith("HC/") and sense.startswith("and "):
         pair = particle_phrase(strong[3:], "H" + morph[3:], sense[4:])
         if pair:

@@ -651,7 +651,7 @@ G4678	N-ASF	wisdom	sagesse	sabiduría
 G4678	N-DSF	wisdom	sagesse	sabiduría
 G4678	N-GSF	wisdom	sagesse	sabiduría
 G4678	N-NSF	wisdom	sagesse	sabiduría
-G4771	F-2ASM	yourself	toi-même	tú mismo
+G4771	F-2ASM	yourself	toi-même	a ti mismo
 G4771	P-2AP	you	vous	vosotros
 G4771	P-2AS	you	toi	ti
 G4771	P-2DP	to you	à vous	a vosotros
@@ -1852,3 +1852,2631 @@ G1473	P-1NS	i myself am	moi-même je suis	yo mismo soy
 G0846	P-APF	them	elles	ellas
 G2064	V-2AAS-3S	he may come	qu’il vienne	que venga
 G2532	CONJ + G1564=ADV	and from there	et de là	y de allí
+Hm/H5048	HR/R	from before	de devant	de delante de
+Hm/H996	HR/R	from between	d’entre	de entre
+Hm/H5921	HR/R	from with	d’auprès de	de junto a
+Hl/H905	HR/Ncmsa	apart	à part	aparte
+Hd/H6471	HTd/Ncfsa	this time	cette fois	esta vez
+Hk/H4100	HR/Ti	how many	combien	cuántos
+H3162	HD	altogether	entièrement	por completo
+H322	HD	backwards	en arrière	hacia atrás
+H8543	HD	yesterday	hier	ayer
+H3528	HD	already	déjà	ya
+H8032	HD	three days ago	il y a trois jours	hace tres días
+Hm/H428	HR/Pdxcp	of these things	de ces choses	de estas cosas
+H2600	HD	for nothing	pour rien	por nada
+H2600	HD	without paying	sans payer	sin pagar
+H3162	HD	all together	tous ensemble	todos juntos
+H570	HD	last night	la nuit dernière	anoche
+Hd/H8141	HTd/Ncfsa	this year	cette année	este año
+H2600	HD	in vain	en vain	en vano
+H4592	HD	a little	un peu	un poco
+H546	HD	truly	vraiment	verdaderamente
+H4136	HR	in front of	devant	delante de
+Hb/H8432	HR/Ncmsc	in between	entre	entre
+Hb/H7223	HRd/Aafsa	at first	au début	al principio
+Hm/H1004	HR/Ncmsc	from between	d’entre	de entre
+H7387	HD	in vain	en vain	en vano
+Hd/H3190	HTi/Vha	rightly	à juste titre	con razón
+Hm/H4310	HR/Ti	from whom	de qui	de quien
+Hk/H4100	HR/Ti	how long	combien de temps	cuánto tiempo
+Hl/Hm/H7350	HR/R/Aamsa	from afar	de loin	desde lejos
+Hd/H314	HTd/Aamsa	later	plus tard	más tarde
+Hm/H6440	HR/Ncbpa	from before	de devant	de delante de
+Hb/H5643	HRd/Ncmsa	in secret	en secret	en secreto
+H570	HD	yesterday	hier	ayer
+Hb/H996	HR/R	in between	entre	entre
+Hb/H834	HR/Tr	in which	dans lequel	en el cual
+Hb/H657	HR/Ncmsa	for nothing	pour rien	por nada
+Hd/H7350	HTd/Aafpa	far	loin	lejos
+Hl/H268	HR/Ncmsa	backwards	en arrière	hacia atrás
+Hl/H834	HR/Tr	for whom	pour qui	para quien
+Hb/H6440	HR/Ncbpc	in front of	devant	delante de
+Hl/H428	HR/Pdxcp	of these things	de ces choses	de estas cosas
+Hm/H2962	HR/D	from before	de devant	de delante de
+H2440	HD	quickly	rapidement	rápidamente
+Hd/H2600	HTi/D	in vain	en vain	en vano
+Hb/H4120	HR/Ncfsa	quickly	rapidement	rápidamente
+H318	AD	at last	enfin	por fin
+Hb/H3915	HR/Ncmsa	at night	de nuit	de noche
+G3385	PRT-N	surely not ever	certainement pas	de ningún modo
+G3778	D-GPM	of these	de ceux-ci	de estos
+G5119	ADV	at that time	à ce moment-là	en aquel tiempo
+G5035	ADV	quickly	rapidement	rápidamente
+G3739	R-GSM	whose	dont	de quien
+G2596	PREP	throughout	dans tout	por todo
+G3739	R-GPN	of which	dont	de lo cual
+G5228	PREP	on behalf of	en faveur de	a favor de
+G3752	CONJ	whenever	chaque fois que	siempre que
+G2573	ADV	rightly	à juste titre	con razón
+G3778	D-GSM	of this	de ceci	de esto
+G3778	D-GPN	of these	de ceux-ci	de estos
+G3739	R-GPM	whose	dont	de quienes
+G1432	ADV	freely	gratuitement	gratuitamente
+G1854	PREP	out of	hors de	fuera de
+G1537	PREP	some of	certains de	algunos de
+G2443	CONJ + G5101=I-NSN	so why	pourquoi donc	por qué entonces
+G3112	ADV	far	loin	lejos
+G3739	R-DSM	whose	dont	de quien
+G0575	PREP	out of	hors de	fuera de
+G0260	ADV	at the same time	en même temps	al mismo tiempo
+G1500	ADV	in vain	en vain	en vano
+G4218	PRT	at any time	à tout moment	en cualquier momento
+G5613	PRT	something like	quelque chose comme	algo como
+G2977	ADV	secretly	en secret	en secreto
+G3761	CONJ-N	nor is	n’est pas non plus	tampoco es
+G3819	ADV	long ago	il y a longtemps	hace mucho
+G2596	PREP	apart	à part	aparte
+G2034	ADV	seven times	sept fois	siete veces
+G3739	R-DPM	for whom	pour qui	para quien
+G5618	CONJ	even as	tout comme	así como
+G4404	ADV	early	de bonne heure	temprano
+G3739	R-ASM	whomever	quiconque	a quienquiera
+G3739	R-DSF	in which	dans laquelle	en la cual
+G3739	R-GSN	of which	dont	de lo cual
+G1824	ADV	at once	aussitôt	enseguida
+G3778	D-GSN	of this	de ceci	de esto
+G4218	PRT	formerly	autrefois	antes
+G3739	R-GSF	of which	dont	de la cual
+G4404	ADV	in the morning	le matin	por la mañana
+G5504	ADV	yesterday	hier	ayer
+G4455	ADV	at any time	à tout moment	en cualquier momento
+G5613	PRT	even as	tout comme	así como
+G4206	ADV-C	far away	au loin	lejos
+G3155	ADV	in vain	en vain	en vano
+G3361	PRT-N	not even	pas même	ni siquiera
+G3739	R-DSF	whose	dont	de quien
+G3326	PREP	afterward	ensuite	después
+G3723	ADV	rightly	à juste titre	con razón
+G3305	CONJ	indeed	en effet	en efecto
+G4218	PRT	at last	enfin	por fin
+G3366	CONJ-N	not even	pas même	ni siquiera
+G1063	CONJ	truly	vraiment	verdaderamente
+G2509	CONJ	even as	tout comme	así como
+G5613	PRT	as though	comme si	como si
+G1161	CONJ	indeed	en effet	en efecto
+G0737	ADV	at present	à présent	actualmente
+G4386	ADV-C	formerly	autrefois	antes
+G0530	ADV	once more	encore une fois	otra vez
+G0260	ADV	together with	avec	junto con
+G3756	PRT-N	no more	ne… plus	ya no
+G3760	ADV-N	by no means	nullement	de ningún modo
+G3739	R-ASM	in which	dans lequel	en el cual
+G5119	ADV	at the same time	en même temps	al mismo tiempo
+G3778	D-GPF	of these	de celles-ci	de estas
+G2112	ADV	early	de bonne heure	temprano
+G3699	CONJ	whenever	chaque fois que	siempre que
+G3739	R-DPF	in which	dans lesquelles	en las cuales
+G1726	PREP	in front of	devant	delante de
+G1799	PREP	in front of	devant	delante de
+G4219	PRT-I	whenever	chaque fois que	siempre que
+G0575	PREP	throughout	dans tout	por todo
+G3779	ADV	in the same way	de même	del mismo modo
+G3826	ADV	all together	tous ensemble	todos juntos
+G3757	ADV	in which	dans lequel	en el cual
+G3739	R-GSN	of this	de ceci	de esto
+G1722	PREP	afterward	ensuite	después
+G3739	R-GSF	whose	dont	de quien
+G3568	ADV	just now	à l’instant	ahora mismo
+G1223	PREP	throughout	dans tout	por todo
+G5565	PREP	by itself	en soi	en sí
+G0575	PREP	some of	certains de	algunos de
+G3739	R-GSF	in which	dans laquelle	en la cual
+G3739	R-GSM	of which	dont	del cual
+G3357	ADV	a little	un peu	un poco
+G1836	ADV	the next day	le lendemain	al día siguiente
+G3123G	ADV	even more	encore plus	aún más
+G3112	ADV	far away	au loin	lejos
+G2228	CONJ	otherwise	sinon	de lo contrario
+G3778	D-NSN	of these things	de ces choses	de estas cosas
+G0686	CONJ	indeed	en effet	en efecto
+G3304	PRT	indeed	en effet	en efecto
+G5613	PRT	whenever	chaque fois que	siempre que
+G3739	R-DPN	of which	dont	de lo cual
+G4862	PREP	together with	avec	junto con
+G2532	CONJ	truly	vraiment	verdaderamente
+G2178	ADV	at once	aussitôt	enseguida
+G3739	R-APM	whomever	quiconque	a quienquiera
+G3654	ADV	altogether	entièrement	por completo
+G3754G	CONJ	indeed	en effet	en efecto
+G1622	PREP	out of	hors de	fuera de
+G5565	PREP	out of	hors de	fuera de
+G3778	D-ASN	this time	cette fois	esta vez
+G2596	PREP	far	loin	lejos
+G3739	R-DPM	whose	dont	de quienes
+G2931	ADV	in secret	en secret	en secreto
+G2596	PREP	out of	hors de	fuera de
+G0247	ADV	otherwise	sinon	de lo contrario
+G3739	R-DSM	in whom	en qui	en quien
+G4207	ADV-C	from afar	de loin	desde lejos
+G3347	ADV	afterward	ensuite	después
+G3739	R-GPN	whose	dont	de quienes
+G3568	ADV	at present	à présent	actualmente
+G3778	D-GSF	of this	de ceci	de esto
+G2761	ADV	in vain	en vain	en vano
+G3739	R-GPF	whose	dont	de quienes
+G1722	PREP	throughout	dans tout	por todo
+G1597	ADV	long ago	il y a longtemps	hace mucho
+G3739	R-GPN	in which	dans lesquels	en los cuales
+G3361	PRT-N	no more	ne… plus	ya no
+G1510	V-PAI-3S	is it	est-ce	es
+G3778	D-ASM	him	lui	él
+G1096	V-2ADO-3S	would it be	serait-ce	sería
+G4341	V-ADP-NSM	having called to him	ayant fait venir	habiendo convocado
+G2419	N-DSF-L	jerusalem	Jérusalem	Jerusalén
+G3326	PREP	be with	soit avec	esté con
+G4183	A-DSN	much	beaucoup	mucho
+G4183	A-APN	much	beaucoup	mucho
+G2419	N-GSF-L	jerusalem	Jérusalem	Jerusalén
+G2560	ADV	sick	malade	enfermo
+G3195	V-PAI-3S	is about	est sur le point de	está a punto de
+G0737	ADV	presently	maintenant	ahora
+G3568	ADV	present	présent	presente
+G1510	V-PAI-3P	are they	sont-ils	son
+G3700H	V-API-3S	appeared	apparut	apareció
+G1510	V-PAI-3S	is he	est-il	es
+G3588	T-NSM	he	il	él
+G0565	V-2AAI-3S	went away	s’en alla	se fue
+G2192	V-PAI-2P	have you	avez-vous	tenéis
+G0565	V-2AAI-3S	he went away	il s’en alla	se fue
+G3588	T-ASN	what is	ce qui est	lo que es
+G3165	P-1GP	we	nous	nosotros
+G3588	T-NPM	they	ils	ellos
+G0846	P-DSN	to it	à cela	a ello
+G4183	A-ASN	much	beaucoup	mucho
+G3588	T-ASF	of the	de la	de la
+G2794	N-DPM	in perils	dans les dangers	en peligros
+G3004H	V-PPP-NSM	is being named	est appelé	es llamado
+G1209	V-ADS-3S	shall receive	recevra	recibirá
+G2192	V-PAN	having	ayant	teniendo
+G0297	A-NPM	both	tous les deux	ambos
+G1510	V-PAI-2S	are you	es-tu	eres
+G0611	V-AOP-NPM	answering	répondant	respondiendo
+G5306	A-ASN-C	afterward	ensuite	después
+G2127	V-RPP-NSM	blessed is	béni soit	bendito sea
+G0565	V-2AAI-3P	they went away	ils s’en allèrent	se fueron
+G3956	A-GSF	of all	de toute	de toda
+G3694	ADV	back	en arrière	atrás
+G2036	V-2AAS-3S	shall say	dira	dirá
+G1415	A-NSM	able	capable	capaz
+G1492I	V-2LAI-3S	knew	savait	sabía
+G1410	V-PNI-2P	are able	pouvez	podéis
+G1473	S-1SNSF	of mine	à moi	mía
+G2316	N-NSM-T	god is	Dieu est	Dios es
+G4561	N-APF	flesh	chair	carne
+G4537	V-AAI-3S	sounded his trumpet	sonna de la trompette	tocó la trompeta
+G5101	I-DSN	to what	à quoi	a qué
+G3588	T-GPN	than the	que les	que los
+G3588	T-GSF	from the	de la	de la
+G4863	V-API-3P	were gathered together	furent rassemblés	fueron reunidos
+G2476	V-LAI-3S	had stood	s’était tenu debout	había estado de pie
+G4334	V-2AAP-NPM	having come to him	s’étant approchés de lui	habiéndose acercado a él
+G1163	V-PAI-3S	it is necessary for	il faut que	es necesario que
+G2309	V-PAS-3S	shall desire	voudra	querrá
+G0846	P-GPM	to them	à eux	a ellos
+G1832	V-PAI-3S	is it lawful	est-il permis	es lícito
+G0846	P-ASN	him	lui	él
+G4137	V-APS-3S	it may be fulfilled	soit accompli	se cumpla
+G1492H	V-2AAP-NPM	having seen it	l’ayant vu	habiéndolo visto
+G0599	V-2AAS-3S	shall die	mourra	morirá
+G2089	ADV	any more	plus	más
+G3588	T-ASF	to the	à la	a la
+G0240	C-DPM	one another	les uns aux autres	unos a otros
+G2476	V-RAP-NSM	already standing	déjà debout	ya de pie
+G1510	V-PAO-3S	would be	serait	sería
+G3588	T-ASN	what	ce que	lo que
+G5463	V-PAP-NPM	rejoicing	se réjouissant	regocijándose
+G3588	T-VPM	you	vous	vosotros
+G1510	V-IAI-1P	we were	nous étions	éramos
+G3165	P-1AP	we	nous	nosotros
+G0050	V-PAN	to be ignorant	ignorer	ignorar
+G5620	CONJ	so	ainsi	así
+G3918	V-PAP-NSM	being present	étant présent	estando presente
+G4149	N-ASN	riches	richesses	riquezas
+G0414	A-NSN-C	more tolerable	plus supportable	más tolerable
+G3398	A-GPM	little ones	petits	pequeños
+G1410	V-PNI-2P	are you able	pouvez-vous	podéis
+G1453	V-FPI-3S	will rise up	se relèvera	se levantará
+G4183	A-ASF	much	beaucoup	mucha
+G4697	V-AOI-3S	was moved with compassion	fut ému de compassion	se compadeció
+G4214	Q-APM	how many	combien	cuántos
+G2087	A-NPM	others	autres	otros
+G0740	N-APM	bread	pain	pan
+G3588	T-GSF	to the	à la	a la
+G1510	V-PAI-1S	am i	suis-je	soy
+G1163	V-IAI-3S	it was necessary	il fallait	era necesario
+G2967	V-PAM-2P	do forbid	empêchez	impedid
+G5225	V-PAP-APN	possessions	biens	bienes
+G1060	V-AAS-3S	shall marry	se mariera	se casará
+G3588	T-DPF	to those	à celles	a aquellas
+G1424	N-GPF	west	ouest	oeste
+G5455	V-AAN	crowing	chant du coq	canto del gallo
+G1453	V-API-3S	he is risen	il est ressuscité	ha resucitado
+G3588	T-ASM	the son	le fils	el hijo
+G4164	A-DPF	various	diverses	diversas
+G1510	V-PAM-3S	should be	qu’il soit	que sea
+G2123	A-NSN-C	easier	plus facile	más fácil
+G5108	D-ASF	such	telle	tal
+G0846	P-GPM	when they	quand ils	cuando ellos
+G3739	R-APM	some	certains	algunos
+G5154	A-ASN	third time	troisième fois	tercera vez
+G1410	V-PNI-3P	are able	peuvent	pueden
+G5310	A-GSM-S	most high	Très-Haut	Altísimo
+G3588	T-DPN	to the things	aux choses	a las cosas
+G1654	N-ASF	alms	aumône	limosna
+G5225	V-PAP-GPN	possessions	biens	bienes
+G1380	V-PAI-2P	think you	pensez-vous	pensáis
+G3956	A-DSM	to all	à tout	a todo
+G1510	V-PAI-3S	they are	ils sont	son
+G1163	V-IAI-3S	it was necessary for	il fallait que	era necesario que
+G2564G	V-PPP-ASM	is being called	est appelé	es llamado
+G3588	T-APM	to the	aux	a los
+G3956	A-DSF	in all	en toute	en toda
+G3195	V-IAI-3S	was about	était sur le point de	estaba a punto de
+G2064	V-2LAI-3S	had come	était venu	había venido
+G3195	V-IAI-3S	he was about	il allait	iba a
+G3588	T-GSM	than the	que le	que el
+G1473	S-1SASF	of mine	à moi	mía
+G0240	C-DPM	to one another	les uns aux autres	unos a otros
+G4183	A-DSM	much	beaucoup	mucho
+G3588	T-APN	things	choses	cosas
+G2309	V-PAI-1S	i do want	je veux vraiment	quiero de verdad
+G3982	V-RPI-1S	i have been persuaded	j’ai été convaincu	he sido persuadido
+G3588	T-NSM	he who is	celui qui est	el que es
+G3784	V-PAI-3S	ought	doit	debe
+G0548	V-PAP-NSM	being absent	étant absent	estando ausente
+G3063	A-ASN	finally	enfin	finalmente
+G2756	A-ASN	vain	vain	vano
+G1762	V-PAI-3S	there is	il y a	hay
+G2032	A-DPN	heavenly realms	lieux célestes	lugares celestiales
+G5485	N-NSF	grace be	que la grâce soit	sea la gracia
+Hl/H3605	HR/Ncmsa	to all	à tous	a todos
+Hk/H4592	HR/Ncmsa	like a little	comme un peu	como un poco
+Hl/H4430	AR/Ncmsd/Td	to king the	au roi	al rey
+H5103	ANp/Td	river the	le fleuve	el río
+Hl/H6440	HR/Ncbpc	was before	était devant	estaba ante
+Hc/H5703	HC/Ncmsa	and ever	et à jamais	y para siempre
+H5315	HNcbsc/Sp3fs	her self	elle-même	ella misma
+Hm/H1767	HR/Ncmsc	as often as	chaque fois que	cada vez que
+Hm/Hl/H6440	HR/R/Ncbpc/Sp1cs	from to before me	de ma présence	de mi presencia
+H4592	HNcmsa	a little	un peu	un poco
+Hm/H3605	HR/Ncmsa	from all	de tous	de todos
+Hc/Hb/H3605	HC/R/Ncmsc	and on all	et sur tous	y sobre todos
+H802	HNcfsa	each	chacune	cada una
+Hc/H3606	AC/Ncmsc	and all	et tout	y todo
+Hb/H3605	HR/Ncmsa	in all	en tout	en total
+H8032	HNcmsa	three days ago	il y a trois jours	hace tres días
+Hb/H6218	HRd/Ncmsa	on the ten	le dixième jour	el décimo día
+Hl/H5980	HR/Ncfsc	close to	près de	cerca de
+H8486	HNcfsa/Sd	south -ward	vers le sud	hacia el sur
+Hm/H1818	HR/Ncmsc	some of blood of	du sang de	de la sangre de
+Hb/H6256	HR/Ncbsc/Sp3ms	at its appropriate time	en son temps	a su debido tiempo
+Hc/H4393	HC/Ncmsc/Sp3fs	and what fills it	et ce qui la remplit	y lo que la llena
+Hl/H8047	HR/Ncfsa	a waste	une désolation	una desolación
+H8435	HNcfpc	are accounts of	sont les récits de	son los relatos de
+Hl/H4725	HRd/Ncmsa	the place	le lieu	el lugar
+Hl/H905	HR/Ncmsc/Sp3mp	to alone them	à eux seuls	a ellos solos
+H5315	HNcbpc/Sp2mp	your selves	vous-mêmes	vosotros mismos
+Hk/H6256	HRd/Ncbsa	about this time	vers cette époque	por este tiempo
+H7262	HNp	chief	chef	jefe
+H772	ANcfsd/Td	earth the	la terre	la tierra
+H606	ANcmsd/Td	humankind	humanité	humanidad
+Hd/H3225	HTd/Ncfsa	the right	la droite	la derecha
+Hb/H5668	HR/Ncmsc	in order that	afin que	para que
+H7782	HNcmsa	a ram's horn	une corne de bélier	un cuerno de carnero
+Hm/Hl/H6440	HR/R/Ncbpc/Sp2ms	from to before you	de ta présence	de tu presencia
+H5045	HNcmsa/Sd	south -ward	vers le sud	hacia el sur
+Hd/H8573	HTd/Ncfsa	the wave-offering	l’offrande balancée	la ofrenda mecida
+Hm/H5769	HR/Ncmsa	from long ago	depuis longtemps	desde hace mucho
+Hd/H842	HTd/Np	the asherah poles	les poteaux d’Ashéra	los postes de Aserá
+Hm/H5271	HR/Ncbpc/Sp1cs	since my youth	depuis ma jeunesse	desde mi juventud
+Hl/H8047	HR/Ncfsa	into a waste	en désolation	en desolación
+H3062	ANgmpd/Td	jews the	les Juifs	los judíos
+H744	ANcmpd/Td	lions the	les lions	los leones
+H5675	ANp	region beyond	région d’au-delà	región de más allá
+Hd/H127	HTd/Ncfsa	the earth	la terre	la tierra
+Hb/H2351	HRd/Ncmsa	on the outside	à l’extérieur	por fuera
+Hb/H6672	HRd/Ncmpa	at noon	à midi	al mediodía
+H1061	HNcbpc	first-fruits of	prémices de	primicias de
+Hc/H2838	HC/Ncmpc/Sp3mp	and their bands	et leurs bandes	y sus bandas
+Hl/H5980	HR/Ncfsc	corresponding to	correspondant à	correspondiente a
+Hm/H7130	HR/Ncmsc	from among	du milieu de	de entre
+H4931	HNcfsc	charge of	garde de	custodia de
+H5315	HNcbsc/Sp1cs	my o self	ô mon âme	oh alma mía
+Hd/H860	HTd/Ncfpa	the she-asses	les ânesses	las asnas
+Hi/H7965	HTi/Ncmsa	peace	paix	paz
+Hm/Hl/H6440	HR/R/Ncbpc/Sp3ms	from to before him	de sa présence	de su presencia
+H6723	HNcfsa	dry	terre sèche	tierra seca
+H5315	HNcbsc/Sp1cp	our self	nous-mêmes	nosotros mismos
+H1251	ANcmsd/Td	field the	le champ	el campo
+H3792	ANcmsd/Td	writing the	l’écrit	el escrito
+H3605	HNcmsc	is all	est tout	es todo
+H3225	HNcfsa	right	droite	derecha
+H2351	HNcmsa/Sd	outside towards	vers l’extérieur	hacia afuera
+Hb/H8432	HR/Ncmsc/Sp3ms	in middle of it	en son milieu	en medio de ello
+H8449	HNcbpa	turtle-doves	tourterelles	tórtolas
+H5439	HNcbsa	were all around	étaient tout autour	estaban alrededor
+Hd/H4350	HTd/Ncfsa	the stand	le support	el soporte
+Hm/H3117	HR/Ncmpc	since days of	depuis les jours de	desde los días de
+H7496	HNcmpa	shades	ombres des morts	sombras de los muertos
+H5492	HNcfsa	a storm-wind	un vent de tempête	un viento tempestuoso
+Hl/H5957	AR/Ncmpa	for ever	pour toujours	para siempre
+H8036	ANcmsc/Sp3ms	his name	son nom	su nombre
+Hc/H5045	HC/Ncmsa/Sd	and south -ward	et vers le sud	y hacia el sur
+H3605	HNcmsc/Sp3ms	all of him	lui tout entier	él entero
+Hm/H1323	HR/Ncfpc	one of daughters of	une des filles de	una de las hijas de
+Hd/H24	HTd/Ncmsa	abib	Abib	Abib
+Hb/H5971	HRd/Ncmsa	the people	le peuple	el pueblo
+Hc/H519	HC/Ncfsc/Sp2ms	and your female servant	et ta servante	y tu sierva
+H8077	HNcfsa	a waste	une désolation	una desolación
+H4592	HNcmsa	little	peu	poco
+H3802	HNcfpc	shoulder-pieces of	épaulettes de	hombreras de
+H7225	HNcfsc	first of	premier de	primero de
+H5439	HNcbpc/Sp2mp	are around you	sont autour de vous	están a vuestro alrededor
+H5315	HNcbsc/Sp3mp	their self	eux-mêmes	ellos mismos
+H4005	HNcmsc	choicest of	le meilleur de	lo mejor de
+H5439	HNcbpc/Sp3fs	around it	autour de cela	alrededor de ello
+Hd/H2351	HTd/Ncmsa	the outside	l’extérieur	el exterior
+Hb/H7782	HRd/Ncmsa	on the ram's horn	de la corne de bélier	con el cuerno de carnero
+Hd/H842	HTd/Np	the asherah pole	le poteau d’Ashéra	el poste de Aserá
+Hl/H4428	HRd/Ncmsa	belonged to the king	appartenait au roi	pertenecía al rey
+H5650	HNcmsc/Sp2ms	your am servant	je suis ton serviteur	soy tu siervo
+H5631	HNcmsa	a court-official	un officier de cour	un funcionario de la corte
+H3066	HNgfsa	in judean	en langue judéenne	en lengua de Judá
+Hd/H3605	HTd/Ncmsa	everyone	chacun	cada uno
+H1785	HNcmsa	a siege-wall	un mur de siège	un muro de asedio
+H2975	HNp	river	fleuve	río
+Hb/H3605	HR/Ncmsc	were in all	étaient en tout	eran en total
+H2545	HNcfsc/Sp3fs	her mother-in-law	sa belle-mère	su suegra
+H5972	ANcmpd/Td	peoples the	les peuples	los pueblos
+H524	ANcfpd/Td	nations the	les nations	las naciones
+H3606	ANcmsc	every	chaque	cada
+H3618	HNcfsc/Sp3ms	his daughter-in-law	sa belle-fille	su nuera
+H3211	HNcmpc	those born of	ceux qui sont nés de	los nacidos de
+H430	HNcmpa	god of	Dieu de	Dios de
+H3225	HNcfsc/Sp3ms	his right	sa droite	su derecha
+H8029	HNcmpa	a third generation	une troisième génération	una tercera generación
+Hc/Hb/H3605	HC/R/Ncmsc	and by all	et par tous	y por todos
+Hd/H7782	HTd/Ncmsa	the ram's horn	la corne de bélier	el cuerno de carnero
+Hl/H905	HR/Ncmsc/Sp3fs	to alone it	à elle seule	a ella sola
+Hc/H7193	HC/Ncfsa	and scale	et écaille	y escama
+Hl/H6440	HR/Ncbpc	is before	est devant	está ante
+H2549	HNcfsc/Sp3ms	its fifth	son cinquième	su quinta parte
+Hl/H5971	HRd/Ncmsa	the people	le peuple	el pueblo
+Hc/H8040	HC/Ncmsa	and left	et à gauche	y a la izquierda
+Hl/H4522	HR/Ncmsa	forced labor	travail forcé	trabajo forzado
+Hb/H7218	HR/Ncmsc/Sp3ms	on his own head	sur sa propre tête	sobre su propia cabeza
+H8251	HNcmsc	detestable thing of	abomination de	abominación de
+Hm/H3605	HR/Ncmsa	more than all	plus que tous	más que todos
+Hb/H4399	HRd/Ncfsa	the work	le travail	el trabajo
+Hl/H957	HR/Ncmsa	spoil	butin	botín
+H3605	HNcmsc/Sp2fs	all of you	toi tout entière	tú entera
+H120	HNcmsa	everyone	chacun	cada uno
+H2191	HNcmsa	a little	un peu	un poco
+H7965	HNcmsa	well-being	bien-être	bienestar
+H2617	HNcmpc	covenant loyalti of	fidélité à l’alliance de	fidelidad al pacto de
+H376	HNcmsc	everyone of	chacun de	cada uno de
+H8426	HNcfsa	a thank-offering	une offrande de reconnaissance	una ofrenda de gratitud
+H136	HNcmpc/Sp1cs	am the lord	je suis le Seigneur	soy el Señor
+Hc/H6591	AC/Ncmsd/Td	and interpretation the	et l’interprétation	y la interpretación
+H1123	ANcmpc	sons of	fils de	hijos de
+Hc/H3961	AC/Ncmpd/Td	and languages the	et les langues	y las lenguas
+H7308	ANcfsc	a spirit of	un esprit de	un espíritu de
+H363	ANcmsd/Td	tree the	l’arbre	el árbol
+H1965	ANcmsd/Td	temple the	le temple	el templo
+Hm/H1121	HR/Ncmpc	one of descendants of	un des descendants de	uno de los descendientes de
+H1005	ANcmsd/Td	house the	la maison	la casa
+Hd/H3957	HTd/Ncfpa	the store-rooms	les réserves	los almacenes
+H3211	HNcmsc	one born of	né de	nacido de
+H410	HNcmsa	el	El	El
+Hm/H6529	HR/Ncmsc	some of fruit of	du fruit de	del fruto de
+Hl/H3605	HR/Ncmsc/Sp3mp	to all of them	à eux tous	a todos ellos
+Hl/H402	HR/Ncfsa	food	nourriture	alimento
+Hl/H3444	HR/Ncfsa	salvation	salut	salvación
+Hl/H4931	HR/Ncfsa	for keeping	pour garder	para guardar
+Hl/H905	HR/Ncmsc/Sp3ms	to only it	à lui seul	a él solo
+H7256	HNcmpa	a fourth generation	une quatrième génération	una cuarta generación
+Hc/H6525	HC/Ncmpc/Sp3fs	and its blossoms	et ses fleurs	y sus flores
+Hb/H4225	HRd/Ncfsa	in the joined set	dans la série	en el conjunto
+H1004	HNcmpa	holders	supports	soportes
+H2213	HNcmsa	a molding of	une moulure de	una moldura de
+Hc/Hb/H2799	HC/R/Ncfsc	and in carving of	et dans la taille de	y en la talla de
+Hd/H4289	HTd/Ncfpa	the fire-pans	les brasiers	los braseros
+H8263	HNcmsa	is a detestable thing	est une abomination	es una abominación
+Hm/H5038	HR/Ncfsc/Sp3mp	any of their carcass	une partie de leur cadavre	parte de su cadáver
+Hd/H5061	HTd/Ncmsa	the plagued person	la personne atteinte	la persona afectada
+H3532	HNcmpa	male lambs	agneaux mâles	corderos machos
+Hd/H249	HTd/Ncmsa	the native-born	l’indigène	el nativo
+H1061	HNcbpa	first-fruits	prémices	primicias
+H2764	HNcmsa	devoted thing	chose vouée à la destruction	cosa destinada a la destrucción
+Hl/H957	HR/Ncmsa	plunder	butin	botín
+Hd/H5682	HTd/Np	the abarim	les Abarim	los Abarim
+H4853	HNcmsc/Sp3mp	their carrying	leur transport	su transporte
+Hl/H7453	HR/Ncmsc/Sp3ms	his neighbor	son prochain	su prójimo
+Hb/H376	HR/Ncmsa	in anyone	chez quelqu’un	en alguien
+H376	HNcmsa	someone	quelqu’un	alguien
+Hc/H6251	HC/Np	and young ones of	et les petits de	y las crías de
+Hl/H3978	HR/Ncmsa	food	nourriture	alimento
+Hc/H657	HC/Ncmsa	and there not	et il n’y a pas	y no hay
+Hc/Hm/H4022	HC/R/Ncmsc	and from excellent gift of	et du don précieux de	y del don precioso de
+H2677	HNcmsc/Sp3ms	half of it	la moitié	la mitad
+Hb/H3478	HR/Np	among israel	au sein d’Israël	entre los israelitas
+Hd/H1145	HTd/Ngmsa	jaminite	Jaminite	jaminita
+H3605	HNcmsc	are all	sont tous	son todos
+H1390	HNp	gibeah of	Guibéa de	Gabaa de
+Hc/H376	HC/Ncmsc	and everyone of	et chacun de	y cada uno de
+Hb/H6430	HRd/Ngmpa	the philistines	les Philistins	los filisteos
+H7225	HNcfsc	choicest of	le meilleur de	lo mejor de
+H5315	HNcbsc/Sp3ms	his own self	lui-même	él mismo
+H120	HNcmsa	someone	quelqu’un	alguien
+Hc/H127	HC/Ncfsa	and earth	et terre	y tierra
+Hl/H5650	HR/Ncmpa	servants	serviteurs	siervos
+Hl/H1121	HR/Ncmpc	sons of	fils de	hijos de
+Hb/H1516	HR/Np	in valley of	dans la vallée de	en el valle de
+Hc/H4806	HC/Ncmsa	and fatling	et un animal engraissé	y un animal cebado
+Hc/Hl/H3605	HC/R/Ncmsc	and all	et tout	y todo
+Hd/H5985	HTd/Ngfsa	the ammonite woman	l’Ammonite	la amonita
+H1612	HNcbsc/Sp3ms	his own vine	sa propre vigne	su propia vid
+H8384	HNcfsc/Sp3ms	his own fig tree	son propre figuier	su propia higuera
+Hb/H1697	HRd/Ncmpa	the words	les paroles	las palabras
+H4592	HNcmsa	a few	quelques-uns	unos pocos
+H6728	HNcmpa	desert-dwellers	habitants du désert	habitantes del desierto
+Hl/H136	HR/Ncmpc/Sp1cs	belongs to lord	appartient au Seigneur	pertenece al Señor
+Hc/H4393	HC/Ncmsc/Sp3ms	and what fills it	et ce qui la remplit	y lo que la llena
+Hl/H120	HR/Ncmsa	to anyone	à qui que ce soit	a cualquiera
+Hm/H8432	HR/Ncmsc/Sp3fs	from midst of it	de son milieu	de en medio de ella
+Hb/H2691	HR/Ncbpc	in courts of	dans les parvis de	en los atrios de
+Hl/H376	HR/Ncmsa	to everyone	à chacun	a cada uno
+Hc/Hl/H8322	HC/R/Ncfsa	and into a hissing	et en objet de sifflement	y en motivo de silbidos
+H5439	HNcbsa	was all around	était tout autour	estaba alrededor
+H3820	HNcmsa	heart of	cœur de	corazón de
+Hc/H4923	HC/Ncfsa	and a waste	et une désolation	y una desolación
+Hl/H4428	HR/Ncmsa	king	roi	rey
+Hl/H2691	HRd/Ncbsa	belonged to the courtyard	appartenait au parvis	pertenecía al atrio
+H4931	HNcfsc/Sp1cs	my charge	ma charge	mi encargo
+Hb/H3605	HR/Ncmsc	are in all	sont en tout	son en total
+Hb/H2885	HR/Ncfsc	with signet-ring of	avec le sceau de	con el sello de
+Hd/H6332	HTd/Np	the purim	les Pourim	los Purim
+H3916	ANcmsd/Td	night the	la nuit	la noche
+H1547	ANcfsd/Td	exile the	l’exil	el exilio
+H5460	ANcmpd/Td	prefects the	les préfets	los prefectos
+Hc/H6347	AC/Ncmpd/Td	and governors the	et les gouverneurs	y los gobernadores
+H4953	ANcfsd/Td	flute the	la flûte	la flauta
+H2170	ANcmsd/Td	music	musique	música
+H8160	ANcfsd/Td	moment the	le moment	el momento
+Hb/H3606	AR/Ncmsc	in all	en tout	en total
+Hl/H8065	AR/Ncmpd/Td	to heavens the	vers les cieux	hacia los cielos
+Hc/H4430	AC/Ncmsd/Td	and king the	et le roi	y el rey
+H2	ANcmsc/Sp2ms	your father	ton père	tu padre
+H5613	ANcmsd/Td	scribe the	le scribe	el escriba
+H1247	ANcmsc	son of	fils de	hijo de
+H3549	ANcmpd/Td	priests the	les prêtres	los sacerdotes
+Hc/H3879	AC/Ngmpd/Td	and levites the	et les Lévites	y los levitas
+H5676	HNcmsc	beyond	au-delà de	más allá de
+Hc/Hb/H3605	HC/R/Ncmsc	and over all	et sur tous	y sobre todos
+Hb/H436	HR/Ncmpc	at great trees of	aux grands arbres de	junto a los grandes árboles de
+Hl/H136	HR/Ncmpc/Sp1cs	to lord	au Seigneur	al Señor
+H6218	HNcmsa	ten	dix	diez
+H4763	HNcfpc/Sp3ms	his place of head	son chevet	su cabecera
+Hl/H4725	HR/Ncmsc/Sp3ms	to his own place	à sa propre place	a su propio lugar
+H5439	HNcbpc/Sp3mp	were around them	étaient autour d’eux	estaban a su alrededor
+Hm/H6440	HR/Ncbpc	away from before	loin de la présence de	lejos de la presencia de
+H1215	HNcmsa	is the profit	est le profit	es el provecho
+H2524	HNcmsc/Sp3fs	her father-in-law	son beau-père	su suegro
+H7659	HNcfda	sevenfold	sept fois	siete veces
+H2885	HNcfsc/Sp3ms	his signet-ring	son anneau à cachet	su anillo de sello
+Hm/H5271	HR/Ncbpc/Sp1cp	since our youth	depuis notre jeunesse	desde nuestra juventud
+Hc/Hb/H3605	HC/R/Ncmsc	and among every	et parmi chaque	y entre cada
+H5797	HNcmsc/Sp1cs	my is might	est ma force	es mi fuerza
+Hd/H5971	HTd/Ncmsa	the people of	le peuple de	el pueblo de
+H520	HNcfda	will be two cubits	sera de deux coudées	será de dos codos
+Hm/H1818	HR/Ncmsc/Sp3ms	some of its blood	un peu de son sang	un poco de su sangre
+H802	HNcfsa	each woman	chaque femme	cada mujer
+H520	HNcfda	was two cubits	était de deux coudées	era de dos codos
+Hm/H8432	HR/Ncmsc/Sp3mp	from among them	d’entre eux	de entre ellos
+Hb/H2975	HRd/Np	was in the river	était dans le fleuve	estaba en el río
+H4904	HNcmsc/Sp2ms	your lying down	ton coucher	tu descanso
+Hb/H2975	HRd/Np	in the river	dans le fleuve	en el río
+Hm/H3605	HR/Ncmsa	of all	de tous	de todos
+Hm/H1320	HR/Ncmsc/Sp3mp	any of their meat	une partie de leur chair	parte de su carne
+Hb/H5038	HR/Ncfsc/Sp3mp	their carcass	leur cadavre	su cadáver
+H934	HNcfpa	bright spots	taches claires	manchas claras
+H8181	HNcmsc/Sp3ms	his hair	ses cheveux	su cabello
+Hb/H3605	HR/Ncmsc	every	chaque	cada
+Hm/H2233	HR/Ncmsc/Sp3ms	any of his offspring	un de ses descendants	uno de sus descendientes
+Hb/H4941	HR/Ncmpc/Sp1cs	my judgments	mes jugements	mis juicios
+Hm/H1818	HR/Ncmsc/Sp3fs	some of its blood	un peu de son sang	un poco de su sangre
+Hm/H1121	HR/Ncmpc	one of sons of	un des fils de	uno de los hijos de
+H2459	HNcmsc	best of	le meilleur de	lo mejor de
+H4610	HNp	scorpions	scorpions	escorpiones
+H5439	HNcbpc/Sp3mp	around them	autour d’eux	alrededor de ellos
+Hm/Hl/H6440	HR/R/Ncbpc/Sp2mp	from to before you	de votre présence	de vuestra presencia
+Hc/H842	HC/Np/Sp3mp	and their asherah poles	et leurs poteaux d’Ashéra	y sus postes de Aserá
+Hc/H1062	HC/Ncbpc	and firstborn of	et premier-né de	y primogénito de
+H842	HNp	an asherah pole	un poteau d’Ashéra	un poste de Aserá
+H4941	HNcmsc	right of	droit de	derecho de
+Hl/H376	HR/Ncmsa	to anyone	à qui que ce soit	a cualquiera
+H1331	HNcbpa	virginiti	virginité	virginidad
+H7347	HNcmda	a hand-mill	un moulin à main	un molino de mano
+Hb/H2399	HR/Ncmsc/Sp3ms	for his own sin	pour son propre péché	por su propio pecado
+H2994	HNcfsc/Sp3ms	his brother's wife	la femme de son frère	la mujer de su hermano
+Hc/Hb/H3420	HC/Rd/Ncmsa	and with mildew	et par la rouille	y con el tizón
+Hl/H4912	HR/Ncmsa	a byword	un dicton	un dicho
+Hc/Hd/H4602	HC/Td/Ngmsa	and the maacathites	et les Maacathites	y los maacatitas
+Hm/H8040	HR/Ncmsa	from left	de la gauche	de la izquierda
+Hc/Hl/H1121	HC/R/Ncmpc	and belonged to descendants of	et appartenait aux descendants de	y pertenecía a los descendientes de
+Hl/H4196	HRd/Ncmsa	the altar	l’autel	el altar
+Hd/H3104	HTd/Ncmpa	rams' horns	cornes de béliers	cuernos de carneros
+Hb/H8462	HRd/Ncfsa	at the first	au début	al principio
+Hd/H6252	HTd/Np	the ashtaroth	les Astartés	las Astartés
+Hl/H7218	HR/Ncmsa	chief	chef	jefe
+Hl/Hm/H3117	HR/R/Ncmsc	from day	depuis le jour	desde el día
+Hc/H1121	HC/Ncmpc	and young of	et les petits de	y las crías de
+Hl/H5650	HR/Ncmpa	slaves	esclaves	esclavos
+H5439	HNcbpc/Sp3ms	around him	autour de lui	alrededor de él
+H865	HNcmsa	yesterday	hier	ayer
+H6310	HNcmsc/Sp2ms	your own mouth	ta propre bouche	tu propia boca
+Hm/H5650	HR/Ncmpc	some of servants of	quelques serviteurs de	algunos siervos de
+Hc/Hm/H8040	HC/R/Ncmsc/Sp3ms	and from his left	et de sa gauche	y desde su izquierda
+H3225	HNcfsc/Sp2ms	your right	ta droite	tu derecha
+Hk/H355	HRd/Ncfpa	like does	comme des biches	como ciervas
+H6793	HNcfsa	body shields	grands boucliers	escudos grandes
+Hl/H3678	HRd/Ncmsa	belonged to the throne	appartenait au trône	pertenecía al trono
+Hc/H376	HC/Ncmsa	and someone	et quelqu’un	y alguien
+H5449	HNcmsa	burden-bearers	porteurs de fardeaux	cargadores
+Hd/H6763	HTd/Ncbsa	the side-chamber	la chambre latérale	la cámara lateral
+H4274	HNcmsa	hewing	taille de pierre	talla de piedra
+Hb/H5892	HR/Ncfpc/Sp3mp	in their own cities	dans leurs propres villes	en sus propias ciudades
+Hd/H4428	HTd/Ncmsa	the king of	le roi de	el rey de
+Hm/H2233	HR/Ncmsc	one of offspring of	un des descendants de	uno de los descendientes de
+H4974	HNcmsa	is soundness	est santé	es salud
+Hc/Hd/H842	HC/Td/Np	and the asherah poles	et les poteaux d’Ashéra	y los postes de Aserá
+Hc/H4001	HC/Ncfsa	and trampling	et piétinement	y pisoteo
+Hk/H2975	HRd/Np	like the river	comme le fleuve	como el río
+Hc/Hl/H8597	HC/R/Ncfsa	and honor	et honneur	y honor
+Hl/H4334	HR/Ncmsa	level ground	terrain plat	terreno llano
+H3162	HNcmsa	altogether	en tout	en total
+H6957	HNcmsa	a measuring-line	un cordeau à mesurer	un cordel de medir
+Hc/H657	HC/Ncmsc/Sp1cs	and only i	et moi seul	y yo solo
+Hm/H5271	HR/Ncbpc/Sp2fs	since your youth	depuis ta jeunesse	desde tu juventud
+H4133	HNcfsa	yoke-bar	barre de joug	barra de yugo
+H2617	HNcmpc/Sp3ms	his covenant loyalti	sa fidélité à l’alliance	su fidelidad al pacto
+Hl/H1828	HR/Ncmsa	dung	fumier	estiércol
+Hl/H5315	HR/Ncbsc/Sp1cs	for my self	pour moi-même	para mí mismo
+Hl/H7814	HR/Ncmsa	a laughing stock	un objet de risée	un motivo de burla
+Hm/H5439	HR/Ncbsa	is from round about	vient des alentours	viene de los alrededores
+Hl/H376	HRd/Ncmsa	belongs to the man	appartient à l’homme	pertenece al hombre
+H4133	HNcfpc	yoke-bars of	barres du joug de	barras del yugo de
+Hd/H254	HTd/Ncmsa	the fire-pot	le brasier	el brasero
+Hl/H5980	HR/Ncfsc/Sp3mp	close by them	près d’eux	cerca de ellos
+Hl/H3742	HRd/Ncmpa	the cherubim	les chérubins	los querubines
+Hb/H7218	HR/Ncmsc/Sp3mp	on their own head	sur leur propre tête	sobre su propia cabeza
+H3733	HNcmpa	battering-rams	béliers de siège	arietes
+Hl/H2455	HR/Ncmsa	and a profane thing	et une chose profane	y una cosa profana
+H5439	HNcbpc/Sp3ms	are around it	sont tout autour	están alrededor
+Hl/H6440	HR/Ncbpc	to front of	devant	delante de
+Hl/H1004	HRd/Ncmsa	belonged to the house	appartenait à la maison	pertenecía a la casa
+H1004	HNcmsc	between	entre	entre
+Hc/H7225	HC/Ncfsc	and best of	et le meilleur de	y lo mejor de
+Hc/H6957	HC/Ncmsa	and a measuring-line	et un cordeau à mesurer	y un cordel de medir
+Hm/H4725	HR/Ncmsc/Sp3ms	from his own place	de son propre lieu	de su propio lugar
+H2416	HNcfsc/Sp3ms	animal of	animal de	animal de
+Hc/H2677	HC/Ncmsc/Sp3mp	and half of them	et la moitié d’entre eux	y la mitad de ellos
+H2617	HNcmpc/Sp2ms	your covenant loyalti	ta fidélité à l’alliance	tu fidelidad al pacto
+Hl/H5315	HR/Ncbsc/Sp1cs	to my self	à moi-même	a mí mismo
+H268	HNcmsa	backward	en arrière	hacia atrás
+H5439	HNcbpc/Sp3ms	those around him	ceux qui l’entourent	los que lo rodean
+Hc/Hl/H6440	HC/R/Ncbpc	and is before	et se trouve devant	y está delante de
+Hm/H2742	HR/Ncmsa	more than gold	plus que l’or	más que el oro
+Hl/H5315	HR/Ncbsc/Sp2ms	for your self	pour toi-même	para ti mismo
+Hb/H4405	HR/Ncfpa	words	paroles	palabras
+H4941	HNcmsc/Sp1cs	my right	mon droit	mi derecho
+Hl/H6082	HR/Ncmsc	fawn of	faon de	cervatillo de
+Hd/H802	HTd/Ncfpa	of the women	des femmes	de las mujeres
+Hm/H1121	HR/Ncmpc	some of people of	quelques membres du peuple de	algunos del pueblo de
+H5122	ANcfsa	a refuse-heap	un tas d’ordures	un montón de basura
+Hl/H2445	ATo/Ncmpc	wise men of	sages de	sabios de
+H5957	ANcmsd/Td	antiquity	antiquité	antigüedad
+H5957	ANcmsd/Td	perpetuity	perpétuité	perpetuidad
+Hc/H1722	AC/Ncmsd/Td	and gold the	et l’or	y el oro
+Hc/H3367	AC/Ncmsd/Td	and honor the	et l’honneur	y el honor
+H6523	ANcmsd/Td	iron	fer	hierro
+Hc/H4437	AC/Ncfsd/Td	and kingdom the	et le royaume	y el reino
+H324	ANcmpd/Td	satraps the	les satrapes	los sátrapas
+Hl/H3606	AR/Ncmsc	to all	à tous	a todos
+H772	ANcfsd/Td	land the	le pays	la tierra
+Hc/Hm/H2920	AC/R/Ncmsc	and from dew of	et de la rosée de	y del rocío de
+H711	ANcmsd/Td	purple	pourpre	púrpura
+Hc/H2002	AC/Ncmsd/Td	and necklace the	et le collier	y el collar
+Hc/H7924	AC/Ncfsa	and insight	et discernement	y discernimiento
+Hc/H324	AC/Ncmpd/Td	and satraps the	et les satrapes	y los sátrapas
+H5491	ANcmsd/Td	end the	la fin	el fin
+Hc/H7792	AC/Ncmpd/Td	and walls the	et les murs	y los muros
+Hc/H1983	AC/Ncmsa	and toll	et péage	y peaje
+H6600	ANcmsd/Td	word the	la parole	la palabra
+H5407	ANcmsd/Td	letter the	la lettre	la carta
+Hb/H2346	HRd/Ncfsa	the wall	la muraille	la muralla
+Hc/Hl/H2320	HC/Rd/Ncmpa	and for the new moons	et pour les nouvelles lunes	y para las lunas nuevas
+Hl/H7549	HRd/Ncmsa	the firmament	le firmament	el firmamento
+Hc/Hb/H3605	HC/R/Ncmsc	and over every	et sur chaque	y sobre cada
+Hl/H3605	HR/Ncmsc/Sp3mp	belongs to all of them	leur appartient à tous	pertenece a todos ellos
+Hd/H8040	HTd/Ncmsa	the left	la gauche	la izquierda
+H4442	HNp	zedek	Tsédek	Sedec
+Hc/H8449	HC/Ncbsa	and a turtle-dove	et une tourterelle	y una tórtola
+Hk/H2527	HR/Ncmsc	when heat of	à la chaleur de	al calor de
+Hb/H376	HRd/Ncmsa	the man	l’homme	el hombre
+H2860	HNcmsa	a son-in-law	un gendre	un yerno
+H2860	HNcmpc/Sp3ms	his sons-in-law	ses gendres	sus yernos
+H2313	HNp	is tigris	est le Tigre	es el Tigris
+Hl/H905	HR/Ncmsc/Sp3fp	to alone them	à elles seules	a ellas solas
+H3535	HNcfpa	ewe-lambs	agnelles	corderas
+Hb/H3605	HR/Ncmsc	was in all	était en tout	era en total
+Hb/H3605	HRd/Ncmsa	in everything	en toute chose	en todo
+H6083	HNcmsa	earth	terre	tierra
+Hm/H6718	HR/Ncmsc	some of wild game of	une partie du gibier de	parte de la caza de
+Hm/H5921	HR/Ncmsa	above	au-dessus	arriba
+Hb/H2416	HR/Ncmpc/Sp1cs	my life	ma vie	mi vida
+Hb/H4725	HRd/Ncmsa	the place	le lieu	el lugar
+Hl/H1	HR/Ncmsc/Sp3fs	belonged to her father	appartenait à son père	pertenecía a su padre
+Hc/H1863	HC/Ncmsa	and thistles	et des chardons	y cardos
+H4279	HNcmsa	in future time	à l’avenir	en el futuro
+Hl/H1	HR/Ncmsc/Sp1cp	belonged to our father	appartenait à notre père	pertenecía a nuestro padre
+Hb/H3709	HR/Ncfsc	socket of	socle de	pedestal de
+Hc/H3910	HC/Ncmsa	and myrrh	et de la myrrhe	y mirra
+Hl/H937	HR/Ncmsa	contempt	mépris	desprecio
+H3618	HNcfsc/Sp2ms	your daughter-in-law	ta belle-fille	tu nuera
+Hk/H6623	HR/Ncmsc	according to interpretation of	selon l’interprétation de	según la interpretación de
+Hl/H4428	HR/Ncmsc	belonged to king of	appartenait au roi de	pertenecía al rey de
+Hl/H430	HR/Ncmpa	belong to god	appartiennent à Dieu	pertenecen a Dios
+H6623	HNcmsc/Sp3ms	its is interpretation	est son interprétation	es su interpretación
+Hb/H3605	HR/Ncmsc	will be in all	sera en tout	será en total
+H3605	HNcmsc/Sp3fp	all of them	elles toutes	todas ellas
+Hl/H5650	HR/Ncmsc/Sp2ms	belongs to your servant	appartient à ton serviteur	pertenece a tu siervo
+Hb/H4315	HR/Ncmsc	in best of	dans le meilleur de	en lo mejor de
+H1482	HNcmsc	is a cub of	est le petit de	es cría de
+H8478	HNcmsa	beneath	en dessous	debajo
+Hc/Hm/H3605	HC/R/Ncmsc	and of every	et de chaque	y de cada
+Hm/H3605	HR/Ncmsa	of everything	de tout	de todo
+Hc/H802	HC/Ncfsc/Sp3ms	and its female	et sa femelle	y su hembra
+Hc/H699	HC/Ncfpc	and floodgates of	et les écluses de	y las compuertas de
+Hl/H3068	HR/Np	will belong to yahweh	appartiendra à YHWH	pertenecerá a YHVH
+Hm/H3225	HR/Ncfsc/Sp3mp	from their right	à leur droite	a su derecha
+Hc/Hm/H8040	HC/R/Ncmsc/Sp3mp	and from their left	et à leur gauche	y a su izquierda
+Hc/H4005	HC/Ncmsc	and choicest of	et le meilleur de	y lo mejor de
+Hc/Hb/H4246	HC/R/Ncfpa	and with dancing	et avec des danses	y con danzas
+Hl/H4264	HRd/Ncbsa	the camp	le camp	el campamento
+Hc/H519	HC/Ncfsc/Sp3ms	and his female servant	et sa servante	y su sierva
+H127	HNcfsa	earth	terre	tierra
+Hl/H1004	HR/Ncmpa	holders	supports	soportes
+Hc/H7070	HC/Ncmsc/Sp3fs	and its shaft	et sa tige	y su caña
+Hb/H7070	HRd/Ncmsa	will be on the branch	sera sur la branche	estará en la rama
+Hc/H4457	HC/Ncmdc/Sp3fs	and its tongs	et ses pincettes	y sus tenazas
+Hc/H4289	HC/Ncfpc/Sp3fs	and its fire-pans	et ses brasiers	y sus braseros
+Hb/H2279	HRd/Ncfsa	in the joined set	dans la série	en el conjunto
+Hd/H2279	HTd/Ncfsa	the joined set	la série	el conjunto
+Hl/H7175	HRd/Ncmsa	belonged to the frame	appartenait au cadre	pertenecía al marco
+H3802	HNcfpa	shoulder-pieces	épaulettes	hombreras
+Hc/H1304	HC/Ncfsa	and a beryl	et un béryl	y un berilo
+Hc/H3095	HC/Ncmsa	and an emerald	et une émeraude	y una esmeralda
+Hc/H306	HC/Ncfsa	and an amethyst	et une améthyste	y una amatista
+Hc/H3471	HC/Ncmsa	and a jasper	et un jaspe	y un jaspe
+Hl/H2805	HR/Ncmsc	girdle of	ceinture de	cinturón de
+Hc/H7550	HC/Ncmpc	and wafers of	et des galettes fines de	y tortas delgadas de
+Hl/H6440	HR/Ncbpc	will be before	sera devant	estará delante de
+Hm/H1121	HR/Ncmpc/Sp3ms	one of his sons	un de ses fils	uno de sus hijos
+Hc/H6241	HC/Ncmsa	and a tenth of	et un dixième de	y una décima parte de
+H5695	HNcmsa	a calf of	un veau de	un becerro de
+Hm/H2351	HR/Ncmsa	was from outside	venait de l’extérieur	venía de afuera
+H4749	HNcfsa	was hammered work	était un ouvrage martelé	era una obra labrada a martillo
+H6731	HNcmsc	plate of	plaque de	lámina de
+Hl/H4908	HRd/Ncmsa	the tabernacle	le tabernacle	el tabernáculo
+Hl/H8577	HR/Ncmsa	a serpent	un serpent	una serpiente
+Hb/H2975	HRd/Np	is in the river	est dans le fleuve	está en el río
+Hc/Hd/H6594	HC/Td/Ncfsa	and the flax	et le lin	y el lino
+Hd/H8449	HTd/Ncbpa	the turtle-doves	les tourterelles	las tórtolas
+Hc/Hb/H5038	HC/R/Ncfsc/Sp3mp	and their carcass	et leur cadavre	y su cadáver
+H8263	HNcmsa	are detestable things	sont des abominations	son abominaciones
+Hc/Hd/H5909	HC/Td/Ncmsa	and the mouse	et la souris	y el ratón
+H5315	HNcbpc/Sp2cp	your selves	vous-mêmes	vosotros mismos
+Hc/H8181	HC/Ncmsc/Sp3fs	and its hair	et son poil	y su pelo
+H8181	HNcmsa	is hair	est un poil	es pelo
+H6867	HNcfsc	is scar of	est la cicatrice de	es la cicatriz de
+Hc/H3535	HC/Ncfsa	and a ewe-lamb	et une agnelle	y una cordera
+Hl/H5799	HR/Np	for escape goat	pour le bouc émissaire	para el macho cabrío expiatorio
+Hl/H5799	HR/Np	to escape goat	au bouc émissaire	al macho cabrío expiatorio
+H4138	HNcfsc	one born of	né de	nacido de
+Hc/H3951	HC/Ncmsc	and remnant of	et le reste de	y el resto de
+Hk/H249	HR/Ncmsa	like native-born	comme l’indigène	como el nativo
+H2471	HNcfpa	round perforated breads of	pains ronds perforés de	panes redondos perforados de
+Hc/H7550	HC/Ncmpc	and thin breads of	et pains minces de	y panes delgados de
+Hc/Hm/H8081	HC/R/Ncmsc/Sp3fs	and some of its oil	et un peu de son huile	y un poco de su aceite
+Hm/H2233	HR/Ncmsc/Sp3ms	one of his offspring	un de ses descendants	uno de sus descendientes
+Hc/Hb/H3605	HC/R/Ncmsa	and by all	et par tous	y por todos
+H4150	HNcmpc	appointed feasts of	fêtes fixées de	fiestas señaladas de
+H4150	HNcmpc	are appointed feasts of	sont les fêtes fixées de	son las fiestas señaladas de
+Hc/H3759	HC/Ncmsa	and new corn	et du grain nouveau	y grano nuevo
+Hd/H1061	HTd/Ncbpa	the first-fruits	les prémices	las primicias
+Hd/H249	HTd/Ncmsa	native-born	indigène	nativo
+Hk/H249	HRd/Ncmsa	as the native-born	comme l’indigène	como el nativo
+Hc/H8453	HC/Ncmpa	and resident aliens	et les étrangers résidents	y los extranjeros residentes
+H5315	HNcbsc/Sp2mp	your self	vous-mêmes	vosotros mismos
+H2723	HNcfsa	a waste place	un lieu dévasté	un lugar desolado
+Hc/H8545	HC/Ncfsc/Sp3ms	and its substitute	et son substitut	y su sustituto
+Hm/H1818	HR/Ncmsc/Sp3fs	any of its blood	une partie de son sang	parte de su sangre
+Hm/H1320	HR/Ncmsc	any of meat of	une partie de la chair de	parte de la carne de
+H3027	HNcbdc/Sp3ms	his own hands	ses propres mains	sus propias manos
+Hm/H8081	HR/Ncmsc	some of oil of	un peu de l’huile de	un poco del aceite de
+Hc/Hb/H7218	HC/R/Ncmpc	and at beginnings of	et au début de	y al comienzo de
+H6701	HNp	shaddai	Shaddaï	Sadai
+H6301	HNp	zur	Tsour	Sur
+Hb/H4150	HR/Ncmpc/Sp2mp	at your appointed feasts	à vos fêtes fixées	en vuestras fiestas señaladas
+Hm/H7225	HR/Ncfsc	some of first of	une partie des prémices de	parte de las primicias de
+Hm/H2233	HR/Ncmsc	is one of offspring of	est un des descendants de	es uno de los descendientes de
+Hb/H8432	HR/Ncmsc	was in among	était parmi	estaba entre
+Hd/H3342	HTd/Ncmsa	the wine-press	le pressoir	el lagar
+H2459	HNcmsc/Sp3ms	its best of	le meilleur de	lo mejor de
+H6828	HNcfsa/Sd	will be north -ward	sera vers le nord	estará hacia el norte
+H5439	HNcbpc/Sp1cp	around us	autour de nous	a nuestro alrededor
+Hc/H6241	HC/Ncmsa	and a tenth of an ephah	et un dixième d’épha	y una décima parte de efa
+Hc/H5071	HC/Ncfpc/Sp2mp	and your freewill offerings	et vos offrandes volontaires	y vuestras ofrendas voluntarias
+H5315	HNcbpc/Sp1cp	our selves	nous-mêmes	nosotros mismos
+H2334	HNcfpc	havvoth	Havvoth	Havot
+Hb/H4194	HR/Ncmsc/Sp3ms	when dying he	à sa mort	a su muerte
+Hc/Hl/H3605	HC/R/Ncmsc	and for every	et pour chaque	y para cada
+H7068	HNcfpa	jealousi	jalousie	celos
+Hd/H7068	HTd/Ncfpa	jealousi	jalousie	celos
+Hl/H430	HR/Ncmpa	belongs to god	appartient à Dieu	pertenece a Dios
+Hb/H1870	HRd/Ncbsa	the way	le chemin	el camino
+Hb/H1558	HR/Ncmsc/Sp2mp	on account of you	à cause de vous	por causa de vosotros
+Hm/H430	HR/Ncmpc	any of gods of	un des dieux de	uno de los dioses de
+Hc/Hm/H3342	HC/R/Ncmsc/Sp2ms	and from your wine-press	et de ton pressoir	y de tu lagar
+Hl/H1818	HR/Ncmsa	and blood	et du sang	y sangre
+Hc/H7225	HC/Ncfsc	and first of	et le premier de	y el primero de
+Hl/H905	HR/Ncmsa	besides	outre	además de
+Hm/H251	HR/Ncmpc/Sp2ms	one of your countrymen	un de tes compatriotes	uno de tus compatriotas
+Hc/Hd/H4125	HC/Td/Ngmpa	and the moabites	et les Moabites	y los moabitas
+H5892	HNcfsa	city of	ville de	ciudad de
+Hc/H4125	HC/Ngmsa	and a moabite	et un Moabite	y un moabita
+Hb/H4962	HR/Ncmpc	men of	hommes de	hombres de
+Hc/H4863	HC/Ncfsc/Sp2ms	and your kneading trough	et ton pétrin	y tu artesa
+Hc/Hl/H8148	HC/R/Ncfsa	and a taunt	et une raillerie	y una burla
+Hl/H905	HR/Ncmsc/Sp2mp	to alone you	à vous seuls	a vosotros solos
+Hd/H6521	HTd/Ncmsa	the hamlet-dwellers	les villageois	los aldeanos
+H8034	HNcmsc/Sp3ms	his own name	son propre nom	su propio nombre
+Hl/H319	HR/Ncfsc/Sp3mp	their end	leur fin	su fin
+H835	HNcmpc/Sp2ms	how blessed are! you	heureux es-tu	dichoso eres
+Hb/H6160	HR/Ncfpc	in desert plains of	dans les plaines désertiques de	en las llanuras desérticas de
+Hl/H5315	HR/Ncbpc/Sp2mp	to your selves	à vous-mêmes	a vosotros mismos
+H6459	HNcmsa	an image of	une image de	una imagen de
+Hk/H3605	HR/Ncmsa	like all	comme tous	como todos
+H4217	HNcmsa/Sd	east -wards	vers l’est	hacia el este
+Hm/H3499	HR/Ncmsc	one of remnant of	un des survivants de	uno de los supervivientes de
+H1121	HNcmsc	ben	Ben	Ben
+H2011	HNp	ben hinnom	Ben-Hinnom	Ben Hinom
+Hl/H1121	HR/Ncmpc	belonged to descendants of	appartenait aux descendants de	pertenecía a los descendientes de
+H5439	HNcbpc	were around	étaient autour	estaban alrededor
+Hc/Hl/H7218	HC/R/Ncmpc/Sp3ms	and its leaders	et ses chefs	y sus jefes
+Hd/H776	HTd/Ncbsa	of the land	du pays	de la tierra
+Hd/H1697	HTd/Ncmsa	is the reason	est la raison	es la razón
+Hm/H5669	HR/Ncmsc	some of produce of	une partie des produits de	parte de los productos de
+H8089	HNcmsc/Sp3ms	report of him	la nouvelle à son sujet	la noticia sobre él
+Hd/H2999	HTd/Np	the jabbok	le Jabbok	el Jaboc
+H4708	HNp	mizpah of	Mitspa de	Mizpa de
+H1331	HNcbpc/Sp3fs	her virginiti	sa virginité	su virginidad
+Hl/H5159	HR/Ncfsc/Sp3ms	to his own inheritance	à son propre héritage	a su propia heredad
+H7704	HNcmsc	land of	pays de	tierra de
+Hm/H1323	HR/Ncfpc/Sp1cp	any of our daughters	une de nos filles	una de nuestras hijas
+Hl/H1	HR/Ncmsc/Sp2ms	belongs to your father	appartient à ton père	pertenece a tu padre
+Hi/H3709	HTi/Ncfsc	is hand of	est la main de	es la mano de
+H7393	HNcmsa	an upper mill-stone	une meule supérieure	una piedra superior de molino
+H2233	HNcmsc	spring of	source de	fuente de
+Hm/H865	HR/Ncmsa	from yesterday	depuis hier	desde ayer
+Hk/H865	HR/Ncmsa	as yesterday	comme hier	como ayer
+Hm/H8185	HR/Ncfsc	one of hairs of	un des cheveux de	uno de los cabellos de
+Hc/H3553	HC/Ncmsc	and a helmet of	et un casque de	y un casco de
+Hk/H5315	HR/Ncbsc/Sp3ms	like his own self	comme lui-même	como a sí mismo
+Hb/H7233	HR/Ncfpc/Sp3ms	his ten thousands	ses dizaines de milliers	sus decenas de millares
+Hc/Hb/H7023	HC/Rd/Ncmsa	and the wall	et la muraille	y la muralla
+Hl/H4428	HRd/Ncmsa	belongs to the king	appartient au roi	pertenece al rey
+H4763	HNcfpc/Sp3ms	its place of head	son chevet	su cabecera
+Hi/H6963	HTi/Ncmsc/Sp2ms	your voice	ta voix	tu voz
+Hl/H5288	HRd/Ncmsa	the lad	le garçon	el muchacho
+Hl/H376	HR/Ncmpa	men	hommes	hombres
+Hl/H4725	HR/Ncmsc/Sp3ms	to its own place	à sa propre place	a su propio lugar
+H1030	HNgmsa	beth	Beth	Bet
+H1145	HNgmsa	jaminite	Jaminite	jaminita
+Hc/H2416	HC/Ncbsc	and by life of	et par la vie de	y por la vida de
+Hl/H5980	HR/Ncfsc/Sp3ms	parallel with him	à côté de lui	a su lado
+Hc/H6321	HC/Ncmsa	and beans	et des fèves	y habas
+Hl/H5288	HRd/Ncmsa	belong to the young man	appartiennent au jeune homme	pertenecen al joven
+Hl/H60	HR/Ncmsa	mourning	deuil	duelo
+H8040	HNcmsc/Sp2ms	your left	ta gauche	tu izquierda
+H5608	HNcmsa	was secretary	était secrétaire	era secretario
+Hb/H3211	HR/Ncmpc	was among those born of	était parmi ceux nés de	estaba entre los nacidos de
+Hl/Hd/H7497	HR/Td/Ngmsa	to the raphah	au Rapha	al Rafa
+Hb/H2595	HR/Ncfsc/Sp3ms	with his own spear	avec sa propre lance	con su propia lanza
+Hm/H1390	HR/Np	from gibeah of	de Guibéa de	de Gabaa de
+Hc/Hd/H4173	HC/Td/Ncmpa	and the threshing-sledges	et les traîneaux à battre	y los trillos
+Hc/H4932	HC/Ncmsc/Sp3ms	and his was second	et son second	y su segundo
+Hb/H3605	HR/Ncmsa	over all	sur tous	sobre todos
+H6556	HNcmsa	a breaking out	une brèche	una brecha
+Hc/H829	HC/Ncmsa	and a date-cake	et un gâteau de dattes	y una torta de dátiles
+Hc/H809	HC/Ncfsa	and a raisin-cake	et un gâteau de raisins secs	y una torta de pasas
+Hi/H1697	HTi/Ncmsa	a word	une parole	una palabra
+Hb/H2256	HRd/Ncbsa	with measuring-line	avec un cordeau à mesurer	con un cordel de medir
+Hb/H758	HR/Np	among aram	parmi les Araméens	entre los arameos
+Hc/H4186	HC/Ncmsc	and seating of	et les places de	y los asientos de
+Hc/H4612	HC/Ncmsc	and standing of	et la place de	y el puesto de
+Hc/H4945	HC/Ncmpc/Sp3ms	and his cup-bearers	et ses échansons	y sus coperos
+H484	HNcmpa	almug	almug	almug
+Hc/H6971	HC/Ncmpa	and monkeys	et des singes	y monos
+Hc/H4161	HC/Ncmsc	and export of	et l’exportation de	y la exportación de
+Hc/Hm/H5923	HC/R/Ncmsc/Sp3ms	and some of his yoke	et une partie de son joug	y parte de su yugo
+Hc/H842	HC/Np	and asherah poles	et des poteaux d’Ashéra	y postes de Aserá
+Hm/H1377	HR/Ncfsa	from queen-mother	de la reine mère	de la reina madre
+Hl/H6430	HRd/Ngmpa	belonged to the philistines	appartenait aux Philistins	pertenecía a los filisteos
+Hb/H7218	HR/Ncmsc/Sp2ms	on your own head	sur ta propre tête	sobre tu propia cabeza
+H899	HNcmpc/Sp2ms	your own clothes	tes propres vêtements	tu propia ropa
+Hb/H8432	HR/Ncmsc	is in among	se trouve parmi	está entre
+Hm/H3605	HR/Ncmsc	more than any	plus que tout autre	más que cualquier otro
+H6763	HNcbpa	side-chambers	chambres latérales	cámaras laterales
+Hb/H7023	HRd/Ncmsa	the wall	la muraille	la muralla
+H1550	HNcmpa	were revolving	tournaient	giraban
+Hd/H6763	HTd/Ncbpa	the side-chambers	les chambres latérales	las cámaras laterales
+Hc/H2339	HC/Ncmsc	and a line of	et un cordon de	y un cordón de
+H1004	HNcmsa/Sd	were inside towards	étaient vers l’intérieur	estaban hacia dentro
+H2947	HNcmsa	was a hand breadth	mesurait une largeur de main	medía un palmo
+Hc/H1354	HC/Ncbpc/Sp3mp	and their rims	et leurs bords	y sus bordes
+Hc/Hd/H4457	HC/Td/Ncmda	and the tongs	et les pincettes	y las tenazas
+Hc/Hd/H4289	HC/Td/Ncfpa	and the fire-pans	et les brasiers	y los braseros
+H423	HNcfsa	he will swear an oath	il prêtera serment	prestará juramento
+Hm/H5971	HR/Ncmsc/Sp2ms	is one of your people	fait partie de ton peuple	es de tu pueblo
+Hl/H5971	HR/Ncmsc/Sp2ms	your people	ton peuple	tu pueblo
+H3243	HNcfsc/Sp3ms	his suckling-nurse	sa nourrice	su nodriza
+Hl/H4428	HRd/Ncmsa	had belonged to the king	avait appartenu au roi	había pertenecido al rey
+Hl/H3605	HR/Ncmsa	to every	à chaque	a cada
+Hc/Hl/H3605	HC/R/Ncmsa	and for all	et pour tous	y para todos
+Hd/H986	HTd/Ncmsa	is the trust	est la confiance	es la confianza
+H6675	HNcfsc/Sp3mp	their own excrement	leurs propres excréments	sus propios excrementos
+H953	HNcmsc/Sp3ms	his own cistern	sa propre citerne	su propia cisterna
+Hc/H5007	HC/Ncfsa	and insult	et insulte	e insulto
+H5892	HNp	lair	tanière	guarida
+Hl/Hm/H3117	HR/R/Ncmpc	from days of	depuis les jours de	desde los días de
+Hc/H3419	HC/Ncmsc	and greenery of	et la verdure de	y la vegetación de
+H7823	HNcmsa	self-seeded plants	plantes spontanées	plantas silvestres
+Hc/H571	HC/Ncfsa	and stability	et stabilité	y estabilidad
+H6607	HNcmsc	were at entrance of	étaient à l’entrée de	estaban a la entrada de
+Hc/Hd/H4525	HC/Td/Ncmsa	and the smith	et le forgeron	y el herrero
+Hc/Hm/H1803	HC/R/Ncfsc	and some of poor people of	et quelques pauvres de	y algunos pobres de
+Hl/H5982	HRd/Ncmsa	belonged to the pillar	appartenait à la colonne	pertenecía a la columna
+H4932	HNcmsa	second	deuxième	segundo
+H6496	HNcmsa	was overseer	était surveillant	era supervisor
+Hl/H5650	HR/Ncmsc/Sp2ms	your servant	ton serviteur	tu siervo
+H5429	HNcfsa	a seah of	une mesure de	una medida de
+Hk/H3605	HR/Ncmsc	will be like all	sera comme tous	será como todos
+Hb/H6320	HRd/Ncmsa	with eye-paint	avec du fard pour les yeux	con pintura para los ojos
+H2691	HNcbpc/Sp1cs	my courts	mes parvis	mis atrios
+Hl/H5509	HR/Ncmpa	dross	scories	escoria
+H4213	HNcmsa	a little	un peu	un poco
+H3206	HNcmpc/Sp3fp	their young	leurs petits	sus crías
+Hb/H3605	HR/Ncmsc	is on all	est sur tous	está sobre todos
+H6978	HNcmsa	strength of	force de	fuerza de
+Hb/H7130	HR/Ncmsc/Sp3ms	within it	en son sein	en su interior
+H4931	HNcfsc/Sp1cs	my post	mon poste	mi puesto
+H3489	HNcfsa	a tent peg	un piquet de tente	una estaca de tienda
+Hl/H6728	HR/Ncmpa	to desert-dwellers	aux habitants du désert	a los habitantes del desierto
+Hl/H776	HRd/Ncbsa	the ground	le sol	el suelo
+Hb/H3050	HR/Np	is yahweh	est YHWH	es YHVH
+Hl/H905	HR/Ncmsa	only	seulement	solamente
+H842	HNp	asherah poles	poteaux d’Ashéra	postes de Aserá
+Hb/H7453	HR/Ncmsc/Sp3ms	his neighbor	son prochain	su prójimo
+Hb/H1697	HRd/Ncmsa	the word	la parole	la palabra
+H657	HNcmsa	nothing	rien	nada
+Hc/Hl/H3519	HC/R/Ncbsa	and glory	et gloire	y gloria
+Hl/H3605	HR/Ncmsc/Sp3mp	all of them	eux tous	todos ellos
+Hk/H369	HR/Ncmsa	as nothing	comme rien	como nada
+H657	HNcmsc	there not	il n’y a pas	no hay
+Hc/Hb/H3605	HC/R/Ncmsc	and will be on all	et sera sur tous	y estará sobre todos
+H5769	HNcmpa	antiquiti	antiquité	antigüedad
+Hd/H8653	HTd/Ncfsa	staggering	chancellement	tambaleo
+Hl/H68	HR/Ncfpc	stones of	pierres de	piedras de
+Hc/Hm/H5769	HC/R/Ncmsa	and from long ago	et depuis longtemps	y desde hace mucho
+H2220	HNcbsc/Sp3ms	his own arm	son propre bras	su propio brazo
+Hd/H4592	HTi/Ncmsa	too little	trop peu	demasiado poco
+Hc/Hl/H8416	HC/R/Ncfsa	and praise	et louange	y alabanza
+H2256	HNcmpa	labor-pains	douleurs de l’enfantement	dolores de parto
+H4723	HNcmsc	o hope of	ô espoir de	oh esperanza de
+H1516	HNp	valley of	vallée de	valle de
+Hc/H7701	HC/Ncmsa	and havoc	et dévastation	y devastación
+H3225	HNcfsc/Sp1cs	my right	ma droite	mi derecha
+Hl/H1116	HR/Ncfpc	high places of	hauts lieux de	lugares altos de
+Hd/H4133	HTd/Ncfsa	the yoke-bar	la barre du joug	la barra del yugo
+Hl/H4933	HR/Ncfsa	plunder	butin	botín
+H1121	HNcmpc	young of	petits de	crías de
+Hb/H5771	HR/Ncbsc/Sp3ms	for his own iniquity	pour sa propre faute	por su propia iniquidad
+Hl/H5771	HR/Ncbsc/Sp3mp	their iniquity	leur faute	su iniquidad
+Hc/Hb/H5439	HC/R/Ncbpc	and in surroundings of	et dans les environs de	y en los alrededores de
+Hl/H8416	HR/Ncfsa	praise	louange	alabanza
+Hd/H5631	HTd/Ncmpa	the court-officials	les officiers de cour	los funcionarios de la corte
+Hd/H4429	HTd/Ncmsa	the king	le roi	el rey
+Hl/H136	HR/Ncmpc/Sp1cs	of lord	du Seigneur	del Señor
+Hd/H120	HTd/Ncmsa	everyone	tout le monde	todo el mundo
+H1323	HNcfsc	of daughter of	de la fille de	de la hija de
+H4428	HNcmsc/Sp3mp	milcom	Milcom	Milcom
+H7237	HNp	rabbah of	Rabba de	Rabá de
+H5439	HNcbpc/Sp2fs	around you	autour de toi	a tu alrededor
+Hl/H2723	HR/Ncfpc	ruins of	ruines de	ruinas de
+Hc/H6735	HC/Ncmsa	and an envoy	et un envoyé	y un enviado
+Hc/H4284	HC/Ncfpc/Sp3ms	and his purposes	et ses desseins	y sus propósitos
+Hl/H7998	HR/Ncmsa	plunder	butin	botín
+Hl/H802	HR/Ncfpa	women	femmes	mujeres
+Hb/H5315	HR/Ncbsc/Sp3ms	by his self	par lui-même	por sí mismo
+Hc/Hm/H1803	HC/R/Ncfpc	and some of poor people of	et quelques pauvres de	y algunos pobres de
+Hl/H1004	HR/Ncmsc	belonged to house of	appartenait à la maison de	pertenecía a la casa de
+Hc/Hm/H8432	HC/R/Ncmsc/Sp3fs	and was from middle of it	et venait de son milieu	y venía de su interior
+Hc/H4639	HC/Ncmpc/Sp3mp	and their construction	et leur construction	y su construcción
+Hl/H7549	HRd/Ncmsa	the expanse	l’étendue	la expansión
+Hl/H1534	HRd/Ncmsa	the wheel	la roue	la rueda
+Hl/H5980	HR/Ncfsc/Sp3mp	were close by them	étaient près d’eux	estaban cerca de ellos
+H5439	HNcbpc/Sp3ms	are around him	sont autour de lui	están a su alrededor
+Hc/H4138	HC/Ncfpc/Sp2fs	and your birth	et ta naissance	y tu nacimiento
+H3667	HNp	merchants	marchands	mercaderes
+Hb/H6440	HR/Ncbpc/Sp2mp	your faces	vos visages	vuestros rostros
+Hm/H4714	HR/Np	since egypt	depuis l’Égypte	desde Egipto
+H5315	HNcbsc/Sp2fs	your self	toi-même	tú misma
+Hc/H319	HC/Ncfsc/Sp2fs	and your remainder	et ce qui te reste	y lo que te queda
+Hc/Hl/H3933	HC/R/Ncmsa	and mockery	et moquerie	y burla
+H776	HNcbsa	earth of	terre de	tierra de
+Hl/H957	HR/Ncmsa	prey	proie	presa
+Hl/H7716	HR/Ncbsa	and a sheep	et une brebis	y una oveja
+H6763	HNcbsa	side-chamber	chambre latérale	cámara lateral
+Hm/H376	HR/Ncmsa	from anyone	de qui que ce soit	de cualquiera
+Hb/H4740	HR/Ncmsc	was in corner of	était dans le coin de	estaba en la esquina de
+H5158	HNp	wadi	torrent	arroyo
+Hl/H5387	HRd/Ncmsa	will belong to the prince	appartiendra au prince	pertenecerá al príncipe
+H5439	HNcbpc/Sp2fs	are around you	sont autour de toi	están a tu alrededor
+Hl/H5079	HR/Ncfsa	an impure thing	une chose impure	una cosa impura
+Hd/H2691	HTd/Ncbpa	the courts	les parvis	los atrios
+Hd/H3342	HTd/Ncmpa	the wine-vats	les cuves	los lagares
+Hd/H2742	HTd/Np	decision	décision	decisión
+H5275	HNcfda	a pair of sandals	une paire de sandales	un par de sandalias
+Hl/H4325	HR/Ncmpc	waters of	eaux de	aguas de
+Hk/H2975	HR/Np	like river	comme un fleuve	como un río
+Hb/H3478	HR/Np	over israel	sur Israël	sobre Israel
+Hc/H3864	HC/Ngmpa	and libyans	et les Libyens	y los libios
+H776	HNcbsa	land of	pays de	tierra de
+Hc/H8643	HC/Ncfsa	and battle-cry	et cri de guerre	y grito de guerra
+Hd/Hl/H5769	HTi/R/Ncmsa	to forever	pour toujours	para siempre
+H4853	HNcmsa	oracle of	oracle de	oráculo de
+Hl/H6256	HR/Ncbpa	to times of	aux temps de	en tiempos de
+Hb/H2022	HRd/Ncmpa	the mountains	les montagnes	las montañas
+H6343	HNcmsc/Sp3mp	dread of them	la peur qu’ils inspirent	el terror que inspiran
+H4581	HNcmsc	is protection of	est la protection de	es la protección de
+Hl/H268	HR/Ncmsa	to backwards	en arrière	hacia atrás
+H5071	HNcfpc	freewill offerings of	offrandes volontaires de	ofrendas voluntarias de
+H821	HNcfpa	night-watches	veilles de la nuit	vigilias de la noche
+H5439	HNcbsa	are around	sont autour	están alrededor
+Hm/H6726	HR/Np	will be from zion	viendra de Sion	vendrá de Sion
+Hl/H7218	HR/Ncmsc/Sp1cs	my head	ma tête	mi cabeza
+Hl/H8088	HR/Ncmsc	to hearing of	aux oreilles de	a oídos de
+Hm/H5769	HR/Ncmsa	are from long ago	datent de longtemps	son de antaño
+Hb/H1870	HR/Ncbsa	way	chemin	camino
+H355	HNcfpa	does	biches	ciervas
+Hc/H7448	HC/Ncmsa	and halter	et licou	y cabestro
+H4209	HNcfpa	plots	complots	intrigas
+Hm/H8185	HR/Ncfpc	more than hairs of	plus que les cheveux de	más que los cabellos de
+Hc/H7047	HC/Ncmsa	and derision	et dérision	y escarnio
+Hl/H5439	HR/Ncbpc/Sp1cp	to those around us	à ceux qui nous entourent	a quienes nos rodean
+H5833	HNcfsc/Sh	a help	une aide	una ayuda
+H7799	HNcbpa	shoshannim	Shoshannim	Sosaním
+Hc/H2123	HC/Ncmsc	and moving creatures of	et les créatures qui se meuvent dans	y los seres que se mueven en
+H582	HNcmsa	a man	un homme	un hombre
+H4009	HNcmsa	trust of	confiance de	confianza de
+H430	HNcmpa	o god of	ô Dieu de	oh Dios de
+Hl/H2691	HR/Ncbpc	for courts of	pour les parvis de	por los atrios de
+H1952	HNcmsa	wealth of	richesse de	riqueza de
+H1870	HNcbsc/Sp3ms	his own way	son propre chemin	su propio camino
+Hl/H3605	HR/Ncmsc	every	chaque	cada
+H835	HNcmpc/Sp3ms	how blessed is he	heureux est-il	dichoso es
+H1870	HNcbsa	way of	chemin de	camino de
+Hc/H4986	HC/Ncmsc	and sweetness of	et douceur de	y dulzura de
+Hc/H3564	HC/Ncmsa	and a smelting furnace	et un four de fusion	y un horno de fundición
+H7453	HNcmsc/Sp3ms	from his friend	de son ami	de su amigo
+H5099	HNcmsa	is a roaring	est un rugissement	es un rugido
+Hk/H376	HR/Ncmsa	like a man of	comme un homme de	como un hombre de
+H1952	HNcmsa	enough	assez	suficiente
+H1248	HNcmsc	o son of	ô fils de	oh hijo de
+H6612	HNcmsa	is naive	est naïf	es ingenuo
+Hl/H1471	HRd/Ncmpa	the nations	les nations	las naciones
+H1320	HNcmsc/Sp3ms	his own flesh	sa propre chair	su propia carne
+Hd/Hl/H410	HTi/R/Ncmsa	to god	à Dieu	a Dios
+Hc/H1653	HC/Ncmsc	and shower of	et une averse de	y una lluvia de
+Hb/H355	HR/Ncfpc	by does of	par les biches de	por las ciervas de
+Hd/H6752	HTd/Ncmpa	the shadows	les ombres	las sombras
+H8181	HNcmsc/Sp2fs	your hair	tes cheveux	tu cabello
+Hd/H5795	HTd/Ncfpa	she-goats	chèvres	cabras
+Hs/H3605	HTr/Ncmsc/Sp3mp	that all of them	qu’eux tous	que todos ellos
+Hk/H6400	HR/Ncfsc	is like slice of	est comme une tranche de	es como una rodaja de
+Hl/H1730	HR/Ncmsc/Sp1cs	belong to my lover	appartiennent à mon bien-aimé	pertenecen a mi amado
+H3618	HNcfpc/Sp3fs	her daughters-in-law	ses belles-filles	sus nueras
+H2994	HNcfsc/Sp2fs	your sister-in-law	ta belle-sœur	tu cuñada
+H3618	HNcfsc/Sp3fs	her daughter-in-law	sa belle-fille	su nuera
+Hl/H120	HRd/Ncmsa	belongs to humankind	appartient à l’humanité	pertenece a la humanidad
+Hs/H4428	HTr/Ncmsc/Sp2fs	that your king	que ton roi	que tu rey
+Hl/H3605	HRd/Ncmsa	for everything	pour tout	para todo
+Hb/H6738	HR/Ncmsa	is a shade	est une ombre	es una sombra
+H7983	HNcmsa	is mastery	est la maîtrise	es el dominio
+Hd/H3605	HTd/Ncmsa	all	le tout	el todo
+H4592	HNcmsa	were few	étaient peu nombreux	eran pocos
+H8447	HNcmsc	turn of	tour de	turno de
+Hc/H7998	HC/Ncmsc/Sp3mp	and their spoil	et leur butin	y su botín
+Hc/Hd/H5892	HC/Td/Ncfsa	and the city of	et la ville de	y la ciudad de
+Hl/H3064	HRd/Ngmpa	belonged to the jews	appartenait aux Juifs	pertenecía a los judíos
+Hm/H8269	HR/Ncmpc	one of officials of	un des officiers de	uno de los funcionarios de
+Hb/H3605	HR/Ncmsc	were in every	étaient dans chaque	estaban en cada
+Hc/H4916	HC/Ncmsc	and sending of	et l’envoi de	y el envío de
+Hc/H2220	HC/Ncbpc	and forces of	et les forces de	y las fuerzas de
+H3779	ANgmpc/Sp1cs	chaldeans the	les Chaldéens	los caldeos
+H4430	ANcmsa	king	roi	rey
+Hc/H4406	AC/Ncfsd/Td	and matter the	et l’affaire	y el asunto
+H1321	ANcmsd/Td	flesh	chair	carne
+Hl/H3606	ATo/Ncmsc	all	tous	todos
+Hc/H1882	AC/Ncfsd/Td	and decree the	et le décret	y el decreto
+Hl/H1005	AR/Ncmsc/Sp3ms	to his house	à sa maison	a su casa
+Hc/H1370	AC/Ncfsd/Td	and power	et puissance	y poder
+Hb/H8065	AR/Ncmpd/Td	in heavens the	dans les cieux	en los cielos
+Hl/H6755	AR/Ncmsd/Td	image the	la statue	la estatua
+H3606	ANcmsd/Td	everything	tout	todo
+H2917	ANcmsd/Td	clay the	l’argile	la arcilla
+Hl/H324	ATo/Ncmpd/Td	satraps the	les satrapes	los sátrapas
+Hm/H310	HR/R	from after	loin de	lejos de
+Hm/H369	HR/Tn	from not	faute de	por falta de
+H3966	HD	muchness	à l’extrême	en extremo
+Hm/Hl/H4605	HR/R/D/Sd	from to above	par le haut	por arriba
+H7227	HAamsa	numerous	en grand nombre	en gran número
+Hb/H3808	HR/Tn	with not	sans	sin
+H7227	HAamsa	much	en abondance	en abundancia
+H2088	HPdxms	is this	est-ce	es esto
+H884	HAcfsa	sheba	Schéba	Seba
+H4136	HR	front of	devant	delante de
+H413	HR/Sp3fs	her into	vers elle	a ella
+H428	HPdxcp	are these	sont ceux-ci	son estos
+H2416	HAamsa	by life of	par la vie de	por la vida de
+H369	HTn/Sp3ms	not he	il ne… pas	él no
+H259	HAcfsa	one time	une fois	una vez
+H1889	HTj	aha	ah !	¡ajá!
+H2005	HTm/Sp3mp	there they	les voici	ahí están
+H259	HAcmsa	one portion	une part	una porción
+H259	HAcmsa	one of	l’un de	uno de
+H8147	HAcmdc	two of	deux de	dos de
+H7227	HAafsa	much	en abondance	en abundancia
+Hm/H5921	HR/R	from over	de dessus	de encima de
+Hb/H2063	HR/Pdxfs	by this	par ceci	por esto
+H994	HTe	pardon me	pardon	perdón
+Hc/H7227	HC/Aamsc	and great of	et riche en	y abundante en
+H1994	APp3mp	them	eux	ellos
+Hc/H3809	AC/Tn	and not	et non	y no
+Hc/H5921	HC/R	and were with	et étaient avec	y estaban con
+H1931	HPp3fs	is it	est-ce	es esto
+H1931	HPp3ms	is he	est-ce	es
+H5750	HD/Sp3ms	still he	il est encore	aún está
+H1931	HPp3ms	am he	c’est moi	soy yo
+Hb/H6862	HRd/Aamsa	when it was distress	dans la détresse	en la angustia
+H369	HTn/Sp3mp	not they	ils ne… pas	ellos no
+H3808	HTn	who not	qui ne… pas	que no
+H5921	HR	since	puisque	puesto que
+H369	HTn/Sp3ms	not is he	il n’est pas	no está
+H8478	HR/Sp3fs	its in place	à sa place	en su lugar
+H2491	HAampa	those slain	les victimes	las víctimas
+Hd/H7969	HTd/Acmsa	the three	les trois	los tres
+Hm/H310	HR/R/Sp3ms	from after him	loin de lui	lejos de él
+Hl/H5048	HR/R	to before	devant	ante
+Hc/Hd/H314	HC/Td/Aampa	and latter	et derniers	y últimos
+Hd/H411	HTd/Pdxcp	these	ceux-ci	estos
+H7387	HD	empty	les mains vides	con las manos vacías
+Hb/H259	HR/Acmsc	in one of	dans l’un de	en uno de
+H854	HR	is with	est avec	está con
+H834	HTr	is that which	c’est ce que	es lo que
+H369	HTn/Sp2ms	not you	tu ne… pas	tú no
+H8478	HR	were under	étaient sous	estaban debajo de
+Hm/H8543	HR/D	from yesterday	depuis hier	desde ayer
+H834	HTr	one whom	celui que	aquel a quien
+H369	HTn/Sp1cs	not i	je ne… pas	yo no
+Hm	HR/Sp3mp	any of them	l’un d’eux	cualquiera de ellos
+Hb/H6242	HR/Acbpa	on day twenty	le jour vingt	el día veinte
+Hb/H7223	HRd/Aafsa	at the first	d’abord	primero
+H5921	HR	was at	se trouvait à	estaba en
+H6249	HAobpc	one plus	un plus	uno más
+H2623	HAampc/Sp3ms	his faithful people	ses fidèles	sus fieles
+H1339	HAcfsa	-sheba	Schéba	Seba
+H2896	HAamsa	he is good	il est bon	es bueno
+H479	APdxmp	these	ceux-ci	estos
+H2896	HAamsa	it was good	c’était bon	era bueno
+Hl	HR/Sp3fs	her belonged to	lui appartenait	le pertenecía
+H5921	HR	is at	se trouve à	está en
+H408	HTn	may not it be	qu’il n’en soit pas ainsi	que no sea así
+H7153	HAcfsa	arba	Arba	Arba
+Hk/H8543	HR/D	as yesterday	comme hier	como ayer
+H7451	HAafsa	wild	sauvage	salvaje
+H7227	HAamsa	enough	assez	basta
+Hb/H7223	HRd/Aamsa	in the first month	au premier mois	en el primer mes
+H7273	HAamsa	foot soldiers	fantassins	soldados de a pie
+H4480	HR	any of	une partie de	parte de
+H1931	HPp3ms	is it	est-ce	es esto
+H3373	HAampc	those fearing	ceux qui craignent	los que temen
+Hm/H4136	HR/R	from in front of	de devant	de delante de
+Hl/H4310	HR/Ti	belongs to whom	à qui appartient	a quién pertenece
+H8478	HR	was under	était sous	estaba debajo de
+Hc/Hm/H853	HC/R/To	and from with	et d’auprès de	y de parte de
+Hd/H2572	HTd/Acbpa	the fifty	la cinquantième	el quincuagésimo
+H996	HR	was between	était entre	estaba entre
+Hl/H4295	HR/D	downwards	vers le bas	hacia abajo
+H5081	HAampa	noble people	nobles	nobles
+Hd/H3233	HTd/Aafsa	south	du sud	del sur
+H6184	HAampa	ruthless people	gens impitoyables	despiadados
+Hb/H369	HR/Tn	when there not	quand il n’y a pas	cuando no hay
+Hk/H259	HR/Acmsa	as one	ensemble	juntos
+Hc/H3652	AC/D	and as follows	et ainsi	y así
+H5943	AAamsd/Td	most high the	le Très-Haut	el Altísimo
+H629	AD	diligently	avec diligence	con diligencia
+H3967	HAcfsc	one hundred	cent	cien
+Hb/H3966	HR/D	with muchness	abondamment	en abundancia
+Hm/H6996	HR/Aamsa	from small	du plus petit	desde el menor
+H5921	HR/Sp3fs	at it	près de là	junto a ese lugar
+Hd/H259	HTd/Acfsa	the one	l’une	la una
+Hl/H8147	HR/Acmdc	to two	à deux	a dos
+H3651	HTm	right	juste	acertado
+H7227	HAamsa	many	en grand nombre	en gran número
+Hl/H8147	HR/Acfdc	for two	pour deux	para dos
+Hm/Hl/H4295	HR/R/D	from to downwards	par le bas	por abajo
+H369	HTn/Sp3ms	not it	il ne… pas	no
+H7186	HAamsc	stiff of	raide de	duro de
+Hc/H2568	HC/Acfsa	and was five	et mesurait cinq	y medía cinco
+H6918	HAamsa	am holy	je suis saint	soy santo
+H5921	HR	were at	se trouvaient à	estaban en
+Hl/H259	HR/Acmsa	to one	à un	a uno
+H259	HAcfsa	one of	l’une de	una de
+Hm/H310	HR/R/Sp1cs	from after me	loin de moi	lejos de mí
+Hc/H2009	HC/Tm/Sp3mp	and there they	et les voilà	y ahí están
+Hb/H7223	HRd/Aafsa	at the former time	autrefois	en otro tiempo
+Hc/H2416	HC/Aamsa	and by life of	et par la vie de	y por la vida de
+H5973	HR	is with	est avec	está con
+H7652	HAcfsa	sheba	Schéba	Seba
+Hd/H7970	HTd/Acbpa	the thirty	les trente	los treinta
+Hd/H1368	HTd/Aampa	the mighty men	les vaillants	los valientes
+H2009	HTm/Sp3mp	there they	les voici	ahí están
+H3651	HTm	is thus	c’est ainsi	es así
+H2896	HAamsa	it is good	c’est bon	es bueno
+H4480	HR	since	depuis	desde
+H4616	HR/Sp1cs	my for own sake	pour moi-même	por mí mismo
+H2611	HAamsa	godless	impie	impío
+H6041	HAampa	afflicted people	affligés	afligidos
+H6223	HAamsa	a rich person	un riche	un rico
+H3373	HAampc/Sp3ms	those fearing him	ceux qui le craignent	los que lo temen
+H5921	HR/Sp1cs	me	me	me
+Hb	AR/Sp3ms	at it	à ce	en ese
+H479	APdxcp	these	ceux-ci	estos
+H3969	AAcbsa	one hundred	cent	cien
+H2896	HAafsc	was good of	était belle d’	era hermosa de
+Hk/H259	HR/Acmsc	like one	comme un	como uno
+Hl/H4310	HR/Ti	belong to whom	à qui appartiennent	a quién pertenecen
+Hb/H2063	HR/Pdxfs	in this	en ceci	en esto
+Hl/H834	HR/Tr	to the one who	à celui qui	al que
+Hc/H2005	HC/Tm/Sp3mp	and there they	et les voici	y ahí están
+Hk/H259	HR/Acmsc	like one of	comme l’un de	como uno de
+H2416	HAamsa	living thing	être vivant	ser vivo
+H8478	HR/Sp3ms	his in place	à sa place	en su lugar
+H2670	HAamsa	a free person	un homme libre	un hombre libre
+H7969	HAcfsa	three things	trois choses	tres cosas
+Hm/H8147	HR/Acmdc	from two	de deux	de dos
+H3795	HAamsa	pressed	pressé	prensado
+H834	HTr	is one who	est celui qui	es quien
+Hc/H6242	HC/Acbpa	and was twenty	et mesurait vingt	y medía veinte
+Hd/H314	HTd/Aamsa	latter	dernier	último
+H3515	HAamsa	massive	énorme	enorme
+H8033	HD	were there	étaient là	estaban allí
+Hk/H428	HR/Pdxcp	like these things	comme ces choses	como estas cosas
+Hl/H834	HR/Tr	to the one whom	à celui que	a aquel a quien
+Hl/H259	HR/Acfsa	to one	à une	a una
+H505	HAcbpc	families of	familles de	familias de
+H408	HTn	do not	ne… pas	no
+Hl/H5048	HR/R/Sp1cs	to before me	devant moi	ante mí
+Hk/H834	HR/Tr	since	puisque	puesto que
+Hl/H7651	HR/Acmsc	for seven	pour sept	para siete
+H8478	HR	is under	est sous	está debajo de
+H369	HTn/Sp2mp	not you	vous ne… pas	vosotros no
+Hb/H314	HRd/Aafsa	at the last	à la fin	al final
+Hb/H259	HR/Acfsc	in one of	dans l’une de	en una de
+H3808	HTn	is not	n’est pas	no es
+H2491	HAamsa	one slain	un mort	un muerto
+Hc/H637	HC/D	and indeed	et même	e incluso
+H8482	HAafsa	lowest	au plus profond	en lo más profundo
+Hb/H5750	HR/D	in yet	d’ici	dentro de
+Hi/H369	HTi/Tn	is there not	n’y a-t-il pas	no hay
+H2063	HPdxfs	this thing	cette chose	esta cosa
+Hk/Hb/H7223	HR/Rd/Aafsa	as at the former time	comme autrefois	como antes
+H5973	HR	was with	était avec	estaba con
+H2005	HTm/Sp2ms	here you	te voici	aquí estás
+Hl/H6441	HR/D	to within	vers l’intérieur	hacia dentro
+H577	HTj	i beg you	je t’en prie	te ruego
+Hc/H259	HC/Acfsa	and one plus	et un plus	y uno más
+H5921	HR	is over	est au-dessus de	está sobre
+Hm	HR/Sp3mp	some of them	certains d’entre eux	algunos de ellos
+H2670	HAampa	free people	gens libres	personas libres
+Hl/H702	HR/Acmsc/Sp3mp	belonged to four of them	appartenaient aux quatre	pertenecían a los cuatro
+Hd/H6931	HTd/Aamsa	eastern	oriental	oriental
+H8482	HAafpa	lowest parts	les profondeurs	las profundidades
+H2587	HAamsa	is gracious	est bienveillant	es bondadoso
+H5237	HAafsa	a foreign woman	une étrangère	una extranjera
+H7229	AAamsa	great	grand	grande
+H7690	AAamsa	exceedingly	extrêmement	sumamente
+H4101	APfxbs	what	ce qui	lo que
+Hc/H431	AC/Tm	and lo	et voici	y he aquí
+Hc/H607	AC/Pp2ms	and you	et toi	y tú
+Hc/H718	AC/Tm	and lo	et voici	y he aquí
+H6236	AAcbsa	ten	dix	diez
+H259	HAcmpa	one	les mêmes	las mismas
+Hb/H834	HR/Tr	at where	là où	donde
+H589	HPp1cs	me	moi	a mí
+Hl/H8147	HR/Acmdc	two	deux	dos
+Hb/H3967	HR/Acbsa	for a hundred	pour cent	por cien
+Hd/H2491	HTd/Aampa	the ones slain	les morts	los muertos
+Hb/H834	HR/Tr	in that	parce que	porque
+H259	HAcmsa	is one	est un	es uno
+H996	HR/Sp3mp	was between them	était entre eux	estaba entre ellos
+H3644	HR/Sp2ms	as you	comme toi	como tú
+Hl	HR/Sp2mp	will belong to you	vous appartiendra	os pertenecerá
+H3515	HAamsa	numerous	en grand nombre	en gran número
+H310	HR/Sp3fs	her behind	derrière elle	detrás de ella
+Hc/H8033	HC/D	and were there	et étaient là	y estaban allí
+H996	HR	is between	est entre	está entre
+H2572	HAcbpa	fifties	groupes de cinquante	grupos de cincuenta
+Hl/H7969	HR/Acmsc	to three	à trois	a tres
+Hl/H8337	HR/Acmsc	for six	pour six	para seis
+H8478	HR	will be under	sera sous	estará debajo de
+H2568	HAcfsa	five of	cinq de	cinco de
+Hd/H7020	HTd/Aafsa	outermost	la plus extérieure	la más externa
+H4480	HR/Sp3fs	some of it	une partie	parte de ello
+Hk/H7969	HR/Acmsc	about three	environ trois	unos tres
+H577	HTe	i beg you	je t’en prie	te ruego
+Hk/H7223	HRd/Aampa	like the former tablets	comme les premières tables	como las primeras tablas
+H369	HTn/Sp3fs	not it	elle ne… pas	no
+Hl	HR/Sp3fs	her belongs to	lui appartient	le pertenece
+Hc/H1973	HC/D	and onwards	et au-delà	y en adelante
+Hb/H8672	HR/Acmsa	on day nine	le neuvième jour	el día nueve
+H7651	HAcfsa	sevenfold	sept fois	siete veces
+H3632	HAamsa	a whole offering	une offrande entière	una ofrenda completa
+Hd/H7126	HTd/Aamsa	approaching	qui approche	que se acerca
+H5750	HD/Sp3ms	still it	c’est encore	es todavía
+H3967	HAcbsc	were one hundred	étaient cent	eran cien
+H5704	HR	is to	va jusqu’à	llega hasta
+Hi/H552	HTi/D	really	vraiment	de veras
+H5921	HR/Sp3ms	at it	là	allí
+Hd/H4751	HTd/Aampa	bitter things	choses amères	cosas amargas
+Hk/H6996	HRd/Aamsa	as the small	comme le petit	como el pequeño
+Hk/H1419	HRd/Aamsa	as the great	comme le grand	como el grande
+Hd/H314	HTd/Aamsa	western	occidental	occidental
+Hc/H7227	HC/Aamsa	and numerous	et en grand nombre	y en gran número
+H259	HAcmsa	one person	une personne	una persona
+Hl	HR/Sp3ms	for itself	pour lui-même	para sí mismo
+Hc/H428	HC/Pdxcp	and these men	et ces hommes	y estos hombres
+H5973	HR	were near	étaient près de	estaban cerca de
+H7273	HAamsa	on foot	à pied	a pie
+H3967	HAcbsa	were one hundred	étaient cent	eran cien
+H854	HR	was with	était avec	estaba con
+H3426	HTm	there is	il y a	hay
+H5921	HR	be on	être sur	estar sobre
+Hb/H5750	HR/D	while still	tandis qu’encore	mientras aún
+H428	HPdxcp	are these things	sont ces choses	son estas cosas
+H7227	HAamsc	great of	riche en	abundante en
+Hl/Hm/H7350	HR/R/Aamsa	from distant time	depuis longtemps	desde antaño
+H2108	HR/Sp2ms	except you	sauf toi	excepto tú
+H5696	HAamsa	round	rond	redondo
+Hc/H310	HC/R	and was after	et ce fut après	y fue después de
+H3368	HAafpa	costly	précieuses	costosas
+H369	HTn	is there not	n’y a-t-il pas	no hay
+Hc/Hl/H1115	HC/R/Tn	and to not	et pour ne pas	y para no
+H639	HTa	anger	colère	ira
+Hl	HR/Sp3ms	itself	lui-même	sí mismo
+H117	HAamsa	majestic	majestueux	majestuoso
+Hd/H7223	HTd/Aafpa	the former things	les choses passées	las cosas pasadas
+H859	HPp2ms	o you	ô toi	oh tú
+Hl/H259	HR/Acmsa	belonged to one	appartenait à un	pertenecía a uno
+Hc/H4481	AC/R	and from	et de	y de
+H369	HTn	which there not	où il n’y a pas	donde no hay
+H1419	HAamsa	will be great	sera grand	será grande
+Hb/H2568	HR/Acmsa	on day five	le cinquième jour	el día cinco
+H5921	HR	was above	était au-dessus de	estaba por encima de
+H8478	HR/Sp3ms	under it	en dessous	debajo de ello
+H6184	HAampc	ruthless ones of	les impitoyables de	los despiadados de
+Hl/H702	HR/Acfsa	to four	à quatre	a cuatro
+H3967	HAcbpa	hundred cubits	cent coudées	cien codos
+Hc/H3967	HC/Acbda	and two hundred cubits	et deux cents coudées	y doscientos codos
+Hc/Hm	HC/R/Sp3mp	and some of them	et certains d’entre eux	y algunos de ellos
+H2587	HAamsa	gracious	bienveillant	bondadoso
+H2013	HTj	hush	silence !	¡silencio!
+H314	HAamsa	later	ultérieur	posterior
+Hc/H369	HC/Tn/Sp3ms	and there not is it	et il n’y en a pas	y no lo hay
+H5921	HR	is towards	est tourné vers	está orientado hacia
+H6041	HAamsa	am poor	je suis pauvre	soy pobre
+H3373	HAamsc	fearing	qui craint	que teme
+H1343	HAampa	proud people	orgueilleux	orgullosos
+H1368	HAamsc	mighty of	puissant en	poderoso en
+H3477	HAampc	people upright of	ceux qui sont droits de	los rectos de
+Hl/H7934	HR/Aampc/Sp1cp	to our neighbors	à nos voisins	a nuestros vecinos
+H7451	HAamsa	an evil person	un méchant	un malvado
+H5081	HAamsa	a noble person	un noble	un noble
+H312	HAampa	others	autres	otros
+H2005	HTm/Sp2fs	here you	te voici	aquí estás
+H1932	APp3fs	it	cela	eso
+H409	ATn	may not	ne… pas	no
+H317	AAafsa	another	autre	otra
+H586	APp1cp	we	nous	nosotros
+H703	AAcbsa	four	quatre	cuatro
+Hc/H5705	AC/R	and until	et jusqu’à	y hasta
+H6922	AAampa	holy	saints	santos
+Hl/H369	HR/Tn	to there not	sans	sin
+Hm/H428	HR/Pdxcp	from these	de ceux-ci	de estos
+Hc/Hm/H428	HC/R/Pdxcp	and from these	et de ceux-ci	y de estos
+H2009	HTm/Sp2fs	here you	te voici	aquí estás
+H3173	HAamsc/Sp2ms	your only son	ton fils unique	tu hijo único
+Hl/H834	HR/Tr	to that which	à ce qui	a lo que
+Hi/H8478	HTi/R	in place of	à la place de	en lugar de
+H996	HR/Sp3ms	between himself	entre lui	entre él
+H6124	HAampa	striped ones	les rayés	los rayados
+H5348	HAampa	speckled ones	les tachetés	los moteados
+H834	HTr	anyone whom	quiconque	cualquiera a quien
+H8147	HAcmdc/Sp1cp	two of us	nous deux	nosotros dos
+Hm/H1973	HR/D	from beyond	d’au-delà de	de más allá de
+H681	HR/Sp1cs	beside me	à côté de moi	junto a mí
+H5168	HPp1cp	we	nous	nosotros
+H577	HTe	we beg you	nous t’en prions	te rogamos
+Hb/H6224	HRd/Aomsa	in the tenth month	au dixième mois	en el décimo mes
+H7227	HAamsa	is numerous	est nombreux	es numeroso
+H2063	HPdxfs	is this	est-ce	es esto
+H6235	HAcmpa	tens	dizaines	decenas
+Hl/H2670	HRd/Aamsa	to free person	à un homme libre	a un hombre libre
+H8147	HAcmda	twofold	double	doble
+H312	HAamsa	another person	une autre personne	otra persona
+Hl/H8147	HR/Acmda	for two plus	pour deux plus	por dos más
+H3967	HAcbsa	will be one hundred	seront cent	serán cien
+H3632	HAamsc	an entirety of	la totalité de	la totalidad de
+H2450	HAamsc	person skillful of	habile en	hábil en
+Hc/H2587	HC/Aamsa	and gracious	et bienveillant	y bondadoso
+Hc/H702	HC/Acfsa	and was four	et mesurait quatre	y medía cuatro
+Hl/H8147	HR/Acmdc	for two	pour deux	para dos
+Hd/H2931	HTd/Aamsa	the unclean thing	la chose impure	la cosa impura
+Hc/Hl/H428	HC/R/Pdxcp	and to these	et à ceux-ci	y a estos
+H125	HAafsa	reddish	rougeâtre	rojiza
+H3544	HAafsa	is dull	est terne	está apagada
+H259	HAcmsa	one bird	un oiseau	un ave
+H5787	HAamsa	a blind person	un aveugle	un ciego
+H5687	HAamsa	leafy	feuillu	frondoso
+H3465	HAamsa	old harvest	ancienne récolte	cosecha anterior
+Hl/H8147	HR/Acfdc	to two	à deux	a dos
+H2931	HAamsa	unclean thing	chose impure	cosa impura
+Hb/H7223	HRd/Aafsa	at the first time	la première fois	la primera vez
+H4480	HR	were from	venaient de	venían de
+H428	HPdxcp	these men	ces hommes	estos hombres
+Hd/H7131	HTd/Aamsa	person approaching	celui qui s’approche	el que se acerca
+Hl	HR/Sp2ms	will belong to you	t’appartiendra	te pertenecerá
+H5081	HAampc	noble people of	nobles de	nobles de
+Hm/H428	HR/Pdxcp	more than these	plus que ceux-ci	más que estos
+Hd/H4084	HTd/Aafsa	the midianite woman	la Madianite	la madianita
+H2491	HAampc/Sp3mp	their slain ones	leurs morts	sus muertos
+H834	HTr	are those whom	sont ceux que	son aquellos a quienes
+Hl	HR/Sp3ms	will belong to him	lui appartiendra	le pertenecerá
+H587	HPp1cp	are we	sommes-nous	somos nosotros
+Hc/Hd/H2889	HC/Td/Aamsa	and the clean	et ce qui est pur	y lo limpio
+Hd/H2491	HTd/Aamsa	the one slain	la victime	la víctima
+H386	HAamsa	ever-flowing	au cours permanent	de caudal permanente
+Hm/H5048	HR/R	from in front	de devant	de delante
+H2416	HAampa	will be alive	seront en vie	estarán vivos
+Hb/H3808	HR/Tn	by not	par ce qui n’est pas	con lo que no es
+H5750	HD	is still more	il y a encore plus	hay aún más
+Hd/H7451	HTd/Aampa	harmful	nuisibles	dañinos
+H4480	HR/Sp1cs	more than i	plus que moi	más que yo
+Hm/H834	HR/Tr	more than those whom	plus que ceux que	más que aquellos a quienes
+H310	HR/Sp3ms	behind it	derrière cela	detrás de ello
+H8478	HR/Sp3mp	their in place	à leur place	en su lugar
+H1419	HAafsa	loud	forte	fuerte
+Hk/H7970	HR/Acbpa	about thirty	environ trente	unos treinta
+H2030	HAafsa	will be pregnant	sera enceinte	estará embarazada
+H4480	HR/Sp3fs	her more than	plus qu’elle	más que ella
+Hb/H834	HR/Tr	in where	là où	donde
+H5227	HR	opposite	en face de	frente a
+H408	HTn	may you not	que tu ne… pas	que no
+H854	HR	were with	étaient avec	estaban con
+Hd/H8484	HTd/Aafsa	middle	du milieu	de en medio
+Hb/H505	HR/Acbpc/Sp3ms	his thousands	ses milliers	sus millares
+H6423	HPf	a certain one	un certain	un tal
+Hk/H702	HR/Acfsa	about four	environ quatre	unos cuatro
+Hm/H4480	HR/Sp2mp	any of you	l’un d’entre vous	cualquiera de vosotros
+Hb	HR/Sp3mp	at them	auprès d’eux	junto a ellos
+H3651	HD	is so	c’est ainsi	es así
+Hm/H310	HR/R/Sp3mp	from after them	loin d’eux	lejos de ellos
+H3651	HTm	is so	c’est ainsi	es así
+Hk/H834	HR/Tr	was just as	était exactement comme	era tal como
+H1368	HAampa	are warriors	sont des guerriers	son guerreros
+H7909	HAamsa	robbed of cubs	sans ses petits	sin sus crías
+Hl/H328	HR/D	to gentleness	doucement	suavemente
+Hl/H5048	HR/R/Sp1cs	are to before me	sont devant moi	están ante mí
+H6141	HAamsa	a perverse person	un pervers	un perverso
+H8549	HAamsa	a blameless person	un homme intègre	un hombre íntegro
+Hc/H2638	HC/Aamsc	and one lacking of	et celui qui manque de	y el que carece de
+Hc/Hd/H1368	HC/Td/Aampa	and the mighty men	et les vaillants	y los valientes
+Hd/H259	HTd/Acmsa	the one calf	l’un des veaux	uno de los becerros
+H7910	HAamsa	drunken	ivre	ebrio
+H3644	HR/Sp1cs	as me	comme moi	como yo
+Hd/H2416	HTd/Aamsa	the living one	le vivant	el viviente
+Hc/H7970	HC/Acbpa	and was thirty	et mesurait trente	y medía treinta
+Hm/H6441	HR/D	from within	de l’intérieur	desde dentro
+H3967	HAcbsa	was one hundred	était de cent	era de cien
+H2572	HAcbpa	a fifty	une cinquantaine	una cincuentena
+Hc/H2572	HC/Acbpc/Sp3ms	and his fifty men	et ses cinquante hommes	y sus cincuenta hombres
+H3372	HAampa	fearing	qui craignent	que temen
+Hc/H369	HC/Tn/Sp3mp	and not they	et ils ne… pas	y ellos no
+Hb/H8147	HR/Acfdc	in two	en deux	en dos
+Hb/H7651	HR/Acmsa	on day seven	le septième jour	el día siete
+Hb/H7970	HR/Acbpa	in thirty	en l’an trente	en el año treinta
+Hl/H7969	HR/Acmsc	three	trois	tres
+H413	HR/Sp3ms	him	lui	él
+H5921	HR	will be over	sera au-dessus de	estará sobre
+H6041	HAafsa	o afflicted one	ô affligée	oh afligida
+Hm/H702	HR/Acfsa	from four	des quatre	de los cuatro
+Hc/H7138	HC/Aamsa	and is near	et est proche	y está cerca
+H7031	HAamsa	swift	rapide	veloz
+Hc/H369	HC/Tn/Sp3ms	and there not will be it	et il n’y en aura pas	y no lo habrá
+H6771	HAamsa	thirsty	assoiffé	sediento
+Hi/H2063	HTi/Pdxfs	is this	est-ce	es esto
+Hk/H7910	HRd/Aamsa	like drunkard	comme un ivrogne	como un borracho
+H8478	HR/Sp3ms	its in place	à sa place	en su lugar
+H5889	HAafsa	weary	lasse	cansada
+H47	HAampa	mighty bulls	taureaux puissants	toros fuertes
+Hl	HR/Sp3fs	for itself	pour elle-même	para sí misma
+H7223	HAamsa	am first	je suis le premier	soy el primero
+H972	HAamsc/Sp1cs	my chosen one	mon élu	mi elegido
+Hm/H1107	HR/R/Sp1cs	except me	sauf moi	excepto yo
+H4616	HR/Sp2mp	your for sake	pour vous	por vosotros
+H2108	HR/Sp1cs	besides me	en dehors de moi	fuera de mí
+H5750	HD	am yet	je suis encore	todavía estoy
+Hl/H3039	HR/Aamsc/Sp1cs	to my beloved one	à mon bien-aimé	a mi amado
+H8147	HAcfda	two things	deux choses	dos cosas
+H2416	HAampa	living people	les vivants	los vivos
+H6662	HAamsa	righteous one	juste	justo
+Hb/H3808	HR/Tn	for not	pour ne pas	por no
+H1419	HAampa	great people	les grands	los grandes
+H5921	HR	am on	je suis sur	estoy sobre
+Hc/Hd/H7350	HC/Td/Aampa	and far	et au loin	y lejos
+Hm/H7350	HR/Aamsa	from a distant land	d’un pays lointain	de una tierra lejana
+H605	HAamsa	is incurable	est incurable	es incurable
+Hc/Hm/H369	HC/R/Tn	and from not	et faute de	y por falta de
+H3119	HD	daytime	pendant le jour	durante el día
+Hm/H4605	HR/D	was from above	venait d’en haut	venía de arriba
+H7961	HAamsa	at ease	tranquille	tranquilo
+Hk/H2088	HR/Pdxms	is like this one	est comme celui-ci	es como este
+Hl	HR/Sp3ms	will belong to it	lui appartiendra	le pertenecerá
+Hl/H312	HR/Aampa	to others	à d’autres	a otros
+Hl/H702	HR/Acmsc/Sp3fp	belonged to four of them	appartenaient aux quatre	pertenecían a las cuatro
+H8147	HAcfda	two wings	deux ailes	dos alas
+H681	HR/Sp3mp	beside them	à côté d’eux	junto a ellos
+Hc/Hl/H4295	HC/R/D	and downwards	et vers le bas	y hacia abajo
+H2491	HAampc/Sp2mp	your slain ones	vos morts	vuestros muertos
+H413	HR	am against	je suis contre	estoy contra
+H5903	HAamsa	nakedness	nudité	desnudez
+H8217	HAafsa	lowly	humble	humilde
+H3847	HAampc	clothed of	vêtus de	vestidos de
+Hb/H8147	HR/Acfdc	in two plus	en deux plus	en dos más
+Hc/H413	HC/R	and were to	et étaient vers	y estaban hacia
+H5048	HR	was before	était devant	estaba ante
+H505	HAcbsa	a thousand cubits	mille coudées	mil codos
+H1368	HAampc/Sp2ms	your warriors	tes guerriers	tus guerreros
+Hl	HR/Sp3fs	itself	elle-même	sí misma
+H2088	HPdxms	was this	c’était ceci	era esto
+H7758	HAamsa	barefoot	pieds nus	descalzo
+H3373	HAampc	o those fearing	ô vous qui craignez	vosotros que teméis
+H7183	HAafpa	attentive	attentives	atentas
+Hc/H2623	HC/Aampc/Sp2ms	and your faithful people	et tes fidèles	y tus fieles
+H5273	HAamsa	pleasant	agréable	agradable
+H2205	HAampa	old people	anciens	ancianos
+H6662	HAampa	o righteous people	ô justes	oh justos
+H2655	HAampc	people desirous of	ceux qui désirent	los que desean
+Hl/H6662	HRd/Aamsa	to the righteous	au juste	al justo
+H4106	HAamsa	skilled	habile	hábil
+H2742	HAampa	diligent people	gens diligents	personas diligentes
+H3684	HAamsa	is a fool	est un insensé	es un necio
+Hc/H854	HC/R	and is with	et est avec	y está con
+H2611	HAamsa	a godless person	un impie	un impío
+H2638	HAamsc	is lacking of	manque de	carece de
+Hc/H369	HC/Tn	and nothing	et rien	y nada
+H6175	HAamsa	a sensible person	un homme avisé	un hombre sensato
+H7451	HAampa	evil people	méchants	malvados
+H2491	HAampa	slain ones	les morts	los muertos
+H681	HR/Sp3ms	beside him	à côté de lui	junto a él
+Hl/H3808	HR/Tn	to not	pour ne pas	para no
+H259	HAcfsa	is one	est une	es una
+Hd/H3303	HTd/Aafsa	o beautiful one	ô ma belle	oh hermosa
+Hm/H1157	HR/R	from behind	de derrière	desde atrás
+Hs/H1571	HTr/D	that also	que cela aussi	que también
+H7227	HAamsa	was much	était en abondance	era mucho
+H5974	AR	is with	est avec	está con
+Hc/H3705	AC/D	and now	et maintenant	y ahora
+H2298	AAcmsa	one	un	uno
+H4481	AR/Sp3fp	some of them	certaines d’entre elles	algunas de ellas
+Hc/H4481	AC/R/Sp3fp	and some of them	et certaines d’entre elles	y algunas de ellas
+H459	APdxbp	these	ceux-ci	estos
+H1932	ATa	he	il	él
+H7260	AAafpa	great	grandes	grandes
+H3493	AAafsa	exceedingly	extrêmement	sumamente
+H4481	AR	away from	loin de	lejos de
+H6922	AAampa	holy ones	les saints	los santos
+H7990	AAamsa	is having mastery	domine	domina
+Hc/H4481	AC/R	and away from	et loin de	y lejos de
+H3493	AAafsa	extraordinary	extraordinaire	extraordinaria
+Hc/H1768	AC/Tr	and whom	et que	y a quien
+H5922	AR/Sp3ms	concerning him	à son sujet	acerca de él
+H8532	AAcbsa	three	trois	tres
+H7229	AAamsd/Td	great	grand	grande
+H5946	AAampa	most high	Très-Haut	Altísimo
+H3660	AD	as follows	comme suit	como sigue
+Hc/H5705	AC/R	and up to	et jusqu’à	y hasta
+H3967	HAcbda	were two hundred	étaient deux cents	eran doscientos
+H834	HTr	were those who	étaient ceux qui	eran los que
+H1368	HAampc	were mighty men of	étaient les vaillants de	eran los valientes de
+Hm/H8478	HR/R	were from under	venaient de dessous	venían de debajo de
+H1107	HR/Sp1cs	apart from me	en dehors de moi	fuera de mí
+H6185	HAamsa	childless	sans enfant	sin hijos
+H7390	HAamsa	tender	tendre	tierno
+H310	HR/Sp3ms	was behind him	était derrière lui	estaba detrás de él
+H5750	HD/Sp3ms	still was he	il était encore	todavía estaba
+Hd/H705	HTd/Acbpa	the forty	les quarante	los cuarenta
+Hd/H6242	HTd/Acbpa	the twenty	les vingt	los veinte
+Hd/H6235	HTd/Acmsa	the ten	les dix	los diez
+Hm/H310	HR/R/Sp3ms	from behind him	de derrière lui	de detrás de él
+H2009	HTm/Sp2ms	here you	te voici	aquí estás
+Hc/H7649	HC/Aamsa	and satisfied	et rassasié	y saciado
+Hl/H5227	HR/R	to before	devant	ante
+Hd/H122	HTd/Aamsa	the red stew	le potage rouge	el guiso rojo
+H3966	HD	much	beaucoup	mucho
+H5921	HR/Sp1cs	be on me	soit sur moi	sea sobre mí
+Hk/H428	HR/Pdxcp	like these	comme ceux-ci	como estos
+Hl/H7223	HRd/Aafsa	to the former time	à l’époque précédente	al tiempo anterior
+Hd/H1419	HTd/Aafsa	the old one	l’aînée	la mayor
+Hd/H6996	HTd/Aafsa	the young one	la cadette	la menor
+Hc/H413	HC/R	and will be to	et sera pour	y será para
+H2416	HAamsa	living person	être vivant	ser vivo
+H413	HR/Sp1cs	into me	en moi	en mí
+H5348	HAamsa	speckled	tacheté	moteado
+H2345	HAamsa	dark one	celui de couleur sombre	el de color oscuro
+H5348	HAampa	speckled	tachetés	moteados
+Hc/H1261	HC/Aampa	and mottled	et bigarrés	y manchados
+H428	HPdxcp	these animals	ces animaux	estos animales
+H310	HR/Sp1cp	is behind us	est derrière nous	está detrás de nosotros
+H314	HAampa	behind	derrière	detrás
+Hl/H5048	HR/R/Sp2ms	to before you	devant toi	ante ti
+Hc/H7649	HC/Aamsc	and satisfied of	et rassasié de	y saciado de
+H7227	HAamsa	too much	trop	demasiado
+H57	HAamsa	mourning	en deuil	de luto
+H6948	HAafsa	a cult prostitute	une prostituée sacrée	una prostituta sagrada
+H2030	HAafsa	am pregnant	je suis enceinte	estoy embarazada
+H3303	HAamsc	handsome of	beau de	hermoso de
+H681	HR/Sp3fs	her beside	à côté d’elle	junto a ella
+H7451	HAampa	sad	tristes	tristes
+Hb/H5750	HR/D	in again	dans	dentro de
+H3303	HAafpc	good looking of	belles de	hermosas de
+H7451	HAafpc	displeasing of	laides de	feas de
+H1851	HAafpa	thin	maigres	flacas
+Hd/H1851	HTd/Aafpa	thin	maigres	flacas
+Hd/H1277	HTd/Aafpa	fat	grasses	gordas
+Hd/H7534	HTd/Aafpa	thin	minces	delgadas
+Hc/Hd/H7451	HC/Td/Aafpa	and displeasing	et laides	y feas
+Hb/H7651	HR/Acfsa	in seven	en sept	en siete
+H7186	HAafpa	harsh	dures	duras
+H8147	HAcmda	are two plus	sont deux plus	son dos más
+Hd/H6996	HTd/Aamsa	the young brother	le plus jeune frère	el hermano menor
+Hi/H5750	HTi/D/Sp3ms	is still he	est-il encore	sigue él
+Hi/H2088	HTi/Pdxms	is this	est-ce	es esto
+H5750	HD/Sp2ms	still you	tu es encore	todavía estás
+H2009	HTm/Sp1cs	here i	me voici	aquí estoy
+Hd/H3209	HTd/Aamsa	born	né	nacido
+H5048	HR	is before	est devant	está delante de
+H5226	HR/Sp3ms	opposite it	en face	enfrente
+Hm/H310	HR/R/Sp3mp	behind them	derrière eux	detrás de ellos
+Hc/H5168	HC/Pp1cp	and are we	et sommes-nous	y somos nosotros
+H1851	HAamsa	thin stuff	une couche fine	una capa fina
+H1931	HPp3ms	was it	était-ce	era eso
+Hl/H259	HRd/Acmsa	for the one	pour l’un	para uno
+Hl/H2205	HR/Aampc	elders of	anciens de	ancianos de
+Hc/H346	HC/Ti/Sp3ms	and where is? he	et où est-il	y dónde está
+H2030	HAafsa	pregnant	enceinte	embarazada
+H5056	HAamsa	prone to gore	qui donne des coups de corne	que suele cornear
+H6249	HAcbpc	one plus	un plus	uno más
+H8337	HAcfsa	six of	six de	seis de
+H2568	HAcmsa	five bars	cinq barres	cinco barras
+Hd/H8484	HTd/Aamsa	middle	du milieu	de en medio
+Hm/H834	HR/Tr	from that which	de ce qui	de lo que
+H2450	HAamsc	skillful of	habile de	hábil de
+Hd/H2450	HTd/Aampa	the skillful people	les artisans habiles	los artesanos hábiles
+Hc/H7969	HC/Acfsa	and was three	et mesurait trois	y medía tres
+H8336	HAcfsa	were fine linen	étaient en fin lin	eran de lino fino
+H6189	HAamsc	am uncircumcised of	je suis incirconcis de	soy incircunciso de
+Hl/H2063	HR/Pdxfs	to this	à ceci	a esto
+H6924	HD/Sd	east -ward	vers l’est	hacia el este
+H702	HAcfsa	four legs	quatre pattes	cuatro patas
+H702	HAcfsa	four feet	quatre pieds	cuatro pies
+Hd/H2889	HTd/Aamsa	the pure thing	ce qui est pur	lo puro
+Hl/H3836	HR/Aamsa	to white	au blanc	a blanco
+Hc/H8217	HC/Aafsa	and is deep	et est profonde	y es profunda
+H6669	HAamsa	yellow	jaune	amarillo
+H125	HAamsa	reddish	rougeâtre	rojizo
+Hd/H259	HTd/Acmsa	the one bird	l’un des oiseaux	una de las aves
+H1419	HAamsa	a great person	un grand personnage	un gran personaje
+H6185	HAampa	childless	sans enfants	sin hijos
+Hc/H2491	HC/Aafsa	and a woman profaned	et une femme profanée	y una mujer profanada
+Hc/Hb/H3282	HC/R/C	and by cause	et à cause de	y a causa de
+Hm/H259	HR/Acfsa	any one	n’importe laquelle	cualquiera
+H259	HAcmsa	were one	étaient un	eran uno
+H7330	HAafsa	lean	maigre	flaca
+Hm/H5921	HR/R/Sp3mp	from over them	d’au-dessus d’eux	de encima de ellos
+H4480	HR/Sp3ms	more than it	plus que cela	más que eso
+H750	HAamsc	is long of	est lent à la	es lento para la
+H2005	HTm/Sp1cp	here are we	nous voici	aquí estamos
+H7992	HAofsa	third of	un tiers de	un tercio de
+H2889	HAamsa	clean person	personne pure	persona limpia
+H2500	HR	in return for	en échange de	a cambio de
+Hb/H2491	HRd/Aamsa	the one slain	la victime	la víctima
+Hd/H2931	HTd/Aamsa	the unclean person	la personne impure	la persona impura
+H3808	HTn	one whom not	celui que… ne… pas	a quien no
+H2005	HTj/Sp1cs	here i	me voici	aquí estoy
+H5703	HR	will be to	ira jusqu’à	llegará hasta
+H386	HAamsa	is enduring	demeure	perdura
+Hl/H7227	HRd/Aamsa	for the many	pour le grand nombre	para los muchos
+Hc/Hl/H4592	HC/Rd/Aamsa	and for the few	et pour le petit nombre	y para los pocos
+H6099	HAamsa	numerous	en grand nombre	en gran número
+Hl/H8672	HR/Acmsc	to nine	à neuf	a nueve
+Hl/H4751	HR/Aampa	to bitter things	à des choses amères	a cosas amargas
+Hl/H259	HR/Acmsa	for one	pour un	para uno
+H834	HTr	was when	c’était quand	fue cuando
+Hb/H6249	HR/Acbsc	in one plus	en un plus	en uno más
+H7227	HAamsc	is enough	c’est assez	es suficiente
+H7387	HD	emptily	les mains vides	con las manos vacías
+Hd/H5355	HTd/Aamsa	the innocent person	l’innocent	el inocente
+Hc/H7390	HC/Aamsc	and weak of	et faible de	y débil de
+Hc/Hd/H259	HC/Td/Acfsa	and the one	et l’une	y una
+Hc/H2896	HC/Aafsc/Sp3mp	and their good	et leur bien	y su bien
+Hd/H7563	HTd/Aamsa	the guilty one	le coupable	el culpable
+Hc/Hb/H7651	HC/R/Acmsa	and in seven	et en sept	y en siete
+H4605	HD/Sd	up -wards	vers le haut	hacia arriba
+H4295	HD	downwards	vers le bas	hacia abajo
+H7451	HAampa	harmful	nuisibles	dañinos
+H3426	HTm/Sp3ms	there he	le voilà	ahí está
+Hb	HR/Sp2mp	be among you	soit parmi vous	esté entre vosotros
+H2416	HAamsa	am alive	je suis vivant	estoy vivo
+H6141	HAamsa	perverse	pervers	perverso
+H2623	HAamsc/Sp2ms	your faithful one	ton fidèle	tu fiel
+Hc/H3632	HC/Aamsa	and whole offering	et une offrande entière	y una ofrenda completa
+Hb/H6862	HRd/Aamsa	when it is distress	dans la détresse	en la angustia
+Hl/H505	HR/Acbsa	to a thousand	à mille	a mil
+H4592	HD	little	peu	poco
+Hk/H259	HR/Acfsc	like one of	comme l’une de	como una de
+H834	HTr	are that which	sont ce que	son lo que
+H5750	HD/Sp1cs	still i	je suis encore	todavía estoy
+H259	HAcfsa	one plus	un plus	uno más
+Hl/H834	HR/Tr	to those who	à ceux qui	a los que
+Hl/H7651	HR/Acmsa	into seven	en sept	en siete
+Hc/H7652	HC/Acfsa	and sheba	et Schéba	y Seba
+H1992	HPp3mp	were they	étaient-ils	eran ellos
+H5355	HAampa	will be free	seront libres	serán libres
+Hd/H2205	HTd/Aampa	the old men	les vieillards	los ancianos
+Hk/H505	HR/Acbpa	about two thousand	environ deux mille	unos dos mil
+H8147	HAcmdc	two plus	deux plus	dos más
+Hd/H6240	HTd/Acmsa	the ten	les dix	los diez
+H834	HTr	why	pour laquelle	por la que
+H5921	HR/Sp1cp	us	nous	nos
+H1087	HAampa	worn out	usés	gastados
+H1087	HAafpa	worn out	usées	gastadas
+H2005	HTj/Sp1cp	here we	nous voici	aquí estamos
+Hc/Hk/H3477	HC/Rd/Aamsa	and according to the right	et selon le droit	y según lo justo
+H7386	HAampa	unprincipled	sans scrupules	sin escrúpulos
+H1931	HPp3ms	was he	était-il	era él
+H4966	HAamsa	a sweet thing	une douceur	algo dulce
+H7350	HAafsa	was far	était loin	estaba lejos
+Hl	HR/Sp2fs	be to you	soit pour toi	sea para ti
+H334	HAamsc	impeded	entravé	impedido
+H2491	HAampa	fatally wounded	mortellement blessés	heridos de muerte
+Hk/H6235	HR/Acmsc	about ten	environ dix	unos diez
+H47	HAampc/Sp3ms	his mighty horses	ses puissants chevaux	sus caballos fuertes
+Hl	HR/Sp2ms	be to you	soit pour toi	sea para ti
+H5921	HR/Sp3ms	was at it	était là	estaba allí
+Hc/Hb/H8549	HC/R/Aamsa	and in integrity	et avec intégrité	y con integridad
+H2491	HAampa	those fatally wounded	les blessés à mort	los heridos de muerte
+Hm/H6235	HR/Acmsa	more than ten	plus de dix	más de diez
+H2009	HTm/Sp3mp	here they	les voici	aquí están
+Hk/H8337	HR/Acfsa	about six	environ six	unos seis
+Hk/H6242	HR/Acbpa	about twenty	environ vingt	unos veinte
+H3426	HTm/Sp3ms	there it	c’est là	ahí está
+H4751	HAamsc	bitterness of	amertume de	amargura de
+Hc/H4605	HC/D/Sd	and on -wards	et au-delà	y en adelante
+Hm/H681	HR/R/Sp3ms	from beside him	d’auprès de lui	de su lado
+Hb/H428	HR/Pdxcp	in these things	dans ces choses	en estas cosas
+Hc/H7131	HC/Aamsa	and approaching	et qui approche	y que se acerca
+H1364	HAafsa	haughty	hautaine	altiva
+H6135	HAafsa	a barren woman	une femme stérile	una mujer estéril
+Hm/H681	HR/R	from beside	d’à côté de	de junto a
+H492	HAamsa	a certain one	un certain	un tal
+H834	HTr	what	ce que	lo que
+H2063	HPdxfs	this woman	cette femme	esta mujer
+H5921	HR	was towards	était vers	estaba hacia
+Hc/H2005	HC/Tj/Sp2ms	and here you	et te voici	y aquí estás
+Hc/H5889	HC/Aamsa	and weary	et las	y cansado
+H314	HAampa	last people	les derniers	los últimos
+Hl/H7451	HR/Aamsa	and evil	et le mal	y el mal
+H7186	HAafsa	severe	dure	dura
+H589	HPp1cs	i am	je suis	yo soy
+Hb/H7969	HR/Acmsa	among three	parmi trois	entre tres
+H5223	HAamsc	stricken of	infirme des	lisiado de
+Hc/H2007	HC/Pp3fp	and they fem	et elles	y ellas
+H2005	HTj/Sp1cp	here are we	nous voici	aquí estamos
+Hd/H1419	HTd/Aampa	the great people	les grands	los grandes
+H681	HR	was beside	était à côté de	estaba junto a
+Hl/H7969	HR/Acfsa	to three	à trois	a tres
+Hb/H8337	HR/Acfsa	for six	pour six	para seis
+Hb/H2572	HR/Acbpa	for fifty	pour cinquante	por cincuenta
+H2896	HAampa	kind	bienveillants	bondadosos
+Hd/H6945	HTd/Aampa	the male cult prostitutes	les prostitués sacrés	los prostitutos sagrados
+H996	HR/Sp1cs	be between me	soit entre moi	sea entre mí
+H310	HR	was after	était après	fue después de
+Hc/H2005	HC/Tj/Sp1cs	and here i	et me voici	y aquí estoy
+H3463	HAamsa	is sleeping	dort	duerme
+H369	HTn/Sp3ms	there not was he	il n’était pas là	no estaba allí
+H5620	HAamsa	sullen	sombre	malhumorado
+Hc/H2198	HC/Aamsa	and furious	et furieux	y furioso
+H8478	HR/Sp3ms	in place of it	à sa place	en su lugar
+Hb/H428	HR/Pdxcp	with these	avec ceux-ci	con estos
+Hl/H428	HR/Pdxcp	belong to these	appartiennent à ceux-ci	pertenecen a estos
+H3463	HAafsa	was sleeping	dormait	dormía
+Hl/H8147	HR/Acmda	into two	en deux	en dos
+H681	HR	is beside	est à côté de	está junto a
+Hd/H8484	HTd/Aafsa	the middle	celle du milieu	la de en medio
+Hc/H6235	HC/Acfsa	and was ten	et mesurait dix	y medía diez
+Hd/H259	HTd/Acmsa	the one cherub	l’un des chérubins	uno de los querubines
+Hc/Hl/H2435	HC/Rd/Aamsa	and to the outer	et vers l’extérieur	y hacia el exterior
+H996	HR	were between	étaient entre	estaban entre
+Hd/Hm/H1097	HTi/R/D	because not	faute de	por falta de
+H2572	HAcbpc/Sp2ms	your fifty men	tes cinquante hommes	tus cincuenta hombres
+H2572	HAcbpc/Sp3ms	his fifty men	ses cinquante hommes	sus cincuenta hombres
+Hc/H3426	HC/Tm	and there is	et il y a	y hay
+Hd/H8042	HTd/Aafsa	north	du nord	del norte
+H834	HTr	are those which	sont celles qui	son las que
+H335	HTi/Sp3ms	where is? he	où est-il	dónde está
+Hc/H7600	HC/Aamsc/Sp2ms	and your arrogance	et ton arrogance	y tu arrogancia
+H7142	HAamsa	o bald man	ô chauve	oh calvo
+Hl/Hm/H6996	HR/R/Aamsa	from small	du plus petit	desde el menor
+Hb/H8147	HR/Acmda	in two plus	en deux plus	en dos más
+Hk/H8085	HR/Vqc	when heard	quand entendit	cuando oyó
+H7235	HVha	much	beaucoup	mucho
+H2100	HVqrfsc	flowing of	où coulent	donde fluyen
+H3205	HVhc/Sp3ms	fathered he	il eut engendré	hubo engendrado
+Hd/H3427	HTd/Vqrmpa	who were dwelling	qui habitaient	que habitaban
+H7925	HVha	rising early	de bon matin	de madrugada
+H1980	HVqa	go	va	ve
+H2204	HVqp3ms	he was old	il était vieux	era anciano
+Hk/H7200	HR/Vqc	when saw	quand vit	cuando vio
+H2930	HVqi3ms	it will be unclean	ce sera impur	será impuro
+H5375	HVqrmsc	bearer of	porteur de	portador de
+Hl/H4427	HR/Vqc/Sp3ms	of his reigning	de son règne	de su reinado
+H4390	HVqp3fs	it is full	elle est pleine	está llena
+H3427	HVqrmsa	inhabitant	habitant	habitante
+Hc/H7121	HC/Vqw3ms	and someone called	et on appela	y alguien llamó
+Hd/H4672	HTd/VNrmsa	which was found	qui fut trouvé	que fue hallado
+H341	HVqrmsa	enemy	ennemi	enemigo
+H6213	HVqrmpc	doers of	ceux qui font	los que hacen
+H6581	HVqp3ms	it has spread	cela s’est étendu	se ha extendido
+H3427	HVqrmpc/Sp3fs	its inhabitants	ses habitants	sus habitantes
+H1350	HVqrmsc	avenger of	vengeur de	vengador de
+Hc/H6912	HC/Vqw3mp	and people buried	et on enterra	y enterraron
+H4390	HVqp3cp	they are full	ils sont pleins	están llenos
+H7489	HVhrmpa	evil-doers	malfaiteurs	malhechores
+H3381	HVqrmpc	those who go down of	ceux qui descendent	los que descienden
+Hd/H1696	HTd/Vqrmsa	who was speaking	qui parlait	que hablaba
+Hc/H7489	HC/Vqw3ms	and it was displeasing	et cela déplut	y desagradó
+H935	HVqc	came	vint	vino
+H6381	HVNrfpa	wonders	merveilles	maravillas
+H935	HVqrmsa	are about to go	vas entrer	vas a entrar
+H5186	HVqsfsa	outstretched	étendue	extendida
+Hd/H2891	HTd/Vtrmsa	the one purifying himself	celui qui se purifie	el que se purifica
+H4191	HVHi3mp	they will be put to death	ils seront mis à mort	serán ejecutados
+H7462	HVqrmpa	shepherds	bergers	pastores
+Hd/H3427	HTd/Vqrmsa	who dwelt	qui habitait	que habitaba
+H6213	HVqp1cs	have i done	ai-je fait	he hecho
+H8104	HVqrmpc	keepers of	gardiens de	guardianes de
+Hc/Hd/H3372	HC/Td/VNrmsa	and awesome	et redoutable	y temible
+Hk/H3205	HRd/Vqrfsa	like woman giving birth	comme une femme qui accouche	como mujer de parto
+H3034	HVhi1cs/Sp2ms	i will give thanks to you	je te rendrai grâce	te daré gracias
+H238	HVhv2ms/Sh	give ear to	prête l’oreille à	presta oído a
+H7121	HVqp3ms	someone called	on appela	alguien llamó
+H3190	HVqi3ms	it may go well	que tout aille bien	que todo vaya bien
+H3205	HVqp3fs	she had borne	elle avait enfanté	había dado a luz
+Hc/H2388	HC/Vtw3ms	and he strengthened himself	et il se fortifia	y se fortaleció
+Hc/H5375	HC/Vqq3ms	and he will bear	et il portera	y llevará
+H5265	HVqi3mp	they set out	ils partirent	partieron
+Hb/H1961	HR/Vqc	when was	quand était	cuando era
+Hd/H2100	HTd/Vqrmsa	the one discharging	celui qui a un écoulement	el que tiene flujo
+Hd/H4191	HTd/Vqrmpa	the dead	les morts	los muertos
+H2865	HVNj2ms	you be dismayed	te laisse abattre	te desanimes
+H5337	HVhrmsa	is a deliverer	est un libérateur	es un libertador
+H935	HVqc/Sp2ms	coming you	à ton arrivée	a tu llegada
+H341	HVqrmpc/Sp1cp	our enemies	nos ennemis	nuestros enemigos
+Hc/H6912	HC/Vqw3mp/Sp3ms	and people buried him	et on l’enterra	y lo enterraron
+H7326	HVqrmsa	a poor person	un pauvre	un pobre
+H1288	HVqsmsa	blessed	béni	bendito
+Hb/H935	HR/Vqc	when comes	quand vient	cuando viene
+H977	HVqsmsa	chosen	choisi	escogido
+H2859	HVqrmsc/Sp3ms	his father-in-law	son beau-père	su suegro
+H341	HVqrmsc/Sp2ms	your enemy	ton ennemi	tu enemigo
+H2803	HVqrmsa	a skillful worker	un artisan habile	un artesano hábil
+H7901	HVqi3ms	he will lie with	il couchera avec	se acostará con
+H935	HVqc	comes	vient	viene
+H6437	HVqv2mp	turn	tournez-vous	volveos
+H935	HVqp3ms	was coming	venait	venía
+Hl/H6485	HR/Vqsmpc/Sp3mp	to their enrolled men	à leurs hommes recensés	a sus hombres censados
+H7462	HVqrmsa	a shepherd	un berger	un pastor
+H8552	HVqc	was finished	fut achevé	se terminó
+H8199	HVqrmpa	judges	juges	jueces
+Hc/H5674	HC/Vqp3ms	and it passes on	et il continue	y sigue
+H6381	HVNrfpc/Sp3ms	his wonders	ses merveilles	sus maravillas
+Hd/H4672	HTd/VNrmpa	who were found	qui furent trouvés	que fueron hallados
+H341	HVqrmpc	enemies of	ennemis de	enemigos de
+H2363	HVqv2ms/Sh	make haste	hâte-toi	date prisa
+H3467	HVhv2ms/Sh	save	sauve	salva
+Hd/H6822	HTd/Vqrmsa	the watchman	le guetteur	el centinela
+H3427	HVqc/Sp2ms	dwelling you	quand tu habites	cuando habitas
+H6105	HVqp3cp	they are numerous	ils sont nombreux	son numerosos
+Hd/H3335	HTd/Vqrmsa	the potter	le potier	el alfarero
+H7725	HVhi1cs/Sp3ms	i will revoke it	je le révoquerai	lo revocaré
+H6381	HVNrfpc/Sp2ms	your wonders	tes merveilles	tus maravillas
+H3345	AVqrfsd/Td	burning	ardente	ardiente
+H1980	HVqa	going	en allant	yendo
+H2734	HVqj3ms	it burn	s’enflamme	se encienda
+H6213	HVqrmsa	are doing	fais	haces
+H341	HVqrmpc/Sp3ms	its enemies	ses ennemis	sus enemigos
+H8085	HVqv2mp/Sp1cs	listen to me	écoutez-moi	escuchadme
+H3427	HVqrmsc	inhabitants of	habitants de	habitantes de
+Hc/H5375	HC/Vqq3cp	and they will bear	et ils porteront	y llevarán
+H7251	HVqsmsa	square	carré	cuadrado
+H5375	HVqi3mp	they will bear	ils porteront	llevarán
+H1961	HVqi1cs	i am	je suis	soy
+Hk/H3615	HR/Vpc/Sp3ms	when finished he	quand il eut fini	cuando terminó
+Hc/H2891	HC/Vqq3ms	and he will be pure	et il sera pur	y será puro
+H5375	HVqi3ms	he will bear	il portera	llevará
+Hc/H816	HC/Vqq3ms	and he will be guilty	et il sera coupable	y será culpable
+Hd/H8199	HTd/Vqrmsa	the judge	le juge	el juez
+H3467	HVhrmsa	a deliverer	un libérateur	un libertador
+Hd/H3789	HTd/Vqsmsa	thing written	ce qui est écrit	lo escrito
+Hd/H6437	HTd/Vqrmsa	which faces	qui donne sur	que da a
+Hd/H3498	HTd/VNrmpa	which remained	qui restaient	que quedaban
+H7901	HVqrmsa	was lying	était couché	estaba acostado
+Hl/H3707	HR/Vhc/Sp1cs	to provoke to anger me	pour m’irriter	para provocarme a ira
+H7617	HVqrmpc/Sp3mp	their captors	leurs ravisseurs	sus captores
+H935	HVqp3ms	is about to come	est sur le point de venir	está por venir
+Hm/H8085	HR/Vqc	from hearing	d’entendre	de oír
+H3427	HVqrmpc	o inhabitants of	ô habitants de	oh habitantes de
+Hc/H7971	HC/Vqa	and sending	et en envoyant	y enviando
+H5414	HVNp3fs	it has been given	elle a été donnée	ha sido dada
+H7392	HVqrmpc	riders of	cavaliers de	jinetes de
+H5826	HVqrmsa	a helper	un secours	un ayudante
+Hc/H6381	HC/VNrfpc/Sp3ms	and his wonders	et ses merveilles	y sus maravillas
+H5162	HVprmsa	a comforter	un consolateur	un consolador
+H935	HVqc/Sp2ms	going you	quand tu vas	cuando vas
+Hm/H6213	HR/Vqc	from doing	de faire	de hacer
+H3427	HVqrmsa	who dwelt	qui habitait	que habitaba
+Hd/H644	HTd/Vqrmpa	the bakers	les boulangers	los panaderos
+Hc/H559	HC/Vqw3ms	and someone said	et on dit	y alguien dijo
+Hc/H5647	HC/Vqi3mp/Sp1cs	so they may serve me	afin qu’ils me servent	para que me sirvan
+H4191	HVqrmsa	dead	mort	muerto
+H8246	HVPsmpa	shaped like almond blossoms	en forme de fleurs d’amandier	en forma de flores de almendro
+H7551	HVqrmsa	a worker in colors	un brodeur	un bordador
+H559	HVqrmsa	are saying	dis	dices
+Hc/H6999	HC/Vhq3ms	and he will make it smoke	et il le fera fumer	y lo hará humear
+Hc/H5137	HC/Vhq3ms	and he will spatter it	et il en fera l’aspersion	y lo rociará
+H2729	HVhrmsa	will be one who terrifies	fera trembler	atemorizará
+Hm/H1961	HR/Vqc	from being	d’être	de ser
+H5344	HVNp3cp	they had been designated	ils avaient été désignés	habían sido designados
+Hd/H6485	HTd/Vqsmpa	those enrolled	les hommes recensés	los censados
+H1961	HVqp1cp	we were	nous étions	éramos
+H238	HVhv2ms/Sh	give ear	prête l’oreille	presta oído
+H6485	HVqsmpc	were enrolled men of	furent les hommes recensés de	fueron los censados de
+Hb/H935	HR/Vqc	when came	à l’arrivée de	a la llegada de
+Hd/H779	HTd/Vprmpa	which bring a curse	qui apportent la malédiction	que traen maldición
+Hd/H5186	HTd/Vqsfsa	outstretched	étendue	extendida
+H8130	HVqrmpc/Sp2ms	those who hate you	ceux qui te haïssent	los que te odian
+Hl/H3707	HR/Vhc/Sp3ms	to provoke to anger him	pour l’irriter	para provocarlo a ira
+H2865	HVNj2mp	you be dismayed	vous laissez abattre	os desaniméis
+H8252	HVqp3fs	it was at peace	elle était en paix	estaba en paz
+H6030	HVqrmsa	was one who answered	était celui qui répondait	era quien respondía
+H8025	HVqrmsa	who drew	qui dégainait	que desenvainaba
+Hc/H8252	HC/Vqw3fs	and it was at peace	et elle fut en paix	y estuvo en paz
+Hc/H5375	HC/Vqrmsc	and bearer of	et porteur de	y portador de
+Hm/H341	HR/Vqrmpc/Sp1cs	from my enemies	de mes ennemis	de mis enemigos
+H341	HVqrmsc/Sp1cs	my enemy	mon ennemi	mi enemigo
+H8366	HVhrmsa	one who urinates	celui qui urine	el que orina
+H3201	HVqi3ms	is he able	peut	puede
+Hb/H3212	HR/Vqc/Sp3ms	when went he	quand il alla	cuando fue
+H3559	HVNrmsa	established	établi	establecido
+H8334	HVprmpc/Sp3ms	his servants	ses serviteurs	sus siervos
+H7043	HVhv2ms	lighten	allège	alivia
+H6605	HVqsfpa	open	ouvertes	abiertas
+H8074	HVqi3ms	he will be appalled	il sera consterné	quedará horrorizado
+Hl/H6213	HR/Vqc	is to do	doit faire	debe hacer
+Hd/H7114	HTd/Vqrmpa	the harvesters	les moissonneurs	los segadores
+H559	HVqi3mp	people will say	on dira	dirán
+H8085	HVNp3ms	it has been heard	on a entendu	se ha oído
+Hc/H3427	HC/Vqrmpc/Sp3fs	and its inhabitants	et ses habitants	y sus habitantes
+Hd/H5012	HTd/VNrmpa	who are prophesying	qui prophétisent	que profetizan
+H816	HVqi3mp	they will be held guilty	ils seront tenus pour coupables	serán considerados culpables
+H157	HVprmpc/Sp2fs	your lovers	tes amants	tus amantes
+H898	HVqrmpa	treacherous people	des traîtres	traidores
+Hb/H3212	HR/Vqc/Sp3mp	when moved they	quand ils se déplaçaient	cuando se movían
+H4910	HVqrmsa	a ruler	un dirigeant	un gobernante
+H6887	HVqrmpc/Sp1cs	my opposers	mes adversaires	mis adversarios
+Hd/H7430	HTd/Vqrmsa	which creeps	qui rampe	que se arrastra
+Hc/H3205	HC/VNw3mp	and they were born	et ils naquirent	y nacieron
+H2204	HVqp1cs	i am old	je suis vieux	soy viejo
+H6213	HVqp3ms	has he done	a-t-il fait	ha hecho
+Hc/H7901	HC/Vqw3ms	and he lay	et il se coucha	y se acostó
+Hb/H935	HR/Vqc/Sp3ms	when came he	quand il vint	cuando llegó
+Hb/H3318	HR/Vqc	when went out	en sortant	al salir
+H3205	HVPp3cp	they were born	ils naquirent	nacieron
+H7270	HVprmpa	spies	espions	espías
+Hd/H935	HTd/Vqrmpa	who went	qui allèrent	que fueron
+H622	HVNv2mp	gather yourselves	rassemblez-vous	reuníos
+H2142	HVqa	remember	souviens-toi	recuerda
+H7812	HVvi2ms	you must bow down	tu dois te prosterner	debes postrarte
+H7901	HVqrmsa	one who lies	celui qui couche	el que se acuesta
+H119	HVPsmpa	dyed red	teints en rouge	teñidos de rojo
+Hb/H3318	HR/Vqc/Sp3mp	when came out they	quand ils sortirent	cuando salieron
+Hd/H3498	HTd/VNrmpa	who remained	qui restaient	que quedaban
+Hc/H2891	HC/Vpq3ms/Sp3ms	and he will declare pure him	et il le déclarera pur	y lo declarará puro
+Hc/Hd/H3498	HC/Td/VNrmsa	and the remainder	et le reste	y el resto
+H2930	HVti3ms	he will make himself unclean	il se rendra impur	se hará impuro
+Hc/H6942	HC/VNq1cs	and i will show myself holy	et je manifesterai ma sainteté	y mostraré mi santidad
+H5375	HVqi2mp	you will bear	vous porterez	llevaréis
+H5221	HVhrmsc	one who strikes down	celui qui abat	el que derriba
+H2930	HVNp3fs	she has made herself unclean	elle s’est rendue impure	se ha hecho impura
+H6213	HVNp3fs	it has been done	cela a été fait	se ha hecho
+Hc/H8104	HC/VNq2mp	and you will take heed	et vous prendrez garde	y tendréis cuidado
+Hb/H3318	HR/Vqc/Sp2mp	when came out you	quand vous êtes sortis	cuando salisteis
+Hd/H4191	HTd/Vqrmsa	the dead man	le mort	el difunto
+Hd/H4191	HTd/Vqrmsa	dead	mort	muerto
+Hb/H3318	HR/Vqc/Sp2ms	when going out you	quand tu sors	cuando sales
+H7235	HVha	many	beaucoup	muchos
+Hc/H553	HC/Vqv2ms	and be bold	et sois courageux	y sé valiente
+H7503	HVhv2ms	refrain	laisse	deja
+Hc/H1961	HC/Vqq3cp	and they are	et ils sont	y son
+Hd/H935	HTd/Vqrmpa	who came	qui vinrent	que vinieron
+Hd/H7291	HTd/Vqrmpa	the pursuers	les poursuivants	los perseguidores
+H6942	HVtv2mp	consecrate yourselves	consacrez-vous	consagraos
+Hc/H3920	HC/VNw3ms	and he was taken by lot	et le sort le désigna	y fue elegido por sorteo
+Hk/H3615	HR/Vpc	when had finished	après avoir achevé	al terminar
+H935	HVqc/Sp1cs	come i	je viens	vengo
+H8104	HVqrmsc	keeper of	gardien de	guardián de
+H539	HVNrmsa	faithful	fidèle	fiel
+H7121	HVqp3cp	people called	on appela	llamaron
+H7901	HVqv2ms	lie down	couche-toi	acuéstate
+H1961	HVqp3ms	was it	était-ce	era
+Hc/H6403	HC/Vprmsc/Sp1cs	and my deliverer	et mon libérateur	y mi libertador
+H977	HVqsmsa	chosen man	homme choisi	hombre escogido
+H7820	HVqsmsa	beaten	martelé	martillado
+Hb/H1961	HR/Vqc/Sp3ms	when was he	quand il était	cuando estaba
+Hi/H7200	HTi/Vqp2ms	have you seen	as-tu vu	has visto
+Hd/H5324	HTd/VNrmpa	the overseers	les surveillants	los supervisores
+Hd/H341	HTd/Vqrmsa	the enemy	l’ennemi	el enemigo
+Hd/H2142	HTd/Vhrmsa	the recorder	le chroniqueur	el cronista
+H3427	HVqrmpc/Sp3ms	its inhabitants	ses habitants	sus habitantes
+H3707	HVhc/Sp1cs	to provoke to anger me	pour m’irriter	para provocarme a ira
+H7703	HVPp3ms	it has been devastated	il a été dévasté	ha sido devastado
+H7121	HVqi3mp	people will call	on appellera	llamarán
+H2142	HVNi3fp	they will be remembered	on se souviendra d’elles	serán recordadas
+H7231	HVqp3cp	they are many	ils sont nombreux	son muchos
+H7703	HVqrmsa	a destroyer	un destructeur	un destructor
+Hd/H7604	HTd/VNrmpa	who remained	qui restaient	que quedaban
+H8505	HVNi3ms	it is correct	c’est exact	es cierto
+H157	HVprmpc/Sp3fs	her lovers	ses amants	sus amantes
+H7402	HVqrmpc/Sp2fs	your were traders	étaient tes marchands	eran tus comerciantes
+H3559	HVNrmsa	is steadfast	est ferme	está firme
+H6213	HVqrmsc	maker of	créateur de	creador de
+H5975	HVqi3ms	will he stand	se tiendra-t-il debout	se mantendrá en pie
+H5782	HVqv2ms/Sh	awake	réveille-toi	despierta
+H5800	HVqj2ms/Sp1cs	you forsake me	m’abandonne	me abandones
+H8130	HVqrmpc/Sp1cs	those who hate me	ceux qui me haïssent	los que me odian
+H5674	HVqrmpc	those who pass by of	ceux qui passent	los que pasan
+H6032	AVqp3mp	they replied	ils répondirent	respondieron
+H6032	AVqrmsa	he was replying	il répondait	respondía
+H3205	HVNp3ms	it was born	il naquit	nació
+H6509	HVqv2mp	be fruitful	soyez féconds	sed fecundos
+H7473	HVqrmpc	herdsmen of	bergers de	pastores de
+H3205	HVqi3fs	she will bear	elle enfantera	dará a luz
+H6213	HVqp3cp	have they done	ont-ils fait	han hecho
+H4191	HVqrmsc/Sp2ms	your dead	ton mort	tu difunto
+H3318	HVqc	going out of	en sortant de	al salir de
+Hl/H935	HR/Vhc	to bring it	pour l’apporter	para traerlo
+H1288	HVpi3ms/Sp2ms	he may bless you	qu’il te bénisse	que te bendiga
+H3372	HVNrmsa	awesome	redoutable	temible
+H3427	HVqv2ms/Sh	remain	reste	quédate
+Hm/H1696	HR/Vpc	from speaking	de parler	de hablar
+Hk/H8085	HR/Vqc/Sp3mp	when heard they	quand ils entendirent	cuando oyeron
+Hb/H1961	HR/Vqc/Sp3mp	when were they	quand ils étaient	cuando estaban
+H4427	HVqc	reigned	régna	reinó
+Hc/H3947	HC/Vqw3ms/Sp3fs	and her he took	et il la prit	y la tomó
+H3205	HVPp3ms	he was born	il naquit	nació
+H3190	HVqi3ms	it will go well	tout ira bien	todo irá bien
+H7270	HVprmpa	are spies	sont des espions	son espías
+H7971	HVqv2ms/Sh	send	envoie	envía
+Hc/H4910	HC/Vqrmsa	and ruler	et gouverneur	y gobernador
+H3986	HVprmsa	are refusing	refuses	te niegas
+Hc/H7392	HC/Vqrmsc/Sp3ms	and its rider	et son cavalier	y su jinete
+H7324	HVhi1cs	i will draw	je dégainerai	desenvainaré
+Hc/Hl/H8104	HC/R/Vqrmpc	and to those who keep	et à ceux qui gardent	y a los que guardan
+H5352	HVpi3ms	he will leave unpunished	il laissera impuni	dejará impune
+H6887	HVqrmpc/Sp2ms	your opposers	tes adversaires	tus adversarios
+Hb/H935	HR/Vqc/Sp3ms	when goes he	quand il va	cuando va
+H4886	HVqsmpa	smeared	enduits	untados
+H1101	HVqsmsa	mixed	mélangé	mezclado
+H1961	HVqp3ms	has it happened	est-ce arrivé	ha sucedido
+H1961	HVqi3mp	they were	ils étaient	eran
+H6213	HVqi2ms	are you doing	fais-tu	haces
+Hd/H3318	HTd/Vhrmsa	who brought out	qui a fait sortir	que sacó
+H1696	HVpp3ms	when he spoke	quand il parla	cuando habló
+Hc/H2388	HC/Vqw3ms	and it was strong	et il fut fort	y fue fuerte
+H3559	HVNrmsa	is established	est établi	está establecido
+Hc/H2891	HC/Vqq3ms	and it will be pure	et ce sera pur	y será puro
+Hd/H5927	HTd/Vhrmsa	who brought up	qui a fait monter	que hizo subir
+H4390	HVqc	are completed	sont achevés	se cumplen
+Hc/H2930	HC/Vpq3ms/Sp3ms	and he will declare unclean him	et il le déclarera impur	y lo declarará impuro
+Hc/H2891	HC/Vpq3ms	and he will declare pure	et il déclarera pur	y declarará puro
+H2891	HVqi3ms	he will be pure	il sera pur	será puro
+Hc/Hd/H3498	HC/Td/VNrmsa	and what remains	et ce qui reste	y lo que queda
+Hl/H2930	HR/Vqc	to become unclean	pour se rendre impur	para hacerse impuro
+H4191	HVqrmsa	a dead person	un mort	un difunto
+Hc/H1644	HC/Vqsfsa	and a divorced woman	et une femme répudiée	y una mujer repudiada
+H5086	HVNrmsa	driven about	ballotté	zarandeado
+Hc/H6999	HC/Vhw3ms	and he made them smoke	et il les fit fumer	y los hizo humear
+Hl/H5414	HR/Vqc	to give it	pour le donner	para darlo
+H1696	HVpp3ms	has he spoken	a-t-il parlé	ha hablado
+H1980	HVqrmsa	are going	vas	vas
+Hc/H3867	HC/VNq3cp	and they will join themselves	et ils se joindront	y se unirán
+H2398	HVti3ms	he will purify himself	il se purifiera	se purificará
+Hc/H6485	HC/Vqsmpc/Sp3ms	and his enrolled men	et ses hommes recensés	y sus hombres censados
+H6213	HVqrmsa	will be doing	fera	hará
+H8199	HVqrmpc	judges of	juges de	jueces de
+Hd/H935	HTd/Vqrmpa	who were coming	qui venaient	que venían
+Hd/H5927	HTd/Vqrmpa	who came up	qui montèrent	que subieron
+H7523	HVqrmsa	a killer	un meurtrier	un homicida
+H7523	HVqrmsa	is a killer	est un meurtrier	es un homicida
+Hc/H7860	HC/Vqrmpa	and officials	et des officiers	y oficiales
+Hc/H7311	HC/Vqrmsa	and lofty	et élevé	y elevado
+Hd/H1980	HTd/Vqrmsa	is the one who goes	est celui qui va	es el que va
+Hd/H8199	HTd/Vqrmpa	the judges	les juges	los jueces
+H5674	HVqrmsa	are about to pass over	vas traverser	vas a cruzar
+Hc/H4784	HC/Vqrmsa	and rebellious	et rebelle	y rebelde
+Hc/H7901	HC/Vqq3ms	and he will lie	et il se couchera	y se acostará
+Hl/H3947	HR/Vqc/Sp3fs	to her take	pour la prendre	para tomarla
+H8045	HVNc/Sp2fs	being destroyed you	que tu sois détruite	que seas destruida
+H982	HVqrmsa	are trusting	te confies	confías
+Hd/H3789	HTd/Vqsfsa	that is written	qui est écrite	que está escrita
+H3045	HVqp3cp/Sp3mp	they had known them	ils les avaient connus	los habían conocido
+H3947	HVqa	take	prendre	tomar
+H3243	HVqrmsa	a suckling-child	un nourrisson	un lactante
+Hc/H5800	HC/Vqsmsa	and freed	et libéré	y liberado
+H4672	HVNp3cp	they have been found	ils ont été trouvés	han sido hallados
+Hb/H7971	HR/Vqc	when sent	en envoyant	al enviar
+Hc/H5674	HC/Vqq3ms	and it passes on	et il continue	y sigue
+H4390	HVqp3ms	it is full	il est plein	está lleno
+Hb/H3318	HR/Vqc/Sp3mp	when went out they	quand ils sortirent	cuando salieron
+Hd/H2181	HTd/Vqrfsa	the prostitute	la prostituée	la prostituta
+Hc/H3513	HC/Vqw3fs	and it was heavy	et elle était lourde	y era pesada
+H2974	HVhv2ms	be willing	veuille	ten a bien
+H935	HVqi2ms	are you coming	viens-tu	vienes
+H1245	HVprmsa	are seeking	cherches	buscas
+H5066	HVhv2ms/Sh	bring near	approche	acerca
+Hm/H4427	HR/Vqc	from reigning	de régner	de reinar
+Hb/H935	HR/Vqc/Sp3mp	when came they	quand ils arrivèrent	cuando llegaron
+Hd/H5975	HTd/Vqrmpa	who were standing	qui se tenaient debout	que estaban de pie
+H3045	HVqj3ms	he know	qu’il sache	que sepa
+H2896	HVqp3ms	it was good	c’était bon	era bueno
+Hc/H2664	HC/Vtw3ms	and he disguised himself	et il se déguisa	y se disfrazó
+H6887	HVqp3ms	it is distress	c’est la détresse	es angustia
+H3318	HVqc/Sp2ms	going out you	à ta sortie	a tu salida
+Hd/H7203	HTd/Vqrmsa	the seer	le voyant	el vidente
+Hd/H7121	HTd/Vqsmpa	those who were invited	les invités	los invitados
+H7235	HVha	surely a multitude	vraiment une multitude	ciertamente una multitud
+Hd/H5046	HTd/Vhrmsa	who had told	qui avait rapporté	que había contado
+H559	HVqj3ms	he say	qu’il dise	que diga
+H4672	HVNp3ms	it has been found	cela a été trouvé	se ha encontrado
+H1961	HVqi3mp	they are	ils sont	son
+H5927	HVhi3ms	he put up	il éleva	levantó
+H1961	HVqp3ms	anyone was	quelqu’un était	alguien era
+H1984	HVtj3ms	he boast	qu’il se glorifie	que se gloríe
+H7200	HVqrmsa	are about to see	vas voir	vas a ver
+Hd/H6485	HTd/VHsmpa	who were appointed	qui furent désignés	que fueron nombrados
+H5375	HVqi1cs	i will bear	je porterai	llevaré
+H3467	HVhv2ms/Sp1cp	save us	sauve-nous	sálvanos
+H7264	HVtc/Sp2ms	raging you	ta fureur	tu furia
+Hc/H1696	HC/Vpa	and speaking	et en parlant	y hablando
+H4910	HVqrmpa	rulers	dirigeants	gobernantes
+H6213	HVqrmsc/Sp3ms	his maker	son créateur	su creador
+Hc/H4390	HC/VNw3fs	and it has been filled	et elle a été remplie	y ha sido llenada
+H3427	HVqrmpc	inhabitants	habitants	habitantes
+H8334	HVprmpc	servants of	serviteurs de	siervos de
+H3372	HVNrfpa	awesome deeds	actes redoutables	obras temibles
+H7181	HVhv2ms/Sh	be attentive	sois attentif	presta atención
+H1288	HVpi3ms/Sp2ms	may he bless you	qu’il te bénisse	que te bendiga
+H3427	HVqrfsc	o inhabitants of	ô habitants de	oh habitantes de
+H2930	HVti3mp	they will make themselves unclean	ils se rendront impurs	se harán impuros
+H8354	HVqrmpc	drinkers of	buveurs de	bebedores de
+Hb/H7725	HR/Vqc	when turns back	quand il revient	cuando vuelve
+H1961	HVqp1cs	i am	je suis	soy
+H2790	HVqj2ms	you be silent	garde le silence	guardes silencio
+H8104	HVqrmsa	is protecting	protège	protege
+H6437	HVqv2ms	turn	tourne-toi	vuélvete
+H6213	HVqrmsc	is one who does	quelqu’un qui fait	quien haga
+Hc/H1984	HC/VPsmsa	and is to be praised	et mérite d’être loué	y merece alabanza
+H3789	HVqsmsa	written	écrit	escrito
+H954	HVqh1cs	i be ashamed	que j’aie honte	que me avergüence
+H3034	HVhi1cs/Sp3ms	i will give thanks to him	je lui rendrai grâce	le daré gracias
+H7812	HVvv2mp	bow down	prosternez-vous	postraos
+H2734	HVtj2ms	you fret yourself	t’irrite	te irrites
+H7065	HVpj2ms	you be jealous	sois jaloux	tengas envidia
+H3034	HVhi3mp/Sp2ms	may they praise you	qu’ils te louent	que te alaben
+H3289	HVqrmpa	counselors	conseillers	consejeros
+H7069	HVqv2ms	acquire	acquiers	adquiere
+H8104	HVqrmsc	keeper	gardien	guardián
+Hm/H341	HR/Vqrmpc/Sp3mp	from their enemies	de leurs ennemis	de sus enemigos
+Hc/Hb/H1696	HC/R/Vpc/Sp3ms	and when spoke he	et quand il parla	y cuando habló
+Hl/H3046	AR/Vhc/Sp1cs	to make known to me	pour me faire connaître	para darme a conocer
+H6634	AVqrmsa	pleased	satisfait	complacido
+H6213	HVqrmsc	doer of	celui qui fait	el que hace
+Hc/H3187	HC/Vtc/Sp3mp	and recording genealogy they	et lors de leur inscription généalogique	y al inscribirse en la genealogía
+Hc/Hk/H3615	HC/R/Vpc	and just as finished	et dès la fin	y al terminar
+H2690	HVhrmpa	were blowing a trumpet	sonnaient de la trompette	tocaban la trompeta
+H7430	HVqrmsa	creeping thing	animal rampant	animal que se arrastra
+H7200	HVqrmsa	are seeing	vois	ves
+Hd/H3427	HTd/Vqrmsa	who was dwelling	qui habitait	que habitaba
+Hm/H5221	HR/Vhc	from defeating	après avoir vaincu	después de vencer
+Hm/H3205	HR/Vqc	from bearing children	d’enfanter	de dar a luz
+H7200	HVqp1cs	have i seen	ai-je vu	he visto
+Hc/H6509	HC/Vhq1cs	and i will make fruitful	et je rendrai fécond	y haré fecundo
+H2204	HVqp3ms	he is old	il est vieux	es viejo
+H4422	HVNv2ms	escape	échappe-toi	escapa
+Hc/H935	HC/Vhw3ms/Sp3fs	and her he brought	et il l’amena	y la trajo
+H4191	HVqrmsa	are about to die	vas mourir	vas a morir
+Hm/H2398	HR/Vqc	from sinning	de pécher	de pecar
+H2398	HVqp1cs	have i sinned	ai-je péché	he pecado
+H3205	HVqp1cs	i have borne	j’ai enfanté	he dado a luz
+H7650	HVNv2ms/Sh	swear	jure	jura
+Hc/H1288	HC/Vtq3cp	and they will bless themselves	et ils se béniront	y se bendecirán
+H4191	HVqrmsc/Sp1cs	my dead	mon mort	mi difunto
+H3947	HVqv2ms	take it	prends-le	tómalo
+Hl/H7125	HR/Vqc/Sp3fs	to her meet	à sa rencontre	a su encuentro
+H935	HVqp2mp	have you come	êtes-vous venus	habéis venido
+H935	HVhv2ms/Sh	bring	apporte	trae
+H5066	HVqv2ms/Sh	draw near	approche-toi	acércate
+H4390	HVqp3cp	they have been completed	ils se sont accomplis	se han cumplido
+H7901	HVqi3ms	he will lie	il se couchera	se acostará
+Hc/H5414	HC/Vqh1cs	so let me give it	que je le donne donc	que lo dé entonces
+Hc/H2921	HC/Vqsmsa	and spotted	et tacheté	y manchado
+Hc/H3334	HC/Vqw3ms	and it was distress	et ce fut la détresse	y hubo angustia
+Hd/H935	HTd/Vqrmsa	which came	qui vint	que vino
+H5927	HVqc	came up	monta	subió
+Hc/H7901	HC/Vqw3ms	and he lay with	et il coucha avec	y se acostó con
+H935	HVqc/Sp3mp	came they	ils vinrent	vinieron
+Hb/H1272	HR/Vqc/Sp3ms	when fled he	quand il s’enfuit	cuando huyó
+Hb/H3205	HR/Vqc/Sp3fs	when gave birth she	quand elle enfanta	cuando dio a luz
+Hd/H3205	HTd/Vprfsa	the midwife	la sage-femme	la partera
+H1961	HVqj3fs	it be	qu’elle soit	que sea
+H3559	HVNrmsa	is certain	est certain	es seguro
+Hc/H2388	HC/Vqw3ms	and it was severe	et ce fut grave	y fue grave
+H6087	HVNj2mp	you be grieved	vous affligez	os aflijáis
+H3381	HVqv2ms/Sh	come down	descends	baja
+H3318	HVqrmpc	who came out of	qui sortirent de	que salieron de
+H2470	HVqrmsa	is sick	est malade	está enfermo
+H7462	HVqrmsa	shepherd	berger	pastor
+Hc/H7650	HC/Vhw3ms	and he made to swear an oath	et il fit prêter serment	e hizo jurar
+Hc/H6509	HC/Vqq3cp	and they will be fruitful	et ils seront féconds	y serán fecundos
+Hd/H3318	HTd/Vqrmpa	who came out	qui sortirent	que salieron
+Hd/H3205	HTd/Vprfpa	the midwives	les sages-femmes	las parteras
+Hc/H4390	HC/Vqp3cp	and they will be full	et ils seront pleins	y estarán llenos
+H4127	HVNp3cp	they have melted away	ils ont fondu	se han derretido
+Hl/H3318	HR/Vqc/Sp3mp	of their going out	de leur sortie	de su salida
+Hb/H5414	HR/Vqc	when gives	quand il donne	cuando da
+Hk/H1696	HR/Vpc	when spoke	en parlant	al hablar
+Hd/H5736	HTd/Vqrmsa	the surplus	le surplus	el sobrante
+H3559	HVNrmpa	prepared	prêts	preparados
+H6213	HVNi3ms	will it be done	cela se fera-t-il	se hará
+Hd/H5221	HTd/Vhrmsa	the one who struck	celui qui frappa	el que golpeó
+H8334	HVprmsc/Sp3ms	his servant	son serviteur	su siervo
+H2266	HVqrfpa	joined	jointes	unidas
+Hl/H3547	HR/Vpc/Sp3ms	to serve as priest he	pour qu’il exerce le sacerdoce	para que ejerza el sacerdocio
+H3717	HVqsmsa	folded double	plié en deux	doblado en dos
+H707	HVqrmsa	a weaver	un tisserand	un tejedor
+Hb/H935	HR/Vqc/Sp3mp	when go they	quand ils vont	cuando van
+Hb/H5066	HR/Vqc/Sp3mp	when draw near they	quand ils s’approchent	cuando se acercan
+H7543	HVqrmsa	a perfumer	un parfumeur	un perfumista
+Hk/H935	HR/Vqc	when went	en allant	al ir
+Hb/H3381	HR/Vqc	when came down	en descendant	al bajar
+Hd/H6213	HTd/Vqrmpa	who were doing	qui faisaient	que hacían
+Hd/H3318	HTd/Vqrmpa	which came out	qui sortirent	que salieron
+H7860	HVqrmpc	foremen of	contremaîtres de	capataces de
+H7489	HVhp2ms	have you done harm	as-tu fait du mal	has hecho daño
+Hl/H3318	HR/Vhc	to bring forth	pour faire sortir	para sacar
+H7925	HVhv2ms	rise early	lève-toi tôt	levántate temprano
+H5414	HVNp3cp	they have been given	ils ont été donnés	han sido dados
+Hl/H5375	HR/Vqc	to bear	pour porter	para llevar
+H1980	HVqrmsa	one which walks	qui marche	que anda
+Hc/Hd/H5375	HC/Td/Vqrmsa	and who -ever carries	et quiconque porte	y quien lleve
+Hc/H5462	HC/Vhq3ms/Sp3ms	and he will shut up him	et il l’isolera	y lo aislará
+H6581	HVqi3fs	it will spread	elle s’étendra	se extenderá
+H6581	HVqp3fs	it has spread	elle s’est étendue	se ha extendido
+H7495	HVNp3ms	it has been healed	il a été guéri	ha sanado
+H3992	HVhrfsa	malignant	maligne	maligna
+H7819	HVqi3ms	someone cuts throat of	on égorge	se degüella
+Hl/H2930	HR/Vqc	to be unclean	pour être impur	para ser impuro
+Hb/H935	HR/Vqc/Sp3ms	when went he	quand il alla	cuando fue
+H5414	HVNp3ms	it had been given	il avait été donné	había sido dado
+Hc/Hd/H3498	HC/Td/VNrfsa	and the remainder	et le reste	y el resto
+H6942	HVprmsc/Sp2mp	who sets apart as holy you	qui vous sanctifie	que os santifica
+H8313	HVqi3mp	people will burn	on brûlera	quemarán
+H3205	HVNi3ms	it will be born	il naîtra	nacerá
+Hc/H5221	HC/Vhrmsc	and one who strikes down	et celui qui frappe	y el que golpea
+H1350	HVqrmsa	a kinsman-redeemer	un proche ayant droit de rachat	un pariente redentor
+H7291	HVqrmsa	is one who pursues	est celui qui poursuit	es quien persigue
+Hb/H7665	HR/Vqc/Sp1cs	when break i	quand je briserai	cuando rompa
+H6950	HVhv2ms	assemble	rassemble	reúne
+Hc/H7819	HC/Vqw3ms	and he cut throat of it	et il l’égorgea	y lo degolló
+Hc/H3722	HC/Vpv2ms	and make atonement	et fais expiation	y haz expiación
+H6485	HVqsmpc	those enrolled of	les hommes recensés de	los censados de
+Hc/H5265	HC/Vqq3ms	and it set out	et il partit	y partió
+H8334	HVprmsc	servant of	serviteur de	siervo de
+Hc/H1961	HC/Vqw1cp	and we were	et nous étions	y éramos
+Hc/H5265	HC/Vqv2mp	and set out	et partez	y partid
+H8552	HVqi3mp	they will meet their end	ils arriveront à leur fin	llegarán a su fin
+H5493	HVqv2mp	turn away	détournez-vous	apartaos
+H5414	HVqsmpa	assigned	assignés	asignados
+H5414	HVqp1cs/Sp3mp	i give them	je les donne	los doy
+Hb/H4191	HR/Vqrmsa	a dead body	un cadavre	un cadáver
+H6605	HVqsmsa	open	ouvert	abierto
+H5324	HVNrmsa	standing	debout	de pie
+H8025	HVqsfsa	was drawn	était dégainée	estaba desenvainada
+H3201	HVqi1cs	am i able	puis-je	puedo
+H3320	HVtv2ms	take your stand	tiens-toi debout	ponte en pie
+H559	HVqp3ms	has he said	a-t-il dit	ha dicho
+H2502	HVqsmpc	armed men of	hommes armés de	hombres armados de
+H6485	HVqsmpc	officers of	officiers de	oficiales de
+H2502	HVqsmpa	equipped	équipés	equipados
+H5975	HVqc/Sp3ms	stands he	il se tient debout	está de pie
+H4191	HVqi3ms	someone will die	quelqu’un mourra	alguien morirá
+Hd/H5975	HTd/Vqrmpa	were the ones who stood	étaient ceux qui se tenaient debout	eran los que estaban de pie
+H4886	HVNc	was anointed	fut oint	fue ungido
+H935	HVqc/Sp2mp	came you	vous êtes venus	vinisteis
+H5414	HVqrmsa	am setting	je place	pongo
+H8210	HVqi2ms/Sp3ms	you will pour out it	tu le verseras	lo derramarás
+H3045	HVqp2ms/Sp3mp	you have known them	tu les as connus	los has conocido
+H8104	HVqa	keep	garder	guardar
+H3318	HVqc/Sp2ms	coming out you	ta sortie	tu salida
+Hc/H3423	HC/Vqq2ms/Sp3fs	and you will take possession of it	et tu en prendras possession	y tomarás posesión de ella
+H1696	HVpp3ms/Sp3ms	he has spoken it	il l’a dit	lo ha dicho
+H8552	HVqc/Sp3mp	were finished they	ils furent achevés	se terminaron
+Hd/H7860	HTd/Vqrmpa	the officials	les officiers	los oficiales
+H5637	HVqrmsa	stubborn	obstiné	obstinado
+H6213	HVNi3ms	let it be done	que cela soit fait	que se haga
+Hc/H5381	HC/Vhq3cp/Sp2ms	and they will overtake you	et ils te rattraperont	y te alcanzarán
+Hb/H935	HR/Vqc/Sp2ms	when coming you	quand tu arrives	cuando llegues
+H6231	HVqsmsa	oppressed	opprimé	oprimido
+Hc/H559	HC/Vqq3cp	and people will say	et on dira	y dirán
+Hc/H5674	HC/Vtw3ms	and he was furious	et il fut furieux	y se enfureció
+Hc/H3320	HC/Vtw3mp	and they presented themselves	et ils se présentèrent	y se presentaron
+Hk/H3615	HR/Vpc	when finished	en terminant	al terminar
+Hl/H157	HR/Vqrmpc/Sp3ms	to those who love him	à ceux qui l’aiment	a los que lo aman
+Hc/H3372	HC/VNrmsa	and awesome	et redoutable	y temible
+Hc/H2000	HC/Vqw3ms/Sp3mp	and he routed them	et il les mit en déroute	y los puso en fuga
+H5414	HVqp3cp	people gave	on donna	dieron
+Hc/H4549	HC/VNw3ms	and it melted	et il fondit	y se derritió
+Hc/Hd/H2502	HC/Td/Vqsmsa	and the armed man	et l’homme armé	y el hombre armado
+H1980	HVqa	walking	en marchant	caminando
+H3582	HVpj2ms	you hide it	le cache	lo ocultes
+H693	HVqrmsa	an ambush	une embuscade	una emboscada
+Hd/H5307	HTd/Vqrmpa	those who fell	ceux qui tombèrent	los que cayeron
+Hc/H7579	HC/Vqrmpc	and drawers of	et ceux qui puisent	y los que sacan
+Hc/H5414	HC/Vqw3mp	and people gave	et on donna	y dieron
+Hk/H7200	HR/Vqc/Sp3ms	when saw he	quand il vit	cuando vio
+Hc/H3384	HC/Vhi3ms/Sp1cp	so he may teach us	afin qu’il nous enseigne	para que nos enseñe
+Hb/H5927	HR/Vqc	when went up	en montant	al subir
+H631	HVNi2ms	will you be bound	seras-tu lié	serás atado
+Hc/H2470	HC/Vqp1cs	and i will be weak	et je serai faible	y seré débil
+Hc/Hd/H693	HC/Td/Vqrmsa	and the ambusher	et celui qui était embusqué	y el emboscado
+H2790	HVhv2ms	keep quiet	tais-toi	calla
+Hl/H3427	HR/Vqrmpc	to inhabitants of	aux habitants de	a los habitantes de
+H3513	HVqp3fs	it was heavy	elle était lourde	era pesada
+Hd/H693	HTd/Vqrmsa	the ambusher	celui qui était embusqué	el emboscado
+H5493	HVqv2ms/Sh	turn aside	détourne-toi	apártate
+Hd/H8104	HTd/Vqrmpa	the watchmen	les guetteurs	los centinelas
+H4191	HVqp3ms	he was dead	il était mort	estaba muerto
+H5375	HVqrmsa	will be carrying	portera	llevará
+Hc/H8055	HC/Vqw3mp	and they were glad	et ils se réjouirent	y se alegraron
+Hd/H7604	HTd/VNrmpa	those who remained	ceux qui restaient	los que quedaban
+H3947	HVqp1cs	have i taken	ai-je pris	he tomado
+Hc/H559	HC/Vqw3mp	and people said	et on dit	y dijeron
+Hc/H2550	HC/Vqw3ms	and he had compassion	et il eut compassion	y tuvo compasión
+H707	HVqrmpa	weavers	tisserands	tejedores
+Hc/H2388	HC/Vqw3ms	and he was strong	et il fut fort	y fue fuerte
+H559	HVqi3mp	people say	on dit	dicen
+H1826	HVNi3mp	they will be silenced	ils seront réduits au silence	serán silenciados
+H3615	HVqp3fs	it has been determined	cela a été décidé	se ha decidido
+H4191	HVHi3ms	will he be put to death	sera-t-il mis à mort	será ejecutado
+H5641	HVtrmsa	hiding himself	se cachant	escondiéndose
+H1288	HVqsmpa	be blessed	soyez bénis	sed bendecidos
+H3190	HVqi3ms	it will be good	ce sera bon	será bueno
+H1494	HVqrmpa	shearers	tondeurs	esquiladores
+Hm/H935	HR/Vqc	from coming	de venir	de venir
+Hd/H3384	HTd/Vhrmpa	the archers	les archers	los arqueros
+H5307	HVqrmpa	fallen	tombés	caídos
+Hk/H935	HR/Vqc	when came	en arrivant	al llegar
+Hc/H7579	HC/Vqw3mp	and they drew	et ils puisèrent	y sacaron
+H5927	HVhc/Sp1cs	brought up i	j’ai fait monter	hice subir
+H5162	HVprmpa	comforters	consolateurs	consoladores
+H7167	HVqsmpc	torn of	déchirés de	desgarrados de
+Hc/H1607	HC/Vtw3mp	and they shook back and forth	et ils se balançaient	y se balanceaban
+Hm/H8130	HR/Vqrmpc/Sp1cs	from those who hate me	de ceux qui me haïssent	de los que me odian
+H3034	HVhi1cs/Sp2ms	i will give thanks you	je te rendrai grâce	te daré gracias
+Hc/H1058	HC/Vqa	and weeping	et en pleurant	y llorando
+H3289	HVqp3cp/Sp3ms	they had counseled him	ils l’avaient conseillé	lo habían aconsejado
+H3513	HVhp3ms	he made heavy	il alourdit	hizo pesado
+H7993	HVHsfsa	thrown down	renversée	derribada
+H6113	HVqsmsa	shut up	enfermé	encerrado
+Hl/H4427	HR/Vhc/Sp3ms	to make king him	pour le faire roi	para hacerlo rey
+H8610	HVqv2mp/Sp3mp	seize them	saisissez-les	prendedlos
+H2470	HVHp1cs	i have been wounded	j’ai été blessé	he sido herido
+Hd/H4191	HTd/Vqrmsa	the dead one	le mort	el difunto
+H2672	HVqrmsa	stone-cutters	tailleurs de pierre	canteros
+Hd/H7287	HTd/Vqrmpa	who ruled	qui gouvernaient	que gobernaban
+H3245	HVPp3ms	it was founded	il fut fondé	fue fundado
+Hc/H7999	HC/Vqw3fs	and it was complete	et elle fut achevée	y quedó terminada
+H7121	HVNp3ms	it has been called	il a été appelé	ha sido llamado
+H7617	HVNp3cp	they have been taken captive	ils ont été emmenés captifs	han sido llevados cautivos
+H3045	HVqrmpc	who knew	qui savaient	que sabían
+Hc/Hl/H1129	HC/Rd/Vqrmpa	and to the builders	et aux bâtisseurs	y a los constructores
+Hl/H6213	HR/Vqrmpc	to doers of	à ceux qui font	a los que hacen
+H5826	HVqrmsa	was a helper	était un secours	era una ayuda
+H6879	HVPsmsa	having a skin disease	atteint d’une maladie de peau	con una enfermedad de la piel
+H5341	HVqrmpa	watchmen	guetteurs	centinelas
+H3526	HVqrmsa	washer	blanchisseur	lavandero
+H5377	HVhj3ms	he deceive	qu’il trompe	que engañe
+H8085	HVqp2ms	have you heard	as-tu entendu	has oído
+Hd/H4672	HTd/VNrmsa	which had been found	qui avait été trouvé	que había sido hallado
+Hd/H7971	HTd/Vqrmsa	who sent	qui a envoyé	que envió
+Hc/H3665	HC/VNw2ms	and you humbled yourself	et tu t’es humilié	y te has humillado
+H935	HVhrmsa	will bring	apportera	traerá
+Hd/H3789	HTd/Vqsmpa	which were written	qui furent écrits	que fueron escritos
+Hc/H3190	HC/Vqi3ms	so it may go well	afin que tout aille bien	para que todo vaya bien
+Hb/H935	HR/Vqc/Sp3ms	when comes he	quand il vient	cuando viene
+H8239	HVqv2ms	put on	mets	ponte
+H2421	HVhp3ms	he had restored to life	il avait rendu la vie	había devuelto la vida
+Hl/H7495	HR/Vtc	to get himself healed	pour se faire soigner	para curarse
+Hb/H3898	HR/VNc/Sp3ms	when fought he	quand il combattit	cuando luchó
+H4886	HVqp1cs/Sp2ms	i anoint you	je t’oins	te unjo
+Hc/H2782	HC/VNrfsa	and what has been decided	et ce qui a été décidé	y lo que se ha decidido
+H7682	HVNrmsa	is exalted	est élevé	es exaltado
+Hc/H5375	HC/VNrmsa	and lifted up	et élevé	y elevado
+Hc/H2865	HC/Vqq3cp	and they will be dismayed	et ils seront consternés	y se espantarán
+Hm/H7200	HR/Vqc	from seeing	de voir	de ver
+H3427	HVqrmsc	o inhabitant of	ô habitant de	oh habitante de
+Hc/H559	HC/Vqq3ms	and someone will say	et quelqu’un dira	y alguien dirá
+H5414	HVqi3ms/Sp1cs	will he give me	me donnera-t-il	me dará
+H6509	HVqrfsa	fruitful	féconde	fructífera
+H2603	HVqv2ms/Sp1cp	show favor to us	accorde-nous ta faveur	concédenos tu favor
+Hc/H3423	HC/Vqq3cp/Sp3fs	and they will take possession of it	et ils en prendront possession	y tomarán posesión de ella
+Hc/H1523	HC/Vqi3fs	and let it be glad	et qu’elle se réjouisse	y que se alegre
+H7473	HVqrmsc/Sp1cs	my shepherd	mon berger	mi pastor
+H6884	HVqrmsa	a metalsmith	un forgeron	un herrero
+H6476	HVqv2mp	break forth	éclatez	prorrumpid
+H5186	HVqrmsa	who stretched out	qui a étendu	que extendió
+H3045	HVqp2ms/Sp1cs	you know me	tu me connais	me conoces
+H4784	HVqp1cs	i have been rebellious	j’ai été rebelle	he sido rebelde
+H3847	HVqv2fs	put on	revêts-toi de	vístete de
+H5800	HVqsfsa	abandoned	abandonnée	abandonada
+H1361	HVqp3cp	they are high	ils sont élevés	son altos
+H2976	HVNrmsa	despairing	désespéré	desesperado
+H7121	HVqrmsa	is one who calls	est celui qui appelle	es quien llama
+H7368	HVqp3fs	it is far	elle est loin	está lejos
+Hl/H341	HR/Vqrmpc/Sp3ms	to his enemies	à ses ennemis	a sus enemigos
+H8104	HVqrmpa	watchmen	guetteurs	centinelas
+Hc/H7121	HC/Vqq3cp	and people will call	et on appellera	y llamarán
+H7462	HVqrmpc	shepherds of	bergers de	pastores de
+Hc/H1523	HC/Vqv2mp	and be glad	et réjouissez-vous	y alegraos
+Hc/H2865	HC/Vqv2mp	and be shattered	et soyez brisés	y sed quebrantados
+H3318	HVhc/Sp1cs	brought out i	j’ai fait sortir	saqué
+H8085	HVqrmsa	will be listening	écoutera	escuchará
+H954	HVqp3cp	they are ashamed	ils ont honte	tienen vergüenza
+H7832	HVprmpa	merry makers	ceux qui se réjouissent	los que se divierten
+H5594	HVqi3mp	people will mourn	on se lamentera	se lamentarán
+H7291	HVqrmpc/Sp1cs	my pursuers	mes poursuivants	mis perseguidores
+Hc/H5193	HC/Vqq1cs/Sp3mp	and i will plant them	et je les planterai	y los plantaré
+Hd/H3238	HTd/Vqrfsa	the oppressor	l’oppresseur	el opresor
+H5080	HVhp1cs/Sp3mp	i have banished them	je les ai bannis	los he desterrado
+H8085	HVhv2mp	make a proclamation	proclamez	proclamad
+Hb/H7725	HR/Vqc/Sp1cs	when turn back i	quand je reviendrai	cuando vuelva
+Hd/H3898	HTd/VNrmpa	who are fighting	qui combattent	que combaten
+H7703	HVPp3fs	it has been devastated	elle a été dévastée	ha sido devastada
+Hd/H7462	HTd/Vqrmsa	the shepherd	le berger	el pastor
+Hc/H8085	HC/Vhv2mp	and make a proclamation	et proclamez	y proclamad
+H5927	HVqi3ms	someone will ascend	quelqu’un montera	alguien subirá
+H1431	HVhp3ms	it has magnified itself	il s’est exalté	se ha engrandecido
+H3259	HVhi3ms/Sp1cs	will he summon me	me convoquera-t-il	me convocará
+H5358	HVti3fs	will it avenge itself	se vengera-t-elle	se vengará
+H7323	HVqrmsa	a runner	un coureur	un corredor
+H3427	HVqrfsc	inhabitants of	habitants de	habitantes de
+H3381	HVhi1cs/Sp3mp	i will bring down them	je les ferai descendre	los haré bajar
+Hb/H3212	HR/Vqc/Sp3fp	when moved they	quand elles se déplaçaient	cuando se movían
+Hb/H5975	HR/Vqc/Sp3mp	when stood still they	quand ils s’arrêtèrent	cuando se detuvieron
+H3847	HVqsmsc	clothed of	vêtu de	vestido de
+H6327	HVNp2mp	you have been scattered	vous avez été dispersés	habéis sido dispersados
+Hc/H6566	HC/Vqq1cs	and i will spread	et j’étendrai	y extenderé
+Hl/H3427	HR/Vqrmpc	of inhabitants of	des habitants de	de los habitantes de
+Hc/H7725	HC/Vhv2mp	and turn away	et détournez-vous	y apartaos
+H1961	HVqp2fs	you were	tu étais	eras
+H2142	HVNi3mp	they will be remembered	on se souviendra d’eux	serán recordados
+Hc/Hb/H7725	HC/R/Vqc	and when turns away	et quand il se détourne	y cuando se aparta
+H2490	HVNc	to be profaned	être profané	ser profanado
+H7311	HVqrfsa	high	haute	alta
+H2300	HVHp3fs	it has been sharpened	elle a été aiguisée	ha sido afilada
+Hb/H5414	HR/Vqc/Sp1cs	when make i	quand je fais	cuando hago
+H5503	HVqrfsc/Sp2fs	your was trader	était ta marchande	era tu comerciante
+H1361	HVqp3ms	it was haughty	il était orgueilleux	era altivo
+Hb/H6213	HR/Vqc/Sp1cs	when bring about i	quand je réaliserai	cuando lleve a cabo
+Hb/H559	HR/Vqc/Sp1cs	when say i	quand je dis	cuando digo
+Hc/H5375	HC/Vqw3mp	and they have borne	et ils ont porté	y han llevado
+H5462	HVqsmsa	shut	fermé	cerrado
+Hb/H8582	HR/Vqc	when went astray	en s’égarant	al extraviarse
+Hb/H935	HR/Vqc/Sp3mp	when come they	quand ils viennent	cuando vienen
+Hc/H5674	HC/Vhw3ms/Sp1cs	and he made pass me	et il me fit passer	y me hizo pasar
+H3847	HVqsmsa	clothed	vêtu	vestido
+Hc/H781	HC/Vpq1cs/Sp2fs	and i will betroth you	et je te fiancerai	y te desposaré
+H5637	HVqrfsa	stubborn	obstinée	obstinada
+H8074	HVNp3cp	they are desolate	ils sont dévastés	están desolados
+H3198	HVhrmsa	one who reproves	celui qui reprend	el que reprende
+H6965	HVqi3ms	will he stand	se lèvera-t-il	se levantará
+Hl/H341	HR/Vqrmsa	to an enemy	à un ennemi	a un enemigo
+Hc/H7336	HC/Vqrmpa	and rulers	et des dirigeants	y gobernantes
+H7832	HVqi3ms	it laughs	il rit	se ríe
+H935	HVqp3ms	someone came	quelqu’un vint	alguien vino
+H7065	HVpp1cs	i am jealous	je suis jaloux	soy celoso
+Hb/H559	HR/Vqc/Sp2mp	by saying you	quand vous dites	cuando decís
+H6845	HVqi3mp	they lie hidden	ils se cachent	se esconden
+Hc/H5148	HC/Vhw3ms/Sp3mp	and he guided them	et il les guida	y los guio
+Hc/H8582	HC/Vhw3ms/Sp3mp	and he made wander them	et il les fit errer	y los hizo vagar
+H7311	HVqv2ms/Sh	be exalted	sois exalté	sé exaltado
+H1961	HVqj3ms	it belong	que cela appartienne	que pertenezca
+H3847	HVqi3mp	may they be clothed	qu’ils soient revêtus	que sean vestidos
+Hc/H3372	HC/VNrmsa	and to be feared	et digne de crainte	y digno de temor
+H4135	HVhi1cs/Sp3mp	i fended off them	je les ai repoussés	los rechacé
+Hd/H1129	HTd/Vqrmpa	the builders	les bâtisseurs	los constructores
+H7368	HVqp3cp	they are distant	ils sont loin	están lejos
+H2212	HVPsmsa	purified	purifié	purificado
+Hs/H1961	HTr/Vqp3ms	who was	qui était	que era
+H3034	HVhi3mp/Sp2ms	they will give thanks to you	ils te rendront grâce	te darán gracias
+H5341	HVqi2ms/Sp1cs	you will preserve me	tu me préserveras	me guardarás
+Hb/H7121	HR/Vqc/Sp1cs	when call i	quand j’appelle	cuando llamo
+H7181	HVhv2ms/Sh	pay attention	sois attentif	presta atención
+H7368	HVqj2ms	you be distant	t’éloigne	te alejes
+H5472	HVNi3mp	may they be turned back	qu’ils soient repoussés	que sean rechazados
+Hc/H2659	HC/Vqi3mp	and they may be abashed	et qu’ils soient confus	y que se avergüencen
+H1245	HVprmpc/Sp2ms	those who seek you	ceux qui te cherchent	los que te buscan
+H7817	HVri2fs	are you bowed down	es-tu abattue	estás abatida
+H3372	HVNrmsa	is to be feared	est redoutable	es temible
+H2342	HVOp1cs	i was brought forth	je fus mis au monde	fui dado a luz
+H5375	HVqp1cs	i have borne	j’ai porté	he llevado
+H599	HVqi2ms	will you be angry	seras-tu irrité	estarás enojado
+H7725	HVhv2ms/Sp1cp	restore us	rétablis-nous	restáuranos
+Hc/H215	HC/Vhv2ms	and make shine	et fais briller	y haz resplandecer
+Hc/H3467	HC/VNh1cp	so let us be delivered	afin que nous soyons sauvés	para que seamos salvos
+H8055	HVpi3ms	he makes glad	il réjouit	alegra
+H7919	HVhrmsa	who acts prudently	qui agit prudemment	que actúa con prudencia
+H977	HVNrmsa	chosen	choisi	escogido
+H935	HVqi3fs/Sp3ms	it will come to him	elle lui parviendra	le llegará
+H936	HVqrmsa	one who despises	celui qui méprise	el que desprecia
+Hc/H2398	HC/Vqrmsa	and a sinner	et un pécheur	y un pecador
+H2790	HVqrmpc	devisers of	ceux qui trament	los que traman
+Hc/H7462	HC/Vqrmsa	and one who associates with	et celui qui fréquente	y el que se junta con
+Hc/H6315	HC/Vhi3ms	and he may breathe out	et qu’il exhale	y que exhale
+H8055	HVpi3ms	it makes glad	réjouit	alegra
+H5372	HVNrmsa	a slanderer	un calomniateur	un calumniador
+Hb/H5307	HR/Vqc	when falls	quand tombe	cuando cae
+H7194	HVqv2ms/Sp3mp	bind them	attache-les	átalos
+H7368	HVhv2ms	put far away	éloigne	aleja
+H3318	HVhi3ms	it brings forth	produit	produce
+H7725	HVhi3ms/Sp3ms	will he turn back him	le fera-t-il revenir	lo hará volver
+H7760	HVqi3ms	he puts	il met	pone
+Hd/H1350	HTd/Vqrmsa	the kinsman-redeemer	le proche ayant droit de rachat	el pariente redentor
+H6887	HVqrmsc	opposer of	adversaire de	adversario de
+Hc/H6213	HC/VNj3fs	and it may be done	et que cela se fasse	y que se haga
+H157	HVqrmpc/Sp3ms	his friends	ses amis	sus amigos
+Hc/H5457	AC/Vqi3ms	so he may pay homage	afin qu’il rende hommage	para que rinda homenaje
+H927	AVpi3mp/Sp1cs	they alarmed me	ils m’effrayèrent	me alarmaron
+H1934	AVqp3mp	they were	ils étaient	eran
+H7284	AVhp3mp	they came as a crowd	ils vinrent en foule	vinieron en tropel
+H3046	AVQsmsa	known	connu	conocido
+H8055	HVpp3ms/Sp3mp	he had made rejoice them	il les avait réjouis	los había alegrado
+H8334	HVprmpa	servants	serviteurs	siervos
+Hl/H7235	HR/Vha	to abundance	en abondance	en abundancia
+Hd/H2502	HTd/Vqsmsa	the man equipped	l’homme équipé	el hombre equipado
+H3318	HVqrmpc	those who go forth of	ceux qui sortent de	los que salen de
+H2672	HVqrmpa	stone cutters	tailleurs de pierre	canteros
+H3187	HVtc/Sp3mp	recording genealogy they	lors de leur inscription généalogique	al inscribirse en la genealogía
+H2388	HVtp3ms	he strengthened himself	il se fortifia	se fortaleció
+Hd/H4672	HTd/VNrmsa	one who was found	celui qui fut trouvé	el que fue hallado
+H2232	HVhrmsa	which bears seed	qui porte des graines	que da semilla
+Hd/H7430	HTd/Vqrfsa	which creeps	qui rampe	que se arrastra
+H2232	HVqrmsa	which bears seed	qui porte des graines	que da semilla
+H3205	HVPp3ms	was born	naquit	nació
+Hb/H5265	HR/Vqc/Sp3mp	when set out they	quand ils partirent	cuando partieron
+H1288	HVprmpc/Sp2ms	those who bless you	ceux qui te bénissent	los que te bendicen
+Hc/H6275	HC/Vhw3ms	and he moved on	et il poursuivit sa route	y siguió su camino
+H3947	HVqv2ms	take her	prends-la	tómala
+Hc/H167	HC/Vqw3ms	and he moved tent	et il déplaça sa tente	y trasladó su tienda
+H7069	HVqrmsc	creator of	créateur de	creador de
+H3423	HVqi3ms/Sp2ms	he will inherit you	il sera ton héritier	será tu heredero
+H8027	HVPsfsa	three years old	âgée de trois ans	de tres años
+Hb/H4135	HR/VNc/Sp3ms	when was circumcised he	quand il fut circoncis	cuando fue circuncidado
+H3513	HVqp3fs	it is heavy	elle est lourde	es pesada
+H5493	HVqv2mp	turn aside	détournez-vous	apartaos
+H1431	HVqp3fs	it is great	elle est grande	es grande
+H5595	HVNi2ms	you should be swept away	tu sois emporté	seas arrastrado
+Hk/H3318	HR/Vhc/Sp3mp	when brought out they	quand ils firent sortir	cuando sacaron
+Hb/H7901	HR/Vqc/Sp3fs	when lay down she	quand elle se coucha	cuando se acostó
+Hc/Hb/H6965	HC/R/Vqc/Sp3fs	and when arose she	et quand elle se leva	y cuando se levantó
+H7901	HVqv2fs	lie	couche-toi	acuéstate
+H2530	HVNrmsa	desirable	désirable	deseable
+Hd/H5437	HTd/Vqrmsa	is the one which goes around	est celui qui entoure	es el que rodea
+H7489	HVqj3ms	it be displeasing	cela déplaise	desagrade
+H7368	HVha	at a distance	à distance	a distancia
+H7971	HVqj2ms	you stretch out	étends	extiendas
+H935	HVqrmpc	those who were entering	ceux qui entraient	los que entraban
+H5414	HVqp1cs/Sp3fs	i give it	je la donne	la doy
+H5674	HVqrmsa	passing along	en passant	pasando
+Hl/H7579	HR/Vqc	to draw	pour puiser	para sacar agua
+H8248	HVhi1cs	i will give a drink to	je donnerai à boire à	daré de beber a
+Hc/H3381	HC/Vhw3fs	and she put down	et elle posa	y bajó
+H8248	HVhv2fs/Sp1cs	give to drink me	donne-moi à boire	dame de beber
+H7971	HVpv2mp/Sp1cs	send away me	renvoyez-moi	despedidme
+Hc/H157	HC/Vqw3ms/Sp3fs	and her he loved	et il l’aima	y la amó
+Hb/H3947	HR/Vqc/Sp3ms	when took he	quand il prit	cuando tomó
+Hd/H5060	HTd/Vqrmsa	who -ever touches	quiconque touche	quien toque
+Hc/H1961	HC/Vqw3fp	and they were	et elles étaient	y eran
+Hm/H7200	HR/Vqc	for seeing	pour voir	para ver
+Hc/H398	HC/Vqh1cs	so let me eat it	que j’en mange donc	que lo coma entonces
+H1288	HVpi3fs/Sp2ms	it may bless you	qu’elle te bénisse	que te bendiga
+H3427	HVqv2ms/Sh	sit	assieds-toi	siéntate
+H1288	HVpi3fs/Sp1cs	may bless me	qu’elle me bénisse	que me bendiga
+H7725	HVqc	turns back	revient	vuelve
+H6237	HVpa	fully	pleinement	por completo
+H7411	HVpp2ms/Sp1cs	have you deceived me	m’as-tu trompé	me has engañado
