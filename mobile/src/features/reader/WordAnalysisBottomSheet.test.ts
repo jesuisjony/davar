@@ -16,6 +16,7 @@ const state = {
   themeMode: "light",
   hebrewFontScale: 1,
   showNikud: true,
+  showQumran: true,
   showCantillation: true,
 };
 
@@ -439,5 +440,36 @@ test("empty dictionary instances preserve the references on the selected word", 
   await Promise.all(requests.splice(0));
   await act(async () => tree.root.findByProps({ children: "Instances" }).parent!.props.onPress());
   expect(tree.root.findAllByType("span").map(node => node.children.join(""))).toContain("Gen 1:1");
+  await act(async () => tree.unmount());
+});
+
+test("switching from the Qumran reading restores the Masoretic transliteration", async () => {
+  state.language = "en";
+  const path = lexiconEntryAssetPath("H4725");
+  const { H4725 } = await asset(path);
+  shards.set(path, { H4725: { ...H4725, occurrences_count: 0 } });
+  let tree!: ReactTestRenderer;
+  await act(async () => {
+    tree = create(createElement(WordAnalysisBottomSheet, {
+      readingMode: "interlinear",
+      word: {
+        position: 7,
+        text: "מָקוֹם",
+        strong: "H4725",
+        hasQumranVariant: true,
+        dssWord: "מקוה",
+        dss_translit_en: "mikveh",
+        translit_en: "mikveh",
+      },
+    }));
+  });
+  shards.clear();
+  await Promise.all(requests.splice(0));
+  const header = () => tree.root.findByProps({ testID: "word-card-header" })
+    .findAllByType("span").map(node => node.children.join(""));
+  expect(header()).toContain("mikveh");
+  await act(async () => tree.root.findByProps({ children: "Masoretic" }).parent!.props.onPress());
+  expect(header()).toContain(H4725.translit_en);
+  expect(header()).not.toContain("mikveh");
   await act(async () => tree.unmount());
 });
