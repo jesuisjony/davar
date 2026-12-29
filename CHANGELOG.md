@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.92.0](https://github.com/jesuisjony/davar/compare/v1.91.1...v1.92.0) (2026-12-29)
+
+
+### Features
+
+* **reader:** restore normal word card tabs and dictionary chips ([#763](https://github.com/jesuisjony/davar/issues/763)) ([50314e3](https://github.com/jesuisjony/davar/commit/50314e364b8ab219f8beca5a0ac5936950ec701f))
+
+
+### Bug Fixes
+
+* **interlinear:** distinguish payment, location and agency in contextual glosses ([#765](https://github.com/jesuisjony/davar/issues/765)) ([a742582](https://github.com/jesuisjony/davar/commit/a7425825dd1bfeba3988af8ef19812523df00c3c))
+
 ## [1.91.1](https://github.com/jesuisjony/davar/compare/v1.91.0...v1.91.1) (2026-12-29)
 
 
