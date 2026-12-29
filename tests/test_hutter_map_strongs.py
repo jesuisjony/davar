@@ -357,7 +357,7 @@ def test_continued_image_review_maps_verified_inflections_and_nt_terms() -> None
         ("mark", 4, 21, "הַנִּיר", "Hd/H5369"),
         ("matthew", 9, 25, "טַלְיָא", "D0282"),
         ("matthew", 28, 17, "סָפֵקוּ", "D0232"),
-        ("revelation", 17, 6, "שֵׁכֹּר", "H7937"),
+        ("revelation", 17, 6, "שְׁכֹרָה", "H7939"),
         ("thessalonians1", 5, 12, "לְדַעְתְּכֶם", "Hl/H3045"),
         ("titus", 3, 12, "לְחוֹרֵף", "Hl/H2778"),
     ]
@@ -406,7 +406,7 @@ def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
         ("matthew", 3, 12, "מִזְרֵהוּ", "H4214"),
         ("matthew", 28, 19, "וְטָבְלוּ", "Hc/H2881"),
         ("philippians", 1, 3, "זִכְרְכֶם׃", "H2143"),
-        ("revelation", 18, 11, "מִקְחוֹתָם", "H4727"),
+        ("revelation", 18, 11, "וסוחרי", "Hc/H5503"),
     ]
 
     for book, chapter, verse, text, strong in cases:
@@ -467,7 +467,7 @@ def test_expanded_clause_review_maps_image_confirmed_inflections_and_names() -> 
         ("jude", 1, 6, "נְצָרָם", "H5341"),
         ("peter1", 1, 1, "כַּפְתּוֹר", "H3731"),
         ("philippians", 4, 1, "וַעֲטַרְתִּי", "Hc/H5850"),
-        ("revelation", 14, 8, "הַתַּעֲנוּגוֹת", "Hd/H8588"),
+        ("revelation", 14, 8, "תזנותיה", "H8457"),
         ("romans", 16, 18, "וּבִבְרָכוֹתָם", "Hc/Hb/H1293"),
         ("timothy1", 5, 17, "הַיֹּגְעִים", "Hd/H3021"),
         ("timothy2", 2, 12, "נִתְעוֹדֵד", "H5749"),
@@ -484,7 +484,7 @@ def test_scan_review_maps_verified_hutter_inflections() -> None:
         ("acts", 3, 10, "וַיִּדְעוּהוּ", "Hc/H3045"),
         ("acts", 20, 35, "הַחֲלוּשִׁים", "Hd/H2523"),
         ("acts", 28, 31, "נִכְלָא", "H3607"),
-        ("corinthians1", 9, 18, "שְׁלוּטוֹן", "H7983"),
+        ("corinthians1", 9, 18, "שלטוני", "H7983"),
         ("galatians", 3, 1, "לְבִלְתִּיכֶם", "Hl/H1115"),
         ("john", 7, 34, "תִמְצָאוּנִי", "H4672"),
         ("john", 19, 19, "כְּתוֹבֶת", "H3793"),
@@ -504,6 +504,15 @@ def test_batch_six_rejects_superseded_ocr_and_mapping() -> None:
     assert "אֲדוֹנֵינוּ" not in mapped_words("hebrews", 7, 14)
     assert "Hd/H3035" not in mapped_words("corinthians2", 10, 5).values()
     assert "נִגְלִים" not in mapped_words("corinthians2", 5, 11)
+
+
+def test_batch_seven_rejects_superseded_ocr_and_leaves_unresolved_forms_open() -> None:
+    assert "שְׁלוּטוֹן" not in mapped_words("corinthians1", 9, 18)
+    assert "הַתַּעֲנוּגוֹת" not in mapped_words("revelation", 14, 8)
+    assert "שֵׁכֹּר" not in mapped_words("revelation", 17, 6)
+    words = mapped_words("revelation", 18, 11)
+    assert "מִקְחוֹתָם" not in words
+    assert words["מלקחותם׃"] is None
 
 
 def test_first_timothy_preserves_one_printed_occurrence_at_the_line_break() -> None:
