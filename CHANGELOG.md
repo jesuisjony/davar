@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.86.5](https://github.com/jesuisjony/davar/compare/v1.86.4...v1.86.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **reader:** keep Hebrew Besorah plain and show contextual senses in word cards ([#728](https://github.com/jesuisjony/davar/issues/728)) ([eb2df70](https://github.com/jesuisjony/davar/commit/eb2df70d33d5b4d6ca237b308522a31fd4f93523))
+
 ## [1.86.4](https://github.com/jesuisjony/davar/compare/v1.86.3...v1.86.4) (2026-12-29)
 
 
