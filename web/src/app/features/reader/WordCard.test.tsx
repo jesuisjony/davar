@@ -422,3 +422,44 @@ test("normal card shows eight senses in addition to the gloss before expansion",
 	fireEvent.click(view.getByRole("button", { name: "Ver más sentidos (1)" }));
 	expect(view.getByText("Fuerte")).toBeTruthy();
 });
+
+test("interlinear fallback details expand only on the Masoretic tab", () => {
+	const definition = "Beginning of a period. ".repeat(32) + "Final sentence.";
+	const view = render(
+		<WordCard
+			word="ראשית"
+			language="en"
+			readingMode="interlinear"
+			meanings={["beginning", definition]}
+			hasQumranVariant
+			qumranWord="דבר"
+			qumranMeanings={["word"]}
+			instances={[]}
+			onInstanceClick={mock()}
+		/>,
+	);
+	fireEvent.click(view.getByRole("button", { name: "More information" }));
+	expect(view.queryByText(/Final sentence/)).toBeNull();
+	fireEvent.click(view.getByRole("button", { name: "Show more" }));
+	expect(view.getByText(definition)).toBeTruthy();
+	fireEvent.click(view.getByRole("button", { name: "Qumran" }));
+	expect(view.getByText("Word")).toBeTruthy();
+	expect(view.queryByText(/Final sentence/)).toBeNull();
+	expect(view.queryByText("More information")).toBeNull();
+	fireEvent.click(view.getByRole("button", { name: "Masoretic" }));
+	expect(view.getByText("Beginning")).toBeTruthy();
+});
+
+test("blank study notes do not offer an empty disclosure", () => {
+	const view = render(
+		<WordCard
+			word="ראשית"
+			language="en"
+			meanings={["beginning"]}
+			studyMeanings={["  "]}
+			instances={[]}
+			onInstanceClick={mock()}
+		/>,
+	);
+	expect(view.queryByText("More information")).toBeNull();
+});
