@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.92.7](https://github.com/jesuisjony/davar/compare/v1.92.6...v1.92.7) (2026-12-30)
+
+
+### Bug Fixes
+
+* **interlinear:** credit reviewed replacements once in gloss coverage ([#782](https://github.com/jesuisjony/davar/issues/782)) ([170f975](https://github.com/jesuisjony/davar/commit/170f975eda8cc23de8c1074c153aa3991ced3109))
+
 ## [1.92.6](https://github.com/jesuisjony/davar/compare/v1.92.5...v1.92.6) (2026-12-29)
 
 
