@@ -44,31 +44,30 @@ Each `data/dict/interlinear/books/{book}.json` maps `chapter:verse` to an array 
 
 1. `REVIEWED_EN` and `REVIEWED_FR_ES` identify individual words by book, chapter, verse and one-based position.
 2. [Reviewed forms](../scripts/dict/contextual_forms.tsv) supply French and Spanish when the full Strong’s code, morphology and lowercased English gloss match. Codex generated and reviewed these translations per distinct form and sense, not separately for each verse. Position-specific translations take precedence. A rule that adds a conjunction to a translated stem counts as rule-derived.
-
 3. When adjacent Hebrew slots contain “there-” and “-fore” or “fore”, Codex renders the pair as “for / this reason”, “pour / cette raison” and “por / esta razón”. Both positions count as Codex-reviewed in all three languages. Other split words still need review.
+4. [Model proposals](../scripts/dict/regloss.json) approved by Codex in the [D60 review log](../scripts/dict/regloss_d60.json) replace the earlier French and Spanish pair at the same book, verse and zero-based word index. The builder verifies the request hash against the verse context before applying each replacement. It credits only the final source.
 
 - English adapts Genesis 1:1 words 1 and 2 to “In the beginning” and “created”.
 - French and Spanish adapt selected words in Genesis 1:1–5, 1:10 and 2:1 and John 1:1–5 and 1:10. For example, John 1:3 uses different verb forms for the plural “all things” and singular “one thing”. The feminine pronouns in John 1:2–4 agree with “Parole” and “Palabra”.
 
 Coverage uses all 443,669 reader words, including unmatched words. Dictionary fallback is excluded from the numerator.
 
-| Language | STEPBible | Rule-derived | Codex-reviewed | Contextual total |
-| --- | ---: | ---: | ---: | ---: |
-| English | 429,464 (96.7983%) | 0 | 290 (0.0654%) | 429,754 (96.8637%) |
-| French | 0 | 151,194 (34.0781%) | 114,029 (25.7014%) | 265,223 (59.7795%) |
-| Spanish | 0 | 151,194 (34.0781%) | 114,029 (25.7014%) | 265,223 (59.7795%) |
+| Language | STEPBible | Rule-derived | Codex-reviewed forms and positions | Codex-reviewed model proposals | Contextual total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| English | 437,972 (98.7159%) | 0 | 787 (0.1774%) | 0 | 438,759 (98.8933%) |
+| French | 0 | 272,654 (61.4544%) | 122,193 (27.5415%) | 8,350 (1.8820%) | 403,197 (90.8779%) |
+| Spanish | 0 | 272,654 (61.4544%) | 122,193 (27.5415%) | 8,350 (1.8820%) | 403,197 (90.8779%) |
 
 The [noun table](../scripts/dict/contextual_nouns.tsv) supplies inflected nouns for the rules. Each row matches a Strong’s family, singular or plural number and English sense. Hebrew dual forms use the plural. The gender column gives French then Spanish gender, so “our year” can yield “notre année” and “nuestro año”. These compositions, cardinal numbers and adjective inflections count as rule-derived.
 
-The builder reports coverage by testament. Each cell compares [#732](https://github.com/jesuisjony/davar/pull/732) with this build. Hebrew Besorah editions are outside this corpus.
+The builder reports coverage by testament. Hebrew Besorah editions are outside this corpus.
 
 | Reader words | English | French | Spanish |
 | --- | ---: | ---: | ---: |
-| Hebrew OT (306,784) | 95.46% → 95.46% | 50.30% → 56.27% | 50.30% → 56.27% |
-| Greek NT (136,885) | 100% → 100% | 64.76% → 67.64% | 64.76% → 67.64% |
-| Both (443,669) | 96.86% → 96.86% | 54.76% → 59.78% | 54.76% → 59.78% |
+| Hebrew OT (306,784) | 301,874 (98.3995%) | 279,178 (91.0015%) | 279,178 (91.0015%) |
+| Greek NT (136,885) | 136,885 (100%) | 124,019 (90.6009%) | 124,019 (90.6009%) |
 
-Reaching 85% overall requires another 111,896 occurrences per language. Of the Hebrew words, 13,915 lack aligned English. Rare forms, agreement and split phrases still need review.
+Coverage measures availability. The quality sample below evaluates whether the translation fits the verse.
 
 Greek articles use each translation’s gender when an adjacent noun matches the article’s case, number and gender and the translated noun matches the noun table. For example, Mark 11:2 uses “le village” and “la aldea”. Hebrew preposition rules check the pronoun suffix against the English object before translating it.
 
