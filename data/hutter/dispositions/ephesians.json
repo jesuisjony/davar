@@ -17,6 +17,4246 @@
       "rationale": "Line three joins the preposition to the sons with maqaf. The final noun ends in dalet-waw-taw, with no intervening yod after resh.",
       "disposition": "corrected",
       "correction": 42
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:b76b61bcb86dbc01",
+      "text_sha256": "06a6962cf79e88c4e0b21b66b23d2904ff45a69362782b74eac4ce4ee4c794a9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "The initial pe belongs to פולוס below the heading. The third line reads אשר הם באפסוס. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:f4078a19fcd8d574",
+      "text_sha256": "06a6962cf79e88c4e0b21b66b23d2904ff45a69362782b74eac4ce4ee4c794a9",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "The initial pe belongs to פולוס below the heading. The third line reads אשר הם באפסוס. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:b84e377254d6e5d3",
+      "text_sha256": "afa7ffb4c55dfc121de3e9d1408564a85a3e6119bff0b3183ae11cc4922a28ab",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "תחנה opens the line and אבינו opens the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:ae1befb855a67f51",
+      "text_sha256": "afa7ffb4c55dfc121de3e9d1408564a85a3e6119bff0b3183ae11cc4922a28ab",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "תחנה opens the line and אבינו opens the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:c9401c6abd5a5d5a",
+      "text_sha256": "ff500330c60ac8abc0eb71733fae0eaf15b7edb05ea92c3015e5e64133c0b7bf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "ואבי has a final yod. במעלה precedes במשיח below בשמים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:a7da22223df71041",
+      "text_sha256": "ff500330c60ac8abc0eb71733fae0eaf15b7edb05ea92c3015e5e64133c0b7bf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "ואבי has a final yod. במעלה precedes במשיח below בשמים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:697b4efb4aa04f2b",
+      "text_sha256": "c0e25c6197eb70d9e9d6c27807a3e48315cc22140f943102a50ae1c05c39c16e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "The middle line reads הטבע העולם להיותנו קדושים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:6a535666d3db3b7d",
+      "text_sha256": "c0e25c6197eb70d9e9d6c27807a3e48315cc22140f943102a50ae1c05c39c16e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "The middle line reads הטבע העולם להיותנו קדושים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:d70866b91c6de3c8",
+      "text_sha256": "3bc02870811fe9487806a624f8bbdfe550591da1cf71cbf5b3a202a5e5d49906",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "במנון follows אותנו. לשום ends the first line. בנפשו begins the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:646b82ec4087d0ea",
+      "text_sha256": "3bc02870811fe9487806a624f8bbdfe550591da1cf71cbf5b3a202a5e5d49906",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "במנון follows אותנו. לשום ends the first line. בנפשו begins the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:0e88b3b9b7edbf51",
+      "text_sha256": "aa09739fd569bb146ab918fc14ade7d339afb5e763739da033df22dcb3c4df1d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "לתהלת opens the first line and חנן opens the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:8b903de60e7444fd",
+      "text_sha256": "aa09739fd569bb146ab918fc14ade7d339afb5e763739da033df22dcb3c4df1d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000002.png",
+        "sha256": "80a5c517c4d2f71a288150f4e9f4d5270b58a696b471b1ed43e60c52e722f5ef"
+      },
+      "rationale": "לתהלת opens the first line and חנן opens the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:82e815efb3383721",
+      "text_sha256": "c74c7f261c2f67d546c8c51bfbc5d4b69c4bcfe5ca593d5cd8632141969ad8b2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "לקחנו precedes פדות and the last word reads כתחנתו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:daca6a75ae3eb508",
+      "text_sha256": "c74c7f261c2f67d546c8c51bfbc5d4b69c4bcfe5ca593d5cd8632141969ad8b2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "לקחנו precedes פדות and the last word reads כתחנתו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:5f2e3b18f19ee4da",
+      "text_sha256": "de426801b4e673a661ae0fa48f22299988d8d8a570f4f71ce7e873eebe1c6ca6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "הותירה ends in he and a join follows בכל at the break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:a5d31c137dbc190a",
+      "text_sha256": "de426801b4e673a661ae0fa48f22299988d8d8a570f4f71ce7e873eebe1c6ca6",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "הותירה ends in he and a join follows בכל at the break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:a03d4f1c7921f76f",
+      "text_sha256": "7e19fbcdeaa79dbe22d494960f6013c728ba2045423cac4f083d74c770c4d2af",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "מקדם שם closes the second line above בנפשו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:623382f5d08fe167",
+      "text_sha256": "7e19fbcdeaa79dbe22d494960f6013c728ba2045423cac4f083d74c770c4d2af",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "מקדם שם closes the second line above בנפשו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:50d14def13d4f737",
+      "text_sha256": "b5694ba7355e3a5666d1a86f82ddb45236db80cfeebc5b33ec4e7a5cf9d115a4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "The opening ends in qof. לכלות precedes the two joins in את־כל־דברים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:4c4256d3df16dac6",
+      "text_sha256": "b5694ba7355e3a5666d1a86f82ddb45236db80cfeebc5b33ec4e7a5cf9d115a4",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "The opening ends in qof. לכלות precedes the two joins in את־כל־דברים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:c260580fc2311988",
+      "text_sha256": "09a76e92f04ea258609909cabccb57f6e3542d2f350061228b70a8c329db6313",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "לגרלנו begins line two, which ends בערך. בעצת follows את־כל below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:dab21d39c48f85f6",
+      "text_sha256": "09a76e92f04ea258609909cabccb57f6e3542d2f350061228b70a8c329db6313",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "לגרלנו begins line two, which ends בערך. בעצת follows את־כל below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:2abb600e0f045ec3",
+      "text_sha256": "229fdf4e980a9cccd439a30bce4cf6d75651ff019f2604918e7342b892728d60",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "לתהלת separates להיותנו from כבודו and מלפנים precedes שברנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:16acf68146882390",
+      "text_sha256": "229fdf4e980a9cccd439a30bce4cf6d75651ff019f2604918e7342b892728d60",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000004.png",
+        "sha256": "2a20a80b7552d3f1f62f88ec86c0d771f598dc82eb354c753ea99e8cd4f947b2"
+      },
+      "rationale": "לתהלת separates להיותנו from כבודו and מלפנים precedes שברנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:f00399d073141a27",
+      "text_sha256": "c1f344e305cc8b0ea7d1a9a7d48e9cfca731ee6b61497436ad700916ccb12a47",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "את־בשורת follows אמת. The final word contains resh after mem. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:e1043f40f5dd75fa",
+      "text_sha256": "c1f344e305cc8b0ea7d1a9a7d48e9cfca731ee6b61497436ad700916ccb12a47",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "את־בשורת follows אמת. The final word contains resh after mem. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:8519a4e2beef01a2",
+      "text_sha256": "98f852107ddcde6bade436c733c54d7ed32572ac4cd140a318fa769ef2589f28",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "The two lines have ערבון נחלתנו above לפדות הסגלה, with a final stop after כבודו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:690830133cbf083f",
+      "text_sha256": "98f852107ddcde6bade436c733c54d7ed32572ac4cd140a318fa769ef2589f28",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "The two lines have ערבון נחלתנו above לפדות הסגלה, with a final stop after כבודו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:8cb6362225fd9ac2",
+      "text_sha256": "e36aa0ef14084ade2c04408f2d1435f3e5d68981fac0ef04c7410c6b062e30a6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "על־כן has a join, as do both intervals in אל־כל־הקדושים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:d973cfc62685cb66",
+      "text_sha256": "bbd86bf3e7d8a07247842a0e03487da5fc12aad5dc22085bbb846e159827cab5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "נחתי follows לא and שמכם follows ולהזכיר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:ebbee4cad9b7b672",
+      "text_sha256": "f1cf3d7133c414bb0d8b990dd29aaea1e51a18276d2507186df9befa7fd418e9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "The last line reads את־רוח חכמה ובינה במדעו with a final waw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:da10c8db34ae9105",
+      "text_sha256": "f1cf3d7133c414bb0d8b990dd29aaea1e51a18276d2507186df9befa7fd418e9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "The last line reads את־רוח חכמה ובינה במדעו with a final waw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:0cdbbca7bc2516c7",
+      "text_sha256": "8421452443d989d61f6b3f8aa530735210fa0484ee32b256aff598ceeb0b6e6f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "לאור את־עיני opens the verse and שברת קריאתו follows מה־היא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:0f7b2dced0c78ec2",
+      "text_sha256": "8421452443d989d61f6b3f8aa530735210fa0484ee32b256aff598ceeb0b6e6f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000006.png",
+        "sha256": "f968ef9e2f9c77690c1080bc74d66a65598a1664ff938034c086fecea0098e6c"
+      },
+      "rationale": "לאור את־עיני opens the verse and שברת קריאתו follows מה־היא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:10ca4b14cf7c5160",
+      "text_sha256": "75690348185fdeee69406b83a0dff75c6ded99e61cf95f4d7291a8fd61a3082d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "אנו ends the second line and כפעל־אילתו begins the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:cff3912a7f0b8b61",
+      "text_sha256": "75690348185fdeee69406b83a0dff75c6ded99e61cf95f4d7291a8fd61a3082d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "אנו ends the second line and כפעל־אילתו begins the last. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:95a96ce0261361f0",
+      "text_sha256": "6801140ea507fe08996d19afd334dace382b47de6e27d86cc84409618dda7741",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "וישב has an initial waw. שמים follows על־שמי on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:e46226b75fcfd276",
+      "text_sha256": "6801140ea507fe08996d19afd334dace382b47de6e27d86cc84409618dda7741",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "וישב has an initial waw. שמים follows על־שמי on its own line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:aa66b3260d24a347",
+      "text_sha256": "4fb12a5a7268e085efbbcd9f9ef324091ee2476fbc6a34e6fdd385fb3595c1fb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "על־כל־ממשלה has two joins and the third line reads הנקב לא לבדו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:cd1e0a709536b54a",
+      "text_sha256": "4fb12a5a7268e085efbbcd9f9ef324091ee2476fbc6a34e6fdd385fb3595c1fb",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "על־כל־ממשלה has two joins and the third line reads הנקב לא לבדו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:f4ebd9249b082d4f",
+      "text_sha256": "74c2d810d4a1b045e4e1f55919b1c92a2d6493e322818fe5fb7298b4c79c648a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "והדר follows וכבוד and כל־שת precedes תחת. לעדה occupies the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:f4233f872721ad49",
+      "text_sha256": "74c2d810d4a1b045e4e1f55919b1c92a2d6493e322818fe5fb7298b4c79c648a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "והדר follows וכבוד and כל־שת precedes תחת. לעדה occupies the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:6aa8ce32f91c720b",
+      "text_sha256": "855e6d7c88680347d5e7e2a1f24bf2238b4224e157d38c3bbd35aab01971a339",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "The opening is שהיא גופתו ומלואו before אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:7a4336c0416fa2ce",
+      "text_sha256": "855e6d7c88680347d5e7e2a1f24bf2238b4224e157d38c3bbd35aab01971a339",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "The opening is שהיא גופתו ומלואו before אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:db9b24000e1bfd28",
+      "text_sha256": "662d6f709c0dd8a490d45e50bc17b2ec477e2e7226a30ca1c050261628bd23fa",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "The first verse below the rule ends לעולות ולחטאת with a final taw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:d15da9e88f0c76ac",
+      "text_sha256": "662d6f709c0dd8a490d45e50bc17b2ec477e2e7226a30ca1c050261628bd23fa",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000008.png",
+        "sha256": "b9fdaf35d61e05e364361d57c1e6a9a4a7c17a116f839f8871ccb576d3812384"
+      },
+      "rationale": "The first verse below the rule ends לעולות ולחטאת with a final taw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:fd48b00b71d9a605",
+      "text_sha256": "c2ed4bfe0fd49046e51aeefb333a74cbb3014a9ef8bf8813ad3fbe6c11b389db",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "כעת appears twice, after בהן and after אשר. פועל פעלו stands above the Spanish text. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:a415039658fdde44",
+      "text_sha256": "c2ed4bfe0fd49046e51aeefb333a74cbb3014a9ef8bf8813ad3fbe6c11b389db",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "כעת appears twice, after בהן and after אשר. פועל פעלו stands above the Spanish text. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:1e28084578d7ef5b",
+      "text_sha256": "c5c324dafa8b7e9ba325ba09dfc17faf4c859d14811d99d0b7f9bfe9c286db49",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "אף יהוה closes the fourth line and מילדותנו כמו גם האחרים fills the fifth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:a0a593c3ce750271",
+      "text_sha256": "c5c324dafa8b7e9ba325ba09dfc17faf4c859d14811d99d0b7f9bfe9c286db49",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "אף יהוה closes the fourth line and מילדותנו כמו גם האחרים fills the fifth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:88ca6c968d33b371",
+      "text_sha256": "947d2a3d4264ff9b0f4d013257837c037cddf68df341906d42a5da042c209c01",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "בתחנה follows העשיר. The line below closes with הוא ברב אהבתו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:4f2fb6234a175642",
+      "text_sha256": "947d2a3d4264ff9b0f4d013257837c037cddf68df341906d42a5da042c209c01",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "בתחנה follows העשיר. The line below closes with הוא ברב אהבתו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:18cf15c77b2f92cb",
+      "text_sha256": "abf54e21a7d7d7a28e66e5680b2ddd475f1335649b2b5eef7ac2444f7dad436e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "The second line begins וחיה אותנו. Parentheses surround חנם נושעתם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:050e2deafbc3b599",
+      "text_sha256": "abf54e21a7d7d7a28e66e5680b2ddd475f1335649b2b5eef7ac2444f7dad436e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "The second line begins וחיה אותנו. Parentheses surround חנם נושעתם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:9d4101318b3374d2",
+      "text_sha256": "c1d5efc3f2f72e47256c68d48f9d5fa4e67bc765104a1a1d590c609f3dfab835",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "The opening reads והקים אותנו והושיב before עמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:b7e7fd30ff291085",
+      "text_sha256": "c1d5efc3f2f72e47256c68d48f9d5fa4e67bc765104a1a1d590c609f3dfab835",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "The opening reads והקים אותנו והושיב before עמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:df74aded40210a57",
+      "text_sha256": "3b9421f5c745a0a0787de0ddfd13088c2d226ccb547e4e06e00f0b8c820f4699",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "תחנתו closes the second line and בטובתו starts the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:0a8f1623a4e632cc",
+      "text_sha256": "3b9421f5c745a0a0787de0ddfd13088c2d226ccb547e4e06e00f0b8c820f4699",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000010.png",
+        "sha256": "f429570a8cad83a189b8165c99f77f62086eb3ae1d733e6939295bdfc383dc79"
+      },
+      "rationale": "תחנתו closes the second line and בטובתו starts the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:6d3bb589c66a4615",
+      "text_sha256": "a2c5553fcaf32a4931f4e1bc155a3fb71c595ad22d6c99fc2cfc3975cffecc01",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "בתחנה precedes נושעתם. The next line ends with joined כי־אם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:43edb3554fa9cd7c",
+      "text_sha256": "a2c5553fcaf32a4931f4e1bc155a3fb71c595ad22d6c99fc2cfc3975cffecc01",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "בתחנה precedes נושעתם. The next line ends with joined כי־אם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:611b73ea5373b5f0",
+      "text_sha256": "09306985b652f93acee27a7182d92aafae2d1dd54b18a815d2dfb3e2e15f2601",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "איננה ends in he and איש stands alone below פן־יתהלל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:c6dd417ee97f96f0",
+      "text_sha256": "09306985b652f93acee27a7182d92aafae2d1dd54b18a815d2dfb3e2e15f2601",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "איננה ends in he and איש stands alone below פן־יתהלל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:bd08e2be8e752705",
+      "text_sha256": "99283ab54396609469ab438464266aa3f878712c27acca9014b7cf44100d7134",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "כי־מעשה has a join. The second line opens בישוע המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:c5d27f5a464f99eb",
+      "text_sha256": "99283ab54396609469ab438464266aa3f878712c27acca9014b7cf44100d7134",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "כי־מעשה has a join. The second line opens בישוע המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:6ea981c5117a1f38",
+      "text_sha256": "38d4db27de866b3fc1767754426d7613edf5378c9388fce6d39f82a0cd8c216b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "ונקראתם follows בבשר. המילה stands alone before the stop. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:8d207bcac43fcc2f",
+      "text_sha256": "38d4db27de866b3fc1767754426d7613edf5378c9388fce6d39f82a0cd8c216b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "ונקראתם follows בבשר. המילה stands alone before the stop. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:3b200c5302a90ca2",
+      "text_sha256": "29a5798c57a048fdb43dbdc86a0f966d9cf43f339d4c53fee316ed6a5084858b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "וכי־הייתם opens the verse. וגרי הברית starts the third line above תקות השבועה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:f0c14a2fc8ca49bb",
+      "text_sha256": "29a5798c57a048fdb43dbdc86a0f966d9cf43f339d4c53fee316ed6a5084858b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "וכי־הייתם opens the verse. וגרי הברית starts the third line above תקות השבועה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:2b74c26310a3e645",
+      "text_sha256": "02b17feab8501b0b52b378c2d83b9d0dfb9f251a397f6bfe38f83a7f6b93321a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "בישוע המשיח precedes אתם. קרובים נהייתם opens the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:9732cb020ab9aa77",
+      "text_sha256": "02b17feab8501b0b52b378c2d83b9d0dfb9f251a397f6bfe38f83a7f6b93321a",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "בישוע המשיח precedes אתם. קרובים נהייתם opens the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:8f1106759eec3bfc",
+      "text_sha256": "c37a96282223961aab130928ff48dfd0402de827a5b3042dbf03a78352da3666",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "משרתו ends line one. על־שכמו ומוסר starts line two and the next has את־שתיהן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:a948682223387aec",
+      "text_sha256": "c37a96282223961aab130928ff48dfd0402de827a5b3042dbf03a78352da3666",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000012.png",
+        "sha256": "87f7ddd5ca4d5f5135f9b86e17c3431c7e388dcb3edfcb885c796e8146f253af"
+      },
+      "rationale": "משרתו ends line one. על־שכמו ומוסר starts line two and the next has את־שתיהן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:2c4cc129e45b0f4d",
+      "text_sha256": "b8f6ff071e8d06248bca79c03458958d5dc7db832cea9e8a148248526d42c733",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "את־איבה begins the first line. בבשורה הניא follows המצות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:1daed4005ae56bac",
+      "text_sha256": "b8f6ff071e8d06248bca79c03458958d5dc7db832cea9e8a148248526d42c733",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "את־איבה begins the first line. בבשורה הניא follows המצות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:c1000ad148da746a",
+      "text_sha256": "a497f3ec64ced810733afe062cf4281160a70790f887d49e53dcb6f8127c7770",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "ויחליף ויכפר opens the verse. בגויה אחת follows את־שניהם and בנפשו closes the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:e18570250e8d6847",
+      "text_sha256": "a497f3ec64ced810733afe062cf4281160a70790f887d49e53dcb6f8127c7770",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "ויחליף ויכפר opens the verse. בגויה אחת follows את־שניהם and בנפשו closes the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:c5d34c39dd957d96",
+      "text_sha256": "a05e0a70299217d76a6e5f8fcede678f4ac02792bd17ab4e5b57d3093d5f5130",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "ובשר precedes אותנו and לרחוקים ולקרובים occupies the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:e752dac65b8da7b6",
+      "text_sha256": "a05e0a70299217d76a6e5f8fcede678f4ac02792bd17ab4e5b57d3093d5f5130",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "ובשר precedes אותנו and לרחוקים ולקרובים occupies the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:e289ddf69debf43f",
+      "text_sha256": "b1934c4c1183f25f7206087b6770a60ebf789186466390e9bd63d2666ab5f197",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "קרבת has a final taw before האב and the verse ends in a stop. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:19dd4daf50fd4ae9",
+      "text_sha256": "b1934c4c1183f25f7206087b6770a60ebf789186466390e9bd63d2666ab5f197",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "קרבת has a final taw before האב and the verse ends in a stop. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:3be4ddf6aa7e27e5",
+      "text_sha256": "ebf8af5e657e48a93f49846d35af882201b3c539e6262d12a254858976d52f96",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "כי־אם precedes עירני הקדושים and ובני־בית has a visible join. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:23a3e361714d892c",
+      "text_sha256": "ebf8af5e657e48a93f49846d35af882201b3c539e6262d12a254858976d52f96",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "כי־אם precedes עירני הקדושים and ובני־בית has a visible join. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:bc8e06d6fb3d682d",
+      "text_sha256": "ffe86fdfb75c90ed7400a3658c255f337fc1181905a1e6b4bbbfc9312b41f4dd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "השליחים has a yod after lamed and וישוע begins with waw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:81313d086e95ae7a",
+      "text_sha256": "ffe86fdfb75c90ed7400a3658c255f337fc1181905a1e6b4bbbfc9312b41f4dd",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "השליחים has a yod after lamed and וישוע begins with waw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:fb168e3c6a1ee655",
+      "text_sha256": "b024e587811476325554cbb0e6ae5dde8fdf2929bc7303a3aab4665d2d0b6c7a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "בנויה ends the first line. תפרה precedes להיכל קדוש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:561bc6aa194cbad6",
+      "text_sha256": "b024e587811476325554cbb0e6ae5dde8fdf2929bc7303a3aab4665d2d0b6c7a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "בנויה ends the first line. תפרה precedes להיכל קדוש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:7c62785a30a069f6",
+      "text_sha256": "b669f595daa590e19101d89ab07284c7df0ccc7f37e843a02cf5710dab24bc0e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "Only one אתם appears between גם and נבניתם. Parentheses enclose הקדש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:6ef34d12c95526c9",
+      "text_sha256": "b669f595daa590e19101d89ab07284c7df0ccc7f37e843a02cf5710dab24bc0e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000014.png",
+        "sha256": "b9eacc25e0a3604e8e8774a36be6f8e8876872a1a85662fe551b7fd89804890f"
+      },
+      "rationale": "Only one אתם appears between גם and נבניתם. Parentheses enclose הקדש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:8f010caffff08fc1",
+      "text_sha256": "c93ea3d7f5bce241f5ea4db2059de3f6db91527764c306a8b139488fe5402e0c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "אסור has waw between samekh and resh at the end of line one. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:1ecb6ba3d8edf066",
+      "text_sha256": "c93ea3d7f5bce241f5ea4db2059de3f6db91527764c306a8b139488fe5402e0c",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "אסור has waw between samekh and resh at the end of line one. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:4b4efc680577810f",
+      "text_sha256": "13918b3043011045c65f788fa7acecea74ce7bb890e0edb25335c53dfb741b37",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "תחנת opens the second line before אלהים הנתן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:cd9484b279037c71",
+      "text_sha256": "13918b3043011045c65f788fa7acecea74ce7bb890e0edb25335c53dfb741b37",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "תחנת opens the second line before אלהים הנתן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:25bc4a11c75a7fbf",
+      "text_sha256": "8e9b85db035b6da17889d9385d72a2c01cbba33173af05268c6b06b1c9d28d2b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "כמו במעט מלפנים follows המסתר and כתבתי appears just once. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:57a6b0851487aaa9",
+      "text_sha256": "8e9b85db035b6da17889d9385d72a2c01cbba33173af05268c6b06b1c9d28d2b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "כמו במעט מלפנים follows המסתר and כתבתי appears just once. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:54b3a7e8f41e2ce4",
+      "text_sha256": "1c6226d81931b82108560e7ab13408213a8a5f91f84dedb0558d96cdba7aca42",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "The second line has את־תבונתי before בסוד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:18f678607231b511",
+      "text_sha256": "1c6226d81931b82108560e7ab13408213a8a5f91f84dedb0558d96cdba7aca42",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "The second line has את־תבונתי before בסוד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:f8694294c44ded35",
+      "text_sha256": "f43c0009d2fc1b7362938e2e3c64c9d869d20edf129e9f226d0434e2ab0fd1b8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "כמו עת ends the second line above נגלה לשליחיו. ברוח הקדש ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:5457588904d1abab",
+      "text_sha256": "f43c0009d2fc1b7362938e2e3c64c9d869d20edf129e9f226d0434e2ab0fd1b8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "כמו עת ends the second line above נגלה לשליחיו. ברוח הקדש ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:8992faf3d31ac6fd",
+      "text_sha256": "b392bca1ca0b38c00ca7e10fbc32b2754ba2967a726d6180119394f8126b6456",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "ועצמי begins the middle line. שבעתו ends it and בבשורה ends in he. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:27440878f8b015e7",
+      "text_sha256": "b392bca1ca0b38c00ca7e10fbc32b2754ba2967a726d6180119394f8126b6456",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000016.png",
+        "sha256": "3be630db6338ad35cf6f64202853725c4697062687407ee719bbd6940345c6f7"
+      },
+      "rationale": "ועצמי begins the middle line. שבעתו ends it and בבשורה ends in he. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:9fa292072f2e907e",
+      "text_sha256": "1a5ea871b6edd924293cab430a9555af722cb3f5b73bea88700b158c59b8186d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "משרתה כמתת ends the first line and תחנת begins the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:b70f70c86b65d2b0",
+      "text_sha256": "1a5ea871b6edd924293cab430a9555af722cb3f5b73bea88700b158c59b8186d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "משרתה כמתת ends the first line and תחנת begins the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:5485e02b9e5f68b3",
+      "text_sha256": "28454d611210d9bbfec6d14ae13c0a4891ac36c27867ccd5d8d885f41d891036",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "התחנה הזאת precedes בגוים. לבשר occurs only once. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:b32f667b12bb0ece",
+      "text_sha256": "28454d611210d9bbfec6d14ae13c0a4891ac36c27867ccd5d8d885f41d891036",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "התחנה הזאת precedes בגוים. לבשר occurs only once. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:d675f5393f3d24c5",
+      "text_sha256": "546d4d5b9c9c1de8ff915d133d968b3fad7dd6634981eba6134575baf6d36f64",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "חברת הסוד begins line two. בישוע המשיח stands below את־כל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:a56c0c908d5686ad",
+      "text_sha256": "546d4d5b9c9c1de8ff915d133d968b3fad7dd6634981eba6134575baf6d36f64",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "חברת הסוד begins line two. בישוע המשיח stands below את־כל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:6c859097e4d1be27",
+      "text_sha256": "7641e29db33ae6458b01c6f4fd89933a3888ae7873b7f5c6685d7f9aee7ba461",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "למשרות closes line one. חכמת אלהים spans the last two lines. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:4b190adb081edf00",
+      "text_sha256": "7641e29db33ae6458b01c6f4fd89933a3888ae7873b7f5c6685d7f9aee7ba461",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "למשרות closes line one. חכמת אלהים spans the last two lines. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:1ca5789b1b9d6866",
+      "text_sha256": "36ec7e6d499f7391404f55bed139a31d693244e2286079843f46889bff8dfb4c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "The opening ends in taw. בישוע opens the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:acecedb65dd526b7",
+      "text_sha256": "36ec7e6d499f7391404f55bed139a31d693244e2286079843f46889bff8dfb4c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "The opening ends in taw. בישוע opens the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:7039b1f4d471d9b9",
+      "text_sha256": "132651bb4d7bcedf1f25e71fd2a9272622eb781697c53a5dda8d2907445829f0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "בו and יש are separate, and וקרבה has an initial waw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:1181d3b8c20711b3",
+      "text_sha256": "132651bb4d7bcedf1f25e71fd2a9272622eb781697c53a5dda8d2907445829f0",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "בו and יש are separate, and וקרבה has an initial waw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:4358235f4c63161f",
+      "text_sha256": "3273d97407d95ae510689b9628f22755a461f7a7e43810e633e10483640dc884",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "שואל appears on the first line. פן־תיעפו begins the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:f575bd040ba00c35",
+      "text_sha256": "3273d97407d95ae510689b9628f22755a461f7a7e43810e633e10483640dc884",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000018.png",
+        "sha256": "e0503451f0b1164607402cd6be7225376947ee75decc5dea61adfcc0fb0f6c29"
+      },
+      "rationale": "שואל appears on the first line. פן־תיעפו begins the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:1b8bf9edaabf95d4",
+      "text_sha256": "875aa15b6246024d4b952147d1650c35eb050466d0114681f1ce63494c8e7942",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "אל־אבי אדנינו starts the second line before ישוע. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:58ff6a3b2d94b504",
+      "text_sha256": "875aa15b6246024d4b952147d1650c35eb050466d0114681f1ce63494c8e7942",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "אל־אבי אדנינו starts the second line before ישוע. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:a27251289021b84d",
+      "text_sha256": "107cf1d4b981f4558dcdf9e2d3ceb8754c494cc130aa796010280a07ae2921b1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "The second line reads בשמים ובארץ נקראו within parentheses. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:0e1f6495444f7f4a",
+      "text_sha256": "107cf1d4b981f4558dcdf9e2d3ceb8754c494cc130aa796010280a07ae2921b1",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "The second line reads בשמים ובארץ נקראו within parentheses. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:a603e817c33d0c91",
+      "text_sha256": "78a71fa4e0a253163f47f8aea9036ec13b1d786e329c6a29b506bc53f38bf5c4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "The middle line reads להתחזק ולהתאמץ ברוחו באדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:d0f4085943d9eedf",
+      "text_sha256": "78a71fa4e0a253163f47f8aea9036ec13b1d786e329c6a29b506bc53f38bf5c4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "The middle line reads להתחזק ולהתאמץ ברוחו באדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:1666d2ac66425f24",
+      "text_sha256": "89b3174427c6d48ba7bc7cdbc52f3630a80b4661460361631531e19aea21b93f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "באמונה ends the first line and בלבותיכם באהבה starts the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:f8a6a86bd1c3fb81",
+      "text_sha256": "89b3174427c6d48ba7bc7cdbc52f3630a80b4661460361631531e19aea21b93f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "באמונה ends the first line and בלבותיכם באהבה starts the next. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:160ec5c64dbf5998",
+      "text_sha256": "31b41322cf6d4790258f08937cc23c050e5f930babbb482f4c469322f12aa87c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "להכיל precedes עם. הקדושים כלם is on line two and והרום ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:b82b2200834eacbf",
+      "text_sha256": "31b41322cf6d4790258f08937cc23c050e5f930babbb482f4c469322f12aa87c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "להכיל precedes עם. הקדושים כלם is on line two and והרום ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:c4e7c39ea1f3237e",
+      "text_sha256": "9efd3ea518976cec3bc9850472814b8104fecd41dcf22eaa7d63c2c3a50ee830",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "תמלאו begins the last line before בכל־מלוא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:8d07782e8736ea04",
+      "text_sha256": "9efd3ea518976cec3bc9850472814b8104fecd41dcf22eaa7d63c2c3a50ee830",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "תמלאו begins the last line before בכל־מלוא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:42e578755e816e84",
+      "text_sha256": "bcfc2a3cb5593ef76bcbdc4bb809f598f0852d2946ed9a159fce50b6dc4ff477",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "על־כל occurs once. ועל־יתר precedes מאשר and פועלה בנו closes the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:e71084ac7e507553",
+      "text_sha256": "bcfc2a3cb5593ef76bcbdc4bb809f598f0852d2946ed9a159fce50b6dc4ff477",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000020.png",
+        "sha256": "168fc6a01263522b1b25d8bb855ed28687bdc594445aca7f30fce011b1d84779"
+      },
+      "rationale": "על־כל occurs once. ועל־יתר precedes מאשר and פועלה בנו closes the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:c4a2db4c79adcde5",
+      "text_sha256": "3ffe3555697f7e54ace7332b7d322e645390aeb13cb6c7accc1ad09e8e350a59",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "יהי־הכבוד appears with a join and בעדה ends in he. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:cd9c8d1dc6047954",
+      "text_sha256": "3ffe3555697f7e54ace7332b7d322e645390aeb13cb6c7accc1ad09e8e350a59",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "יהי־הכבוד appears with a join and בעדה ends in he. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:15c64e47634f1f8b",
+      "text_sha256": "5e78fef8fbea412fe2a5c880901fcdf22dade4119848a7884bcf7c566eb683d1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "ומתחנן begins the verse and כהוגן ללכת follows ביהוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:aac2481616878c55",
+      "text_sha256": "5e78fef8fbea412fe2a5c880901fcdf22dade4119848a7884bcf7c566eb683d1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "ומתחנן begins the verse and כהוגן ללכת follows ביהוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:40a3cbcaa1022671",
+      "text_sha256": "5148ccfa0139e9bcfdddc650f42dfa6b2c6d74cd12cc6e11b5ad62ab0f32f8af",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "The first line ends בינה ענוה וענוה. Both forms of ענוה are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:77b5325590f2be4b",
+      "text_sha256": "5148ccfa0139e9bcfdddc650f42dfa6b2c6d74cd12cc6e11b5ad62ab0f32f8af",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "The first line ends בינה ענוה וענוה. Both forms of ענוה are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:e81c0695473a30ff",
+      "text_sha256": "c6a314ef6a3b802a54552f38a21b23116632dfa5ea7d539ac5b47607d9adf4cf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "לנצור precedes את־יחידת and the second line reads רוח באזור השלום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:d425c780646dfbf5",
+      "text_sha256": "c6a314ef6a3b802a54552f38a21b23116632dfa5ea7d539ac5b47607d9adf4cf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "לנצור precedes את־יחידת and the second line reads רוח באזור השלום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:779d5c5f424bf128",
+      "text_sha256": "8b4902dfcb43dc5819158b112b07ff9c964a136608056c5ccfd4974c312f8e0a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "גויה אחת precedes ורוח אחת. שברת stands above קריאתכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:ed2f9211c6ff9369",
+      "text_sha256": "8b4902dfcb43dc5819158b112b07ff9c964a136608056c5ccfd4974c312f8e0a",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "גויה אחת precedes ורוח אחת. שברת stands above קריאתכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:968b4bf5c517ceb1",
+      "text_sha256": "0c6922877a266e83646746115c2b44f213845a332a5ce16e0e1be17b6b4794e0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "אמונה אחת טבילה ends the first line, followed by another אחת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:1b804233111148e8",
+      "text_sha256": "6f3cbf5f645222e9baa9479affc389ff91c5a311fcefb439e9bfbaad55a583c6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "ואבי־כל precedes ועל־כל and וביד־כל follows across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:f72f5e818dab2c86",
+      "text_sha256": "6f3cbf5f645222e9baa9479affc389ff91c5a311fcefb439e9bfbaad55a583c6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000022.png",
+        "sha256": "746b1e0a73ffc2a207888096c6df77d636769fb53097461f08f608d9bb883228"
+      },
+      "rationale": "ואבי־כל precedes ועל־כל and וביד־כל follows across the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:98620c8964c86df4",
+      "text_sha256": "2e82840d2d359020c6ed194ba70655165c701fbac8ddd9cd832f69bc58113b59",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "ממנו נתנה התחנה follows ולאיש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:17664b54ad5307f1",
+      "text_sha256": "2e82840d2d359020c6ed194ba70655165c701fbac8ddd9cd832f69bc58113b59",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "ממנו נתנה התחנה follows ולאיש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:df4ba6079de1e946",
+      "text_sha256": "31dddad16854d52349dea103ab7e082909db8d9747319fb8097297f4feb195f6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "עלית ends the first line and שבית שבי לקחת appears below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:1518f9865661e272",
+      "text_sha256": "31dddad16854d52349dea103ab7e082909db8d9747319fb8097297f4feb195f6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "עלית ends the first line and שבית שבי לקחת appears below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:228f5bd9560d770c",
+      "text_sha256": "2caefa158d2c3f7bfdc1d66f6713104b40171d3303746d75f497f7896303aea6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "וכי־עלה opens with a join. כי גם ירד follows אם across the break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:99b2876b0345e6c0",
+      "text_sha256": "b251cb6dd3f85d4a25e7ab53ceaa7c8e06675e5a8bdf7728d07f6abe76fbd720",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "זה גם הוא follows ירד and the last line reads אשר ימלא את־כל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:32f4f8ca0347f578",
+      "text_sha256": "6eaa821baefba8a91932e0cd3d68d7ee49b77cdf97801e9a2319047249a1d2d8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "שליחים has a yod and נביאים has a yod after aleph. The list repeats ואנשים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:c0748daaf07aea21",
+      "text_sha256": "6eaa821baefba8a91932e0cd3d68d7ee49b77cdf97801e9a2319047249a1d2d8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "שליחים has a yod and נביאים has a yod after aleph. The list repeats ואנשים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:0efeec41f242a588",
+      "text_sha256": "2da38c512238cc1c30813a38d48e0c012cdb8ec5cdea52dee0fd6c074a6f7ae8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "לתכלית הקדושים precedes למעשה and למבנה גוית appears below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:3ffc3bca18e57e8e",
+      "text_sha256": "2da38c512238cc1c30813a38d48e0c012cdb8ec5cdea52dee0fd6c074a6f7ae8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "לתכלית הקדושים precedes למעשה and למבנה גוית appears below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:bd535452c15dde7c",
+      "text_sha256": "df14703a7ec4519728b11a69d565026f7afe072a93ab93c8450e6a0543d8f387",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "כי־נכלה precedes ונוסדה and יחד ליחידת opens the next line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:7a499f3e23053e39",
+      "text_sha256": "df14703a7ec4519728b11a69d565026f7afe072a93ab93c8450e6a0543d8f387",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000024.png",
+        "sha256": "e1e9b2dfe03d0b663e5192ced452eb0b542789be5cd4fe28f2e4a53f76be23db"
+      },
+      "rationale": "כי־נכלה precedes ונוסדה and יחד ליחידת opens the next line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:56d1e014a399ef8f",
+      "text_sha256": "5f30df43f6450c495b49214ccfd14541e2e508016f8ed850f16c2718a56461b9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "פן־עוד נהי־עוללים opens the verse and בתעלולי האנשים ends the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:71904ac8c0cbf828",
+      "text_sha256": "5f30df43f6450c495b49214ccfd14541e2e508016f8ed850f16c2718a56461b9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "פן־עוד נהי־עוללים opens the verse and בתעלולי האנשים ends the third line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:1386d32f75cfaa52",
+      "text_sha256": "66d10c2d7cfa9cf9d6cf6341fad4506df91613c2e842d046a04f0afb625d7f73",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "The opening is ואנחנו. יש־הראש has a join above ישוע. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:d7d3264a7de2bec4",
+      "text_sha256": "66d10c2d7cfa9cf9d6cf6341fad4506df91613c2e842d046a04f0afb625d7f73",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "The opening is ואנחנו. יש־הראש has a join above ישוע. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:6e646ea6a26a56db",
+      "text_sha256": "9d44d272e8ed0300d6b2c5a7ba82892b6b4cd978d1c8604d0e48827d2bc90c86",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "נערכה closes the first line. כמעשה appears after השרת and נפשה closes with he before באהבה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:9d4939f355e8c8de",
+      "text_sha256": "9d44d272e8ed0300d6b2c5a7ba82892b6b4cd978d1c8604d0e48827d2bc90c86",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "נערכה closes the first line. כמעשה appears after השרת and נפשה closes with he before באהבה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:c3d5f24661ae91eb",
+      "text_sha256": "0e87d0634957dfb3f748beb1f754d9e455d7926d9cb3175e1132b7f5217fed05",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "ביהוה פן עוד תהלכון begins the second line and נפשכם stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:696097a5c813ac03",
+      "text_sha256": "0e87d0634957dfb3f748beb1f754d9e455d7926d9cb3175e1132b7f5217fed05",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "ביהוה פן עוד תהלכון begins the second line and נפשכם stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:cd433fa6705377b4",
+      "text_sha256": "d1665fc8107f6d6bd79af8e5ff225bd005540a05a25667268d5f38f898236a1a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "החשוכים בתבונתם is legible above נזורים. The word before לבם reads בכהות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:8e495a5938988ae4",
+      "text_sha256": "d1665fc8107f6d6bd79af8e5ff225bd005540a05a25667268d5f38f898236a1a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000026.png",
+        "sha256": "6a059222b3d86b2fdbcbe2a0d20da9ac45fcd911d5f5b4a8ae38eb188a4532a6"
+      },
+      "rationale": "החשוכים בתבונתם is legible above נזורים. The word before לבם reads בכהות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:d72312ab492be895",
+      "text_sha256": "9da74b31373e4b94cf6e1aa873f41505ce9b8c53b91023f3e1107b244ed1e66a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "The first line ends ויחגרו ממסגרותיהם. The next begins ונתנו את־נפשם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:b2fdc0cdf256186f",
+      "text_sha256": "9da74b31373e4b94cf6e1aa873f41505ce9b8c53b91023f3e1107b244ed1e66a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "The first line ends ויחגרו ממסגרותיהם. The next begins ונתנו את־נפשם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 20,
+      "finding_id": "hutter:8721e987df0d05b0",
+      "text_sha256": "839f60b775f24617e81d0655c758f1ed45a75039cd00e4df6b84038486cb1e51",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "כן and למדתם are separate above את־המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:a65c22be9d71416d",
+      "text_sha256": "1d62e2df7d0a6ecdeefb0bad23e2962b666ad6a8cdbffad5e9e53afaee030cdc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "ואם begins with waw and כמו follows למדתם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:997ae279cc10ddf8",
+      "text_sha256": "1d62e2df7d0a6ecdeefb0bad23e2962b666ad6a8cdbffad5e9e53afaee030cdc",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "ואם begins with waw and כמו follows למדתם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 22,
+      "finding_id": "hutter:b486cf25b3fcf69c",
+      "text_sha256": "c3397818df907a2ba88c208db29a97e20e0d072861725145d18e941547f0b302",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "ממכם precedes כתהפכות הראשונות across the break and השגגה ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 22,
+      "finding_id": "hutter:0d31851e2d36d65b",
+      "text_sha256": "c3397818df907a2ba88c208db29a97e20e0d072861725145d18e941547f0b302",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "ממכם precedes כתהפכות הראשונות across the break and השגגה ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 23,
+      "finding_id": "hutter:66521ef12a4d873d",
+      "text_sha256": "e39886b4eb8268897b4e7ed9f5ec9b7cd6e8467b21ee9717c9cccd6cb2ee585e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "The single line reads התחדשו ברוח תבונתכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 23,
+      "finding_id": "hutter:80bb6a442ecfa797",
+      "text_sha256": "e39886b4eb8268897b4e7ed9f5ec9b7cd6e8467b21ee9717c9cccd6cb2ee585e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "The single line reads התחדשו ברוח תבונתכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 24,
+      "finding_id": "hutter:b8cd2a99808d5623",
+      "text_sha256": "161e1cad6932d7b831c889843a0766beccf754e8aec1113247216ef4b486ec3e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "ולבשו opens the first line and כאלהים precedes נברא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 24,
+      "finding_id": "hutter:ebcfbb5b5283c321",
+      "text_sha256": "161e1cad6932d7b831c889843a0766beccf754e8aec1113247216ef4b486ec3e",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "ולבשו opens the first line and כאלהים precedes נברא. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 25,
+      "finding_id": "hutter:0cdd5ca05d4e8408",
+      "text_sha256": "d7af1e483584656501108fae3c47f7a4e79cb442bf86b91b91f83b4277689765",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "שימו ממכם precedes את־כזב. Both instances of איש are printed side by side before ממנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 25,
+      "finding_id": "hutter:27d8878c7c626d0d",
+      "text_sha256": "d7af1e483584656501108fae3c47f7a4e79cb442bf86b91b91f83b4277689765",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00774.jpg",
+        "sha256": "1a2b1155bc6fd0b949ba48c90ab593a42f40541937a1b12cc651a57098488073"
+      }
+    },
+    {
+      "chapter": 4,
+      "verse": 25,
+      "finding_id": "hutter:6c1e6c4d7360b4c5",
+      "text_sha256": "d7af1e483584656501108fae3c47f7a4e79cb442bf86b91b91f83b4277689765",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000028.png",
+        "sha256": "d3feca59bcab5c9426bdf6c28d6494ec55a10a09e9bb4fcb2ac7c52f916edf44"
+      },
+      "rationale": "שימו ממכם precedes את־כזב. Both instances of איש are printed side by side before ממנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 26,
+      "finding_id": "hutter:b5ae8320e92ad8fb",
+      "text_sha256": "2d5289de48fb92dca0dd72bbca56a2a10bfbfc5989e1dc208004ccf52e26a651",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "יבוא has a waw and the stop follows על־כעסכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 26,
+      "finding_id": "hutter:e3d3731374e95c64",
+      "text_sha256": "2d5289de48fb92dca0dd72bbca56a2a10bfbfc5989e1dc208004ccf52e26a651",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "יבוא has a waw and the stop follows על־כעסכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 27,
+      "finding_id": "hutter:c20189bd6749e2f4",
+      "text_sha256": "d3a375cbd69d4254877ab9b82a12782728c0f700d43b0b2ca5d5384bb807c156",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "The single line ends למכלים after מקום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 27,
+      "finding_id": "hutter:17d3f21a66cd8b5c",
+      "text_sha256": "d3a375cbd69d4254877ab9b82a12782728c0f700d43b0b2ca5d5384bb807c156",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "The single line ends למכלים after מקום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 28,
+      "finding_id": "hutter:9475773950026e78",
+      "text_sha256": "ea90c54e630ef7f4bc2417a4ea3a03a5ae9e5c68e572a1ec08398e30d8cf42bc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "וביגיע כפיו closes the second line and לאביונים occupies the fourth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 28,
+      "finding_id": "hutter:47f165c21029ea06",
+      "text_sha256": "ea90c54e630ef7f4bc2417a4ea3a03a5ae9e5c68e572a1ec08398e30d8cf42bc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "וביגיע כפיו closes the second line and לאביונים occupies the fourth. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 29,
+      "finding_id": "hutter:e3ef0802dc21c41d",
+      "text_sha256": "c1b5549fda500350b45102ba708723e5a8506ed3027b5b8c50db158e65b5868d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "כי־אם is joined and הטוב precedes למבנה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 29,
+      "finding_id": "hutter:ccae6ade87859b8a",
+      "text_sha256": "c1b5549fda500350b45102ba708723e5a8506ed3027b5b8c50db158e65b5868d",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "כי־אם is joined and הטוב precedes למבנה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 30,
+      "finding_id": "hutter:25b726d15493a96d",
+      "text_sha256": "fedc44f6968bed3e426ed4fd30c59653f35eb3632849c1e2153ad9e421ad861b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "תכאיבו precedes את־רוח הקדש. A second את־רוח precedes אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 30,
+      "finding_id": "hutter:ddb2b086d510299c",
+      "text_sha256": "fedc44f6968bed3e426ed4fd30c59653f35eb3632849c1e2153ad9e421ad861b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "תכאיבו precedes את־רוח הקדש. A second את־רוח precedes אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 31,
+      "finding_id": "hutter:023190fc25b11c64",
+      "text_sha256": "3d70be442aa4efe9703237c63c8565b9f41cecf1b97a473b16039153c11acade",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "וכעס follows אף and כל־רעה stands on the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 31,
+      "finding_id": "hutter:1c34db29241a7c26",
+      "text_sha256": "3d70be442aa4efe9703237c63c8565b9f41cecf1b97a473b16039153c11acade",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "וכעס follows אף and כל־רעה stands on the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 32,
+      "finding_id": "hutter:6c4a1fb0648cfa1a",
+      "text_sha256": "0e11c7b20c6aad4debbef077aa777c9e7fbfdc3acab5e6aecb0aea0ca27c4aa8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "ומטיבים רחמנים מחוננים occupies the second line and במשיח חננו ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 32,
+      "finding_id": "hutter:b3a661b9cf0f4099",
+      "text_sha256": "0e11c7b20c6aad4debbef077aa777c9e7fbfdc3acab5e6aecb0aea0ca27c4aa8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000030.png",
+        "sha256": "c7a12c5b26e57b2781a385ef49c9fbf769dc9cc0c1e561d9d8bfb14443ff1d31"
+      },
+      "rationale": "ומטיבים רחמנים מחוננים occupies the second line and במשיח חננו ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:e4a14411efa3e91e",
+      "text_sha256": "2557e2d3ecbec26a1dde97a3d6eccf6e84a854de4fc1b9cdd249e86e3153cdf4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "ולכן הדמו precedes לאלהים. אהובים stands alone above the stop. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:c9e3e5549250e3e9",
+      "text_sha256": "2557e2d3ecbec26a1dde97a3d6eccf6e84a854de4fc1b9cdd249e86e3153cdf4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "ולכן הדמו precedes לאלהים. אהובים stands alone above the stop. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:351ad0d030933bac",
+      "text_sha256": "425babc7949a94b22ef295138220c5e0249430878fbdb1f61d8e46373fdade91",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "וישם אשם ends the second line and קרבן עולות זבח ends the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:6f4798c2fa84756b",
+      "text_sha256": "425babc7949a94b22ef295138220c5e0249430878fbdb1f61d8e46373fdade91",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "וישם אשם ends the second line and קרבן עולות זבח ends the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:03d9d898dbce8a38",
+      "text_sha256": "1c12b14c68db8f2af75ec9609e0bb3c942d6fec849102b4d15a9a48c173ea90f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "או בצע ends the first line. The next reads גם לא תנקב בכם איך שוה before לקדושים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:56f183fd732e743d",
+      "text_sha256": "1c12b14c68db8f2af75ec9609e0bb3c942d6fec849102b4d15a9a48c173ea90f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "או בצע ends the first line. The next reads גם לא תנקב בכם איך שוה before לקדושים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:914620453002c455",
+      "text_sha256": "8a4b8acd63d1130ce722844fde3edbcd3b637951e715b94a22be8f6ace2d97c9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "שחוק precedes ומשחק זנונים at the break. The last line begins יועילון. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:27e418bf18665e66",
+      "text_sha256": "8a4b8acd63d1130ce722844fde3edbcd3b637951e715b94a22be8f6ace2d97c9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "שחוק precedes ומשחק זנונים at the break. The last line begins יועילון. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:1753a46c460e1542",
+      "text_sha256": "67e18f9d0bd43e7369947d1a0a2dcb9850340df9ffbc06739fc54c3cfe048a99",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "או־בצע בצע appears before זה הוא and חלק precedes ונחלה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:c0962ecffbe28af4",
+      "text_sha256": "67e18f9d0bd43e7369947d1a0a2dcb9850340df9ffbc06739fc54c3cfe048a99",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "או־בצע בצע appears before זה הוא and חלק precedes ונחלה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:0ae23c15007bb030",
+      "text_sha256": "a1680ec22941d75271e6085865bf58433da7256f59ccee187f9c473a6f183dc0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "The final word has he and mem after yod. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:fc21897db11c94fa",
+      "text_sha256": "a1680ec22941d75271e6085865bf58433da7256f59ccee187f9c473a6f183dc0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000032.png",
+        "sha256": "c04f23ce9d3a5a0f2cb0981b0c5f053caa8a8c48da05c741e5046b14c1b2969d"
+      },
+      "rationale": "The final word has he and mem after yod. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:95f12e9f5cd0ecdc",
+      "text_sha256": "3866899b34c6fb9faebce094f833aa00df5259649c1683885ab2b6629ef5c23a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "ומעתה אור ביהוה opens the second line and התהלכו stands alone. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:85b7f7271ec36969",
+      "text_sha256": "121cc3f97171a2e84c3599dcb8d018e4e3a8ef7e0a54936430c486c87c9c1494",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "The first line has joins in כי־פרי־הרוח and בכל־מיטב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:2a504dd72ac748bf",
+      "text_sha256": "121cc3f97171a2e84c3599dcb8d018e4e3a8ef7e0a54936430c486c87c9c1494",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "The first line has joins in כי־פרי־הרוח and בכל־מיטב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:db5f461d5cee8f23",
+      "text_sha256": "abc01f266f4f710ecf9cbb1e52789fe25fc378671ed28eb6ba4e0cd3c33d15f2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "מה and טוב are separated by a space above בעיני יהוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:622c88205b93b9a4",
+      "text_sha256": "abc01f266f4f710ecf9cbb1e52789fe25fc378671ed28eb6ba4e0cd3c33d15f2",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "מה and טוב are separated by a space above בעיני יהוה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:bc479518685abb1b",
+      "text_sha256": "52776baa14ebb3d2a04e32e163bc9e08dfbccafa8021d9b40ad2bb0a361411dc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "חברי פעלות ends the first line and עלטה החשך opens the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 11,
+      "finding_id": "hutter:7f3c949f4c457510",
+      "text_sha256": "52776baa14ebb3d2a04e32e163bc9e08dfbccafa8021d9b40ad2bb0a361411dc",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "חברי פעלות ends the first line and עלטה החשך opens the second. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:e1e2cadf699c06ed",
+      "text_sha256": "303ed70b87cc8023c25897303662126e0ba02cf9adace2df199eddc568988737",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "כי has a join to הנעשות which ends in taw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:89ca86ba80d8d132",
+      "text_sha256": "303ed70b87cc8023c25897303662126e0ba02cf9adace2df199eddc568988737",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "כי has a join to הנעשות which ends in taw. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:df0089f96e4955f1",
+      "text_sha256": "a60c307cb101590536ffbcb8286a88ebe0ac59c053ad6b20dd59e62c765dd347",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "נגלים המה לכן begins line two. אור הוא stands alone below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:ba44060c362e90ec",
+      "text_sha256": "a60c307cb101590536ffbcb8286a88ebe0ac59c053ad6b20dd59e62c765dd347",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "נגלים המה לכן begins line two. אור הוא stands alone below. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:9303323088a415a2",
+      "text_sha256": "97a102960b28f218e9663518d88dafc7a5918a570dbeb90e274f889315aa2c0e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "אומר is printed with waw. ויזרח precedes עליך and the stop follows המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:01d666bb4f9fee1d",
+      "text_sha256": "97a102960b28f218e9663518d88dafc7a5918a570dbeb90e274f889315aa2c0e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "אומר is printed with waw. ויזרח precedes עליך and the stop follows המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:e1a1b6a0e9debe49",
+      "text_sha256": "79cad7a7309b77cc995465fb33645a77f6fbcd5b455140bf321a33350b961648",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "וישר תתהלכו begins line two and ככסילים כי־אם איך חכמים fills line three. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 15,
+      "finding_id": "hutter:ddfef41ec2c92b8a",
+      "text_sha256": "79cad7a7309b77cc995465fb33645a77f6fbcd5b455140bf321a33350b961648",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000034.png",
+        "sha256": "ab18f061772ee3609c310169f85ec6fff003dda8eee9f448fa02cd9a81b51425"
+      },
+      "rationale": "וישר תתהלכו begins line two and ככסילים כי־אם איך חכמים fills line three. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 16,
+      "finding_id": "hutter:240ff452822ef636",
+      "text_sha256": "715a81a5fb8d320d2fbc60b8845c332a6c403638eaf9ec4879e24e79d8985a1a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "בעתותיכם follows השכילו and כי־ימים spans the line break. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:e09f20506488498d",
+      "text_sha256": "52fd8f8810d95abd928733ed32585177439260e7cf76bc4d8c7d50cb1edfb903",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "פתאים ends line one. מה הוא רצון follows מבינים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 17,
+      "finding_id": "hutter:5a5073eb0eaf6c24",
+      "text_sha256": "52fd8f8810d95abd928733ed32585177439260e7cf76bc4d8c7d50cb1edfb903",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "פתאים ends line one. מה הוא רצון follows מבינים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:dda2284ea55e2e30",
+      "text_sha256": "5c22075d596d3d85bbe30d1d5ca3b53d690819ea0fd59a2b541d84d8cbdea91a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "אשר and בו are separate. זלות begins the second line and הקדש is parenthetical. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 18,
+      "finding_id": "hutter:75a7d0dfb7f15ae0",
+      "text_sha256": "5c22075d596d3d85bbe30d1d5ca3b53d690819ea0fd59a2b541d84d8cbdea91a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "אשר and בו are separate. זלות begins the second line and הקדש is parenthetical. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:c41ab46d829b4baa",
+      "text_sha256": "8de00ae3c3cd2ca5483a872af43647e7c94b4491e3d16d8eeb67dc3cb15746b8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "ונגינות רוח follows ותהלים and מנגנים closes the line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 19,
+      "finding_id": "hutter:f35a85eac68d8aa6",
+      "text_sha256": "8de00ae3c3cd2ca5483a872af43647e7c94b4491e3d16d8eeb67dc3cb15746b8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "ונגינות רוח follows ותהלים and מנגנים closes the line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:c485682c5319e1ef",
+      "text_sha256": "7454b7a910e4e1c001a2b39056cb40b050419aa6bc96c5bea2ccbdd309c7832b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "המשיח has mem immediately after he between ישוע and לאלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 20,
+      "finding_id": "hutter:e7fcfbe8f6a509f3",
+      "text_sha256": "7454b7a910e4e1c001a2b39056cb40b050419aa6bc96c5bea2ccbdd309c7832b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "המשיח has mem immediately after he between ישוע and לאלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:86f19d1b1132ed94",
+      "text_sha256": "21da41bd1a9f2336e95acde2cc01ec424faba57f6ec47c7ddbe51186d80df6ac",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "נכנעים opens without waw and אלהים is parenthetical with the stop inside. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 21,
+      "finding_id": "hutter:e3ed34d099462993",
+      "text_sha256": "21da41bd1a9f2336e95acde2cc01ec424faba57f6ec47c7ddbe51186d80df6ac",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "נכנעים opens without waw and אלהים is parenthetical with the stop inside. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 22,
+      "finding_id": "hutter:f5e7ebb99f1290a6",
+      "text_sha256": "b86f9797ed9ea13d18ad8713ce2db36ec7a9a81c569234de1360d54e326f39e9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "הנשים has an initial he. הכנענה starts the second line before כמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 22,
+      "finding_id": "hutter:24ae0e660bdb0ce0",
+      "text_sha256": "b86f9797ed9ea13d18ad8713ce2db36ec7a9a81c569234de1360d54e326f39e9",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000036.png",
+        "sha256": "f6fd8d63061f0bc4a66530f90e8405887e776348bf632e918e0a8aea247efd07"
+      },
+      "rationale": "הנשים has an initial he. הכנענה starts the second line before כמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:4cab13521179537e",
+      "text_sha256": "325e696a2175f70b61908c136c0418e00922f4ebc3d6d4949bd8166c9481f115",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "יש־ראש follows כי־האיש. The last line has יש־מושיע הגויה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 23,
+      "finding_id": "hutter:9b0af985708abd52",
+      "text_sha256": "325e696a2175f70b61908c136c0418e00922f4ebc3d6d4949bd8166c9481f115",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "יש־ראש follows כי־האיש. The last line has יש־מושיע הגויה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:3886e67fdb48001d",
+      "text_sha256": "34ce6170f095f576fb98be7f5f53dc5f1d3661df20fbd5b085ca267484f3e3ac",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "כי־אם opens the verse and לפני המשיח precedes כן הנשים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 24,
+      "finding_id": "hutter:c27ea14515e16e84",
+      "text_sha256": "34ce6170f095f576fb98be7f5f53dc5f1d3661df20fbd5b085ca267484f3e3ac",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "כי־אם opens the verse and לפני המשיח precedes כן הנשים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:9d2ff7b0607e2b64",
+      "text_sha256": "64e3ffecf76e7dd837342a86d5a5c349a026960457b5c20510d3c7194e67c374",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "The final line reads והשים אשם נפשו מפשעיה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 25,
+      "finding_id": "hutter:a1aadcab71b36af3",
+      "text_sha256": "64e3ffecf76e7dd837342a86d5a5c349a026960457b5c20510d3c7194e67c374",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "The final line reads והשים אשם נפשו מפשעיה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 26,
+      "finding_id": "hutter:8cc261c7c155f64a",
+      "text_sha256": "254d42ec17ca1db9b088fa48950ae8d9e15b161e8cd6e03361884ffdf38a6741",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "ולטהר ברחץ ends line one above המים בדבר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 26,
+      "finding_id": "hutter:5156b15412f60825",
+      "text_sha256": "254d42ec17ca1db9b088fa48950ae8d9e15b161e8cd6e03361884ffdf38a6741",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "ולטהר ברחץ ends line one above המים בדבר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 27,
+      "finding_id": "hutter:f8b45a4c07cbdf97",
+      "text_sha256": "636d761fabe1c1ae45f2c44fbe73a06d1ef96ef75c22ac2115a248a2ec56f002",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "אשר מום אין בה precedes או־קמט and מן־האלה opens line four. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 27,
+      "finding_id": "hutter:7c9364a74fc9506a",
+      "text_sha256": "636d761fabe1c1ae45f2c44fbe73a06d1ef96ef75c22ac2115a248a2ec56f002",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "אשר מום אין בה precedes או־קמט and מן־האלה opens line four. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 28,
+      "finding_id": "hutter:593ef122be8e5faa",
+      "text_sha256": "5c40d94ce96f1d12457f5f1d878156ac65b3ff922574ef298b50d16488fec243",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "גופות עצמותם follows the line break. את־אשת חיקו starts the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 28,
+      "finding_id": "hutter:bd2103a053991fbd",
+      "text_sha256": "5c40d94ce96f1d12457f5f1d878156ac65b3ff922574ef298b50d16488fec243",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "גופות עצמותם follows the line break. את־אשת חיקו starts the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 29,
+      "finding_id": "hutter:1b43324b55df60b3",
+      "text_sha256": "5f787aaaf60dd7c2751083c7f0162752b1601b49b2d13f4987231983ecfc3fdf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "בכל עתותיו separates ואיש from לא שנא. האדון appears once. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 29,
+      "finding_id": "hutter:b0f550e35c7d20a2",
+      "text_sha256": "5f787aaaf60dd7c2751083c7f0162752b1601b49b2d13f4987231983ecfc3fdf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000038.png",
+        "sha256": "2289438427cbd6aaabcaffc4317a73fea44ad359f65fba0ab429b7796477ed4d"
+      },
+      "rationale": "בכל עתותיו separates ואיש from לא שנא. האדון appears once. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 30,
+      "finding_id": "hutter:5bdc5fe253def5f2",
+      "text_sha256": "4e40fdee7dd3cff835abc879904c851238611f94ad6eee742b670c84fc9d4478",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "כי־נתחי גויתו הוים אנחנו is above בשר מבשרו ועצם מעצמיו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 30,
+      "finding_id": "hutter:e05f1b80872416a5",
+      "text_sha256": "4e40fdee7dd3cff835abc879904c851238611f94ad6eee742b670c84fc9d4478",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "כי־נתחי גויתו הוים אנחנו is above בשר מבשרו ועצם מעצמיו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 31,
+      "finding_id": "hutter:521bfe5a4d4b60a6",
+      "text_sha256": "0d2f332cb68b595a6621636b4bb08269c7a0a5557c477cafbec8a1171a09283d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "יעזב־איש and את־אביו have joins. The stop follows אחד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 31,
+      "finding_id": "hutter:594f6cb9e0afda10",
+      "text_sha256": "0d2f332cb68b595a6621636b4bb08269c7a0a5557c477cafbec8a1171a09283d",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "יעזב־איש and את־אביו have joins. The stop follows אחד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 32,
+      "finding_id": "hutter:f863989a826d9cec",
+      "text_sha256": "b656acbfe3766a3baf72edd5fdf196666dc2ac36e9bd8943c75e1e94d8661c7b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "הסוד ומסתר הזה opens the verse. ואני מדבר begins the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 32,
+      "finding_id": "hutter:bbfdebdfaddedafb",
+      "text_sha256": "b656acbfe3766a3baf72edd5fdf196666dc2ac36e9bd8943c75e1e94d8661c7b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "הסוד ומסתר הזה opens the verse. ואני מדבר begins the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 33,
+      "finding_id": "hutter:c1d2bf9ca619a0a0",
+      "text_sha256": "1b4ed2b25544c9d24de98e5c20e949cecf32c99e30e206aa05aabee1d016fdfd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "איש ends the first line and another איש opens the second before את־אשת חיקו. Both remain. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 33,
+      "finding_id": "hutter:76b68b79b028fb86",
+      "text_sha256": "1b4ed2b25544c9d24de98e5c20e949cecf32c99e30e206aa05aabee1d016fdfd",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "The print repeats איש איש across Hebrew lines 1 and 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00786.jpg",
+        "sha256": "d45e1c1921c3929f5f41f390f0b2ddfdd7785d2302127b425a6e6ec858945c2d"
+      }
+    },
+    {
+      "chapter": 5,
+      "verse": 33,
+      "finding_id": "hutter:867c66bdeb0bc5fc",
+      "text_sha256": "1b4ed2b25544c9d24de98e5c20e949cecf32c99e30e206aa05aabee1d016fdfd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "איש ends the first line and another איש opens the second before את־אשת חיקו. Both remain. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:df2db2bdf3a1fa6c",
+      "text_sha256": "b342bb6533a16739e1d3c1d84f9a61a8224a9398da1bf061c69724fc3e6a5996",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "אל־יולדיכם ends line one. כי־זאת precedes הצדקה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 1,
+      "finding_id": "hutter:5563f750922ab2f8",
+      "text_sha256": "b342bb6533a16739e1d3c1d84f9a61a8224a9398da1bf061c69724fc3e6a5996",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "אל־יולדיכם ends line one. כי־זאת precedes הצדקה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 2,
+      "finding_id": "hutter:f3807f6e62f04dd8",
+      "text_sha256": "bf81872e91ac94505605ba6f200f5454f8980a7e8cf088c97d4b6fda7c8018f2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "הראשונה is followed directly by בשבועה inside parentheses. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 2,
+      "finding_id": "hutter:6b01c31516c5909d",
+      "text_sha256": "bf81872e91ac94505605ba6f200f5454f8980a7e8cf088c97d4b6fda7c8018f2",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "הראשונה is followed directly by בשבועה inside parentheses. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 3,
+      "finding_id": "hutter:e03e165a7e90c7b6",
+      "text_sha256": "b2aca5ceab3a25005a6ded1ed591c5316e92b7b94860a7cfa74c42eeb1734bce",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "למען־ייטב has a join and ויאריכון precedes ימיך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 3,
+      "finding_id": "hutter:1feb16f6ef7fe480",
+      "text_sha256": "b2aca5ceab3a25005a6ded1ed591c5316e92b7b94860a7cfa74c42eeb1734bce",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000040.png",
+        "sha256": "fd618173785a25dc4ef5549a405f0b5f10bfb7ac5f81a4dd9fe75b92104edac7"
+      },
+      "rationale": "למען־ייטב has a join and ויאריכון precedes ימיך. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 4,
+      "finding_id": "hutter:7604e1a3651da092",
+      "text_sha256": "2d7cb8a0339709f44a619e062922cfa57fed98e58d01decf61ec7b8e756c0d7b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "תכעיסו opens line two and כי־אם closes it. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 4,
+      "finding_id": "hutter:0aaf728f5d4a5c50",
+      "text_sha256": "2d7cb8a0339709f44a619e062922cfa57fed98e58d01decf61ec7b8e756c0d7b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "תכעיסו opens line two and כי־אם closes it. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 5,
+      "finding_id": "hutter:6790e6eb9c91c0ba",
+      "text_sha256": "3250b7227767a107568bd4457cdd031be3a9cc3bb7e5ffaf655ded9efacfb570",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "בבשר המה follows אשר. בתם לבבכם במשיח fills the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 5,
+      "finding_id": "hutter:01f5a2c9c3b0f194",
+      "text_sha256": "3250b7227767a107568bd4457cdd031be3a9cc3bb7e5ffaf655ded9efacfb570",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "בבשר המה follows אשר. בתם לבבכם במשיח fills the last line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 6,
+      "finding_id": "hutter:5cfc3202085074fc",
+      "text_sha256": "7c8d764a1cd1be8537ba74c33b206ebf862fa2b89282c7ad8a400b0619326ec6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "לא תעבדו לעין opens the verse. עשי־רצון has a join above אלהים מנפשכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 6,
+      "finding_id": "hutter:8868ea89f79be389",
+      "text_sha256": "7c8d764a1cd1be8537ba74c33b206ebf862fa2b89282c7ad8a400b0619326ec6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "לא תעבדו לעין opens the verse. עשי־רצון has a join above אלהים מנפשכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 7,
+      "finding_id": "hutter:14fbccb5dc5aa4d5",
+      "text_sha256": "4ff3e3bec1f58140e234f742098727619c89bf9105a5dc8a43c6cb93a9408239",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "מלב טוב ומנפש precedes עובדים. לאנשים ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 7,
+      "finding_id": "hutter:f262cf98153c83be",
+      "text_sha256": "4ff3e3bec1f58140e234f742098727619c89bf9105a5dc8a43c6cb93a9408239",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "מלב טוב ומנפש precedes עובדים. לאנשים ends the verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 8,
+      "finding_id": "hutter:5daa8761a48cdcdf",
+      "text_sha256": "795c38464df7fbabab5a16116e9fe61a067c31abf65f9d3a0c0950dbf3292eb5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "איש occurs on both sides of the break after כי־כל־אשר. Both are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 8,
+      "finding_id": "hutter:90a8a0460bbd7bd3",
+      "text_sha256": "795c38464df7fbabab5a16116e9fe61a067c31abf65f9d3a0c0950dbf3292eb5",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "The print repeats איש איש across Hebrew lines 1 and 2. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00788.jpg",
+        "sha256": "675b8674ca6e514ad44d46c763d5a00357cfd6f1c48458959c7e4c14cb82267c"
+      }
+    },
+    {
+      "chapter": 6,
+      "verse": 8,
+      "finding_id": "hutter:eb9219d39fcf3a2a",
+      "text_sha256": "795c38464df7fbabab5a16116e9fe61a067c31abf65f9d3a0c0950dbf3292eb5",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "איש occurs on both sides of the break after כי־כל־אשר. Both are printed. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 9,
+      "finding_id": "hutter:05f17b77dbf91ae2",
+      "text_sha256": "72079192dcdfbbf0d579b91fdefd19f546dbf009404c22f7cf411c31034f6c84",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "מרפים את־הזעם precedes ויודעים. The last line reads משא פנים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 9,
+      "finding_id": "hutter:609c95833ad6524f",
+      "text_sha256": "72079192dcdfbbf0d579b91fdefd19f546dbf009404c22f7cf411c31034f6c84",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000042.png",
+        "sha256": "ad695bd563f8cd86082a1d213995208c764bd890851c679f68ffa4470994e7c9"
+      },
+      "rationale": "מרפים את־הזעם precedes ויודעים. The last line reads משא פנים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 10,
+      "finding_id": "hutter:d23b10a70ff7e59d",
+      "text_sha256": "98b1d43b3d2d736617b690872a919cb5c4d607fccdae57a762cb1f8f4ebf71b3",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "והנשאר opens the verse and ואמצו closes the first line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 10,
+      "finding_id": "hutter:bb09651a327daf12",
+      "text_sha256": "98b1d43b3d2d736617b690872a919cb5c4d607fccdae57a762cb1f8f4ebf71b3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "והנשאר opens the verse and ואמצו closes the first line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 11,
+      "finding_id": "hutter:0744553457ffb1f8",
+      "text_sha256": "13194a3c0dfdf503c86d78919522f225c011d9c0d32366bf8281861afe418efe",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "את־הצן ונשק follows לבשו and ארבות precedes השטן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 11,
+      "finding_id": "hutter:3e3a9b77f0f3888b",
+      "text_sha256": "13194a3c0dfdf503c86d78919522f225c011d9c0d32366bf8281861afe418efe",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "את־הצן ונשק follows לבשו and ארבות precedes השטן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 12,
+      "finding_id": "hutter:64e7478f6bb4410c",
+      "text_sha256": "bfd9944ade3062e3a5421b7850929cab1d52dfdc5f2bb14dc51510edd6bc5ce8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "יש־לנו להאבק follows כי־לא and רוחות רעות stands below עם־. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 12,
+      "finding_id": "hutter:dcc4b096b55f2274",
+      "text_sha256": "bfd9944ade3062e3a5421b7850929cab1d52dfdc5f2bb14dc51510edd6bc5ce8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "יש־לנו להאבק follows כי־לא and רוחות רעות stands below עם־. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 13,
+      "finding_id": "hutter:cef951d0d6f20c8d",
+      "text_sha256": "c63a22faf74ac52b0b4b4e116d61d5bdb6c868a5d7f560cfc6124e143db6a529",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "את־הצן ends the first line above ונשק אלהים. נכונין precedes לעמד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 13,
+      "finding_id": "hutter:c502e0edc581c042",
+      "text_sha256": "c63a22faf74ac52b0b4b4e116d61d5bdb6c868a5d7f560cfc6124e143db6a529",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "את־הצן ends the first line above ונשק אלהים. נכונין precedes לעמד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 14,
+      "finding_id": "hutter:61740bdf2c2bd5c4",
+      "text_sha256": "b48d0ba147d69f5f85ad0d90b0dcf5497cf42ca26f3111e5fd35e88ffa72ee79",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "ונלבשים בתחרא appears between באמת and הצדקה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 14,
+      "finding_id": "hutter:7ec56ae54e0da71d",
+      "text_sha256": "b48d0ba147d69f5f85ad0d90b0dcf5497cf42ca26f3111e5fd35e88ffa72ee79",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "ונלבשים בתחרא appears between באמת and הצדקה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 15,
+      "finding_id": "hutter:42c9239c1bf088bc",
+      "text_sha256": "fc5e12aa456290e4a305147a2b7012770710775d12ca9dfc261c751d94c606c5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "The final line reads בשורת השלום with an initial he before shin. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 16,
+      "finding_id": "hutter:867053c3634fc386",
+      "text_sha256": "564bd5189444c0318f1247fb4a17c10fb921f502dc0099399c629dad7b7906c6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "תאחזו follows ועל־כל. את־כל־חצי begins the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 16,
+      "finding_id": "hutter:94a06c3c0e62e39d",
+      "text_sha256": "564bd5189444c0318f1247fb4a17c10fb921f502dc0099399c629dad7b7906c6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000044.png",
+        "sha256": "30e738c42c28326688670f7d2bb6ab4ee337a7a417a9de8a0ff08184a7eb5c05"
+      },
+      "rationale": "תאחזו follows ועל־כל. את־כל־חצי begins the final line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 17,
+      "finding_id": "hutter:11311d5e2ea7153c",
+      "text_sha256": "24183ba1ce841a28bd892ba71a8de359cfb077ddcf124e8bf34b54630b9b500f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "ואת־כבע התשועה תקחו opens above ואת־חרב הרוח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 17,
+      "finding_id": "hutter:b3eb0c4ca8397635",
+      "text_sha256": "24183ba1ce841a28bd892ba71a8de359cfb077ddcf124e8bf34b54630b9b500f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "ואת־כבע התשועה תקחו opens above ואת־חרב הרוח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 18,
+      "finding_id": "hutter:d1303ee80dfee049",
+      "text_sha256": "8054a4bffe2ff0f519acbf6d09a0c40343aa0b0cfb8a0a1ef21c0b92ddde2379",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "בכל־עת opens the second line and בכל־נצח opens the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 18,
+      "finding_id": "hutter:9bbfe8e180c81dc0",
+      "text_sha256": "8054a4bffe2ff0f519acbf6d09a0c40343aa0b0cfb8a0a1ef21c0b92ddde2379",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "בכל־עת opens the second line and בכל־נצח opens the third. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 19,
+      "finding_id": "hutter:85c57c9a389d6cac",
+      "text_sha256": "6fb2f9a6c51fd58840ad5a536111b7b20532678b7d715223b98972c0905c90ae",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "עלי follows וגם and הדבר closes the first line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 19,
+      "finding_id": "hutter:b163f860672d6609",
+      "text_sha256": "6fb2f9a6c51fd58840ad5a536111b7b20532678b7d715223b98972c0905c90ae",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "עלי follows וגם and הדבר closes the first line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 20,
+      "finding_id": "hutter:8317c99ed9c3c033",
+      "text_sha256": "b2ae3332a433ff3a98420db469bd95b30db534a274e7f15eb71064664fadd317",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "מצטיר precedes אני and אוביע בבטחון closes the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 20,
+      "finding_id": "hutter:87b42c21a16babba",
+      "text_sha256": "b2ae3332a433ff3a98420db469bd95b30db534a274e7f15eb71064664fadd317",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "מצטיר precedes אני and אוביע בבטחון closes the second line. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 21,
+      "finding_id": "hutter:01c92cd1d5d39421",
+      "text_sha256": "17de03f2400c74da89b71288f83b3815fd8a166a37f5546824dbb7afcbe585b7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "ומעשי את־כלם appears above יודיעכם טוכיקוס אחי ידידי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 21,
+      "finding_id": "hutter:4270cea5be3c8d1b",
+      "text_sha256": "17de03f2400c74da89b71288f83b3815fd8a166a37f5546824dbb7afcbe585b7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "ומעשי את־כלם appears above יודיעכם טוכיקוס אחי ידידי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 22,
+      "finding_id": "hutter:6b5b663d62988bc2",
+      "text_sha256": "a6e8182d272778daf796d57d3e438fb454dcd8e49d7088e99f0e6510b6ec09af",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "על־הדבר and את־דברינו both cross line breaks with joins. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 22,
+      "finding_id": "hutter:858f9674588c94eb",
+      "text_sha256": "a6e8182d272778daf796d57d3e438fb454dcd8e49d7088e99f0e6510b6ec09af",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000046.png",
+        "sha256": "8b3bb1ac1ebaddc5ad41b5bc1bd53bfa4b0739aa2af6a847ea97e0854e74f14f"
+      },
+      "rationale": "על־הדבר and את־דברינו both cross line breaks with joins. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 23,
+      "finding_id": "hutter:0bca66b80ef9427a",
+      "text_sha256": "bdbf1843f5bd41dc0494476b11bada985870d5476d071fd55bb74c10d446860d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000048.png",
+        "sha256": "16a35fa04fbb737fe36dc27398d7e4d485ebe528e3755b6d7f3630c1133d83a3"
+      },
+      "rationale": "ואהבה ends in he. A join links האב and ומאדננו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 23,
+      "finding_id": "hutter:2f6141d2814d12da",
+      "text_sha256": "bdbf1843f5bd41dc0494476b11bada985870d5476d071fd55bb74c10d446860d",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000048.png",
+        "sha256": "16a35fa04fbb737fe36dc27398d7e4d485ebe528e3755b6d7f3630c1133d83a3"
+      },
+      "rationale": "ואהבה ends in he. A join links האב and ומאדננו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 24,
+      "finding_id": "hutter:fc7f73755ae37962",
+      "text_sha256": "18134be0a90bf918f2748f50b552e33741c263aa36a077020640be65a0fb7b4e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000048.png",
+        "sha256": "16a35fa04fbb737fe36dc27398d7e4d485ebe528e3755b6d7f3630c1133d83a3"
+      },
+      "rationale": "התחנה תהי־עם opens the verse. אמן precedes the rule above the colophon. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 6,
+      "verse": 24,
+      "finding_id": "hutter:1d0faab1c87ddd46",
+      "text_sha256": "18134be0a90bf918f2748f50b552e33741c263aa36a077020640be65a0fb7b4e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/ephesians/000048.png",
+        "sha256": "16a35fa04fbb737fe36dc27398d7e4d485ebe528e3755b6d7f3630c1133d83a3"
+      },
+      "rationale": "התחנה תהי־עם opens the verse. אמן precedes the rule above the colophon. The pointing remains unverified.",
+      "disposition": "blocked"
     }
   ]
 }

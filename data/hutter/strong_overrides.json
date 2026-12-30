@@ -507,7 +507,13 @@
     "forms": ["אִתָּנוּ", "אַתָּנוּ"],
     "strong": "H854",
     "prefixes": [],
-    "reason": "Image-reviewed Hutter spelling in 1 Corinthians 1:18; similar OCR confusions with אוֹתָנוּ and אַתֶּם were corrected in their source verses."
+    "references": [
+      {"book": "acts", "chapter": 1, "verse": 21},
+      {"book": "luke", "chapter": 24, "verse": 29},
+      {"book": "matthew", "chapter": 1, "verse": 23},
+      {"book": "thessalonians2", "chapter": 1, "verse": 7}
+    ],
+    "reason": "The remaining occurrences use the preposition with a first-person plural suffix."
   },
   {
     "forms": ["מַתִּיָּא"],
@@ -599,15 +605,6 @@
     "reason": "Image-reviewed defective Hutter spelling of דַּיֵּנוּ, it is sufficient for us."
   },
   {
-    "forms": ["דִּינוּ", "דִּינוֹ"],
-    "strong": "H1777",
-    "prefixes": [],
-    "references": [
-      {"book": "mark", "chapter": 14, "verse": 64}
-    ],
-    "reason": "Image-reviewed imperative/plural use of דִּין, judge him, in Mark 14:64."
-  },
-  {
     "forms": ["דִּינוֹ"],
     "strong": "H1779",
     "prefixes": [],
@@ -635,15 +632,6 @@
       {"book": "matthew", "chapter": 26, "verse": 66}
     ],
     "reason": "Image-reviewed uses of עָנָה, to answer or respond."
-  },
-  {
-    "forms": ["עֹנָה"],
-    "strong": "D0215",
-    "prefixes": [],
-    "references": [
-      {"book": "luke", "chapter": 23, "verse": 53}
-    ],
-    "reason": "Image-reviewed post-biblical temporal noun עוֹנָה, any time or occasion."
   },
   {
     "forms": ["אֵיזֶה"],
@@ -737,15 +725,6 @@
     "strong": "H7651",
     "prefixes": [],
     "reason": "Image-confirmed cardinal seven in Matthew 18:22 and Revelation 4:5; apparent occurrences in Acts 3:20 and Matthew 21:33 were transcription errors."
-  },
-  {
-    "forms": ["שֶׁל"],
-    "strong": "D0219",
-    "prefixes": [],
-    "references": [
-      {"book": "matthew", "chapter": 21, "verse": 33}
-    ],
-    "reason": "Image-confirmed post-biblical possessive preposition של in Matthew 21:33; three apparent occurrences elsewhere were transcription errors."
   },
   {
     "forms": ["יֻצַּר"],
@@ -889,7 +868,6 @@
     "strong": "Hd/H972",
     "prefixes": ["Hd"],
     "references": [
-      {"book": "acts", "chapter": 10, "verse": 41},
       {"book": "timothy1", "chapter": 5, "verse": 21}
     ],
     "reason": "Image-confirmed plural of בָּחִיר, the chosen or elect; John 12:18 was a copied wrong verse and was repaired from its crop."
@@ -914,7 +892,6 @@
     "strong": "H4390",
     "prefixes": [],
     "references": [
-      {"book": "luke", "chapter": 22, "verse": 37},
       {"book": "romans", "chapter": 14, "verse": 5}
     ],
     "reason": "Image-confirmed passive/reflexive forms of מָלֵא; John 12:18 was a copied wrong verse and was repaired."
@@ -955,10 +932,9 @@
     "strong": "H6466",
     "prefixes": [],
     "references": [
-      {"book": "james", "chapter": 5, "verse": 17},
       {"book": "john", "chapter": 6, "verse": 28}
     ],
-    "reason": "Image-confirmed derived forms of פָּעַל in James 5:17 and John 6:28; Matthew 25:15 instead prints ויסע."
+    "reason": "Image-confirmed derived form of פָּעַל in John 6:28; Matthew 25:15 instead prints ויסע."
   },
   {
     "forms": ["פִּעֳלִים", "פֹּעֲלִים"],
@@ -1025,13 +1001,6 @@
     "reason": "Image-confirmed construct and suffixed forms of עָזַר, helpers or fellow workers."
   },
   {
-    "forms": ["הוֹדָאָה", "בְּהוֹדָאָתְךָ"],
-    "strong": "H3034",
-    "prefixes": [],
-    "references": [{"book": "timothy1", "chapter": 6, "verse": 12}],
-    "reason": "Image-confirmed Hutter noun הודאה, confession or profession, derived from ידה in 1 Timothy 6:12."
-  },
-  {
     "forms": ["וְיַסְּרוּ"],
     "strong": "Hc/H3256",
     "prefixes": ["Hc"],
@@ -1054,16 +1023,6 @@
     "prefixes": [],
     "references": [{"book": "peter1", "chapter": 3, "verse": 14}],
     "reason": "Image-confirmed plural form of חָתַת in 1 Peter 3:14; Romans 5:20 was an OCR substitution."
-  },
-  {
-    "forms": ["תֹּעִים"],
-    "strong": "H8582",
-    "prefixes": [],
-    "references": [
-      {"book": "mark", "chapter": 12, "verse": 27},
-      {"book": "matthew", "chapter": 22, "verse": 29}
-    ],
-    "reason": "Image-confirmed plural participle of תָּעָה; the duplicate OCR tokens in Mark 12:27 were removed."
   },
   {
     "forms": ["אוֹחֲזֵי", "אוֹחֲזֵי־"],
@@ -1192,13 +1151,6 @@
     "reason": "Image-confirmed noun מַסְגֵּר with preposition, prison, in Acts 12:4-5."
   },
   {
-    "forms": ["בַּמָּצוּי"],
-    "strong": "Hb/H4672",
-    "prefixes": ["Hb"],
-    "references": [{"book": "hebrews", "chapter": 13, "verse": 5}],
-    "reason": "Image-confirmed participial form of מָצָא with preposition in Hebrews 13:5; Luke 14:8 was an OCR substitution."
-  },
-  {
     "forms": ["בְּנַחֲמוֹת", "בִּנְחֻמוֹת"],
     "strong": "Hb/H5150",
     "prefixes": ["Hb"],
@@ -1221,13 +1173,6 @@
     "strong": "Hb/H5766",
     "prefixes": ["Hb"],
     "reason": "Image-confirmed construct forms of עַוְלָה with preposition in Romans 5:15 and 5:17."
-  },
-  {
-    "forms": ["בַּעֲשָׂרָה"],
-    "strong": "Hb/H6235",
-    "prefixes": ["Hb"],
-    "references": [{"book": "luke", "chapter": 14, "verse": 31}],
-    "reason": "Image-confirmed numeral עֲשָׂרָה with preposition in Luke 14:31; Colossians 1:16 was an OCR substitution."
   },
   {
     "forms": ["בָּקֶר"],
@@ -1370,13 +1315,6 @@
     "reason": "Image-confirmed plural of תְּפִלָּה with conjunction and preposition in Acts 2:42 and Luke 2:37."
   },
   {
-    "forms": ["וּדְבָר"],
-    "strong": "Hc/H1697",
-    "prefixes": ["Hc"],
-    "references": [{"book": "acts", "chapter": 10, "verse": 36}],
-    "reason": "Image-confirmed noun דָּבָר with conjunction in Acts 10:36; 1 Corinthians 15:56 instead prints עוקץ and was corrected."
-  },
-  {
     "forms": ["וּבְדַעְתָּם", "וּבְדַעְתָּם"],
     "strong": "Hc/Hb/H1847",
     "prefixes": ["Hc", "Hb"],
@@ -1393,13 +1331,6 @@
     "strong": "Hc/Hd/H7138",
     "prefixes": ["Hc", "Hd"],
     "reason": "Image-confirmed feminine plural of קָרוֹב with conjunction and article in Hebrews 6:9 and Mark 1:38."
-  },
-  {
-    "forms": ["וְחֹם"],
-    "strong": "Hc/H2527",
-    "prefixes": ["Hc"],
-    "references": [{"book": "matthew", "chapter": 20, "verse": 12}],
-    "reason": "Image-confirmed noun חֹם with conjunction in Matthew 20:12; Matthew 21:25 instead prints והם and was corrected."
   },
   {
     "forms": ["וּבְאַכַאיָה"],
@@ -1476,13 +1407,6 @@
     "reason": "Image-confirmed feminine plural imperative forms of אָמַר with conjunction in Mark 16:7 and Matthew 28:7."
   },
   {
-    "forms": ["הַנֶּן"],
-    "strong": "H2007",
-    "prefixes": [],
-    "references": [{"book": "timothy1", "chapter": 5, "verse": 16}],
-    "reason": "Image-confirmed feminine plural pronoun הֵנָּה in 1 Timothy 5:16; Mark 5:19 was an OCR substitution."
-  },
-  {
     "forms": ["וַיְגַדֵּפוּ", "וַיְגַדְּפוּ"],
     "strong": "Hc/H1442",
     "prefixes": ["Hc"],
@@ -1505,20 +1429,6 @@
     "strong": "Hc/H2930",
     "prefixes": ["Hc"],
     "reason": "Image-confirmed conjugated forms of טָמֵא with conjunction in Acts 21:28 and Mark 7:23."
-  },
-  {
-    "forms": ["וַיַּתְעֶה"],
-    "strong": "Hc/H8582",
-    "prefixes": ["Hc"],
-    "references": [{"book": "revelation", "chapter": 13, "verse": 15}],
-    "reason": "Image-confirmed causative form of תָּעָה in Revelation 13:15; Hebrews 12:13 was an OCR substitution and was corrected."
-  },
-  {
-    "forms": ["וַיְשַׁלְּחוּהוּ"],
-    "strong": "Hc/H7971",
-    "prefixes": ["Hc"],
-    "references": [{"book": "john", "chapter": 9, "verse": 34}],
-    "reason": "Image-confirmed suffixed form of שָׁלַח in John 9:34; Mark 12:8 instead prints וישליכוהו and was corrected."
   },
   {
     "forms": ["וּמוּמִים"],
@@ -1550,13 +1460,6 @@
     "strong": "Hc/H5027",
     "prefixes": ["Hc"],
     "reason": "Image-confirmed suffixed form of נָבַט with conjunction in Luke 22:56 and Mark 14:67."
-  },
-  {
-    "forms": ["זְמַנִּי"],
-    "strong": "H2165",
-    "prefixes": [],
-    "references": [{"book": "john", "chapter": 7, "verse": 6}],
-    "reason": "Image-confirmed suffixed noun זְמָן in John 7:6; the other normalized occurrence belongs to a corrupt/misaligned source record."
   },
   {
     "forms": ["חֶבֵל"],
@@ -1596,27 +1499,6 @@
     "reason": "Image-confirmed suffixed forms of חָפַשׁ, our freedom or made us free, in Galatians 2:4 and 5:1."
   },
   {
-    "forms": ["חֻרְבַּה"],
-    "strong": "H2717",
-    "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 18, "verse": 16}],
-    "reason": "Image-confirmed passive form of חָרַב in Revelation 18:16; Mark 12:41 instead prints הרבה and was corrected."
-  },
-  {
-    "forms": ["חִתּוּנָה"],
-    "strong": "H2861",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 22, "verse": 11}],
-    "reason": "Image-confirmed noun חֲתֻנָּה in Matthew 22:11; 2 Thessalonians 1:2 instead prints חנינה and was corrected."
-  },
-  {
-    "forms": ["וַיִּסְבְּלוּ"],
-    "strong": "Hc/H5445",
-    "prefixes": ["Hc"],
-    "references": [{"book": "acts", "chapter": 8, "verse": 2}],
-    "reason": "Image-confirmed plural form of סָבַל in Acts 8:2; the Revelation occurrence was an OCR substitution and was corrected."
-  },
-  {
     "forms": ["וּמִתְחַנְּנִים", "וּמַתְחַנְּנִים"],
     "strong": "Hc/H2603",
     "prefixes": ["Hc"],
@@ -1645,13 +1527,6 @@
     "strong": "Hc/D0226",
     "prefixes": ["Hc"],
     "reason": "Image-confirmed Hutter spelling of Jambres with conjunction in 2 Timothy 3:8."
-  },
-  {
-    "forms": ["וּנְרֵיא"],
-    "strong": "Hc/D0227",
-    "prefixes": ["Hc"],
-    "references": [{"book": "romans", "chapter": 16, "verse": 15}],
-    "reason": "Image-confirmed Hutter spelling of Nereus with conjunction in Romans 16:15; the Mark occurrence is a distinct verbal form."
   },
   {
     "forms": ["חוֹבְתָם"],
@@ -1751,20 +1626,6 @@
     "reason": "Image-confirmed form of נָצַר, guard, in Philippians 4:7; Revelation 13:18 uses a different verb."
   },
   {
-    "forms": ["יָרֻק"],
-    "strong": "H7324",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 9, "verse": 17}],
-    "reason": "Image-confirmed passive form of רִיק, be poured out, in Matthew 9:17."
-  },
-  {
-    "forms": ["יָרֹק"],
-    "strong": "H3418",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 24, "verse": 32}],
-    "reason": "Image-confirmed adjective יָרֹק describing the fig branch in Matthew 24:32."
-  },
-  {
     "forms": ["לִזְכֵּׂר", "לִזְכֹּר"],
     "strong": "Hl/H2142",
     "prefixes": ["Hl"],
@@ -1844,13 +1705,6 @@
     "reason": "Image-confirmed Hutter form of יָדָה, confess, in 1 John 4:15; Matthew 16:24 instead says deny himself and was corrected."
   },
   {
-    "forms": ["יִרְוֶה"],
-    "strong": "H7301",
-    "prefixes": [],
-    "references": [{"book": "romans", "chapter": 15, "verse": 32}],
-    "reason": "Image-confirmed form of רָוָה in Romans 15:32; 1 Timothy 2:10 instead prints יראת יהוה and was corrected."
-  },
-  {
     "forms": ["כִּתְיָמָה"],
     "strong": "H3794",
     "prefixes": [],
@@ -1881,13 +1735,6 @@
     "reason": "Image-confirmed prefixed infinitive of רָפָא in Luke 5:17 and Matthew 12:10."
   },
   {
-    "forms": ["לַעֲזָר"],
-    "strong": "D0229",
-    "prefixes": [],
-    "references": [{"book": "john", "chapter": 12, "verse": 1}],
-    "reason": "Image-confirmed Hutter spelling of Lazarus in John 12:1; Matthew 16:22 instead prints לגעור and was corrected."
-  },
-  {
     "forms": ["יִרְבַשׁ"],
     "strong": "H3001",
     "prefixes": [],
@@ -1905,13 +1752,6 @@
     "strong": "H4659",
     "prefixes": [],
     "reason": "Image-confirmed plural forms of מִפְעָל in Luke 8:27 and Romans 11:6."
-  },
-  {
-    "forms": ["נִגְלִים"],
-    "strong": "H1540",
-    "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 5, "verse": 11}],
-    "reason": "Image-confirmed plural passive of גָּלָה twice in 2 Corinthians 5:11; the Acts occurrence prints גלילים and was corrected."
   },
   {
     "forms": ["מִקְדִּימִים", "מַקְדִּימִים", "מִקַּדְמִים", "מְקַדְּמִים"],
@@ -1980,13 +1820,6 @@
     "reason": "Image-confirmed prefixed infinitive of קָוָה in 2 Peter 3:12 and Titus 2:13."
   },
   {
-    "forms": ["מָרָה"],
-    "strong": "H4751",
-    "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 16, "verse": 2}],
-    "reason": "Image-confirmed feminine adjective מָרָה in Revelation 16:2; Acts 27:12 instead prints מערבה and was corrected."
-  },
-  {
     "forms": ["נוֹלַדְנוּ"],
     "strong": "H3205",
     "prefixes": [],
@@ -2041,13 +1874,6 @@
     "reason": "Image-confirmed plural forms of הָיָה in John 1:28 and Mark 6:2."
   },
   {
-    "forms": ["נִילָד"],
-    "strong": "H3205",
-    "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 11, "verse": 12}],
-    "reason": "Image-confirmed passive form of יָלַד in Hebrews 11:12; Ephesians 5:30 was an OCR substitution."
-  },
-  {
     "forms": ["נֶהְדָּר"],
     "strong": "H1921",
     "prefixes": [],
@@ -2065,13 +1891,6 @@
     "strong": "H6680",
     "prefixes": [],
     "reason": "Image-confirmed forms of צָוָה in Acts 6:4 and 1 Corinthians 7:10."
-  },
-  {
-    "forms": ["נִרְאֵי"],
-    "strong": "H3373",
-    "prefixes": [],
-    "references": [{"book": "acts", "chapter": 17, "verse": 17}],
-    "reason": "Image-confirmed construct plural of יָרֵא in Acts 17:17; Acts 26:13 was an OCR substitution."
   },
   {
     "forms": ["נַחַתָּ", "נֹחַת"],
@@ -2114,27 +1933,6 @@
     "strong": "H6",
     "prefixes": [],
     "reason": "Image-confirmed suffixed forms of אָבַד in Mark 3:6 and 11:18."
-  },
-  {
-    "forms": ["נִשְׁכָּב"],
-    "strong": "H7901",
-    "prefixes": [],
-    "references": [{"book": "luke", "chapter": 7, "verse": 36}],
-    "reason": "Image-confirmed form of שָׁכַב in Luke 7:36; James 4:14 was an OCR substitution."
-  },
-  {
-    "forms": ["נִשֲּׁקָה"],
-    "strong": "H5401",
-    "prefixes": [],
-    "references": [{"book": "luke", "chapter": 7, "verse": 38}],
-    "reason": "Image-confirmed form of נָשַׁק in Luke 7:38; 1 Timothy 2:2 was an OCR substitution."
-  },
-  {
-    "forms": ["סוֹלֶת"],
-    "strong": "H5560",
-    "prefixes": [],
-    "references": [{"book": "luke", "chapter": 13, "verse": 21}],
-    "reason": "Image-confirmed fine flour in Luke 13:21; Ephesians 5:18 was an OCR substitution."
   },
   {
     "forms": ["סָחַר", "סָּחַר"],
@@ -2210,13 +2008,6 @@
     "reason": "Image-confirmed forms of קָרָה in Acts 20:19 and 1 Corinthians 10:11."
   },
   {
-    "forms": ["עוֹשֶׁר"],
-    "strong": "H6239",
-    "prefixes": [],
-    "references": [{"book": "ephesians", "chapter": 1, "verse": 18}],
-    "reason": "Image-confirmed noun riches in Ephesians 1:18; Acts 27:22 was an OCR substitution."
-  },
-  {
     "forms": ["סָפֵק"],
     "strong": "D0232",
     "prefixes": [],
@@ -2239,13 +2030,6 @@
     "strong": "D0058",
     "prefixes": [],
     "reason": "Image-confirmed suffixed imperative of Hutter צלב in Mark 15:13 and 15:14."
-  },
-  {
-    "forms": ["קֹצֵר"],
-    "strong": "H7114",
-    "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 25, "verse": 25}],
-    "reason": "Image-confirmed participle of קָצַר in Matthew 25:25; Mark 8:3 was an OCR substitution."
   },
   {
     "forms": ["פֹעֵל", "פֹּעֵל", "פָּעַלְנוּ"],
@@ -2283,13 +2067,6 @@
     "prefixes": [],
     "references": [{"book": "ephesians", "chapter": 5, "verse": 11}],
     "reason": "Image-confirmed plural of פְּעֻלָּה in Ephesians 5:11; Galatians 5:20 was an OCR substitution."
-  },
-  {
-    "forms": ["פָּעַלַת"],
-    "strong": "H6466",
-    "prefixes": [],
-    "references": [{"book": "ephesians", "chapter": 3, "verse": 20}],
-    "reason": "Image-confirmed feminine form of פָּעַל in Ephesians 3:20; 1 Timothy 5:18 was an OCR substitution."
   },
   {
     "forms": ["אָבוּנֵט"], "strong": "H73", "prefixes": [],
@@ -3157,11 +2934,6 @@
     "reason": "Image-confirmed suffixed plural of רֵעַ, my friends, in John 15:14."
   },
   {
-    "forms": ["רֹעֵי"], "strong": "H7462", "prefixes": [],
-    "references": [{"book": "mark", "chapter": 5, "verse": 14}],
-    "reason": "Image-confirmed construct plural of רָעָה, herders, in Mark 5:14."
-  },
-  {
     "forms": ["שֶׁהֵם"], "strong": "H1992", "prefixes": [],
     "reason": "Image-confirmed relative construction meaning that/which they are."
   },
@@ -3208,16 +2980,6 @@
   {
     "forms": ["תְּכַחֲשֵׁנִי", "תַּכְחֲשֵׁנִי"], "strong": "H3584", "prefixes": [],
     "reason": "Image-confirmed suffixed forms of כָּחַשׁ, deny me."
-  },
-  {
-    "forms": ["תֻּכְלוּ"], "strong": "H3201", "prefixes": [],
-    "references": [{"book": "corinthians1", "chapter": 10, "verse": 13}],
-    "reason": "Image-confirmed form of יָכֹל, be able, in 1 Corinthians 10:13."
-  },
-  {
-    "forms": ["תְּכַלּוּ"], "strong": "H3615", "prefixes": [],
-    "references": [{"book": "james", "chapter": 4, "verse": 3}],
-    "reason": "Image-confirmed form of כָּלָה, consume or spend, in James 4:3."
   },
   {
     "forms": ["תָּמְמוּ", "תָּמֵמוּ"], "strong": "H8552", "prefixes": [],
@@ -3304,11 +3066,6 @@
     "reason": "Image-confirmed suffixed plural of כָּבַד, honor them, in 1 Timothy 6:1."
   },
   {
-    "forms": ["הוּגְשׁוּ"], "strong": "H5066", "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 19, "verse": 13}],
-    "reason": "Image-confirmed passive plural of נָגַשׁ, were brought; the previous הוּשׁ transcription dropped two printed letters."
-  },
-  {
     "forms": ["וּבְנוֹ"], "strong": "Hc/H1121", "prefixes": ["Hc"],
     "references": [{"book": "john", "chapter": 4, "verse": 46}],
     "reason": "Image-confirmed conjunction plus suffixed בֵּן, and his son; distinct from pointed בָּנוּ, in us."
@@ -3329,44 +3086,9 @@
     "reason": "Image-confirmed infinitive of חָרַף, remain through the harvest or winter season."
   },
   {
-    "forms": ["לִנְהוֹג"], "strong": "Hl/H5090", "prefixes": ["Hl"],
-    "references": [{"book": "timothy1", "chapter": 3, "verse": 5}],
-    "reason": "Image-confirmed infinitive of נָהַג, lead or manage a household."
-  },
-  {
-    "forms": ["הָשְׁקַדְתָ"], "strong": "H8245", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 3, "verse": 3}],
-    "reason": "Image-confirmed form of שָׁקַד, keep watch or remain awake."
-  },
-  {
-    "forms": ["נִשְׁמוֹר"], "strong": "H8104", "prefixes": [],
-    "references": [{"book": "john1", "chapter": 5, "verse": 2}],
-    "reason": "Image-confirmed first-person plural form of שָׁמַר, keep or observe."
-  },
-  {
-    "forms": ["לְרָגְמֵם"], "strong": "Hl/H7275", "prefixes": ["Hl"],
-    "references": [{"book": "john", "chapter": 11, "verse": 8}],
-    "reason": "Image-confirmed suffixed infinitive of רָגַם, stone them."
-  },
-  {
-    "forms": ["עֲבוֹדֵי"], "strong": "H5647", "prefixes": [],
-    "references": [{"book": "corinthians1", "chapter": 5, "verse": 10}],
-    "reason": "Image-confirmed construct participle of עָבַד, servants or worshippers of idols."
-  },
-  {
     "forms": ["וְהִפְקִידוּם"], "strong": "Hc/H6485", "prefixes": ["Hc"],
     "references": [{"book": "acts", "chapter": 14, "verse": 22}],
     "reason": "Image-confirmed suffixed form of פָּקַד, entrusted or committed them."
-  },
-  {
-    "forms": ["וַיַּנִּחוּהוּ"], "strong": "Hc/H3240", "prefixes": ["Hc"],
-    "references": [{"book": "mark", "chapter": 12, "verse": 12}],
-    "reason": "Image-confirmed suffixed form of יָנַח, they left him."
-  },
-  {
-    "forms": ["הַכֹּורְמִים"], "strong": "Hd/H3755", "prefixes": ["Hd"],
-    "references": [{"book": "mark", "chapter": 12, "verse": 7}],
-    "reason": "Image-confirmed plural of כֹּרֵם, the vinedressers."
   },
   {
     "forms": ["מִגְּבוּלוֹתָם"], "strong": "Hm/H1366", "prefixes": ["Hm"],
@@ -3374,34 +3096,9 @@
     "reason": "Image-confirmed suffixed plural of גְּבוּל, from their borders."
   },
   {
-    "forms": ["הַנִּיר"], "strong": "Hd/H5369", "prefixes": ["Hd"],
-    "references": [{"book": "mark", "chapter": 4, "verse": 21}],
-    "reason": "Image-confirmed definite form of נֵר, the lamp."
-  },
-  {
     "forms": ["הָרֵעַם"], "strong": "Hd/H7482", "prefixes": ["Hd"],
     "references": [{"book": "mark", "chapter": 3, "verse": 17}],
     "reason": "Image-confirmed definite form of רַעַם, the thunder."
-  },
-  {
-    "forms": ["וּלְקַחְתִּיהוּ"], "strong": "Hc/Hl/H3947", "prefixes": ["Hc", "Hl"],
-    "references": [{"book": "luke", "chapter": 19, "verse": 23}],
-    "reason": "Image-confirmed suffixed form of לָקַח with conjunction and preposition, and I would have taken it."
-  },
-  {
-    "forms": ["וַיִּשְׁאֲלוּהוּ"], "strong": "Hc/H7592", "prefixes": ["Hc"],
-    "references": [{"book": "luke", "chapter": 8, "verse": 37}],
-    "reason": "Image-confirmed suffixed plural of שָׁאַל, they asked him."
-  },
-  {
-    "forms": ["נוֹצָב"], "strong": "H5324", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 1, "verse": 21}],
-    "reason": "Image-confirmed participial form of נָצַב, standing or waiting."
-  },
-  {
-    "forms": ["כּוֹזֵב"], "strong": "H3576", "prefixes": [],
-    "references": [{"book": "john1", "chapter": 4, "verse": 20}],
-    "reason": "Image-confirmed participle of כָּזַב, a liar."
   },
   {
     "forms": ["מוּשָׂם"], "strong": "H7760", "prefixes": [],
@@ -3409,29 +3106,9 @@
     "reason": "Image-confirmed passive form of שׂוּם, placed or lying."
   },
   {
-    "forms": ["סִבֶל"], "strong": "H5445", "prefixes": [],
-    "references": [{"book": "galatians", "chapter": 6, "verse": 17}],
-    "reason": "Image-confirmed form of סָבַל, bear or carry."
-  },
-  {
     "forms": ["יִתְהַפֵּךְ"], "strong": "H2015", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 24, "verse": 18}],
     "reason": "Image-confirmed reflexive form of הָפַךְ, turn back."
-  },
-  {
-    "forms": ["לִלְווֹת"], "strong": "Hl/H3867", "prefixes": ["Hl"],
-    "references": [{"book": "matthew", "chapter": 5, "verse": 42}],
-    "reason": "Image-confirmed infinitive of לָוָה, borrow or receive as a loan."
-  },
-  {
-    "forms": ["בִּשְׁלֹט"], "strong": "Hb/H7980", "prefixes": ["Hb"],
-    "references": [{"book": "luke", "chapter": 2, "verse": 2}],
-    "reason": "Image-confirmed infinitive of שָׁלַט with preposition, while governing."
-  },
-  {
-    "forms": ["נֶחְרְדָה"], "strong": "H2729", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 1, "verse": 29}],
-    "reason": "Image-confirmed feminine form of חָרַד, she was troubled or terrified."
   },
   {
     "forms": ["פּוֹעֲלָה"], "strong": "H6466", "prefixes": [],
@@ -3444,84 +3121,14 @@
     "reason": "Image-confirmed participial form of נָפַח, puff up."
   },
   {
-    "forms": ["צָרִיכִי"], "strong": "H6878", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 19, "verse": 21}],
-    "reason": "Image-confirmed inflection of צֹרֶךְ, I must or need."
-  },
-  {
-    "forms": ["שֵׁכֹּר"], "strong": "H7937", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 17, "verse": 6}],
-    "reason": "Image-confirmed form of שָׁכַר, drunk or intoxicated."
-  },
-  {
     "forms": ["סָפֵקוּ"], "strong": "D0232", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 28, "verse": 17}],
     "reason": "Image-confirmed plural of Hutter's סָפֵק, they doubted."
   },
   {
-    "forms": ["כְּלֻלָה"], "strong": "H3632", "prefixes": [],
-    "references": [{"book": "john", "chapter": 19, "verse": 23}],
-    "reason": "Image-confirmed feminine form of כָּלִיל, whole or seamless."
-  },
-  {
-    "forms": ["מֵחֳרוֹ"], "strong": "H4279", "prefixes": [],
-    "references": [{"book": "john", "chapter": 1, "verse": 29}],
-    "reason": "Image-confirmed suffixed form of מָחָר in לְיוֹם מֵחֳרוֹ, on the following day."
-  },
-  {
-    "forms": ["זְרִיקָ"], "strong": "H2236", "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 9, "verse": 13}],
-    "reason": "Image-confirmed form of זָרַק, sprinkling or scattering."
-  },
-  {
-    "forms": ["עֵדָיו"], "strong": "H5707", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 10, "verse": 39}],
-    "reason": "Image-confirmed suffixed plural of עֵד, his witnesses."
-  },
-  {
-    "forms": ["נְפוּשָׁה"], "strong": "H5315", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 2, "verse": 20}],
-    "reason": "Image-confirmed suffixed form of נֶפֶשׁ, herself or her soul."
-  },
-  {
-    "forms": ["יִשְׁפְּרוּ"], "strong": "H8232", "prefixes": [],
-    "references": [{"book": "philippians", "chapter": 1, "verse": 22}],
-    "reason": "Image-confirmed form of שְׁפַר, prosper or turn out well."
-  },
-  {
-    "forms": ["בְּתַלְמוּדְכֶם"], "strong": "Hb/D0220", "prefixes": ["Hb"],
-    "references": [{"book": "acts", "chapter": 5, "verse": 28}],
-    "reason": "Image-confirmed suffixed form of Hutter's תַּלְמוּד, by your teaching."
-  },
-  {
-    "forms": ["דַּעְתֵּנוּ"], "strong": "H1847", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 15, "verse": 28}],
-    "reason": "Image-confirmed suffixed form of דַּעַת, our judgment or understanding."
-  },
-  {
-    "forms": ["בַּעֲדֵיכֶם"], "strong": "H1157", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 23, "verse": 24}],
-    "reason": "Image-confirmed suffixed form of בְּעַד, for or on behalf of you."
-  },
-  {
     "forms": ["חֶסְרוֹנְכֶם"], "strong": "H2642", "prefixes": [],
     "references": [{"book": "corinthians1", "chapter": 16, "verse": 17}],
     "reason": "Image-confirmed suffixed form of חֶסְרוֹן, your lack or absence."
-  },
-  {
-    "forms": ["צָרָתֵנוּ"], "strong": "H6869", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 1, "verse": 4}],
-    "reason": "Image-confirmed suffixed form of צָרָה, our affliction."
-  },
-  {
-    "forms": ["תַּנְחוּמֵינוּ"], "strong": "H8575", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 1, "verse": 5}],
-    "reason": "Image-confirmed suffixed plural of תַּנְחוּם, our consolations."
-  },
-  {
-    "forms": ["נְדִיבוּתְכֶם"], "strong": "H5081", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 9, "verse": 13}],
-    "reason": "Image-confirmed abstract inflection of נָדִיב, your generosity."
   },
   {
     "forms": ["מִבְטַחֲכֶם"], "strong": "H4009", "prefixes": [],
@@ -3532,26 +3139,6 @@
     "forms": ["הֲלִיכוֹתָם"], "strong": "H1978", "prefixes": [],
     "references": [{"book": "hebrews", "chapter": 13, "verse": 7}],
     "reason": "Image-confirmed suffixed plural of הָלִיךְ, their conduct or way of life."
-  },
-  {
-    "forms": ["בְּתוֹכֵיכֶם"], "strong": "Hb/H8432", "prefixes": ["Hb"],
-    "references": [{"book": "james", "chapter": 4, "verse": 1}],
-    "reason": "Image-confirmed suffixed תָּוֶךְ with preposition, within you."
-  },
-  {
-    "forms": ["בִּגְאוֹתְכֶם"], "strong": "Hb/H1348", "prefixes": ["Hb"],
-    "references": [{"book": "james", "chapter": 4, "verse": 16}],
-    "reason": "Image-confirmed suffixed גֵּאוּת with preposition, in your arrogance."
-  },
-  {
-    "forms": ["קִנְיַנְכֶם"], "strong": "H7075", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 12, "verse": 33}],
-    "reason": "Image-confirmed suffixed קִנְיָן, your possessions."
-  },
-  {
-    "forms": ["לָאוֹצָרוֹתֵיהֶם"], "strong": "Hl/H214", "prefixes": ["Hl"],
-    "references": [{"book": "matthew", "chapter": 6, "verse": 26}],
-    "reason": "Image-confirmed suffixed plural of אוֹצָר with preposition, into their storehouses."
   },
   {
     "forms": ["בִּגְזֵירוֹתֵיכֶם"], "strong": "Hb/D0261", "prefixes": ["Hb"],
@@ -3574,11 +3161,6 @@
     "reason": "Image-confirmed suffixed plural of מַחְסוֹר, your lack."
   },
   {
-    "forms": ["וְכָמוֹהֶן"], "strong": "Hc/Hk/H3644", "prefixes": ["Hc", "Hk"],
-    "references": [{"book": "romans", "chapter": 1, "verse": 27}],
-    "reason": "Image-confirmed suffixed כְּמוֹ with conjunction, and likewise them."
-  },
-  {
     "forms": ["מִבְחַרְכֶם"], "strong": "Hm/H977", "prefixes": ["Hm"],
     "references": [{"book": "thessalonians1", "chapter": 1, "verse": 4}],
     "reason": "Image-confirmed suffixed form of בָּחַר with preposition, your election or choosing."
@@ -3594,44 +3176,9 @@
     "reason": "Image-confirmed source correction to suffixed לֵבָב with preposition, in your hearts; prevents the root lamed from being treated as a second prefix."
   },
   {
-    "forms": ["נַגִּידֵיהֶם"], "strong": "H5057", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 14, "verse": 5}],
-    "reason": "Image-confirmed suffixed plural of נָגִיד, their leaders."
-  },
-  {
-    "forms": ["בַּעֲדָהָם"], "strong": "H1157", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 23, "verse": 28}],
-    "reason": "Image-confirmed suffixed form of בְּעַד, concerning or on behalf of them."
-  },
-  {
-    "forms": ["לְהַרְאוֹתָֽן"], "strong": "Hl/H7200", "prefixes": ["Hl"],
-    "references": [{"book": "acts", "chapter": 25, "verse": 7}],
-    "reason": "Image-confirmed infinitive of רָאָה with object suffix, to prove or show them."
-  },
-  {
-    "forms": ["קֻשְׁטוֹתֶם"], "strong": "H7189", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 25, "verse": 20}],
-    "reason": "Image-confirmed suffixed plural derived from קֹשֶׁט, their questions or matters of truth."
-  },
-  {
-    "forms": ["הֹרְדֹפְנוּ"], "strong": "H7291", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 26, "verse": 15}],
-    "reason": "Image-confirmed suffixed participial form of רָדַף, whom you persecute."
-  },
-  {
-    "forms": ["בְּיֵינוֹתָם"], "strong": "H996", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 26, "verse": 31}],
-    "reason": "The image reads בֵּינוֹתָם, among themselves; this verse-scoped mapping avoids the false suffix match to wine caused by the extracted extra yod."
-  },
-  {
     "forms": ["מִסְכְּנוּתָם"], "strong": "H4542", "prefixes": [],
     "references": [{"book": "corinthians2", "chapter": 8, "verse": 2}],
     "reason": "Image-confirmed abstract suffixed form from מִסְכֵּן, their poverty."
-  },
-  {
-    "forms": ["מְרִיבֵיהֶם"], "strong": "H7379", "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 6, "verse": 16}],
-    "reason": "Image and verse context confirm the suffixed noun רִיב, their disputes."
   },
   {
     "forms": ["מֵתּוֹלְדוֹתָם"], "strong": "Hm/H8435", "prefixes": ["Hm"],
@@ -3639,29 +3186,9 @@
     "reason": "Image-confirmed suffixed plural of תּוֹלְדָה with preposition, from their genealogy."
   },
   {
-    "forms": ["וּלְמַעֲנֵיהֶם"], "strong": "Hc/Hl/H4616", "prefixes": ["Hc", "Hl"],
-    "references": [{"book": "john", "chapter": 17, "verse": 19}],
-    "reason": "Image-confirmed suffixed מַעַן with conjunction and preposition, and for their sakes."
-  },
-  {
     "forms": ["רִשְׁתְּכֶם"], "strong": "H7568", "prefixes": [],
     "references": [{"book": "luke", "chapter": 5, "verse": 4}],
     "reason": "Image-confirmed suffixed form of רֶשֶׁת, your net."
-  },
-  {
-    "forms": ["הָעֲדוֹתֵיהֶם"], "strong": "Hd/H5712", "prefixes": ["Hd"],
-    "references": [{"book": "luke", "chapter": 13, "verse": 10}],
-    "reason": "The image and synagogue context confirm suffixed עֵדָה, their assemblies, rather than testimony."
-  },
-  {
-    "forms": ["כְנֵסוֹתֵיהֶם"], "strong": "H3664", "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 13, "verse": 54}],
-    "reason": "Image and synagogue context confirm the suffixed assembly noun derived from כָּנַס."
-  },
-  {
-    "forms": ["קֵיסַרִיָּה"], "strong": "D0283", "prefixes": [],
-    "references": [{"book": "matthew", "chapter": 16, "verse": 13}],
-    "reason": "Image-confirmed Caesarea in the place name Caesarea Philippi."
   },
   {
     "forms": ["מְאֹדְכֶם"], "strong": "H3966", "prefixes": [],
@@ -3709,11 +3236,6 @@
     "reason": "Image-confirmed suffixed plural of זְרוֹעַ, his arms."
   },
   {
-    "forms": ["עֹשְׂקֵיכֶם"], "strong": "H6231", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 6, "verse": 28}],
-    "reason": "Image-confirmed suffixed participial form of עָשַׁק, those abusing or oppressing you."
-  },
-  {
     "forms": ["וְנֵרוֹתֵיכֶם"], "strong": "Hc/H5369", "prefixes": ["Hc"],
     "references": [{"book": "luke", "chapter": 12, "verse": 35}],
     "reason": "Image-confirmed suffixed plural of נֵר with conjunction, and your lamps."
@@ -3724,49 +3246,14 @@
     "reason": "Image-confirmed suffixed form of חֲמוֹר, his donkey."
   },
   {
-    "forms": ["רְכוּשִׁי"], "strong": "H7399", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 19, "verse": 8}],
-    "reason": "Image-confirmed suffixed form of רְכוּשׁ, my possessions."
-  },
-  {
-    "forms": ["צָרֵיכֶ֖ם"], "strong": "H6862", "prefixes": [],
-    "references": [{"book": "luke", "chapter": 21, "verse": 15}],
-    "reason": "Image-confirmed suffixed plural of צַר, your adversaries."
-  },
-  {
     "forms": ["רְשָׁעֵיהֶם"], "strong": "H7563", "prefixes": [],
     "references": [{"book": "jude", "chapter": 1, "verse": 15}],
     "reason": "Image-confirmed suffixed plural of רָשָׁע, their wicked people."
   },
   {
-    "forms": ["עֲטָרְךָ"], "strong": "H5850", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 3, "verse": 11}],
-    "reason": "Image-confirmed suffixed form of עֲטָרָה, your crown."
-  },
-  {
-    "forms": ["מִיגִיעֵיהֶם"], "strong": "Hm/H3018", "prefixes": ["Hm"],
-    "references": [{"book": "revelation", "chapter": 14, "verse": 13}],
-    "reason": "Image-confirmed suffixed יְגִיעַ with preposition, from their labors."
-  },
-  {
-    "forms": ["מִקְחוֹתָם"], "strong": "H4727", "prefixes": [],
-    "references": [{"book": "revelation", "chapter": 18, "verse": 11}],
-    "reason": "Image-confirmed suffixed plural of מִקָּח, their merchandise."
-  },
-  {
-    "forms": ["חַטָּאֵיהֶם"], "strong": "H2399", "prefixes": [],
-    "references": [{"book": "hebrews", "chapter": 7, "verse": 27}],
-    "reason": "Image-confirmed suffixed plural of חֵטְא, their sins."
-  },
-  {
     "forms": ["מִזְרֵהוּ"], "strong": "H4214", "prefixes": [],
     "references": [{"book": "matthew", "chapter": 3, "verse": 12}],
     "reason": "Image-confirmed suffixed form of מִזְרֶה, his winnowing fan."
-  },
-  {
-    "forms": ["לַקַּדְמוֹנִים"], "strong": "Hl/H6931", "prefixes": ["Hl"],
-    "references": [{"book": "matthew", "chapter": 5, "verse": 38}],
-    "reason": "Image-confirmed plural of קַדְמוֹנִי with preposition, to the ancients."
   },
   {
     "forms": ["כֹּחוֹתָיו"], "strong": "H3581", "prefixes": [],
@@ -3779,24 +3266,9 @@
     "reason": "Image-confirmed inflection of טָבַל with conjunction, and baptize or immerse."
   },
   {
-    "forms": ["הַלְוִיִּים"], "strong": "Hd/H3881", "prefixes": ["Hd"],
-    "references": [{"book": "acts", "chapter": 4, "verse": 36}],
-    "reason": "Image-confirmed plural of לֵוִיִּי with article, the Levites."
-  },
-  {
     "forms": ["מְחִירוֹ"], "strong": "H4242", "prefixes": [],
     "references": [{"book": "acts", "chapter": 4, "verse": 37}],
     "reason": "Image-confirmed suffixed form of מְחִיר, its price."
-  },
-  {
-    "forms": ["וַיֻּנָּחוּ"], "strong": "Hc/H3240", "prefixes": ["Hc"],
-    "references": [{"book": "acts", "chapter": 7, "verse": 16}],
-    "reason": "Image-confirmed passive inflection of יָנַח with conjunction, and they were laid."
-  },
-  {
-    "forms": ["בָּאֳנִיָּם"], "strong": "Hb/H591", "prefixes": ["Hb"],
-    "references": [{"book": "acts", "chapter": 20, "verse": 15}],
-    "reason": "Image-confirmed plural of אֳנִיָּה with preposition, in ships."
   },
   {
     "forms": ["נִפְּלְנוּ"], "strong": "H5307", "prefixes": [],
@@ -3834,19 +3306,9 @@
     "reason": "Image-confirmed suffixed מַחְלָה with preposition, from your sickness."
   },
   {
-    "forms": ["מִצּוּקוֹתֵיכֶם"], "strong": "H4691", "prefixes": [],
-    "references": [{"book": "corinthians2", "chapter": 7, "verse": 4}],
-    "reason": "Image-confirmed suffixed plural of מְצוּקָה, your tribulations."
-  },
-  {
     "forms": ["לְשָׁרְתֵנוּ"], "strong": "Hl/H8334", "prefixes": ["Hl"],
     "references": [{"book": "corinthians2", "chapter": 8, "verse": 19}],
     "reason": "Image-confirmed suffixed infinitive of שָׁרַת with preposition, to minister with us."
-  },
-  {
-    "forms": ["לְהַרְסִיכֶם"], "strong": "Hl/H2040", "prefixes": ["Hl"],
-    "references": [{"book": "corinthians2", "chapter": 10, "verse": 8}],
-    "reason": "Image-confirmed suffixed infinitive of הָרַס with preposition, to tear you down."
   },
   {
     "forms": ["סִבְלוֹ׃"], "strong": "H5447", "prefixes": [],
@@ -3869,54 +3331,14 @@
     "reason": "Image-confirmed suffixed inflection of חָנַק with conjunction, and they choked it."
   },
   {
-    "forms": ["צִלְקוֹן"], "strong": "D0233", "prefixes": [],
-    "references": [{"book": "mark", "chapter": 6, "verse": 8}],
-    "reason": "Image-confirmed Hutter spelling variant of צִקְלוֹן, a travel bag."
-  },
-  {
-    "forms": ["תַּנְחִילוּ"], "strong": "H5157", "prefixes": [],
-    "references": [{"book": "peter1", "chapter": 3, "verse": 9}],
-    "reason": "Image-confirmed inflection of נָחַל, you will inherit."
-  },
-  {
     "forms": ["לְבִלְתִּיכֶם"], "strong": "Hl/H1115", "prefixes": ["Hl"],
     "references": [{"book": "galatians", "chapter": 3, "verse": 1}],
     "reason": "Image-confirmed suffixed form of בִּלְתִּי with preposition, for you not to."
   },
   {
-    "forms": ["תִמְצָאוּנִי"], "strong": "H4672", "prefixes": [],
-    "references": [{"book": "john", "chapter": 7, "verse": 34}],
-    "reason": "Image-confirmed suffixed inflection of מָצָא, you will find me."
-  },
-  {
-    "forms": ["כְּתוֹבֶת"], "strong": "H3793", "prefixes": [],
-    "references": [{"book": "john", "chapter": 19, "verse": 19}],
-    "reason": "Image-confirmed noun כְּתֹבֶת, an inscription or written title."
-  },
-  {
     "forms": ["וַיִּדְעוּהוּ"], "strong": "Hc/H3045", "prefixes": ["Hc"],
     "references": [{"book": "acts", "chapter": 3, "verse": 10}],
     "reason": "Image-confirmed suffixed inflection of יָדַע with conjunction, and they recognized him."
-  },
-  {
-    "forms": ["הַחֲלוּשִׁים"], "strong": "Hd/H2523", "prefixes": ["Hd"],
-    "references": [{"book": "acts", "chapter": 20, "verse": 35}],
-    "reason": "Image-confirmed plural of חַלָּשׁ with article, the weak."
-  },
-  {
-    "forms": ["נִכְלָא"], "strong": "H3607", "prefixes": [],
-    "references": [{"book": "acts", "chapter": 28, "verse": 31}],
-    "reason": "Image-confirmed passive inflection of כָּלָא, restrained or hindered."
-  },
-  {
-    "forms": ["שְׁלוּטוֹן"], "strong": "H7983", "prefixes": [],
-    "references": [{"book": "corinthians1", "chapter": 9, "verse": 18}],
-    "reason": "Image-confirmed spelling variant of שִׁלְטוֹן, authority or right."
-  },
-  {
-    "forms": ["עוֹשֶׂהוּ"], "strong": "H6213", "prefixes": [],
-    "references": [{"book": "romans", "chapter": 7, "verse": 20}],
-    "reason": "Image-confirmed suffixed participle of עָשָׂה, doing it."
   },
   {
     "forms": ["וּבִבְרָכוֹתָם"], "strong": "Hc/Hb/H1293", "prefixes": ["Hc", "Hb"],
@@ -3934,11 +3356,6 @@
     "reason": "Image-confirmed passive plural of חָשַׁךְ with article, darkened."
   },
   {
-    "forms": ["בְּעָרְלַת"], "strong": "Hb/H6190", "prefixes": ["Hb"],
-    "references": [{"book": "ephesians", "chapter": 4, "verse": 18}],
-    "reason": "Image-confirmed construct of עָרְלָה with preposition, in the uncircumcision or hardness."
-  },
-  {
     "forms": ["נִתְעוֹדֵד"], "strong": "H5749", "prefixes": [],
     "references": [{"book": "timothy2", "chapter": 2, "verse": 12}],
     "reason": "Image-confirmed reflexive inflection of עוּד, endure or hold firm."
@@ -3952,11 +3369,6 @@
     "forms": ["וְשִׁלְטוֹנָם"], "strong": "Hc/H7983", "prefixes": ["Hc"],
     "references": [{"book": "revelation", "chapter": 9, "verse": 10}],
     "reason": "Image-confirmed suffixed form of שִׁלְטוֹן with conjunction, and their authority."
-  },
-  {
-    "forms": ["לְנַשְּׁקוֹ"], "strong": "Hl/H5401", "prefixes": ["Hl"],
-    "references": [{"book": "luke", "chapter": 22, "verse": 47}],
-    "reason": "Image-confirmed suffixed infinitive of נָשַׁק with preposition, to kiss him."
   },
   {
     "forms": ["לִמְּדַתְכֶם"], "strong": "H3925", "prefixes": [],
@@ -3999,11 +3411,6 @@
     "reason": "Image-confirmed suffixed imperative of שָׁפַט, judge him."
   },
   {
-    "forms": ["תַּקְצִיפוּ"], "strong": "H7107", "prefixes": [],
-    "references": [{"book": "ephesians", "chapter": 6, "verse": 4}],
-    "reason": "Image-confirmed inflection of קָצַף, provoke to anger."
-  },
-  {
     "forms": ["רַבּוּ"], "strong": "H7235", "prefixes": [],
     "references": [{"book": "ephesians", "chapter": 6, "verse": 4}],
     "reason": "Image-confirmed imperative of רָבָה, raise or bring up."
@@ -4027,11 +3434,6 @@
     "forms": ["בְּרוֹקִים"], "strong": "Hb/H1300", "prefixes": ["Hb"],
     "references": [{"book": "luke", "chapter": 24, "verse": 4}],
     "reason": "Image-confirmed plural of בָּרָק with preposition, in shining or flashing garments."
-  },
-  {
-    "forms": ["הַנְּגָעִים"], "strong": "Hd/H5061", "prefixes": ["Hd"],
-    "references": [{"book": "revelation", "chapter": 16, "verse": 9}],
-    "reason": "Image-confirmed plural of נֶגַע with article, the plagues."
   },
   {
     "forms": ["הֲלִיכוֹתַי"], "strong": "H1979", "prefixes": [],
@@ -4072,11 +3474,6 @@
     "forms": ["וַעֲטָרָתִי"], "strong": "Hc/H5850", "prefixes": ["Hc"],
     "references": [{"book": "philippians", "chapter": 4, "verse": 1}],
     "reason": "Image-confirmed suffixed form of עֲטָרָה with conjunction, and my crown."
-  },
-  {
-    "forms": ["הַתַּעֲנוּגוֹת"], "strong": "Hd/H8588", "prefixes": ["Hd"],
-    "references": [{"book": "revelation", "chapter": 14, "verse": 8}],
-    "reason": "Image-confirmed plural of תַּעֲנוּג with article, the pleasures."
   },
 {
   "forms": [
@@ -4185,5 +3582,19 @@
     "weak_root": "initial yod and medial holam of הוליך"
   },
   "reason": "Printed ויוליכני means and he led me. Hiphil of יָלַךְ H3212 with conjunction and 1cs object suffix; OSHB וַ/יּוֹלִיכֵ/ם is c/3212 HC/Vhw3ms/Sp3mp and corroborates the stem independently. Reject the previous positional spelling candidate H421 (wail). Image review: data/hutter/verse_images/revelation/017_003_000104.png; transcription hash and full before/after are in transcription_corrections.json."
-}
+},
+  {
+    "forms": ["נקדם"],
+    "strong": "D0280",
+    "prefixes": [],
+    "references": [{"book": "john", "chapter": 19, "verse": 39}],
+    "reason": "Page 238 prints נקדם for Nicodemus. Keep the reviewed John 19:39 identity with the printed spelling."
+  },
+  {
+    "forms": ["מטיבריוס"],
+    "strong": "D0281",
+    "prefixes": [],
+    "references": [{"book": "john", "chapter": 6, "verse": 23}],
+    "reason": "Page 68 prints מטיבריוס for the place the boats came from."
+  }
 ]

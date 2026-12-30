@@ -1,5 +1,181 @@
 # Changelog
 
+## [1.92.6](https://github.com/jesuisjony/davar/compare/v1.92.5...v1.92.6) (2026-12-29)
+
+
+### Bug Fixes
+
+* **interlinear:** apply 4,128 reviewed French and Spanish gloss corrections ([#780](https://github.com/jesuisjony/davar/issues/780)) ([f9ce962](https://github.com/jesuisjony/davar/commit/f9ce962f34f167f14a41ff84ee8dfe2ec0e2a7ce)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
+## [1.92.5](https://github.com/jesuisjony/davar/compare/v1.92.4...v1.92.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** resolve Galatians 4:19 and expose blocked findings ([#777](https://github.com/jesuisjony/davar/issues/777)) ([49a4871](https://github.com/jesuisjony/davar/commit/49a48718af6e473bfd51aa684c62a6f08474683a))
+* **interlinear:** apply 3,526 reviewed French and Spanish corrections across the corpus ([#778](https://github.com/jesuisjony/davar/issues/778)) ([e2b8c30](https://github.com/jesuisjony/davar/commit/e2b8c3005eb53b8aefc7025bf6bca94680d07aa4)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
+## [1.92.4](https://github.com/jesuisjony/davar/compare/v1.92.3...v1.92.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **dict:** define Caphtor and the plural preposition in Galatians 4:19 ([#775](https://github.com/jesuisjony/davar/issues/775)) ([0e02348](https://github.com/jesuisjony/davar/commit/0e02348825b9835e294f68ce17130e40e7f69686))
+* **hutter:** review blocked readings across both MDZ volumes ([#774](https://github.com/jesuisjony/davar/issues/774)) ([a8b281c](https://github.com/jesuisjony/davar/commit/a8b281c7d70f7f5027ac92d9e80030e7441bfc96))
+
+## [1.92.3](https://github.com/jesuisjony/davar/compare/v1.92.2...v1.92.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** verify blocked readings against the 1599 MDZ scans ([#771](https://github.com/jesuisjony/davar/issues/771)) ([fc6173b](https://github.com/jesuisjony/davar/commit/fc6173b15724f22a6547758cf3e54b5c30402bce))
+* **interlinear:** batch French and Spanish proposals and apply 670 D60 approvals ([#772](https://github.com/jesuisjony/davar/issues/772)) ([dfe2384](https://github.com/jesuisjony/davar/commit/dfe2384c379365547bd888781436bbbf3aec4ae5)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
+## [1.92.2](https://github.com/jesuisjony/davar/compare/v1.92.1...v1.92.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **interlinear:** replay reviewed French and Spanish model glosses ([#769](https://github.com/jesuisjony/davar/issues/769)) ([4811555](https://github.com/jesuisjony/davar/commit/4811555b086785f4dc947499aff08824b068714e))
+
+## [1.92.1](https://github.com/jesuisjony/davar/compare/v1.92.0...v1.92.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 1151 printed readings in Luke ([#767](https://github.com/jesuisjony/davar/issues/767)) ([cf1fcdc](https://github.com/jesuisjony/davar/commit/cf1fcdc22c2532d71478bc4f484ddc732c3e5587))
+
+## [1.92.0](https://github.com/jesuisjony/davar/compare/v1.91.1...v1.92.0) (2026-12-29)
+
+
+### Features
+
+* **reader:** restore normal word card tabs and dictionary chips ([#763](https://github.com/jesuisjony/davar/issues/763)) ([50314e3](https://github.com/jesuisjony/davar/commit/50314e364b8ab219f8beca5a0ac5936950ec701f))
+
+
+### Bug Fixes
+
+* **interlinear:** distinguish payment, location and agency in contextual glosses ([#765](https://github.com/jesuisjony/davar/issues/765)) ([a742582](https://github.com/jesuisjony/davar/commit/a7425825dd1bfeba3988af8ef19812523df00c3c))
+
+## [1.91.1](https://github.com/jesuisjony/davar/compare/v1.91.0...v1.91.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 1067 printed readings in Matthew ([#762](https://github.com/jesuisjony/davar/issues/762)) ([86f543f](https://github.com/jesuisjony/davar/commit/86f543f3cf78aa54a34bcd5f0706490b2eaad456))
+* **interlinear:** agree predicates and quantifiers and distinguish time and location ([#760](https://github.com/jesuisjony/davar/issues/760)) ([a559167](https://github.com/jesuisjony/davar/commit/a559167e5f925ac34fc6c7348b7811a875951cef))
+
+## [1.91.0](https://github.com/jesuisjony/davar/compare/v1.90.0...v1.91.0) (2026-12-29)
+
+
+### Features
+
+* **reader:** show dictionary senses in interlinear word cards ([#759](https://github.com/jesuisjony/davar/issues/759)) ([dbbaf92](https://github.com/jesuisjony/davar/commit/dbbaf92f9e1bc445783a71f56bffc58e35823fea))
+
+## [1.90.0](https://github.com/jesuisjony/davar/compare/v1.89.1...v1.90.0) (2026-12-29)
+
+
+### Features
+
+* **reader:** share buildWordEntry across web and mobile ([#755](https://github.com/jesuisjony/davar/issues/755)) ([131519a](https://github.com/jesuisjony/davar/commit/131519a7eeec09156e91399afc68ccd247dd6d41))
+
+
+### Bug Fixes
+
+* **hutter:** restore 991 printed readings in Acts ([#756](https://github.com/jesuisjony/davar/issues/756)) ([d03088d](https://github.com/jesuisjony/davar/commit/d03088d3a9d7ba5bb0550c20d9b505ab3e25ab40))
+* **interlinear:** match French and Spanish modifiers, pronouns and senses to context ([#757](https://github.com/jesuisjony/davar/issues/757)) ([ed4d271](https://github.com/jesuisjony/davar/commit/ed4d271782fbebdabbdbfba14bfb4a83c616a743))
+
+## [1.89.1](https://github.com/jesuisjony/davar/compare/v1.89.0...v1.89.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 877 printed readings in John ([#750](https://github.com/jesuisjony/davar/issues/750)) ([42b2865](https://github.com/jesuisjony/davar/commit/42b2865ea6fefae02601b40963ead2ddfcc0031b))
+* **interlinear:** correct French and Spanish glosses in context ([#749](https://github.com/jesuisjony/davar/issues/749)) ([00f47d7](https://github.com/jesuisjony/davar/commit/00f47d7f2ae2adee8063e6b965f1212a5f2c62f6))
+
+## [1.89.0](https://github.com/jesuisjony/davar/compare/v1.88.0...v1.89.0) (2026-12-29)
+
+
+### Features
+
+* **interlinear:** extend French and Spanish contextual coverage past 90% in both testaments ([#747](https://github.com/jesuisjony/davar/issues/747)) ([c72c243](https://github.com/jesuisjony/davar/commit/c72c243f89a964fcd2eeb80e21eb3ada2d8f42c2)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
+
+### Bug Fixes
+
+* **hutter:** restore 674 printed readings in Mark ([#746](https://github.com/jesuisjony/davar/issues/746)) ([34639c2](https://github.com/jesuisjony/davar/commit/34639c22bfaecacaac3431501b654b06ae9de253))
+
+## [1.88.0](https://github.com/jesuisjony/davar/compare/v1.87.0...v1.88.0) (2026-12-29)
+
+
+### Features
+
+* **interlinear:** expand names and inflection and match modifiers to translated nouns ([#744](https://github.com/jesuisjony/davar/issues/744)) ([cda02ea](https://github.com/jesuisjony/davar/commit/cda02ea54dd220f575d830a8f6e47964ae64fe5b)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
+## [1.87.0](https://github.com/jesuisjony/davar/compare/v1.86.8...v1.87.0) (2026-12-29)
+
+
+### Features
+
+* **interlinear:** add 15,949 contextual pairs and clear the verse detail title ([#741](https://github.com/jesuisjony/davar/issues/741)) ([82ddb0d](https://github.com/jesuisjony/davar/commit/82ddb0d4b79114cd7e1d44c21d9c0a18cc49d294))
+
+
+### Bug Fixes
+
+* **hutter:** restore 429 printed readings in Romans ([#742](https://github.com/jesuisjony/davar/issues/742)) ([7c3f0ed](https://github.com/jesuisjony/davar/commit/7c3f0ed572381c0dce68c473f6808d4f18db2aed))
+
+## [1.86.8](https://github.com/jesuisjony/davar/compare/v1.86.7...v1.86.8) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 816 printed readings in 1 Corinthians and Revelation ([#739](https://github.com/jesuisjony/davar/issues/739)) ([29ccea6](https://github.com/jesuisjony/davar/commit/29ccea6b3239137d97c35c38dfd4a7e5f8ee5943))
+
+## [1.86.7](https://github.com/jesuisjony/davar/compare/v1.86.6...v1.86.7) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 549 printed readings across two letters ([#737](https://github.com/jesuisjony/davar/issues/737)) ([8368fea](https://github.com/jesuisjony/davar/commit/8368fea6544c9330b64b3414097c2ea23497bb02))
+* **interlinear:** expand French and Spanish coverage and correct article agreement ([#735](https://github.com/jesuisjony/davar/issues/735)) ([5694472](https://github.com/jesuisjony/davar/commit/5694472fa7668e5396e311be5d3a3cf8704baf58))
+
+## [1.86.6](https://github.com/jesuisjony/davar/compare/v1.86.5...v1.86.6) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 399 printed readings across three letters ([#733](https://github.com/jesuisjony/davar/issues/733)) ([2b6cf55](https://github.com/jesuisjony/davar/commit/2b6cf556a1ad45725fbb76570052fd6d578e9309))
+* **interlinear:** expand contextual forms and simplify word cards ([#732](https://github.com/jesuisjony/davar/issues/732)) ([52a2949](https://github.com/jesuisjony/davar/commit/52a2949fbbc9646d4a7db911322ce8d35936ef33)), closes [#723](https://github.com/jesuisjony/davar/issues/723)
+
+## [1.86.5](https://github.com/jesuisjony/davar/compare/v1.86.4...v1.86.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **reader:** keep Hebrew Besorah plain and show contextual senses in word cards ([#728](https://github.com/jesuisjony/davar/issues/728)) ([eb2df70](https://github.com/jesuisjony/davar/commit/eb2df70d33d5b4d6ca237b308522a31fd4f93523))
+
+## [1.86.4](https://github.com/jesuisjony/davar/compare/v1.86.3...v1.86.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 398 printed readings across four letters ([#729](https://github.com/jesuisjony/davar/issues/729)) ([06b71e6](https://github.com/jesuisjony/davar/commit/06b71e617fe62b4780d677e53a1e4dd30727c0be))
+* **reader:** keep Greek headwords and mixed-language definitions in reading order ([#727](https://github.com/jesuisjony/davar/issues/727)) ([bb46ebf](https://github.com/jesuisjony/davar/commit/bb46ebf793e752353f86f300f1fcdb74f7fc12a8))
+
+## [1.86.3](https://github.com/jesuisjony/davar/compare/v1.86.2...v1.86.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **interlinear:** show contextual glosses and localize WordCard on web and mobile ([#725](https://github.com/jesuisjony/davar/issues/725)) ([a48bad7](https://github.com/jesuisjony/davar/commit/a48bad7adfad03609db8ae81c224bc5dfce741cd))
+
+## [1.86.2](https://github.com/jesuisjony/davar/compare/v1.86.1...v1.86.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **hutter:** restore 263 printed readings across three letters ([#722](https://github.com/jesuisjony/davar/issues/722)) ([2398e74](https://github.com/jesuisjony/davar/commit/2398e749ff5c46d307df054b7a3c85d04e48aa84))
+
 ## [1.86.1](https://github.com/jesuisjony/davar/compare/v1.86.0...v1.86.1) (2026-12-29)
 
 

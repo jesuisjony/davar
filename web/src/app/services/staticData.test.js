@@ -79,9 +79,10 @@ describe("static data integrity", () => {
 			translit_es: "sefer",
 		});
 		expect(hutterChapter[0].words[1]).toMatchObject({
-			text: "הַתּוֹלְדוֹת",
-			translit_en: "hatoledot",
-			translit_es: "hatoledot",
+			text: "תּוֹלְדוֹת",
+			strong: "H8435",
+			translit_en: "toledot",
+			translit_es: "toledot",
 		});
 		expect(
 			hutterChapter
@@ -235,7 +236,7 @@ describe("static data integrity", () => {
 		expect(entry.definitions[0].text_es).toContain("en él");
 	});
 
-	test("TCY Greek definitions layer over the canonical Greek lexicon", async () => {
+	test("Greek entries keep the published gloss and exclude blocked TCY definitions", async () => {
 		const originalFetch = globalThis.fetch;
 		globalThis.fetch = async (input) => {
 			const url = String(input);
@@ -249,11 +250,18 @@ describe("static data integrity", () => {
 
 		try {
 			const spanish = await loadGreekLexiconEntry("G0976", "es");
-			expect(spanish?.definitions[0]).toMatchObject({
-				source: "tcysite-greek-strong",
-				language: "es",
-				review_status: "blocked",
-			});
+			expect(spanish?.definitions).toEqual([
+				{ text: "rollo", source: "gloss", language: "es" },
+			]);
+			for (const row of [
+				...spanish.definitions,
+				...spanish.wordEntry.senses,
+				...spanish.wordEntry.detail,
+				...spanish.wordEntry.sources,
+			]) {
+				expect(row.review_status).not.toBe("blocked");
+				expect(row.source).not.toBe("tcysite-greek-strong");
+			}
 			const english = await loadGreekLexiconEntry("G0976", "en");
 			expect(english?.definitions.every((definition) => definition.language === "en")).toBe(true);
 			expect(english?.definitions.some((definition) => definition.source.startsWith("tcysite-"))).toBe(false);

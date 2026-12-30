@@ -1,0 +1,2581 @@
+{
+  "schema_version": 1,
+  "issue": 157,
+  "book": "philippians",
+  "dispositions": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:2957c3421d27dd16",
+      "text_sha256": "11a895b8a912bef435def0612a4f4fb441c69c7350b1c944de70a23f9b980c9d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The framed pe continues with ולוס. Line four has ההוים and עם־פקידים before ומשרתים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:6a5ef7388cb67049",
+      "text_sha256": "11a895b8a912bef435def0612a4f4fb441c69c7350b1c944de70a23f9b980c9d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The framed pe continues with ולוס. Line four has ההוים and עם־פקידים before ומשרתים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:55a56b3627f19e51",
+      "text_sha256": "383b6ecc9b013a0d51b532cb98e7b94a49cabf3f73d04432c5930f77358a2d1d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The outlined letters read החננה. The second line has ואדנינו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:cb8fa9046372bbd2",
+      "text_sha256": "383b6ecc9b013a0d51b532cb98e7b94a49cabf3f73d04432c5930f77358a2d1d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The outlined letters read החננה. The second line has ואדנינו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:9b3c7e7798278c9a",
+      "text_sha256": "f865c7efe0f1da75f4c3082846bf2c6db760fc2b53cef611e6d4544eda1b2cf7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The join in בכל־זכרכם and terminal diamonds are visible. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:57a1a61b77fa8c9e",
+      "text_sha256": "4af33ba715ba755a46a6b8732cb7d7e7d86d83408e4c52928b96858c9f79e30b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "Both occurrences read תפלתי. The line ends with בשמחה and two diamonds. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:e5bd2836e3856669",
+      "text_sha256": "4af33ba715ba755a46a6b8732cb7d7e7d86d83408e4c52928b96858c9f79e30b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "Both occurrences read תפלתי. The line ends with בשמחה and two diamonds. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:6290064dbeaf9276",
+      "text_sha256": "73654034b900751f01e53df1f1d42f07596ef3406d604bf7686d7a320a2eb683",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The first line reads על־חברתכם בבשורה מיום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:e0353e11462283c3",
+      "text_sha256": "3b196a65443ebd46a42692c93c6265fc322530100e3643e2c8af13d561d49e09",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The smudged opening stays unchanged. The first line ends כי־זה and the next has את־מעשה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:ee62bfa701d542c8",
+      "text_sha256": "3b196a65443ebd46a42692c93c6265fc322530100e3643e2c8af13d561d49e09",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000002.png",
+        "sha256": "84f6bb4d1863a91361793416cf85214980c717cffe0737fd447e771d3334f614"
+      },
+      "rationale": "The smudged opening stays unchanged. The first line ends כי־זה and the next has את־מעשה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:68e5fc245ecd78b9",
+      "text_sha256": "70524b0ba1bb7067a2218b28ba340507d760cd0bbe405b6bc56047e2d5f71ca3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The long first join runs to זאת. The third line reads אתם בלבבי גם באסורי גם. The end of line two is faint. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:50009390f1cfc8ab",
+      "text_sha256": "2ef609bb136f4219240f2b4acff0d203f33fba8f08eb0bb6c00eae04dc9788f1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The opening reads ועדי הוא האלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:444500327f27989b",
+      "text_sha256": "af0cb15b808fcd380fb901bec9828411b6ed31f0cba2827d97a1f256771c7801",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The second line has ועל־יותר before תותיר בדעת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:5142d588401f3679",
+      "text_sha256": "b4c8946898b078e1d839ca81aa78b4be4d983eaabb9e56f44b2f808a846ef2ea",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The first line reads לבחן את־המועילים אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:94d730a39a763a3e",
+      "text_sha256": "bfa773050a57dbb21a900cc906ff3818b9a09272c31f6f778f32b693d4dbb707",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The first line ends במעשי־הצדקה and the last has only אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:061fe98570e9699a",
+      "text_sha256": "bfa773050a57dbb21a900cc906ff3818b9a09272c31f6f778f32b693d4dbb707",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The first line ends במעשי־הצדקה and the last has only אלהים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:fd089049ccce612b",
+      "text_sha256": "50d873d05068b3be09a82fcc0e0873a6ca2a1eb9d41336d913bda40e72f1ed10",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The first line has מי־יתן אשר תדעו אחי. The last reads הבשורה באו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:a59aa310101678d6",
+      "text_sha256": "50d873d05068b3be09a82fcc0e0873a6ca2a1eb9d41336d913bda40e72f1ed10",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The first line has מי־יתן אשר תדעו אחי. The last reads הבשורה באו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:795021f8a2355520",
+      "text_sha256": "c77b7dcacfdb0da41bb1116ffeaac92c8d404d23c27b8ca7539c6827ecae756c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The first line starts כן אשר אסורי. The second separates בית דין. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:5e72d7d4b88d929a",
+      "text_sha256": "c77b7dcacfdb0da41bb1116ffeaac92c8d404d23c27b8ca7539c6827ecae756c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000004.png",
+        "sha256": "fd4cebf53af443c3ecf20336b5489c8a3a74a27fbaeb98082950aba1a9a4c10a"
+      },
+      "rationale": "The first line starts כן אשר אסורי. The second separates בית דין. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:a8d3f2404e4df232",
+      "text_sha256": "cb765d627e23c46c4a830b0b09f490ca3f0069fe591b4e4a97788e3b3d50de4a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The third line has לבם בבלי יראה and the last reads את־הדבר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:5ea8def63446b58c",
+      "text_sha256": "cb765d627e23c46c4a830b0b09f490ca3f0069fe591b4e4a97788e3b3d50de4a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The third line has לבם בבלי יראה and the last reads את־הדבר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:bfb79fd3446dc8af",
+      "text_sha256": "30a452743bcce71c7fe73bbf7028744d89bb4ed1b29855c8efae43c77c24b5d0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The second line reads ואנשים בתם לבב קוראים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:8fb36d40498fb0ef",
+      "text_sha256": "30a452743bcce71c7fe73bbf7028744d89bb4ed1b29855c8efae43c77c24b5d0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The second line reads ואנשים בתם לבב קוראים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:1ed53fbd50a2276b",
+      "text_sha256": "c4eda92a08d26819ab4b486353a5dc63f0a36349bca095068ace949a8f7d8597",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "Line three has להתגולל ולהתנפל עלי. The last line reads אסורי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:77efdce4a32861de",
+      "text_sha256": "c4eda92a08d26819ab4b486353a5dc63f0a36349bca095068ace949a8f7d8597",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "Line three has להתגולל ולהתנפל עלי. The last line reads אסורי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:f39cbacf8e856739",
+      "text_sha256": "cee7c9101b16f9c48854d07c97d8f45cd0318bf78cd6fe5cc64ef497e1ae6969",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The middle line joins כי־על־דבר and the last reads עומד אנכי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:1b4d0651e87dc772",
+      "text_sha256": "cee7c9101b16f9c48854d07c97d8f45cd0318bf78cd6fe5cc64ef497e1ae6969",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The middle line joins כי־על־דבר and the last reads עומד אנכי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:03cfecc2c121a494",
+      "text_sha256": "c6f8ff9bf10ae6dcc8a6843a67c2d35658c1e9067a136d18e0f86efb4de6e38a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The first line includes נפשי אך בכל־ and the next starts דרך אם בעלילות. The third has גם כן שומח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:59a68124da4e5f3f",
+      "text_sha256": "c6f8ff9bf10ae6dcc8a6843a67c2d35658c1e9067a136d18e0f86efb4de6e38a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The first line includes נפשי אך בכל־ and the next starts דרך אם בעלילות. The third has גם כן שומח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:3aecde853dad190d",
+      "text_sha256": "dc72ba45e044820474d46f6a1b10e53d78918fedfa05c9abf20da144e914359f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The first line ends זאת גם היא. The third starts ובמתת רוח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:e71de9410bdcc3a6",
+      "text_sha256": "dc72ba45e044820474d46f6a1b10e53d78918fedfa05c9abf20da144e914359f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000006.png",
+        "sha256": "627c890720329a90b92a9219627e64a23321121675c332c82c271fd4c7b649ad"
+      },
+      "rationale": "The first line ends זאת גם היא. The third starts ובמתת רוח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:9d6f2b5c38931700",
+      "text_sha256": "773eaa22cd9bae1b3beed4fe0cf886c6303d185450f49dd11d74274324766663",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line reads כתקותי וכשברי כי־לא. The last ends ואם במתים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:77fe44cdf7f4ff94",
+      "text_sha256": "773eaa22cd9bae1b3beed4fe0cf886c6303d185450f49dd11d74274324766663",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line reads כתקותי וכשברי כי־לא. The last ends ואם במתים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:9ed7e5e914b16910",
+      "text_sha256": "1c37cd41c15200abed2e1ac24e2be0f74b5397c8f2f658b99d1f4e3d94c6e064",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line opens כי־חיותי and the second ends ותרביתי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:d2a9f3b47596d140",
+      "text_sha256": "c09ce1c89a8f06bd1965e2ba4d1dcaa04b5019d222b19c6a56a996f543a6c3d8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line ends יש־פרי. The last joins מה־אבחר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:330b686ec2bcaa9e",
+      "text_sha256": "c09ce1c89a8f06bd1965e2ba4d1dcaa04b5019d222b19c6a56a996f543a6c3d8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line ends יש־פרי. The last joins מה־אבחר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:26372fe93cd8f899",
+      "text_sha256": "52de209ec751b7e88724cae1f0e4fbe72b5bfa9eecca54546911512b0939666a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The top line has הציקני שתיהן and the next begins לגוע ולהיות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:11be2bc715ddce3c",
+      "text_sha256": "52de209ec751b7e88724cae1f0e4fbe72b5bfa9eecca54546911512b0939666a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The top line has הציקני שתיהן and the next begins לגוע ולהיות. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:37871b449922f527",
+      "text_sha256": "e271dba20968055077e5d9e7ea22292ef6101e4f51ee44c7f53aaec8f52e9c89",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line has לעמד without a vav. The last reads בעברכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:41489aa0576e133b",
+      "text_sha256": "e271dba20968055077e5d9e7ea22292ef6101e4f51ee44c7f53aaec8f52e9c89",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line has לעמד without a vav. The last reads בעברכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:2ad08b3f7092b131",
+      "text_sha256": "8f0c53b48fa280e0a6e7c777e13bc939152e4a467b6d91987a6b51899668bf27",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The join crosses to אוסיף לקום ולהתעודד. The final line starts לצעדכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:2461898a96a21faf",
+      "text_sha256": "8f0c53b48fa280e0a6e7c777e13bc939152e4a467b6d91987a6b51899668bf27",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The join crosses to אוסיף לקום ולהתעודד. The final line starts לצעדכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 26,
+      "finding_id": "hutter:d0deb3bf93a5d8b3",
+      "text_sha256": "560e9c8d39b4c2b9c57b9c0329d3f452cf9899e949f37e85bc099e53952aecab",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line has תהלתכם and the second has בי בהוסיפי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 26,
+      "finding_id": "hutter:419fb0b2521087d8",
+      "text_sha256": "560e9c8d39b4c2b9c57b9c0329d3f452cf9899e949f37e85bc099e53952aecab",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000008.png",
+        "sha256": "60b3ff5b2fce7a89701bc5864e41ba66c9294aa05ffe90cf6d38482348a8cc4c"
+      },
+      "rationale": "The first line has תהלתכם and the second has בי בהוסיפי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 27,
+      "finding_id": "hutter:04bcb50c55d571e8",
+      "text_sha256": "d4ef94a3d1f4ffdeb3611c0963ef9134c9a5658c3bce5e8bd50bd1b50f54d2e0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The fourth line reads ארחק מכם אשמע עליכם. The middle of כהגינת is faint. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 28,
+      "finding_id": "hutter:77e3fd455e328689",
+      "text_sha256": "804520cafa81e6e95e6530613e20649aa75cb756f6428df452ae83fa39700160",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The first line reads ואל־יפוג לבכם בכל־דבר. The second has כי־אשר להם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 28,
+      "finding_id": "hutter:1714931bc2245852",
+      "text_sha256": "804520cafa81e6e95e6530613e20649aa75cb756f6428df452ae83fa39700160",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The first line reads ואל־יפוג לבכם בכל־דבר. The second has כי־אשר להם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 29,
+      "finding_id": "hutter:89360511cc2c88c4",
+      "text_sha256": "ad51bdd34bd98e56fef53b6a041b01eefafbdc932ebc84e6d66d6852d5882825",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The initial join leads to לכם followed by הוחן לא־לבד. The next line ends לסבל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 29,
+      "finding_id": "hutter:84cddd16fa36065f",
+      "text_sha256": "ad51bdd34bd98e56fef53b6a041b01eefafbdc932ebc84e6d66d6852d5882825",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The initial join leads to לכם followed by הוחן לא־לבד. The next line ends לסבל. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 30,
+      "finding_id": "hutter:cf443e7c42dabf6f",
+      "text_sha256": "8781aae595c1d893909e625a780ac187ececf0268454a958c377589afd2e6df4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The first line has לכם מדון כמו and the last has עלי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:76c2d06d032083f5",
+      "text_sha256": "0093f5614301e964c996cc48a89a12b3ca5cf67d48a37468cc318a61168c3254",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The second line has או־תנחומות אהבה. Two joins run over line breaks. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:280f29c22feea6b4",
+      "text_sha256": "0093f5614301e964c996cc48a89a12b3ca5cf67d48a37468cc318a61168c3254",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000010.png",
+        "sha256": "b2541c2ceca83c121acea96021fcc3ba6e7a709c693cae05a7c11ddd3888c76c"
+      },
+      "rationale": "The second line has או־תנחומות אהבה. Two joins run over line breaks. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:d93ba8b89ce9d8a2",
+      "text_sha256": "f5e4d0750c2452964ed28adc4a17dbbf02f76e5f96149b6677b64b212bd7724f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The first line ends להבינכם. The third reads בלב אחד מבינים אחת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:f177dc949151f70e",
+      "text_sha256": "f5e4d0750c2452964ed28adc4a17dbbf02f76e5f96149b6677b64b212bd7724f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The first line ends להבינכם. The third reads בלב אחד מבינים אחת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:977d4d71cb43f200",
+      "text_sha256": "b2404122cbc71e99838ae33e97977d52a207199c8e63de834172c754b9cc8dea",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The third line prints איש twice before יחשוב בלבו כי צעיר. The last ends מרעהו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:72da1eb830ca229c",
+      "text_sha256": "b2404122cbc71e99838ae33e97977d52a207199c8e63de834172c754b9cc8dea",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The print repeats איש איש on Hebrew line 3. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00808.jpg",
+        "sha256": "e1f67625f65c2c7ca82e8726747fc3b177c9467bcf3ff933396bb58b4147bdf1"
+      }
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:3e482850b949004d",
+      "text_sha256": "b2404122cbc71e99838ae33e97977d52a207199c8e63de834172c754b9cc8dea",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The third line prints איש twice before יחשוב בלבו כי צעיר. The last ends מרעהו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:50461bd502ccd6e0",
+      "text_sha256": "5311fabd47c3bbe6351c20d80184be2d384008f332425bcdba17bfe998da50b1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The repeated איש איש is printed. Both lines end in את־ before אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:0c5829cbc46e5b10",
+      "text_sha256": "5311fabd47c3bbe6351c20d80184be2d384008f332425bcdba17bfe998da50b1",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00808.jpg",
+        "sha256": "e1f67625f65c2c7ca82e8726747fc3b177c9467bcf3ff933396bb58b4147bdf1"
+      }
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:3b2d44b1799f658c",
+      "text_sha256": "5311fabd47c3bbe6351c20d80184be2d384008f332425bcdba17bfe998da50b1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The repeated איש איש is printed. Both lines end in את־ before אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:ce58eb264969affa",
+      "text_sha256": "b0369bd9660ba876e70bdbe6cdf734ab37876733591a2048215cbd21eb194a85",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The top line reads וזאת הבינו ביניכם אשר היא. The second has המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:f7af4544e9c92d97",
+      "text_sha256": "b0369bd9660ba876e70bdbe6cdf734ab37876733591a2048215cbd21eb194a85",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The top line reads וזאת הבינו ביניכם אשר היא. The second has המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:b62c5ceb32b04afc",
+      "text_sha256": "0546ecfc4c685f2152def60e6c94fd73bf0066c852b6e7a4a2c0695c7cacc295",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The first line has אף כי בדמות. The second reads הוא אך לא חשב לגזול לו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:d7449e11c3e9028a",
+      "text_sha256": "0546ecfc4c685f2152def60e6c94fd73bf0066c852b6e7a4a2c0695c7cacc295",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The first line has אף כי בדמות. The second reads הוא אך לא חשב לגזול לו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:6e72787ddeeaa345",
+      "text_sha256": "9ca2aba1682c951c1742e792abe97c026023684cebfa2789a8afed3eeb1bab30",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The second line starts ותורת העבד and the third has האדם נהיה ובצלמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:9771565f632f5693",
+      "text_sha256": "9ca2aba1682c951c1742e792abe97c026023684cebfa2789a8afed3eeb1bab30",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The second line starts ותורת העבד and the third has האדם נהיה ובצלמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:a2021cdf7f2af817",
+      "text_sha256": "6c8bbac31ada8aedc13458fde87d2a8ebd68e5d6f2bb8eadfb6b88d557e4ff02",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The first line ends ויהי־שומע. The last reads עד־מותה לתוה with faint points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:6b68fab5bf27ff86",
+      "text_sha256": "6c8bbac31ada8aedc13458fde87d2a8ebd68e5d6f2bb8eadfb6b88d557e4ff02",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "The first line ends ויהי־שומע. The last reads עד־מותה לתוה with faint points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:5b0000ff42808d5c",
+      "text_sha256": "da86ab9c856abaaaef0be1c3f8937e33a43cb50000b92f879f0b7c62deffc352",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "Line two begins נשא הגביה. The final chain is על־כל־שם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:08244f7b9f1bf1b1",
+      "text_sha256": "da86ab9c856abaaaef0be1c3f8937e33a43cb50000b92f879f0b7c62deffc352",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000012.png",
+        "sha256": "61244f9c130b6f896ef76c8fea31138e210c946bc1d669b0ef8df11612b2da39"
+      },
+      "rationale": "Line two begins נשא הגביה. The final chain is על־כל־שם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:1f6a14c92279f4dd",
+      "text_sha256": "ddcfdbdda4d9211ec158c73d2bcbe96b99a9915fc1e0d52630017e1a0153b902",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The first line ends תכרע. The third reads ומתחת לארץ. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:39b4c4810142ae51",
+      "text_sha256": "ddcfdbdda4d9211ec158c73d2bcbe96b99a9915fc1e0d52630017e1a0153b902",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The first line ends תכרע. The third reads ומתחת לארץ. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:8e81b9f448b2fa46",
+      "text_sha256": "cb2876676605f26e00ab7e6574d18c02b4c9d44dd9a379882f621792ea8e96ee",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The first line joins כי־אדנינו and the last reads האב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:418b1374399a46cd",
+      "text_sha256": "cb2876676605f26e00ab7e6574d18c02b4c9d44dd9a379882f621792ea8e96ee",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The first line joins כי־אדנינו and the last reads האב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:8d321f3e70d0b901",
+      "text_sha256": "535800a243dcae634b962069dd1b9a7f32fe71e2d11526cba9dd96177335a163",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "Line four starts ברחקי מעצמכם and the last has את־שועת נפשכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:285074bca6707505",
+      "text_sha256": "535800a243dcae634b962069dd1b9a7f32fe71e2d11526cba9dd96177335a163",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "Line four starts ברחקי מעצמכם and the last has את־שועת נפשכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:f02e829bcba5b33c",
+      "text_sha256": "8bc4ee8da472d10b5cc5a7363c92bf86e8388dd87de32006c77a9fad75e71fe5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The first line ends בנו and the second opens את־לחפץ. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:85d4fa1a6a9606c2",
+      "text_sha256": "8bc4ee8da472d10b5cc5a7363c92bf86e8388dd87de32006c77a9fad75e71fe5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The first line ends בנו and the second opens את־לחפץ. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:f39cce5430a1c152",
+      "text_sha256": "1a33735de0f4021cd00b4c75de1f89478d1150ed47d052c73604fe8d1d201749",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The first line joins ואת־כל־דברים. The second has בבלי תלונה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:7687b6c44a45a77f",
+      "text_sha256": "2e4afe75013b9871f15c9ac706af966d38551e557c84e94a00340be2dc908ae1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000014.png",
+        "sha256": "cb64a32ca8f87559982f05143c65d6b469167cfba71a0b501a125569ccbd8db7"
+      },
+      "rationale": "The two instances of דור straddle עקש ופתלתל. The last line reads השמים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:9cc5c86fecb04d62",
+      "text_sha256": "fd898926ab878f6b0335bba6200a2bfd25269a622ba207ac082caa95bed43488",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The first line ends מחזיקים. The last has רצתי ולא לשוא יגעתי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:0db07e6017b71fbe",
+      "text_sha256": "23123c4c09470287e87ae6065c426679afaff7a069167ef5e875a775a6dbbf70",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The first line reads ואף כי־אזבח על־זבח. The third joins על־כלכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:efca635e8c32e1b9",
+      "text_sha256": "23123c4c09470287e87ae6065c426679afaff7a069167ef5e875a775a6dbbf70",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The first line reads ואף כי־אזבח על־זבח. The third joins על־כלכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:9f8f8a2a50323197",
+      "text_sha256": "cb8a62d5aa027375383b073a0930ab19add35b014104228d4d17f6a85492c451",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The opening join reads ועל־דבר. The second line ends וחדיתם עלי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:db7c8d54d9537e9f",
+      "text_sha256": "1fad32e2f2159ed904b9c4682bbe5c38e6c61c4cc2ea1fe26e5f8613aaeaa833",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The third line has טימותאוס אשר גם אני ארוח. Its final points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:eba280afa21c74fa",
+      "text_sha256": "1fad32e2f2159ed904b9c4682bbe5c38e6c61c4cc2ea1fe26e5f8613aaeaa833",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The third line has טימותאוס אשר גם אני ארוח. Its final points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:28f12e1094635486",
+      "text_sha256": "1572020b38cc40169347b9d77b0c930f7f6fcd1b1d7e67523cb1a9b965e09a1b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The second line reads כנפשי כמהו אשר בתם לבב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:da67c2f13fe267f4",
+      "text_sha256": "1572020b38cc40169347b9d77b0c930f7f6fcd1b1d7e67523cb1a9b965e09a1b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The second line reads כנפשי כמהו אשר בתם לבב. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:fab775e0601812fe",
+      "text_sha256": "6684e2d1b5aa0498c13bc709a4e73fe8f965e5fbff69f9dd2d780468b0fabab2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The first line joins כי־כלם and את־אשר. The final word is המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:41274b4001036fd1",
+      "text_sha256": "b340baa4cfb798f1a13ea526571bcd9143154919fcdd1148a85150c177af9fd4",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The first line has ותבונתו יודעים and the next has אתם כי כאשר בן־לאביו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:2d76038619414f78",
+      "text_sha256": "b340baa4cfb798f1a13ea526571bcd9143154919fcdd1148a85150c177af9fd4",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000016.png",
+        "sha256": "1cb7ed0a30023f8c3276c35c054e29c7ce69276a1f50415366f9181404c4cdab"
+      },
+      "rationale": "The first line has ותבונתו יודעים and the next has אתם כי כאשר בן־לאביו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:d7cc649c65859c96",
+      "text_sha256": "925df14e1a6afcc40897ca32fda85de667b14d3dd8ee5b1096e6644073f15594",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The first line starts ואותו משבר. The last has בפתאום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:2071cd7fc25eb95a",
+      "text_sha256": "925df14e1a6afcc40897ca32fda85de667b14d3dd8ee5b1096e6644073f15594",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The first line starts ואותו משבר. The last has בפתאום. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 24,
+      "finding_id": "hutter:33db3dc59eb702b9",
+      "text_sha256": "ef64017bcfa0fd2af0b65c205b90985ed2d6715a6c7688c465c919699102322b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The first line joins כי־גם and the second ends אבוא אליכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 25,
+      "finding_id": "hutter:e8f1e60f64f966d2",
+      "text_sha256": "cdce908c962d487dfc83ad60ae7b08908d3e04bf62a17b0e890c21b91d67a653",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The first line ends את־ before אפפרודיטוס. The third starts חברי ובעל ברית. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 25,
+      "finding_id": "hutter:1c7863e30f648f67",
+      "text_sha256": "cdce908c962d487dfc83ad60ae7b08908d3e04bf62a17b0e890c21b91d67a653",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The first line ends את־ before אפפרודיטוס. The third starts חברי ובעל ברית. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 26,
+      "finding_id": "hutter:93650a73569226a0",
+      "text_sha256": "c6034b2cf45e9b49e006bdfbf43b7cb969db9bd3d919492e3954ea011d213da5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The first line ends את־ before כלכם. The verb before על־כי־שמעתם has faint letters. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 27,
+      "finding_id": "hutter:69dd8155486412b2",
+      "text_sha256": "763668d731a2b7872951dd54870ec4d81d88a6dfa28226861b56a463bb377f98",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The second join reads כי־אם before אותי. The last line reads יגון על־תוגה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 27,
+      "finding_id": "hutter:11190a76b34ca257",
+      "text_sha256": "763668d731a2b7872951dd54870ec4d81d88a6dfa28226861b56a463bb377f98",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The second join reads כי־אם before אותי. The last line reads יגון על־תוגה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 28,
+      "finding_id": "hutter:39ca6baafbd1c9b7",
+      "text_sha256": "1222b6826014a1ae76c54e4951a85327afb808301779077376138143def5d250",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The initial join precedes שלחתיו במהרה. The last line has ולהיותי בלי־דאגה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 28,
+      "finding_id": "hutter:f0b46ca8ccec2e81",
+      "text_sha256": "1222b6826014a1ae76c54e4951a85327afb808301779077376138143def5d250",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The initial join precedes שלחתיו במהרה. The last line has ולהיותי בלי־דאגה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 29,
+      "finding_id": "hutter:a492d601712d5556",
+      "text_sha256": "451fdd6e82af4f48864792d0f4e76b52a44b1f6103ae2b4ad13f6edadd5ad936",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000018.png",
+        "sha256": "90f19fb07674101d7078f799dac63c506e8e99a0b3edf7c0a0b2d6d2bdffb097"
+      },
+      "rationale": "The first line ends כל־ before שמחה. The third reads יהיו בעיניכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 30,
+      "finding_id": "hutter:019b711e437acdc7",
+      "text_sha256": "49072722bf686f0b3e63c36949e49de8688cb4a0ca26aa6a7e1f7c85d67dcaa8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The middle lines have ושם נפשו בידו and את־מחסוריכם. The last reads אותי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 30,
+      "finding_id": "hutter:07457acd57aa1693",
+      "text_sha256": "49072722bf686f0b3e63c36949e49de8688cb4a0ca26aa6a7e1f7c85d67dcaa8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The middle lines have ושם נפשו בידו and את־מחסוריכם. The last reads אותי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:ff59ada6755ab4e4",
+      "text_sha256": "8e4554a48f136fbc245ea5dc9a07b2efb62ebd2ee1ec5ce3c71a56cb730e8641",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The second line starts את־אחד and the last reads יגיעה לי ולכם למסגרה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:61aebce7ee28ee6f",
+      "text_sha256": "8e4554a48f136fbc245ea5dc9a07b2efb62ebd2ee1ec5ce3c71a56cb730e8641",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The second line starts את־אחד and the last reads יגיעה לי ולכם למסגרה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:d1c39e2f418dad88",
+      "text_sha256": "c642df8192d670c08f8e00c77b809afa6b7732e79c3bac20acfc97b6125906f8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "Three השמרו לכם clauses are printed. The final word reads ממחלקת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:3167134c5c33cd10",
+      "text_sha256": "c642df8192d670c08f8e00c77b809afa6b7732e79c3bac20acfc97b6125906f8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "Three השמרו לכם clauses are printed. The final word reads ממחלקת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:745a74c310e555e3",
+      "text_sha256": "3d0bf9f2b7d03b7378d62a6fabd4989a6198d27aeed19d22a5c4c3bd91cfb211",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The first line has הוים before המילה and the next reads עובדים אנחנו ליהוה. The yod count in the first line is unclear. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:08cea4777404139c",
+      "text_sha256": "66783ab7b85ddd7e7904d09e5e796a1ce781d569f6d2d5fc9f19936e485840a5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The opening joins כי־יש־לי. The final line has ואני יותר ממנו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:b70a3924292d0342",
+      "text_sha256": "0019fcf60f66a450e6ccbdbd2798126c99fe1a6c23cb101349e52536978e2abc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The last line reads מעברים בתורה מפרוש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:14c54388a784c8eb",
+      "text_sha256": "0019fcf60f66a450e6ccbdbd2798126c99fe1a6c23cb101349e52536978e2abc",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000020.png",
+        "sha256": "02f67eb379c2bb1b0e69f9a2c9315a18cd512cd73e082d30246df6a1ce540877"
+      },
+      "rationale": "The last line reads מעברים בתורה מפרוש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:d5e425b5894a39ea",
+      "text_sha256": "d2f5517dc13b9ad92f2123f90851d76129ce95bb8076678b3bf8e4a380e2d05b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The first line has רודף העדה. The second starts אשר מתורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:9bf0b6060e820591",
+      "text_sha256": "d2f5517dc13b9ad92f2123f90851d76129ce95bb8076678b3bf8e4a380e2d05b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The first line has רודף העדה. The second starts אשר מתורה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:d0596a043a223e07",
+      "text_sha256": "369ce411046cee2d35ceb5bc71d7fd20ed6173f9527081428c7b8906639cce20",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The second line starts אותם חשבתי. The last reads לחסרון ולענש. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:309df692f40e64ec",
+      "text_sha256": "bfaf6282fe2f1e930933a64c3d7790bb4e51f1107f61ef14fef5a67bd2af66d6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "Line four has נענשתי כל־דברים. Line five reads וחשב אני להיותם לי לדמן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:677839d412542901",
+      "text_sha256": "bfaf6282fe2f1e930933a64c3d7790bb4e51f1107f61ef14fef5a67bd2af66d6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "Line four has נענשתי כל־דברים. Line five reads וחשב אני להיותם לי לדמן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:1f09577586c98fc3",
+      "text_sha256": "30a8148c3a26896b9ccd2bdd18ab373f8950a9a1d67d5ba1498e8ed3cdb2dedb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The join runs from כי to אם on the following line before באמונת המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:d238d6b96f72b975",
+      "text_sha256": "30a8148c3a26896b9ccd2bdd18ab373f8950a9a1d67d5ba1498e8ed3cdb2dedb",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The join runs from כי to אם on the following line before באמונת המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:6e3cf5069bb43279",
+      "text_sha256": "3b86136d02e87dcc375396988815cb107bd7768e9e8017e95f7e5f5e56a694c2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The opening reads לדעתו ואת גבורת. Line two has חברת תמרוריו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:32842641b9c79397",
+      "text_sha256": "3b86136d02e87dcc375396988815cb107bd7768e9e8017e95f7e5f5e56a694c2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The opening reads לדעתו ואת גבורת. Line two has חברת תמרוריו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:d6177c4583ec898c",
+      "text_sha256": "2a86727391acd63929ddd35d37fb1c234f7ab7f04cd59c86429b2153bd0e0bdc",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000022.png",
+        "sha256": "a0a73bfc349310144a30a948e1b3675eee9849f5040dfcc1b7b23f405718c456"
+      },
+      "rationale": "The top line ends לתקומת and the last reads המתים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:661a622502a6f505",
+      "text_sha256": "885329ef0739a34f6cafea4b72b33df9b22811666a2a21db948e697746a19886",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "Only one גם appears before אחז את־אשר בה. The joins read כי־מעת and או־כי־עת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:9ac1e814392cc9fe",
+      "text_sha256": "885329ef0739a34f6cafea4b72b33df9b22811666a2a21db948e697746a19886",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "Only one גם appears before אחז את־אשר בה. The joins read כי־מעת and או־כי־עת. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:7e26a0a6c4a45f64",
+      "text_sha256": "88f846179024fea60c9088731ee972c31f35c9ec1f8853efa3a2625a3d85d6f2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The opening is אחי אינני חשב. A join links כי to אשר across lines. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:ff77e8e94bf7e61e",
+      "text_sha256": "88f846179024fea60c9088731ee972c31f35c9ec1f8853efa3a2625a3d85d6f2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The opening is אחי אינני חשב. A join links כי to אשר across lines. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:89151fe9b407d1a4",
+      "text_sha256": "aaa8427e6b18fac9c36d18a3a5e303451e1b88ad1fa668cffbc9f5935e3fcf68",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The first line reads ורץ אנכי למטרה ולנס. The third joins ממעל־בישוע. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:d67633747ba4661a",
+      "text_sha256": "aaa8427e6b18fac9c36d18a3a5e303451e1b88ad1fa668cffbc9f5935e3fcf68",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The first line reads ורץ אנכי למטרה ולנס. The third joins ממעל־בישוע. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:314731bb59091871",
+      "text_sha256": "d30bd28b1823dd17891de90b956cce7e7ff61efbee118c2aef0b4a066b43a857",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The middle line reads בזאת נחכם ואם מאומה אחרת. The third begins תחכמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:d5a730c649f60347",
+      "text_sha256": "d30bd28b1823dd17891de90b956cce7e7ff61efbee118c2aef0b4a066b43a857",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The middle line reads בזאת נחכם ואם מאומה אחרת. The third begins תחכמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:fbbbcd9e83451028",
+      "text_sha256": "125fa9f8977ac3e33cfe70f3ddad5faaa13c8afbf59f4a8bf661d770ceb8e306",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The first line opens לכן אשר נגיע. The second ends ולחכם יחד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:5bfd78b7998c523e",
+      "text_sha256": "125fa9f8977ac3e33cfe70f3ddad5faaa13c8afbf59f4a8bf661d770ceb8e306",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The first line opens לכן אשר נגיע. The second ends ולחכם יחד. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:0541c748a1d0cd64",
+      "text_sha256": "89e37f3a56c28de48edbb18990032da34370f0839e952a0c69cc1d9e785b6475",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The second line has השגיחו והתבוננו אליהם. The third has אשר כן מתהלכים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:c6d12385e39f306a",
+      "text_sha256": "89e37f3a56c28de48edbb18990032da34370f0839e952a0c69cc1d9e785b6475",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000024.png",
+        "sha256": "458dffef45d9c0e82dc9832e3762913ec4c530e0088a515d2ef8df5e2d9b0a5f"
+      },
+      "rationale": "The second line has השגיחו והתבוננו אליהם. The third has אשר כן מתהלכים. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:d9e4e388b224b942",
+      "text_sha256": "286600ce7121fe72679afb176aeecff2bca32d869659bf512df966e751d9761f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000026.png",
+        "sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476"
+      },
+      "rationale": "The first line joins כי־רבים. The last line has ואויבי צלב המשיח המה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:7be5daacf821628d",
+      "text_sha256": "286600ce7121fe72679afb176aeecff2bca32d869659bf512df966e751d9761f",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000026.png",
+        "sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476"
+      },
+      "rationale": "The first line joins כי־רבים. The last line has ואויבי צלב המשיח המה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:ba4c86d90c5a1c98",
+      "text_sha256": "b6a02a9ee8807de4288a8c5f3ecf561b794f028f899966db6d057e0927d6720e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000026.png",
+        "sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476"
+      },
+      "rationale": "The second line reads ואלהיהם הבטן וכבודם לבשתם and the fourth ends יחכמו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:b3c5fc7500ba30cc",
+      "text_sha256": "fb42f883b699a8c9783de1474f856a419467b29c6b1bb9934bf1d76b93e42f95",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000026.png",
+        "sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476"
+      },
+      "rationale": "The first line joins כי־עיר and the second ends את־ before מושיענו. The middle letters after עיר are faint. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:e9b7433a789101d2",
+      "text_sha256": "933bd63286f35f441f39472c772d91c819bca4ae92d57240c1c8998ce94b3b1f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000026.png",
+        "sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476"
+      },
+      "rationale": "Line two starts להיותה להדמות לגוית. The first גוית is faint. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:d14c765e02c07121",
+      "text_sha256": "298d8e47ede7d4578dd9e4b29adab8b4c6fba35481582db47190aa883f0ed71c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000026.png",
+        "sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476"
+      },
+      "rationale": "The first line has על־כן אחי אהובי אנשי and the last ends ידידי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:798a34bddf842ea5",
+      "text_sha256": "c904f61e227a128fdc9cc212f53eec413e66b7fad5b30049a272cf8dfb9a6401",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000026.png",
+        "sha256": "bc9764f45caca982feb4e354da23d8378b817227cacac7d7a90c5c1519580476"
+      },
+      "rationale": "The first line has שאל אני before ולסונטיכא. The second ends לחכם יחד. The first name is faint. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:7db605560dac48c7",
+      "text_sha256": "ad0b68dd13e321ebc8a772fd5ae91bd81e4cd24d1708588be91de82ca7f0d6a9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The second line has בעל־בריתי ובר־אמי עזרה נא. The fourth reads עמי ועם־קלימיס ועם עוזרי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:cb690bef75e0232e",
+      "text_sha256": "ad0b68dd13e321ebc8a772fd5ae91bd81e4cd24d1708588be91de82ca7f0d6a9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The second line has בעל־בריתי ובר־אמי עזרה נא. The fourth reads עמי ועם־קלימיס ועם עוזרי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:4eb3624530d034cb",
+      "text_sha256": "550dff366a8c28290e0cbe4a6d83fee51648f1862ce7a25caed583d892b2d559",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The first line ends ועוד. The last two words read אמר שמחו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:4170e7fa429564b8",
+      "text_sha256": "550dff366a8c28290e0cbe4a6d83fee51648f1862ce7a25caed583d892b2d559",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The first line ends ועוד. The last two words read אמר שמחו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:550881681816b042",
+      "text_sha256": "98a07d1424c56fab8b9a0bef1f74b5a2b19be29f69033007cea4da09dddd22e5",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The middle word on line one reads תודע before לכל־האדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:c1a550b64c619cd7",
+      "text_sha256": "98a07d1424c56fab8b9a0bef1f74b5a2b19be29f69033007cea4da09dddd22e5",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The middle word on line one reads תודע before לכל־האדם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:36e937b0211077de",
+      "text_sha256": "f22a0c1dfc3cf7d80033ecaa84db1734119f4e8d150936b3d1537f3993750190",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The first line ends ואל תוגיון with faint internal letters. The second reads נפשכם כי־אם בכל־תפלה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:00fd0f09fdf11226",
+      "text_sha256": "3732b6ce43b1174249e8343bb190b1c585da1946406908785dbdf51ff636e9fb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The second line has על־כל־שכל ותבונה יצור את־ before לבותיכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:0a653d4b5c7dbbd5",
+      "text_sha256": "3732b6ce43b1174249e8343bb190b1c585da1946406908785dbdf51ff636e9fb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The second line has על־כל־שכל ותבונה יצור את־ before לבותיכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:33158209bd80f0a3",
+      "text_sha256": "d6f569de766837b00dee4c329039734360c28f7bc2f277e0403917a4549dd2b8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The second line ends קדושים דודים and the next has אשר לברכה או־אם־מעשה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:8fea0171aaf9bf51",
+      "text_sha256": "d6f569de766837b00dee4c329039734360c28f7bc2f277e0403917a4549dd2b8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000028.png",
+        "sha256": "f944639e01b847a814af70294b817873bd196d05b6aa9a873de7b4df3c45888c"
+      },
+      "rationale": "The second line ends קדושים דודים and the next has אשר לברכה או־אם־מעשה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:1686dd5cf0f346bd",
+      "text_sha256": "24fedb5da9ac9d7db48843a0c58995e20fb5c408e58dbdeaa9c6b291ed4c4877",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The second line ends בי אותם. The fourth line reads עמכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:85f01af8bb412c1d",
+      "text_sha256": "24fedb5da9ac9d7db48843a0c58995e20fb5c408e58dbdeaa9c6b291ed4c4877",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The second line ends בי אותם. The fourth line reads עמכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:7be0cfdb59f2ed11",
+      "text_sha256": "82c6bc3b234b4d43bfbcafcbd80a55101fcc9b23d3b9906a4fe8228c125a589b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "Two מאד are printed. The second line ends פרחתם and the next has להבין על־דלתי אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:c747670cda85b34d",
+      "text_sha256": "82c6bc3b234b4d43bfbcafcbd80a55101fcc9b23d3b9906a4fe8228c125a589b",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The print repeats מאד מאד on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "00826.jpg",
+        "sha256": "e5ca3984fe41a4a11a5d92535f0b7c31e156259e6ddeb71f4a1426b60b23fb1f"
+      }
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:1b3bd54f282d7a9b",
+      "text_sha256": "82c6bc3b234b4d43bfbcafcbd80a55101fcc9b23d3b9906a4fe8228c125a589b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "Two מאד are printed. The second line ends פרחתם and the next has להבין על־דלתי אשר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:f5266d47e676d50c",
+      "text_sha256": "cc04ee8b37c519226803f3bc796ee300ebe6afce3ce8e5a49c110a58bce4009e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The first line joins כי־על־חסרון and the last reads להיות למדי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:41ca359c89267910",
+      "text_sha256": "cc04ee8b37c519226803f3bc796ee300ebe6afce3ce8e5a49c110a58bce4009e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The first line joins כי־על־חסרון and the last reads להיות למדי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:531ef535dccd40bc",
+      "text_sha256": "162a926c6ec9c7e5f7dbb0e387de0f1205970736884a524dd26de9042f557a22",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The second line starts וידעתי גם להותיר and the last has ולחסר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:62cae071e2606948",
+      "text_sha256": "162a926c6ec9c7e5f7dbb0e387de0f1205970736884a524dd26de9042f557a22",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The second line starts וידעתי גם להותיר and the last has ולחסר. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:00f7d890c0d0abad",
+      "text_sha256": "eb9947912f40aab0094ba270cb44161c773e090fddd74c361a5364409785b492",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The first line reads את־כל דברים אוכל להכיל. The second ends כח במשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:97d29815f74cd348",
+      "text_sha256": "eb9947912f40aab0094ba270cb44161c773e090fddd74c361a5364409785b492",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The first line reads את־כל דברים אוכל להכיל. The second ends כח במשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:8a3d0079bdc8b021",
+      "text_sha256": "24ab4169321df51fa750c1a57c1b14c2fe2eb0afb4c5c7b224247863b144d846",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The first line ends כי־ and the second starts התחברתם עם מצוקתי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:6fd91e306f94b292",
+      "text_sha256": "24ab4169321df51fa750c1a57c1b14c2fe2eb0afb4c5c7b224247863b144d846",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000030.png",
+        "sha256": "cbdae97885192e0d6cbb0047c628f327743c92a15ea40aab80a49422c1fb8dfb"
+      },
+      "rationale": "The first line ends כי־ and the second starts התחברתם עם מצוקתי. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:68aab57b61994bb8",
+      "text_sha256": "93dbc5062582af9919a3538edd40db5e352914023c25578fc411f62843f7302a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "The third line has יצאתי מכתים עדה לא אחת. The last reads כי־אם אתם לבדכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:0bef4343f45e8fd5",
+      "text_sha256": "93dbc5062582af9919a3538edd40db5e352914023c25578fc411f62843f7302a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "The third line has יצאתי מכתים עדה לא אחת. The last reads כי־אם אתם לבדכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:673bea518a68c7b7",
+      "text_sha256": "90914b4b0508d1c316807971ec809d01bcd8c0365f5810b1d9ab6fca2c4a8e81",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "The opening runs directly from כי־גם to בתסלוניקי. אתם לבדכם belongs to the previous verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:becd13a6447fee55",
+      "text_sha256": "90914b4b0508d1c316807971ec809d01bcd8c0365f5810b1d9ab6fca2c4a8e81",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "The opening runs directly from כי־גם to בתסלוניקי. אתם לבדכם belongs to the previous verse. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:42bc9fa849cd2eca",
+      "text_sha256": "e96a0a8abe6f41415adc295e6b6201d9b65251707ec3675f027d027c4e3945fe",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "Both instances of מבקש אני appear. The last line has פרי אשר יותיר לחשבונכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:f1aa32073e793c89",
+      "text_sha256": "e96a0a8abe6f41415adc295e6b6201d9b65251707ec3675f027d027c4e3945fe",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "Both instances of מבקש אני appear. The last line has פרי אשר יותיר לחשבונכם. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:f8c15f775dfecb44",
+      "text_sha256": "321231eb2e9e29070776db95e01f0e31b1cef552ef4dd2522a42f37500929231",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "The fourth line has a single לריח before ניחח לזבח נרצה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:08517ed839ed51ed",
+      "text_sha256": "321231eb2e9e29070776db95e01f0e31b1cef552ef4dd2522a42f37500929231",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "The fourth line has a single לריח before ניחח לזבח נרצה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:28f3e798717934ce",
+      "text_sha256": "7079f1dcd255af456572622cf8a3fbb27f6af973baa3325686d77cb545c65c6b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "There is a space after את־כל before צרככם. The second line has בכבוד בישוע המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:54b4a7bea6a76f06",
+      "text_sha256": "7079f1dcd255af456572622cf8a3fbb27f6af973baa3325686d77cb545c65c6b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "There is a space after את־כל before צרככם. The second line has בכבוד בישוע המשיח. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 20,
+      "finding_id": "hutter:6541bd87c60c643d",
+      "text_sha256": "3ecee7d1f0316f4a166ce6a76416fa93a361fb320b2bc28e940124812da95f4e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000032.png",
+        "sha256": "4292b5cfa016d2aac123bdfb2e734472c4ae4dbb9013a3d80e9ae151cbad7cd2"
+      },
+      "rationale": "The first line ends הכבוד. The second reads לעולמי עולמים אמן. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:298684b1a97464dd",
+      "text_sha256": "18bce89acb7bc699242b106f4e5d913dbc24cfa0532850c9499d971c64b91f2f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000034.png",
+        "sha256": "1c9d3cc3c9ca2582cfafb3cfc53091f34fb436aa1235dcbd5d36ad017a363ab4"
+      },
+      "rationale": "The first line ends בשמי and the next begins לשלום בישוע המשיח שאלו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "finding_id": "hutter:426c9ee62eb47ca0",
+      "text_sha256": "18bce89acb7bc699242b106f4e5d913dbc24cfa0532850c9499d971c64b91f2f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000034.png",
+        "sha256": "1c9d3cc3c9ca2582cfafb3cfc53091f34fb436aa1235dcbd5d36ad017a363ab4"
+      },
+      "rationale": "The first line ends בשמי and the next begins לשלום בישוע המשיח שאלו. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 22,
+      "finding_id": "hutter:333f9735385bd779",
+      "text_sha256": "b731225d87d0c775a8c0eae78112a74b750f8346318f12c162cf0b0320543761",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000034.png",
+        "sha256": "1c9d3cc3c9ca2582cfafb3cfc53091f34fb436aa1235dcbd5d36ad017a363ab4"
+      },
+      "rationale": "The initial join crosses to הקדשים before ועל־יתר. The last line has הקיסר המה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 22,
+      "finding_id": "hutter:4388a0f8fb6abb70",
+      "text_sha256": "b731225d87d0c775a8c0eae78112a74b750f8346318f12c162cf0b0320543761",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000034.png",
+        "sha256": "1c9d3cc3c9ca2582cfafb3cfc53091f34fb436aa1235dcbd5d36ad017a363ab4"
+      },
+      "rationale": "The initial join crosses to הקדשים before ועל־יתר. The last line has הקיסר המה. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 23,
+      "finding_id": "hutter:bffb28aa7cbc09b4",
+      "text_sha256": "fe6647cd2d5daa294992f07d509086cf2f2fa40d51eefb4138c9613a268ad52d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000034.png",
+        "sha256": "1c9d3cc3c9ca2582cfafb3cfc53091f34fb436aa1235dcbd5d36ad017a363ab4"
+      },
+      "rationale": "The opening reads החננה אדנינו. The double diamonds after אמן separate the colophon. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 23,
+      "finding_id": "hutter:ac7e0e7e22f5f685",
+      "text_sha256": "fe6647cd2d5daa294992f07d509086cf2f2fa40d51eefb4138c9613a268ad52d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/philippians/000034.png",
+        "sha256": "1c9d3cc3c9ca2582cfafb3cfc53091f34fb436aa1235dcbd5d36ad017a363ab4"
+      },
+      "rationale": "The opening reads החננה אדנינו. The double diamonds after אמן separate the colophon. The pointing remains unverified.",
+      "disposition": "blocked"
+    }
+  ]
+}

@@ -10,16 +10,10 @@ import {
 	isGreekBesorahEnabled,
 	type ScriptureSourceLanguage,
 } from "../../../../shared/greekBesorah";
-import {
-	cleanGreekSurfaceText,
-	cleanLexicalText,
-} from "../../../../shared/greekText";
+import { cleanGreekSurfaceText } from "../../../../shared/greekText";
 import { joinHebrewPrefixSlashes } from "../../../../shared/hebrewText";
 import { instanceSurface } from "../../../../shared/instanceSurface";
-import {
-	mapLexiconDefinitions,
-	structureMappedDefinitions,
-} from "../../../../shared/lexiconAssets";
+import { greekWordEntryResponse, type GreekLexiconEntry } from "../../../../shared/wordEntryResponse";
 import {
 	besBookAssetPath,
 	besorahChapterAssetPath,
@@ -1449,34 +1443,6 @@ type GreekChapterPayload = {
 	}>;
 };
 
-type GreekDefinition = {
-	short?: string | null;
-	fuller?: string | null;
-	source?: string;
-	review_status?: "approved" | "imported" | "draft" | "blocked";
-	license?: string;
-};
-
-type GreekLexiconEntry = {
-	derivation?: string;
-	gloss?: { fr?: string };
-	strong: string;
-	lemma: string;
-	translit_en?: string;
-	translit_es?: string;
-	translit_he?: string;
-	definitions?: Partial<Record<"en" | "es" | "he" | "fr", GreekDefinition>>;
-	occurrences_count?: number;
-	instances?: Array<{
-		book: string;
-		chapter: number;
-		verse?: number | null;
-		verse_id?: string;
-		index: number;
-		text?: string;
-	}>;
-};
-
 const greekManifestPromises = new Map<string, Promise<GreekReleaseManifest>>();
 const greekLexiconPromises = new Map<
 	string,
@@ -1663,82 +1629,11 @@ export const loadGreekLexiconEntry = async (
 	]);
 	const entry = lexicon[strong] ?? lexicon[family];
 	if (!entry) return null;
-	const localized = entry.definitions?.[language];
-	const english = entry.definitions?.en;
-	const usable = (definition?: GreekDefinition) =>
-		Boolean(definition?.short || definition?.fuller);
-	const merged: DefinitionItem[] = mapLexiconDefinitions(
-		customAsset?.definitions,
-		language,
-	);
-	const frenchGloss = language === "fr" ? entry.gloss?.fr?.trim() : undefined;
-	let selected = localized;
-	if (!usable(selected)) {
-		if (frenchGloss) {
-			selected = { short: frenchGloss, source: "gloss" };
-		} else if (language !== "fr" || !merged.length) {
-			selected = english;
-		}
-	}
-	if (selected?.short) {
-		merged.push({
-			language: selected === english ? "en" : language,
-			license: selected.license,
-			review_status: selected.review_status,
-			role: "short",
-			source: selected.source ?? "stepbible-tbesg",
-			text: cleanLexicalText(selected.short),
-		});
-	}
-	if (selected?.fuller && selected.fuller !== selected.short) {
-		merged.push({
-			language: selected === english ? "en" : language,
-			license: selected.license,
-			review_status: selected.review_status,
-			role: "fuller",
-			source: selected.source ?? "stepbible-tbesg",
-			text: cleanLexicalText(selected.fuller),
-		});
-	}
-	const structured = structureMappedDefinitions(merged);
-	const inlineInstances = entry.instances ?? [];
-	const surface = instanceSurface({
-		instance_total: entry.occurrences_count,
-		instances: inlineInstances.map((instance) => ({
-			...instance,
-			verse: instance.verse ?? undefined,
-		})),
-	});
 	return {
-		definitions: structured.gloss,
+		...greekWordEntryResponse(entry, strong, language, customAsset),
 		edition: "sblgnt",
-		derivation: entry.derivation ?? customAsset?.derivation,
-		full_definition: selected?.fuller
-			? cleanLexicalText(selected.fuller)
-			: undefined,
-		fuller_definitions:
-			structured.fuller.length > 0 ? structured.fuller : undefined,
-		gloss: structured.gloss,
-		greek: entry.lemma,
-		has_instances_asset: inlineInstances.length === 0,
-		instances: surface.instances,
-		lemma: entry.lemma,
-		lemma_translit_en: entry.translit_en,
-		lemma_translit_es: entry.translit_es,
-		lemma_translit_he: entry.translit_he,
-		occurrences_count: surface.total,
+		has_instances_asset: !entry.instances?.length,
 		revision,
-		senses: structured.senses.length > 0 ? structured.senses : undefined,
-		short_meaning: selected?.short
-			? cleanLexicalText(selected.short)
-			: undefined,
-		source_language: "greek",
-		strong_number: entry.strong,
-		study_definitions:
-			structured.study.length > 0 ? structured.study : undefined,
-		translit_en: entry.translit_en,
-		translit_es: entry.translit_es,
-		translit_he: entry.translit_he,
 	};
 };
 

@@ -1,4 +1,4 @@
-import type { BookGlosses, Glosses } from "@davar/shared/interlinear";
+import { type BookGlosses, type Glosses, occurrenceGloss } from "@davar/shared/interlinear";
 import { interlinearBookPath, interlinearGlossesPath } from "@davar/shared/staticDataPaths";
 import { type FrenchEdition, requestFrenchBook, frenchVerses, frenchTitle } from "@davar/shared/frenchReader";
 import { staticDataRequest } from "@/src/services/api";
@@ -120,17 +120,6 @@ export const VerseDetailContent = () => {
   );
   const isConnected = useAppStore((state: AppState) => state.isConnected);
   const interlinear = useAppStore((state) => state.interlinear);
-  const [loadedGlosses, setLoadedGlosses] = useState<Glosses>();
-  const showGlosses = interlinear && !translationOnly;
-  useEffect(() => {
-    if (showGlosses && !loadedGlosses) {
-      void staticDataRequest<Glosses>(interlinearGlossesPath()).then(
-        setLoadedGlosses,
-        () => setLoadedGlosses(undefined),
-      );
-    }
-  }, [showGlosses, loadedGlosses, isConnected]);
-
   const DEFAULT_VERSE_ID = "genesis-1-1";
   const normalizeVerseId = (value?: string | null) => {
     if (!value) return DEFAULT_VERSE_ID;
@@ -238,8 +227,27 @@ export const VerseDetailContent = () => {
   );
   const isBesorah = bookMeta?.section === "besorah";
 
-  const glossBook = showGlosses && bookMeta?.id === bookId &&
-    (!isBesorah || verse?.sourceLanguage === "greek") ? bookId : undefined;
+  const [selectedWord, setSelectedWord] = useState<
+    DisplayVerse["words"][number] | null
+  >(null);
+  const [selectedWordVerseId, setSelectedWordVerseId] = useState<string | null>(
+    null,
+  );
+  const supportsGlosses = bookMeta?.id === bookId &&
+    (!isBesorah || verse?.sourceLanguage === "greek");
+  const [loadedGlosses, setLoadedGlosses] = useState<Glosses>();
+  const showGlosses = supportsGlosses && interlinear && !translationOnly;
+  useEffect(() => {
+    if (showGlosses && !loadedGlosses) {
+      void staticDataRequest<Glosses>(interlinearGlossesPath()).then(
+        setLoadedGlosses,
+        () => setLoadedGlosses(undefined),
+      );
+    }
+  }, [showGlosses, loadedGlosses, isConnected]);
+
+  const needsCardGloss = interlinear && supportsGlosses && selectedWord && language !== "he";
+  const glossBook = showGlosses || needsCardGloss ? bookId : undefined;
   const [context, setContext] = useState<{ name: string; book: BookGlosses }>();
   useEffect(() => {
     if (!glossBook) return;
@@ -256,10 +264,19 @@ export const VerseDetailContent = () => {
       active = false;
     };
   }, [glossBook, isConnected]);
+  const bookGlosses = context?.name === glossBook ? context?.book : undefined;
+  const selectedVerse = needsCardGloss && bookGlosses
+    ? chapterVerses.find((item) => item.id === selectedWordVerseId)
+    : undefined;
+  const occurrence = selectedVerse && selectedWord
+    ? bookGlosses?.[`${selectedVerse.sourceChapter}:${selectedVerse.sourceVerse}`]?.[
+        selectedVerse.words.findIndex((item) => item.position === selectedWord.position)
+      ]
+    : undefined;
   const glosses = useMemo(() => showGlosses && loadedGlosses ? {
     fallback: loadedGlosses,
-    book: context && context.name === glossBook ? context.book : undefined,
-  } : undefined, [showGlosses, loadedGlosses, context, glossBook]);
+    book: bookGlosses,
+  } : undefined, [showGlosses, loadedGlosses, bookGlosses]);
 
   const bookVerses = useMemo(() => chapterVerses, [chapterVerses]);
   const orderedVerses = useMemo(
@@ -320,12 +337,6 @@ export const VerseDetailContent = () => {
   );
   const sheetRef = useRef<BottomSheetMethods>(null!);
   const navigationSheetRef = useRef<NavigationSheetMethods>(null!);
-  const [selectedWord, setSelectedWord] = useState<
-    (typeof orderedVerses)[number]["words"][number] | null
-  >(null);
-  const [selectedWordVerseId, setSelectedWordVerseId] = useState<string | null>(
-    null,
-  );
   const pillVisibility = useRef(new Animated.Value(1)).current;
   const [pillVisible, setPillVisible] = useState(true);
   const [swipeHintCount, setSwipeHintCount] = useState(0);
@@ -1044,8 +1055,10 @@ export const VerseDetailContent = () => {
         </View>
       </SafeAreaView>
       <WordAnalysisBottomSheet
+        readingMode={interlinear && supportsGlosses ? "interlinear" : "normal"}
         ref={sheetRef}
         word={selectedWord}
+        contextualGloss={occurrenceGloss(occurrence, language)}
         currentVerseId={selectedWordVerseId ?? effectiveVerseId}
         isBesorah={isBesorah}
         onClosed={handleSheetClosed}

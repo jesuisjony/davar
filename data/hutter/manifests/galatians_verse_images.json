@@ -31,7 +31,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:427-1979",
-        "cut_lines:642,932,1194,1472,1670"
+        "cut_lines:642,932,1194,1472,1670",
+        "manual_cut_override:642,932,1120,1380,1570"
       ]
     },
     {
@@ -60,7 +61,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:427-1979",
-        "cut_lines:642,932,1194,1472,1670"
+        "cut_lines:642,932,1194,1472,1670",
+        "manual_cut_override:642,932,1120,1380,1570"
       ]
     },
     {
@@ -74,7 +76,7 @@
         "left": 97,
         "top": 914,
         "right": 653,
-        "bottom": 1212
+        "bottom": 1138
       },
       "status": "cropped",
       "notes": [
@@ -89,7 +91,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:427-1979",
-        "cut_lines:642,932,1194,1472,1670"
+        "cut_lines:642,932,1194,1472,1670",
+        "manual_cut_override:642,932,1120,1380,1570"
       ]
     },
     {
@@ -101,9 +104,9 @@
       "output_image": "data/hutter/verse_images/galatians/001_004_000002.png",
       "crop_box": {
         "left": 97,
-        "top": 1176,
+        "top": 1102,
         "right": 653,
-        "bottom": 1490
+        "bottom": 1398
       },
       "status": "cropped",
       "notes": [
@@ -118,7 +121,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:427-1979",
-        "cut_lines:642,932,1194,1472,1670"
+        "cut_lines:642,932,1194,1472,1670",
+        "manual_cut_override:642,932,1120,1380,1570"
       ]
     },
     {
@@ -130,9 +134,9 @@
       "output_image": "data/hutter/verse_images/galatians/001_005_000002.png",
       "crop_box": {
         "left": 97,
-        "top": 1454,
+        "top": 1362,
         "right": 653,
-        "bottom": 1688
+        "bottom": 1588
       },
       "status": "cropped",
       "notes": [
@@ -147,7 +151,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:427-1979",
-        "cut_lines:642,932,1194,1472,1670"
+        "cut_lines:642,932,1194,1472,1670",
+        "manual_cut_override:642,932,1120,1380,1570"
       ]
     },
     {
@@ -159,7 +164,7 @@
       "output_image": "data/hutter/verse_images/galatians/001_006_000002.png",
       "crop_box": {
         "left": 97,
-        "top": 1652,
+        "top": 1552,
         "right": 653,
         "bottom": 1997
       },
@@ -177,6 +182,7 @@
         "whitespace_threshold:18",
         "content_y:427-1979",
         "cut_lines:642,932,1194,1472,1670",
+        "manual_cut_override:642,932,1120,1380,1570",
         "Verse 6: The word 'קְרָאֲאֶתְכֶם' appears to have a double Aleph which is unusual. Transcribed as visible."
       ]
     },
@@ -205,7 +211,8 @@
         "dark_threshold:160",
         "whitespace_threshold:35",
         "content_y:59-1997",
-        "cut_lines:370,735,1054,1320,1697"
+        "cut_lines:370,735,1054,1320,1697",
+        "manual_cut_override:370,735,1054,1430,1697"
       ]
     },
     {
@@ -233,7 +240,8 @@
         "dark_threshold:160",
         "whitespace_threshold:35",
         "content_y:59-1997",
-        "cut_lines:370,735,1054,1320,1697"
+        "cut_lines:370,735,1054,1320,1697",
+        "manual_cut_override:370,735,1054,1430,1697"
       ]
     },
     {
@@ -261,7 +269,8 @@
         "dark_threshold:160",
         "whitespace_threshold:35",
         "content_y:59-1997",
-        "cut_lines:370,735,1054,1320,1697"
+        "cut_lines:370,735,1054,1320,1697",
+        "manual_cut_override:370,735,1054,1430,1697"
       ]
     },
     {
@@ -275,7 +284,7 @@
         "left": 111,
         "top": 1036,
         "right": 816,
-        "bottom": 1338
+        "bottom": 1448
       },
       "status": "cropped",
       "notes": [
@@ -289,7 +298,8 @@
         "dark_threshold:160",
         "whitespace_threshold:35",
         "content_y:59-1997",
-        "cut_lines:370,735,1054,1320,1697"
+        "cut_lines:370,735,1054,1320,1697",
+        "manual_cut_override:370,735,1054,1430,1697"
       ]
     },
     {
@@ -301,7 +311,7 @@
       "output_image": "data/hutter/verse_images/galatians/001_011_000004.png",
       "crop_box": {
         "left": 111,
-        "top": 1302,
+        "top": 1412,
         "right": 816,
         "bottom": 1715
       },
@@ -317,7 +327,8 @@
         "dark_threshold:160",
         "whitespace_threshold:35",
         "content_y:59-1997",
-        "cut_lines:370,735,1054,1320,1697"
+        "cut_lines:370,735,1054,1320,1697",
+        "manual_cut_override:370,735,1054,1430,1697"
       ]
     },
     {
@@ -345,7 +356,8 @@
         "dark_threshold:160",
         "whitespace_threshold:35",
         "content_y:59-1997",
-        "cut_lines:370,735,1054,1320,1697"
+        "cut_lines:370,735,1054,1320,1697",
+        "manual_cut_override:370,735,1054,1430,1697"
       ]
     },
     {
@@ -359,7 +371,7 @@
         "left": 69,
         "top": 41,
         "right": 619,
-        "bottom": 341
+        "bottom": 443
       },
       "status": "cropped",
       "notes": [
@@ -373,7 +385,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:59-1987",
-        "cut_lines:323,611,867,1152,1436,1726"
+        "cut_lines:323,611,867,1152,1436,1726",
+        "manual_cut_override:425,710,970,1152,1436,1726"
       ]
     },
     {
@@ -385,9 +398,9 @@
       "output_image": "data/hutter/verse_images/galatians/001_014_000006.png",
       "crop_box": {
         "left": 69,
-        "top": 305,
+        "top": 407,
         "right": 619,
-        "bottom": 629
+        "bottom": 728
       },
       "status": "cropped",
       "notes": [
@@ -401,7 +414,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:59-1987",
-        "cut_lines:323,611,867,1152,1436,1726"
+        "cut_lines:323,611,867,1152,1436,1726",
+        "manual_cut_override:425,710,970,1152,1436,1726"
       ]
     },
     {
@@ -413,9 +427,9 @@
       "output_image": "data/hutter/verse_images/galatians/001_015_000006.png",
       "crop_box": {
         "left": 69,
-        "top": 593,
+        "top": 692,
         "right": 619,
-        "bottom": 885
+        "bottom": 988
       },
       "status": "cropped",
       "notes": [
@@ -429,7 +443,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:59-1987",
-        "cut_lines:323,611,867,1152,1436,1726"
+        "cut_lines:323,611,867,1152,1436,1726",
+        "manual_cut_override:425,710,970,1152,1436,1726"
       ]
     },
     {
@@ -441,7 +456,7 @@
       "output_image": "data/hutter/verse_images/galatians/001_016_000006.png",
       "crop_box": {
         "left": 69,
-        "top": 849,
+        "top": 952,
         "right": 619,
         "bottom": 1170
       },
@@ -457,7 +472,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:59-1987",
-        "cut_lines:323,611,867,1152,1436,1726"
+        "cut_lines:323,611,867,1152,1436,1726",
+        "manual_cut_override:425,710,970,1152,1436,1726"
       ]
     },
     {
@@ -485,7 +501,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:59-1987",
-        "cut_lines:323,611,867,1152,1436,1726"
+        "cut_lines:323,611,867,1152,1436,1726",
+        "manual_cut_override:425,710,970,1152,1436,1726"
       ]
     },
     {
@@ -513,7 +530,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:59-1987",
-        "cut_lines:323,611,867,1152,1436,1726"
+        "cut_lines:323,611,867,1152,1436,1726",
+        "manual_cut_override:425,710,970,1152,1436,1726"
       ]
     },
     {
@@ -541,7 +559,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:59-1987",
-        "cut_lines:323,611,867,1152,1436,1726"
+        "cut_lines:323,611,867,1152,1436,1726",
+        "manual_cut_override:425,710,970,1152,1436,1726"
       ]
     },
     {
@@ -571,7 +590,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:67-1997",
-        "cut_lines:360,618,911,1186,1457,1729"
+        "cut_lines:360,618,911,1186,1457,1729",
+        "manual_cut_override:360,535,730,1030,1186,1520"
       ]
     },
     {
@@ -585,7 +605,7 @@
         "left": 105,
         "top": 342,
         "right": 655,
-        "bottom": 636
+        "bottom": 553
       },
       "status": "cropped",
       "notes": [
@@ -601,7 +621,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:67-1997",
-        "cut_lines:360,618,911,1186,1457,1729"
+        "cut_lines:360,618,911,1186,1457,1729",
+        "manual_cut_override:360,535,730,1030,1186,1520"
       ]
     },
     {
@@ -613,9 +634,9 @@
       "output_image": "data/hutter/verse_images/galatians/001_022_000008.png",
       "crop_box": {
         "left": 105,
-        "top": 600,
+        "top": 517,
         "right": 655,
-        "bottom": 929
+        "bottom": 748
       },
       "status": "cropped",
       "notes": [
@@ -631,7 +652,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:67-1997",
-        "cut_lines:360,618,911,1186,1457,1729"
+        "cut_lines:360,618,911,1186,1457,1729",
+        "manual_cut_override:360,535,730,1030,1186,1520"
       ]
     },
     {
@@ -643,7 +665,38 @@
       "output_image": "data/hutter/verse_images/galatians/001_023_000008.png",
       "crop_box": {
         "left": 105,
-        "top": 893,
+        "top": 712,
+        "right": 655,
+        "bottom": 1048
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:1:20,1:21,1:22,1:23,1:24,2:1,2:2",
+        "page_contains_last_verse:1:24",
+        "image_size:930x2102",
+        "image_luma_mean:196.3",
+        "image_dark_ratio:0.1426",
+        "image_warmth:44.9",
+        "image_quality:yellowed_scan",
+        "hebrew_column:111-649",
+        "analysis_x:149-611",
+        "dark_threshold:160",
+        "whitespace_threshold:12",
+        "content_y:67-1997",
+        "cut_lines:360,618,911,1186,1457,1729",
+        "manual_cut_override:360,535,730,1030,1186,1520"
+      ]
+    },
+    {
+      "book": "galatians",
+      "chapter": 1,
+      "verse": 24,
+      "source_file": "000008.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000008.png",
+      "output_image": "data/hutter/verse_images/galatians/001_024_000008.png",
+      "crop_box": {
+        "left": 105,
+        "top": 1012,
         "right": 655,
         "bottom": 1204
       },
@@ -661,37 +714,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:67-1997",
-        "cut_lines:360,618,911,1186,1457,1729"
-      ]
-    },
-    {
-      "book": "galatians",
-      "chapter": 1,
-      "verse": 24,
-      "source_file": "000008.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000008.png",
-      "output_image": "data/hutter/verse_images/galatians/001_024_000008.png",
-      "crop_box": {
-        "left": 105,
-        "top": 1168,
-        "right": 655,
-        "bottom": 1475
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:1:20,1:21,1:22,1:23,1:24,2:1,2:2",
-        "page_contains_last_verse:1:24",
-        "image_size:930x2102",
-        "image_luma_mean:196.3",
-        "image_dark_ratio:0.1426",
-        "image_warmth:44.9",
-        "image_quality:yellowed_scan",
-        "hebrew_column:111-649",
-        "analysis_x:149-611",
-        "dark_threshold:160",
-        "whitespace_threshold:12",
-        "content_y:67-1997",
-        "cut_lines:360,618,911,1186,1457,1729"
+        "cut_lines:360,618,911,1186,1457,1729",
+        "manual_cut_override:360,535,730,1030,1186,1520"
       ]
     },
     {
@@ -703,9 +727,9 @@
       "output_image": "data/hutter/verse_images/galatians/002_001_000008.png",
       "crop_box": {
         "left": 105,
-        "top": 1439,
+        "top": 1168,
         "right": 655,
-        "bottom": 1747
+        "bottom": 1538
       },
       "status": "cropped",
       "notes": [
@@ -721,7 +745,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:67-1997",
-        "cut_lines:360,618,911,1186,1457,1729"
+        "cut_lines:360,618,911,1186,1457,1729",
+        "manual_cut_override:360,535,730,1030,1186,1520"
       ]
     },
     {
@@ -733,7 +758,7 @@
       "output_image": "data/hutter/verse_images/galatians/002_002_000008.png",
       "crop_box": {
         "left": 105,
-        "top": 1711,
+        "top": 1502,
         "right": 655,
         "bottom": 2015
       },
@@ -751,7 +776,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:67-1997",
-        "cut_lines:360,618,911,1186,1457,1729"
+        "cut_lines:360,618,911,1186,1457,1729",
+        "manual_cut_override:360,535,730,1030,1186,1520"
       ]
     },
     {
@@ -779,7 +805,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:55-1986",
-        "cut_lines:348,693,968,1269,1666"
+        "cut_lines:348,693,968,1269,1666",
+        "manual_cut_override:348,693,968,1370,1666"
       ]
     },
     {
@@ -807,7 +834,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:55-1986",
-        "cut_lines:348,693,968,1269,1666"
+        "cut_lines:348,693,968,1269,1666",
+        "manual_cut_override:348,693,968,1370,1666"
       ]
     },
     {
@@ -835,7 +863,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:55-1986",
-        "cut_lines:348,693,968,1269,1666"
+        "cut_lines:348,693,968,1269,1666",
+        "manual_cut_override:348,693,968,1370,1666"
       ]
     },
     {
@@ -849,7 +878,7 @@
         "left": 81,
         "top": 950,
         "right": 634,
-        "bottom": 1287
+        "bottom": 1388
       },
       "status": "cropped",
       "notes": [
@@ -863,7 +892,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:55-1986",
-        "cut_lines:348,693,968,1269,1666"
+        "cut_lines:348,693,968,1269,1666",
+        "manual_cut_override:348,693,968,1370,1666"
       ]
     },
     {
@@ -875,7 +905,7 @@
       "output_image": "data/hutter/verse_images/galatians/002_007_000010.png",
       "crop_box": {
         "left": 81,
-        "top": 1251,
+        "top": 1352,
         "right": 634,
         "bottom": 1684
       },
@@ -891,7 +921,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:55-1986",
-        "cut_lines:348,693,968,1269,1666"
+        "cut_lines:348,693,968,1269,1666",
+        "manual_cut_override:348,693,968,1370,1666"
       ]
     },
     {
@@ -919,7 +950,8 @@
         "dark_threshold:160",
         "whitespace_threshold:18",
         "content_y:55-1986",
-        "cut_lines:348,693,968,1269,1666"
+        "cut_lines:348,693,968,1269,1666",
+        "manual_cut_override:348,693,968,1370,1666"
       ]
     },
     {
@@ -930,10 +962,10 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000012.png",
       "output_image": "data/hutter/verse_images/galatians/002_009_000012.png",
       "crop_box": {
-        "left": 90,
+        "left": 58,
         "top": 46,
-        "right": 640,
-        "bottom": 470
+        "right": 672,
+        "bottom": 598
       },
       "status": "cropped",
       "notes": [
@@ -943,11 +975,12 @@
         "image_warmth:40.8",
         "image_quality:yellowed_scan",
         "hebrew_column:96-634",
-        "analysis_x:134-518",
+        "analysis_x:107-518",
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:64-1984",
-        "cut_lines:452,853,1200,1604"
+        "cut_lines:452,853,1200,1604",
+        "manual_cut_override:580,853,1200,1604"
       ]
     },
     {
@@ -958,9 +991,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000012.png",
       "output_image": "data/hutter/verse_images/galatians/002_010_000012.png",
       "crop_box": {
-        "left": 90,
-        "top": 434,
-        "right": 640,
+        "left": 58,
+        "top": 562,
+        "right": 672,
         "bottom": 871
       },
       "status": "cropped",
@@ -971,11 +1004,12 @@
         "image_warmth:40.8",
         "image_quality:yellowed_scan",
         "hebrew_column:96-634",
-        "analysis_x:134-518",
+        "analysis_x:107-518",
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:64-1984",
-        "cut_lines:452,853,1200,1604"
+        "cut_lines:452,853,1200,1604",
+        "manual_cut_override:580,853,1200,1604"
       ]
     },
     {
@@ -986,9 +1020,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000012.png",
       "output_image": "data/hutter/verse_images/galatians/002_011_000012.png",
       "crop_box": {
-        "left": 90,
+        "left": 58,
         "top": 835,
-        "right": 640,
+        "right": 672,
         "bottom": 1218
       },
       "status": "cropped",
@@ -999,11 +1033,12 @@
         "image_warmth:40.8",
         "image_quality:yellowed_scan",
         "hebrew_column:96-634",
-        "analysis_x:134-518",
+        "analysis_x:107-518",
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:64-1984",
-        "cut_lines:452,853,1200,1604"
+        "cut_lines:452,853,1200,1604",
+        "manual_cut_override:580,853,1200,1604"
       ]
     },
     {
@@ -1014,9 +1049,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000012.png",
       "output_image": "data/hutter/verse_images/galatians/002_012_000012.png",
       "crop_box": {
-        "left": 90,
+        "left": 58,
         "top": 1182,
-        "right": 640,
+        "right": 672,
         "bottom": 1622
       },
       "status": "cropped",
@@ -1027,11 +1062,12 @@
         "image_warmth:40.8",
         "image_quality:yellowed_scan",
         "hebrew_column:96-634",
-        "analysis_x:134-518",
+        "analysis_x:107-518",
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:64-1984",
-        "cut_lines:452,853,1200,1604"
+        "cut_lines:452,853,1200,1604",
+        "manual_cut_override:580,853,1200,1604"
       ]
     },
     {
@@ -1042,9 +1078,9 @@
       "source_image": "data/hutter/staging/data/images/hebrew_images/galatians/000012.png",
       "output_image": "data/hutter/verse_images/galatians/002_013_000012.png",
       "crop_box": {
-        "left": 90,
+        "left": 58,
         "top": 1586,
-        "right": 640,
+        "right": 672,
         "bottom": 2002
       },
       "status": "cropped",
@@ -1055,11 +1091,12 @@
         "image_warmth:40.8",
         "image_quality:yellowed_scan",
         "hebrew_column:96-634",
-        "analysis_x:134-518",
+        "analysis_x:107-518",
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:64-1984",
-        "cut_lines:452,853,1200,1604"
+        "cut_lines:452,853,1200,1604",
+        "manual_cut_override:580,853,1200,1604"
       ]
     },
     {
@@ -1073,7 +1110,7 @@
         "left": 97,
         "top": 46,
         "right": 652,
-        "bottom": 499
+        "bottom": 588
       },
       "status": "cropped",
       "notes": [
@@ -1087,7 +1124,8 @@
         "dark_threshold:160",
         "whitespace_threshold:31",
         "content_y:64-2002",
-        "cut_lines:481,798,1158,1552"
+        "cut_lines:481,798,1158,1552",
+        "manual_cut_override:570,798,1260,1552"
       ]
     },
     {
@@ -1099,7 +1137,7 @@
       "output_image": "data/hutter/verse_images/galatians/002_015_000014.png",
       "crop_box": {
         "left": 97,
-        "top": 463,
+        "top": 552,
         "right": 652,
         "bottom": 816
       },
@@ -1115,7 +1153,8 @@
         "dark_threshold:160",
         "whitespace_threshold:31",
         "content_y:64-2002",
-        "cut_lines:481,798,1158,1552"
+        "cut_lines:481,798,1158,1552",
+        "manual_cut_override:570,798,1260,1552"
       ]
     },
     {
@@ -1129,7 +1168,7 @@
         "left": 97,
         "top": 780,
         "right": 652,
-        "bottom": 1176
+        "bottom": 1278
       },
       "status": "cropped",
       "notes": [
@@ -1143,7 +1182,8 @@
         "dark_threshold:160",
         "whitespace_threshold:31",
         "content_y:64-2002",
-        "cut_lines:481,798,1158,1552"
+        "cut_lines:481,798,1158,1552",
+        "manual_cut_override:570,798,1260,1552"
       ]
     },
     {
@@ -1155,7 +1195,7 @@
       "output_image": "data/hutter/verse_images/galatians/002_017_000014.png",
       "crop_box": {
         "left": 97,
-        "top": 1140,
+        "top": 1242,
         "right": 652,
         "bottom": 1570
       },
@@ -1171,7 +1211,8 @@
         "dark_threshold:160",
         "whitespace_threshold:31",
         "content_y:64-2002",
-        "cut_lines:481,798,1158,1552"
+        "cut_lines:481,798,1158,1552",
+        "manual_cut_override:570,798,1260,1552"
       ]
     },
     {
@@ -1199,7 +1240,8 @@
         "dark_threshold:160",
         "whitespace_threshold:31",
         "content_y:64-2002",
-        "cut_lines:481,798,1158,1552"
+        "cut_lines:481,798,1158,1552",
+        "manual_cut_override:570,798,1260,1552"
       ]
     },
     {
@@ -1229,7 +1271,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:77-2010",
-        "cut_lines:426,680,1037,1398,1696"
+        "cut_lines:426,680,1037,1398,1696",
+        "manual_cut_override:426,730,1037,1460,1696"
       ]
     },
     {
@@ -1243,7 +1286,7 @@
         "left": 67,
         "top": 408,
         "right": 618,
-        "bottom": 698
+        "bottom": 748
       },
       "status": "cropped",
       "notes": [
@@ -1259,7 +1302,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:77-2010",
-        "cut_lines:426,680,1037,1398,1696"
+        "cut_lines:426,680,1037,1398,1696",
+        "manual_cut_override:426,730,1037,1460,1696"
       ]
     },
     {
@@ -1271,7 +1315,7 @@
       "output_image": "data/hutter/verse_images/galatians/002_021_000016.png",
       "crop_box": {
         "left": 67,
-        "top": 662,
+        "top": 712,
         "right": 618,
         "bottom": 1055
       },
@@ -1289,7 +1333,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:77-2010",
-        "cut_lines:426,680,1037,1398,1696"
+        "cut_lines:426,680,1037,1398,1696",
+        "manual_cut_override:426,730,1037,1460,1696"
       ]
     },
     {
@@ -1303,7 +1348,7 @@
         "left": 67,
         "top": 1019,
         "right": 618,
-        "bottom": 1416
+        "bottom": 1478
       },
       "status": "cropped",
       "notes": [
@@ -1319,7 +1364,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:77-2010",
-        "cut_lines:426,680,1037,1398,1696"
+        "cut_lines:426,680,1037,1398,1696",
+        "manual_cut_override:426,730,1037,1460,1696"
       ]
     },
     {
@@ -1331,7 +1377,7 @@
       "output_image": "data/hutter/verse_images/galatians/003_002_000016.png",
       "crop_box": {
         "left": 67,
-        "top": 1380,
+        "top": 1442,
         "right": 618,
         "bottom": 1714
       },
@@ -1349,7 +1395,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:77-2010",
-        "cut_lines:426,680,1037,1398,1696"
+        "cut_lines:426,680,1037,1398,1696",
+        "manual_cut_override:426,730,1037,1460,1696"
       ]
     },
     {
@@ -1379,7 +1426,8 @@
         "dark_threshold:160",
         "whitespace_threshold:23",
         "content_y:77-2010",
-        "cut_lines:426,680,1037,1398,1696"
+        "cut_lines:426,680,1037,1398,1696",
+        "manual_cut_override:426,730,1037,1460,1696"
       ]
     },
     {
@@ -1604,7 +1652,7 @@
         "left": 128,
         "top": 51,
         "right": 702,
-        "bottom": 370
+        "bottom": 418
       },
       "status": "cropped",
       "notes": [
@@ -1618,7 +1666,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:69-1999",
-        "cut_lines:352,704,1057,1392,1751"
+        "cut_lines:352,704,1057,1392,1751",
+        "manual_cut_override:400,704,1057,1280,1550"
       ]
     },
     {
@@ -1630,7 +1679,7 @@
       "output_image": "data/hutter/verse_images/galatians/003_012_000020.png",
       "crop_box": {
         "left": 128,
-        "top": 334,
+        "top": 382,
         "right": 702,
         "bottom": 722
       },
@@ -1646,7 +1695,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:69-1999",
-        "cut_lines:352,704,1057,1392,1751"
+        "cut_lines:352,704,1057,1392,1751",
+        "manual_cut_override:400,704,1057,1280,1550"
       ]
     },
     {
@@ -1674,7 +1724,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:69-1999",
-        "cut_lines:352,704,1057,1392,1751"
+        "cut_lines:352,704,1057,1392,1751",
+        "manual_cut_override:400,704,1057,1280,1550"
       ]
     },
     {
@@ -1688,7 +1739,7 @@
         "left": 128,
         "top": 1039,
         "right": 702,
-        "bottom": 1410
+        "bottom": 1298
       },
       "status": "cropped",
       "notes": [
@@ -1702,7 +1753,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:69-1999",
-        "cut_lines:352,704,1057,1392,1751"
+        "cut_lines:352,704,1057,1392,1751",
+        "manual_cut_override:400,704,1057,1280,1550"
       ]
     },
     {
@@ -1714,9 +1766,9 @@
       "output_image": "data/hutter/verse_images/galatians/003_015_000020.png",
       "crop_box": {
         "left": 128,
-        "top": 1374,
+        "top": 1262,
         "right": 702,
-        "bottom": 1769
+        "bottom": 1568
       },
       "status": "cropped",
       "notes": [
@@ -1730,7 +1782,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:69-1999",
-        "cut_lines:352,704,1057,1392,1751"
+        "cut_lines:352,704,1057,1392,1751",
+        "manual_cut_override:400,704,1057,1280,1550"
       ]
     },
     {
@@ -1742,9 +1795,9 @@
       "output_image": "data/hutter/verse_images/galatians/003_016_000020.png",
       "crop_box": {
         "left": 128,
-        "top": 1733,
+        "top": 1532,
         "right": 702,
-        "bottom": 2017
+        "bottom": 1898
       },
       "status": "cropped",
       "notes": [
@@ -1758,7 +1811,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:69-1999",
-        "cut_lines:352,704,1057,1392,1751"
+        "cut_lines:352,704,1057,1392,1751",
+        "manual_cut_override:400,704,1057,1280,1550"
       ]
     },
     {
@@ -1772,7 +1826,7 @@
         "left": 99,
         "top": 50,
         "right": 653,
-        "bottom": 481
+        "bottom": 578
       },
       "status": "cropped",
       "notes": [
@@ -1786,7 +1840,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:68-1991",
-        "cut_lines:463,849,1212,1598"
+        "cut_lines:463,849,1212,1598",
+        "manual_cut_override:560,849,1270,1510"
       ]
     },
     {
@@ -1798,7 +1853,7 @@
       "output_image": "data/hutter/verse_images/galatians/003_018_000022.png",
       "crop_box": {
         "left": 99,
-        "top": 445,
+        "top": 542,
         "right": 653,
         "bottom": 867
       },
@@ -1814,7 +1869,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:68-1991",
-        "cut_lines:463,849,1212,1598"
+        "cut_lines:463,849,1212,1598",
+        "manual_cut_override:560,849,1270,1510"
       ]
     },
     {
@@ -1828,7 +1884,7 @@
         "left": 99,
         "top": 831,
         "right": 653,
-        "bottom": 1230
+        "bottom": 1288
       },
       "status": "cropped",
       "notes": [
@@ -1842,7 +1898,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:68-1991",
-        "cut_lines:463,849,1212,1598"
+        "cut_lines:463,849,1212,1598",
+        "manual_cut_override:560,849,1270,1510"
       ]
     },
     {
@@ -1854,9 +1911,9 @@
       "output_image": "data/hutter/verse_images/galatians/003_020_000022.png",
       "crop_box": {
         "left": 99,
-        "top": 1194,
+        "top": 1252,
         "right": 653,
-        "bottom": 1616
+        "bottom": 1528
       },
       "status": "cropped",
       "notes": [
@@ -1870,7 +1927,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:68-1991",
-        "cut_lines:463,849,1212,1598"
+        "cut_lines:463,849,1212,1598",
+        "manual_cut_override:560,849,1270,1510"
       ]
     },
     {
@@ -1882,7 +1940,7 @@
       "output_image": "data/hutter/verse_images/galatians/003_021_000022.png",
       "crop_box": {
         "left": 99,
-        "top": 1580,
+        "top": 1492,
         "right": 653,
         "bottom": 2009
       },
@@ -1898,7 +1956,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:68-1991",
-        "cut_lines:463,849,1212,1598"
+        "cut_lines:463,849,1212,1598",
+        "manual_cut_override:560,849,1270,1510"
       ]
     },
     {
@@ -1912,7 +1971,7 @@
         "left": 76,
         "top": 38,
         "right": 628,
-        "bottom": 357
+        "bottom": 478
       },
       "status": "cropped",
       "notes": [
@@ -1926,7 +1985,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:56-1980",
-        "cut_lines:339,563,892,1181,1445,1740"
+        "cut_lines:339,563,892,1181,1445,1740",
+        "manual_cut_override:460,720,960,1181,1360,1550"
       ]
     },
     {
@@ -1938,9 +1998,9 @@
       "output_image": "data/hutter/verse_images/galatians/003_023_000024.png",
       "crop_box": {
         "left": 76,
-        "top": 321,
+        "top": 442,
         "right": 628,
-        "bottom": 581
+        "bottom": 738
       },
       "status": "cropped",
       "notes": [
@@ -1954,7 +2014,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:56-1980",
-        "cut_lines:339,563,892,1181,1445,1740"
+        "cut_lines:339,563,892,1181,1445,1740",
+        "manual_cut_override:460,720,960,1181,1360,1550"
       ]
     },
     {
@@ -1966,9 +2027,9 @@
       "output_image": "data/hutter/verse_images/galatians/003_024_000024.png",
       "crop_box": {
         "left": 76,
-        "top": 545,
+        "top": 702,
         "right": 628,
-        "bottom": 910
+        "bottom": 978
       },
       "status": "cropped",
       "notes": [
@@ -1982,7 +2043,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:56-1980",
-        "cut_lines:339,563,892,1181,1445,1740"
+        "cut_lines:339,563,892,1181,1445,1740",
+        "manual_cut_override:460,720,960,1181,1360,1550"
       ]
     },
     {
@@ -1994,7 +2056,7 @@
       "output_image": "data/hutter/verse_images/galatians/003_025_000024.png",
       "crop_box": {
         "left": 76,
-        "top": 874,
+        "top": 942,
         "right": 628,
         "bottom": 1199
       },
@@ -2010,7 +2072,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:56-1980",
-        "cut_lines:339,563,892,1181,1445,1740"
+        "cut_lines:339,563,892,1181,1445,1740",
+        "manual_cut_override:460,720,960,1181,1360,1550"
       ]
     },
     {
@@ -2024,7 +2087,7 @@
         "left": 76,
         "top": 1163,
         "right": 628,
-        "bottom": 1463
+        "bottom": 1378
       },
       "status": "cropped",
       "notes": [
@@ -2038,7 +2101,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:56-1980",
-        "cut_lines:339,563,892,1181,1445,1740"
+        "cut_lines:339,563,892,1181,1445,1740",
+        "manual_cut_override:460,720,960,1181,1360,1550"
       ]
     },
     {
@@ -2050,9 +2114,9 @@
       "output_image": "data/hutter/verse_images/galatians/003_027_000024.png",
       "crop_box": {
         "left": 76,
-        "top": 1427,
+        "top": 1342,
         "right": 628,
-        "bottom": 1758
+        "bottom": 1568
       },
       "status": "cropped",
       "notes": [
@@ -2066,7 +2130,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:56-1980",
-        "cut_lines:339,563,892,1181,1445,1740"
+        "cut_lines:339,563,892,1181,1445,1740",
+        "manual_cut_override:460,720,960,1181,1360,1550"
       ]
     },
     {
@@ -2078,7 +2143,7 @@
       "output_image": "data/hutter/verse_images/galatians/003_028_000024.png",
       "crop_box": {
         "left": 76,
-        "top": 1722,
+        "top": 1532,
         "right": 628,
         "bottom": 1998
       },
@@ -2094,7 +2159,8 @@
         "dark_threshold:160",
         "whitespace_threshold:14",
         "content_y:56-1980",
-        "cut_lines:339,563,892,1181,1445,1740"
+        "cut_lines:339,563,892,1181,1445,1740",
+        "manual_cut_override:460,720,960,1181,1360,1550"
       ]
     },
     {
@@ -2108,7 +2174,7 @@
         "left": 93,
         "top": 44,
         "right": 655,
-        "bottom": 348
+        "bottom": 428
       },
       "status": "cropped",
       "notes": [
@@ -2124,7 +2190,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:62-1999",
-        "cut_lines:330,649,921,1173,1426,1672"
+        "cut_lines:330,649,921,1173,1426,1672",
+        "manual_cut_override:410,700,890,1173,1400,1640"
       ]
     },
     {
@@ -2136,9 +2203,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_001_000026.png",
       "crop_box": {
         "left": 93,
-        "top": 312,
+        "top": 392,
         "right": 655,
-        "bottom": 667
+        "bottom": 718
       },
       "status": "cropped",
       "notes": [
@@ -2154,7 +2221,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:62-1999",
-        "cut_lines:330,649,921,1173,1426,1672"
+        "cut_lines:330,649,921,1173,1426,1672",
+        "manual_cut_override:410,700,890,1173,1400,1640"
       ]
     },
     {
@@ -2166,9 +2234,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_002_000026.png",
       "crop_box": {
         "left": 93,
-        "top": 631,
+        "top": 682,
         "right": 655,
-        "bottom": 939
+        "bottom": 908
       },
       "status": "cropped",
       "notes": [
@@ -2184,7 +2252,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:62-1999",
-        "cut_lines:330,649,921,1173,1426,1672"
+        "cut_lines:330,649,921,1173,1426,1672",
+        "manual_cut_override:410,700,890,1173,1400,1640"
       ]
     },
     {
@@ -2196,7 +2265,7 @@
       "output_image": "data/hutter/verse_images/galatians/004_003_000026.png",
       "crop_box": {
         "left": 93,
-        "top": 903,
+        "top": 872,
         "right": 655,
         "bottom": 1191
       },
@@ -2214,7 +2283,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:62-1999",
-        "cut_lines:330,649,921,1173,1426,1672"
+        "cut_lines:330,649,921,1173,1426,1672",
+        "manual_cut_override:410,700,890,1173,1400,1640"
       ]
     },
     {
@@ -2228,7 +2298,7 @@
         "left": 93,
         "top": 1155,
         "right": 655,
-        "bottom": 1444
+        "bottom": 1418
       },
       "status": "cropped",
       "notes": [
@@ -2244,7 +2314,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:62-1999",
-        "cut_lines:330,649,921,1173,1426,1672"
+        "cut_lines:330,649,921,1173,1426,1672",
+        "manual_cut_override:410,700,890,1173,1400,1640"
       ]
     },
     {
@@ -2256,9 +2327,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_005_000026.png",
       "crop_box": {
         "left": 93,
-        "top": 1408,
+        "top": 1382,
         "right": 655,
-        "bottom": 1690
+        "bottom": 1658
       },
       "status": "cropped",
       "notes": [
@@ -2274,7 +2345,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:62-1999",
-        "cut_lines:330,649,921,1173,1426,1672"
+        "cut_lines:330,649,921,1173,1426,1672",
+        "manual_cut_override:410,700,890,1173,1400,1640"
       ]
     },
     {
@@ -2286,7 +2358,7 @@
       "output_image": "data/hutter/verse_images/galatians/004_006_000026.png",
       "crop_box": {
         "left": 93,
-        "top": 1654,
+        "top": 1622,
         "right": 655,
         "bottom": 2017
       },
@@ -2304,7 +2376,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:62-1999",
-        "cut_lines:330,649,921,1173,1426,1672"
+        "cut_lines:330,649,921,1173,1426,1672",
+        "manual_cut_override:410,700,890,1173,1400,1640"
       ]
     },
     {
@@ -2318,7 +2391,7 @@
         "left": 79,
         "top": 47,
         "right": 622,
-        "bottom": 348
+        "bottom": 388
       },
       "status": "cropped",
       "notes": [
@@ -2332,7 +2405,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:65-1994",
-        "cut_lines:330,580,872,1174,1465,1729"
+        "cut_lines:330,580,872,1174,1465,1729",
+        "manual_cut_override:370,625,1050,1260,1465,1729"
       ]
     },
     {
@@ -2344,9 +2418,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_008_000028.png",
       "crop_box": {
         "left": 79,
-        "top": 312,
+        "top": 352,
         "right": 622,
-        "bottom": 598
+        "bottom": 643
       },
       "status": "cropped",
       "notes": [
@@ -2360,7 +2434,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:65-1994",
-        "cut_lines:330,580,872,1174,1465,1729"
+        "cut_lines:330,580,872,1174,1465,1729",
+        "manual_cut_override:370,625,1050,1260,1465,1729"
       ]
     },
     {
@@ -2372,9 +2447,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_009_000028.png",
       "crop_box": {
         "left": 79,
-        "top": 562,
+        "top": 607,
         "right": 622,
-        "bottom": 890
+        "bottom": 1068
       },
       "status": "cropped",
       "notes": [
@@ -2388,7 +2463,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:65-1994",
-        "cut_lines:330,580,872,1174,1465,1729"
+        "cut_lines:330,580,872,1174,1465,1729",
+        "manual_cut_override:370,625,1050,1260,1465,1729"
       ]
     },
     {
@@ -2400,9 +2476,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_010_000028.png",
       "crop_box": {
         "left": 79,
-        "top": 854,
+        "top": 1032,
         "right": 622,
-        "bottom": 1192
+        "bottom": 1278
       },
       "status": "cropped",
       "notes": [
@@ -2416,7 +2492,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:65-1994",
-        "cut_lines:330,580,872,1174,1465,1729"
+        "cut_lines:330,580,872,1174,1465,1729",
+        "manual_cut_override:370,625,1050,1260,1465,1729"
       ]
     },
     {
@@ -2428,7 +2505,7 @@
       "output_image": "data/hutter/verse_images/galatians/004_011_000028.png",
       "crop_box": {
         "left": 79,
-        "top": 1156,
+        "top": 1242,
         "right": 622,
         "bottom": 1483
       },
@@ -2444,7 +2521,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:65-1994",
-        "cut_lines:330,580,872,1174,1465,1729"
+        "cut_lines:330,580,872,1174,1465,1729",
+        "manual_cut_override:370,625,1050,1260,1465,1729"
       ]
     },
     {
@@ -2472,7 +2550,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:65-1994",
-        "cut_lines:330,580,872,1174,1465,1729"
+        "cut_lines:330,580,872,1174,1465,1729",
+        "manual_cut_override:370,625,1050,1260,1465,1729"
       ]
     },
     {
@@ -2500,7 +2579,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:65-1994",
-        "cut_lines:330,580,872,1174,1465,1729"
+        "cut_lines:330,580,872,1174,1465,1729",
+        "manual_cut_override:370,625,1050,1260,1465,1729"
       ]
     },
     {
@@ -2731,7 +2811,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1991",
-        "cut_lines:340,635,978,1340,1642"
+        "cut_lines:340,635,978,1340,1642",
+        "manual_cut_override:340,635,940,1340,1642"
       ]
     },
     {
@@ -2759,7 +2840,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1991",
-        "cut_lines:340,635,978,1340,1642"
+        "cut_lines:340,635,978,1340,1642",
+        "manual_cut_override:340,635,940,1340,1642"
       ]
     },
     {
@@ -2773,7 +2855,7 @@
         "left": 112,
         "top": 617,
         "right": 665,
-        "bottom": 996
+        "bottom": 958
       },
       "status": "cropped",
       "notes": [
@@ -2787,7 +2869,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1991",
-        "cut_lines:340,635,978,1340,1642"
+        "cut_lines:340,635,978,1340,1642",
+        "manual_cut_override:340,635,940,1340,1642"
       ]
     },
     {
@@ -2799,7 +2882,7 @@
       "output_image": "data/hutter/verse_images/galatians/004_024_000032.png",
       "crop_box": {
         "left": 112,
-        "top": 960,
+        "top": 922,
         "right": 665,
         "bottom": 1358
       },
@@ -2815,7 +2898,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1991",
-        "cut_lines:340,635,978,1340,1642"
+        "cut_lines:340,635,978,1340,1642",
+        "manual_cut_override:340,635,940,1340,1642"
       ]
     },
     {
@@ -2843,7 +2927,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1991",
-        "cut_lines:340,635,978,1340,1642"
+        "cut_lines:340,635,978,1340,1642",
+        "manual_cut_override:340,635,940,1340,1642"
       ]
     },
     {
@@ -2871,7 +2956,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:64-1991",
-        "cut_lines:340,635,978,1340,1642"
+        "cut_lines:340,635,978,1340,1642",
+        "manual_cut_override:340,635,940,1340,1642"
       ]
     },
     {
@@ -2885,7 +2971,7 @@
         "left": 72,
         "top": 36,
         "right": 625,
-        "bottom": 410
+        "bottom": 448
       },
       "status": "cropped",
       "notes": [
@@ -2901,7 +2987,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1977",
-        "cut_lines:392,711,989,1319,1640"
+        "cut_lines:392,711,989,1319,1640",
+        "manual_cut_override:430,680,960,1319,1530"
       ]
     },
     {
@@ -2913,9 +3000,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_028_000034.png",
       "crop_box": {
         "left": 72,
-        "top": 374,
+        "top": 412,
         "right": 625,
-        "bottom": 729
+        "bottom": 698
       },
       "status": "cropped",
       "notes": [
@@ -2931,7 +3018,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1977",
-        "cut_lines:392,711,989,1319,1640"
+        "cut_lines:392,711,989,1319,1640",
+        "manual_cut_override:430,680,960,1319,1530"
       ]
     },
     {
@@ -2943,9 +3031,9 @@
       "output_image": "data/hutter/verse_images/galatians/004_029_000034.png",
       "crop_box": {
         "left": 72,
-        "top": 693,
+        "top": 662,
         "right": 625,
-        "bottom": 1007
+        "bottom": 978
       },
       "status": "cropped",
       "notes": [
@@ -2961,7 +3049,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1977",
-        "cut_lines:392,711,989,1319,1640"
+        "cut_lines:392,711,989,1319,1640",
+        "manual_cut_override:430,680,960,1319,1530"
       ]
     },
     {
@@ -2973,7 +3062,7 @@
       "output_image": "data/hutter/verse_images/galatians/004_030_000034.png",
       "crop_box": {
         "left": 72,
-        "top": 971,
+        "top": 942,
         "right": 625,
         "bottom": 1337
       },
@@ -2991,7 +3080,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1977",
-        "cut_lines:392,711,989,1319,1640"
+        "cut_lines:392,711,989,1319,1640",
+        "manual_cut_override:430,680,960,1319,1530"
       ]
     },
     {
@@ -3005,7 +3095,7 @@
         "left": 72,
         "top": 1301,
         "right": 625,
-        "bottom": 1658
+        "bottom": 1548
       },
       "status": "cropped",
       "notes": [
@@ -3021,7 +3111,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1977",
-        "cut_lines:392,711,989,1319,1640"
+        "cut_lines:392,711,989,1319,1640",
+        "manual_cut_override:430,680,960,1319,1530"
       ]
     },
     {
@@ -3033,7 +3124,7 @@
       "output_image": "data/hutter/verse_images/galatians/005_001_000034.png",
       "crop_box": {
         "left": 72,
-        "top": 1622,
+        "top": 1512,
         "right": 625,
         "bottom": 1995
       },
@@ -3051,7 +3142,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:54-1977",
-        "cut_lines:392,711,989,1319,1640"
+        "cut_lines:392,711,989,1319,1640",
+        "manual_cut_override:430,680,960,1319,1530"
       ]
     },
     {
@@ -3079,7 +3171,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3107,7 +3200,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3135,7 +3229,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3163,7 +3258,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3177,7 +3273,7 @@
         "left": 100,
         "top": 1029,
         "right": 652,
-        "bottom": 1301
+        "bottom": 1398
       },
       "status": "cropped",
       "notes": [
@@ -3191,7 +3287,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3203,9 +3300,9 @@
       "output_image": "data/hutter/verse_images/galatians/005_007_000036.png",
       "crop_box": {
         "left": 100,
-        "top": 1265,
+        "top": 1362,
         "right": 652,
-        "bottom": 1514
+        "bottom": 1608
       },
       "status": "cropped",
       "notes": [
@@ -3219,7 +3316,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3231,7 +3329,7 @@
       "output_image": "data/hutter/verse_images/galatians/005_008_000036.png",
       "crop_box": {
         "left": 100,
-        "top": 1478,
+        "top": 1572,
         "right": 652,
         "bottom": 1749
       },
@@ -3247,7 +3345,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3275,7 +3374,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:55-1974",
-        "cut_lines:327,583,855,1047,1283,1496,1731"
+        "cut_lines:327,583,855,1047,1283,1496,1731",
+        "manual_cut_override:327,583,855,1047,1380,1590,1731"
       ]
     },
     {
@@ -3303,7 +3403,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:50-1980",
-        "cut_lines:370,636,979,1368,1615"
+        "cut_lines:370,636,979,1368,1615",
+        "manual_cut_override:370,720,979,1368,1615"
       ]
     },
     {
@@ -3317,7 +3418,7 @@
         "left": 96,
         "top": 352,
         "right": 645,
-        "bottom": 654
+        "bottom": 738
       },
       "status": "cropped",
       "notes": [
@@ -3331,7 +3432,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:50-1980",
-        "cut_lines:370,636,979,1368,1615"
+        "cut_lines:370,636,979,1368,1615",
+        "manual_cut_override:370,720,979,1368,1615"
       ]
     },
     {
@@ -3343,7 +3445,7 @@
       "output_image": "data/hutter/verse_images/galatians/005_012_000038.png",
       "crop_box": {
         "left": 96,
-        "top": 618,
+        "top": 702,
         "right": 645,
         "bottom": 997
       },
@@ -3359,7 +3461,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:50-1980",
-        "cut_lines:370,636,979,1368,1615"
+        "cut_lines:370,636,979,1368,1615",
+        "manual_cut_override:370,720,979,1368,1615"
       ]
     },
     {
@@ -3387,7 +3490,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:50-1980",
-        "cut_lines:370,636,979,1368,1615"
+        "cut_lines:370,636,979,1368,1615",
+        "manual_cut_override:370,720,979,1368,1615"
       ]
     },
     {
@@ -3415,7 +3519,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:50-1980",
-        "cut_lines:370,636,979,1368,1615"
+        "cut_lines:370,636,979,1368,1615",
+        "manual_cut_override:370,720,979,1368,1615"
       ]
     },
     {
@@ -3443,7 +3548,8 @@
         "dark_threshold:160",
         "whitespace_threshold:16",
         "content_y:50-1980",
-        "cut_lines:370,636,979,1368,1615"
+        "cut_lines:370,636,979,1368,1615",
+        "manual_cut_override:370,720,979,1368,1615"
       ]
     },
     {
@@ -3457,7 +3563,7 @@
         "left": 89,
         "top": 43,
         "right": 645,
-        "bottom": 356
+        "bottom": 383
       },
       "status": "cropped",
       "notes": [
@@ -3471,7 +3577,8 @@
         "dark_threshold:160",
         "whitespace_threshold:27",
         "content_y:61-2009",
-        "cut_lines:338,672,1050,1369,1725"
+        "cut_lines:338,672,1050,1369,1725",
+        "manual_cut_override:365,730,955,1160,1440"
       ]
     },
     {
@@ -3483,9 +3590,9 @@
       "output_image": "data/hutter/verse_images/galatians/005_017_000040.png",
       "crop_box": {
         "left": 89,
-        "top": 320,
+        "top": 347,
         "right": 645,
-        "bottom": 690
+        "bottom": 748
       },
       "status": "cropped",
       "notes": [
@@ -3499,7 +3606,8 @@
         "dark_threshold:160",
         "whitespace_threshold:27",
         "content_y:61-2009",
-        "cut_lines:338,672,1050,1369,1725"
+        "cut_lines:338,672,1050,1369,1725",
+        "manual_cut_override:365,730,955,1160,1440"
       ]
     },
     {
@@ -3511,9 +3619,9 @@
       "output_image": "data/hutter/verse_images/galatians/005_018_000040.png",
       "crop_box": {
         "left": 89,
-        "top": 654,
+        "top": 712,
         "right": 645,
-        "bottom": 1068
+        "bottom": 973
       },
       "status": "cropped",
       "notes": [
@@ -3527,7 +3635,8 @@
         "dark_threshold:160",
         "whitespace_threshold:27",
         "content_y:61-2009",
-        "cut_lines:338,672,1050,1369,1725"
+        "cut_lines:338,672,1050,1369,1725",
+        "manual_cut_override:365,730,955,1160,1440"
       ]
     },
     {
@@ -3539,9 +3648,9 @@
       "output_image": "data/hutter/verse_images/galatians/005_019_000040.png",
       "crop_box": {
         "left": 89,
-        "top": 1032,
+        "top": 937,
         "right": 645,
-        "bottom": 1387
+        "bottom": 1178
       },
       "status": "cropped",
       "notes": [
@@ -3555,7 +3664,8 @@
         "dark_threshold:160",
         "whitespace_threshold:27",
         "content_y:61-2009",
-        "cut_lines:338,672,1050,1369,1725"
+        "cut_lines:338,672,1050,1369,1725",
+        "manual_cut_override:365,730,955,1160,1440"
       ]
     },
     {
@@ -3567,9 +3677,9 @@
       "output_image": "data/hutter/verse_images/galatians/005_020_000040.png",
       "crop_box": {
         "left": 89,
-        "top": 1351,
+        "top": 1142,
         "right": 645,
-        "bottom": 1743
+        "bottom": 1458
       },
       "status": "cropped",
       "notes": [
@@ -3583,7 +3693,8 @@
         "dark_threshold:160",
         "whitespace_threshold:27",
         "content_y:61-2009",
-        "cut_lines:338,672,1050,1369,1725"
+        "cut_lines:338,672,1050,1369,1725",
+        "manual_cut_override:365,730,955,1160,1440"
       ]
     },
     {
@@ -3595,9 +3706,9 @@
       "output_image": "data/hutter/verse_images/galatians/005_021_000040.png",
       "crop_box": {
         "left": 89,
-        "top": 1707,
+        "top": 1422,
         "right": 645,
-        "bottom": 2027
+        "bottom": 1878
       },
       "status": "cropped",
       "notes": [
@@ -3611,7 +3722,8 @@
         "dark_threshold:160",
         "whitespace_threshold:27",
         "content_y:61-2009",
-        "cut_lines:338,672,1050,1369,1725"
+        "cut_lines:338,672,1050,1369,1725",
+        "manual_cut_override:365,730,955,1160,1440"
       ]
     },
     {
@@ -3642,7 +3754,7 @@
         "whitespace_threshold:12",
         "content_y:52-1997",
         "cut_lines:331,716,1040,1301,1669",
-        "manual_cut_override:331,716,1040,1160,1455"
+        "manual_cut_override:331,716,945,1160,1455"
       ]
     },
     {
@@ -3673,7 +3785,7 @@
         "whitespace_threshold:12",
         "content_y:52-1997",
         "cut_lines:331,716,1040,1301,1669",
-        "manual_cut_override:331,716,1040,1160,1455"
+        "manual_cut_override:331,716,945,1160,1455"
       ]
     },
     {
@@ -3687,7 +3799,7 @@
         "left": 101,
         "top": 698,
         "right": 655,
-        "bottom": 1058
+        "bottom": 963
       },
       "status": "cropped",
       "notes": [
@@ -3704,7 +3816,7 @@
         "whitespace_threshold:12",
         "content_y:52-1997",
         "cut_lines:331,716,1040,1301,1669",
-        "manual_cut_override:331,716,1040,1160,1455"
+        "manual_cut_override:331,716,945,1160,1455"
       ]
     },
     {
@@ -3716,7 +3828,7 @@
       "output_image": "data/hutter/verse_images/galatians/005_025_000042.png",
       "crop_box": {
         "left": 101,
-        "top": 1022,
+        "top": 927,
         "right": 655,
         "bottom": 1178
       },
@@ -3735,7 +3847,7 @@
         "whitespace_threshold:12",
         "content_y:52-1997",
         "cut_lines:331,716,1040,1301,1669",
-        "manual_cut_override:331,716,1040,1160,1455"
+        "manual_cut_override:331,716,945,1160,1455"
       ]
     },
     {
@@ -3766,7 +3878,7 @@
         "whitespace_threshold:12",
         "content_y:52-1997",
         "cut_lines:331,716,1040,1301,1669",
-        "manual_cut_override:331,716,1040,1160,1455"
+        "manual_cut_override:331,716,945,1160,1455"
       ]
     },
     {
@@ -3797,7 +3909,7 @@
         "whitespace_threshold:12",
         "content_y:52-1997",
         "cut_lines:331,716,1040,1301,1669",
-        "manual_cut_override:331,716,1040,1160,1455"
+        "manual_cut_override:331,716,945,1160,1455"
       ]
     },
     {
@@ -3825,7 +3937,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -3853,7 +3966,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -3881,7 +3995,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -3909,7 +4024,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -3923,7 +4039,7 @@
         "left": 108,
         "top": 970,
         "right": 661,
-        "bottom": 1316
+        "bottom": 1148
       },
       "status": "cropped",
       "notes": [
@@ -3937,7 +4053,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -3949,9 +4066,9 @@
       "output_image": "data/hutter/verse_images/galatians/006_007_000044.png",
       "crop_box": {
         "left": 108,
-        "top": 1280,
+        "top": 1112,
         "right": 661,
-        "bottom": 1515
+        "bottom": 1418
       },
       "status": "cropped",
       "notes": [
@@ -3965,7 +4082,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -3977,7 +4095,7 @@
       "output_image": "data/hutter/verse_images/galatians/006_008_000044.png",
       "crop_box": {
         "left": 108,
-        "top": 1479,
+        "top": 1382,
         "right": 661,
         "bottom": 1716
       },
@@ -3993,7 +4111,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -4021,7 +4140,8 @@
         "dark_threshold:160",
         "whitespace_threshold:15",
         "content_y:57-1998",
-        "cut_lines:280,523,762,988,1298,1497,1698"
+        "cut_lines:280,523,762,988,1298,1497,1698",
+        "manual_cut_override:280,523,762,988,1130,1400,1698"
       ]
     },
     {
@@ -4049,7 +4169,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:59-1993",
-        "cut_lines:346,635,988,1321,1664"
+        "cut_lines:346,635,988,1321,1664",
+        "manual_cut_override:346,635,985,1321,1664"
       ]
     },
     {
@@ -4077,7 +4198,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:59-1993",
-        "cut_lines:346,635,988,1321,1664"
+        "cut_lines:346,635,988,1321,1664",
+        "manual_cut_override:346,635,985,1321,1664"
       ]
     },
     {
@@ -4091,7 +4213,7 @@
         "left": 94,
         "top": 617,
         "right": 652,
-        "bottom": 1006
+        "bottom": 1003
       },
       "status": "cropped",
       "notes": [
@@ -4105,7 +4227,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:59-1993",
-        "cut_lines:346,635,988,1321,1664"
+        "cut_lines:346,635,988,1321,1664",
+        "manual_cut_override:346,635,985,1321,1664"
       ]
     },
     {
@@ -4117,7 +4240,7 @@
       "output_image": "data/hutter/verse_images/galatians/006_013_000046.png",
       "crop_box": {
         "left": 94,
-        "top": 970,
+        "top": 967,
         "right": 652,
         "bottom": 1339
       },
@@ -4133,7 +4256,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:59-1993",
-        "cut_lines:346,635,988,1321,1664"
+        "cut_lines:346,635,988,1321,1664",
+        "manual_cut_override:346,635,985,1321,1664"
       ]
     },
     {
@@ -4161,7 +4285,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:59-1993",
-        "cut_lines:346,635,988,1321,1664"
+        "cut_lines:346,635,988,1321,1664",
+        "manual_cut_override:346,635,985,1321,1664"
       ]
     },
     {
@@ -4175,7 +4300,7 @@
         "left": 94,
         "top": 1646,
         "right": 652,
-        "bottom": 2011
+        "bottom": 1908
       },
       "status": "cropped",
       "notes": [
@@ -4189,7 +4314,8 @@
         "dark_threshold:160",
         "whitespace_threshold:13",
         "content_y:59-1993",
-        "cut_lines:346,635,988,1321,1664"
+        "cut_lines:346,635,988,1321,1664",
+        "manual_cut_override:346,635,985,1321,1664"
       ]
     },
     {

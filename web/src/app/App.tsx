@@ -550,7 +550,9 @@ export default function App() {
 												(item) => item.text,
 											) ?? [];
 										const wordTransliteration =
-											getTransliterationForLanguage(wordForCard) ??
+											(showQumran && wordForCard?.has_dss_variant
+												? undefined
+												: getTransliterationForLanguage(wordForCard)) ??
 											getAnalysisTransliterationForLanguage(
 												wordAnalysisForCard,
 											);
@@ -563,13 +565,10 @@ export default function App() {
 											: undefined;
 										const qumranTransliteration =
 											qumranTransliterationFromWord ??
-											(dssAnalysisForCard
-												? language === "en"
-													? dssAnalysisForCard.translit_en
-													: language === "es"
-														? dssAnalysisForCard.translit_es
-														: undefined
-												: undefined);
+											getAnalysisTransliterationForLanguage(
+												dssAnalysisForCard,
+											) ??
+											dssAnalysisForCard?.wordEntry?.transliteration;
 										const dssCommentary = getDssCommentaryForLanguage(
 											language,
 											dssVariantForCard,
@@ -605,11 +604,15 @@ export default function App() {
 													</div>
 												) : wordForCard && isWordPanelVisible ? (
 													<WordCard
+														readingMode={interlinear ? "interlinear" : "normal"}
 														key={`${parseSourceStrong(wordForCard.strong) ?? wordForCard.text}-${wordForCard.position}-${wordContextForCard?.chapter ?? ""}-${wordContextForCard?.verse ?? ""}`}
 														word={wordForCard.text}
 														sourceLanguage={
 															wordForCard.source_language ?? "hebrew"
 														}
+														wordIndex={verseDataForWordCard?.words.findIndex(
+															(word) => word.position === wordForCard.position,
+														)}
 														wordFromVerse={wordForCard.text}
 														rawStrong={wordForCard.strong}
 														verse={
@@ -649,6 +652,8 @@ export default function App() {
 														showQumran={showQumran}
 														transliteration={wordTransliteration}
 														meanings={wordMeanings}
+														wordEntry={wordAnalysisForCard?.wordEntry}
+														morph={wordForCard?.morph}
 														senseMeanings={wordSenseMeanings}
 														fullerMeanings={wordFullerMeanings}
 														studyMeanings={wordStudyMeanings}
@@ -772,15 +777,10 @@ export default function App() {
 								: language === "es"
 									? selectedWord.dss_translit_es
 									: undefined;
-						const qumranTransliteration = selectedDssAnalysis
-							? (qumranTransliterationFromWord ??
-								(language === "en"
-									? selectedDssAnalysis.translit_en
-									: language === "es"
-										? selectedDssAnalysis.translit_es
-										: undefined))
-							: qumranTransliterationFromWord;
-
+						const qumranTransliteration =
+							qumranTransliterationFromWord ??
+							getAnalysisTransliterationForLanguage(selectedDssAnalysis) ??
+							selectedDssAnalysis?.wordEntry?.transliteration;
 						const selectedWordMeanings =
 							selectedWordAnalysis?.definitions?.map((item) => item.text) ?? [];
 						const selectedWordSenseMeanings =
@@ -794,14 +794,20 @@ export default function App() {
 								(item) => item.text,
 							) ?? [];
 						const selectedWordTransliteration =
-							getTransliterationForLanguage(selectedWord) ??
+							(showQumran && selectedWord?.has_dss_variant
+								? undefined
+								: getTransliterationForLanguage(selectedWord)) ??
 							getAnalysisTransliterationForLanguage(selectedWordAnalysis);
 
 						return (
 							<WordCard
+								readingMode={interlinear ? "interlinear" : "normal"}
 								key={`${parseSourceStrong(selectedWord.strong) ?? selectedWord.text}-${selectedWord.position}`}
 								word={selectedWord.text}
 								sourceLanguage={selectedWord.source_language ?? "hebrew"}
+								wordIndex={selectedWordVerseDataForSheet?.words.findIndex(
+									(word) => word.position === selectedWord.position,
+								)}
 								wordFromVerse={selectedWord.text}
 								rawStrong={selectedWord.strong}
 								verse={
@@ -839,6 +845,8 @@ export default function App() {
 								showQumran={showQumran}
 								transliteration={selectedWordTransliteration}
 								meanings={selectedWordMeanings}
+								wordEntry={selectedWordAnalysis?.wordEntry}
+								morph={selectedWord?.morph}
 								senseMeanings={selectedWordSenseMeanings}
 								fullerMeanings={selectedWordFullerMeanings}
 								studyMeanings={selectedWordStudyMeanings}

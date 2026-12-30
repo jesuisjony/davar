@@ -1,0 +1,4948 @@
+{
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10621608/manifest",
+  "sha256_list": "97e7d95459fef21c6f9b85a1e41fc37b4c6e0bf3aefd4469df0d3f9b80e6ffba",
+  "pages": {
+    "hebrew/acts/000002.png": {
+      "hf_sha256": "f9b7b75e012d90aa0898cab4a0a31aac41c6a6d6a5828bf496cb8ff8f0186d37",
+      "mdz": {
+        "page": "01130.jpg",
+        "sha256": "01c51ad92debc25ff896ea4609ea65eebf54b0c6a47d5378763a5279f4615efa"
+      }
+    },
+    "hebrew/acts/000004.png": {
+      "hf_sha256": "285abb0e8f00fd4664f47d4961fb6b1798a81ffb7b922b4a35f72a9d6e3b1248",
+      "mdz": {
+        "page": "01132.jpg",
+        "sha256": "545f5af8d0a15320f7c60b4fab229a43b0c385208ab92c1bd8f64c33a1657b0e"
+      }
+    },
+    "hebrew/acts/000006.png": {
+      "hf_sha256": "f23f80b70113fca441f72a857edc4bc4b89b825ec56ffeccccfc45c8a0417cdd",
+      "mdz": {
+        "page": "01134.jpg",
+        "sha256": "0189d94d8946bf616f9e51963baf44508bf55328b1002933d8b8e8c791a0984a"
+      }
+    },
+    "hebrew/acts/000008.png": {
+      "hf_sha256": "1fe306fe30b5a3f015421ae9bd909bd5d8910d386a53d4ebf83d0c5897a90012",
+      "mdz": {
+        "page": "01136.jpg",
+        "sha256": "32b7d6e5b72559b4a29009781fd5330584ecb65c1cc1cd6349eebc800e2e2cfc"
+      }
+    },
+    "hebrew/acts/000010.png": {
+      "hf_sha256": "1d2f871f6d92b0c798ca1ffc2804d5bca5dbeaa60aebe745c92b54064332ec1a",
+      "mdz": {
+        "page": "01138.jpg",
+        "sha256": "8de161e4bf0a4817d1059498de0f00a44709af4be565c8260449a44e04102027"
+      }
+    },
+    "hebrew/acts/000012.png": {
+      "hf_sha256": "7dd82f3fc444cb3121ddbcdca89dd34ef595db32bd5f66a57be60ee2bc6b375e",
+      "mdz": {
+        "page": "01140.jpg",
+        "sha256": "3930c9c75bc1f803f241b13b20093f7a00c47a5b16ab63e3b9e423f435bd0ac4"
+      }
+    },
+    "hebrew/acts/000014.png": {
+      "hf_sha256": "4c5131ee0ac85a796387a986ca07a21c30c8c19e9f828fd26bb224ef9d8d570f",
+      "mdz": {
+        "page": "01142.jpg",
+        "sha256": "c1d379adc9bb58bf206d495a62065ea1f1d8596ea0ecbeee673c1b3242f217b4"
+      }
+    },
+    "hebrew/acts/000016.png": {
+      "hf_sha256": "32bbe8976b45f2afa977348205328a6d27cfe4d7ac367c42d4615e75397d5b2b",
+      "mdz": {
+        "page": "01144.jpg",
+        "sha256": "b30af0215e0939cd3028e2edccd3a4329d9759f6b8689b412d67beb82b8d58a7"
+      }
+    },
+    "hebrew/acts/000020.png": {
+      "hf_sha256": "3e388273b1b4c798329a73e45cd6d12fa8a302b88d6876f235c6bb1784677b99",
+      "mdz": {
+        "page": "01148.jpg",
+        "sha256": "83de9fd6cc18cbbfab6b22bc0dff9fb59f2651fd333f3949bf566061319170b4"
+      }
+    },
+    "hebrew/acts/000022.png": {
+      "hf_sha256": "87e17eeb40a817a603322942d6eed3aad5f022c6034b9f1298cf0adf861e2cb2",
+      "mdz": {
+        "page": "01150.jpg",
+        "sha256": "e2f393cc1c54f6f643c32e38dfeec1001eed90137527fbb64f081d6e9d2d418d"
+      }
+    },
+    "hebrew/acts/000024.png": {
+      "hf_sha256": "baf233cbb3bf23bb128cab3c2f6d0c12318b4d99f11cd739a25494118a724976",
+      "mdz": {
+        "page": "01152.jpg",
+        "sha256": "e38e9a1121b27c3469dec48de449579848697f77c53f1172d5e9dbaae8d125a9"
+      }
+    },
+    "hebrew/acts/000026.png": {
+      "hf_sha256": "b059654ef0c57733125b710428ad9681f57c954b9f0ba91ef301fa10f5e00325",
+      "mdz": {
+        "page": "01154.jpg",
+        "sha256": "6205faaeb72e3eeea966c581408f0595737f905f5de799f0cb725a8bb15c1a7e"
+      }
+    },
+    "hebrew/acts/000030.png": {
+      "hf_sha256": "98bdbef7ed9a323a58f2881ce21237d3c414917bee3899d83579c4b650ce7be5",
+      "mdz": {
+        "page": "01156.jpg",
+        "sha256": "7d16c3a7cfab843bd89f683f962cb882184a09efde901bae1579536d6aac100a"
+      }
+    },
+    "hebrew/acts/000032.png": {
+      "hf_sha256": "7a1b2c5fbb0912ff1405a783efd00a8cc5e80aa02717bb38b6fab973247983e2",
+      "mdz": {
+        "page": "01158.jpg",
+        "sha256": "03f4d5ef11bb5c1188c3107eec4d871b8490a7ad9e43a5a6b068cc91e8390c80"
+      }
+    },
+    "hebrew/acts/000034.png": {
+      "hf_sha256": "47291fb0ce17e39c51a1365455f1b2f9b630b21f72f38a5b2f2bda1e95bed358",
+      "mdz": {
+        "page": "01160.jpg",
+        "sha256": "eaabfb161d50dec4c4948fdb6218609696e72dc55038e11645f3b50d3d439ffb"
+      }
+    },
+    "hebrew/acts/000036.png": {
+      "hf_sha256": "4c0d1ca62452f4b82a948e21a8b65e6da1ce1f9450950208b8a4a7eeeda00c62",
+      "mdz": {
+        "page": "01162.jpg",
+        "sha256": "4d6580e8e71dc4ac7d25e16abcf6b2d4d8a03c80e6a200539195d2288a219e69"
+      }
+    },
+    "hebrew/acts/000038.png": {
+      "hf_sha256": "66ed8dc43b793f898b56f31dd0e08ade531e65d8399e0df443d1380632cf8682",
+      "mdz": {
+        "page": "01164.jpg",
+        "sha256": "5e1f29ce1d13c503a84eadc23a98b1d9cd8ff7c088cc93fb54798f058c43812d"
+      }
+    },
+    "hebrew/acts/000040.png": {
+      "hf_sha256": "76f0c19f2caafd5e1d0589de7619192b4e17b6c25ce3f0edb9ea91339e46c505",
+      "mdz": {
+        "page": "01166.jpg",
+        "sha256": "1e644d9338538612cd81bdb2b98462e02834c6a67075571e647f355bfd7dc454"
+      }
+    },
+    "hebrew/acts/000042.png": {
+      "hf_sha256": "57ba4ffb0f321b600068be1389f8bd7e61f0c793ba9596dbee3fa12dfd8cf607",
+      "mdz": {
+        "page": "01168.jpg",
+        "sha256": "92e0e69ba8e258632f5df8924f0cbbb6dc1ff02c178b30e01aba3b406af8ad2a"
+      }
+    },
+    "hebrew/acts/000044.png": {
+      "hf_sha256": "43ea96fd597f94d73a2b8b7af78dc74415072d5cee80e8520eaa5986584a0523",
+      "mdz": {
+        "page": "01170.jpg",
+        "sha256": "40e61138bde55514fc54a60a50b8ff162f80150efa21b1933773e7ffb5149989"
+      }
+    },
+    "hebrew/acts/000048.png": {
+      "hf_sha256": "0cdc8b6105f2c5b367972950a1dbed19a1172eeecfe00c3e682e31df77ece914",
+      "mdz": {
+        "page": "01172.jpg",
+        "sha256": "b0128b94b0085fd0b12ae0fab1e22b36057c16fc5cbcf8d22eeef98bb0319f15"
+      }
+    },
+    "hebrew/acts/000050.png": {
+      "hf_sha256": "1371ad7ecf4e386f6909cfbff7e6ea3f761a7383f4e2636726eafeebdfab7b89",
+      "mdz": {
+        "page": "01174.jpg",
+        "sha256": "75b89b40321a9683891bb310e483b06e8e38dcb6ce58ad4cd62b3b9458783d3f"
+      }
+    },
+    "hebrew/acts/000052.png": {
+      "hf_sha256": "b4f1f606c54988ed986048b533b24070349f76cc105bd73be70625dc0c32d578",
+      "mdz": {
+        "page": "01176.jpg",
+        "sha256": "5d826326d62a55fe2de5fb741c88b7595538b7fcf8be196d966465246e69f6e9"
+      }
+    },
+    "hebrew/acts/000054.png": {
+      "hf_sha256": "9888dcba1b3c7167601d433aed8491a8197b4d49baa9d253d0bca4a5c40940f2",
+      "mdz": {
+        "page": "01178.jpg",
+        "sha256": "a41e1054bd3a82ca5843684968a9640b3e437d54b212b7a1906acc433387a878"
+      }
+    },
+    "hebrew/acts/000056.png": {
+      "hf_sha256": "e90b136c7b2c90dd7a70733e1098c113ebd46702efe68b56fbf35345d70c669d",
+      "mdz": {
+        "page": "01180.jpg",
+        "sha256": "73c0e4524321ff6655e5b630fdf16fe95abe4a462ab6eeee426af1ca9f9d9f86"
+      }
+    },
+    "hebrew/acts/000058.png": {
+      "hf_sha256": "0ca09e8030b4224df127332d91f5a372bca2c85440bc19a0d53772b5a74f20d0",
+      "mdz": {
+        "page": "01182.jpg",
+        "sha256": "f7f8cd0ff0ec0535e50a253405d43af490af9bc4ad59c98fa47c61975ea4c8b7"
+      }
+    },
+    "hebrew/acts/000060.png": {
+      "hf_sha256": "7255ee5697f0770db2614c03d9a829de0800a8163f618dc6b427ad43f59421b4",
+      "mdz": {
+        "page": "01184.jpg",
+        "sha256": "64efc2b18a463f4f463e59071dd80ad7144e17269072603dd6bad227beb9acd0"
+      }
+    },
+    "hebrew/acts/000062.png": {
+      "hf_sha256": "6f78e0e5d2bee2a82702d7b59f578b81e769b18a7da87135137110464c15b432",
+      "mdz": {
+        "page": "01186.jpg",
+        "sha256": "d7f6147a3a0b975ea6eadd8fc9ee6eb4d188b408c00e67f16dddf18ab95ec6f5"
+      }
+    },
+    "hebrew/acts/000064.png": {
+      "hf_sha256": "8fc9bcbc6839d0228c68eb05a0d2d8118dd424bd0b07f73fe08e90a1b56e6d56",
+      "mdz": {
+        "page": "01188.jpg",
+        "sha256": "29323b4954c2aec69f6f93c6b464e084547d113ad4628ef785b01ac43b35c3a7"
+      }
+    },
+    "hebrew/acts/000066.png": {
+      "hf_sha256": "02259bda278fed2d070add80a562cf8472e79e172beac6feb266da7524653ce1",
+      "mdz": {
+        "page": "01190.jpg",
+        "sha256": "a54fb492da35821fe60be3106336d4f549fcb54749ca7de0d98a49ab1b344b88"
+      }
+    },
+    "hebrew/acts/000068.png": {
+      "hf_sha256": "5115c17fbfb596437c8f0abb722969dc10de0decf6fa6d2db755411bc1154b26",
+      "mdz": {
+        "page": "01192.jpg",
+        "sha256": "4fb9e7b77fb609b0e840ddd748ef667c93d16d414992231e910006647f4c1ac4"
+      }
+    },
+    "hebrew/acts/000070.png": {
+      "hf_sha256": "0fbd472631f047a2222846f83efeb72735fb767b34f11abc8d9c8aba1d4d5f32",
+      "mdz": {
+        "page": "01194.jpg",
+        "sha256": "48761dc7cc25eb6cf858703aeeace034398034d5edeb6883b6b55971fa36a9dd"
+      }
+    },
+    "hebrew/acts/000072.png": {
+      "hf_sha256": "e6450ce560d8f74567ddfb1dfe4fa9d5d0e7e9e9b30c3ee60ab75987a8b5a77a",
+      "mdz": {
+        "page": "01196.jpg",
+        "sha256": "76298486f24dd26c1840e0f761b4e7ab2cb5ea3c5ee56ac3ba97794c19452b1b"
+      }
+    },
+    "hebrew/acts/000074.png": {
+      "hf_sha256": "5118a634b628cb8f2a2d507e3efc625aff01f973641dd5590b89c6a30f632801",
+      "mdz": {
+        "page": "01198.jpg",
+        "sha256": "e13a13a5f25670265a384f2fd8dd3547050760dc96bee1dde7fd656cbed7e338"
+      }
+    },
+    "hebrew/acts/000076.png": {
+      "hf_sha256": "e072baede8d3e4d72cd580a35f29c62f71fbdee7a5ad6cd560063351c3263bb5",
+      "mdz": {
+        "page": "01200.jpg",
+        "sha256": "d4b48a7e20be8f910c353281a6b6666a6b8accd936b6a9a9746b1e5a69d79394"
+      }
+    },
+    "hebrew/acts/000078.png": {
+      "hf_sha256": "0dee0142fdb33dfd24de9426c53870ece787836e1ad2b99cb399c884049357ba",
+      "mdz": {
+        "page": "01202.jpg",
+        "sha256": "f9b3bdae26e2759e6670ed4b13b2c4caca3f881970fbf560340500c7592e77d1"
+      }
+    },
+    "hebrew/acts/000080.png": {
+      "hf_sha256": "fa18ffb297a6416e01c815eccee3953e47589a8c5d44389be107f9276a1c55fc",
+      "mdz": {
+        "page": "01204.jpg",
+        "sha256": "15208eab804bfab855a7b214400ac15532672bd6137e6ea1194eb190dd6fa310"
+      }
+    },
+    "hebrew/acts/000082.png": {
+      "hf_sha256": "da0af2ad89e5bbb7134cfdb5d51b49360ba0252cc4705ef1472fdbbbb4c1546e",
+      "mdz": {
+        "page": "01206.jpg",
+        "sha256": "e4db1e9b3d34429eab96452a985c36be91f124f847df4c92bf4df2f8ed32762a"
+      }
+    },
+    "hebrew/acts/000084.png": {
+      "hf_sha256": "f6473fd54429dd2dfb7c17a50e41afe0ef0eacddb64f24ccbfcbbbf6723f427a",
+      "mdz": {
+        "page": "01208.jpg",
+        "sha256": "36040a1d99d8aca0eff7d7cd751496045a5536db14ae6a496ba39753292270e2"
+      }
+    },
+    "hebrew/acts/000086.png": {
+      "hf_sha256": "ccc5f08284bebc608b30e34cef2c2db1495d7d781f5bfe92ec5856a03dbf38f0",
+      "mdz": {
+        "page": "01210.jpg",
+        "sha256": "73d5f01c150ee437636d374f2b1019f9a096f0edadc8145bf339a0566aad38d7"
+      }
+    },
+    "hebrew/acts/000088.png": {
+      "hf_sha256": "05356f7e30f3c3cfb6e634265dc7a2e1a17735030e419d85b5231ee6077d9c7f",
+      "mdz": {
+        "page": "01212.jpg",
+        "sha256": "f5542f9fdafc1da2d64b3f987e25fd9cfd4251d8e9d36e88d684339eded19614"
+      }
+    },
+    "hebrew/acts/000090.png": {
+      "hf_sha256": "ba109e6f32f8813c9a99d59309829c2da3be1a4eac8f8a9ac34304c0673027f0",
+      "mdz": {
+        "page": "01214.jpg",
+        "sha256": "3af049224520efa06ee7d68cfded4e19df1757faa3c9ddd03a8dc0e01d39e191"
+      }
+    },
+    "hebrew/acts/000092.png": {
+      "hf_sha256": "470da89fa56b8f1fde93e8a72710d157ef167b038d89e8d41e19afc7d2ab8a71",
+      "mdz": {
+        "page": "01216.jpg",
+        "sha256": "a37e0f3638b84e30940a73054d5641d77eec8dd8fecaf103adfbccb6d3f3824f"
+      }
+    },
+    "hebrew/acts/000094.png": {
+      "hf_sha256": "3ce71d93c1d91d50e830bd7b715df906075e6215550fe3013f9e9f5000635d3c",
+      "mdz": {
+        "page": "01218.jpg",
+        "sha256": "4123144a886e2d4202fc63ba68d1748a6e7318026c0e015aab5e5d259ee16c29"
+      }
+    },
+    "hebrew/acts/000096.png": {
+      "hf_sha256": "3eb7e7c4329a29116d67da86301e2edf32af5b9f23660a5cefd76246d4abb8f7",
+      "mdz": {
+        "page": "01220.jpg",
+        "sha256": "447b64b8e73a6b047a5a8f303e3bac8a327e6a1f1c5d7d2c566251d8c59f47a8"
+      }
+    },
+    "hebrew/acts/000098.png": {
+      "hf_sha256": "75f0085e3ea65881fd21d971c8e5c18d89e08561944f9ab50d12a26325c932cd",
+      "mdz": {
+        "page": "01222.jpg",
+        "sha256": "500fb1980e7d1aca49e3f30c6a3f04dcdeba5e13af8d3be86061943efed36078"
+      }
+    },
+    "hebrew/acts/000100.png": {
+      "hf_sha256": "f7cfb0f4f8304b5bcfce2ba068cee0cd5019fb01800298f03b8930d6af26a5eb",
+      "mdz": {
+        "page": "01224.jpg",
+        "sha256": "1882a4902467a81ab16385f9b0e53561d1a0b45dcf9defa85629c846538fae96"
+      }
+    },
+    "hebrew/acts/000102.png": {
+      "hf_sha256": "25b2d2ca1ae539737de5d4ac1277f120ece3a13276b1d36f50336a612cc2c6fb",
+      "mdz": {
+        "page": "01226.jpg",
+        "sha256": "419f5106b8727168ce75e1e5b647eac6ab24d5e30c9d888d7286e2a23724b8d3"
+      }
+    },
+    "hebrew/acts/000104.png": {
+      "hf_sha256": "5868f20eb45a80c4a863172c4022c5fa00a38fe01999f5d9cd2406c0da3dcb93",
+      "mdz": {
+        "page": "01228.jpg",
+        "sha256": "0ba4d4fbd9d61d5dbf7ed0256afb51085f8564f92d29bfffa1375596871b35c9"
+      }
+    },
+    "hebrew/acts/000106.png": {
+      "hf_sha256": "a61c738f8f6e3d94aaf64740a65a5471c426b0b1ad754c6fe2c5921c3e17485a",
+      "mdz": {
+        "page": "01230.jpg",
+        "sha256": "01a2a84606a9f27683e73129ac1371224efb6d5edd4ca97493a555890cce1536"
+      }
+    },
+    "hebrew/acts/000108.png": {
+      "hf_sha256": "83eda008d90a4229a9574d92b994c59e091ef51c582b347ceef46e05852303df",
+      "mdz": {
+        "page": "01232.jpg",
+        "sha256": "48c6ca7736de3c082c30fb9f26d1ea4bc77e65132e992afeba878988c2909f05"
+      }
+    },
+    "hebrew/acts/000110.png": {
+      "hf_sha256": "605c598718a595e7a7afcabfd1a8393e607eb597e3ad74181f872a3c010ec617",
+      "mdz": {
+        "page": "01234.jpg",
+        "sha256": "1170b254bc3a70ef6ff49f4db29f874db44bcf663a2960477c385d0fdb502e1c"
+      }
+    },
+    "hebrew/acts/000112.png": {
+      "hf_sha256": "2d83921ae099a41515c527225ae07773d51e2ab41b3b051594395d66c54e9e87",
+      "mdz": {
+        "page": "01236.jpg",
+        "sha256": "f29f70a613238e81e97d8f46a051ddc4ca427f4e9656651270ada146cc504ce9"
+      }
+    },
+    "hebrew/acts/000114.png": {
+      "hf_sha256": "13dbb3d14135ac5ec0e645894214fd6d5810d9f6015cee11f0656ac61092352c",
+      "mdz": {
+        "page": "01238.jpg",
+        "sha256": "2f69a899e948c148eaaafd886a05ced6069f652e3821f16078d8d0f217de0bf2"
+      }
+    },
+    "hebrew/acts/000116.png": {
+      "hf_sha256": "bd5fa4b406c167f24580c9e347f89b13d2dde81f4f091904136dbd3a885aa0b5",
+      "mdz": {
+        "page": "01240.jpg",
+        "sha256": "9285eb48b9a8b1849f40797cbb2ca2aba346542c3aaddf849581f98cc749d507"
+      }
+    },
+    "hebrew/acts/000118.png": {
+      "hf_sha256": "26b567a6a51b09bf27b0a95983578e9011836992780d92f37c538706b0c543a5",
+      "mdz": {
+        "page": "01242.jpg",
+        "sha256": "94cf1348c95d698a94f8d15b5966a7dcc32b3f4435b8d464182a7db97dc5f7fd"
+      }
+    },
+    "hebrew/acts/000120.png": {
+      "hf_sha256": "0699ba9d513cad23adc4bd9d8f816a6558929943a746adefcd2290ed5b3c3b47",
+      "mdz": {
+        "page": "01246.jpg",
+        "sha256": "e6d42143a72aa355c4f3f0e47eed3c2c05fc8cc135b90960e587f89e8da0fcce"
+      }
+    },
+    "hebrew/acts/000122.png": {
+      "hf_sha256": "08f340f9b8163ac255085bcc6d5f0c3e1eff9b5f6e4a51d8c125c654109b5f00",
+      "mdz": {
+        "page": "01248.jpg",
+        "sha256": "852c7185f12aac0e7286ee5b037e962fd1bf05b45c7641218780a9c4fb80f6bb"
+      }
+    },
+    "hebrew/acts/000124.png": {
+      "hf_sha256": "710faa1fd697af67b5429323f5482dbe06b8086cab6eb76d1cf819057de5a9f3",
+      "mdz": {
+        "page": "01250.jpg",
+        "sha256": "cdd86a6be260d717eb0120eccd6c1b1cbb6be6b829980d27ef81a3d4776aea7a"
+      }
+    },
+    "hebrew/acts/000126.png": {
+      "hf_sha256": "498ace760561567bfcdba9536ccb83980efd6d8857fde7938a459a6ac8384b37",
+      "mdz": {
+        "page": "01252.jpg",
+        "sha256": "d128435807883c7104e428cdcd726dd750ae2cf90822d8713a466e05d3279c28"
+      }
+    },
+    "hebrew/acts/000128.png": {
+      "hf_sha256": "04a487865dea400337a0792eb752888bf05943a9a570d505885862215194e32d",
+      "mdz": {
+        "page": "01254.jpg",
+        "sha256": "9af802ac184d30163a38f28bf606a6e8b4e5a718159a57898a726f541f2f8b0d"
+      }
+    },
+    "hebrew/acts/000130.png": {
+      "hf_sha256": "51ba79e8b44860d5405249d84b2608e1e4c995f9cde16e18fabd7c862b00ee1a",
+      "mdz": {
+        "page": "01256.jpg",
+        "sha256": "71c95260ede070ef7dc74fee75900a5cd8a55bd10d0bc9c1382fde86fb389ff9"
+      }
+    },
+    "hebrew/acts/000132.png": {
+      "hf_sha256": "72eda29baa61afde12ad1f2f8f69098192a15d218aa347a4a63544c5251ec012",
+      "mdz": {
+        "page": "01258.jpg",
+        "sha256": "3db5afc6cd058379dcd20c9a89bb3027cb247b1973548bb8fe75b3fcbd9b4d24"
+      }
+    },
+    "hebrew/acts/000134.png": {
+      "hf_sha256": "16d3830263b1863b856e92d09f0d9262e2bb6933b4e0f54cd6bd5ce75ee92599",
+      "mdz": {
+        "page": "01260.jpg",
+        "sha256": "2b7d768aa44ac7d77f99004772887667cc8fd8ff94840944a79919f8f23b75a2"
+      }
+    },
+    "hebrew/acts/000136.png": {
+      "hf_sha256": "30f19643b4549a20771c556830eb58506f4bd501ef1c22bdc91bde8e6a166c03",
+      "mdz": {
+        "page": "01262.jpg",
+        "sha256": "cc9bdeeffdb796213f8e3724d1b897f8df276cdb43385a8df185a8458131b137"
+      }
+    },
+    "hebrew/acts/000138.png": {
+      "hf_sha256": "c66fe61ee3a3f39e9f1ccdbb3f3695fece1601056a8ac8ddee23932f1bba1b6c",
+      "mdz": {
+        "page": "01264.jpg",
+        "sha256": "24d56277e6adf73db43faa066d2e5f186d899aca7a60ca53c8d87830af68761a"
+      }
+    },
+    "hebrew/acts/000140.png": {
+      "hf_sha256": "8599243e8947658b9b3a8ae2acad446cdfec05ba1f8b6d4c35f7ac50d2e5eed7",
+      "mdz": {
+        "page": "01266.jpg",
+        "sha256": "4f6d9b3ece94ff7fe3a970509ca5ae46762f952758667454e6868e700e203b1c"
+      }
+    },
+    "hebrew/acts/000142.png": {
+      "hf_sha256": "9c161c35c54c42fcb90bbdfff968f3f476d8a8ee87d8b2cde974d97ffb043740",
+      "mdz": {
+        "page": "01268.jpg",
+        "sha256": "58c6ad314dc8b128ef076ef05146f0b5cc08eebfb54500fc39aac87d4804f95f"
+      }
+    },
+    "hebrew/acts/000144.png": {
+      "hf_sha256": "8341540506e04606b4578fe655a6c2cc2d31f1f7927b9d0c0fdda7894b3d6fb6",
+      "mdz": {
+        "page": "01270.jpg",
+        "sha256": "c1d5aec0887293107d97b404cf45d60d62822785a70e75d9090004f1fcce06a7"
+      }
+    },
+    "hebrew/acts/000146.png": {
+      "hf_sha256": "5036960eaaded45fa0aaae47301699a11cad8aaf7eb04ea17c189875fb06a7b3",
+      "mdz": {
+        "page": "01272.jpg",
+        "sha256": "db334f2c0467d99d535bb3f13ef09e7efb2107d19602e268b07396517e3b3e4b"
+      }
+    },
+    "hebrew/acts/000148.png": {
+      "hf_sha256": "c7f5bedff56abb0c00df2e2d7cddb5515b907a5d8c4183550ad3f34e08126992",
+      "mdz": {
+        "page": "01274.jpg",
+        "sha256": "df288f7836904c77ab80991692da9a0b36b4b4392af01abe408994ff0cdac404"
+      }
+    },
+    "hebrew/acts/000150.png": {
+      "hf_sha256": "7ca04d0d0157c0ed924f44d429386657c5e18aa586ecd39b234a6ed8092691b6",
+      "mdz": {
+        "page": "01276.jpg",
+        "sha256": "73f5e90d3494a82c9b509c95271174b29468fd7f76144ee0be972ff3ce36d42f"
+      }
+    },
+    "hebrew/acts/000152.png": {
+      "hf_sha256": "268ced516c7d362075625bb5ff3590bead516c26a6ec5cf008ecaf522f49d505",
+      "mdz": {
+        "page": "01278.jpg",
+        "sha256": "85449300469c761d9d0509c134abbecdf1dcbbb56a1d18cd0e4a058dea8af1b2"
+      }
+    },
+    "hebrew/acts/000154.png": {
+      "hf_sha256": "7902925f8deaa8a07912e89c26007aca7a6bf28f0aabc8f12aabc5c85fdd0a83",
+      "mdz": {
+        "page": "01280.jpg",
+        "sha256": "f27446787ebfe98c5ad9067b02f8b1c33aff80263aa8420c5df371bd2d08bd37"
+      }
+    },
+    "hebrew/acts/000156.png": {
+      "hf_sha256": "f7e1aa659ff629e875891d0cfab30da685e1d0094ce08310d76083dba9c785bc",
+      "mdz": {
+        "page": "01282.jpg",
+        "sha256": "5a9634fd03aa5fe66c64017a1e9d6ca03ebd8d36b6fad0aeda923f4e5a5dbd9c"
+      }
+    },
+    "hebrew/acts/000158.png": {
+      "hf_sha256": "4f572ddfbbcf6fab8948a6764969ac11469bb2d1e94e13ca964fed91228cb93c",
+      "mdz": {
+        "page": "01284.jpg",
+        "sha256": "8dd1e775251f3ec73fa6c295667fc244a316fac733af04d0bdb30482d29b3885"
+      }
+    },
+    "hebrew/acts/000160.png": {
+      "hf_sha256": "401ce5d3d3792ce126dcd2655b4dd7d9840929cc1657b3eee934a6aa7c18f8bf",
+      "mdz": {
+        "page": "01286.jpg",
+        "sha256": "423ba8c712507c7c6c9062dc312027f0d05103d627c05770447aa7215a7d3b7f"
+      }
+    },
+    "hebrew/acts/000162.png": {
+      "hf_sha256": "b5dd6b240f514e1e2eaa085703433b83d1f5f4a7ad2d41030cde0fd60dc4e345",
+      "mdz": {
+        "page": "01288.jpg",
+        "sha256": "51366d7c41e83ce1ead72b7888f3a72a706375316d7e149c2c91eee433adf21b"
+      }
+    },
+    "hebrew/acts/000164.png": {
+      "hf_sha256": "2895c81796d1298c0097e615bafd2fb68709c5bc20722be9ed4289cb6b214702",
+      "mdz": {
+        "page": "01290.jpg",
+        "sha256": "a096afdab62b6e698c2ce2a1afe9e8301902710bbd057c482a75014b69f3b595"
+      }
+    },
+    "hebrew/acts/000166.png": {
+      "hf_sha256": "b79ed7c93f60107a3f6e519084491f54a7b020d6b60f70ffdfc9b3482f184f06",
+      "mdz": {
+        "page": "01292.jpg",
+        "sha256": "ca3b965d1242b41725b264ec3d636f1e48f2488219c3e2215188becda75ad0f7"
+      }
+    },
+    "hebrew/acts/000168.png": {
+      "hf_sha256": "c80dbc066faa3f2a01eaf0b7b54ebedc54ef533874916ba9cccc94a4e5ee4de6",
+      "mdz": {
+        "page": "01294.jpg",
+        "sha256": "b819b6afcb8032fc7a7aefe292cf976538b4e1d6ca9a47dcf2e3250eedb5f39f"
+      }
+    },
+    "hebrew/acts/000170.png": {
+      "hf_sha256": "1e0e36db9e562f296132c68d0b751ef8da0784aa10327baaa0ad078be6bafd35",
+      "mdz": {
+        "page": "01296.jpg",
+        "sha256": "19e264f05a9eeb731f30f84ace72783f39f787eb08749c63583ec8a584cae64f"
+      }
+    },
+    "hebrew/acts/000172.png": {
+      "hf_sha256": "2f56c7461a955825a47673284a4f415439ae3034ebf801f936034c0e4e0e27a1",
+      "mdz": {
+        "page": "01298.jpg",
+        "sha256": "8c8cf17325207419f1d44ac96ebac8af550ac2c0b1d16381d581a1118e214b39"
+      }
+    },
+    "hebrew/acts/000174.png": {
+      "hf_sha256": "99b702cba964566a75ce20b98de42ff6e0b3931114567321a6360c4274c5c78b",
+      "mdz": {
+        "page": "01300.jpg",
+        "sha256": "9f7fc2a8fa484e5232833a4a061f9327f6d2ed0f4a1601f30ba3e0b4a1e49817"
+      }
+    },
+    "hebrew/acts/000176.png": {
+      "hf_sha256": "9b2b25f5cd9c596ffc129cd597d16ac64d639aee629b7a28c36e61203154f27a",
+      "mdz": {
+        "page": "01302.jpg",
+        "sha256": "f015709f2daea2d8089ca823b2eed9ecbf5c702104c15f07edabc5377eb45577"
+      }
+    },
+    "hebrew/acts/000178.png": {
+      "hf_sha256": "90535c2afc88f6e944129c443834aa16ecdf7affbe9725c36bc38cdb68419005",
+      "mdz": {
+        "page": "01304.jpg",
+        "sha256": "2c474a1abffaa85625a89c8253da21b67657b341763c51cb9d3b0dc657661938"
+      }
+    },
+    "hebrew/acts/000180.png": {
+      "hf_sha256": "96476324ff257d22638e39b1e3a07182b52afc4b162502b0c015ec138f9bf6ec",
+      "mdz": {
+        "page": "01306.jpg",
+        "sha256": "54bed2c70d05ac93bbd2a8c0593c8d153e2c8bce7571b2b347219c7ac3512b1d"
+      }
+    },
+    "hebrew/acts/000182.png": {
+      "hf_sha256": "06dbe9e3bce0f23273bcc769f76380d616082328ecb0e92b31d55d7064a9a417",
+      "mdz": {
+        "page": "01308.jpg",
+        "sha256": "96a8d689aca54bb4c75e1544b6a01fbca4e5713ca295500f5c1095ee35ab0106"
+      }
+    },
+    "hebrew/acts/000184.png": {
+      "hf_sha256": "8f5c96100c9e72993cff09798cc1970af9ea71dadb47fdc6da3a0d083b7ae990",
+      "mdz": {
+        "page": "01310.jpg",
+        "sha256": "10bb0637c3fa3b3a6f3cddc497b740722796e601bbbb96efd8e5ceedafe46230"
+      }
+    },
+    "hebrew/acts/000186.png": {
+      "hf_sha256": "a80c9180d38fc17dc7487c3c4a61938f0c8d0aee3df273c56b403807736f16f5",
+      "mdz": {
+        "page": "01312.jpg",
+        "sha256": "40bed00de6872eac4cd3d1441758879cf64818b3f787ffe2d2f814e439c06cd1"
+      }
+    },
+    "hebrew/acts/000188.png": {
+      "hf_sha256": "90deea52e2e8737d213a36fb235635350237bb2f137daf480fc288cae8e3066f",
+      "mdz": {
+        "page": "01314.jpg",
+        "sha256": "ca28299dca7590bf646c0cc8f3d0db76cabbfa5b3b303b0990c2009954026cb8"
+      }
+    },
+    "hebrew/acts/000190.png": {
+      "hf_sha256": "d7e87646b701044f0abde9d6fd65bda2ee363c3f781acefd6f69016403858f08",
+      "mdz": {
+        "page": "01316.jpg",
+        "sha256": "b38899ca0987937be2aeaa00336d4def890211aca5d7fd4b33ef6d8cecaa09e1"
+      }
+    },
+    "hebrew/acts/000192.png": {
+      "hf_sha256": "b52d3faf169ac7940986584b196823f1fcfece707c5f751b201c6b3e512dbfa6",
+      "mdz": {
+        "page": "01318.jpg",
+        "sha256": "2dc54765eee40e8d5c5b24211771758c089c0fb53a44c826f30aa435cc94b05f"
+      }
+    },
+    "hebrew/acts/000194.png": {
+      "hf_sha256": "95a0b8883761b3dc15a5d20ac8978ee86b6c54524630c926c4516df1adf2650f",
+      "mdz": {
+        "page": "01320.jpg",
+        "sha256": "a91dd6fab1990146d3d42ae12bed5cd5adf3e6e1ce47a7534169dcfd02997a8c"
+      }
+    },
+    "hebrew/acts/000196.png": {
+      "hf_sha256": "76f2a9b4c99bd4270dd0892197295dff458ca2ddab1170a9f76baafdabd73d0f",
+      "mdz": {
+        "page": "01322.jpg",
+        "sha256": "16ed24dae59b5f86ff7b5d1cdb5149346f1ec28c12fdcf9f9a35f4ff71790f5c"
+      }
+    },
+    "hebrew/acts/000198.png": {
+      "hf_sha256": "2b58b041e630ffd6d3c762c2b7ef9b597c50673e261f8dff02a9ac30aac18b0f",
+      "mdz": {
+        "page": "01324.jpg",
+        "sha256": "9a9ee94f29bfd0ac12a6c431aaf81f1707d453bfb49537f1425bf86de79b7ceb"
+      }
+    },
+    "hebrew/acts/000200.png": {
+      "hf_sha256": "ac2f8b25957d5287ba113fcfaceae15d1b1e961b228011db25b4c30ad433a27c",
+      "mdz": {
+        "page": "01326.jpg",
+        "sha256": "917b8816785ac943254817554499b23c9dd332cf52d4201f9f0edc8b94269931"
+      }
+    },
+    "hebrew/acts/000202.png": {
+      "hf_sha256": "1cc27878b57a4659aa605c1f7fc315bdc15db4b39ea3e0c216f2013f44ebf7eb",
+      "mdz": {
+        "page": "01328.jpg",
+        "sha256": "976313752f98b84824d69125865b18aa59bd29e6e1fbf39c1de78c51b7bf2104"
+      }
+    },
+    "hebrew/acts/000204.png": {
+      "hf_sha256": "8238f82093a58852e5d464a3d4fc0bd1ce7e9b183dc620d27a11733488376409",
+      "mdz": {
+        "page": "01330.jpg",
+        "sha256": "d5d4836eb97841196b6d1f43f72852d6b9e407c866c667460652fabf3fc541f5"
+      }
+    },
+    "hebrew/acts/000206.png": {
+      "hf_sha256": "6a6872ca0f651633917eadc3337df7c035a56abf090a1f3f15b130e9b4695b0c",
+      "mdz": {
+        "page": "01332.jpg",
+        "sha256": "0f333f1093272084761780d4f1ef24b30e2cc7b9464088eabe04a0e790edd423"
+      }
+    },
+    "hebrew/acts/000208.png": {
+      "hf_sha256": "c985e675ee3829e2c509b59525b19988262fac7dc9e77393abc2125b8ce7bd06",
+      "mdz": {
+        "page": "01334.jpg",
+        "sha256": "351da6889968f76b00b1bc7d402a43101ad029dd99dbef2eed05ad7de9f79fd7"
+      }
+    },
+    "hebrew/acts/000210.png": {
+      "hf_sha256": "975d47acb2cd770c1600745e279750e8749151d01ed7fac65cdb31ebbed4801f",
+      "mdz": {
+        "page": "01336.jpg",
+        "sha256": "924c581405c8097308a8210f47240377143b6276b9d51f9553492476067769d0"
+      }
+    },
+    "hebrew/acts/000212.png": {
+      "hf_sha256": "2d386c9b64aacc15443d5fa3405162e9e9c5c38071f6abad2fc23cad0e03c6da",
+      "mdz": {
+        "page": "01338.jpg",
+        "sha256": "0bd3dc713c3550d1e3c1bb8191a5b6804f254c0989933d3fe91db62df69778f8"
+      }
+    },
+    "hebrew/acts/000214.png": {
+      "hf_sha256": "2dc2e90cb6da8b122d47128d0922a690370bf3d6c9966c83eb66d682af029b3c",
+      "mdz": {
+        "page": "01340.jpg",
+        "sha256": "13a94b2168544cc0e104bc001434fd40c73439e11553948cde85b1bc03c4ae90"
+      }
+    },
+    "hebrew/acts/000216.png": {
+      "hf_sha256": "66553f1ae9540775d45c26b533d898136b81fb3658232808f436276ccfa406da",
+      "mdz": {
+        "page": "01342.jpg",
+        "sha256": "1f8020b0d8c413c21dd3a081aee06ac2d353a4d9e7cdee176dde8ca6bffbe748"
+      }
+    },
+    "hebrew/acts/000218.png": {
+      "hf_sha256": "fcc65772e3da06ce9d99617ea36cdea9dedd83c05ec4df9f1f044a317b6f1651",
+      "mdz": {
+        "page": "01344.jpg",
+        "sha256": "8e1ff5d7adaa5cd404a5477d20a3efd79b955c02eabec028099ee7da2de78cb8"
+      }
+    },
+    "hebrew/acts/000220.png": {
+      "hf_sha256": "b884e59f783688dced666333acbb30588715d946feb9f34860624f5e903541f0",
+      "mdz": {
+        "page": "01346.jpg",
+        "sha256": "70ce82231bef62e9e196fae88fb6ea86da60d5a021684e0cf0800b9850c2ceee"
+      }
+    },
+    "hebrew/acts/000222.png": {
+      "hf_sha256": "c2c4a21d5fd68dd2a240d1101b72be8ec5eab54f21d87673f47b39d98f7ce268",
+      "mdz": {
+        "page": "01348.jpg",
+        "sha256": "1ebdedce0d5989ed6ff5fcaeefedc302308886a80070a4ec61eeb19828ee1c0d"
+      }
+    },
+    "hebrew/acts/000224.png": {
+      "hf_sha256": "b23bf56775780528d709240e06c1d803d54d5fcfdb167a8dfaf508f80d43bede",
+      "mdz": {
+        "page": "01350.jpg",
+        "sha256": "7d6f7c2d24a200441f4f85718e3865138141d19eee411da8d280be3b0a74aa62"
+      }
+    },
+    "hebrew/acts/000226.png": {
+      "hf_sha256": "89a7128317bbb905cd40d5850281506bffeff452c792d7746eaef21171f16263",
+      "mdz": {
+        "page": "01352.jpg",
+        "sha256": "349ddfe0b4d90f2c03bfed3eff0cc13f54a622810568fe19c550db61b05a78cd"
+      }
+    },
+    "hebrew/acts/000228.png": {
+      "hf_sha256": "235977ff0ce3d9f629fa25fd34e2193dd5da23a3917edaac6805635a28471d7f",
+      "mdz": {
+        "page": "01354.jpg",
+        "sha256": "04fe14c1ad2375c991621d07f7c949a932f275c2ad607733a37b7003fc23ac0e"
+      }
+    },
+    "hebrew/acts/000230.png": {
+      "hf_sha256": "53a0bd28dbcfe36759d4e6ab285608757628c7bfaf8c662974a311153f99d221",
+      "mdz": {
+        "page": "01356.jpg",
+        "sha256": "3fc0408d8da897c117d673c6cfbf1c32f91e2973f8f1391809a5094c00f189a9"
+      }
+    },
+    "hebrew/acts/000232.png": {
+      "hf_sha256": "205e99359ac2884a7957ea961dcf391cc3b8c1966aafe6cef4a8b5197b50c198",
+      "mdz": {
+        "page": "01358.jpg",
+        "sha256": "d7c5ccf86fb4ea4749f92878cf46976342bdd7cd262eed3719d266d3da3c1b31"
+      }
+    },
+    "hebrew/acts/000234.png": {
+      "hf_sha256": "669cc7ce3226e3d6d78468c5f14198b3df220686d56c074f907608104cf487a4",
+      "mdz": {
+        "page": "01360.jpg",
+        "sha256": "346b0eb16a96da168be6c32eba7a489df928256db8f3758bf81b2e3143b402d7"
+      }
+    },
+    "hebrew/acts/000236.png": {
+      "hf_sha256": "5afe5afe8780297205743b6c84872c384cbd793430dcb3b3e82d8ec9756ed2ec",
+      "mdz": {
+        "page": "01362.jpg",
+        "sha256": "1741e4eeed093b1b183e6402c6820040c8be266de326836c857483d4fe7d8b92"
+      }
+    },
+    "hebrew/acts/000238.png": {
+      "hf_sha256": "7ba6a38953de27872f42b888e25fdfe290c3d6e36f4940bb034a1edfda93d376",
+      "mdz": {
+        "page": "01364.jpg",
+        "sha256": "f454d03d7b4ddd0a09ec5234f031143f367a60a3fc8395778bf29821d7b76b73"
+      }
+    },
+    "hebrew/acts/000240.png": {
+      "hf_sha256": "a4376594eaa2c9a65eafc1b999c1395470383000592b999dbcde32cf78661eb8",
+      "mdz": {
+        "page": "01366.jpg",
+        "sha256": "60eab46659d232a04f0a8f05d4becaafd175145ee8d68de2b996cff1bc5aa219"
+      }
+    },
+    "hebrew/acts/000242.png": {
+      "hf_sha256": "99a420d08086c962057b14fc2f03e923f922b35cc759cadad8837e690270c7e2",
+      "mdz": {
+        "page": "01368.jpg",
+        "sha256": "27b88cead22cc8c10406cf3aeb11ade5dfb974f9139ba424d69d5bdbf94de716"
+      }
+    },
+    "hebrew/acts/000244.png": {
+      "hf_sha256": "cc5f3ca9e6926e86b1845fc152d1b5a2e2640e89b067978604d37146009378b8",
+      "mdz": {
+        "page": "01370.jpg",
+        "sha256": "eb713c7640ea690225afd61fa92e82db21baf9e9eb56e7c680a514872427a0ff"
+      }
+    },
+    "hebrew/acts/000246.png": {
+      "hf_sha256": "b5c22f7cc1fde12debc4963c24368012af2963d08d02a4b2c468f0140ed52e6d",
+      "mdz": {
+        "page": "01372.jpg",
+        "sha256": "43f67102da9a29353bc7188a04747ddb56ecad5b18f67b280717872c7842c64b"
+      }
+    },
+    "hebrew/acts/000248.png": {
+      "hf_sha256": "c803ea5c35ad8ee3d9ef85867e3e25804ebdbb173bcbcf1d62830ff85df4769c",
+      "mdz": {
+        "page": "01374.jpg",
+        "sha256": "063bbd881b32ff63d0ba7059f837b2cd780224b70ce0c27bc5d03c274be91907"
+      }
+    },
+    "hebrew/acts/000250.png": {
+      "hf_sha256": "f68b40a01ad9f778aa2cf9c9f802fbd3153b28c091a76880c9c3e07596fa1659",
+      "mdz": {
+        "page": "01376.jpg",
+        "sha256": "53dbad9c598d7250e12f36e75990f376b2fe720abd5ac1ff72b52ca95f1cedb0"
+      }
+    },
+    "hebrew/acts/000252.png": {
+      "hf_sha256": "79d8e5328cc7c5c2f598d6c756353d050910a0f60554c8ef19beea16ac12b56a",
+      "mdz": {
+        "page": "01378.jpg",
+        "sha256": "317bcac46d3cb2e73056abd2f6d1d813fecc41ddfc4c6211f727e205a965be11"
+      }
+    },
+    "hebrew/acts/000254.png": {
+      "hf_sha256": "6cb3d3c26659032d8d3956de69f81607b89f354fa374c881b7cc771e928da67e",
+      "mdz": {
+        "page": "01380.jpg",
+        "sha256": "cbbc76ce877720d4ff001d21d9762f866b27b1c8741ffba19a39a76a1eca1801"
+      }
+    },
+    "hebrew/acts/000256.png": {
+      "hf_sha256": "170f165a5247c84bcd346573edfaf07b937e88ccd0f19943e26e842f9a1bec8a",
+      "mdz": {
+        "page": "01382.jpg",
+        "sha256": "9bda4d6bfd03483f75fb159147d06ce12af636efdba64294c789c425a2317549"
+      }
+    },
+    "hebrew/acts/000258.png": {
+      "hf_sha256": "4f88dc6c03d3479e43d223f1d3370bfe6e147c942a22b32c21944dd4ed8fb885",
+      "mdz": {
+        "page": "01384.jpg",
+        "sha256": "1eccab92b0eb8bbc84a0d617c5c184b744df8399f2a2f41ee4ffa3ad5891af6d"
+      }
+    },
+    "hebrew/acts/000260.png": {
+      "hf_sha256": "d633018f94fb08afd4947f9deb82ba9105cb62926c2537a16a83af2b42b91a60",
+      "mdz": {
+        "page": "01386.jpg",
+        "sha256": "71035dad351f5a934ed472a57bff723a29ef87a9767694cf6106bfa1d37f09d3"
+      }
+    },
+    "hebrew/acts/000262.png": {
+      "hf_sha256": "5b8e54b58ba2a586962f5fbe3421a0cf19f12505eeb4825d4c6a0a049f7f2a89",
+      "mdz": {
+        "page": "01388.jpg",
+        "sha256": "7e5b39fa633a68325b79278bedf0fb62f6a1dd355131aefe00e1c2bd28ccfb1a"
+      }
+    },
+    "hebrew/acts/000264.png": {
+      "hf_sha256": "44727e20f29c4864134810afd86bce264f251eb9885e9e1b770ac69a0f5c92c1",
+      "mdz": {
+        "page": "01390.jpg",
+        "sha256": "717c9b6eb1652bf0067bddd759d173054df721cbb4fdeaeb451c1070aad3dcdf"
+      }
+    },
+    "hebrew/acts/000266.png": {
+      "hf_sha256": "d2771937f49cec1362b726a43e1a53920bc7dea4f656d9e89d2c9a3c25429e5e",
+      "mdz": {
+        "page": "01392.jpg",
+        "sha256": "e9445ff99018ed8b134a5c18d14e1fa9a59c8ca59171cbd62cc2fdfaa74cd8f7"
+      }
+    },
+    "hebrew/acts/000268.png": {
+      "hf_sha256": "523947a32f385760932c443a188dd693dd9a6a4175d39493094f3acbc172d440",
+      "mdz": {
+        "page": "01394.jpg",
+        "sha256": "3ed4fcbbc1834add855a91be11fa93108f4c00802535eaef7576c90d49381957"
+      }
+    },
+    "hebrew/acts/000270.png": {
+      "hf_sha256": "e7cbe313faa03ea19851012a14d2e40799caa3536e003c7382e0fd1a24809a49",
+      "mdz": {
+        "page": "01396.jpg",
+        "sha256": "d0fca58934a0aff9d6a34ee6f635453686f41a171d0c87c860aeb59b0dd258ef"
+      }
+    },
+    "hebrew/acts/000272.png": {
+      "hf_sha256": "498154e91b542bff0b69b136dab3a77b47a0dc936e06875d608687254b529ae2",
+      "mdz": {
+        "page": "01398.jpg",
+        "sha256": "a0fbe5cd1646b42a55e21ce348c391e583a33b281daa99d9d9719d1e1794fdfe"
+      }
+    },
+    "hebrew/acts/000274.png": {
+      "hf_sha256": "c8000025c438bb2cf4125ef4900f99a335c67f0c773b3deae581f8852cb11fe0",
+      "mdz": {
+        "page": "01400.jpg",
+        "sha256": "9afbbc14a901f9df65477c7d064db3672865fed0888dc3330b64c96488095cd9"
+      }
+    },
+    "hebrew/acts/000276.png": {
+      "hf_sha256": "04c6de0cf3f63c5eb51407953416331127b5553f5af9a6ed9dba0917e6a62b5f",
+      "mdz": {
+        "page": "01402.jpg",
+        "sha256": "6c651037a35ef426d0d0c5ab2a7cdcec692edfb6d9c16db5a2727f933bdc9e83"
+      }
+    },
+    "hebrew/acts/000278.png": {
+      "hf_sha256": "79c33ca71dadde70510a83939d3e6fd993b67b52dfded2fc2e993713ff620037",
+      "mdz": {
+        "page": "01404.jpg",
+        "sha256": "6ffc45b0347de581d9cf3ef2ac83e08bf0eb617e1b7308a531cc3e8c0b1f5be6"
+      }
+    },
+    "hebrew/acts/000280.png": {
+      "hf_sha256": "3b7737d7a0b68307b7aeb343dea20d28a13984c4e8c1bf16530243f7cd4ae04a",
+      "mdz": {
+        "page": "01406.jpg",
+        "sha256": "748e45e4d39f0632fe6a462049dba70427c51d9d2383e13fa9132540d237a809"
+      }
+    },
+    "hebrew/acts/000282.png": {
+      "hf_sha256": "ef9cd59b8b810c2c61efc2fff8f1f522017823890f445a16de004379ec1ea33d",
+      "mdz": {
+        "page": "01408.jpg",
+        "sha256": "992ececb3d7e977950f66ba882ef78bbd63f85ede4a7af3aff52c871262f2ae5"
+      }
+    },
+    "hebrew/acts/000284.png": {
+      "hf_sha256": "c4b54215dfb3b08d60a2649e541723e87bb189d7270cab198ee35e7424f6352c",
+      "mdz": {
+        "page": "01410.jpg",
+        "sha256": "77216937b44c92f6b8bad7f67137e7a8c1dbfa4679bc4580e1dd43118dacc196"
+      }
+    },
+    "hebrew/acts/000286.png": {
+      "hf_sha256": "d20458191630cb328ab5eb0302577509b6ef668538398aec122795429f802383",
+      "mdz": {
+        "page": "01412.jpg",
+        "sha256": "7e9fb0545dcc92c8ef90aaeacf0ecf301b8df60432a0d99b21d2f9436b59efb3"
+      }
+    },
+    "hebrew/acts/000288.png": {
+      "hf_sha256": "3c460ec6b868c537a908a01614e78348bac59f94bcb6ef1f01c29bcd9b5adb67",
+      "mdz": {
+        "page": "01414.jpg",
+        "sha256": "0182e2dbb500a10ebf2624f47036d583de8dc6bf525fbbb6c7944d1e17f022f5"
+      }
+    },
+    "hebrew/acts/000290.png": {
+      "hf_sha256": "0eaaa9f05c01ff636ceee7fd4a07a31b129119dff2995546eb6169b7d1f3a7d9",
+      "mdz": {
+        "page": "01416.jpg",
+        "sha256": "87fba59d1d654bda47f2512b951452cd5b87e93d7b92c7e616bff478d3351837"
+      }
+    },
+    "hebrew/acts/000292.png": {
+      "hf_sha256": "5847ca360ba4893fcf7de214588c375bc3b3dd46a69f88f301ae3290bb8aab9d",
+      "mdz": {
+        "page": "01418.jpg",
+        "sha256": "2e46ac291ed5223599e9b0a1c487b5c6c8028352340cedb58fda094816bf5835"
+      }
+    },
+    "hebrew/acts/000294.png": {
+      "hf_sha256": "434cac84f109a8e793ab04551ef80903ac1f5ea869b0e6bb19dc21584a0d0834",
+      "mdz": {
+        "page": "01420.jpg",
+        "sha256": "959d59022acdc235d675a72bf9d9a2a2b65623d871cf755a55272cb832de8c2f"
+      }
+    },
+    "hebrew/acts/000296.png": {
+      "hf_sha256": "f494c0cd66352e9076b710a387a7c10284cad90fd77f52fbadbe093e3af9210e",
+      "mdz": {
+        "page": "01422.jpg",
+        "sha256": "e5f025a43e66b5e2a70f249d248d23cb218daa982af806804a6b46dae25abfa5"
+      }
+    },
+    "hebrew/acts/000298.png": {
+      "hf_sha256": "1e96da9e7bb09004f71e54b2ad5865ff505ceefe2da226579e47113b72d4454f",
+      "mdz": {
+        "page": "01424.jpg",
+        "sha256": "434028f8b5543c90c06191a90296986251d6f304a425176bbe3676c43801b353"
+      }
+    },
+    "hebrew/acts/000300.png": {
+      "hf_sha256": "2ae2a82fd3ba6e25eb639ec4ca6e8677519a47f4fc246de570c20176cdace5f8",
+      "mdz": {
+        "page": "01426.jpg",
+        "sha256": "c379f70064dacc9de5e6800f032f56b25649bdf750288921a569af8bbddcb9da"
+      }
+    },
+    "hebrew/acts/000302.png": {
+      "hf_sha256": "df859073f6384850424a896044c477e033b8a2fb7f0e6f0657abe2065551713a",
+      "mdz": {
+        "page": "01428.jpg",
+        "sha256": "49e9f618042d75437ff83bb9a674812ddbb186aff8c5c5285966dc4ee076eee1"
+      }
+    },
+    "hebrew/acts/000304.png": {
+      "hf_sha256": "eef170cca00f246eabf9b806d050b21227650f7c4dc518a44f376259448fc0dc",
+      "mdz": {
+        "page": "01430.jpg",
+        "sha256": "917c6c9b38416a6d717f44782306084cefe2e57099a897a4f11e559b7248fa0a"
+      }
+    },
+    "hebrew/acts/000306.png": {
+      "hf_sha256": "35144e16436739dc4f7bb1c50e86b2a8e227e6ec833c50aacf9a4690f949c6ab",
+      "mdz": {
+        "page": "01432.jpg",
+        "sha256": "280a0845dcbe6f794ae8721e8382ceec1eab9607419a83da20945b7d7227bf08"
+      }
+    },
+    "hebrew/acts/000308.png": {
+      "hf_sha256": "4f08abfa5ae47e3ff5585c6b5268c461175af308561257de1558bb41e4d64f20",
+      "mdz": {
+        "page": "01434.jpg",
+        "sha256": "f3490b2af31d2345271b954029183b8e5d17ef6bca163ef813b5ab0e005161a0"
+      }
+    },
+    "hebrew/acts/000310.png": {
+      "hf_sha256": "dc601af01749e85f7151bee5e5aa61eb1f652e0e3df978b8b0bddfa86c144a3c",
+      "mdz": {
+        "page": "01436.jpg",
+        "sha256": "86094b4142f5e72379037131357833446e78e9728e0d8dafde16b92cd261cf6b"
+      }
+    },
+    "hebrew/acts/000312.png": {
+      "hf_sha256": "2d79b1636c77f4f22370cfe933ffcba2e9a5b567369e9c17707d0071be97f4ff",
+      "mdz": {
+        "page": "01438.jpg",
+        "sha256": "74c54e791d21c25c83f22d3a479f31ab37985ade90493fb05af388b6675b8582"
+      }
+    },
+    "hebrew/acts/000314.png": {
+      "hf_sha256": "7bc2f77592a4b8fe4aeef6a0847494214e21053f2989400d920bd479e4e87b86",
+      "mdz": {
+        "page": "01440.jpg",
+        "sha256": "08082dcb9cdd52cd8deba5ce06164eea72cd348c4e185276f013aae36475b5ab"
+      }
+    },
+    "hebrew/acts/000316.png": {
+      "hf_sha256": "946ce36f560e9e8ededed184ad95a137f0c4b65680834ef8738537043458cfd5",
+      "mdz": {
+        "page": "01442.jpg",
+        "sha256": "cf015663c2262839c8a80b8dd0334c9035dfcd5f35f4a8ebf9217ff1e968ddd9"
+      }
+    },
+    "hebrew/acts/000318.png": {
+      "hf_sha256": "b5892948b61797223827fb1ff41db5fdbbe96df989958ae1a820c33ece2319a0",
+      "mdz": {
+        "page": "01444.jpg",
+        "sha256": "84ee22481cd641695d760697cbbeee7a77431b61c05d6def0feb6f7ea342b6d5"
+      }
+    },
+    "hebrew/acts/000320.png": {
+      "hf_sha256": "0f629e483b53644b4d343ba5579113034145b05196671f0f48e7f23411986c9e",
+      "mdz": {
+        "page": "01446.jpg",
+        "sha256": "4a429bafcfcc2e420da93d641e6fd8d9c4a926e885a9b5472f27d1280c6ee89f"
+      }
+    },
+    "hebrew/acts/000322.png": {
+      "hf_sha256": "70699cfa1e5413cbcadf590f5e4ed9fddbb53a53a54c745588e2bc14d739ca08",
+      "mdz": {
+        "page": "01448.jpg",
+        "sha256": "990b1d07902e59e31c23ccddaeff20fb0ac91102484ad794d24a2c0a0ba5aa51"
+      }
+    },
+    "hebrew/acts/000324.png": {
+      "hf_sha256": "efbcd6cf197bd5e29f0b9c9e4528f5c96f955f72b24b1e11707c55378b1b5569",
+      "mdz": {
+        "page": "01450.jpg",
+        "sha256": "6a3b1e4fc79e7c99ea99390cc3c6f053ff647e41f9a989857b6068c37fbb513e"
+      }
+    },
+    "hebrew/acts/000326.png": {
+      "hf_sha256": "cfc7f1ac7a35639783d5d2c3ceed1ec9d88c24afd592d0a97827c7127469cbee",
+      "mdz": {
+        "page": "01452.jpg",
+        "sha256": "be69601d3247e542a80528481d7822b3a4c225a01ee7d5a2a65ccab10b882aea"
+      }
+    },
+    "hebrew/acts/000328.png": {
+      "hf_sha256": "f43c254e188dd5aec474542ce1174732568ac0756169c7bba9e92003450d5f6b",
+      "mdz": {
+        "page": "01454.jpg",
+        "sha256": "b82e2993cc2aabc4cf6d2ad41473f24bf22a4ce88b4d4b88acbde2bfed06f9c8"
+      }
+    },
+    "hebrew/acts/000330.png": {
+      "hf_sha256": "de3f7fb2cae2823d94122e3dc9e5a2b13af0956732ee3f9be3663f38a67f5709",
+      "mdz": {
+        "page": "01456.jpg",
+        "sha256": "e66e7adddc89bc0d715df92ed70fefd144c42e1f5fc73f487ecf956969d67c96"
+      }
+    },
+    "hebrew/acts/000332.png": {
+      "hf_sha256": "8242bd5777a7319f4a2414fc0db423102166159ff999173082b2c781b203ca6e",
+      "mdz": {
+        "page": "01458.jpg",
+        "sha256": "8afcda2bba49b0dd65c53df12b0a4660d49e8503b98c34b0978c9486815f9897"
+      }
+    },
+    "hebrew/acts/000334.png": {
+      "hf_sha256": "890297a4937641cfb777e15fafcab38ca7f1112ad3408c70ff0a2a49f40150c3",
+      "mdz": {
+        "page": "01460.jpg",
+        "sha256": "55037c6596e713ea3728fb3b16ce373bcfeb5844a62364e838ad466587ca55ae"
+      }
+    },
+    "hebrew/acts/000336.png": {
+      "hf_sha256": "da4cdc43f1635898d0b8393079ee16002d4c76eddd59c40a6c3e657f35b017e7",
+      "mdz": {
+        "page": "01462.jpg",
+        "sha256": "d4aa3fe0be2ebfaf369cf6ad2d1afae394b8db4b4dd34433084e0472e434eb26"
+      }
+    },
+    "hebrew/john/000002.png": {
+      "hf_sha256": "db6d6a858acecd379b5a5225c5fae20c7cc7726cacafcc517b9d24005d1e9bfe",
+      "mdz": {
+        "page": "00868.jpg",
+        "sha256": "1226bf0f70433995bc49a79f0ce72e2f68515355ff3ffdd0522494a6d7bd9ca0"
+      }
+    },
+    "hebrew/john/000004.png": {
+      "hf_sha256": "ade872ae3033d14c5b051483fe5632a8deb24dab2ae23c17c9dd7d2f2cd552aa",
+      "mdz": {
+        "page": "00870.jpg",
+        "sha256": "94315fdfa464286444e69d3f6f516750d22410683c441fd8cd3de8939ac5aff5"
+      }
+    },
+    "hebrew/john/000006.png": {
+      "hf_sha256": "5c82e9c0af98e0d77e02fa9a87b267c219888b2115d44349e8ac25ea4c0152f0",
+      "mdz": {
+        "page": "00872.jpg",
+        "sha256": "abf55ec9b632acf5d784aaa12cddb5aa9262fd0ec17f2edd40f0164159e68dc9"
+      }
+    },
+    "hebrew/john/000008.png": {
+      "hf_sha256": "f74f4087d4b99698c56598a915501a962099c1e27d31b41394de854dafad66b1",
+      "mdz": {
+        "page": "00874.jpg",
+        "sha256": "202642e299619cd271e7ddf0d1e9284ad30559d3499e6423726b8b26d5fc4c5c"
+      }
+    },
+    "hebrew/john/000010.png": {
+      "hf_sha256": "77270c43272aaed1a419a5ec17cb082a6cf0c985ea2d9c3e8d2836e448d58b66",
+      "mdz": {
+        "page": "00876.jpg",
+        "sha256": "d29cffe6a9c9f3a14bab311cdf04fb9cd0e0a2914f1ec9d239ed339b3a6ae5be"
+      }
+    },
+    "hebrew/john/000012.png": {
+      "hf_sha256": "b0111fd31e455264422557ca9eaf2bd1fdd1a6e228766cbd4bc3f59623163832",
+      "mdz": {
+        "page": "00878.jpg",
+        "sha256": "e66a2a3832187b8568bf9b4de810ffc6064da12323f627c86a082c7d7e7c7211"
+      }
+    },
+    "hebrew/john/000014.png": {
+      "hf_sha256": "64f0a212be4b5d5a82905a37e4be61154cc6ac4f8613785f7c66821807767e63",
+      "mdz": {
+        "page": "00880.jpg",
+        "sha256": "7a6dcdfb331117fd898ca56f9b7350f40357b4e5ad66d71e55a1695dee1d38b0"
+      }
+    },
+    "hebrew/john/000016.png": {
+      "hf_sha256": "8a458a318f4773f9017d7d5302afbfe0c2aad8a3416a515d9917f93e0e94c2bb",
+      "mdz": {
+        "page": "00882.jpg",
+        "sha256": "ee7a7bba63a805963682c93d25df09fddd1c596a32d0ddaaf27d91a73daf6468"
+      }
+    },
+    "hebrew/john/000018.png": {
+      "hf_sha256": "841dd919fe6c308830cafe28d673b4a73acbcfa9d81af6ec37e251a676f49661",
+      "mdz": {
+        "page": "00884.jpg",
+        "sha256": "12787bb9f0401dc5a27f57e541657c79f31cdede4d9bd3ebe90356349b1753b8"
+      }
+    },
+    "hebrew/john/000020.png": {
+      "hf_sha256": "aeb4d31735732a1c658c928d30d409c6f108e98e070770220761ad23ccffd7de",
+      "mdz": {
+        "page": "00886.jpg",
+        "sha256": "e130f1bc642719458ca30037e9624aa804e8aa265594e80e3dcaadccc698f8a3"
+      }
+    },
+    "hebrew/john/000022.png": {
+      "hf_sha256": "a7db1b185c9130e79c8ec75d2c1aa6ab9f4d36657651ca99700919401f8d8e8b",
+      "mdz": {
+        "page": "00888.jpg",
+        "sha256": "5ac672ba37dfbfcd406ee13b39b70fb01f98dca10b9fb1a23364df7a7b3566f7"
+      }
+    },
+    "hebrew/john/000024.png": {
+      "hf_sha256": "680be7166c349839f890ae01584bd683c8c14ebe5e49eb44b29d69479e35e6b8",
+      "mdz": {
+        "page": "00890.jpg",
+        "sha256": "639850236cc048da6a6d21be1a7ce6e690c7c593c8eb4113b033f46ba65b5084"
+      }
+    },
+    "hebrew/john/000026.png": {
+      "hf_sha256": "9d05eca513fb7f85fb71303edbd1c13c6e00137a1fb81adac00d9f4e738ee115",
+      "mdz": {
+        "page": "00892.jpg",
+        "sha256": "b1ce640f9531c2dcb6ef9fcebd0afffefd42ef96acf8618098f2de4e1009cb95"
+      }
+    },
+    "hebrew/john/000028.png": {
+      "hf_sha256": "734c41e1e7aafe116f54c888b978f746cb3613419034d6ea41f5095ebe89afbb",
+      "mdz": {
+        "page": "00894.jpg",
+        "sha256": "21b7e7ba95d8136bfac9e0738f6162873fe9ebd4d745d48d968056e633b849d3"
+      }
+    },
+    "hebrew/john/000030.png": {
+      "hf_sha256": "056d74e0b03daa82d6f065d8fe4354dddfcbc526827404fa613566d14899091e",
+      "mdz": {
+        "page": "00896.jpg",
+        "sha256": "ac77ae3e95fdbb70bc72e69a17a597467720c87ff85783155595c157edef519a"
+      }
+    },
+    "hebrew/john/000032.png": {
+      "hf_sha256": "8067f3ee150de109c784ae2f718f5231907e880d0bba8424c962c457445ef7f6",
+      "mdz": {
+        "page": "00898.jpg",
+        "sha256": "59950817815dd6e1e17e7fb2cdc5f60877a3469f138cc1a69e71d6552e5be2fc"
+      }
+    },
+    "hebrew/john/000034.png": {
+      "hf_sha256": "23ac4c513e6220c5a4e8794c0c11fe3f8c220dabb2e07b04f48ee68c925ba412",
+      "mdz": {
+        "page": "00900.jpg",
+        "sha256": "ba69060084a51b0ddd6471216e8907671fd3d5b54dda1882fe8ef9e129d88d3c"
+      }
+    },
+    "hebrew/john/000036.png": {
+      "hf_sha256": "db09cc7549cfb845000f14956b60b4fd3d3fda5444cce0ae2004284b9f80494d",
+      "mdz": {
+        "page": "00902.jpg",
+        "sha256": "9a3a267d456dcb9cffa6b13ccc4aedd7e6599d70ea2517b1d73a97590a37d580"
+      }
+    },
+    "hebrew/john/000038.png": {
+      "hf_sha256": "d40898e3784364b32017d51ebbc7cdb453605db945eea6d01e230d0db584ab22",
+      "mdz": {
+        "page": "00904.jpg",
+        "sha256": "ae40084252901047f7367edc8c23a03fcbc8ccf0cabdd5811650152ea565e1e5"
+      }
+    },
+    "hebrew/john/000040.png": {
+      "hf_sha256": "16458ea97b967862f0afd2f1cb38b174dc3e1d0894ebf825dc198dc441ed713b",
+      "mdz": {
+        "page": "00906.jpg",
+        "sha256": "3c853aee9c89f73efd4a7c0efe598538f83b0e055d40fd2e53617b0e133bb06f"
+      }
+    },
+    "hebrew/john/000042.png": {
+      "hf_sha256": "3c0060e72dba4d7776f97b34b2b899f979333f8647e5cb61bef6b02f31ed1974",
+      "mdz": {
+        "page": "00908.jpg",
+        "sha256": "fe2e89c776902e28a22f22a66b33c4f66ed9193a3544ae1855c5f20f1063008a"
+      }
+    },
+    "hebrew/john/000044.png": {
+      "hf_sha256": "719a02ff3167d10f26c86bdb042f564f3edaa4e2ddda73524febab5aa271450f",
+      "mdz": {
+        "page": "00910.jpg",
+        "sha256": "2dae248b330730ca368f32800926451e6b0e5fe484ba83f12512246d47edc2f4"
+      }
+    },
+    "hebrew/john/000046.png": {
+      "hf_sha256": "0eb047a558663dc7f9c66dbb605bb6a4eee097b1ddffdfaa00963f4744356cbe",
+      "mdz": {
+        "page": "00912.jpg",
+        "sha256": "9cb0836cd8760d5ba130e14c3ab6f43c932289c140be8e08bbe8e916ea90207a"
+      }
+    },
+    "hebrew/john/000048.png": {
+      "hf_sha256": "6c154103c661bccff58c6438834793dd1129d8c68c38167a7184930738009eba",
+      "mdz": {
+        "page": "00914.jpg",
+        "sha256": "41be1ce651025440ab607e92018fc16cf1d4660984e2786dbea78d0ddacedd0b"
+      }
+    },
+    "hebrew/john/000050.png": {
+      "hf_sha256": "7163fc8141b54f6fdea8380f3a44e9e3c406cd2c8436e304dc8b070c1237336a",
+      "mdz": {
+        "page": "00916.jpg",
+        "sha256": "0f0e99daea360bb3063f48fc4c512e0146718e2e33fd749b56e0d2cdd62fbbd5"
+      }
+    },
+    "hebrew/john/000052.png": {
+      "hf_sha256": "e6cad6d0ddb1744624ffd5580b76d02ec9f7db272d7683ed747d159ca108fdd2",
+      "mdz": {
+        "page": "00918.jpg",
+        "sha256": "41f9e9ec20f4526ea5049bb5c3f1ca80ff83c1bf335f5a1401b51842ca29b687"
+      }
+    },
+    "hebrew/john/000054.png": {
+      "hf_sha256": "05fb9e1a3913641e5e525effe084e87dd79ecdbe8177f25acf7af8bcb52307a4",
+      "mdz": {
+        "page": "00920.jpg",
+        "sha256": "ac50b21949226f4d794e6ef4daa45d66b19f0949ab0bd4338bebbebb9dda52f9"
+      }
+    },
+    "hebrew/john/000056.png": {
+      "hf_sha256": "24d12792d11d39bf5bbcc8f20fa66c585aafeff11cefc226d5575dc6bfdfe13b",
+      "mdz": {
+        "page": "00922.jpg",
+        "sha256": "a8eb29a1cc7a1284709650b9aa42c9801f4dcb780792bb682cf12601b93e0ada"
+      }
+    },
+    "hebrew/john/000058.png": {
+      "hf_sha256": "1151b302a02937c22a8ad48fa0164158b5017bdf7374637121429d992d93a08f",
+      "mdz": {
+        "page": "00924.jpg",
+        "sha256": "f18952d4768966e8f3c40a04124d4be0fbaca8c39b804ca9378ce2a5ab978f93"
+      }
+    },
+    "hebrew/john/000060.png": {
+      "hf_sha256": "67e83f500d82bbe66b0b8ddb7e612746e6fae72a7799d1893272a405938cbfd1",
+      "mdz": {
+        "page": "00926.jpg",
+        "sha256": "e00bb00e0d8f6c45691a05e2dfb592a991a8d15f6a529d771f10f79dd942b809"
+      }
+    },
+    "hebrew/john/000062.png": {
+      "hf_sha256": "8f6533222f4e3216ef24af9dc361c967f6d85b14ecc17bcaa93fe54a1a3e09f7",
+      "mdz": {
+        "page": "00928.jpg",
+        "sha256": "756a52d22f3bb0d7f956d892a0f38a09f1ea8796c04202fef231430672f52b0e"
+      }
+    },
+    "hebrew/john/000064.png": {
+      "hf_sha256": "ada85ea1d7ff94440e6a0b21d5f87a40a4379fb7c8fb3bd329133abf981cb082",
+      "mdz": {
+        "page": "00930.jpg",
+        "sha256": "0181545ea5aff902da37ced3065093bb9c888fafac4bf3e3f03f00e2c9b0a4de"
+      }
+    },
+    "hebrew/john/000066.png": {
+      "hf_sha256": "ccaf16acb84bc4b13e5f166169b6ae68973d2fbea7b896526ef9a02cb7c42ee5",
+      "mdz": {
+        "page": "00932.jpg",
+        "sha256": "67f75ab23bb87d57b34fb4afae4aeb657e5a290d1b9634673493668999dd7996"
+      }
+    },
+    "hebrew/john/000068.png": {
+      "hf_sha256": "ef96421b1ebd7ec97fbf89351a8393b01b7700cfa197f854eda5a42154db55ce",
+      "mdz": {
+        "page": "00934.jpg",
+        "sha256": "827392a91f240a54e5f631829c92a00bced71ba7ef77a542a3de505ed96433c9"
+      }
+    },
+    "hebrew/john/000070.png": {
+      "hf_sha256": "aaefe9a7f3259c25801361adff9084c763538724eb0fd23d05c94721a0e85bde",
+      "mdz": {
+        "page": "00936.jpg",
+        "sha256": "3347cdd1172e2c3991aabe03ac204d5cf20f9067ed74079e090cddc8be9c504f"
+      }
+    },
+    "hebrew/john/000072.png": {
+      "hf_sha256": "5c91c9949ccda8d48142d64ba753545f823d94beb688b6692aaadb82bea0bcc4",
+      "mdz": {
+        "page": "00938.jpg",
+        "sha256": "cf38f0589d06f97c8bdce810082e53e46f603c896935a669ba79c67a676aa277"
+      }
+    },
+    "hebrew/john/000074.png": {
+      "hf_sha256": "cdae37371569622437de42c409e718c80d732610d07cd72b276453e5d021b8fc",
+      "mdz": {
+        "page": "00940.jpg",
+        "sha256": "3b48662bbb49c1699e602553d8c30d317e6f0d6e0e5ee3bdd18416b0c40721de"
+      }
+    },
+    "hebrew/john/000076.png": {
+      "hf_sha256": "a137168b00e8e5612858e5652ee4778b8f78bf240a4c2751a2df011a5fb30b8a",
+      "mdz": {
+        "page": "00942.jpg",
+        "sha256": "61e5019c086561c59413e1bffa6da82015703a4d7bbd98d3449ec7b5ee0ceab6"
+      }
+    },
+    "hebrew/john/000078.png": {
+      "hf_sha256": "8c56fe06d8cb0b823e741c673a0a2c9e90f5eac6a3f5903b4fe0ec455c683433",
+      "mdz": {
+        "page": "00944.jpg",
+        "sha256": "348885c953bac0d8cef130c3c5370bfef6e7bb994b29c16f2ff5a48af6ce62c3"
+      }
+    },
+    "hebrew/john/000080.png": {
+      "hf_sha256": "68ce7f98361a0d110699b7e1db8c37844821f75b90ce3ab51ce8d28ea6500143",
+      "mdz": {
+        "page": "00946.jpg",
+        "sha256": "c0c86badd44d8d0987a5dd55106c72bbf119079f07c8380ee7c74c2fb525c843"
+      }
+    },
+    "hebrew/john/000082.png": {
+      "hf_sha256": "6564ef1c9d2f2a849a1efcf9413b25050542dce8f3932a3ff890512afa5929a6",
+      "mdz": {
+        "page": "00950.jpg",
+        "sha256": "7ad55509f12614c667cfcb1c29dfbd8dc49d7affd056a30cc4a3a068fd553638"
+      }
+    },
+    "hebrew/john/000086.png": {
+      "hf_sha256": "88800472e5983f65c36a6cef80e0afb27a05aa34edf7b9ebfff32b33053a4d67",
+      "mdz": {
+        "page": "00948.jpg",
+        "sha256": "a00aa163987110f72b91131680650d8499132ba7c8eb3e1b354461421eb9795b"
+      }
+    },
+    "hebrew/john/000088.png": {
+      "hf_sha256": "cf191b9bd1c6ebf6c544cac72dc8ded12047cff1f57ef43d4e4507e44de98693",
+      "mdz": {
+        "page": "00956.jpg",
+        "sha256": "3c0efa057390391723ea2404d8eaf1f60220150e560a9153226b21ffcd4ce5ee"
+      }
+    },
+    "hebrew/john/000090.png": {
+      "hf_sha256": "4b084105f15997778d63d138e9912b4dd9465eb39126f16ec95c1057a13a1722",
+      "mdz": {
+        "page": "00958.jpg",
+        "sha256": "8d2bfc64c4f906bfaa26b4c16e776f0abfbbc7c2909d403d4f304d5be22d2021"
+      }
+    },
+    "hebrew/john/000092.png": {
+      "hf_sha256": "4b14c04a2918fcd67957a94e9766bafd3cb786e1caf944ff8710a925c6631596",
+      "mdz": {
+        "page": "00960.jpg",
+        "sha256": "d05496057a77a16b4c08a6a8d364f7052630bb2122f3ddfc4645f6bfd0cbef74"
+      }
+    },
+    "hebrew/john/000094.png": {
+      "hf_sha256": "972e455e43f3f18c32ae140a7c0cd3461f1e2909021e2809c6faacc16a2abf5f",
+      "mdz": {
+        "page": "00962.jpg",
+        "sha256": "f96c58cb0a2043a33daea983ad8c28724a29673411fd2d9e27c6400198355661"
+      }
+    },
+    "hebrew/john/000096.png": {
+      "hf_sha256": "e66083dbe9df5714f40fdd5b40ae626690f6188aa98df0c615dab473aec9b65f",
+      "mdz": {
+        "page": "00964.jpg",
+        "sha256": "cce00bc357af262ad3f796f23f4ee1fce9eb7bd7a0db45149840bfd17dcf4010"
+      }
+    },
+    "hebrew/john/000098.png": {
+      "hf_sha256": "596c0e771e8b36822fd70b7cc693089c646578243532106fe522a3a33f950308",
+      "mdz": {
+        "page": "00966.jpg",
+        "sha256": "1d16e85cb1b88372b39a56d52f5526e0847c538e2b891906890dcb047b12870c"
+      }
+    },
+    "hebrew/john/000100.png": {
+      "hf_sha256": "8238c4013e5e6eac8362b81db46a165327a71664743f9be7b9b691844e22ba3f",
+      "mdz": {
+        "page": "00968.jpg",
+        "sha256": "5a771f8146808532db7ee89a420bd8732657aad288bceda62e161c643e3ec692"
+      }
+    },
+    "hebrew/john/000102.png": {
+      "hf_sha256": "7dbebebcc2c588598e6865098cafc31a746bf7cfc8f53ab9429f74e3a780d277",
+      "mdz": {
+        "page": "00970.jpg",
+        "sha256": "b8ff93089f3474bfdd066b75149bef74f5fb303d5aa86230de5a0f71254e7d35"
+      }
+    },
+    "hebrew/john/000104.png": {
+      "hf_sha256": "3481479177d08201e3292f5f645892eb6f2484555fa8730c53fbde6c8f587c7c",
+      "mdz": {
+        "page": "00972.jpg",
+        "sha256": "c83969bed5a877fd8aadf305a2ed29bae9be0fd747a8eb73216d42decd4a6c0a"
+      }
+    },
+    "hebrew/john/000106.png": {
+      "hf_sha256": "c1203ffb9a4600de6c6a596edf684b6cb1c42a122de11af11908187bc9104c2c",
+      "mdz": {
+        "page": "00974.jpg",
+        "sha256": "dc8206b819c7f7c1de9e5e90a6e90771e95a09041ba38ae83aeb23e03be8600a"
+      }
+    },
+    "hebrew/john/000108.png": {
+      "hf_sha256": "ee8e62f56845016af589b4012f49701484ffe140e3f791917a8ed552e0fc3fb1",
+      "mdz": {
+        "page": "00976.jpg",
+        "sha256": "11c7f92831ec3911647795194cfc85f9b48ce0ac16ff17e851b1a7f200686abc"
+      }
+    },
+    "hebrew/john/000110.png": {
+      "hf_sha256": "6f5f2bd5f273b38ad159fb15458fc27315aa4fc82201cbcc2873f8a2dd4bea11",
+      "mdz": {
+        "page": "00978.jpg",
+        "sha256": "f7928193f21ca38deda48b2e51005cb15bf5955c7c3d4d357a3a1767788239e0"
+      }
+    },
+    "hebrew/john/000112.png": {
+      "hf_sha256": "804906213002bf0ad6876529b83fafc64f617fe8bc44bc74c7cd41ce3ae90fec",
+      "mdz": {
+        "page": "00980.jpg",
+        "sha256": "26612635541b22dbae1f038c0076d60e87e0efbb4dab8187b941cabe1de9c24c"
+      }
+    },
+    "hebrew/john/000114.png": {
+      "hf_sha256": "c6bae1da15533f4410bc4552e48027668cff58e0d75de846f68a1088dcfe306a",
+      "mdz": {
+        "page": "00982.jpg",
+        "sha256": "74c2c9812b4f780993975db53c0e370b8323e9354863b420db5a5eec771387a9"
+      }
+    },
+    "hebrew/john/000116.png": {
+      "hf_sha256": "8dbea044886f255d4fcfcf828de017422b08271583d16334da807a1cea24322d",
+      "mdz": {
+        "page": "00984.jpg",
+        "sha256": "95f4afd9dababc913e723ebcef571d1f4e3330b06b5076f7ad114cc6fb2ce2ae"
+      }
+    },
+    "hebrew/john/000118.png": {
+      "hf_sha256": "137f30be0fc636c0816c10aef288e0c371b6f1333a0ed410c2a91938f667987a",
+      "mdz": {
+        "page": "00986.jpg",
+        "sha256": "efbdc848aa27bdd12c5100b6fa5a8bb00a2a71480d71204b064d5078838a3618"
+      }
+    },
+    "hebrew/john/000120.png": {
+      "hf_sha256": "cb040b5084caf14224fd32e1bbc0d9158891b21aa4056d2718e9f61bfeaace72",
+      "mdz": {
+        "page": "00988.jpg",
+        "sha256": "73a7cd78c37903f04e30734d93fdddd8a00c5ac2e06ecea34b5641ab7e3755de"
+      }
+    },
+    "hebrew/john/000122.png": {
+      "hf_sha256": "f448cda44a674d64a48ed386efd66ab8613acd7cd613dd7b6f5148f810093e49",
+      "mdz": {
+        "page": "00990.jpg",
+        "sha256": "fdf39da7b3b7772f12ec25f905ea9b35dbedcf4c62f7aa23d827c7e4e15249d3"
+      }
+    },
+    "hebrew/john/000124.png": {
+      "hf_sha256": "8a297fc08fd2db49f346665ee0585ceb080376dad23cce0f2c02897fb04bcd6e",
+      "mdz": {
+        "page": "00992.jpg",
+        "sha256": "4f8f0cc5ca961bcd7e73fe57bcd4db0924a721d4bf66188ed8015a16a762147a"
+      }
+    },
+    "hebrew/john/000126.png": {
+      "hf_sha256": "2d6663e041b467f52b46953a9ef26d1d0a7fc987e5fa4c8beadccf6f4065b7d1",
+      "mdz": {
+        "page": "00994.jpg",
+        "sha256": "e1b6d931d2eed38ad734063181010765075249a6cb784f9ed0a795ac57bbbcf4"
+      }
+    },
+    "hebrew/john/000128.png": {
+      "hf_sha256": "fe61f2d82445e6eed6f249b286747800d2665e93aab45e0865fc28c231b8e207",
+      "mdz": {
+        "page": "00996.jpg",
+        "sha256": "1256ebe467de92cd86dc0c266f4afb2ddddd1703be2c30e364ddf4a66be4a614"
+      }
+    },
+    "hebrew/john/000130.png": {
+      "hf_sha256": "532a487dbf9512a827c8b3e5a36a2d9fe7556187fa1f38d64f6038a3fceaa1b8",
+      "mdz": {
+        "page": "00998.jpg",
+        "sha256": "56cd0ef556d8237e89a3b7704e374b5117ad944e0f808b570dab8e8a292082df"
+      }
+    },
+    "hebrew/john/000132.png": {
+      "hf_sha256": "741886704beadef0351fd705cbf79d4490c1671769af2d5950f6e685c717b8c7",
+      "mdz": {
+        "page": "01000.jpg",
+        "sha256": "f1fedd51db7b21c8f337595aaa44d2528a3978d1291966cd6d0ddc4158fb714d"
+      }
+    },
+    "hebrew/john/000134.png": {
+      "hf_sha256": "001faa421a469d99be41e4a6c1e8b73150e0eba1579fdf45d3ef367432b17e59",
+      "mdz": {
+        "page": "01002.jpg",
+        "sha256": "6cd0a631955fd613cf1c5e23aead8666c867781d45f21f8bb07f9f0758633ffd"
+      }
+    },
+    "hebrew/john/000136.png": {
+      "hf_sha256": "0ccdc5831085f7c077d463be08acd0967215d45d4f140fe5dbb82f710d592689",
+      "mdz": {
+        "page": "01004.jpg",
+        "sha256": "f6629bf335168790be6089fb789aec46ad28384158043e4d3983c2491c7485bc"
+      }
+    },
+    "hebrew/john/000138.png": {
+      "hf_sha256": "ca77ecf86a8b60a881ccb8e4e79eba89884e014a5c6871822e3d5a5aaef290e1",
+      "mdz": {
+        "page": "01006.jpg",
+        "sha256": "800bad9e27f8c5d84d84e0838414e484cc06079e56a21ac6b1f202c3fbb1404b"
+      }
+    },
+    "hebrew/john/000140.png": {
+      "hf_sha256": "fe2a4473cf83b72160b9c95c3e57f2712f483a157cc1dd7af001786eb6e1b402",
+      "mdz": {
+        "page": "01008.jpg",
+        "sha256": "30b6d6f2f9b1e165133db4761fa889c641c369de9aa1b183ede446eafe3669c6"
+      }
+    },
+    "hebrew/john/000142.png": {
+      "hf_sha256": "d738eb4a226098677afc9e91535cfceca42bfde32f5666fb003e9360f70ffd8b",
+      "mdz": {
+        "page": "01010.jpg",
+        "sha256": "0284259a44cb08a94b0d78186079438a2492603a238ea72b94aa92eac597101d"
+      }
+    },
+    "hebrew/john/000144.png": {
+      "hf_sha256": "959803d6e9711c2042dac6766f16863d781bc2fa5efe52bc30bd220baf0e2fa4",
+      "mdz": {
+        "page": "01012.jpg",
+        "sha256": "689cec2c72442df8a0df8d80712a91812e360d06869e2404a28199f7abdcb0d6"
+      }
+    },
+    "hebrew/john/000146.png": {
+      "hf_sha256": "d4ee3c0fda77fd859a28a3bbb598e5f800e4864639c02aa2d1107949d1a8ce4c",
+      "mdz": {
+        "page": "01014.jpg",
+        "sha256": "ec41a5b70cc96c8fc569a4c07afb2e1fcbf4c6a5f02312d7c426a392172f423f"
+      }
+    },
+    "hebrew/john/000148.png": {
+      "hf_sha256": "e13ee8922372c29279a105894a9102849e6e912f36f5286f69b0587e8570654d",
+      "mdz": {
+        "page": "01016.jpg",
+        "sha256": "23a578df6798f3ad3332f658cca573ee777bcb7c07c5c806764d62ce9829c559"
+      }
+    },
+    "hebrew/john/000150.png": {
+      "hf_sha256": "43373a308e54c63ed610826867957385eea83329bde031b8f6e6054ca450f9e0",
+      "mdz": {
+        "page": "01018.jpg",
+        "sha256": "4981ce46a8918354064f32d7a34d2d95c7ee449943d43b79e2eac00c4d8fa04c"
+      }
+    },
+    "hebrew/john/000152.png": {
+      "hf_sha256": "683a59eb909676d6fa4f612d2f455059269a79550ee074fce9f5dc704b8b8220",
+      "mdz": {
+        "page": "01020.jpg",
+        "sha256": "4f91ea6cf10980ee38ae35cf3fb71e1d050ed2ec7af80e2ac268400941acb4f4"
+      }
+    },
+    "hebrew/john/000154.png": {
+      "hf_sha256": "f37c964a9185554b2ead9d7eadbf3bee36e8d3c25f8c22af9fc1e68f9c3c4c8d",
+      "mdz": {
+        "page": "01022.jpg",
+        "sha256": "fa075d700f9262b63690b2eb9072188ae4db8fe1f4674f5c22466fbb4e796433"
+      }
+    },
+    "hebrew/john/000156.png": {
+      "hf_sha256": "988fea3fcef636c8eac0d973499cf1362948e11ee22df9d9195c19f8573363e1",
+      "mdz": {
+        "page": "01024.jpg",
+        "sha256": "c4daa3c57851f3b971a0452c9f380669af3bb31c4410bd4915d1c2f0e9212fa7"
+      }
+    },
+    "hebrew/john/000158.png": {
+      "hf_sha256": "2a5e95e549d1d2b708d1245ab49a4a7300a33726c955a0a684a51163f5c8ee1c",
+      "mdz": {
+        "page": "01026.jpg",
+        "sha256": "7ac35dcd7df06ea173fe13d4c8cfba5112c4343d3cb5d4c7fcbbc19ffaf98e27"
+      }
+    },
+    "hebrew/john/000160.png": {
+      "hf_sha256": "205e8bab3376eae909b57ecbbb434f17d768bcb9b5fbcd050c95fbd2b2171f08",
+      "mdz": {
+        "page": "01028.jpg",
+        "sha256": "fa14a83ba6104b5a9ee162143a486c5deb4f354b1540967e24b5c6583f920a71"
+      }
+    },
+    "hebrew/john/000162.png": {
+      "hf_sha256": "e5853e77e0f51c2dd30c68f8047396e76cb4d29095a014065b20357caff13004",
+      "mdz": {
+        "page": "01030.jpg",
+        "sha256": "f91efa0b2a2bc4d3054b5feb2d072261c04cbe9c30e742734bd46ed57a3cdabb"
+      }
+    },
+    "hebrew/john/000164.png": {
+      "hf_sha256": "436beebca1f25bc6e09da6f0b6f61a679c5010f6269c6444d27b4b76557a7920",
+      "mdz": {
+        "page": "01032.jpg",
+        "sha256": "c51c8a8cb908ea147c03eb1d69990a2494dde1143d1d70352fec234c1906d292"
+      }
+    },
+    "hebrew/john/000166.png": {
+      "hf_sha256": "cb34149253b6082274a058827ab8ecfdd0fa0dbc09e3ac00416d9343fa1f836d",
+      "mdz": {
+        "page": "01034.jpg",
+        "sha256": "6b3a84be09fae02430fe7729c1f31e84ee027239f17a7779ef461624324233db"
+      }
+    },
+    "hebrew/john/000168.png": {
+      "hf_sha256": "30a34d6847f691a70faec128e7cb3da0dd14783b18a1217d024f28e9ceb55eae",
+      "mdz": {
+        "page": "01036.jpg",
+        "sha256": "2e6c64ca0d98abbd20a12a325811e8b19222938c95afe3bfee24cf69960c7e09"
+      }
+    },
+    "hebrew/john/000170.png": {
+      "hf_sha256": "701681ac1b2354fd36a43ef01e177aff564f62ef5be31e3437a9f1860fa9a2b6",
+      "mdz": {
+        "page": "01038.jpg",
+        "sha256": "e75febb483ff5b91c236ef68f4ea876e585677239c144ad18002a5894d77dc1f"
+      }
+    },
+    "hebrew/john/000172.png": {
+      "hf_sha256": "9a5420748c5d6bb6de6e62faa2c7282d1bb97441b293d2427bc318ad3569dc42",
+      "mdz": {
+        "page": "01040.jpg",
+        "sha256": "21d27e7c54c0a2da2773a652e84faec7747d9ca201068b8c48211aa012698a90"
+      }
+    },
+    "hebrew/john/000174.png": {
+      "hf_sha256": "8919e1abd85fd15d07687335b5df11b1b32cfe079f0caed4ef4e8da3da34a99e",
+      "mdz": {
+        "page": "01042.jpg",
+        "sha256": "a3982248abbc55aa7c949131c6d4fece7373422b9cfdd99dd25e1611e540b8fa"
+      }
+    },
+    "hebrew/john/000176.png": {
+      "hf_sha256": "7ba9e018f213a7fc000ffea56c82310fef3e7a1ca3c5581081c7d0be140661dc",
+      "mdz": {
+        "page": "01044.jpg",
+        "sha256": "8e3edf352257228a9160e243d1014853c2e672eb67fe2610aa54e2564e392e6b"
+      }
+    },
+    "hebrew/john/000178.png": {
+      "hf_sha256": "f35c9a54734c5d1a003c2bc03a00f61cf600d39270d81adc34101d5b1cead6b3",
+      "mdz": {
+        "page": "01046.jpg",
+        "sha256": "ff8dc322fd95ef6a6b728d93006ba09b432c41d26a7ff3304d99daa4fae8b5c9"
+      }
+    },
+    "hebrew/john/000180.png": {
+      "hf_sha256": "324fb8b15fec2cb3390b34e36dcb51dc321e73265cb342408aad15c5f2ab5900",
+      "mdz": {
+        "page": "01048.jpg",
+        "sha256": "88706020a5810507bde04be365d809cce2db0886ba9927f56968030227c3a36e"
+      }
+    },
+    "hebrew/john/000182.png": {
+      "hf_sha256": "f59ce5a78b1759001c8b0059e509bfd56f7867bd9b01ab7f51a332b8549386c8",
+      "mdz": {
+        "page": "01050.jpg",
+        "sha256": "a2b6ee9c79eafdf7a357f897d5e91594bdefa86356024a7aacd06010d7704fe5"
+      }
+    },
+    "hebrew/john/000184.png": {
+      "hf_sha256": "e622abfd36e14e3f7c26b606e61682e56c03ba83742d86c53e30832928df8b78",
+      "mdz": {
+        "page": "01052.jpg",
+        "sha256": "c533f855f8bdd7874212714514b0f2463ee332bc8cebd751b8cd60a7ee2f4e5e"
+      }
+    },
+    "hebrew/john/000186.png": {
+      "hf_sha256": "00c0601f1f55d0ab82176cdcb6d9ffb78f0cf5bd2bf87ae1d27aac470701d39a",
+      "mdz": {
+        "page": "01054.jpg",
+        "sha256": "3d66fe923f7c9b79a558240c17500f29ad391c8b6bee4d2fe3951b9a20454a57"
+      }
+    },
+    "hebrew/john/000188.png": {
+      "hf_sha256": "f3f60b16b1ff4e0d3993d07b3b7c597e252892fa496dafa03d79c48139a7f406",
+      "mdz": {
+        "page": "01056.jpg",
+        "sha256": "20f8a9be7d272bac5bb0f8bd163973d2f3f0ebe86f66c31ef689ddf5db4ed365"
+      }
+    },
+    "hebrew/john/000190.png": {
+      "hf_sha256": "48ffcb366ab5f299069e0152d46fa2bca28494684430b863c8d5b2cb344dd47c",
+      "mdz": {
+        "page": "01058.jpg",
+        "sha256": "787cda55c812aa992d259746a42d0e6f33a6caee3d43b4ae6cfe2461684e25d7"
+      }
+    },
+    "hebrew/john/000192.png": {
+      "hf_sha256": "c6887b1889e16fec2d80956f5f00c7b820a8b1ff1db182d242cb1f0245c694f8",
+      "mdz": {
+        "page": "01060.jpg",
+        "sha256": "00cacf5ba3d49f90aed00db5087e93c68b5ec500a676d5b2ef038d8d339097fc"
+      }
+    },
+    "hebrew/john/000194.png": {
+      "hf_sha256": "83331cb76e170cab9f621255eade9ac81afd8b72044116435290a08b24761c4b",
+      "mdz": {
+        "page": "01062.jpg",
+        "sha256": "f81b42df8bba62035b5d3cfd3134dfb64ca41817c092b5e685879f9ed1e3b420"
+      }
+    },
+    "hebrew/john/000196.png": {
+      "hf_sha256": "034def074cb98a51693998e769a64323388c725df19850ce782c1f408948a2f8",
+      "mdz": {
+        "page": "01064.jpg",
+        "sha256": "eaa6dbb23ec40998060c578ef4ca4885d6dd174f2327b66d561f510e95aa0cf9"
+      }
+    },
+    "hebrew/john/000198.png": {
+      "hf_sha256": "c5be7a772b28016b56915bc18e17c2bfb05fd8f16f7a58e9782b5a9797c60138",
+      "mdz": {
+        "page": "01066.jpg",
+        "sha256": "5bf95621d345e7826d5da87f68445c45cfc34817a811d1f3ec0cbb0c0bf733ab"
+      }
+    },
+    "hebrew/john/000200.png": {
+      "hf_sha256": "97f6bcf340aa7ef41bbd67b639037a1827fb777647f7ff5f788effa0d8b39dc4",
+      "mdz": {
+        "page": "01068.jpg",
+        "sha256": "42e7ad7ff282e8d01bd2146beaac68d3675334348be8b11a5cc95d7bd1656a45"
+      }
+    },
+    "hebrew/john/000202.png": {
+      "hf_sha256": "b9c9938bccf5521081bfc675571af1292130ef4f048a279f1b536fbf762f5bd9",
+      "mdz": {
+        "page": "01070.jpg",
+        "sha256": "d15df9fc08ea0f968994bcfcb6793236bb30f693db815f5fc42d78fb4ad75f8d"
+      }
+    },
+    "hebrew/john/000204.png": {
+      "hf_sha256": "3d375b8f60c85a259271b0e244ac409edc2c7cf00f1e6e2391163d45768fed86",
+      "mdz": {
+        "page": "01072.jpg",
+        "sha256": "b0a793468893d3d98a69b98cbc685a0be7de4b9f3345ad55a3fc276bbc258568"
+      }
+    },
+    "hebrew/john/000206.png": {
+      "hf_sha256": "c060962aa93db28e8c1c063320248cbedc0081f1d6554ad408e8763dc786c837",
+      "mdz": {
+        "page": "01074.jpg",
+        "sha256": "e39c438cccb64d094f27d6f3a5f697fe936b0abd3ec9fb35dd1297c29c246958"
+      }
+    },
+    "hebrew/john/000208.png": {
+      "hf_sha256": "ce2427346824c6dda102a36be2a0f677d41a26c60e34d7f0b2e244afdbdd1ea8",
+      "mdz": {
+        "page": "01076.jpg",
+        "sha256": "471b46770fe496e76a4740cc0618c9d9f38f89452c2096a764d25cd59795986c"
+      }
+    },
+    "hebrew/john/000210.png": {
+      "hf_sha256": "f237a81bcab0276800d21083eb70a56c906eafcc43e5cf163db34c72f148d153",
+      "mdz": {
+        "page": "01078.jpg",
+        "sha256": "5eb009d69169592ad442627151cb74cf52b7f27c056e3362cde3b6d16cfd4425"
+      }
+    },
+    "hebrew/john/000212.png": {
+      "hf_sha256": "9cc11bb35b703c68e05d8adbf7573d13552da62ea5492ab13e3b6e163984a2df",
+      "mdz": {
+        "page": "01080.jpg",
+        "sha256": "2330822ebb486ac207d16deee613baf24d46def97afa4dcbf068504b4f73e1fa"
+      }
+    },
+    "hebrew/john/000214.png": {
+      "hf_sha256": "c7b74089f920f8f2eff3a34f01748d14a78596c7691c742a639c3d0ab2c43edc",
+      "mdz": {
+        "page": "01082.jpg",
+        "sha256": "a9da8266f9cd2a2ef7a6a2e2e94bddea6ba3803b43a22768a5aab159850319df"
+      }
+    },
+    "hebrew/john/000216.png": {
+      "hf_sha256": "8972c869ef61cc9e0f3b326b1ab46507a6f4f00b4cc32806372218baa6179b2f",
+      "mdz": {
+        "page": "01084.jpg",
+        "sha256": "47d474b51ff46fa3c05ef91c7b62ae522bb14b3e48fdb63573a15047ab140849"
+      }
+    },
+    "hebrew/john/000218.png": {
+      "hf_sha256": "e429749d0fbee16757b00ddac9170756f38114355770a4351c3a18a0debc9c35",
+      "mdz": {
+        "page": "01086.jpg",
+        "sha256": "2a7b65b527f602a94b92ce59d9309bebf787171f6b3d09f09a37bb882a20fe5c"
+      }
+    },
+    "hebrew/john/000220.png": {
+      "hf_sha256": "a3e4d9ac559bbe93df3b18efd92a9e641e749cf2b03158d94a921f49fb8c83aa",
+      "mdz": {
+        "page": "01088.jpg",
+        "sha256": "7b81c25bafd1a1ee1cdf59a6d420364bf478792c72a900d968ce6242b8a17fb6"
+      }
+    },
+    "hebrew/john/000222.png": {
+      "hf_sha256": "07dfa5d362db472f1da1dd2074710fb00deec7bb24ddc6d14fe147dc386c8782",
+      "mdz": {
+        "page": "01090.jpg",
+        "sha256": "d0ef2c67c94be4e124be5c37f1623833a97ab6f79014a2444b7c2c047d71fc7e"
+      }
+    },
+    "hebrew/john/000224.png": {
+      "hf_sha256": "241e5597f5952c460ee55c08b5a68be8e4e68e63ca515f83b66ef449319cf421",
+      "mdz": {
+        "page": "01092.jpg",
+        "sha256": "698695f47a8f301c5a14111216b16effd3d70aeb7d2e3b09a5eb429f2d0f6fd2"
+      }
+    },
+    "hebrew/john/000226.png": {
+      "hf_sha256": "24fec314448cf4e60c99eb8b8e2d50875fb545dd3ec4ff7a488671fe9b9f7004",
+      "mdz": {
+        "page": "01094.jpg",
+        "sha256": "dc4969c0bda2159265beb25771c513cffc4a558782cc8713a9aa3a934ce1f244"
+      }
+    },
+    "hebrew/john/000228.png": {
+      "hf_sha256": "97457f9f526119e407d008879d3716d5bf7c031a077ef7db452374731acb6af9",
+      "mdz": {
+        "page": "01096.jpg",
+        "sha256": "04d5a62af26a7cb3222c19771d425e910a43589ce437afb88e30a3dcf5378c28"
+      }
+    },
+    "hebrew/john/000230.png": {
+      "hf_sha256": "307ca809e1f53b752cd701bdba6c5a5360aa12a681aa7a8b80edcb1b4b0cf755",
+      "mdz": {
+        "page": "01098.jpg",
+        "sha256": "d5f783edcd2ad2d57e0f46fcbf12631da512c45d9df62742acac5618c4857b5e"
+      }
+    },
+    "hebrew/john/000232.png": {
+      "hf_sha256": "ecab66bc37779766cf3ab5100ef26a434688e3ba2effb69663b3202d4980067e",
+      "mdz": {
+        "page": "01100.jpg",
+        "sha256": "3185bc26cb4115ae9d4765287980919250fb67aeb431d959ec2f790daf6a075c"
+      }
+    },
+    "hebrew/john/000234.png": {
+      "hf_sha256": "fbbe08de20c258949febb7072ab67195b8666c3854e2ca0649f4b4b159347200",
+      "mdz": {
+        "page": "01102.jpg",
+        "sha256": "6b9b814e7b409b36279698c767dd37f5b66802cd83708aec01bd3ec71c7ef8d8"
+      }
+    },
+    "hebrew/john/000236.png": {
+      "hf_sha256": "c9e78908ed0e5d730ee5886a9b44f6f0aaf336e0d03e609c6604c189dd70c17f",
+      "mdz": {
+        "page": "01104.jpg",
+        "sha256": "1201f6fee81140fa58fe48ed8be0f54bfa4e80f3f39421d12cffc1e625d5284f"
+      }
+    },
+    "hebrew/john/000238.png": {
+      "hf_sha256": "cf5ffe8df4303db08e8db9ed22a333e9cb35f940cd15c5e23969c9495bb126fe",
+      "mdz": {
+        "page": "01106.jpg",
+        "sha256": "b4e641cc95cc6847ff02b62f2cb89595d1ae327b248f59ee6c8eca3474ebbef1"
+      }
+    },
+    "hebrew/john/000240.png": {
+      "hf_sha256": "362e3008004118d0e9446bdd25aa6a03a6c5cd9a208cabfba926cf350d331b78",
+      "mdz": {
+        "page": "01108.jpg",
+        "sha256": "75ed2d374db81effad35b6a1e900efc0353fbe7c3d5e7c331778767077049b6c"
+      }
+    },
+    "hebrew/john/000246.png": {
+      "hf_sha256": "3d08ba60950cdd79234f35f3cd06735cc72c9bf8718123e64f71ab8efca2b17c",
+      "mdz": {
+        "page": "01114.jpg",
+        "sha256": "94020f3dbc93ad151e952b81aa0cc236d63862cde47fb798d31259b40bed664a"
+      }
+    },
+    "hebrew/john/000248.png": {
+      "hf_sha256": "27619a3f98a482691e875823b506676830908e55ada20463ef33f71ce6abeabc",
+      "mdz": {
+        "page": "01116.jpg",
+        "sha256": "d9ea84ba763515a28ae18a8b4aac5efe4d8ed697c76b6a6bafca1c11863c2f0c"
+      }
+    },
+    "hebrew/john/000250.png": {
+      "hf_sha256": "8704bfcdd6df940d4304b96fd0270af785f6b420456a2c98804d903434ece951",
+      "mdz": {
+        "page": "01112.jpg",
+        "sha256": "b875781f52dbcbc910586de0bee4954a41e97e4143c937cd1faac240608d4b73"
+      }
+    },
+    "hebrew/john/000254.png": {
+      "hf_sha256": "d26c68f370d2f420a37c90364e2e248b9ac21ca25e75867affc225706347ddc0",
+      "mdz": {
+        "page": "01122.jpg",
+        "sha256": "4842760cc4053af5cf814e2f113d24580f0679b52f8c534dbba2dd6b6ece3f1d"
+      }
+    },
+    "hebrew/john/000256.png": {
+      "hf_sha256": "eea6b148ccceedd83d71222af475c8cb13298f9e79d81d248b653c47491df36a",
+      "mdz": {
+        "page": "01124.jpg",
+        "sha256": "bbff514294b90c498a63f059b266126401d164771a43e4318552c392676bb586"
+      }
+    },
+    "hebrew/john/000258.png": {
+      "hf_sha256": "a60baf8360c13aab99258a476fe17ea963e51489218be84b25adc687c8a5bca0",
+      "mdz": {
+        "page": "01126.jpg",
+        "sha256": "8245e68171ad2aada00d714f5d4ea25f94caddf5e8f5f7a51a7a3fef540dc6b7"
+      }
+    },
+    "hebrew/luke/000002.png": {
+      "hf_sha256": "498efe4d0fac2930c6cbaf5393152766c71be7e9e0eca069d570a5d89551a5bf",
+      "mdz": {
+        "page": "00528.jpg",
+        "sha256": "9224a6d898197cf7935f803b55cfc5191ae09700279aef4ced5e676d19041736"
+      }
+    },
+    "hebrew/luke/000004.png": {
+      "hf_sha256": "62daae671980e82e53da4e0fce69101cd559f02692170d43742ea171c19f1449",
+      "mdz": {
+        "page": "00530.jpg",
+        "sha256": "e7cc8e098b0d8d7ca2cb4bbf830cb9c21d34c5c373591dd4ef3cf71ed90aa986"
+      }
+    },
+    "hebrew/luke/000006.png": {
+      "hf_sha256": "59b8c3e220a75d94c379a4e315831afc10127c09db86467c4544949449dc139a",
+      "mdz": {
+        "page": "00532.jpg",
+        "sha256": "2058712cd09a4efb5f8fc5588e8aa2e9ab721dcea41e82db258420d29ca6350e"
+      }
+    },
+    "hebrew/luke/000008.png": {
+      "hf_sha256": "1e8b5a2fde1eea99795e2d58970e6c1b85d37f0631bf3f0377dfa44d29d9cc72",
+      "mdz": {
+        "page": "00534.jpg",
+        "sha256": "3995b3e0d72d5378e9bbbe839e675ced83993c7189f852fafbed21d7e8eabdf8"
+      }
+    },
+    "hebrew/luke/000010.png": {
+      "hf_sha256": "3221a738e19fd40767d6d9c56a178e7a1deb343717632bf7597596f11360acc4",
+      "mdz": {
+        "page": "00536.jpg",
+        "sha256": "52119add25568cc2a0f1dc9affc548d866a8544cf2d447928782f08c4db23556"
+      }
+    },
+    "hebrew/luke/000012.png": {
+      "hf_sha256": "4a335e20eaf7744c7775a0d56ef57d12fa2c6e9ed34704992d02530698cfcfb8",
+      "mdz": {
+        "page": "00538.jpg",
+        "sha256": "1aab3b2e932c2d27d01c759424f4299edcbc9b85971427fbd4595d4888601380"
+      }
+    },
+    "hebrew/luke/000014.png": {
+      "hf_sha256": "b818df35f82848c2bf42f2c52e7ed43e41abd6b5bce0101a8e8698a26899f60d",
+      "mdz": {
+        "page": "00540.jpg",
+        "sha256": "635b28198d24e740a79261e559bd3b4f55ec5c7c95c07a173c269d2e6b337f8f"
+      }
+    },
+    "hebrew/luke/000016.png": {
+      "hf_sha256": "db636181b306d6bd4f658c08c3d541d8c8897b8a20b0460b5c8bcd65501e3996",
+      "mdz": {
+        "page": "00542.jpg",
+        "sha256": "4fdeb74f76baae397d706a74b8e7432b36ca83d5fea81a857fb6d6302f9bb031"
+      }
+    },
+    "hebrew/luke/000018.png": {
+      "hf_sha256": "5ba19fc8bba02c6e50382ab678e2f397ad6e1019e55b15a74183a58d4dc77d45",
+      "mdz": {
+        "page": "00544.jpg",
+        "sha256": "f6bfea1b93e1ef0cfa4def301e1d63eb46e007383541195ce3adc21654f9edd9"
+      }
+    },
+    "hebrew/luke/000020.png": {
+      "hf_sha256": "9d4b41adb19b2c6d622b0f14c99d511981fb9af0329b0eacdb2e58a13f9d1173",
+      "mdz": {
+        "page": "00546.jpg",
+        "sha256": "7907b29fc005424bf459207a0ef440b4e067c9f8dd42f0738c76fe0b6b101f86"
+      }
+    },
+    "hebrew/luke/000022.png": {
+      "hf_sha256": "6856a1d98691e17f4f0226ca76d102fad63c467e8970d550deaab49266020bd9",
+      "mdz": {
+        "page": "00548.jpg",
+        "sha256": "07ee05f8e9786aef6b275f964ce68f1be57b86d9a15ed3e3187d13054f6e82fc"
+      }
+    },
+    "hebrew/luke/000024.png": {
+      "hf_sha256": "71151d9ab4aed905adb02739c61b8bd73c3ac4b69af08d82407593e3061c51dc",
+      "mdz": {
+        "page": "00550.jpg",
+        "sha256": "42f59d81e3528bfd353ee3c054eb1e364c2672943d68c0e68a63814ac68bab47"
+      }
+    },
+    "hebrew/luke/000026.png": {
+      "hf_sha256": "2955b8e658deabf8d24548c665d9877d0b8029bdbe5039f2eb98f7cfa4f14e2c",
+      "mdz": {
+        "page": "00552.jpg",
+        "sha256": "652d28bf3631a53ffdda9ea142a33a49d8f975819094d38d0595b9fa71c5311c"
+      }
+    },
+    "hebrew/luke/000028.png": {
+      "hf_sha256": "ce9d65703fee96528d6867ec6d9409379fb48133e8e17df0693234d469f257c2",
+      "mdz": {
+        "page": "00554.jpg",
+        "sha256": "a416cf65c565804571a785de03c8fd38644f123c2b0e9abf995ae85eb17b3b40"
+      }
+    },
+    "hebrew/luke/000030.png": {
+      "hf_sha256": "3b1748906d3fd74ae4d1bf28a5d8415596bab485046031d14a0c6bb97a733ad6",
+      "mdz": {
+        "page": "00556.jpg",
+        "sha256": "c4bc5594ae68bce4579269867372fa5f63de7ca9508171ea1e728c96e8c39e7a"
+      }
+    },
+    "hebrew/luke/000032.png": {
+      "hf_sha256": "91933ae979ab4f37208a4f1915d847d1770ae8214ddeed0800ddc9e266a86731",
+      "mdz": {
+        "page": "00558.jpg",
+        "sha256": "09e905ad19a868a97128bf996c9d1e16cd34d0524012d1eb89df3990ce2967c6"
+      }
+    },
+    "hebrew/luke/000034.png": {
+      "hf_sha256": "be1572f3f9b2dc601a203e623b28e447e9f7c5fd1bb56fdf7864cce416b34eea",
+      "mdz": {
+        "page": "00560.jpg",
+        "sha256": "f509c6e43a0f74df47e742dcb741a46442284e259827e274ff85565869061980"
+      }
+    },
+    "hebrew/luke/000036.png": {
+      "hf_sha256": "f573168b4da171d4a6596ec6f534e496bea0d0767b6bbcff44b2c8d601baa77c",
+      "mdz": {
+        "page": "00562.jpg",
+        "sha256": "2d02b5253d21d517180ee4e5cb359bab2cc5a6df39a7a81fe0ad4d287875c85e"
+      }
+    },
+    "hebrew/luke/000038.png": {
+      "hf_sha256": "88c1df2080dd2702999d99329c79d0c48decc35a20a267eff9541bc5244a0abd",
+      "mdz": {
+        "page": "00564.jpg",
+        "sha256": "9a97945eee973a120e51834a9c929964db1d9719651e597ea5e92659940e768f"
+      }
+    },
+    "hebrew/luke/000040.png": {
+      "hf_sha256": "fa92f740314b3b4799d9809a7c80fddc4ee0088ea5cc253c0fdc9c78695161bd",
+      "mdz": {
+        "page": "00566.jpg",
+        "sha256": "a994bc27385be5ff5a24cd81ea82b15a5a1c08d68dae50f89cfa8476ab69cea4"
+      }
+    },
+    "hebrew/luke/000042.png": {
+      "hf_sha256": "a0c432436885ae1000d0baacf3c8e65636cf3adecb3987bab0dbc8be6fa03cff",
+      "mdz": {
+        "page": "00568.jpg",
+        "sha256": "82f8c5e670214d05cfef8b618d12456cb4e46c46e2c53e7931916a100ca0191b"
+      }
+    },
+    "hebrew/luke/000044.png": {
+      "hf_sha256": "bceedd808935205e834721b62e6c1483e5bf5888b1392e2d326a37c3b1507807",
+      "mdz": {
+        "page": "00570.jpg",
+        "sha256": "b735ba476d92db000a9d4fdc04bbacad32a1d24e1a9cc55dae453f4e60c46a2c"
+      }
+    },
+    "hebrew/luke/000046.png": {
+      "hf_sha256": "2a97ba331e90000cc02b4b10698456338024b1ca898f7cb178688a990748a4b4",
+      "mdz": {
+        "page": "00572.jpg",
+        "sha256": "b18cf3c7d66fa0aa7f17bbbf2cdafd16ac91b34053bf5de852889c132b5b6c71"
+      }
+    },
+    "hebrew/luke/000048.png": {
+      "hf_sha256": "0faf995796be3f68810787409864f66daf7761325445ef37998bfd6ef1935997",
+      "mdz": {
+        "page": "00574.jpg",
+        "sha256": "75d2e837f4cecd43fc96190a0a77707f1f61c07e72a0f716c8cf0de0f30ec167"
+      }
+    },
+    "hebrew/luke/000050.png": {
+      "hf_sha256": "1fc7beb134eb984cc94ee1337f6b70df55405741e290e673855a1cb2ed4a66e4",
+      "mdz": {
+        "page": "00576.jpg",
+        "sha256": "a503c88c9c01c4b1367034116a025836b68a4c8218de70eac94e3f4b5542565d"
+      }
+    },
+    "hebrew/luke/000052.png": {
+      "hf_sha256": "8b9817dc06c1d2556061c42b752a72fb6137511bdfefe83eebb2290fe79dfd6b",
+      "mdz": {
+        "page": "00578.jpg",
+        "sha256": "c8070d1855a6d857156688969f0631a0142a37c4ff7a40f0e2ca446dba8f9af9"
+      }
+    },
+    "hebrew/luke/000054.png": {
+      "hf_sha256": "ed7b0d2f9454ca72d3661809e161acb817e82407cbf907a9b7b627e1d6798805",
+      "mdz": {
+        "page": "00580.jpg",
+        "sha256": "aa8ee38bbcb4c244425aa161e758193828739b555db849204f558c0afe69e13e"
+      }
+    },
+    "hebrew/luke/000056.png": {
+      "hf_sha256": "13f8b0c963851e1455ce415f61ce579e4d1ac8bb2be01142422ec9afa3d267f9",
+      "mdz": {
+        "page": "00582.jpg",
+        "sha256": "b3368c4250ad5cf2ff98daedc6d55f10c5a5ccd76ba6f4ec7bb56e1a0c1cd346"
+      }
+    },
+    "hebrew/luke/000058.png": {
+      "hf_sha256": "90c76e9313017a248769470518e6f8617d246d90833b8de475df60a342ee414b",
+      "mdz": {
+        "page": "00584.jpg",
+        "sha256": "2491f582af7a4e0527c4a1907ba2dbdcc6828313e677c817f210eb00a6362a00"
+      }
+    },
+    "hebrew/luke/000060.png": {
+      "hf_sha256": "619e40ff8a311b9c32b7cb422b62d6663a9f5d6ee3bf9bbc403647ad49a120ed",
+      "mdz": {
+        "page": "00586.jpg",
+        "sha256": "7f960422a7bf7cda30e277fcbe04c2b8be45b82969a439df8cada90cfd4d06cd"
+      }
+    },
+    "hebrew/luke/000062.png": {
+      "hf_sha256": "0707a532eac72da0650cad1c9c1fe8bec0cd31131ed4124f1faee167695d52ff",
+      "mdz": {
+        "page": "00588.jpg",
+        "sha256": "5acaa0572396c953732ac9f4a7b52fee9c17e5bc6cee762ac76033e6e4b01190"
+      }
+    },
+    "hebrew/luke/000064.png": {
+      "hf_sha256": "f81e7c435a729609f8f4978b1037af8201435a7588ced0584bd695d110d6bff1",
+      "mdz": {
+        "page": "00590.jpg",
+        "sha256": "97f51a55364a03443375f79630ce3f895037879f826f9a588654c187356d6b90"
+      }
+    },
+    "hebrew/luke/000066.png": {
+      "hf_sha256": "234a8d4a98e518b61fb8a39ce57d48ae36346b39c51124f74d8b8420d81ebfe9",
+      "mdz": {
+        "page": "00592.jpg",
+        "sha256": "e44699b9469199443e2911ab16d0323e35474f460f535f299945762400d038c5"
+      }
+    },
+    "hebrew/luke/000068.png": {
+      "hf_sha256": "17135e2f2cdfe56970e9f5e717767944448aa91bec3987381ed292fb756faa79",
+      "mdz": {
+        "page": "00594.jpg",
+        "sha256": "843015d41455cb5b8dc8a5e587780e564fb0c13e22352dd20651ed3fd7aa164f"
+      }
+    },
+    "hebrew/luke/000070.png": {
+      "hf_sha256": "640ecaad4e7b618638e638c54731c97df6c135cff89c7fc3bf6a2c4f450688b7",
+      "mdz": {
+        "page": "00596.jpg",
+        "sha256": "d2fec3820c43072842932d5543c0ec54895e0831e2d6fabe005c71c06ad74245"
+      }
+    },
+    "hebrew/luke/000072.png": {
+      "hf_sha256": "e23d4ab89e50126bef6c0ece3e79f085da98ddc26461749450260229097edb6e",
+      "mdz": {
+        "page": "00598.jpg",
+        "sha256": "567d87f77b4a993a6b8f5ad8dd7fdb2657c26dcb781f4fe9a082f68a95cceb27"
+      }
+    },
+    "hebrew/luke/000074.png": {
+      "hf_sha256": "a78e60813169ff3c849652cbb919113b206a38faac0ff6be5c1df4674828f3cb",
+      "mdz": {
+        "page": "00600.jpg",
+        "sha256": "3cdc090f8091e64bd2587f591b7a501e6f3b8de0063a60fa5394b29c90ac41eb"
+      }
+    },
+    "hebrew/luke/000076.png": {
+      "hf_sha256": "1fdd71d6c013f552d147adbf34a6a7507fb42367b8e8f46bf07f1060986cb738",
+      "mdz": {
+        "page": "00602.jpg",
+        "sha256": "dd4d656373d49a3dbdcd1b829059e8b45dc3aa743aec678ddedbbaf990708c12"
+      }
+    },
+    "hebrew/luke/000078.png": {
+      "hf_sha256": "24acb0c02b5450a6d3fae4e49df1b886f951bb521d91e727aec5799f87510e0d",
+      "mdz": {
+        "page": "00604.jpg",
+        "sha256": "7f5565e55dbad1959515b35b9c6f26ac371d172d09e9fac10b59358f9bf012bb"
+      }
+    },
+    "hebrew/luke/000080.png": {
+      "hf_sha256": "767a5f7ce489b12f65cb6be05a8947537f9cc30681d34f883d23b30e8ea9189f",
+      "mdz": {
+        "page": "00606.jpg",
+        "sha256": "3dc58d6b96ae4163cf2502ba5f0f5fc3db2e8078ac51947b88d82032884e1c74"
+      }
+    },
+    "hebrew/luke/000082.png": {
+      "hf_sha256": "5110ecedbbe31b1fb82be1f6a1f76a939ec49b52c4b7eda2bd9ceac57d6be0ee",
+      "mdz": {
+        "page": "00608.jpg",
+        "sha256": "2fa3710d0eb5cbb58fd8cbe5fa8dbc309308423cde6a69a4aca673b54fea758d"
+      }
+    },
+    "hebrew/luke/000084.png": {
+      "hf_sha256": "91144e33eb572c853963b21ec679cad59adfcbabff3ca97cac6a1d57e99f6c04",
+      "mdz": {
+        "page": "00610.jpg",
+        "sha256": "e63c9b015fe12fcbe0137deaa580fe08f90807aebcd5028e2bb0b68c8ec7251b"
+      }
+    },
+    "hebrew/luke/000086.png": {
+      "hf_sha256": "a7f5ebef7aecdf74212980992ca3a1b9f629ec8766987c5d8a63f8b4b489d33e",
+      "mdz": {
+        "page": "00612.jpg",
+        "sha256": "b8d49ae1f22df214e5a6ba9bd58e6e27d478597df211d4415075a6b8bf7d82ba"
+      }
+    },
+    "hebrew/luke/000088.png": {
+      "hf_sha256": "db92820f4bf87a7abd433086db2441ee48a881fde12364cf93642a5242df499b",
+      "mdz": {
+        "page": "00614.jpg",
+        "sha256": "b7c02695e69cfa0d944c18ea4a1edf9ac1d2b60608fc551cf9e49595676cabe1"
+      }
+    },
+    "hebrew/luke/000090.png": {
+      "hf_sha256": "c1b92adf2336d2fb47c4f08b39f5ffe237c8d025f97cc9975cdfc40620f1e8b1",
+      "mdz": {
+        "page": "00616.jpg",
+        "sha256": "bc387351c9c4df448077600a03c0bd0ca0ed6d2911b2c397166498df7ecb0215"
+      }
+    },
+    "hebrew/luke/000092.png": {
+      "hf_sha256": "361586e1261cfa61b0503f4c4135e92f733332a665a62cf7b67b19429783ca72",
+      "mdz": {
+        "page": "00618.jpg",
+        "sha256": "53989b8ff62d0f1dd18ee095f7fa6ae11a7680c33b50e4a5bb3c5e1fd97097f1"
+      }
+    },
+    "hebrew/luke/000094.png": {
+      "hf_sha256": "bb5d5581d79ac7611280491ba417efec89dbe6cdc2f3a9e84e3e438972b30fe1",
+      "mdz": {
+        "page": "00620.jpg",
+        "sha256": "a8a5003b5b95126e5c0564bc809f64984304780f9a916d29ca46aa66ac7f3bab"
+      }
+    },
+    "hebrew/luke/000096.png": {
+      "hf_sha256": "ca3482c6f701311fb63bca5532218347f179073c69022f499d308f72cb248dc5",
+      "mdz": {
+        "page": "00622.jpg",
+        "sha256": "dc3ecf9aa5d2a6e7814c776ce2ed6ed79a98a368494b15d9d54c0aef6cdcd43f"
+      }
+    },
+    "hebrew/luke/000098.png": {
+      "hf_sha256": "fea0edc3fa351ce67ddd56ea9838a74b9748fb7ce032b525a2cc941ed233eb51",
+      "mdz": {
+        "page": "00624.jpg",
+        "sha256": "be94c6f6a8b9895df887bfc4eea6a3e589443f32276981c2c886dbfefc62ce5b"
+      }
+    },
+    "hebrew/luke/000100.png": {
+      "hf_sha256": "10eb78670a3c927a4023a5756351b5e7b5c8a0affe70e1d0494cbc260d39c5dd",
+      "mdz": {
+        "page": "00626.jpg",
+        "sha256": "1139ffadccfa3243578bdeb678456df6e24f352d474357857dcb63852890524f"
+      }
+    },
+    "hebrew/luke/000102.png": {
+      "hf_sha256": "8864cf6eaa31bd1413b956e1789aac26a82a927bbf74573e7ff30cc51838c3ca",
+      "mdz": {
+        "page": "00628.jpg",
+        "sha256": "a4f56e79750fce74a27eea37f8e1456e791906a0eb1b1c7660c903ded268c425"
+      }
+    },
+    "hebrew/luke/000104.png": {
+      "hf_sha256": "316242be9676958713a979ed73763d84714e6f1654c810579a26f27acb289283",
+      "mdz": {
+        "page": "00630.jpg",
+        "sha256": "c4d3051cac00fd628cd0da92beb58a4be8f930566b86e6c8c8cb2acb1bbe22c5"
+      }
+    },
+    "hebrew/luke/000106.png": {
+      "hf_sha256": "c1d9138cacced01fbecc6c47d3041fbdaaa98ac36183be76a4ff0e1548ded645",
+      "mdz": {
+        "page": "00632.jpg",
+        "sha256": "6514003c7a74d3b8348bd2552db02171be8b83f17d2afe2aa2a614abbc990d97"
+      }
+    },
+    "hebrew/luke/000108.png": {
+      "hf_sha256": "9dcc6e20aaff698abb8c4c044bbf5f8379e8e1ae85aa81d5aa8ca92d0822cd35",
+      "mdz": {
+        "page": "00634.jpg",
+        "sha256": "3cbfeefb58eafb6922b5d16637ec7cc405d79b0c43c8362d63bb27a3215ca265"
+      }
+    },
+    "hebrew/luke/000110.png": {
+      "hf_sha256": "047fecb8c81781d5ccf3d7e302159fe6ffc00b654e32884fef31373d81c584cc",
+      "mdz": {
+        "page": "00636.jpg",
+        "sha256": "de4690c280d99614cfa2d043089b07c7e41e15928fbec6d1fb699948aa54997e"
+      }
+    },
+    "hebrew/luke/000112.png": {
+      "hf_sha256": "7f190e83a57bbbcd3911cc9e8b70a8c28c0a25c6621e26d4838e1571d51fd517",
+      "mdz": {
+        "page": "00638.jpg",
+        "sha256": "a5d3cd1deaa500fdbf446e0d1ef357636c81534480bae5421c7d9e0d46bb3d36"
+      }
+    },
+    "hebrew/luke/000114.png": {
+      "hf_sha256": "af1fa8bf789b01605475892341011f6c5c2aa96499d4bea8e71a476f64f9c0bd",
+      "mdz": {
+        "page": "00640.jpg",
+        "sha256": "b2a50ef3a7e2f08538dcbe92e8f3dc1108a9ce38dfcbedfb2f1c925b633ec73f"
+      }
+    },
+    "hebrew/luke/000116.png": {
+      "hf_sha256": "79ad0e252bf5cf528ca187f38ed5fff257462754305db0de631974595e376513",
+      "mdz": {
+        "page": "00642.jpg",
+        "sha256": "42eae985c7fc71401ff24f20102bd284dc5bf623535ed1b9ed6aa1d5d2afc757"
+      }
+    },
+    "hebrew/luke/000118.png": {
+      "hf_sha256": "9db751d940d56a98d81be4fc40092f65fe1b819d3abb88c49dd0355f2b4d7fc3",
+      "mdz": {
+        "page": "00644.jpg",
+        "sha256": "e40dee4b7cda723aa50c26182c4726e2d490b535f322d98ed5991651612a5464"
+      }
+    },
+    "hebrew/luke/000120.png": {
+      "hf_sha256": "e5b5b62b682fa49641b99fea317f6724065233e973f87001446902dab47f4b84",
+      "mdz": {
+        "page": "00646.jpg",
+        "sha256": "0b7ce03de0724026ac1bfd2d61d8c4204e28ca10bc4d9cf4f66d2567aa3f6300"
+      }
+    },
+    "hebrew/luke/000122.png": {
+      "hf_sha256": "e03f33c461f4f120c2448bc60ac25cc2c2867a6cdc56d10c7c1d3dbdc6ff591f",
+      "mdz": {
+        "page": "00648.jpg",
+        "sha256": "c05ee52a44642e0261bb9b9f83255e7aba009d3dd36a7d087152758758c11b0d"
+      }
+    },
+    "hebrew/luke/000124.png": {
+      "hf_sha256": "b160752a6b9cae8932b3c03577e3fd209f5ac0d17819cdd203dac7d54351244d",
+      "mdz": {
+        "page": "00650.jpg",
+        "sha256": "c0a45cd579eee337e2761234b28ecb4dd551ebda48721889339bdb529495fb7f"
+      }
+    },
+    "hebrew/luke/000126.png": {
+      "hf_sha256": "a2e64cae38b13493ffb289a1a222a0975ff76f1cf7f3120a749894689f136dec",
+      "mdz": {
+        "page": "00652.jpg",
+        "sha256": "6f73cf59c06c3e64c445f4ce409a4d28986c8092d4e1dc264b5d5e5e5f891609"
+      }
+    },
+    "hebrew/luke/000128.png": {
+      "hf_sha256": "e1a12c46ee35b38ac63c4e447a7059c3268ea0627a67c7c6ad2e005599836ec0",
+      "mdz": {
+        "page": "00654.jpg",
+        "sha256": "aa04d451466e67380445db1ee871d3dbe1cf3b77f11a8fc6583498065923832e"
+      }
+    },
+    "hebrew/luke/000130.png": {
+      "hf_sha256": "2393c23ee778d5a8c63e50eea247f9343a4b921b1cfd4e1ee211baaf07e34472",
+      "mdz": {
+        "page": "00656.jpg",
+        "sha256": "334d2f58ec5d832d34ef5f7353eca1208bf868ea2f40c7f075783f0d5ca87de3"
+      }
+    },
+    "hebrew/luke/000132.png": {
+      "hf_sha256": "32070fdf1d5f8889480a8bd398a80b8cd45621c16780cc20e54971f77fd68b92",
+      "mdz": {
+        "page": "00658.jpg",
+        "sha256": "b043f17ebb9add9c1bac90003f4e2ee5d09d88d4a076da6a84e3e7135d77c7de"
+      }
+    },
+    "hebrew/luke/000134.png": {
+      "hf_sha256": "337f51558c82c57ec080a2fe05d83661819b0ee03d0252741dd024a5b72ce20e",
+      "mdz": {
+        "page": "00660.jpg",
+        "sha256": "286b9acf36a1838db0bc43b7cf311bba252a15dcc3b1c291827075e450bec627"
+      }
+    },
+    "hebrew/luke/000136.png": {
+      "hf_sha256": "7b6f7eb722a318cbc722a831b1031e72a94f60a98f7c8eb3f6264128b6b343db",
+      "mdz": {
+        "page": "00662.jpg",
+        "sha256": "bcdf1efcfec65d23a455d730a97acf7f53e04c096982a30f8505508f0dfd1287"
+      }
+    },
+    "hebrew/luke/000138.png": {
+      "hf_sha256": "4d4b0135c8708c1bffdce7e7465f2e7052f8114df05d968efef7485339e2bdc7",
+      "mdz": {
+        "page": "00664.jpg",
+        "sha256": "b3cc17cce45b9cbc627871ed612a54bb1f759fa42dabd93307ea7225169622a5"
+      }
+    },
+    "hebrew/luke/000140.png": {
+      "hf_sha256": "770a2972c49cac531928f1bb3d626c995ca63e997f73d9f9ec179f6c7def2ed7",
+      "mdz": {
+        "page": "00666.jpg",
+        "sha256": "482ddbb174e9a69acfe1d868a66f2e4e0c45b67d1e008eee7828d1cd3d46f331"
+      }
+    },
+    "hebrew/luke/000142.png": {
+      "hf_sha256": "5a54279258cf81405b214f1da80b2736ec4e777821ac06c50011a74004d21fc2",
+      "mdz": {
+        "page": "00668.jpg",
+        "sha256": "9d4613f17ae0eaeb3d62d95ab791412aa329561a03e4e2b9ede4781634cc31f2"
+      }
+    },
+    "hebrew/luke/000144.png": {
+      "hf_sha256": "ca1d078933eb7864beed6fe23788e3068bae8d7c8c8729af67df9b931079f1a2",
+      "mdz": {
+        "page": "00670.jpg",
+        "sha256": "09a17f9dc89baa53250ef5bb3233108b209a6e74d671772cef0e2a568c6abee4"
+      }
+    },
+    "hebrew/luke/000146.png": {
+      "hf_sha256": "bf5e9a585c671bcaf1bd417645c75ceecb8402d478af761ff0d9adde3e731b16",
+      "mdz": {
+        "page": "00672.jpg",
+        "sha256": "bd45c4cfc25f3342e9135d11d554b8d419eaedd79f2ba3a4f559acae22afb4b4"
+      }
+    },
+    "hebrew/luke/000148.png": {
+      "hf_sha256": "650d619dc2c18498108ec1a7a5c91712dee82083bfb31cc012e2f9de6b497cf2",
+      "mdz": {
+        "page": "00674.jpg",
+        "sha256": "2b3817d4486545380db2966f3ae65c15d1325bc9a554bdb1c1d10ba3ed71641c"
+      }
+    },
+    "hebrew/luke/000150.png": {
+      "hf_sha256": "db818bdcd81f527c4ece7c97f7aefd6fc2257ac019dbbb88b12f34f64a047bdf",
+      "mdz": {
+        "page": "00676.jpg",
+        "sha256": "7910a9ae0844c54289e157d947a4e5a9c797cc12c292a9f08fde51a7f5e53860"
+      }
+    },
+    "hebrew/luke/000152.png": {
+      "hf_sha256": "a4a41bfb6132da35875709b7ee9bb523aa7c31c43e19643cfea1bc6bd7f4abcf",
+      "mdz": {
+        "page": "00678.jpg",
+        "sha256": "ec28760e0e10479b81c6b17e43034821753782e6ce42ac7a16e03a0de9f186f9"
+      }
+    },
+    "hebrew/luke/000154.png": {
+      "hf_sha256": "bc21ce788bf79ba65c458c813cd894e83b20dfb6be1c40e19e082bc5febabe37",
+      "mdz": {
+        "page": "00680.jpg",
+        "sha256": "1c07febb78582d534dafc675eb878c78571d4b1d57398ead8437eec17a1ca942"
+      }
+    },
+    "hebrew/luke/000156.png": {
+      "hf_sha256": "f9791d5da719ea6338350fdfaaf2d3ba0c0c8545e0536bff592771ffff8baa62",
+      "mdz": {
+        "page": "00682.jpg",
+        "sha256": "eacf6c01b3ed25da2649938523afd5d804fa26042bd4eb109ffc8196004869ff"
+      }
+    },
+    "hebrew/luke/000158.png": {
+      "hf_sha256": "590bd235b3fb0b1c25364e22569a2edf7c96375a5817f8db8c896b3e414b77e9",
+      "mdz": {
+        "page": "00684.jpg",
+        "sha256": "835547dc0871a18460b96f93f471a7f5a32bc35ae69f170bd62d6578d9be1d72"
+      }
+    },
+    "hebrew/luke/000160.png": {
+      "hf_sha256": "396e61a6abf274e2b9bb22811e0c2ea9696c2339e33aab63ecd99952260b01be",
+      "mdz": {
+        "page": "00686.jpg",
+        "sha256": "4eabceff028616fe8e7514d339eaaa3fdb8ecf13ea18cfb64b7ada7dd831a1b6"
+      }
+    },
+    "hebrew/luke/000162.png": {
+      "hf_sha256": "3c69b9963c1f8d0fb232c55fcfd3f80254fbcc5796be905ee5d06863da1e4669",
+      "mdz": {
+        "page": "00688.jpg",
+        "sha256": "967313602f84fb210f656bc1ce5f06b868093d78435de674781a19c977b8adaf"
+      }
+    },
+    "hebrew/luke/000164.png": {
+      "hf_sha256": "932e3e624081ba1f02bd152dfbc57562427c63fc5bcacc29002e6093802e6761",
+      "mdz": {
+        "page": "00690.jpg",
+        "sha256": "42a947b831b4d4c250cbcb732528a7e6bcb73156946d11e1f3f6a46446ffa0cd"
+      }
+    },
+    "hebrew/luke/000166.png": {
+      "hf_sha256": "78891eb4a3da005585bcd2afd0ff1a7c72fbc81571040324046c9a76053baa2a",
+      "mdz": {
+        "page": "00692.jpg",
+        "sha256": "7510cc322ef787f18c89c5377efee8b2bc56cef3fefe593902930ce940f471bf"
+      }
+    },
+    "hebrew/luke/000168.png": {
+      "hf_sha256": "839bea4a91727398cb26d0ecd36695e6117adc9a42b494d3cfe4518f27fd99d5",
+      "mdz": {
+        "page": "00694.jpg",
+        "sha256": "e091a91e1c3a4d705a033f526cf5c4e6d36768249a22e31dd8f39f55676e0c45"
+      }
+    },
+    "hebrew/luke/000170.png": {
+      "hf_sha256": "c83c456b3a9d2cae76323685178c293d0b31d36e17d2db26b22a397ce410f985",
+      "mdz": {
+        "page": "00696.jpg",
+        "sha256": "58759d4fdfab03c2b2fd80700e3959c75699e7a7fd9d7b616978d4711c3f2190"
+      }
+    },
+    "hebrew/luke/000172.png": {
+      "hf_sha256": "08b93d8e6dfe8163bd1beea86cedd3946c6c964344faefa0007e6d7cd2933875",
+      "mdz": {
+        "page": "00698.jpg",
+        "sha256": "8087ac78b835e6082c0720a1ed1083d12695ff759bb8a146fe50ff613727e9fc"
+      }
+    },
+    "hebrew/luke/000174.png": {
+      "hf_sha256": "246dcc94b8e4e874808e3340a7e330ab117b4fac119a1c72d81872f6858989d2",
+      "mdz": {
+        "page": "00700.jpg",
+        "sha256": "5e883faebb5f00122c16f8e57b2238ceb8ddd3d689e0e125546ca905c2a4a474"
+      }
+    },
+    "hebrew/luke/000176.png": {
+      "hf_sha256": "2a0c0d91cd0211cddd0e97aca7cba05a5e3c9c4ef762e17d76827d5eb57fb6ff",
+      "mdz": {
+        "page": "00702.jpg",
+        "sha256": "6c68031ae3c4c939ec670baa0ca5acc574fb053250171480dde13038bf925775"
+      }
+    },
+    "hebrew/luke/000178.png": {
+      "hf_sha256": "9bd169ce3336ff92ed58aba2005434ab0b6d474b569064e95134b779db97a9cd",
+      "mdz": {
+        "page": "00704.jpg",
+        "sha256": "ba570a725954864ae042dcaef0b2610cf8b762727f03cebc8f4df47a53fa44ff"
+      }
+    },
+    "hebrew/luke/000180.png": {
+      "hf_sha256": "ea5bd20a7ecfe575d68891bcdce62d5171f874e39ffb8c306690be6635e3c1f3",
+      "mdz": {
+        "page": "00706.jpg",
+        "sha256": "998a89a64ad9d061515ef03a9e2432df133641eec0f90796c7cba54bced0c12b"
+      }
+    },
+    "hebrew/luke/000182.png": {
+      "hf_sha256": "2f468985b31f5f6fc70a14f6b960227d68ac251071ec97de92fda7db7b066bfe",
+      "mdz": {
+        "page": "00708.jpg",
+        "sha256": "8ec8ee4863efeee8621356ed5bf0ee647886f1decedce3db0dc841ffb9490fb8"
+      }
+    },
+    "hebrew/luke/000184.png": {
+      "hf_sha256": "a63440103ff526ba6b440a96c9feb70951bb2d3453f66291baf4ed73c03887b8",
+      "mdz": {
+        "page": "00710.jpg",
+        "sha256": "af2cb56a3a568230357f50cf3394f129f88c488a69f80878ea68b8a154c6d7a9"
+      }
+    },
+    "hebrew/luke/000186.png": {
+      "hf_sha256": "482f3dc4a5b03c170ca12b9f9d7e5da8bffc9780f4c577be9d1f1bfb4fce350f",
+      "mdz": {
+        "page": "00712.jpg",
+        "sha256": "287d41ce6b0433206e9255ffb49538443f6760ced9f020e36dffd57dcdf4024b"
+      }
+    },
+    "hebrew/luke/000188.png": {
+      "hf_sha256": "3112f3fb0aa60c1ee109ba0dd530c8958f0f2ee8f1fbd4f839007c490dd62cb7",
+      "mdz": {
+        "page": "00714.jpg",
+        "sha256": "781fae1692572cb94ee803c4df2be1c5dc3bb79e5f2745a4a7221ea7fef07ca3"
+      }
+    },
+    "hebrew/luke/000190.png": {
+      "hf_sha256": "8510750a3605778fbf660caaba76c11fea54f86e6a180ef9b4613c6480cd2ffe",
+      "mdz": {
+        "page": "00716.jpg",
+        "sha256": "58dec86b00a2e9acf20b8dcfe3c071c5abcc3297c85a8656efb6d727a66a9890"
+      }
+    },
+    "hebrew/luke/000192.png": {
+      "hf_sha256": "abb598056c81fd698e4e084f39ecf8b4cdc4124035a0bd4284c7aa0c6ada1f82",
+      "mdz": {
+        "page": "00718.jpg",
+        "sha256": "73ad3835259a99cddfe5d015b8bf41f8d720e129889522dde1365a7794eb30ae"
+      }
+    },
+    "hebrew/luke/000194.png": {
+      "hf_sha256": "faf13c50c912d33a0e7ca2a6790de4ec06db73dd2d3d2ef7223edd07dfef52ab",
+      "mdz": {
+        "page": "00720.jpg",
+        "sha256": "19fe6b0cacabb546d012eb67a14aeb84804cccb09db0680edad820f67560c633"
+      }
+    },
+    "hebrew/luke/000196.png": {
+      "hf_sha256": "740ef0c479e73c3b7c8d7bde7d80cb0b65117cd07c5f18ed5fa126bbaf854639",
+      "mdz": {
+        "page": "00722.jpg",
+        "sha256": "220fc8f7562fb773a818e2b157bec640b4694484c278e22e0a288aa9f5cf107a"
+      }
+    },
+    "hebrew/luke/000198.png": {
+      "hf_sha256": "0d73e955261c80684c531b28827837a1d97bd9d7a4f74ffbbc87ff50e246254a",
+      "mdz": {
+        "page": "00724.jpg",
+        "sha256": "a6e63c5a1bbeefd5f6f516c9b468e0529513208bb71454dd5f3db2629b93a601"
+      }
+    },
+    "hebrew/luke/000200.png": {
+      "hf_sha256": "e512cefc6f6af2eff5ecb7a8e4d1a5e0f53e8a55788ce9b7de2ec8c1f5d2ce54",
+      "mdz": {
+        "page": "00726.jpg",
+        "sha256": "7f9f4f4a23821ef66dde18242de73ad175cafaee8c408171b81250c6e340eba6"
+      }
+    },
+    "hebrew/luke/000202.png": {
+      "hf_sha256": "075f224b33b7f79ad0e84413156535a5db6ded2517a0810aed392cdf999d5a22",
+      "mdz": {
+        "page": "00728.jpg",
+        "sha256": "4cbed622099a8ef48f66045b091c2e2639b5c3ba4b5b3ce5ab56efc490afc225"
+      }
+    },
+    "hebrew/luke/000204.png": {
+      "hf_sha256": "1778ca7edfbba88855634077d38191ff5aed51aa153798dc889ec86ca4149b31",
+      "mdz": {
+        "page": "00730.jpg",
+        "sha256": "cee017322b3bfcc9de937dda2d4176a194ab6749edf8b4066f08c4e4c181203b"
+      }
+    },
+    "hebrew/luke/000206.png": {
+      "hf_sha256": "b81955fb07593c7bec098b8fd3c84e4f8367d3f33fb10ea1bfa8cf1cda1824cc",
+      "mdz": {
+        "page": "00732.jpg",
+        "sha256": "54d920cdb3125bea9b74fd90742a85fa72fce260204c864e5f46ea63a19a34fd"
+      }
+    },
+    "hebrew/luke/000208.png": {
+      "hf_sha256": "c73ef4041d06164270c1dbb35fad895a277f389705d696f2bb7ce5371e1b446e",
+      "mdz": {
+        "page": "00734.jpg",
+        "sha256": "a2a0ef7d4eefb52aeb7d6d7584c31db79948cf296858d8611abb23da3ad31fe4"
+      }
+    },
+    "hebrew/luke/000210.png": {
+      "hf_sha256": "d1a2a22ae434a4f3b0422bf6d7bd59be0e81d5a01c94f98415c469bd1c0b4234",
+      "mdz": {
+        "page": "00736.jpg",
+        "sha256": "d85812e52551684c6fe13418d25467fde026f3456058ea8a2324b20630cae483"
+      }
+    },
+    "hebrew/luke/000212.png": {
+      "hf_sha256": "c86a45f8876e9e3c42f4e997d12e4a53a880b676d251971b704c58c84b5b8731",
+      "mdz": {
+        "page": "00738.jpg",
+        "sha256": "67fba891a23928a549d88b43564433afcaf3287eb05895f02a3889ccabe915b5"
+      }
+    },
+    "hebrew/luke/000214.png": {
+      "hf_sha256": "a8ea2180bad56a4656c577c2d43244ac64ed21e278e764a029d2e1fcfa6ac884",
+      "mdz": {
+        "page": "00740.jpg",
+        "sha256": "e0b0e16bbf5ece1f72e5be0a3a03443d3ea7ad4883c6d579efe7bb04fc8df95b"
+      }
+    },
+    "hebrew/luke/000216.png": {
+      "hf_sha256": "fe9a9c1d47eed57c98f4363cbc9f2a1e871ef1a86a481e2a41fb654d487a2224",
+      "mdz": {
+        "page": "00742.jpg",
+        "sha256": "cf5ed2ff8654b729ae4a550d52f243c0a0cf4d935dc839c5b733b999ecaf2e4c"
+      }
+    },
+    "hebrew/luke/000218.png": {
+      "hf_sha256": "1410f827074e2579a35db3713cfeae819febed83c0a082821a86863b82987350",
+      "mdz": {
+        "page": "00744.jpg",
+        "sha256": "dd5447b23ba5b5bf041cbb55e18922571959f0932606cff4bdc777032f99a658"
+      }
+    },
+    "hebrew/luke/000220.png": {
+      "hf_sha256": "2386d87deee33fcc1ab4b12f654716467b5e82cb6da7159cf97426485090a2a0",
+      "mdz": {
+        "page": "00746.jpg",
+        "sha256": "c40be188abc301662db4699cdf891124819c2f1c5bf79cf60fd3ab849e43c681"
+      }
+    },
+    "hebrew/luke/000222.png": {
+      "hf_sha256": "d8c139a163ef9e02b4c823f6b99f9215af2dc4b3c91a4c7ad9e318cfc51bd7f6",
+      "mdz": {
+        "page": "00748.jpg",
+        "sha256": "5b0b506172d0d0de0379260f576fe61c1ef28abf642c5ee13d099e08d99aadfd"
+      }
+    },
+    "hebrew/luke/000224.png": {
+      "hf_sha256": "a9c693a548eaf3c03bad397617502857afa36138f238a4a686af449e32a04b17",
+      "mdz": {
+        "page": "00750.jpg",
+        "sha256": "69362c7ad45688fcb20cf201424cd3ed08446588fd2cb8227c9455a0f8828d6e"
+      }
+    },
+    "hebrew/luke/000226.png": {
+      "hf_sha256": "96cb10175bd26401f95bbd80136ea24198056aab9ea27f7285cdc1af5ee65def",
+      "mdz": {
+        "page": "00752.jpg",
+        "sha256": "47e2a72a45a3cfbabc634dc1faec3456dc4e57642fca44c06344228947546a29"
+      }
+    },
+    "hebrew/luke/000228.png": {
+      "hf_sha256": "4ba85816aa14b63995d5964fadc0753ba4f7f272056a40c4b1fe15c3252465e5",
+      "mdz": {
+        "page": "00754.jpg",
+        "sha256": "1f690cbe495ae2a0d44bd3072e9fb5b2ac507ed19b538b9331ebcbededb79de3"
+      }
+    },
+    "hebrew/luke/000230.png": {
+      "hf_sha256": "68368f2a000c43bf19352ec83353fefad0db971c18942f2a6d7bb695e498630c",
+      "mdz": {
+        "page": "00756.jpg",
+        "sha256": "e99070a2a289f45911cb3eb1b98251b4130368e77397410ce55d939568bccadb"
+      }
+    },
+    "hebrew/luke/000232.png": {
+      "hf_sha256": "a6d319a8b7767581f4a50d2cbda82434989e82abe4e701b2284814d0f8cdc0c3",
+      "mdz": {
+        "page": "00758.jpg",
+        "sha256": "1c758c67547d60afb8d1ea63ba572ed1213de79d33a3d9f0092ae739c2b1e357"
+      }
+    },
+    "hebrew/luke/000234.png": {
+      "hf_sha256": "8c21754c3fd778f6727b18414f9f3c711dc510b3a5a8ab4b76c7744f078da8df",
+      "mdz": {
+        "page": "00760.jpg",
+        "sha256": "bf7a6b1d7e43d1b8d16f24f9c2a280be1b565b0212d786976a064ed340aca3cb"
+      }
+    },
+    "hebrew/luke/000236.png": {
+      "hf_sha256": "3616aa9c31e576ce9552b985ecfa91bf28f49b802c5426e87a8151dd09f372a0",
+      "mdz": {
+        "page": "00762.jpg",
+        "sha256": "e46d822fcce58ef25f5b27fad296714408c6a8926f18c77577f2ce71c098e2e3"
+      }
+    },
+    "hebrew/luke/000238.png": {
+      "hf_sha256": "60ad9cb5cc0193ae7bcb958dd51da553659168b3e25db93107412281dfca9259",
+      "mdz": {
+        "page": "00764.jpg",
+        "sha256": "854038ef810155c95cdfe0ffcf27eed36de95fc4095440a7c9f6bdf0fdb08917"
+      }
+    },
+    "hebrew/luke/000240.png": {
+      "hf_sha256": "b3fee6ee68cf7f118343db74877de364b236098b60069e7ddf695462519bdfbc",
+      "mdz": {
+        "page": "00766.jpg",
+        "sha256": "41efd277d414689070cad98cbc158a163ec7a8f73ac7f5462a04f65b3f5b69d3"
+      }
+    },
+    "hebrew/luke/000242.png": {
+      "hf_sha256": "6f5d166dee915c1ed55f8c5daf6e5eb86db39dc9eb1ef25593bcabcba678637f",
+      "mdz": {
+        "page": "00768.jpg",
+        "sha256": "4ff1df8f70b9c71acc0f959398f4b64781b5d746dd489e031125fb787e8b5e3c"
+      }
+    },
+    "hebrew/luke/000244.png": {
+      "hf_sha256": "de987db9236796ca4f3586fb63b6e7d516ab475a76903a40af3f6808b6ffd136",
+      "mdz": {
+        "page": "00770.jpg",
+        "sha256": "c06f93e464fb96b121ebcffd0b17c5efec60ef9a58996770f461d0b98a554fa3"
+      }
+    },
+    "hebrew/luke/000246.png": {
+      "hf_sha256": "ef0f04487abd525ecec7a548eddb1b030a004c77f7d4f07a7847ae34d6c0454d",
+      "mdz": {
+        "page": "00772.jpg",
+        "sha256": "4c73a009b79d627128ad0d28ff56c800f1d20354823765126010e18ff7b88a5d"
+      }
+    },
+    "hebrew/luke/000248.png": {
+      "hf_sha256": "844ebf738a3b1ee24f73ba418811b9281c521ce59cc98e2f665338da18ef7774",
+      "mdz": {
+        "page": "00774.jpg",
+        "sha256": "86bb521fe239a81484f5b21ebb53eb2ae45d40506c3e3dc5af4912b2206ec9dc"
+      }
+    },
+    "hebrew/luke/000250.png": {
+      "hf_sha256": "e9b37101a4a20d23ea9625974ddaff550988df47c45ba9c91aa1f56edda83266",
+      "mdz": {
+        "page": "00776.jpg",
+        "sha256": "02c85ba6df085280ce7f64f2952bf64854808f8c432249a327fe8b280ba89fc6"
+      }
+    },
+    "hebrew/luke/000252.png": {
+      "hf_sha256": "5012c0fc58eb8e7adeeaa1e8ce22890f1e523a9a2ad22120192347c673ebd2ff",
+      "mdz": {
+        "page": "00778.jpg",
+        "sha256": "23612b6f585befa438c69986e6636a2d30ed3b5f51c7dc5e5c2916053b19889f"
+      }
+    },
+    "hebrew/luke/000254.png": {
+      "hf_sha256": "fa469c8097aeaff84a54909791481a5bc5ca3a990ee8290f1cd79667f6e5b149",
+      "mdz": {
+        "page": "00780.jpg",
+        "sha256": "d710b0dfd4b5435dc8ed61bb8e344b0a8633f13928765f24bbe354ae16a9f2be"
+      }
+    },
+    "hebrew/luke/000256.png": {
+      "hf_sha256": "8e7c48873674b6315c0dbbda8a998c1aef8cf1b33efdf0745b665c47ac17e900",
+      "mdz": {
+        "page": "00782.jpg",
+        "sha256": "69a80cf0651d4a7e0bdf47792cd32ed5d30184f62bf317a7eb2cfbec54459191"
+      }
+    },
+    "hebrew/luke/000258.png": {
+      "hf_sha256": "5d85e1596668cb4030be1ec18c8866c625b1900c0601b2d5bc1357b92dcf8bf0",
+      "mdz": {
+        "page": "00784.jpg",
+        "sha256": "3621c278542f2dda878f395dd865b44d4746d53abb41e9f372332da6f5995f22"
+      }
+    },
+    "hebrew/luke/000260.png": {
+      "hf_sha256": "b11ac84f65a0c8819dd70b87a37dcb028b454fbb361f8ce0ad9dc16fc56d27b7",
+      "mdz": {
+        "page": "00786.jpg",
+        "sha256": "ba3a2cee5d365cb6f706d9e45bc70456fdd501e56636ee17450e1150bd1105ca"
+      }
+    },
+    "hebrew/luke/000262.png": {
+      "hf_sha256": "0f3043a13127f3e668657311ffa2573b88831e97af4947a9af466f8789f538cb",
+      "mdz": {
+        "page": "00788.jpg",
+        "sha256": "48636ae1374a50d3a5358cce6e594c73e7baadf09fde396d8445d6bf2c5dd79e"
+      }
+    },
+    "hebrew/luke/000264.png": {
+      "hf_sha256": "fb659d92c7e4c8ad861b5fe67302838aaae168be603aee1f07cc9482358d202b",
+      "mdz": {
+        "page": "00790.jpg",
+        "sha256": "570faebd74faa3e64249daf0e1e193822ea83ee9dff142893df3d82975e56e56"
+      }
+    },
+    "hebrew/luke/000266.png": {
+      "hf_sha256": "348faa4bcc0e6efe8af46b83bb4e2be736995da0ea63861fd61a1b6c60745119",
+      "mdz": {
+        "page": "00792.jpg",
+        "sha256": "d0fe25c3165dd0e9eacaa5e8bb9c9b673aaf4d0ae79311be6c1af21b2c6af5b3"
+      }
+    },
+    "hebrew/luke/000268.png": {
+      "hf_sha256": "cda80f9637031ea203eeeb7018acc047df3f64302fc7c8358de19cd5d925639d",
+      "mdz": {
+        "page": "00794.jpg",
+        "sha256": "1660af1a2f81d68c5910ee810af9feb839bbe0f5801dbcdfa9442363419a9f1e"
+      }
+    },
+    "hebrew/luke/000270.png": {
+      "hf_sha256": "90792e4e953f879f01fef807ff06fc407be49abefac7b88d4003a498be6d20d5",
+      "mdz": {
+        "page": "00796.jpg",
+        "sha256": "1172434241de5b174bca45b9b5b23990e05e9a3350b8ed2a7a10f0e8e9b1332c"
+      }
+    },
+    "hebrew/luke/000272.png": {
+      "hf_sha256": "35499dec135a97ed013c9c7d3fe8922327db05c2e599e2033df217e00b155d83",
+      "mdz": {
+        "page": "00798.jpg",
+        "sha256": "a7c7f7ff26eafbb8a7fbec7a4e742cd3f459ac2b3cad271167bef340deaa3435"
+      }
+    },
+    "hebrew/luke/000274.png": {
+      "hf_sha256": "876934e1c3df5e8afcbc658fddac5a8d848976b3bed6e9e0342fbde24336558a",
+      "mdz": {
+        "page": "00800.jpg",
+        "sha256": "d491c1dd50aeb0ae601cfee0ecd0155c83d9ae9138aad613a784bf5f5b6e7677"
+      }
+    },
+    "hebrew/luke/000276.png": {
+      "hf_sha256": "bcafe7d9a29b9f8a5ae7091472d114caf4d7b040c4e22ca638030fdc0bc0cbe4",
+      "mdz": {
+        "page": "00802.jpg",
+        "sha256": "90d3a9ebb2f81986dddde35983dda4de6132a0587d7704e8c8c64394d75de5e1"
+      }
+    },
+    "hebrew/luke/000278.png": {
+      "hf_sha256": "f6462a18e1af3026b80c76320a0c04b9af5cb71d252b0c0ad7102ef7b6772c5c",
+      "mdz": {
+        "page": "00804.jpg",
+        "sha256": "be72fd4cdfa165cdbe3355dadf67d11ba63087128fb1c32e549ca5f086565840"
+      }
+    },
+    "hebrew/luke/000280.png": {
+      "hf_sha256": "14f17f2ce3fd26beb6698140859b6cd1455b12e4ecd359ced73ab4a7b00040e2",
+      "mdz": {
+        "page": "00806.jpg",
+        "sha256": "4288235dbb606b258d379546dd16deb1eb0ff9890542c0865f86fa532f3da91a"
+      }
+    },
+    "hebrew/luke/000282.png": {
+      "hf_sha256": "e310151fb798acf295bfd0d84e081d5e864d8bf774f7423b0b87af2252fccd8f",
+      "mdz": {
+        "page": "00808.jpg",
+        "sha256": "d7e2ccaa544eb081bd552ed98bcc909debaf7b901eca43f0215de5c85c4d61d3"
+      }
+    },
+    "hebrew/luke/000284.png": {
+      "hf_sha256": "b5350b39083e53a872bde6468ce38054c89d82013b85ae4c9554b5b473d927ab",
+      "mdz": {
+        "page": "00810.jpg",
+        "sha256": "be3724440d853543a02ebe7be2902d39221e85da688299cdc71c372942e36cd9"
+      }
+    },
+    "hebrew/luke/000286.png": {
+      "hf_sha256": "c2e897a0153ce2c3634df26362aee70763a972e3db7bec6849bac2723d369028",
+      "mdz": {
+        "page": "00812.jpg",
+        "sha256": "be5b21425bb1ac6c41eae7240b13c1c8914830e9917b0bb4c727356138e3e5e3"
+      }
+    },
+    "hebrew/luke/000288.png": {
+      "hf_sha256": "393b13d2035d08858be1a4bf558f0570c4bd81a8db2bcdd3a6cb72d67eb1f792",
+      "mdz": {
+        "page": "00814.jpg",
+        "sha256": "ad7a04870ef68ef87e0101fe8711e12267874c8f0b4fca8a3e2fa2e641974113"
+      }
+    },
+    "hebrew/luke/000290.png": {
+      "hf_sha256": "835913704bb5efed3e784203bdfa6f906a4e8c3b59c24280bcfbcbe854202e6c",
+      "mdz": {
+        "page": "00816.jpg",
+        "sha256": "95bd848e193ada5587719ff485fe03673aa64d6fee6d4f3d8ea20a579b886841"
+      }
+    },
+    "hebrew/luke/000292.png": {
+      "hf_sha256": "27bd1a6c8e1f29c6ef1378df3ef5174915c6efca6a5f3423f15018eee009c59c",
+      "mdz": {
+        "page": "00818.jpg",
+        "sha256": "68d4dc6e1e243a803d45099777556667643465c48b4bcbf61db654eea1e1e5a1"
+      }
+    },
+    "hebrew/luke/000294.png": {
+      "hf_sha256": "96661a4d7c0e6716b7b4c85f1adb969a2c91c2be2096061ef36ea796c9784432",
+      "mdz": {
+        "page": "00820.jpg",
+        "sha256": "e22a9c53d43cb84b7a6317aad804ab4ae32658f2d728bd552d42426d484c0b59"
+      }
+    },
+    "hebrew/luke/000296.png": {
+      "hf_sha256": "d055038139e32021b8b820efe630c1f8248e5299007a437116bdc812027848e2",
+      "mdz": {
+        "page": "00822.jpg",
+        "sha256": "a752fbe94af6ea0a326433545ea843abececf85ecf22d5bc6119e75b1638407c"
+      }
+    },
+    "hebrew/luke/000298.png": {
+      "hf_sha256": "1f0fd8af19838f480ea4b9d8929592df0a439f456bf15bec0bf3df044c0a3c6f",
+      "mdz": {
+        "page": "00824.jpg",
+        "sha256": "f242dbd8efc2718961455016937f2afeaa40693c98b023ecfacc238364c0ec01"
+      }
+    },
+    "hebrew/luke/000300.png": {
+      "hf_sha256": "e567b48a5eccd4bdfee2e755f8d186e581069f4e72c526eaeb3734d0f0eb9121",
+      "mdz": {
+        "page": "00826.jpg",
+        "sha256": "e1befbc347d9717f98b59b7f736941097881a2b126521e05d640676963da4f75"
+      }
+    },
+    "hebrew/luke/000302.png": {
+      "hf_sha256": "44fe1442e2aa8caf497e96b9730afd597baf787d28b66ef198f5d278a132c193",
+      "mdz": {
+        "page": "00828.jpg",
+        "sha256": "14fcd692cf90c37d30f87e1b345773395900f23f4d8127a45dd6c6b51e04fec4"
+      }
+    },
+    "hebrew/luke/000304.png": {
+      "hf_sha256": "2eefddffddba09ffe3d63439909ef34f45dbba30abf1a044eda6945d5bf497f9",
+      "mdz": {
+        "page": "00830.jpg",
+        "sha256": "a573ac1337e71eea473b49db79e675fc88bd783a2ca59b0c218355e0a540d9a3"
+      }
+    },
+    "hebrew/luke/000306.png": {
+      "hf_sha256": "fbd60b0e2905fb441f48537baa8eac2134fece3a78715b93e0fe1fd56d7fbe56",
+      "mdz": {
+        "page": "00832.jpg",
+        "sha256": "3df4d2fbd2f85e015d111b8de583d2be47b47082e77fc05ecf2a0ac08ac13338"
+      }
+    },
+    "hebrew/luke/000308.png": {
+      "hf_sha256": "86e6b62f5abb155a2376b13592a459534bb14c65dd462e3a1b0c07d094187c04",
+      "mdz": {
+        "page": "00834.jpg",
+        "sha256": "1f2de0a6d1d557b1aa0c26cb079aeb62f350b2c87ee7a8b86366571c28269a01"
+      }
+    },
+    "hebrew/luke/000310.png": {
+      "hf_sha256": "3f6727dad119132403aa00d05758748390ec4eb5adf779a6c321708e7dc9b52e",
+      "mdz": {
+        "page": "00836.jpg",
+        "sha256": "e4881c75c44824e48d9d90014d59f9cfa415d6a27d226a8c26cf61dfce28beef"
+      }
+    },
+    "hebrew/luke/000312.png": {
+      "hf_sha256": "b252daaa08fe0a8a1d7066e640b03ec9887f0f5c11c7aa0e9bc15811f0448bfa",
+      "mdz": {
+        "page": "00838.jpg",
+        "sha256": "8fb38d20f6b0ddd81ff8d5d74f07868d92595ee3ef50f709e2d8e08a03e013e7"
+      }
+    },
+    "hebrew/luke/000314.png": {
+      "hf_sha256": "e9330a6d1e2602efe6b08a0405272aef82386db4bfcfa191670f01dd75e2f4b8",
+      "mdz": {
+        "page": "00840.jpg",
+        "sha256": "588f86dd77c0256449d3884862349e3f4d1f484e598f70e2f54827cf68f6e64b"
+      }
+    },
+    "hebrew/luke/000316.png": {
+      "hf_sha256": "5d65e0cb3cba00383a0279c37454c749c18c608ca557dc0fcd44c8a0704eadde",
+      "mdz": {
+        "page": "00842.jpg",
+        "sha256": "68a906d6285510c1b7ca06180ae324a53e81dd1dd8f6288c69993652f826a89f"
+      }
+    },
+    "hebrew/luke/000318.png": {
+      "hf_sha256": "53291d206302f31dadc5c1e8b444415c042b066abbea2c0e1a2a731b259676e4",
+      "mdz": {
+        "page": "00844.jpg",
+        "sha256": "817ce1906610ce47e1291f0dd226d262886fabc66d7a10f3add5e6703c75d01f"
+      }
+    },
+    "hebrew/luke/000320.png": {
+      "hf_sha256": "365236a98204ad88f00c6544f88776848208e5afe91bdbb0d0009e76584f7fbf",
+      "mdz": {
+        "page": "00846.jpg",
+        "sha256": "f73e25ea2954b8c979c1393c5cd560a65c9395b6041ee7175db516f7a76be96a"
+      }
+    },
+    "hebrew/luke/000322.png": {
+      "hf_sha256": "e0a5e37a856ca376e5dd4518de7f5cd77bae8472271f1036ee392b4fe12edf33",
+      "mdz": {
+        "page": "00848.jpg",
+        "sha256": "53d1a78a2e8ef5668b9a271f4853a94629f45d74bdd8b0faf936b3d4c44e8f24"
+      }
+    },
+    "hebrew/luke/000324.png": {
+      "hf_sha256": "c1f84e6c877587d355f86fc656f94788a01dc6b7e235e7d6270b9a4aafd16e4d",
+      "mdz": {
+        "page": "00850.jpg",
+        "sha256": "af861fb976fa6055e12147fc6988ac9ac1b8df9bb423e719451e5c17918a6945"
+      }
+    },
+    "hebrew/luke/000326.png": {
+      "hf_sha256": "a762574cf7a71c0e3a46f0096e8b2edda4a5932f7c6d33fda607f4f6ad43b165",
+      "mdz": {
+        "page": "00852.jpg",
+        "sha256": "7be006500d225799f8238cec8853f533b1f0da91c33f646da442ec93341cc118"
+      }
+    },
+    "hebrew/luke/000328.png": {
+      "hf_sha256": "7a54414601359f0ebda3abe2c6d6684065a690eccc42b1f0fc65c025d553ae2d",
+      "mdz": {
+        "page": "00854.jpg",
+        "sha256": "7628ee33ee7a68af8ba5361321fc97a1410b0fce22589b81485b27514ab18540"
+      }
+    },
+    "hebrew/luke/000330.png": {
+      "hf_sha256": "fab3da7509fb11009dc804b323f9e6304f073ace0b1aaabfd2da4235b14407bf",
+      "mdz": {
+        "page": "00856.jpg",
+        "sha256": "23e36953f154acaad2d0365867e74219b997d52a090bc3bb6c6927a915eab899"
+      }
+    },
+    "hebrew/luke/000332.png": {
+      "hf_sha256": "a78f46c290304e2bc862f432318865a9ad31bd726fee6a5394733cb0e35d4ba3",
+      "mdz": {
+        "page": "00858.jpg",
+        "sha256": "749f09354d4a8fca7494d288120ddd4f5dd9dd21cc50366ae3f25cf85c41282a"
+      }
+    },
+    "hebrew/luke/000334.png": {
+      "hf_sha256": "4c4fb3da46d82bfe4859fda3d5a542451e290a0100096a454bdec7e57917f2f3",
+      "mdz": {
+        "page": "00860.jpg",
+        "sha256": "6dc18dd4d4b88f36481d472af6bb89989b4a1d3dfefe969cb566270b64c880fc"
+      }
+    },
+    "hebrew/luke/000336.png": {
+      "hf_sha256": "a161a20b065af07912326da8406a968175027c3c9b4ba5b1462d99e85f330b5f",
+      "mdz": {
+        "page": "00862.jpg",
+        "sha256": "06a48fbc3831ddf72fe022922ad053987cfb6e2a2c7ce63ec23032ea6d524fe9"
+      }
+    },
+    "hebrew/luke/000338.png": {
+      "hf_sha256": "58f961a9815ec0e2f404ebb31a8ae6ca9e9d8d291b31e4a10e5468774da6c105",
+      "mdz": {
+        "page": "00864.jpg",
+        "sha256": "043cc78df73f91f09bfe48a8464b1a3d6ce9ce04d1bc79278af191710a37e972"
+      }
+    },
+    "hebrew/mark/000002.png": {
+      "hf_sha256": "0aa96e5b8ec101220a16dd4d492f93b20c5c824257c6c5521595c2860fa0535c",
+      "mdz": {
+        "page": "00332.jpg",
+        "sha256": "8f7a9836afa001280f5cb5af17da03ae8de56b90dd7c82ac5717bd3d2bd7e11e"
+      }
+    },
+    "hebrew/mark/000004.png": {
+      "hf_sha256": "ebfb3cda2123ccd66978f2b233f0c65fbc390a36afaaa046e73b38f22caac4a8",
+      "mdz": {
+        "page": "00334.jpg",
+        "sha256": "0bcc9a84d60c4a3f20d8430d75fa5ca5163480d569c6952984741222082074e9"
+      }
+    },
+    "hebrew/mark/000006.png": {
+      "hf_sha256": "9f4cd6de01ea3008e16466e5df59650ccabde305ef56694287db544e95a481d7",
+      "mdz": {
+        "page": "00336.jpg",
+        "sha256": "c4420329deff57c943a299fa269d62eba5a42df3264cb24c59078ae8622acdb4"
+      }
+    },
+    "hebrew/mark/000008.png": {
+      "hf_sha256": "282aee16f7d2a0476e60e033587360a06dccb06bfb4402dc58599139a2225887",
+      "mdz": {
+        "page": "00338.jpg",
+        "sha256": "29db4e673e458453d02dc58986d603e7e36ff1b6d1f523418136a3cb6fd06878"
+      }
+    },
+    "hebrew/mark/000010.png": {
+      "hf_sha256": "ec94d141d93be992c21bc684e92aed7d54a48df55f66e2d026f76814791c1db2",
+      "mdz": {
+        "page": "00340.jpg",
+        "sha256": "8439224cb2097fbb89c80a1381d6ec40c35d5755f211929c177c8a0d8fee0707"
+      }
+    },
+    "hebrew/mark/000012.png": {
+      "hf_sha256": "2dd384726aff18d687017914d95894b10432cace075c21059112c725b904e900",
+      "mdz": {
+        "page": "00342.jpg",
+        "sha256": "e122725b2ded88f0e6bf4e606d6ae0db9017fe5d3eac4b42fb245a53b61de60e"
+      }
+    },
+    "hebrew/mark/000014.png": {
+      "hf_sha256": "2106c930ede17c5fda9e2bf8cc277a3360d2de3bff35218df540f612753a0f8e",
+      "mdz": {
+        "page": "00344.jpg",
+        "sha256": "5904bc236b33492a7256fdb1438ee65f6a1247f99fe2ee49cd82244f21c62816"
+      }
+    },
+    "hebrew/mark/000016.png": {
+      "hf_sha256": "b22fddd6b3d7d2cc1b798613a79c0497eb2985677d0a73dfdec2b4985f8fb224",
+      "mdz": {
+        "page": "00346.jpg",
+        "sha256": "b24b8f49e446b6a3d3ce8af6030b9f2731b882129d745b107925f3976c49f323"
+      }
+    },
+    "hebrew/mark/000018.png": {
+      "hf_sha256": "85ab5339908cf2e683bd31ff1a508a9a5a92487a47f185e753a38561355d58d6",
+      "mdz": {
+        "page": "00348.jpg",
+        "sha256": "e54fa4c707f3043a85756bf0e5379373edc44320b46a97d29099f3e271a63a99"
+      }
+    },
+    "hebrew/mark/000020.png": {
+      "hf_sha256": "aa90378b3c1052523de3ece31d06ed07de093b98b6164a98088c54cd2cf2049c",
+      "mdz": {
+        "page": "00350.jpg",
+        "sha256": "ac25580c4c255237488ff7774e40e6932c73b620180b16a7bab76186e7f6a113"
+      }
+    },
+    "hebrew/mark/000022.png": {
+      "hf_sha256": "e8afbd9a4a47a05913f66dfb9acf32edfaac90c215c22d9fea910c7bb98bfac0",
+      "mdz": {
+        "page": "00352.jpg",
+        "sha256": "7e5389d9e241ac14dce5e10512d0d6ad0c9f349b362f8a9d7707c5123fdacd15"
+      }
+    },
+    "hebrew/mark/000024.png": {
+      "hf_sha256": "8334d32f5ed140367894cb3de629fd2045b4b1f822ef24324c989480a800d382",
+      "mdz": {
+        "page": "00354.jpg",
+        "sha256": "277a2713438f14cd032601071bc7620e89f9fee1356fe37cf3573280e5c43649"
+      }
+    },
+    "hebrew/mark/000026.png": {
+      "hf_sha256": "fa8627e488f9868d8e22441d2d35296f863f4bc8d103a9408be47f9c42245df2",
+      "mdz": {
+        "page": "00356.jpg",
+        "sha256": "9bb16b10e7da514fc6bd18e54f1784bd2f8a17dfeb1dd651663398a3e30182b7"
+      }
+    },
+    "hebrew/mark/000028.png": {
+      "hf_sha256": "4d6b42287222435646a920e03c4a5ef3c395328b98922b04c6045baf18f8fca4",
+      "mdz": {
+        "page": "00358.jpg",
+        "sha256": "79beb3e2b7ef26057609b43876da0894f5e3ae84f3627fdbc8aa9102007e7f7c"
+      }
+    },
+    "hebrew/mark/000030.png": {
+      "hf_sha256": "68919284fe580caaad2b3aca4a28194025bf030084f31e29ed2c4f89d16cedec",
+      "mdz": {
+        "page": "00360.jpg",
+        "sha256": "0c2b137f568e140f31384b66d966f080ca2efe5fbc97263bc6b392bcbe0ea913"
+      }
+    },
+    "hebrew/mark/000032.png": {
+      "hf_sha256": "9a304f4dc75c6554a038979fb8c58d8a1c8752df33cb9a950e17537cccc77b4c",
+      "mdz": {
+        "page": "00362.jpg",
+        "sha256": "b7f2e2a094045bd7707b7f409172f5be90776ecccf0bf04aeb388e0892f25e2f"
+      }
+    },
+    "hebrew/mark/000034.png": {
+      "hf_sha256": "37a9eefcdb8db3561dc4c8394b07d4202ccf597e105cb1c2a8bd54d395fdae8a",
+      "mdz": {
+        "page": "00364.jpg",
+        "sha256": "482a92ae5cbcb0009b971af72fd408cecc7136695739503cd0d75c8d8023b84e"
+      }
+    },
+    "hebrew/mark/000036.png": {
+      "hf_sha256": "53af0b0dc279ae44309c14a380954837beefc5624474c88867c1f85db585ffab",
+      "mdz": {
+        "page": "00366.jpg",
+        "sha256": "53d060499ef2939a639fb15715f6602817fb3d8bed5e5779130e7c0a969a75a2"
+      }
+    },
+    "hebrew/mark/000038.png": {
+      "hf_sha256": "6155e0ef8bae3d235e6701d93eade54dc98e9e0f1bd2bd17e554b0775fba206a",
+      "mdz": {
+        "page": "00368.jpg",
+        "sha256": "11d46673b623302430c6178dd9e5efb9a37901415f6f2736d0b2e66a9596ac35"
+      }
+    },
+    "hebrew/mark/000040.png": {
+      "hf_sha256": "958de45d6d0cf78f26eaec3b37683ac4f7b85e02b82053ad0525aba56e894035",
+      "mdz": {
+        "page": "00370.jpg",
+        "sha256": "12565fb9639b61505553ff573c2c1a97c9bf4e7609635b5977a7287dea9984e5"
+      }
+    },
+    "hebrew/mark/000042.png": {
+      "hf_sha256": "42f2aec710e87e2ed0aca0ae9733215a7083ce8769d14f4828358ababb65914e",
+      "mdz": {
+        "page": "00372.jpg",
+        "sha256": "c5b598f5fc78e60d4e99679d741a022cde3b48d1e4cd0d32c5ca48ab7e262244"
+      }
+    },
+    "hebrew/mark/000044.png": {
+      "hf_sha256": "543ecbb8efd1553c2a416281788d4babced6f4f1c94930f817c2a2ebcae9a57b",
+      "mdz": {
+        "page": "00374.jpg",
+        "sha256": "b646d76b7f69398a60b0665f6c7be8b6a6e14c6f8868bd65a07e56c194088ecd"
+      }
+    },
+    "hebrew/mark/000046.png": {
+      "hf_sha256": "8ed89dafe0f2c0d91a5c4aead9e8afaec5c6b4f7469b9b803cce698a850b12c9",
+      "mdz": {
+        "page": "00376.jpg",
+        "sha256": "203d1dc2774e12fb95917aa0bf5e13f92253e9de3d465ba8888b9f99b89a8385"
+      }
+    },
+    "hebrew/mark/000048.png": {
+      "hf_sha256": "8791f4a586bfd562ac2384f935b1347cb40ff97952b651b177834a8332a94eb2",
+      "mdz": {
+        "page": "00378.jpg",
+        "sha256": "2c0310156849ab3522b24b6ad99575ac99bb1b9846d4ea417028bd4882eeff06"
+      }
+    },
+    "hebrew/mark/000050.png": {
+      "hf_sha256": "666f2b69e7da70991e82a62d19322265303347d4c0d85f338d420f5649f9ee46",
+      "mdz": {
+        "page": "00380.jpg",
+        "sha256": "4946aa55f5be617765406bdf7fbdbf9e9ada0d67a752bc244d72bee41a9e2e01"
+      }
+    },
+    "hebrew/mark/000052.png": {
+      "hf_sha256": "168b885aa849a6e133daa8aa644d8294bd075992688dfe346bc6ae240163e543",
+      "mdz": {
+        "page": "00382.jpg",
+        "sha256": "d6c47ef59e177bc77469a05c758feae5ecd8c239672ddc4ff51f8e475ed65f22"
+      }
+    },
+    "hebrew/mark/000054.png": {
+      "hf_sha256": "3fbbc800859ce58fde52859d8a78be97e333e042d6437e8d9a97734a9c6d1db6",
+      "mdz": {
+        "page": "00384.jpg",
+        "sha256": "5bf91ae5493561c69ed93c99b208a8e7f4a30fdcf5f4cc38dde70cadc072c748"
+      }
+    },
+    "hebrew/mark/000056.png": {
+      "hf_sha256": "9cc970c60097a5fac5a8b494193360d2780a80f124339678500eaf20f0def9df",
+      "mdz": {
+        "page": "00386.jpg",
+        "sha256": "93bf87bb4a9d2c68eadfefb3c2bc30fb6c523270db9b0a6a92a5e22b01733901"
+      }
+    },
+    "hebrew/mark/000058.png": {
+      "hf_sha256": "4f5225515032ba4a42487005a35aa8510378e4b8c4569f40d0fa9054737f242d",
+      "mdz": {
+        "page": "00388.jpg",
+        "sha256": "f9aa5ae3c5306335049cc1762b181c7ca9b9cb3e9bf1ebe2e63b258a268396a0"
+      }
+    },
+    "hebrew/mark/000060.png": {
+      "hf_sha256": "aa8ddfcfc7df4803046069c3355703860c32b40688cfe551735807e57401fdd8",
+      "mdz": {
+        "page": "00390.jpg",
+        "sha256": "8dde35dcd4005ff14d9bb64df40e9ec77e88dae97e4ba6456b4b08dbf202fbed"
+      }
+    },
+    "hebrew/mark/000062.png": {
+      "hf_sha256": "1170bcc1014c31feb8649ea8411e1396df2fd94afaaeef352e1848a44949f4c3",
+      "mdz": {
+        "page": "00392.jpg",
+        "sha256": "2936074851543789c4293783c8b34a7f80f5a62ca9857ec0d1ee7269cf62795b"
+      }
+    },
+    "hebrew/mark/000064.png": {
+      "hf_sha256": "3aec6c192c45033bc036ac4f451d8a99d9ff9b0927be97db4a9ab0f019c669ec",
+      "mdz": {
+        "page": "00394.jpg",
+        "sha256": "5fd9df6d1ad7e51f9e3ef2c765d127b02effe34aa949bb1d31ab6991b4065949"
+      }
+    },
+    "hebrew/mark/000066.png": {
+      "hf_sha256": "ca0658be44250ca41314118431c9a99aa8216e8304766eacb5b5c765c6cdebb3",
+      "mdz": {
+        "page": "00396.jpg",
+        "sha256": "e29d5f564182c03606c09f3243b50586a0f55d457b09f944ebaf8388f702b6dd"
+      }
+    },
+    "hebrew/mark/000068.png": {
+      "hf_sha256": "06270f5b735d25a9efbfba7fc5d4f1ca9fc5bed180941fcc6fad63dee02ea4a0",
+      "mdz": {
+        "page": "00398.jpg",
+        "sha256": "dda20d09486070831bff7380327c238b810f515d7c7e5a559cb59f44ccc80577"
+      }
+    },
+    "hebrew/mark/000070.png": {
+      "hf_sha256": "aee9b1c13fa82f6e2685b16de929f64d0d01f00a043af888443da07a51daf275",
+      "mdz": {
+        "page": "00400.jpg",
+        "sha256": "ffbd2440137b2b263d7ebaad2ad92513ec3087e124d8bf5753d301bcbb0b820f"
+      }
+    },
+    "hebrew/mark/000072.png": {
+      "hf_sha256": "33b119f30fdc11437228b360749cf8adf3afbfb0ff68f7bd7b2351bd86bb4447",
+      "mdz": {
+        "page": "00402.jpg",
+        "sha256": "8415992cebba6510763958a7e0a89f4fae75e512056e9afb30e788a447fc5f70"
+      }
+    },
+    "hebrew/mark/000074.png": {
+      "hf_sha256": "24296de95e9cf1f4b7ef46cf50902a0d328c1810de13813e0969cf276362adc2",
+      "mdz": {
+        "page": "00404.jpg",
+        "sha256": "b56209dba38580d88d2bc9effec48853ea82156f856e642834edd4a6f7aecee3"
+      }
+    },
+    "hebrew/mark/000076.png": {
+      "hf_sha256": "19540560081c6b3470de69ac694289f9d9ce7374eba442bdbee8d3fbdea90a5d",
+      "mdz": {
+        "page": "00406.jpg",
+        "sha256": "e5a4488877b6188be22e578d5081276ca0af7d10ebe0fb7cad12c234b369214c"
+      }
+    },
+    "hebrew/mark/000078.png": {
+      "hf_sha256": "0526d0dd65beac495cae67530378614bbc4270784826954af27fbc390c946ab7",
+      "mdz": {
+        "page": "00408.jpg",
+        "sha256": "ed70203eade3dd7882ecc27e914612b78f73e402bbfc532e10e64beb2afe9692"
+      }
+    },
+    "hebrew/mark/000080.png": {
+      "hf_sha256": "7263c3b3bc3ce602500262239e5551934be8592c5d4d482a50e5380a2cb1104a",
+      "mdz": {
+        "page": "00410.jpg",
+        "sha256": "bea7eaada49d2a5551c2cf795edea203b5992b2993a354ee0275154b92682115"
+      }
+    },
+    "hebrew/mark/000082.png": {
+      "hf_sha256": "5b30fb9d38dd6f026d8ef486c058a649a74392509118128e53c1ecd1f2f78c19",
+      "mdz": {
+        "page": "00412.jpg",
+        "sha256": "812e3fa70ec7b4112047420224946f7ea1172ae1ffa7075ba6502c345c0c476d"
+      }
+    },
+    "hebrew/mark/000084.png": {
+      "hf_sha256": "57fafa09924afedd1a523b7392f6fc600c2d89e34beb0e5aace91a386eba4cb9",
+      "mdz": {
+        "page": "00414.jpg",
+        "sha256": "b2ec3cab2d742f7fa4971ac140922ad4da172db3db31bbe7124797164bb78faa"
+      }
+    },
+    "hebrew/mark/000086.png": {
+      "hf_sha256": "eae2fb5a18c1598870b10bef4d72a04b817356053aab00484dde6e9586ef23d4",
+      "mdz": {
+        "page": "00416.jpg",
+        "sha256": "83389c612a35525cb5581dabc48642405cb9e176128db1b82acc7dcc74c7171b"
+      }
+    },
+    "hebrew/mark/000088.png": {
+      "hf_sha256": "11c78c91456c914ed0339157c3ed8f5261b21fa5acebcfb53273ed44d683fe95",
+      "mdz": {
+        "page": "00418.jpg",
+        "sha256": "ee2736f9152dab1fdd27f9fab67f4677fc662cbe8e1c17a31c5ecbd1b0dea4dd"
+      }
+    },
+    "hebrew/mark/000090.png": {
+      "hf_sha256": "9278bae967dbb19789cf48a3a4c6f82c2c3adc98cbe57f06bb0a24dd3530dc97",
+      "mdz": {
+        "page": "00420.jpg",
+        "sha256": "7e74d87d296e2c53a7474e1d6dc7b8ae9223a1dbf4bbb3528ff47f8f5e1fdf80"
+      }
+    },
+    "hebrew/mark/000092.png": {
+      "hf_sha256": "ad1a4ea9e737faddddcd9232374c2320925030a05c7eaf0ef2839ee48d9af3dc",
+      "mdz": {
+        "page": "00422.jpg",
+        "sha256": "118b08033d67fd5b8588e104790a380251ccbbae5eb05911628478ee37f22ffe"
+      }
+    },
+    "hebrew/mark/000094.png": {
+      "hf_sha256": "e06052de78c3859920352a127723321a90662f1a9b7e83aed2139b0e9c147275",
+      "mdz": {
+        "page": "00424.jpg",
+        "sha256": "1c7a6d1f018b20c159783a4e1b554ad68e8fca226b9c375b75af4a3309d83461"
+      }
+    },
+    "hebrew/mark/000096.png": {
+      "hf_sha256": "9e9d81b22469656684ed4d8176ac4fccb648be1bf6d22c9395b29c4baec22e91",
+      "mdz": {
+        "page": "00426.jpg",
+        "sha256": "c803a33d71a2c3d21f6acef76c3391a07982598a363b0dd877eb73141827d0d5"
+      }
+    },
+    "hebrew/mark/000098.png": {
+      "hf_sha256": "e98177c1a95bd7fd33a06e1ad8aa41a31c3486a4eed567f7e9bc2fc84a93fe87",
+      "mdz": {
+        "page": "00428.jpg",
+        "sha256": "f7f53f1a74fb8661496f19d9b83989a07dd00aa0cdc7af1522d564cfec656d5e"
+      }
+    },
+    "hebrew/mark/000100.png": {
+      "hf_sha256": "1afd7a5298dd430969d207cc49f3e651c9e76bc19af4460b3ade8cdaed99cdd1",
+      "mdz": {
+        "page": "00430.jpg",
+        "sha256": "afe34b0fc47a7d02e936e3747cdfd3cac0864cc7cd9e03af71d6250030bdf648"
+      }
+    },
+    "hebrew/mark/000102.png": {
+      "hf_sha256": "594419ba27e34fb1ddf90fb4b77a7419a2840b9d4ad898c08eede62eb7e792d7",
+      "mdz": {
+        "page": "00432.jpg",
+        "sha256": "0b009b747ce9fcc76902f97c2203bedcb7886a0530f42ccd954e11b79fd5f782"
+      }
+    },
+    "hebrew/mark/000104.png": {
+      "hf_sha256": "066c77ecf2e9ade1dc9442bda045a72a70c645713371162d5a3d631a0f2de41a",
+      "mdz": {
+        "page": "00434.jpg",
+        "sha256": "a5ae9f2d5099e65e7bff6e1f9bbf3ef07ec17958438cde2934d290f1590899c7"
+      }
+    },
+    "hebrew/mark/000106.png": {
+      "hf_sha256": "1c773a094def89b3aa996b1a4e6342e6f2c9dc1b6d3bdb42449fd9010368b6a7",
+      "mdz": {
+        "page": "00436.jpg",
+        "sha256": "c4df5478960eb6fd8b42bdd91a5531a29e612512fcb710a44ffcecfa7d2b44d5"
+      }
+    },
+    "hebrew/mark/000108.png": {
+      "hf_sha256": "f13c9d90d1a45913576cc3ffee5e5838f76cec54d3bbc2827042e5b9c074fba2",
+      "mdz": {
+        "page": "00438.jpg",
+        "sha256": "fc7dc4b02cbbc763c7157c553f200b9ce5236a8bdd8385d0c5bdf136a7082187"
+      }
+    },
+    "hebrew/mark/000110.png": {
+      "hf_sha256": "6c3cb2337450ebc4ba52645dfd373bb9667a26ca807806b256d344bdb1b96bf8",
+      "mdz": {
+        "page": "00440.jpg",
+        "sha256": "7f33f6e4608432db22cd26b61bb61faa6c716c9a14f842217815b79390ad36ca"
+      }
+    },
+    "hebrew/mark/000112.png": {
+      "hf_sha256": "30aebe78154e134dfe0305be9fc92fca2ddc583a03f80f896bd6874bbfa94147",
+      "mdz": {
+        "page": "00442.jpg",
+        "sha256": "b15fe57d93ad1fe82c8af0d9a72e5dad7dedd54bf2cf19fd2ed29bc0fb1859a6"
+      }
+    },
+    "hebrew/mark/000114.png": {
+      "hf_sha256": "ad8a89a65339bc98d1e9d12def0e6f4d2711141d94ad3de2b9feafb5a049d929",
+      "mdz": {
+        "page": "00444.jpg",
+        "sha256": "31a4c290a8a0c6e2ff677d7e9a85fb4b552a346398716f38b167c27f4af9312d"
+      }
+    },
+    "hebrew/mark/000116.png": {
+      "hf_sha256": "1d61f9995b2b4f35dc54b6f70a585e67a28e9a70ad840cfefc24d55c1ee905b9",
+      "mdz": {
+        "page": "00446.jpg",
+        "sha256": "1ddfda157c38ee7389360db850fc4de415bce9851b9df295f620798b0fe495c8"
+      }
+    },
+    "hebrew/mark/000118.png": {
+      "hf_sha256": "2b6bac1bf70abedf42ddb6fece14952808429217d945ccfbdc94381c17b89720",
+      "mdz": {
+        "page": "00448.jpg",
+        "sha256": "1705a0a0e0f41353363eb3aa445c869fb170b07bb2e4278f42deb24d642ceb20"
+      }
+    },
+    "hebrew/mark/000120.png": {
+      "hf_sha256": "cb528bb9e083d90742d0052831ad3acf39fefe4e18d5efb4bc8d4086c3e561e1",
+      "mdz": {
+        "page": "00450.jpg",
+        "sha256": "221c494f043fca8a137e9a0d7357b8f05cae4f396eb987d8525c96a8c770500d"
+      }
+    },
+    "hebrew/mark/000122.png": {
+      "hf_sha256": "b2288a4898b1b4904cb81553d0fc16344932fcdfa67ccaf8179afbb59e6d8ac8",
+      "mdz": {
+        "page": "00452.jpg",
+        "sha256": "9b7ca3aa06c54463ad19dd57b666e59340e8107804c237c288a768aa71a6c9f5"
+      }
+    },
+    "hebrew/mark/000124.png": {
+      "hf_sha256": "4ee9c8ba5896ba9e7a8311d6fd86990611dbc2a8baf95a6761199bb0e1ebdfc5",
+      "mdz": {
+        "page": "00454.jpg",
+        "sha256": "90f088e1cea26bcc40734e4e963dbd7dcb632995c0c6b8becf31bde519ffbab3"
+      }
+    },
+    "hebrew/mark/000126.png": {
+      "hf_sha256": "f59cd24d2aa668c73f45e387200ea280028f218ecfa5661bb8175b9d236480a4",
+      "mdz": {
+        "page": "00456.jpg",
+        "sha256": "6fcce1cefbcaa6205e0feb54530df38b304c125dd5b1b9e7bb2291f4165bbc69"
+      }
+    },
+    "hebrew/mark/000128.png": {
+      "hf_sha256": "d2ad75847f28fa381e7d2ba7014c08ce0c7c93f5e13dfa9fa3166e6584a15ef8",
+      "mdz": {
+        "page": "00458.jpg",
+        "sha256": "eb2dca15f253a8eb0ce617856100df40b69f276dd0d95ee0d4b6d92021fabaf2"
+      }
+    },
+    "hebrew/mark/000130.png": {
+      "hf_sha256": "321c019792ef319c9ab13f5dcdaa97c871f9c9e24eac6cd318f472a49aef3152",
+      "mdz": {
+        "page": "00460.jpg",
+        "sha256": "eb857077174cb7cfa3010b5c05158a3db8d12135d6e78f50e30203db859011b8"
+      }
+    },
+    "hebrew/mark/000132.png": {
+      "hf_sha256": "07a8641e969df8f5e0da3fe6b2589765164dc56ed8c003deded4c8828c7db9f4",
+      "mdz": {
+        "page": "00462.jpg",
+        "sha256": "e3ac1c6258172c00021d7bbdef6216a1a7c96369d3ebde373aae1d02c64e9105"
+      }
+    },
+    "hebrew/mark/000134.png": {
+      "hf_sha256": "3b883b0156f068942c9de2222e1e271a1ef6b348ec80e60c4035471148f3a5d7",
+      "mdz": {
+        "page": "00464.jpg",
+        "sha256": "e7dab52ebdc178ff696f4d9c4f00597111f77631c7d7e8f22a94ec7945427ef8"
+      }
+    },
+    "hebrew/mark/000136.png": {
+      "hf_sha256": "0de9b7b077787b300a58649b1da58d8c8bcc5bfd23a01150a6278f49ee4bd1ad",
+      "mdz": {
+        "page": "00466.jpg",
+        "sha256": "19e622e805afa32a14879bd999743d79e6d6c2c686cdb53ea5066376b415504e"
+      }
+    },
+    "hebrew/mark/000138.png": {
+      "hf_sha256": "a75be3ef0c0ad6043e925ed81d74c876cebdfe4ce7dd1670c610180ad2944029",
+      "mdz": {
+        "page": "00468.jpg",
+        "sha256": "5a2d0dc53bbeb57632af7ce5af858d0f3a5aa087d0f6ccb4901f0b00da1da26b"
+      }
+    },
+    "hebrew/mark/000140.png": {
+      "hf_sha256": "dac01fe30a643e93ce4e2fa54e037a012a6751983f00aa21a393cc886454c8e0",
+      "mdz": {
+        "page": "00470.jpg",
+        "sha256": "18b402374608ae4699ea40f2e46fa26f3321cabf957abf5ace58ae4d41f38c3b"
+      }
+    },
+    "hebrew/mark/000142.png": {
+      "hf_sha256": "6d0d8ac02e9a9e1c28b96003fb7df1ad4956b2ac652f52fe6a62c94196392a00",
+      "mdz": {
+        "page": "00472.jpg",
+        "sha256": "2f614563d977686d2bb189ef94da09d057b725b4085608bf39f452c92ac0d335"
+      }
+    },
+    "hebrew/mark/000144.png": {
+      "hf_sha256": "3c975d24bc80b4a097550f5956adcad12ac2223452dddcbd1202acfa2ba08e6c",
+      "mdz": {
+        "page": "00474.jpg",
+        "sha256": "d989122405c4d5333af4b5ebbf1d86ba478ae37a5eb399c570b54eca7d511ce5"
+      }
+    },
+    "hebrew/mark/000146.png": {
+      "hf_sha256": "55747e0a9837c51e938fd59dab2e1eb32600276db2be95d3d3dfd9e6ffde6228",
+      "mdz": {
+        "page": "00476.jpg",
+        "sha256": "f0a93c8b8a2456c368c28aa72240eeb9cccf6d167a41a32e7b399e8189e9df14"
+      }
+    },
+    "hebrew/mark/000148.png": {
+      "hf_sha256": "70664a0c3a7618e2e641aa3ccf8d8754c5278c6872c6d702eb51e185f39cebf7",
+      "mdz": {
+        "page": "00478.jpg",
+        "sha256": "cc42996e02cfa6feb53c0c7e90e46e91c433572260af039893b0f273beff66b5"
+      }
+    },
+    "hebrew/mark/000150.png": {
+      "hf_sha256": "e03f0a831c7b6b7cf39e553a62a3c23e739b397ae941433ce1b38ea041aba476",
+      "mdz": {
+        "page": "00480.jpg",
+        "sha256": "ccda2f00562d10bbdf9fd5c3a3f1fcda915c8201b51fcfe7e2072ea52100d7ae"
+      }
+    },
+    "hebrew/mark/000152.png": {
+      "hf_sha256": "020e1f5f815538ec8f1c7fb519663498e4c23a082a730da66e0807bd149884df",
+      "mdz": {
+        "page": "00482.jpg",
+        "sha256": "b314a614f012353f39166d32477dd649b1850f4255ee820fedcba16b435fff8d"
+      }
+    },
+    "hebrew/mark/000154.png": {
+      "hf_sha256": "f5331563cf818bfcdd5926ff13ffbb108a4b515f4e07268ae2da19a2352ae53c",
+      "mdz": {
+        "page": "00484.jpg",
+        "sha256": "1b59aa362fa2684474bfc43cda3baa57c7e6d7ae62eef3d20e8f2b976ed29db2"
+      }
+    },
+    "hebrew/mark/000156.png": {
+      "hf_sha256": "c80aa5e0fb6bc63be10a8cab441eaaa89f7ddd72e1f96eb46e37b7cf80b3ecad",
+      "mdz": {
+        "page": "00486.jpg",
+        "sha256": "cd1005bf048f7d19597fc16730b28527cfca7630b6affb7850d2ff288e95586a"
+      }
+    },
+    "hebrew/mark/000158.png": {
+      "hf_sha256": "8dc8783585d29655c9c14bd96a4c0641438e635a8d1ede1c937014cc77b45971",
+      "mdz": {
+        "page": "00488.jpg",
+        "sha256": "53085c913343c93feb67496061462ab18fbbc6d9aa94924d6fbe3665c3768220"
+      }
+    },
+    "hebrew/mark/000160.png": {
+      "hf_sha256": "7366b9f4f6a4db462a989df8615269405b7140fcdd9cb0feb7d241f123f01f4d",
+      "mdz": {
+        "page": "00490.jpg",
+        "sha256": "c01a6b582c757fdf7c625c6495b8663544b3299e20bbd440f4f71840b09f463c"
+      }
+    },
+    "hebrew/mark/000162.png": {
+      "hf_sha256": "ea109adfedc9ac370a4edfe0ca08657079b8cbb9d9169887ff002303969c3c8e",
+      "mdz": {
+        "page": "00492.jpg",
+        "sha256": "e1ef3e6766568b375ac22e0e71ae4019e6c0cbc9e6160d0cd7fb3a35e96923a7"
+      }
+    },
+    "hebrew/mark/000164.png": {
+      "hf_sha256": "6db58cfeef70fcbeae5a6d86a626278d43fc47a2954150f354ba5ea33c03170e",
+      "mdz": {
+        "page": "00494.jpg",
+        "sha256": "f1878724daea5ca834f17e37615a19b55bd3bb234ec4b42c8f0a28ba447b77fd"
+      }
+    },
+    "hebrew/mark/000166.png": {
+      "hf_sha256": "4c3098a045c82605eb96a9f2abba2adaf8749d895b219ec7b2922c299d0da097",
+      "mdz": {
+        "page": "00496.jpg",
+        "sha256": "03ad02acfbb9cbc38004487f969872d1566551352fe640307f35089a350442cc"
+      }
+    },
+    "hebrew/mark/000168.png": {
+      "hf_sha256": "6d552866c316dc0cf46de2e261bf5880401e07ab06638a0d2a647eb44af53e74",
+      "mdz": {
+        "page": "00498.jpg",
+        "sha256": "ca13c61e422c7965f547f3bb151b5ce4196502963bbec52754a576fa0c9847a7"
+      }
+    },
+    "hebrew/mark/000170.png": {
+      "hf_sha256": "dcf3009e00e7bb3bb39d688c428a0c70d293e4836731641361f142d3411ced60",
+      "mdz": {
+        "page": "00500.jpg",
+        "sha256": "85b4fcd76f51c7ff2388413fd31430da3cccdc515122c8961149c52407599fe6"
+      }
+    },
+    "hebrew/mark/000172.png": {
+      "hf_sha256": "67edcec4185ea2f280284377f3411e8a24b464dea8a62302ad33c6276b8c4372",
+      "mdz": {
+        "page": "00502.jpg",
+        "sha256": "d2596d249c445d52d4dce5886af0400634f0f34accf11358f1f5bfc0905e6d41"
+      }
+    },
+    "hebrew/mark/000174.png": {
+      "hf_sha256": "e3ad9565906cdca62a9a571107c3eb126e59a01d0fb67963257a37b8032e7114",
+      "mdz": {
+        "page": "00504.jpg",
+        "sha256": "9084aecaefa9500408d0ae4117a113bfe56b7c9b67e0bdd578c2b4f587d76ddd"
+      }
+    },
+    "hebrew/mark/000176.png": {
+      "hf_sha256": "98c251531ac13ddc55bb49eb50691bec16abd144f3eafd2a46a4e8e439b302d0",
+      "mdz": {
+        "page": "00506.jpg",
+        "sha256": "f98207be584838bc4904405d5905daafab898bcddc8919ec27ffe04c8254151e"
+      }
+    },
+    "hebrew/mark/000178.png": {
+      "hf_sha256": "d636e59dd4a03a5bf3393105b79b45693117942d44884985c0bf5939cf658c5f",
+      "mdz": {
+        "page": "00508.jpg",
+        "sha256": "ff9d0fed56969bde44e9a1ede4b05dc5e0a7107dd5c6240355c452980de9d2bf"
+      }
+    },
+    "hebrew/mark/000180.png": {
+      "hf_sha256": "bce4d2d05b27d27e85bff897c14ef550e91dca86407bb925327cb86757301c68",
+      "mdz": {
+        "page": "00510.jpg",
+        "sha256": "d78755ca7ce75bc5cf7621e3c807e79c5b3a22914df40b58f92792afe7cece27"
+      }
+    },
+    "hebrew/mark/000182.png": {
+      "hf_sha256": "7a2ea132366bef7ab34b04a256198ee14c0a04c020a4847886a1e966bd3fbe16",
+      "mdz": {
+        "page": "00512.jpg",
+        "sha256": "36b5902e30db25267104605c0ed0b96682105937d715064f8dab95c8d652cc7f"
+      }
+    },
+    "hebrew/mark/000184.png": {
+      "hf_sha256": "3a45a99e0848944122ace8e684a20c50218f9f53d92b754df064f84828e743b9",
+      "mdz": {
+        "page": "00514.jpg",
+        "sha256": "af189309a83a4261a045d939e4e934f0e25372b00cbd0853b102a147012d0595"
+      }
+    },
+    "hebrew/mark/000186.png": {
+      "hf_sha256": "845fceb1907b326d1f6205f8f0de9a9d1b540cd52e88138d8ce8a973da02bf21",
+      "mdz": {
+        "page": "00516.jpg",
+        "sha256": "b8b86da615cad811e72be91615c3efe27f56cc5eb37572c04fdff9d0957126db"
+      }
+    },
+    "hebrew/mark/000188.png": {
+      "hf_sha256": "7e865fad03c6ece21f0f5b56221287f59a2697adf644f30fb8b4c0b37bc6053c",
+      "mdz": {
+        "page": "00518.jpg",
+        "sha256": "97a149172d127893ebac7a9458c72ccdb951dfbb48793bf63c8d641199226925"
+      }
+    },
+    "hebrew/mark/000190.png": {
+      "hf_sha256": "60826a1003d2ba7d720fb71796911ad11b7e6b8b896cd093706ae91942f6a7bb",
+      "mdz": {
+        "page": "00520.jpg",
+        "sha256": "016fc7cf07baa73d50eed2f5efc513b469e4c4a0481e99f3e5918b3a38f60ce8"
+      }
+    },
+    "hebrew/mark/000192.png": {
+      "hf_sha256": "58a8d962d400449d49478cc76abcd88c492b1bd1018153b3839e5a2b1ab4fa2f",
+      "mdz": {
+        "page": "00522.jpg",
+        "sha256": "1ba99a25a37be35acd634ec6ae7af8e01cab12fd9479627e9c65c151033296c6"
+      }
+    },
+    "hebrew/mark/000194.png": {
+      "hf_sha256": "35091cbc4c53dbe8893ba294803e4e06de0713bd38f3fe7339d7640d059665d1",
+      "mdz": {
+        "page": "00524.jpg",
+        "sha256": "9983072d8116dcf027b60e8f6ae8f33b837a25145f93849a5da11bf6005581c9"
+      }
+    },
+    "hebrew/matthew/000002.png": {
+      "hf_sha256": "3e8f3d2af69e3c2e7566ca8e4095a3ac0fc11bb5f7ec73cc2395a0d9f89adf3b",
+      "mdz": {
+        "page": "00022.jpg",
+        "sha256": "5f4dffa490b0b5faf4b261c09a3bb46f4c09071797377de80f887482ddff92e5"
+      }
+    },
+    "hebrew/matthew/000004.png": {
+      "hf_sha256": "4002d8095e5976972bdcf78e093e09d44e6d5c0853e07fa69009c6c74e0d6086",
+      "mdz": {
+        "page": "00024.jpg",
+        "sha256": "bbe293f6752867bc9387ae8fc1b947e23978fd230de5956ce7d49ff849805960"
+      }
+    },
+    "hebrew/matthew/000006.png": {
+      "hf_sha256": "feb19ef9d1723e7e6f2288e2f381a0d8054a05b274738db22aa73847c9b7f599",
+      "mdz": {
+        "page": "00026.jpg",
+        "sha256": "47fd6cdddf61d56e24a7924b0a595578110d976fb5cd45464bf9f99a27466722"
+      }
+    },
+    "hebrew/matthew/000008.png": {
+      "hf_sha256": "0f6b8acaba4014d2e0a2759bb64b04d40b537ad6244401efdccc2dd6f95a8c47",
+      "mdz": {
+        "page": "00028.jpg",
+        "sha256": "ab60f5a084b68d23252a5599f29b39c83e1b8957f576d8479160d6923c2a7e50"
+      }
+    },
+    "hebrew/matthew/000010.png": {
+      "hf_sha256": "2fef36aee96d4dd10db324160036d6a3d3d621e571f42e5261be48774a28ca6a",
+      "mdz": {
+        "page": "00030.jpg",
+        "sha256": "a77f5f9ab35d33235866b5773ae50e876ce0f5edef3564090df69dae2462e3e9"
+      }
+    },
+    "hebrew/matthew/000012.png": {
+      "hf_sha256": "326002727341d55474f44079a3c5555675693691c67444fab4dce327f3b5f53e",
+      "mdz": {
+        "page": "00032.jpg",
+        "sha256": "c2ac1e800f722e4d5c567cd2f5ee3aaa6d3423f9e78de6c80e6e1f221aea9800"
+      }
+    },
+    "hebrew/matthew/000014.png": {
+      "hf_sha256": "63126a11e63bc2f9ef5226e241f2db9a9f6ce6df7415e27a8b83339eda7839ad",
+      "mdz": {
+        "page": "00034.jpg",
+        "sha256": "164dc0ce014925b68813a3dfaef9a520b835e8654d6281bca71c8f09d6cf234b"
+      }
+    },
+    "hebrew/matthew/000016.png": {
+      "hf_sha256": "ec3c9e81ccce9dd12cbb0dedde86e507cd4521c13a9f59d8fec8b7b67d099282",
+      "mdz": {
+        "page": "00036.jpg",
+        "sha256": "426baa4bb384026b86fc0e706c1b10f1729e082de922e9c33b1b84de3d72db8d"
+      }
+    },
+    "hebrew/matthew/000018.png": {
+      "hf_sha256": "395b6989ed19f371071515a83dc7ad15643f1f5da11b112fe23f7316aec7e236",
+      "mdz": {
+        "page": "00038.jpg",
+        "sha256": "f4534bc4d2762653971b441970545b57386f4ac10085b632841d3093127500e8"
+      }
+    },
+    "hebrew/matthew/000020.png": {
+      "hf_sha256": "982196604f106e6c74a2f5d235e4a85299b663451df5a813ca266894b2680184",
+      "mdz": {
+        "page": "00040.jpg",
+        "sha256": "dee9729ad47b13854d4d10affe5f163314cb3bd3119a9245cf4941a825005eb1"
+      }
+    },
+    "hebrew/matthew/000022.png": {
+      "hf_sha256": "96ff1c3ff474d398342f2cb42dcfd58acd94cbc98f679f963809674708b99ada",
+      "mdz": {
+        "page": "00050.jpg",
+        "sha256": "41f8708e95067dab06a72f2fe2f1d5f9d5eea83f6a02dfbce9c7d9c02d362736"
+      }
+    },
+    "hebrew/matthew/000024.png": {
+      "hf_sha256": "9a7e339ea9e0b39134b8fcd67050dbbbf8a0c5ae6e927a4d15eeecfcb56be704",
+      "mdz": {
+        "page": "00052.jpg",
+        "sha256": "30c7cc7b0106bf65823f92a32129111b629bdd9c7ee29057d2a23583dbadc003"
+      }
+    },
+    "hebrew/matthew/000026.png": {
+      "hf_sha256": "560d63e192ad9597311026a61fe3e737072344a92ac266ff1cb6d206e4a73d65",
+      "mdz": {
+        "page": "00046.jpg",
+        "sha256": "bc1f27001f08582cc2225e8c9b7906338b31b731568a9f947ae44e3839564e61"
+      }
+    },
+    "hebrew/matthew/000028.png": {
+      "hf_sha256": "c941b704ed98d4722ec9d58b4db9dbf695990c80f42b800f4dacc647d98fba9f",
+      "mdz": {
+        "page": "00054.jpg",
+        "sha256": "b43de5d21cdc6eb0365d4a39ac541c80736cd166c5bf462df59f5a1b0e3bcb52"
+      }
+    },
+    "hebrew/matthew/000030.png": {
+      "hf_sha256": "dd686f637e78c8c97dd380b70a014d8d4b7c44db79b97739cfeb5cd209f1370a",
+      "mdz": {
+        "page": "00056.jpg",
+        "sha256": "c00f90fbb6abcb4c8aeca2fd0dd2c59f80ebb1b1e8931d062527afc2cecfb528"
+      }
+    },
+    "hebrew/matthew/000032.png": {
+      "hf_sha256": "3d163365d0af8c194ad8ea3bf613bfbc2c1e0725d879cc30884e1dd21115a7e2",
+      "mdz": {
+        "page": "00058.jpg",
+        "sha256": "2530caba28fce7a805af614a574522e26ab7dc0e6f8344da714749f468216dd2"
+      }
+    },
+    "hebrew/matthew/000034.png": {
+      "hf_sha256": "fbec303ecf87cc50cbb80d17f81742bab0d978caa9068cf3e305c50daaad1b14",
+      "mdz": {
+        "page": "00060.jpg",
+        "sha256": "e6eb3dcd6f7ab19c997cbed71f6413c691d3d632cef9c251e2d88f5e937b69e6"
+      }
+    },
+    "hebrew/matthew/000036.png": {
+      "hf_sha256": "dcc1c319a79e30ea5141bc4821beab1065e21b14e7a2fb5420e763fd0f47f1a4",
+      "mdz": {
+        "page": "00062.jpg",
+        "sha256": "652ee28dadbd6fb70c6baf1eb23eee107a86f34450867e0fb0f4bed0d4e9798f"
+      }
+    },
+    "hebrew/matthew/000038.png": {
+      "hf_sha256": "85d2b5e91a661193de0775439f147cd7255e75c986c782ea0996ca26a8e51e99",
+      "mdz": {
+        "page": "00064.jpg",
+        "sha256": "ab2349829447ab0970396a84dcb88d19dcf386653122ee3949e181af98268ec5"
+      }
+    },
+    "hebrew/matthew/000040.png": {
+      "hf_sha256": "0620e56fd3e797ab24a90293e1e030c9c7cd612d4e69301bc79be004766a7f78",
+      "mdz": {
+        "page": "00066.jpg",
+        "sha256": "9ca4a55c2191b6db712eb80a39f468298d1e81f673c00e250c0acfc2714effe9"
+      }
+    },
+    "hebrew/matthew/000042.png": {
+      "hf_sha256": "014ec082bf7c82032f4867e2075b952daaec60747861ecb28bfb51d185185367",
+      "mdz": {
+        "page": "00068.jpg",
+        "sha256": "3cffd90b77246a4ea6a9c551b173e3667d9aa774cdde6ca4683cf9b862cd76d9"
+      }
+    },
+    "hebrew/matthew/000044.png": {
+      "hf_sha256": "5f9cae520c8b274c5166d4e4bc4e88f53a865c13bd6401d483952df03221f6f0",
+      "mdz": {
+        "page": "00070.jpg",
+        "sha256": "f63cadec51451ce280fdabfb51b942e79cab76497417b72ff43f9c64ee415519"
+      }
+    },
+    "hebrew/matthew/000046.png": {
+      "hf_sha256": "bced611475e8cbc54424d382c8edbf083ecd54630231ed6277e282a88fbf867a",
+      "mdz": {
+        "page": "00072.jpg",
+        "sha256": "751b77871b940086217f11a5e33cfe7a6da6893b63dec937162a46e955a71498"
+      }
+    },
+    "hebrew/matthew/000048.png": {
+      "hf_sha256": "6750f10e3ab3190c7f600181486f1160d3d27a761d1a5ddeceec18eab4ff4e86",
+      "mdz": {
+        "page": "00074.jpg",
+        "sha256": "4847fbba6e50ccf2e5c5ce55d206e7fcf34e9a34ca29ace7f5f730090a7963c9"
+      }
+    },
+    "hebrew/matthew/000050.png": {
+      "hf_sha256": "7cc7b4ff1d849dbb29c789aacb4abf3b2446ad5ffbdc4442c0b0737a6f00d87a",
+      "mdz": {
+        "page": "00076.jpg",
+        "sha256": "3a1336d32eb2579b6d24c788551d70c096e8f965ac3cae6a0693b004e93eac28"
+      }
+    },
+    "hebrew/matthew/000052.png": {
+      "hf_sha256": "a10cf6ef25f79cd24aca2ee3f88485dbba7432c465e364d96a4dcc09f6e4e16f",
+      "mdz": {
+        "page": "00078.jpg",
+        "sha256": "db802b7cbe0e84c3f1ee39d0df18e53bd6eef9bc1b46dafa5942d17fcb562ed7"
+      }
+    },
+    "hebrew/matthew/000054.png": {
+      "hf_sha256": "422a36221805edb1feb184a3000355ccf023ac2c6fada4c3fc0677fa572001d3",
+      "mdz": {
+        "page": "00080.jpg",
+        "sha256": "fd8e728409e6d536cfc7fe5074ca6e4ed902ac9ceba849631c42444d071200e0"
+      }
+    },
+    "hebrew/matthew/000056.png": {
+      "hf_sha256": "23528ddca8f7012c2f1b5274b457fb8f9e96ff2f9290423ad9881a40ec6d1c4c",
+      "mdz": {
+        "page": "00082.jpg",
+        "sha256": "22bcd59a0a0902c71f288e9ca2effb119339b4c8dcd898aaf6c3b7cbcb4bfc0e"
+      }
+    },
+    "hebrew/matthew/000058.png": {
+      "hf_sha256": "59d2634ad28aca7c14064b75cae2e1ed9d59c4d20f5da0c2cf7854aa9d596f91",
+      "mdz": {
+        "page": "00084.jpg",
+        "sha256": "202bd9080a74b28a47e7bda360844e8af398b748d28c566f41cc53de4f1c3aa5"
+      }
+    },
+    "hebrew/matthew/000060.png": {
+      "hf_sha256": "e602acc4b5f262a5b36194613788b5dfb9c06898dc0c8aab951cd70067075dfe",
+      "mdz": {
+        "page": "00086.jpg",
+        "sha256": "279092394a6e5c018d7a09ae6b58dfd5da759eeb9196d86a44f580559d568dc4"
+      }
+    },
+    "hebrew/matthew/000062.png": {
+      "hf_sha256": "bb0faaadea5fcbaf80ad2ce4dc3ee6e5b89093707c7cfd9f0ad1baa38e9b373d",
+      "mdz": {
+        "page": "00088.jpg",
+        "sha256": "1da8a7d35bf911855ca8e0e407517fa22fde67ffb3e3afb96d5da7a10c88416b"
+      }
+    },
+    "hebrew/matthew/000066.png": {
+      "hf_sha256": "06671123b222213858fc999859ff4f88d612d1420d1b4e09607a70f1775fbbcc",
+      "mdz": {
+        "page": "00092.jpg",
+        "sha256": "7794b16d4a284bb7f39df5257d3646d47fadb951ae2411967aceb973e3c6cd57"
+      }
+    },
+    "hebrew/matthew/000068.png": {
+      "hf_sha256": "ab19d82c5669d36abbfe0ced6d3b1a94b91652af10f251af37ead2f0f9bd8717",
+      "mdz": {
+        "page": "00094.jpg",
+        "sha256": "127d86c4d4ce3b029394e7d0ca5bfe6ae891c8c656211779183df7fd76d92a8d"
+      }
+    },
+    "hebrew/matthew/000070.png": {
+      "hf_sha256": "f086ca20865ae42e999a15e20904daa726d194ed3fe098457189259c6c56ec52",
+      "mdz": {
+        "page": "00096.jpg",
+        "sha256": "05fa570e1b2090e52011a3efedc26240f68bd6a30efaeea6afd3e956221fc9e6"
+      }
+    },
+    "hebrew/matthew/000072.png": {
+      "hf_sha256": "8f7a1be62c4dad6c9840db108c94e68facf82a0c27ed757720a89cc9673d0e01",
+      "mdz": {
+        "page": "00098.jpg",
+        "sha256": "ca4a870bfbfa32d43e5d0874e7e0328f83a8fd9d31679403554a40b32f10bc6a"
+      }
+    },
+    "hebrew/matthew/000074.png": {
+      "hf_sha256": "ff1bef0b2f59847e3f4cc100f69846341d75d00c6ae6b79baf613a640cc16958",
+      "mdz": {
+        "page": "00100.jpg",
+        "sha256": "f256d0fa1b54b5ad118b709235a5d89065cb94709b6958c2cf7275fc7a9ef1d4"
+      }
+    },
+    "hebrew/matthew/000076.png": {
+      "hf_sha256": "5f2be21043fd005de9b26c7354753152dc1cbf4b3271db3eddc94deab0323204",
+      "mdz": {
+        "page": "00102.jpg",
+        "sha256": "2c2665821317c914e14d782e92d14b18eda6287b6a79e9a44c35ffc399cdc77e"
+      }
+    },
+    "hebrew/matthew/000078.png": {
+      "hf_sha256": "c4d1546e5a5e39b4d65eb62d6e77baf13c4b726b3931c482918cbe9c9589761d",
+      "mdz": {
+        "page": "00104.jpg",
+        "sha256": "5f9560220d6962f5c95fea5d4f6c90740607614ecf920496a239452b5cdcc5ff"
+      }
+    },
+    "hebrew/matthew/000080.png": {
+      "hf_sha256": "9e5cdafd3f50dfdad605647bd9a2412675b8a356c625c778cadb74075bef9dc7",
+      "mdz": {
+        "page": "00106.jpg",
+        "sha256": "52202ddf438ce1c0b8f708158439b4d21f69a06039b0a632355aa269e69de4ed"
+      }
+    },
+    "hebrew/matthew/000082.png": {
+      "hf_sha256": "757b058f68e6e7453652310a74efe5a8c87a8384f5b0e65252d7026b245ee798",
+      "mdz": {
+        "page": "00108.jpg",
+        "sha256": "19cd0d5a96d6c8d961fe973b91049cb1b9c1e362b2c50c3692071c41e1238bf0"
+      }
+    },
+    "hebrew/matthew/000084.png": {
+      "hf_sha256": "a13e23f979aa161be94edc968f0e427f8e71916638bb39039570c80d4030e734",
+      "mdz": {
+        "page": "00110.jpg",
+        "sha256": "0a4e026bc35cf33647e73a31bef7eb875263d0c22bc7d1eb62525aa4c54fe14d"
+      }
+    },
+    "hebrew/matthew/000086.png": {
+      "hf_sha256": "ab365298b5d364158d8bed744166177f5417106f3f2fa1e2b2cb3b406e8ca6eb",
+      "mdz": {
+        "page": "00112.jpg",
+        "sha256": "8ef1834332f06727534b267cdd56a78d7621547ee729e663c808b85c1690ce93"
+      }
+    },
+    "hebrew/matthew/000088.png": {
+      "hf_sha256": "20f90e5330ce1d8c00a1114f62d0dad31fe869eb09e45044db6979c8acfba498",
+      "mdz": {
+        "page": "00114.jpg",
+        "sha256": "ba1a9a5e7f9bac9ddd19d53131ac8237c72164fe06bee30bc2d505d7ee092cdc"
+      }
+    },
+    "hebrew/matthew/000090.png": {
+      "hf_sha256": "dec80c177bacd928cfe75da7d956978bf2a4fc85c8ffd8f0465761d3ce1d44b4",
+      "mdz": {
+        "page": "00116.jpg",
+        "sha256": "fb6890dd8f651c4eaced0c47015cba8055e9b69d4310389273a1f118b3c774c5"
+      }
+    },
+    "hebrew/matthew/000092.png": {
+      "hf_sha256": "9b34a241950464fd9b44563081196d9d8be6daf605f136a8471cbf7b39b4a30c",
+      "mdz": {
+        "page": "00118.jpg",
+        "sha256": "05a0d90ae55b4d8e3ffffad2d22be0f67d7128ddd0657b3dc57e80bac82cebdc"
+      }
+    },
+    "hebrew/matthew/000094.png": {
+      "hf_sha256": "c68bd285cbb6f5de5722f42155b78f6b53dc0b67d55bddcf0a26e165912f8c06",
+      "mdz": {
+        "page": "00120.jpg",
+        "sha256": "290fd4a0fc39f2418038891f7307d9e763a43fca30eda6339f1a3a553b8980bc"
+      }
+    },
+    "hebrew/matthew/000096.png": {
+      "hf_sha256": "0dd3d677501c16a970be67054e0914f0b0d8f5e7f2c27aa64240a74027c3d4a5",
+      "mdz": {
+        "page": "00122.jpg",
+        "sha256": "3ede60051c2b647ef81ede3e5e39af37711677ec64f7849379b8d8f0872584ac"
+      }
+    },
+    "hebrew/matthew/000098.png": {
+      "hf_sha256": "b7c924e541692536915641b47854f965e3e6d0c4f558056b12ae02be44da4244",
+      "mdz": {
+        "page": "00124.jpg",
+        "sha256": "71b557f90d080111d8641e7f65722575ea3b50a76e087a0319a0d3f78f0e8b2b"
+      }
+    },
+    "hebrew/matthew/000100.png": {
+      "hf_sha256": "8846a18f4263867f1c715f489dea3edbaf56b2d84d8f85770ea2526555ebebf5",
+      "mdz": {
+        "page": "00126.jpg",
+        "sha256": "2e358dad3eb5323970527806ca1ad5bf448ee5c14d145bd8a886bcfb32d93457"
+      }
+    },
+    "hebrew/matthew/000102.png": {
+      "hf_sha256": "f0e782c4963a9411fff4273ef591153f22e72d8b26d7857b8a3499ab688cb6fb",
+      "mdz": {
+        "page": "00128.jpg",
+        "sha256": "701cfa86236764eacf1903b53b5ea39704260760f726857cd80dbd394c57f08f"
+      }
+    },
+    "hebrew/matthew/000104.png": {
+      "hf_sha256": "3291855909c679adef5ba4826a0ffbbce2c64cb8c558e49218b5d807e0ebd8bc",
+      "mdz": {
+        "page": "00130.jpg",
+        "sha256": "26656a0df0619a08d05e668b402d41e51939f785f29728352f76014b4a23d218"
+      }
+    },
+    "hebrew/matthew/000106.png": {
+      "hf_sha256": "52a39477f04dd85aeae365f6b2b891558f8c848e9ad922960e5f75da41730be0",
+      "mdz": {
+        "page": "00132.jpg",
+        "sha256": "f6e61c802a3472a0a457c608e0ebd95586883d91e93bd198a34523cdd39ba611"
+      }
+    },
+    "hebrew/matthew/000108.png": {
+      "hf_sha256": "87ae48ea3e57176ea5a331dd561923291c1407de8e21fd2320df71381f533389",
+      "mdz": {
+        "page": "00134.jpg",
+        "sha256": "5cf455144cc0270e63ef1145a570bcb7a5cea1a8e6366dc7ffcba1ad8e329213"
+      }
+    },
+    "hebrew/matthew/000110.png": {
+      "hf_sha256": "7ae900cbee93e46796056c58fe8a1ea2581b245f9fb4eed864c4a5f8268d20c6",
+      "mdz": {
+        "page": "00136.jpg",
+        "sha256": "379486587b0ccbadf9762ab9ccaa8596b221604db7862d1d8ad87db4ab0812b7"
+      }
+    },
+    "hebrew/matthew/000112.png": {
+      "hf_sha256": "3727dd0324e9667b5c0843297802f52e82411342a52108df724d7a5f2f96c3d5",
+      "mdz": {
+        "page": "00138.jpg",
+        "sha256": "0581ad50953dfe43dc268e1cbb900c10b6650f3c9687f77151604564b8448b8b"
+      }
+    },
+    "hebrew/matthew/000114.png": {
+      "hf_sha256": "0f0bdcb4121e5176267a16ee1ed24fd78490f7975c8974f12e9832bf95dde592",
+      "mdz": {
+        "page": "00140.jpg",
+        "sha256": "f657eeee5fef9b3abe30879ac9aa799e569a4b0abec257facb7a8ef534979c63"
+      }
+    },
+    "hebrew/matthew/000116.png": {
+      "hf_sha256": "db7ee5aaa052f7589ee80df14ac7d3a88d71a572794f0ddd4390cda8e5df85e0",
+      "mdz": {
+        "page": "00142.jpg",
+        "sha256": "1ec8245ad4be6d1edfe42d44b5eee170b10c07874f041126c7828fe6a5de2171"
+      }
+    },
+    "hebrew/matthew/000118.png": {
+      "hf_sha256": "b403700886eaff7a2347931a7e28156d905c3697b7620d42cbcbdca93e84af74",
+      "mdz": {
+        "page": "00144.jpg",
+        "sha256": "cfb6ddf16e2fe1473da322432ec835c04c95ab78f5c90244af3627967f86ee59"
+      }
+    },
+    "hebrew/matthew/000120.png": {
+      "hf_sha256": "5daf8d801217ea2576dd16d491f9ee1e832c675cb5f1bf14ce3ca149ce8744b6",
+      "mdz": {
+        "page": "00146.jpg",
+        "sha256": "0853bf8111ccf6fe9693b990141b2bc48e9ba5dff02a6fae307525885ad0ad91"
+      }
+    },
+    "hebrew/matthew/000122.png": {
+      "hf_sha256": "ba613002c6899d14a4def82777f44186721df34e2aa6f08c2eb02555395a31c5",
+      "mdz": {
+        "page": "00148.jpg",
+        "sha256": "add19d266238b67fe816903e461ca4cc1ed3441706f4cd7c2e1780c45f644cad"
+      }
+    },
+    "hebrew/matthew/000124.png": {
+      "hf_sha256": "82904131979110da0bd19f3f09f9435704a9672dc09443b603ab335b5b1f71f5",
+      "mdz": {
+        "page": "00150.jpg",
+        "sha256": "c9729c9fee005fe6b7be0ee8003bf383088548863000ee84a489c68f171c6f34"
+      }
+    },
+    "hebrew/matthew/000126.png": {
+      "hf_sha256": "abde16302f5913e1ff4be5a50e698c4a9301f32872f96a8c69dfd638e3af4826",
+      "mdz": {
+        "page": "00152.jpg",
+        "sha256": "4602c780ba6929c05b8fd70c21c1e5beb9c8ba1f2de78134d4147921b890998b"
+      }
+    },
+    "hebrew/matthew/000128.png": {
+      "hf_sha256": "2a2016a833fc5799a975c16997eff0767204604453e5c7f375e1b83cf3247154",
+      "mdz": {
+        "page": "00154.jpg",
+        "sha256": "0dc1da51a3f002ac61ef06e8ceb107251d844d90be147e18a006698f0b4f2121"
+      }
+    },
+    "hebrew/matthew/000130.png": {
+      "hf_sha256": "1175889a6a652e45dcb31e8f6492f88d52e45e4ff40b46e2bb89f159abac316f",
+      "mdz": {
+        "page": "00156.jpg",
+        "sha256": "f6f0d3e5e40d533e773ab9b87ef4afa150b460ab47a933e042962555a61b2b44"
+      }
+    },
+    "hebrew/matthew/000132.png": {
+      "hf_sha256": "742d87241714bed751a97255a181a0bdf8216080a93dbb4d6a318926d154c5e2",
+      "mdz": {
+        "page": "00158.jpg",
+        "sha256": "9be9ee12a78f73379ef4c6861775a0413f07b6864f7ccb321f3dfa76e394c995"
+      }
+    },
+    "hebrew/matthew/000134.png": {
+      "hf_sha256": "22c198542caec61fcf3581defe631ca4409f60df4e544a8ec7e9c1132ae8e394",
+      "mdz": {
+        "page": "00160.jpg",
+        "sha256": "8dac3c27b2296bb9bdf975b989132901d18677995a0ddec50205bd7827db4106"
+      }
+    },
+    "hebrew/matthew/000136.png": {
+      "hf_sha256": "395ed712d5ef69811e0912247df06355b1d27767a9bd16424bf46d2870792f04",
+      "mdz": {
+        "page": "00162.jpg",
+        "sha256": "f21b6d386f0f2dddc7504215c800699343ddbba6c64feaa90eddffc33c513879"
+      }
+    },
+    "hebrew/matthew/000138.png": {
+      "hf_sha256": "4b41d61316aa1967f6908e8644512a8177e975fd10ff6be275eb5731e40c6f8e",
+      "mdz": {
+        "page": "00164.jpg",
+        "sha256": "215af354b37e3bce59ab65415bda9d66ad9e078bcc0b06915a5d352aa25fcae7"
+      }
+    },
+    "hebrew/matthew/000140.png": {
+      "hf_sha256": "4815a5e360fa0ab6267465f6148a2fc26222153b170d07f3bb19d4ec9b160bcd",
+      "mdz": {
+        "page": "00166.jpg",
+        "sha256": "af8cd4a2c53b8ee2a64bf2b48146a0477c2ab4460b505736c9afcb37aaf02dec"
+      }
+    },
+    "hebrew/matthew/000142.png": {
+      "hf_sha256": "7560500271717cea12a94e4e7515c0e4abe96bafd5a0782d512ff187ca5b0902",
+      "mdz": {
+        "page": "00168.jpg",
+        "sha256": "29886b1411518caf2c199bc37d36aaeae842cd2e2e5c286911357dd4de4e26b5"
+      }
+    },
+    "hebrew/matthew/000144.png": {
+      "hf_sha256": "0dfbc79702d3b3e66534ace7f5e331933e20e1d30b297c56bad4a0f2b60dca15",
+      "mdz": {
+        "page": "00170.jpg",
+        "sha256": "80c20c590a6ad590e70032942d19628f72a0f0ae08d2c25e2530a3304adc0fb9"
+      }
+    },
+    "hebrew/matthew/000146.png": {
+      "hf_sha256": "187740f0587cee1f965ed69125ea219a878ad2ac7a2091f06ad142a1db072586",
+      "mdz": {
+        "page": "00172.jpg",
+        "sha256": "ac5a78fcba200d7a0054fccbf6501a3a7501437e0de98db91d7b808eca43aaeb"
+      }
+    },
+    "hebrew/matthew/000148.png": {
+      "hf_sha256": "238b3ee934a77bcb7caac3740cd2619aa9fc5b5ed0666dafe2268d83884213e7",
+      "mdz": {
+        "page": "00174.jpg",
+        "sha256": "7e6c32673753f3ca7d5faf21a332100bec263b24dcfaa00251784198c3e5e5b8"
+      }
+    },
+    "hebrew/matthew/000150.png": {
+      "hf_sha256": "f4ef9ee4df35b532150b4098866ff29e8279abea4e2552a676b7b301d4fe18b7",
+      "mdz": {
+        "page": "00176.jpg",
+        "sha256": "5b92d90236ce698f6443fdbc7d9abe465d01d73cd3735b1ab1d98b093b0345b0"
+      }
+    },
+    "hebrew/matthew/000152.png": {
+      "hf_sha256": "bcbe70aba024308ff4ad66a8604cbecc5ba77417fc540cb33686a7f6c97c51b5",
+      "mdz": {
+        "page": "00178.jpg",
+        "sha256": "5574ede592652eff9ab9612c250cfc977b4ebdfc1cc1901a73565154eb3c3891"
+      }
+    },
+    "hebrew/matthew/000154.png": {
+      "hf_sha256": "bff92bfac8b02cad7cf9d72d9d4731aa0d3d41cb9ce03a18bf3c7b61a414be4d",
+      "mdz": {
+        "page": "00180.jpg",
+        "sha256": "6ce1ba572ca84ae602dd1e7d1171f12039d823af07b3db598edb6ca9e4c1a637"
+      }
+    },
+    "hebrew/matthew/000156.png": {
+      "hf_sha256": "e8f6f95fb0a1c635c3eb5c68fe14daa7208ebfa4324b14a1e6ed455e23a5a79f",
+      "mdz": {
+        "page": "00182.jpg",
+        "sha256": "31eaf4cc963a80920554248278f93cebf161a89e50ab727529bebbf064fca77b"
+      }
+    },
+    "hebrew/matthew/000158.png": {
+      "hf_sha256": "e9c21ff93e0e95b286ec28b2ca751387c03487d7f146000d1ed1e45ef7e2f56d",
+      "mdz": {
+        "page": "00184.jpg",
+        "sha256": "dffdfb16b37765b0b9a3beaccff7eb1a028383e69f98c62700f9d2b0f26ebc98"
+      }
+    },
+    "hebrew/matthew/000160.png": {
+      "hf_sha256": "1dae49bd6758f6a15b73f568ee90d5533952ea08a67e99971fbfa3c1f65fee85",
+      "mdz": {
+        "page": "00186.jpg",
+        "sha256": "69519dde8ac8bee886f4c9fab742f77fb38f6557afbda3f3c8f9537fea8e330f"
+      }
+    },
+    "hebrew/matthew/000162.png": {
+      "hf_sha256": "df67c03eb19b19419cdd499e3936ea6c1dfe5f0b41c64821cda53c022b1a9aea",
+      "mdz": {
+        "page": "00188.jpg",
+        "sha256": "2219c00f877633d1298d4c1014f4a3298ea72ee11e4d90e7a03ccbaeedfa372f"
+      }
+    },
+    "hebrew/matthew/000164.png": {
+      "hf_sha256": "512d6445d99a3fddca02bf04f09f5d8ca7326b69e2f323227a1a4d796c02855a",
+      "mdz": {
+        "page": "00190.jpg",
+        "sha256": "5990636aae7a3cac6b8efea78d15fc6cb32a0d6df1039591e0019548bbf58313"
+      }
+    },
+    "hebrew/matthew/000166.png": {
+      "hf_sha256": "90e1b29b13a8f768ea19deefa895f5a8a91693214bb0e5810604e2441c1c1dc6",
+      "mdz": {
+        "page": "00192.jpg",
+        "sha256": "a3d6e2b5a5063e4e03ad2e4c3b82ed6a0a65a146c34911fe7e6ac412b2987f46"
+      }
+    },
+    "hebrew/matthew/000168.png": {
+      "hf_sha256": "b39d18c766c0a507e027b4bb996a543407a4d785b5e7bd6e49abcdc8b061a882",
+      "mdz": {
+        "page": "00194.jpg",
+        "sha256": "16a58cddb05ea829337245f3b41facf520a2ce560bb5316841472f79e53087da"
+      }
+    },
+    "hebrew/matthew/000170.png": {
+      "hf_sha256": "18a0f720193407c21be2a81f458785905d6633dca028ef8b15f9fa919c6e16cd",
+      "mdz": {
+        "page": "00196.jpg",
+        "sha256": "8a3faacdc82a8558826f27211f4ffdf597de4a03ceff9d080319d26fbbf481d5"
+      }
+    },
+    "hebrew/matthew/000172.png": {
+      "hf_sha256": "3e571eb294001b08b5fed0cb3ca47f0f9c323232e8b286eca289ea85012296ff",
+      "mdz": {
+        "page": "00198.jpg",
+        "sha256": "0015778cbade2c232bfcfdd2412616b33dce4f079374d05adfd5384e0fb11d55"
+      }
+    },
+    "hebrew/matthew/000174.png": {
+      "hf_sha256": "7af8d8fb13d2a44dc7428312684c532f3bd28cbaada5197e0e8680e89abc8cca",
+      "mdz": {
+        "page": "00200.jpg",
+        "sha256": "f02582ae1094f6997a95d227a25cfe09a03130d52dcf272dbd40b0279d973893"
+      }
+    },
+    "hebrew/matthew/000176.png": {
+      "hf_sha256": "6110b4844dfe6def339559e8404c41bac8af5705e3c3fddf80f432bc29708ece",
+      "mdz": {
+        "page": "00202.jpg",
+        "sha256": "c9eb28f4add4d5014944e777579edb788e0351c96950083a9107ab141e8215da"
+      }
+    },
+    "hebrew/matthew/000178.png": {
+      "hf_sha256": "d0622fd0e5f2eb2e1ad2681f53b262ab5087d1d1f69fe45d487061419c890abb",
+      "mdz": {
+        "page": "00204.jpg",
+        "sha256": "3c68c5401138ea48b47640288fe264d22f29890521f9145de8b6c9cdce1cb952"
+      }
+    },
+    "hebrew/matthew/000180.png": {
+      "hf_sha256": "d2c0682bf72c6766e81bed19f9d2f168cc6f82e4a93b36745e1be6f23bbc48c5",
+      "mdz": {
+        "page": "00206.jpg",
+        "sha256": "54ddb91a7a3484c09a5162aadb3e9403c438b545cc6f8f6f06c456a3bd380d0b"
+      }
+    },
+    "hebrew/matthew/000182.png": {
+      "hf_sha256": "8dc5b94dd5bb63590356f31f32327098a26b91dcc4d18c33138ed358823d50fa",
+      "mdz": {
+        "page": "00208.jpg",
+        "sha256": "57e3d5045bef2274cd6201290c6662dc4cce3b8e64b6fd580473feed28688761"
+      }
+    },
+    "hebrew/matthew/000184.png": {
+      "hf_sha256": "d56674f61de33eb148c021b47f87518241d6d66d1fedb2210190a9cf7ac4c9cd",
+      "mdz": {
+        "page": "00210.jpg",
+        "sha256": "499922241dfa997132eb55402de888e164b653d14ca647d0b9dc0225c76b40d7"
+      }
+    },
+    "hebrew/matthew/000186.png": {
+      "hf_sha256": "28b8c16c2f4e6f39a063ed21fd4028f8b1d24e3984945231b57412a302de1f92",
+      "mdz": {
+        "page": "00212.jpg",
+        "sha256": "1dab9d5e576e566314d8cb5b91ec30e33827e43bf86367bc6358a2a70d7dd6f3"
+      }
+    },
+    "hebrew/matthew/000188.png": {
+      "hf_sha256": "47213e8c81c83266e621108077dbf34dbf9abd91da8076d28da09203dcf87831",
+      "mdz": {
+        "page": "00214.jpg",
+        "sha256": "1e0fb0179e0887a507e42ec73a79eb7deef29fccbcf9c810b860045f0258693d"
+      }
+    },
+    "hebrew/matthew/000190.png": {
+      "hf_sha256": "305b920e94b2db1470a57eeb6ed5e364c1d95dc2a686604d8ff12c97f5c3349b",
+      "mdz": {
+        "page": "00216.jpg",
+        "sha256": "d3ba73387e30b09cdcec0a89bedf0bc14204ee475a41cbe0c78441f349afee23"
+      }
+    },
+    "hebrew/matthew/000192.png": {
+      "hf_sha256": "250427bb4040302df28dee9fdfb56a87532ff4407ba1f2297b5af791ea9e760e",
+      "mdz": {
+        "page": "00218.jpg",
+        "sha256": "6f189fe47aad201860fc9268e7f729933417e95c7033e29045a0231c92b62ca2"
+      }
+    },
+    "hebrew/matthew/000194.png": {
+      "hf_sha256": "ae6eaea9ee22c53ec3a0b8727e80520a5bb352889fa95bf5c505d70c9d801b2b",
+      "mdz": {
+        "page": "00220.jpg",
+        "sha256": "bb01036708ce660f5969238bc4da78b08ddc09d648412869f29265b3a678d89b"
+      }
+    },
+    "hebrew/matthew/000196.png": {
+      "hf_sha256": "3b310c97de8ff51da97f5e6fcd68c40507a93c0095d1f408b079ee89686ad846",
+      "mdz": {
+        "page": "00222.jpg",
+        "sha256": "9d4489919c58580a2e929b5238e7a614a6e5b876c64d87297f8df466db0b0c0a"
+      }
+    },
+    "hebrew/matthew/000198.png": {
+      "hf_sha256": "18fe6deaa9644f202b334059ff40d54f6a13e651e8324c612d316e14d4820088",
+      "mdz": {
+        "page": "00224.jpg",
+        "sha256": "406cc1782d153d501a00293d1a8b2c974aa39b3a81f253355aaa05c23d1ea247"
+      }
+    },
+    "hebrew/matthew/000200.png": {
+      "hf_sha256": "1026a03de72bd7e35a5c8d368715a1c7cb31abe9873d7208938d3f350ad51ba9",
+      "mdz": {
+        "page": "00226.jpg",
+        "sha256": "54c673243f31e54dace91fa956afaee5cb86157a7880128b99b914842aa7b3fc"
+      }
+    },
+    "hebrew/matthew/000202.png": {
+      "hf_sha256": "76fcfb8e9d3545f51ace8fda87ddfe608cdbe5680038656581faaa9b7aee7af1",
+      "mdz": {
+        "page": "00228.jpg",
+        "sha256": "dd7519bb28a6142aec631ed26fad3da5f290efa87ab8555d08331a514ff9a8a3"
+      }
+    },
+    "hebrew/matthew/000204.png": {
+      "hf_sha256": "0668b40a9ea73df027f7296f52a4ffb9daafe0819dfce7809bf8d694c5e23c09",
+      "mdz": {
+        "page": "00230.jpg",
+        "sha256": "fc82dd81acf72a8d0b44e54797aa15044e029e9189ea77d762f240e1aabdac5a"
+      }
+    },
+    "hebrew/matthew/000206.png": {
+      "hf_sha256": "cb159ce9bd87c1a2ae80d6eb5ad643c16c73c20701681cc0407c86ea7e5c1861",
+      "mdz": {
+        "page": "00232.jpg",
+        "sha256": "4671e054fca51b2bccb9ff7a18b170b7de292ee34f8b824ce202ae31d447196d"
+      }
+    },
+    "hebrew/matthew/000208.png": {
+      "hf_sha256": "f8b71a95e1263d6bf1487273ee9a7e2f29127ab5662179dac7535ac0135203b5",
+      "mdz": {
+        "page": "00234.jpg",
+        "sha256": "e445e226b3814791e1416519266ed907d55c06a04c33784efbb909e2d4bffe5b"
+      }
+    },
+    "hebrew/matthew/000210.png": {
+      "hf_sha256": "701763a5da0ac1d7edeea69db68fe57f30dca8e005c95dd5f899967e4c5964ac",
+      "mdz": {
+        "page": "00236.jpg",
+        "sha256": "7651b7d02a52ea2d8f3d02aaa6dfc90890c9b195bbcb7f491b216be8d609918b"
+      }
+    },
+    "hebrew/matthew/000212.png": {
+      "hf_sha256": "06a88c63ec6df343d37bb672101dc440447e2b9db4fdad112ea1629fc265e4d1",
+      "mdz": {
+        "page": "00238.jpg",
+        "sha256": "f023df0082100a0d4edb7001f53b9481817e00cc17ee14d57a7d635e70a4effd"
+      }
+    },
+    "hebrew/matthew/000214.png": {
+      "hf_sha256": "9831bfc5ce3aab1c067fe3b5df53cc115d11c00d9ab531e65f10ae998467ebf6",
+      "mdz": {
+        "page": "00240.jpg",
+        "sha256": "9019bac74ffb7d9c163a6fc98e53b7f7ce0081e82ed8243482ef308e90dd3f24"
+      }
+    },
+    "hebrew/matthew/000216.png": {
+      "hf_sha256": "ff2d48d5294a87c166f4c923bf3d04fd527c7255ae932745beee0236bba0716b",
+      "mdz": {
+        "page": "00242.jpg",
+        "sha256": "c347981699fb32ac6b5f96bb0a6b366bd282ff58bb268933f01af34bb5320d6a"
+      }
+    },
+    "hebrew/matthew/000218.png": {
+      "hf_sha256": "e130b1dc1dd2a34de00c11bced1e012a19cdf4c8fa330e5bcdedbbaab26d7cb7",
+      "mdz": {
+        "page": "00244.jpg",
+        "sha256": "5026eec464c7df21a703c9767350918a8af4cad4b712ed1628f8d506fb9541c0"
+      }
+    },
+    "hebrew/matthew/000220.png": {
+      "hf_sha256": "5d39f56ee01eb4ddca54cb53cd5e8498926e30ed8476d09e6912bc2055bff77e",
+      "mdz": {
+        "page": "00246.jpg",
+        "sha256": "c2d4238d9b54c01167ba72fead043bd953052fffed9c1d0f835a660d8f49398e"
+      }
+    },
+    "hebrew/matthew/000222.png": {
+      "hf_sha256": "759cb12730e02eb7a4b51d480cdcacef4dcffabe840459eb70442baf34014825",
+      "mdz": {
+        "page": "00248.jpg",
+        "sha256": "db89a5499198bfda2372ac9f9ee51b43e89fb98546759fa780f27a8977e1d856"
+      }
+    },
+    "hebrew/matthew/000224.png": {
+      "hf_sha256": "8f2940d0b5ed3ad78d90c07e94bab060ef8d3c98780a2ed50048a57d1ae6f5fb",
+      "mdz": {
+        "page": "00250.jpg",
+        "sha256": "b2ca0781aa8857cd461219841304438e0879e4fe938a9e8d31c2d8df0242a681"
+      }
+    },
+    "hebrew/matthew/000226.png": {
+      "hf_sha256": "7298042c88e984a5d5b0a05ddc35375dae59928f76c976745f90399c471ca093",
+      "mdz": {
+        "page": "00252.jpg",
+        "sha256": "f70ff9be120ba5a87e3f0c4b1585da78fa3dee370ea04976ca469abb989db75d"
+      }
+    },
+    "hebrew/matthew/000228.png": {
+      "hf_sha256": "d6afc3516ded261836c478f65a82e30497f355d2c7f09dab862b37d349c15823",
+      "mdz": {
+        "page": "00254.jpg",
+        "sha256": "57d9f4cf7c7438b4b9ccb43e253a9fb0eb97666cba71de7dcb8a3d5a40e5ef3b"
+      }
+    },
+    "hebrew/matthew/000230.png": {
+      "hf_sha256": "7f0c759f2f2332cc1b97172de7310df92df09c4ba111f0f33cf321e7693e05ef",
+      "mdz": {
+        "page": "00256.jpg",
+        "sha256": "7642fd2a6103ace078c1191b7742009a16024d61d945cfb2e9240502293b00ac"
+      }
+    },
+    "hebrew/matthew/000232.png": {
+      "hf_sha256": "ba4feddea0c78f42c578fd15d6dd9793aa0d7f053ead028d94dd5b6d0751ff6b",
+      "mdz": {
+        "page": "00258.jpg",
+        "sha256": "3e9c4ebfee06f7cbd744509fe38282360ca08f38c8715cac4ae26127bfe3575b"
+      }
+    },
+    "hebrew/matthew/000234.png": {
+      "hf_sha256": "4b67038a340fec6f569db9bffb5156d51326c3cd8fa7e169ae4ad4e6bdab6e7a",
+      "mdz": {
+        "page": "00260.jpg",
+        "sha256": "cc9c6e7c8f0ec97a9ad0558ff5e420a4164a4625312de2063b096449040fa324"
+      }
+    },
+    "hebrew/matthew/000236.png": {
+      "hf_sha256": "5f90731dd327816690d0e4f8bdfb8ca1e40550426ecafcbe06db1a992c5bfc81",
+      "mdz": {
+        "page": "00262.jpg",
+        "sha256": "b4cdcba73445ea5558901fbca84e4fcdb7494324e9fd35d228d7309648d85958"
+      }
+    },
+    "hebrew/matthew/000238.png": {
+      "hf_sha256": "1d56e0dab6f757d5e93966071cd448902effb97ade35c73fdc9ccbe3c68a7975",
+      "mdz": {
+        "page": "00264.jpg",
+        "sha256": "f2952b04daed94494bef1813dc134b867c0c43d8ee37ad8c4ea47e090a09bf85"
+      }
+    },
+    "hebrew/matthew/000240.png": {
+      "hf_sha256": "6f7dde48fa66d1916c987cef2e3088f542e216519fafada789016d41b55cdd25",
+      "mdz": {
+        "page": "00266.jpg",
+        "sha256": "15826746089156748b0cf2e65b0df64f4789f48f2f5debb94c88363ccb80c135"
+      }
+    },
+    "hebrew/matthew/000242.png": {
+      "hf_sha256": "3a2e65d8b652b7d56c74d9c3232910b590c7cc11dda52435da2506753ab491f2",
+      "mdz": {
+        "page": "00268.jpg",
+        "sha256": "16bce1b5bff53d63ed24c9f79cac202741583cef6b5fef15660c8ce2bf7ea40b"
+      }
+    },
+    "hebrew/matthew/000244.png": {
+      "hf_sha256": "aa91a9adfd5aaee99cb1507f5a9ba27b22c6f975266fbfa71ec87ef7c284d42b",
+      "mdz": {
+        "page": "00270.jpg",
+        "sha256": "7b32189d494f91316d0124d41c622fc978dfb08880bcc3f57b8a9f1630b7d245"
+      }
+    },
+    "hebrew/matthew/000246.png": {
+      "hf_sha256": "1dc897496c7a22052b62fa6c556e3138e245e1bf39e2aa15c6ea90d9763f36cf",
+      "mdz": {
+        "page": "00272.jpg",
+        "sha256": "dee2fe304c17173bbfd3493a86d81f240fdfed7f55ec83aca50101116f9176d9"
+      }
+    },
+    "hebrew/matthew/000248.png": {
+      "hf_sha256": "7c6f66a271db1db9a78d194fde40822d90eccf6c0a50c1775877db45214cfa9e",
+      "mdz": {
+        "page": "00274.jpg",
+        "sha256": "09a057bd47de20784b6a4e1b0e5360c7cfd9ec189614171fe99cc336e4e6f923"
+      }
+    },
+    "hebrew/matthew/000250.png": {
+      "hf_sha256": "f5614aabe3baa432864d470672c5ad8b97314b1ec5373b11343f5604feb6436e",
+      "mdz": {
+        "page": "00276.jpg",
+        "sha256": "9bfe382e3c73f2f34cec5b84d411d6f2d11bebb02d43865bc527653b2109d6e1"
+      }
+    },
+    "hebrew/matthew/000252.png": {
+      "hf_sha256": "a1ab52cd3cdecbd000b788e7ce25311110531ab9213a729d8c0f7ee505613526",
+      "mdz": {
+        "page": "00278.jpg",
+        "sha256": "73dc98438b8abd8e54b586adfecdf165843b82a0a6f8ee3b22c4df2b2819e890"
+      }
+    },
+    "hebrew/matthew/000254.png": {
+      "hf_sha256": "0a5458a0810cc23f08a35aec2c71287c74ccd4bea76fa968b8cb966b9e89c07d",
+      "mdz": {
+        "page": "00280.jpg",
+        "sha256": "ee422cee53f56c8d0cf93ad4de8ffdf668cb6f30cc6b999729bfbc71a914c92a"
+      }
+    },
+    "hebrew/matthew/000256.png": {
+      "hf_sha256": "162791966fa63e3f3db370216f1c746e328a1c27be99b1960baf5ab2cbd12f5e",
+      "mdz": {
+        "page": "00282.jpg",
+        "sha256": "a194637640337904663e230d9a70a86cf0c40c07d161293ae893366694492ac8"
+      }
+    },
+    "hebrew/matthew/000258.png": {
+      "hf_sha256": "8cb62a486cb2a1d4f7c81f90d4b9b7d07298237b1c92e7bf908a46f0c97dd327",
+      "mdz": {
+        "page": "00284.jpg",
+        "sha256": "4d51e5c8f6ce2460e9d63733f6bc0326271799b6199c5300778695be5126ddaf"
+      }
+    },
+    "hebrew/matthew/000260.png": {
+      "hf_sha256": "2e6f74323c060f3cfb1e1ac4697e3818629f914d761758f1d8cbe3fa46fc5451",
+      "mdz": {
+        "page": "00286.jpg",
+        "sha256": "1523bf446ad9c47a34311efd9ef1ab0de7397cde067d135de3b5c279c2bea396"
+      }
+    },
+    "hebrew/matthew/000262.png": {
+      "hf_sha256": "21e70b86394eb609ff56f2a6306f852f45dc764c7ede03c18e4764f0c5ac7337",
+      "mdz": {
+        "page": "00288.jpg",
+        "sha256": "4125d6bc3e2391a4a6b969de5e488bac754b6447dff5cb042a5f2383f838c80a"
+      }
+    },
+    "hebrew/matthew/000264.png": {
+      "hf_sha256": "f474af823517fa38a657082a3d305d317da1bb7ca33a7a02751e509b34411578",
+      "mdz": {
+        "page": "00290.jpg",
+        "sha256": "e3803ba8b5c22992556c87e06148424928a1179b085a4f5d8796e78eebc239c3"
+      }
+    },
+    "hebrew/matthew/000266.png": {
+      "hf_sha256": "453db21657bba3b6a309c5fe3007045da0451603bba9ff461f07f82ce2759623",
+      "mdz": {
+        "page": "00292.jpg",
+        "sha256": "fd5fa77ee79585dc5a931c72883cb60d5955818c9b828d1f4bd133fc776f48f0"
+      }
+    },
+    "hebrew/matthew/000268.png": {
+      "hf_sha256": "e0ce94596c4734770a56da321879392c08ab35e271823ac65b43de8f9752477b",
+      "mdz": {
+        "page": "00294.jpg",
+        "sha256": "621e9141ca3314d6d53cf42af14f00e517bf37cc95a048a704cbe75cf27679c1"
+      }
+    },
+    "hebrew/matthew/000270.png": {
+      "hf_sha256": "95145c4098bd29ab63913c236939d213c696ed1dc4503ffae42fd3289b3050d4",
+      "mdz": {
+        "page": "00296.jpg",
+        "sha256": "d7b22bd481d48de910cd30a16950aafdb4226427c30c41d5ea2c87a64a82a02f"
+      }
+    },
+    "hebrew/matthew/000272.png": {
+      "hf_sha256": "2ab4794e5ad4eaf92b6eae529b1b1746065ace00923bf679dc3eb136529a48fb",
+      "mdz": {
+        "page": "00298.jpg",
+        "sha256": "79d7baa77e1c05a7c3f7bfadf13ccfb93fcf6037cbff650e82390c77fa11e51c"
+      }
+    },
+    "hebrew/matthew/000274.png": {
+      "hf_sha256": "39f4d49e221cffbe7f2ba7ad57be1dac7e4d8df0981821025cdf5a561f56679d",
+      "mdz": {
+        "page": "00300.jpg",
+        "sha256": "58bde0df5d80ea3381d045bb40263b6f68d14bab18bd0e23ea1c95c0970fc8bc"
+      }
+    },
+    "hebrew/matthew/000276.png": {
+      "hf_sha256": "a26dfd144dcf939cb7c96bdd5b71513c1e6a0d61f3c2b483e7b0c9d8c537c48a",
+      "mdz": {
+        "page": "00302.jpg",
+        "sha256": "47c1f3758a420f82836222a24750ee86331fe86df0d44cd02a9ce03fb157df1e"
+      }
+    },
+    "hebrew/matthew/000278.png": {
+      "hf_sha256": "69861623713decdf10fa643861f82db1d7cdfa9350bce80a35b65dfa5586bdef",
+      "mdz": {
+        "page": "00304.jpg",
+        "sha256": "67916080c1495594daad423750853c9253ac4be5481db7159ef94d34063eb8e7"
+      }
+    },
+    "hebrew/matthew/000280.png": {
+      "hf_sha256": "54238914d2bf4828a579b05b61afb8e5999546687ebfa55401b037529bd0359a",
+      "mdz": {
+        "page": "00306.jpg",
+        "sha256": "bf8880837376c20092f9277058f7c44bb49a1b9c3b9a14a2c8207b10ae450e20"
+      }
+    },
+    "hebrew/matthew/000282.png": {
+      "hf_sha256": "d34fa893baeec4dc88c601680c95d483bbc4bc7e0b30e09048008e26aa781a8d",
+      "mdz": {
+        "page": "00308.jpg",
+        "sha256": "f1de822842f1c37754079d63822b36bac1f4d65ca2887a0e2c971007a258f827"
+      }
+    },
+    "hebrew/matthew/000284.png": {
+      "hf_sha256": "f80466caa56b8f111f850bf95ab4eca7abc2bf8a3aabc3e2617c68fcfaab19ff",
+      "mdz": {
+        "page": "00310.jpg",
+        "sha256": "e585cb85644127d0c45672c16d065fdb4568d69d67b37b79f51c4dc755464471"
+      }
+    },
+    "hebrew/matthew/000286.png": {
+      "hf_sha256": "4416b864e3faf17b88eae88e16e7108bada519ffca38b659d747eb3d5bbf6c34",
+      "mdz": {
+        "page": "00312.jpg",
+        "sha256": "0f495916c948a51f4328859f4ee1608f46f4d976be1017812037d9a55aa8c1b5"
+      }
+    },
+    "hebrew/matthew/000288.png": {
+      "hf_sha256": "ae5ba0a9c2999eff5fd5329859ac35adb31c92270f1b5a1df4143aa05976c617",
+      "mdz": {
+        "page": "00314.jpg",
+        "sha256": "c8df495a7fc1ef9f4c64ac0d4e53cf7c008857bf1c6b13d1d68a09e55276b1aa"
+      }
+    },
+    "hebrew/matthew/000290.png": {
+      "hf_sha256": "d20d1c72fe41a4ec2f194827bd160c6561a6ed73fb1a7b8865ede55910bbf24d",
+      "mdz": {
+        "page": "00316.jpg",
+        "sha256": "26b75bbedba84e597aaaad7c99aa7ad805138ef6a67fb062c6230c887123df26"
+      }
+    },
+    "hebrew/matthew/000292.png": {
+      "hf_sha256": "ced2d18d2c382b417808a93eefb94428420d2fca76765666ccfa7ad50bd225c8",
+      "mdz": {
+        "page": "00318.jpg",
+        "sha256": "7bf31ea9a6589b46dd6ee8f10a37327f44779dcff33c1eb7e6648754e668bf2f"
+      }
+    },
+    "hebrew/matthew/000294.png": {
+      "hf_sha256": "43ef1c795185a755ec8703fc0122b38dcf7c87b978c31aa00301ba1bc2bea325",
+      "mdz": {
+        "page": "00320.jpg",
+        "sha256": "2e987321e8a5c16a259a2c2d93265d8cd25ad202d0fd4eeda57e02a3ea7a24b0"
+      }
+    },
+    "hebrew/matthew/000296.png": {
+      "hf_sha256": "ae3ff1e1585805c44ba6320938a01b2fb5a4481fffba5e9b927338336eb9791e",
+      "mdz": {
+        "page": "00322.jpg",
+        "sha256": "1b60d966b8fc828008dc5d2715b88e3c69ea292449043b6c346204c9ac3a78fa"
+      }
+    },
+    "hebrew/matthew/000298.png": {
+      "hf_sha256": "f381d3855284aff160a0a6ed63270458b4209d15a479bd02a5e5646e8e543436",
+      "mdz": {
+        "page": "00324.jpg",
+        "sha256": "8fd0d7b48e1ce443b1bd1aaa8f700e644e06ce7686c844cc5858ad1d31d86dcd"
+      }
+    },
+    "hebrew/matthew/000300.png": {
+      "hf_sha256": "919ef56dbc83a274b526ded3e7685f4b035a945466e23cc4ab4adf2640a80c7d",
+      "mdz": {
+        "page": "00326.jpg",
+        "sha256": "c6636b79f82e31dc142d7ca137c0c2cf1ef8b68e76ed98837b4962f31c62eabc"
+      }
+    },
+    "hebrew/matthew/000302.png": {
+      "hf_sha256": "99183c9627e7c40c10db2422c77a0135bda205d1b59988669da5dfb9e3d23547",
+      "mdz": {
+        "page": "00328.jpg",
+        "sha256": "53c61d919700452626e553c54092fc072cada5285c505313073a899aee2fb34f"
+      }
+    }
+  }
+}

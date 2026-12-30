@@ -10,6 +10,9 @@ steps:
   - app.see: "#verse-word"
   - app.press: "בְּרֵאשִׁית"
   - app.see: "#word-card-header"
+  - app.see: { text: "Meanings" }
+  - app.see: { testId: word-card-gloss, text: "Beginning" }
+  - app.see: { testId: word-card-derivation, absent: true }
   - app.press: Instances
   - app.see: { text: "Total 81 · Tanaj 51 · Besorah 30" }
   - app.see: { text: "Gen 1:1" }

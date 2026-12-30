@@ -2,6 +2,69 @@
 
 This directory contains a unified command-line interface for processing Hebrew Scripture data, including lexicon building, verse generation, validation, and translation. The toolkit provides a complete pipeline for transforming raw Hebrew text data into structured JSON files.
 
+## Review French and Spanish interlinear glosses
+
+Run the contextual builder from the repository root. It applies the committed
+D60 approvals after the rules. Replay uses no OpenRouter credentials. Use the
+pinned STEPBible source directory for a fully offline build.
+
+```sh
+python3 -m scripts.dict.build_contextual_glosses --source-dir "$STEP_DIR"
+```
+
+For a paid run, set `OPENROUTER_API_KEY` and a private cumulative
+`OPENROUTER_BUDGET_USD` in the environment. Keep the same private ledger
+outside the checkout across models and retries. Each request reserves an
+upper bound until OpenRouter reports usage. A failed request keeps its
+reservation. Run one writer per ledger.
+
+```sh
+python3 -m scripts.dict.ai_regloss review.tsv --limit 10 \
+  --model google/gemini-2.5-flash-lite --ledger "$HOME/.davar-regloss.json"
+```
+
+To scan the published paired cells, run the detector from the repository root.
+It ranks likely errors and keeps targets from the same verse together.
+A flag requests a proposal. Only a D60 approval changes the build.
+
+```sh
+python3 -m scripts.dict.regloss_targets --focused > /tmp/regloss-targets.tsv
+python3 -m scripts.dict.ai_regloss /tmp/regloss-targets.tsv --batch-size 24 --limit 10 \
+  --model google/gemini-2.5-flash-lite --ledger "$HOME/.davar-regloss.json"
+```
+
+Omit `--focused` to include pronoun roles, verb forms, prepositions and word
+senses alongside agreement, articles, blessings and Spanish relative clauses.
+`--limit` counts new requests. A batch includes up to 64 targets across verses.
+The generator rejects a batch with missing, extra or duplicate positions.
+Retry with a smaller batch. The ledger retains charges for rejected batches.
+Each cached batch entry hashes the model and its individual request with the
+versioned batch prompt, verse and target. Changing the batch size or order
+reuses completed entries. The `batch:` prefix in the stored focus selects this
+format during offline replay.
+
+Use a tab-separated D60 review with headers `book verse index en fr es verdict`.
+Only `flag` rows matching the published triplet qualify. Indices start at zero.
+An optional `focus` column can describe a suspected error. Keep hints public
+and free of licensed passages. The pilot also used `qwen/qwen3.8-flash` and
+`qwen/qwen3.5-flash-02-23`. The latter returned empty responses.
+
+Each request includes the source verse, English alignment, target lemma,
+morphology and definition. Greek uses SBLGNT, TAGNT and TBESG. Hebrew uses
+WLC/OSHB, BDB, Strong's and the repository's particle entries. Hebrew Besorah
+has no interlinear pass.
+
+`regloss.json` maps the SHA-256 of the model and versioned messages to
+`[model, book, verse, index, response, optional focus]`. Keep rejected responses
+in the cache. The command prints the request hash and record hash after each
+answer. After Codex checks both languages in the full verse under D60, enter
+only clear improvements in `regloss_d60.json` as request hash to record hash.
+Check for English residue, agreement, missing words and duplication across
+neighboring positions. These are model-generated, Codex-reviewed pairs.
+Rebuild and run `tests/test_greek_hebrew_ai_regloss.py` before publishing.
+The builder rejects changes to approved responses or their input context.
+The model count overlaps the rule and reviewed counts for the original cells.
+
 ## 🚀 Unified CLI
 
 All operations are now available through a single professional CLI:

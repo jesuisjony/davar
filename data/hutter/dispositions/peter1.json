@@ -17,6 +17,2818 @@
       "rationale": "Opening vav and the glory and power sequence agree.",
       "disposition": "corrected",
       "correction": 8
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:e487093e20b0683a",
+      "text_sha256": "e54d63277f6709a047892edc95909f10e277ec413ff05a244a89b42dc605f45a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The framed kaf begins כיפה. The second line ends הנפוצים and the third has כפתור. The name points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 1,
+      "finding_id": "hutter:dafef69eaaa25d1a",
+      "text_sha256": "e54d63277f6709a047892edc95909f10e277ec413ff05a244a89b42dc605f45a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The framed kaf begins כיפה. The second line ends הנפוצים and the third has כפתור. The name points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:048d4d8d3294648a",
+      "text_sha256": "3aaf00263316c43b809352cd21bf86c5494c941b8ea10d48d2cdb06504bccb7f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "מקדם follows האב and לברכה stands alone below ושלום. The second line is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "finding_id": "hutter:cde7af66c23f1687",
+      "text_sha256": "3aaf00263316c43b809352cd21bf86c5494c941b8ea10d48d2cdb06504bccb7f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "מקדם follows האב and לברכה stands alone below ושלום. The second line is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:d5c46c83b7e7505a",
+      "text_sha256": "b59b8682d6b789448ea9f2a8b3a104f05cc398b802d3cd8347adf811d71267a9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The second line ends החליף and the next starts אתנו. Fine dots in the last word remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "finding_id": "hutter:fa2c3b2745883f0f",
+      "text_sha256": "b59b8682d6b789448ea9f2a8b3a104f05cc398b802d3cd8347adf811d71267a9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The second line ends החליף and the next starts אתנו. Fine dots in the last word remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:bed8529704e6c687",
+      "text_sha256": "fa7b70b5c951926de538a7907470ff9bb55598779f01bae20f70513c5e5c50c6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The page has בלתי before שחת, בלי before מום and אליכם at the end. Small points remain uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "finding_id": "hutter:e224b85662110619",
+      "text_sha256": "fa7b70b5c951926de538a7907470ff9bb55598779f01bae20f70513c5e5c50c6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The page has בלתי before שחת, בלי before מום and אליכם at the end. Small points remain uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:73cb04da92be29d8",
+      "text_sha256": "1902f5dbf8efe7c9a149296a20c22d29b7f2cb1aabe9c96f4dabc45c6fc0c66b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The initial line ends תנצרו and the next joins אל to הישועה before הנכונה. Some dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "finding_id": "hutter:793c81bbbb906260",
+      "text_sha256": "1902f5dbf8efe7c9a149296a20c22d29b7f2cb1aabe9c96f4dabc45c6fc0c66b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000002.png",
+        "sha256": "eae612068b820416e83d103423ed3a8be8054c88ff414318de171a8fd29911e9"
+      },
+      "rationale": "The initial line ends תנצרו and the next joins אל to הישועה before הנכונה. Some dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:b506299d3b0816fd",
+      "text_sha256": "e3b89106440dd2ec8d16f266b95fbdf87a06a64ab95a70d706799f1fadee5ac6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "A bar joins אך־כי and parentheses surround אם צריך. The last word has crowded points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "finding_id": "hutter:e46d526b97efcfb8",
+      "text_sha256": "e3b89106440dd2ec8d16f266b95fbdf87a06a64ab95a70d706799f1fadee5ac6",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "A bar joins אך־כי and parentheses surround אם צריך. The last word has crowded points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:189bdf50e5391016",
+      "text_sha256": "7edd4159a65672722ba02ef8800275186f483ec660dc527da6dc01d4c3302ab0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "The first line reads בחן אמונתכם and the third starts שבעתים. The dots under לארץ are uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "finding_id": "hutter:f2df9d464ecf5e78",
+      "text_sha256": "7edd4159a65672722ba02ef8800275186f483ec660dc527da6dc01d4c3302ab0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "The first line reads בחן אמונתכם and the third starts שבעתים. The dots under לארץ are uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "finding_id": "hutter:8717011e7f51c77b",
+      "text_sha256": "b84e6e64a50e1d538549e02b0e0b9504805092eba1757d3d6397ef846d68bc05",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "The opening has אוהבים and the third line contains חדוה לא לספר. The join and the suffix after אוהבים are faint. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:d54bedc939fe419d",
+      "text_sha256": "6144c746fb361c690811b1e35af6ef7cc3091e0bdd608d3599243977711c810f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "Two separate bars attach את to סוף and ישועת. Fine vowel dots remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "finding_id": "hutter:27bddec753faa6c4",
+      "text_sha256": "6144c746fb361c690811b1e35af6ef7cc3091e0bdd608d3599243977711c810f",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "Two separate bars attach את to סוף and ישועת. Fine vowel dots remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:064c45acf371586c",
+      "text_sha256": "8233cb6f1ed69d7330425f3b3fd60143d14d7a9579c2127dc423615d75d667fb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "The first line supplies את־ישועה אשר עליה before בקשו. הנביאים occurs once. Small points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "finding_id": "hutter:69f1ba8bd7d01a68",
+      "text_sha256": "8233cb6f1ed69d7330425f3b3fd60143d14d7a9579c2127dc423615d75d667fb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "The first line supplies את־ישועה אשר עליה before בקשו. הנביאים occurs once. Small points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:4c5995ef13c9fbab",
+      "text_sha256": "32a94bb048791c0a38f718eeac304f6dd9f84b913a99b273c194702abf3d706d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "רוח follows the joined עת־תחוה. The next line shows בהם המעידה מקדם and ends in a suspended את. Some points remain unclear.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "finding_id": "hutter:3114e708135cfcd5",
+      "text_sha256": "32a94bb048791c0a38f718eeac304f6dd9f84b913a99b273c194702abf3d706d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000004.png",
+        "sha256": "35235deddde48caa354a2ff42204aebccc6125e0453bfbf4fa8a44d61c60ee67"
+      },
+      "rationale": "רוח follows the joined עת־תחוה. The next line shows בהם המעידה מקדם and ends in a suspended את. Some points remain unclear.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:efcd033a946a4710",
+      "text_sha256": "5a46088ace8e44bd7fbaaa943e79f7515741b8c9a1d869a1289db995ee0f379b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "The first line ends כי־לא and the second contrasts לנפשם with לנו. The middle of the third line is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "finding_id": "hutter:dfa90bcb98438692",
+      "text_sha256": "5a46088ace8e44bd7fbaaa943e79f7515741b8c9a1d869a1289db995ee0f379b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "The first line ends כי־לא and the second contrasts לנפשם with לנו. The middle of the third line is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:319781e3a21d4160",
+      "text_sha256": "e1f3173012a70582873fb9760d4a6c6ba93439deb01ba15cf9440fbb754aceb0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "בתם וישר precedes שברו and the line break joins אל to התחנה. The upper dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "finding_id": "hutter:24a14a070485eeae",
+      "text_sha256": "e1f3173012a70582873fb9760d4a6c6ba93439deb01ba15cf9440fbb754aceb0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "בתם וישר precedes שברו and the line break joins אל to התחנה. The upper dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:5c37e9961998469e",
+      "text_sha256": "643a8ee6fb47ff634b9e3a8730b563776fd8a70ad5e1cf531fee5b61a1ef37b8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "לא and תדמו share a bar. The last line contains בשגגתכם alone. Small points are uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "finding_id": "hutter:96ef90865fef6c70",
+      "text_sha256": "643a8ee6fb47ff634b9e3a8730b563776fd8a70ad5e1cf531fee5b61a1ef37b8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "לא and תדמו share a bar. The last line contains בשגגתכם alone. Small points are uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:ad5d63047b5a706b",
+      "text_sha256": "cb2a9909c7ad1d5bfedf649d3a3afab5dc18d31c4dd9513054006c62ddfa7fbe",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "The first line ends קרא and the last has בכל־דרך. The fine points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "finding_id": "hutter:dec6efb001cd53a5",
+      "text_sha256": "cb2a9909c7ad1d5bfedf649d3a3afab5dc18d31c4dd9513054006c62ddfa7fbe",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "The first line ends קרא and the last has בכל־דרך. The fine points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:43679b5b23290043",
+      "text_sha256": "40d86a0e206ed83f53fc52970bc007afb39b5705a78afbc352c5f80ab217e09e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "A vav appears in כתוב and the second line joins כי־קדוש. The small dots remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "finding_id": "hutter:7ac9452cd611a7fc",
+      "text_sha256": "40d86a0e206ed83f53fc52970bc007afb39b5705a78afbc352c5f80ab217e09e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000006.png",
+        "sha256": "54209c27201194bc43f81eff0f2e8a4f8026057a4f190b076900bd1ef4781477"
+      },
+      "rationale": "A vav appears in כתוב and the second line joins כי־קדוש. The small dots remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:70a22563b8c8ca6a",
+      "text_sha256": "291fd55729c9a5750dfc17a9e132c5512bcdfb2985e57cff67002979b3c0e506",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "The second line has שופט and the last has the chain את־ימי־חייכם. The opening suffix is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "finding_id": "hutter:7743329112cc4a4a",
+      "text_sha256": "291fd55729c9a5750dfc17a9e132c5512bcdfb2985e57cff67002979b3c0e506",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "The second line has שופט and the last has the chain את־ימי־חייכם. The opening suffix is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:6eb9fb1a5d4787e9",
+      "text_sha256": "824d018e4637fbd4e01ce1f3b16a1028dca0e14e67b53332929c11a3eb16336d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "מהבל ends line two. הליכת מסרת אבותיכם fills the last line. Some vowel dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 18,
+      "finding_id": "hutter:41d97b6c4a160560",
+      "text_sha256": "824d018e4637fbd4e01ce1f3b16a1028dca0e14e67b53332929c11a3eb16336d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "מהבל ends line two. הליכת מסרת אבותיכם fills the last line. Some vowel dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 19,
+      "finding_id": "hutter:7a771afa52b75261",
+      "text_sha256": "b0a2158241588cfeec86d76c7fa15aacf32893f48a5afa34ba7b60460981dbe1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "A bar after שה crosses to תמים on line two, followed by ובלי מום. Fine points remain unclear.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 20,
+      "finding_id": "hutter:f75f556996cf5f19",
+      "text_sha256": "e694f9e17078fe80f623d2d3c16d14b9ae393d9eb1516d697a346a2f9fa23abe",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "The upper line ends מבריאת and the final word is בעבורכם. The tiny points over the middle line are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:df9b3aa7e953c73c",
+      "text_sha256": "29c79c02dd1a6d1f959344219b16e5156d9a803f44ac70204cde34f56e8da4c9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "בידו precedes מאמינים and a bar joins תהי to אמונתכם. Some upper dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 21,
+      "finding_id": "hutter:8bf46bf2856e5baf",
+      "text_sha256": "29c79c02dd1a6d1f959344219b16e5156d9a803f44ac70204cde34f56e8da4c9",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "בידו precedes מאמינים and a bar joins תהי to אמונתכם. Some upper dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:9d228f3f7c7624c4",
+      "text_sha256": "c8a8779131704d88703ed6000d5029de5fed9eb92fb4bdf5b5cf8af409062d20",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "The first line ends ביקהת and את carries over to רעהו במאד. The internal dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 22,
+      "finding_id": "hutter:aea346507e92c7b5",
+      "text_sha256": "c8a8779131704d88703ed6000d5029de5fed9eb92fb4bdf5b5cf8af409062d20",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000008.png",
+        "sha256": "b321264731dfd81140cc086078535496d0ab1b6b933d0009311803c17ae6c592"
+      },
+      "rationale": "The first line ends ביקהת and את carries over to רעהו במאד. The internal dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:3e4886c73d7bc9c3",
+      "text_sha256": "1c9f3c8582c9b18574563e31929a36ccd8ad0608de2310e21e2d90ab3c2a6fc7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "שוב נולדים starts the verse and בדבר אל חי opens the last line. Fine marks remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 23,
+      "finding_id": "hutter:1f6e837e184ab46e",
+      "text_sha256": "1c9f3c8582c9b18574563e31929a36ccd8ad0608de2310e21e2d90ab3c2a6fc7",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "שוב נולדים starts the verse and בדבר אל חי opens the last line. Fine marks remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:189a388366ef07e5",
+      "text_sha256": "10a4ae9bf52d78a35a73ddfdc0a00c3e12a0468ddcea12de0ba253588eb0b9c1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The bar after וכל carries over to כבוד and the last line reads חציר נבל ציצו. Some dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 24,
+      "finding_id": "hutter:a07bb26f435b79d1",
+      "text_sha256": "10a4ae9bf52d78a35a73ddfdc0a00c3e12a0468ddcea12de0ba253588eb0b9c1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The bar after וכל carries over to כבוד and the last line reads חציר נבל ציצו. Some dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:21175be1412f1a2d",
+      "text_sha256": "e01b9d4b3d3a09b9f13869dd23a3c4f7dc5a21678ea8968d09467fef2e952041",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The initial כי joins דבר and the next line starts זה הוא. The points under the verb are crowded.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 1,
+      "verse": 25,
+      "finding_id": "hutter:0df27357185a6bd4",
+      "text_sha256": "e01b9d4b3d3a09b9f13869dd23a3c4f7dc5a21678ea8968d09467fef2e952041",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The initial כי joins דבר and the next line starts זה הוא. The points under the verb are crowded.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:46c175dfb001fb71",
+      "text_sha256": "28fbbf60c06690a57cb5a290d12cec38c084551c90a563e42d569c33d36ef606",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The second line has plural endings on וחנפות ושנאות. The third begins וכל joined to מלשונות. Fine points remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "finding_id": "hutter:0a82cb57529bf9e7",
+      "text_sha256": "28fbbf60c06690a57cb5a290d12cec38c084551c90a563e42d569c33d36ef606",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The second line has plural endings on וחנפות ושנאות. The third begins וכל joined to מלשונות. Fine points remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:91a8dea6fc206922",
+      "text_sha256": "2dff63b28058ec809037ee1aba76faa613c075b860aa565f1bd78de02011fb7e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "ויונקים follows כעוללים and the last line reads תפרו ותרבו. The dots in התאוו are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "finding_id": "hutter:6f9a4818d2597c89",
+      "text_sha256": "2dff63b28058ec809037ee1aba76faa613c075b860aa565f1bd78de02011fb7e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "ויונקים follows כעוללים and the last line reads תפרו ותרבו. The dots in התאוו are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:74163d2178bc7bfb",
+      "text_sha256": "311fa3c7b0c599c61ca68724fb10995398abde35606db986172c9a21b66c9f5b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The line ends כי־טוב and יהוה stands alone before the stop. The smallest dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "finding_id": "hutter:725c35cb586704a4",
+      "text_sha256": "311fa3c7b0c599c61ca68724fb10995398abde35606db986172c9a21b66c9f5b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The line ends כי־טוב and יהוה stands alone before the stop. The smallest dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:4b752851d2092788",
+      "text_sha256": "412d96e04e9677854be2d720aac7b7ff6b1b4fb2f2cf05f5ad23c25430e9c1cf",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The second line joins אבן to החיה before הנמאסה. Fine marks in the last line remain unclear.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "finding_id": "hutter:6fc552616f4d9a81",
+      "text_sha256": "412d96e04e9677854be2d720aac7b7ff6b1b4fb2f2cf05f5ad23c25430e9c1cf",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000010.png",
+        "sha256": "b91671f846cbe7233ee1cbfded63a85a7cd58ac8018d394fb2d23eda3b72aa7c"
+      },
+      "rationale": "The second line joins אבן to החיה before הנמאסה. Fine marks in the last line remain unclear.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:4f20a6bbe608891c",
+      "text_sha256": "cb4f835c0da7e2a3e25a2c7a901b68d1f23b7334ff1823e275189f69bfa6f34b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "The print has כאבנים חיות and repeats רוח after זבחי. Some marks around תבנו are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "finding_id": "hutter:d33439eb543348b8",
+      "text_sha256": "cb4f835c0da7e2a3e25a2c7a901b68d1f23b7334ff1823e275189f69bfa6f34b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "The print has כאבנים חיות and repeats רוח after זבחי. Some marks around תבנו are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:4f1d94e2527b0f74",
+      "text_sha256": "babfbb0a68facb3b26cb2cb3bf3f1ef83ed0100166e772703c65211cb694ac8b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "אבן appears twice consecutively, as does מוסד below. The final line is לא יחיש. Vowels under מוסד remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:9f095e3273a25e7b",
+      "text_sha256": "babfbb0a68facb3b26cb2cb3bf3f1ef83ed0100166e772703c65211cb694ac8b",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "The second Hebrew line has אבן אבן and the third has מוסד מוסד. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01166.jpg",
+        "sha256": "4f5b7304991a4558d415945084952e293378a7c1b83956985b8537ee69697613"
+      }
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "finding_id": "hutter:038838a10b15d0b8",
+      "text_sha256": "babfbb0a68facb3b26cb2cb3bf3f1ef83ed0100166e772703c65211cb694ac8b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "אבן appears twice consecutively, as does מוסד below. The final line is לא יחיש. Vowels under מוסד remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:eb4362ae38263984",
+      "text_sha256": "29d2b3bf3320ff5d2bae13f696d7028a7b915021b1a73178c6b9c829720881cd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "ולכם heads the first line and אתם begins the second. The last two words are לראש פנה. Small points are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "finding_id": "hutter:5756d604d2216440",
+      "text_sha256": "29d2b3bf3320ff5d2bae13f696d7028a7b915021b1a73178c6b9c829720881cd",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "ולכם heads the first line and אתם begins the second. The last two words are לראש פנה. Small points are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:437c8e251ca871e5",
+      "text_sha256": "5c3a552603515f27f489e1781efdfe17c3a3966eb27caa6a6373a14667a1aee9",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "The second line has נגפים בדבר ולא and the last ends הוסדו. Internal dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "finding_id": "hutter:be9ad2e6f63faac8",
+      "text_sha256": "5c3a552603515f27f489e1781efdfe17c3a3966eb27caa6a6373a14667a1aee9",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "The second line has נגפים בדבר ולא and the last ends הוסדו. Internal dots are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:25862e02bb683bd5",
+      "text_sha256": "4fee9f037bb38ce7d99df010719956e81eb296beae5e561d6b650104ed890608",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "בחירי בנים precedes כהנת and the text ends שהוא פלאי. The dots over the verb before את are crowded.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "finding_id": "hutter:e67936a5c451ad00",
+      "text_sha256": "4fee9f037bb38ce7d99df010719956e81eb296beae5e561d6b650104ed890608",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000012.png",
+        "sha256": "f9929d603a8e92a44f3603b36323de530db4138579be33ba4ac55f09b2049f72"
+      },
+      "rationale": "בחירי בנים precedes כהנת and the text ends שהוא פלאי. The dots over the verb before את are crowded.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:e27757438a732a48",
+      "text_sha256": "45310bd16a5cc3cd7f58953a89204e793edf22bc089c4de2b94eadd4dcf75f94",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "Both occurrences of ועת end in tav. A long bar connects לא־עם. Points on רחמים remain faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "finding_id": "hutter:f5a463a58b997dfb",
+      "text_sha256": "45310bd16a5cc3cd7f58953a89204e793edf22bc089c4de2b94eadd4dcf75f94",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "Both occurrences of ועת end in tav. A long bar connects לא־עם. Points on רחמים remain faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:67de746a712df636",
+      "text_sha256": "6272e8f8e67bceeb69265bc41f0bfb641f1e7e92d04243a0521520ca0012cd2f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The line break joins כמו to גרים followed by ותושבים. The final line has הנלחמות. Small points are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 11,
+      "finding_id": "hutter:4348c6bb6565bf9e",
+      "text_sha256": "6272e8f8e67bceeb69265bc41f0bfb641f1e7e92d04243a0521520ca0012cd2f",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The line break joins כמו to גרים followed by ותושבים. The final line has הנלחמות. Small points are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:6ea4740e33cabea1",
+      "text_sha256": "6bb432dad46b161d9276077bb3d69d57bc161210a9934c6a1f25e0c6af521e0b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The first line ends תהי־טובה and the last begins יכבדו without a leading vav. The thin strokes in the second line are pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 12,
+      "finding_id": "hutter:8ff2973ca753bce2",
+      "text_sha256": "6bb432dad46b161d9276077bb3d69d57bc161210a9934c6a1f25e0c6af521e0b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The first line ends תהי־טובה and the last begins יכבדו without a leading vav. The thin strokes in the second line are pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:62f07d06fbd96802",
+      "text_sha256": "c9f70008ce906044663c55e71f0daf8bee4375a8e45f77f49dc02fdda96e4251",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "לפני־כל־בריאת has two visible bars. כמו לשליט occupies the last line. Some vowels are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 13,
+      "finding_id": "hutter:3535b7676e870b3e",
+      "text_sha256": "c9f70008ce906044663c55e71f0daf8bee4375a8e45f77f49dc02fdda96e4251",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "לפני־כל־בריאת has two visible bars. כמו לשליט occupies the last line. Some vowels are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:df739cae7a63e7fa",
+      "text_sha256": "b663e41a8beda827f7a6700364a2288e22d9f5ec382f1636750d91d0c342a91d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The first line ends לאשר and the next ends פועלי. The vav in עושי is visible but the dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 14,
+      "finding_id": "hutter:97fe861b181f0222",
+      "text_sha256": "b663e41a8beda827f7a6700364a2288e22d9f5ec382f1636750d91d0c342a91d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The first line ends לאשר and the next ends פועלי. The vav in עושי is visible but the dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:6a27610e241cbef8",
+      "text_sha256": "f74b47e187f8ca11eaeec68294d94124bbc59192e6077caa07a6d50159596eef",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The second line reads תעשו טובה ותחסמו with את carried to שגגת below. Fine dots remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 15,
+      "finding_id": "hutter:a6721d390e3a9f9a",
+      "text_sha256": "f74b47e187f8ca11eaeec68294d94124bbc59192e6077caa07a6d50159596eef",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000014.png",
+        "sha256": "822dbe61ad0c4fb9b840e3d902bd72d0c176de2b86452b874d0a5b9246fc2af2"
+      },
+      "rationale": "The second line reads תעשו טובה ותחסמו with את carried to שגגת below. Fine dots remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:6cd7baf05d4dde83",
+      "text_sha256": "b2d942cc843f5c47a5fbcd8f2fda1d9200edee72fe224d2cdf4296d0574ca80a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "The opening joins כבני־החרים and the next line begins יש־להם. The small marks under החפשה are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 16,
+      "finding_id": "hutter:44f6efcb06c75acc",
+      "text_sha256": "b2d942cc843f5c47a5fbcd8f2fda1d9200edee72fe224d2cdf4296d0574ca80a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "The opening joins כבני־החרים and the next line begins יש־להם. The small marks under החפשה are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:f368e4c20d394861",
+      "text_sha256": "a126b51582d772d0b46b6cc0e14910b479116c755e9dc5f992044b7c399fdf0b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "A bar follows את at the line break before האחוה. כבדו appears twice. Some dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 17,
+      "finding_id": "hutter:74dd226075504dd8",
+      "text_sha256": "a126b51582d772d0b46b6cc0e14910b479116c755e9dc5f992044b7c399fdf0b",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "A bar follows את at the line break before האחוה. כבדו appears twice. Some dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:c2752088b8fd062b",
+      "text_sha256": "9f4050ee59110c12ec92e2173a8cf78e323235f0f2b8420e53ae46ceb884d469",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "לפני is printed three times, including before טובים at the break. Fine points on עוי are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 18,
+      "finding_id": "hutter:32d8068a9c06569d",
+      "text_sha256": "9f4050ee59110c12ec92e2173a8cf78e323235f0f2b8420e53ae46ceb884d469",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "לפני is printed three times, including before טובים at the break. Fine points on עוי are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:18c81ca6c8eae3b9",
+      "text_sha256": "5e2043d5485095153809ed548195f1af67ae80cd7fd02f1d718873634842a7bb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "כי־תחנה opens the verse. יגון precedes בעבור דעת אלהים. The final two words are pale and their points remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 19,
+      "finding_id": "hutter:6adae55e154ee2e7",
+      "text_sha256": "5e2043d5485095153809ed548195f1af67ae80cd7fd02f1d718873634842a7bb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "כי־תחנה opens the verse. יגון precedes בעבור דעת אלהים. The final two words are pale and their points remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:95a35c35e39a44da",
+      "text_sha256": "f04c6f85c4fdfcd4d893a7ae44a4a5482ddbd9a9059d6c194242c28de8e3affd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "The second line includes באגרף בפניכם and a repeated verb occurs after ותענו. The doubled letters and their points need review.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 20,
+      "finding_id": "hutter:86cc7028af4de81d",
+      "text_sha256": "f04c6f85c4fdfcd4d893a7ae44a4a5482ddbd9a9059d6c194242c28de8e3affd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "The second line includes באגרף בפניכם and a repeated verb occurs after ותענו. The doubled letters and their points need review.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:3cf3380dc833e568",
+      "text_sha256": "9b9894d58c012a38e3979ab3cd8404f8672fe03dd560feb31471c859ca6581ac",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "The print joins כי to לזאת and again to המשיח across lines. השאיר has no initial vav. Some dots are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 21,
+      "finding_id": "hutter:4757f2d2a291ba26",
+      "text_sha256": "9b9894d58c012a38e3979ab3cd8404f8672fe03dd560feb31471c859ca6581ac",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000016.png",
+        "sha256": "e90c60d568b01e93fc5ae3ecfdf102470a7ae57a2fa6bd50eec215cf5115ea88"
+      },
+      "rationale": "The print joins כי to לזאת and again to המשיח across lines. השאיר has no initial vav. Some dots are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:5ba458ae8e47f6dd",
+      "text_sha256": "2aa1f8bbe8f7ae9d6a6d1981f2f2b6def818c6c20a5b3115dad4363908ed3d7f",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "The second line ends בפיו followed by a stop. The consonants agree but fine points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 22,
+      "finding_id": "hutter:75aa8785c31f8ce0",
+      "text_sha256": "2aa1f8bbe8f7ae9d6a6d1981f2f2b6def818c6c20a5b3115dad4363908ed3d7f",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "The second line ends בפיו followed by a stop. The consonants agree but fine points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:af3c78b9f9de114b",
+      "text_sha256": "bbb936176284d4face2b1f9a3327ea45a12b79f46bf573e371f9a8c4550ffe8a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "The first line pairs נגער with גער and the second has כי־נתן לשופט. The upper dots are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 23,
+      "finding_id": "hutter:3479549f016b60c1",
+      "text_sha256": "bbb936176284d4face2b1f9a3327ea45a12b79f46bf573e371f9a8c4550ffe8a",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "The first line pairs נגער with גער and the second has כי־נתן לשופט. The upper dots are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 24,
+      "finding_id": "hutter:5c6560aa5670438c",
+      "text_sha256": "62b16ece5ecb32ea3f9203f51d88b03728a81e2d498745e9627339cd3099e7ce",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "Two bars link כי־את־חטאתינו and another joins על־העץ. The dots on ובחברתו are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 24,
+      "finding_id": "hutter:97213d18eabe05f6",
+      "text_sha256": "62b16ece5ecb32ea3f9203f51d88b03728a81e2d498745e9627339cd3099e7ce",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "Two bars link כי־את־חטאתינו and another joins על־העץ. The dots on ובחברתו are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 25,
+      "finding_id": "hutter:f62a6ee3b8290ad2",
+      "text_sha256": "47156e6b3493aeb4d4355dde8fe9a56c3d536c34f280d74cd5bfceacc75bf842",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "תועה follows כצאן and ומעת starts the second line. The verb before אל is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 2,
+      "verse": 25,
+      "finding_id": "hutter:d35eb74a6e50367b",
+      "text_sha256": "47156e6b3493aeb4d4355dde8fe9a56c3d536c34f280d74cd5bfceacc75bf842",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "תועה follows כצאן and ומעת starts the second line. The verb before אל is pale. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:b3a8b0e5523f49da",
+      "text_sha256": "71694ba625e349a650ebeb930ad14935512ec4859b3c6d9d90b1edbbcd6a62d0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "לבני joins אישיהן and גם follows אם at the left. The final line reads יבצעו. The suffix points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "finding_id": "hutter:7fdf0d898e3efbb2",
+      "text_sha256": "71694ba625e349a650ebeb930ad14935512ec4859b3c6d9d90b1edbbcd6a62d0",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "לבני joins אישיהן and גם follows אם at the left. The final line reads יבצעו. The suffix points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:3f995c3faaedce17",
+      "text_sha256": "272d6c9fbbf3afb022bfb6e70c82a673407bfdef49e9904ceb716a1f7efd964e",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "The first line separates את from הליכתכן before אשר. The vowel dots at the end are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "finding_id": "hutter:1831f9badad78a32",
+      "text_sha256": "272d6c9fbbf3afb022bfb6e70c82a673407bfdef49e9904ceb716a1f7efd964e",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000018.png",
+        "sha256": "a570dac1b5c0b72ffe053a14100788ce03012f8d5a9f8c6ea546cf652c47b295"
+      },
+      "rationale": "The first line separates את from הליכתכן before אשר. The vowel dots at the end are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:16d314577685a626",
+      "text_sha256": "96e75865d1d6dc1617a96017ea1024c9c0880759e0be3d3aec5014acd6660875",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "The last line joins או to בלבושים followed by יופים. The last noun has faint points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "finding_id": "hutter:fdbbd0c15763d55e",
+      "text_sha256": "96e75865d1d6dc1617a96017ea1024c9c0880759e0be3d3aec5014acd6660875",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "The last line joins או to בלבושים followed by יופים. The last noun has faint points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:a9baf3f9dbcc71f6",
+      "text_sha256": "8a8e6602072093435306d5518df3f41dfe7769856c0c1e885ae08fe8fdbf377a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "The middle line has לב יהדר בהדרת רוח. The next line reads ענוה ונעימה. Internal dots remain weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "finding_id": "hutter:e629b7a630e86e46",
+      "text_sha256": "8a8e6602072093435306d5518df3f41dfe7769856c0c1e885ae08fe8fdbf377a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "The middle line has לב יהדר בהדרת רוח. The next line reads ענוה ונעימה. Internal dots remain weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:76f81156be49b196",
+      "text_sha256": "795dd9815dfb1fcdf413c72313e33495375392ca43964bc0e6f20ea5e9093fac",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "מלפנים appears once and לפני is at the end of the third line. Fine points in המשברות are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "finding_id": "hutter:eeeebba608a84b92",
+      "text_sha256": "795dd9815dfb1fcdf413c72313e33495375392ca43964bc0e6f20ea5e9093fac",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "מלפנים appears once and לפני is at the end of the third line. Fine points in המשברות are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:a72fee0b389751db",
+      "text_sha256": "b77c18750db65a5d0257c56f2591e04e0ff283fcd3780ebecbe8a8c3954ba372",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "The third line has בנותיה היטב לעשות and the final one joins ולא to ליראה. Some letters in the first suffix are weak. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "finding_id": "hutter:30a622555593d57b",
+      "text_sha256": "b77c18750db65a5d0257c56f2591e04e0ff283fcd3780ebecbe8a8c3954ba372",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "The third line has בנותיה היטב לעשות and the final one joins ולא to ליראה. Some letters in the first suffix are weak. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "finding_id": "hutter:8f1b898482681cca",
+      "text_sha256": "cd70c05c9e2e09afc7a6ba4e2fa5b8d9170f60930fe0c9ecab3c3257e75a4c3a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000020.png",
+        "sha256": "23ab9d0c8dbd61f0aab41d5c5e9264ce02f61fa1d2149e50c7feed68f0fab8ea"
+      },
+      "rationale": "The third line ends יחד וגם כמו and the fourth begins לבנות נחלת תחנת חיים. The final verb is faint. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:50468d808053e120",
+      "text_sha256": "57f7555b42c5caea0bfe0969eff37146045b7551307b31423ff203b2b51a9dc7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "The second line includes ברוח אחת and the third joins אהבי־האחוה before אנשי חסד. The smallest dots remain unclear.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "finding_id": "hutter:4c03468feb214611",
+      "text_sha256": "57f7555b42c5caea0bfe0969eff37146045b7551307b31423ff203b2b51a9dc7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "The second line includes ברוח אחת and the third joins אהבי־האחוה before אנשי חסד. The smallest dots remain unclear.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:44ed673ec20076c1",
+      "text_sha256": "323db80dab5dcdfd1acca2882e119af6a6a81863ec059fff660f0ee38e649c2c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "The second line ends ולהפך and the next reads מברכים לא מאררים ותדעו. Some points are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "finding_id": "hutter:4b1f99c158827fef",
+      "text_sha256": "323db80dab5dcdfd1acca2882e119af6a6a81863ec059fff660f0ee38e649c2c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "The second line ends ולהפך and the next reads מברכים לא מאררים ותדעו. Some points are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:eb159d0cafcbde29",
+      "text_sha256": "074dbcbef5b56f9b3e1228d123788cb8291ed48ef3fba9a89ed289b10c495556",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "The linked כי־מי־האיש precedes החפץ חיים and the next line starts אוהב ימים. The fine points are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "finding_id": "hutter:29f23f9b2a863e83",
+      "text_sha256": "074dbcbef5b56f9b3e1228d123788cb8291ed48ef3fba9a89ed289b10c495556",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "The linked כי־מי־האיש precedes החפץ חיים and the next line starts אוהב ימים. The fine points are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 11,
+      "finding_id": "hutter:2f4d52871e3b9fec",
+      "text_sha256": "b859b1a579d409ac18f4f0ee6f7676b25d45654ddfe8c037158e6e389236ff6d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "The upper line ends יבקש before שלום וירדפהו. Dots over the final word remain faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:0aebbd9ca50df63d",
+      "text_sha256": "b6680815706d6547881fd0227ea30a6eee3bbbd0c2f8bff27d6560d2643f2b4d",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "Bars join כי־עיני and אל־צדיקים. The last line has בעושי with a vav. Some marks remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 12,
+      "finding_id": "hutter:0d61f7d86886f8bd",
+      "text_sha256": "b6680815706d6547881fd0227ea30a6eee3bbbd0c2f8bff27d6560d2643f2b4d",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "Bars join כי־עיני and אל־צדיקים. The last line has בעושי with a vav. Some marks remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:7950132c9ad2d696",
+      "text_sha256": "8529bedb7510a9bbf5a733d9707d882f9e80d5c3fac7bf2b298d6c5f1f132686",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "A bar joins ומי to the verb and another joins אם־תדמו. The first verb has uneven inking. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 13,
+      "finding_id": "hutter:6ae6f50751f5a63e",
+      "text_sha256": "8529bedb7510a9bbf5a733d9707d882f9e80d5c3fac7bf2b298d6c5f1f132686",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "A bar joins ומי to the verb and another joins אם־תדמו. The first verb has uneven inking. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:1776e38486713d4c",
+      "text_sha256": "3d711e016633094ecf434992c3e7ca6679fd3df9aa083701c428001651992997",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "תענו follows ואם and the last line reads ולא־תחתו. Fine dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 14,
+      "finding_id": "hutter:1deee657a4ccf52c",
+      "text_sha256": "3d711e016633094ecf434992c3e7ca6679fd3df9aa083701c428001651992997",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000022.png",
+        "sha256": "31482315ed690e88d73c7121411c092bbca8ebc252c790fe4dc35ebf295bbf8b"
+      },
+      "rationale": "תענו follows ואם and the last line reads ולא־תחתו. Fine dots are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:d013770ed6f6c49f",
+      "text_sha256": "faab4aa1c8d2ecf190042f973353176e79fdc267896096e0f4814c708568b221",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000024.png",
+        "sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b"
+      },
+      "rationale": "את carries to המשיח and the next line ends והייתם. A final bar joins על to אמונתכם. The middle points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 15,
+      "finding_id": "hutter:fc2d006734cb2ff2",
+      "text_sha256": "faab4aa1c8d2ecf190042f973353176e79fdc267896096e0f4814c708568b221",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000024.png",
+        "sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b"
+      },
+      "rationale": "את carries to המשיח and the next line ends והייתם. A final bar joins על to אמונתכם. The middle points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 16,
+      "finding_id": "hutter:a4a70c1cace8d693",
+      "text_sha256": "dd886d34e4b1f74d8335b1f9388d0b4b200560d5fcb32bf9069c67de7ff7da94",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000024.png",
+        "sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b"
+      },
+      "rationale": "יהי־לכם leads to מדע טוב. The fourth line starts יכלמון המה and ends עקבותכם. The crowded middle letters are weak. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:9b3c0ef70927715a",
+      "text_sha256": "6d2e2183640383024583ccc4f72bc7441f5c35396c36d1a1f9f9aa4428653c68",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000024.png",
+        "sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b"
+      },
+      "rationale": "Parentheses enclose אם רצה ירצה אלהים. The last line starts לענות. Its inner marks are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 17,
+      "finding_id": "hutter:b63dcf6cd3e5e18d",
+      "text_sha256": "6d2e2183640383024583ccc4f72bc7441f5c35396c36d1a1f9f9aa4428653c68",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000024.png",
+        "sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b"
+      },
+      "rationale": "Parentheses enclose אם רצה ירצה אלהים. The last line starts לענות. Its inner marks are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 18,
+      "finding_id": "hutter:cafe0c8fbbdcb5e0",
+      "text_sha256": "e9ea01a50900c059dbf594c01cea2d2cf0e6d6fc1a503ba99f31988d5889d23a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000024.png",
+        "sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b"
+      },
+      "rationale": "מחולל מפשעינו מדכא spans the second line and the fourth has אתנו. The long noun following מדכא has faint strokes. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "finding_id": "hutter:731b13f9ebbca9f4",
+      "text_sha256": "1963d0b1a903eccd76c3c162313b8997ceb0b570afe8bab0c5ff151ac2ff3e08",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000024.png",
+        "sha256": "fb69ecf4fda7b73dd9ddd8b148d61138edc4ebd9fa5ddc6835ac38d13996e32b"
+      },
+      "rationale": "The first line ends גם־את־רוחות and הלוך precedes the final verb. The middle noun and dots remain faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:2b3777013e0dd6bd",
+      "text_sha256": "aeadb3cafaa2e9c7f50d6b049a998be4f804eaa7e1dc06dc5866b81bc0025f26",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "The second line ends את־אפו and the fourth has מעטות והוא אך שמונה. Fine dots remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 20,
+      "finding_id": "hutter:f0f145dd56710fba",
+      "text_sha256": "aeadb3cafaa2e9c7f50d6b049a998be4f804eaa7e1dc06dc5866b81bc0025f26",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "The second line ends את־אפו and the fourth has מעטות והוא אך שמונה. Fine dots remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:cbdb706b5100add2",
+      "text_sha256": "d910e3d7d6caf0d1f69a396a6bbc5f9a04e400c4f36e0e1b9cc594af9854bcdd",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "וכה בדמות עת גם אתנו fills the opening line. מעלינו is a single word before את־טמאת. The points before מדע are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 21,
+      "finding_id": "hutter:d9317072bd18054d",
+      "text_sha256": "d910e3d7d6caf0d1f69a396a6bbc5f9a04e400c4f36e0e1b9cc594af9854bcdd",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "וכה בדמות עת גם אתנו fills the opening line. מעלינו is a single word before את־טמאת. The points before מדע are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:d821915b42331762",
+      "text_sha256": "b3819fd164b6eb5c9fe2deeb132f81ac599be434183b19341660a17e73827e2a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "ובעלותו begins the verse and ונכנעו לפניו follows יהוה. The last line has three plural nouns with faint dots.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 3,
+      "verse": 22,
+      "finding_id": "hutter:6b647826a7787538",
+      "text_sha256": "b3819fd164b6eb5c9fe2deeb132f81ac599be434183b19341660a17e73827e2a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "ובעלותו begins the verse and ונכנעו לפניו follows יהוה. The last line has three plural nouns with faint dots.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:a6b8d8c410292455",
+      "text_sha256": "803f2741b5e6c932098d7621eb70ae5aeccdb79f66e45bd0e5a80c0a723a11df",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "The initial word is ואם and the next line shows תחגרו במחשבה. The third line has two forms of ענה with weak points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "finding_id": "hutter:1ed5d6e711dfc661",
+      "text_sha256": "803f2741b5e6c932098d7621eb70ae5aeccdb79f66e45bd0e5a80c0a723a11df",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "The initial word is ואם and the next line shows תחגרו במחשבה. The third line has two forms of ענה with weak points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:b5a3e93d2a4ec2f1",
+      "text_sha256": "4c86a2f04b03a04f6de0fee005154e8009ee65b5ffdb894ac7096e507f1ffbd7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "בני carries to אדם and the next line reads כי־אם לרצון אלהים. The final joined phrase has small marks.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "finding_id": "hutter:9be640e8377ba3d8",
+      "text_sha256": "4c86a2f04b03a04f6de0fee005154e8009ee65b5ffdb894ac7096e507f1ffbd7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000026.png",
+        "sha256": "579c9f07d5140995bd3534862e5bd1112f332382c42fc80bfa6426b18d062191"
+      },
+      "rationale": "בני carries to אדם and the next line reads כי־אם לרצון אלהים. The final joined phrase has small marks.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:311a1ba8718cc178",
+      "text_sha256": "4c57c56590db8e5e3b837adebd9785c747fa5e1c4741b1746efc594236a44cb6",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "The third line contains בתאות נפשם and the fourth has בשכרון במשתות. Dots in the first word of line three are crowded.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "finding_id": "hutter:d9f7fd0b696ceb22",
+      "text_sha256": "4c57c56590db8e5e3b837adebd9785c747fa5e1c4741b1746efc594236a44cb6",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "The third line contains בתאות נפשם and the fourth has בשכרון במשתות. Dots in the first word of line three are crowded.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:047d906870e3ce6d",
+      "text_sha256": "22187a9d533b61002d53acc45d4e23df2c69194918bf6d84f64f965a73115e38",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "אל־הבל precedes זלותם and the last line reads מקללים אתכם. Some upper marks are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "finding_id": "hutter:43786bf996d2e5b1",
+      "text_sha256": "22187a9d533b61002d53acc45d4e23df2c69194918bf6d84f64f965a73115e38",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "אל־הבל precedes זלותם and the last line reads מקללים אתכם. Some upper marks are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:8e4f3f123e6a291a",
+      "text_sha256": "22ea83f93fd9db9cd0ea845e80d2f3d46715f75700aed55d34e0fcbb02c105c2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "The first line has ישיבו and the lower one pairs את־החיים with ואת־המתים. Tiny dots remain weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "finding_id": "hutter:d592a6b9874efc78",
+      "text_sha256": "22ea83f93fd9db9cd0ea845e80d2f3d46715f75700aed55d34e0fcbb02c105c2",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "The first line has ישיבו and the lower one pairs את־החיים with ואת־המתים. Tiny dots remain weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "finding_id": "hutter:b5631f5db83e7a06",
+      "text_sha256": "d5e3a32bdd4404322f4238fdfaf34b410f6f0c24dbf34165e1bfdd66b99e3a92",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "The top line ends את־מתים and the last reads בבשר ויחיו כאלהים ברוח. The first letter of כאלהים has faint ink. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:8ca64be850ca95cd",
+      "text_sha256": "53c71e83554fab1916196a50420f20a7fa9ef91f82ea5566864aef388953e532",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "וסוף begins the upper line and לתפלות ends the lower one. Some dots under התבוננו remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "finding_id": "hutter:ed26f6c2a5f327f4",
+      "text_sha256": "53c71e83554fab1916196a50420f20a7fa9ef91f82ea5566864aef388953e532",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "וסוף begins the upper line and לתפלות ends the lower one. Some dots under התבוננו remain indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:c7da08b90710c27c",
+      "text_sha256": "b1a9dbdc3ed2a973e175b3064688669081e88efcf5f039fa809b85cfab8045b8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "A bar after את continues to אהבת and another joins כי־האהבה. The letters after אהבת have thin strokes. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "finding_id": "hutter:4dfddbf2ca576ed2",
+      "text_sha256": "b1a9dbdc3ed2a973e175b3064688669081e88efcf5f039fa809b85cfab8045b8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000028.png",
+        "sha256": "3b3391ce4b6e83cd700f81242b871371990a876751b850ff7ad532adfe9d3e6e"
+      },
+      "rationale": "A bar after את continues to אהבת and another joins כי־האהבה. The letters after אהבת have thin strokes. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:3cf81a167e4e250f",
+      "text_sha256": "7c11ab703e81f8a226078a368c593c181ce6d3ae0d38029e5887ac8921ec5ae2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "The first line ends את־גרו and the second joins בלתי to תלונה. Dots on the suffix are uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "finding_id": "hutter:873508c9a411773b",
+      "text_sha256": "7c11ab703e81f8a226078a368c593c181ce6d3ae0d38029e5887ac8921ec5ae2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "The first line ends את־גרו and the second joins בלתי to תלונה. Dots on the suffix are uneven.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:ac8d92d140495822",
+      "text_sha256": "650acc866c9b53bcdd2843202a52249aff416b748fc3bc097ed629d598a0d0bb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "איש is repeated. את carries to תחנתו and כבעלי carries to בתים. Small dots are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:99443e2536940bda",
+      "text_sha256": "650acc866c9b53bcdd2843202a52249aff416b748fc3bc097ed629d598a0d0bb",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "The print repeats איש איש on Hebrew line 1. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01184.jpg",
+        "sha256": "66973125263560872179068c664345f8307cbdcc7e0ed0501c62d5285f81f144"
+      }
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "finding_id": "hutter:bb46e52846ac282e",
+      "text_sha256": "650acc866c9b53bcdd2843202a52249aff416b748fc3bc097ed629d598a0d0bb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "איש is repeated. את carries to תחנתו and כבעלי carries to בתים. Small dots are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:37bf8a2946b5ff98",
+      "text_sha256": "177e651027afb098857b2caa6c7307d48acb39b286e96a0c43805e80e4054d7b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "מכלכל closes the third line and והגבורה follows הכבוד in the sixth. Fine dots remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "finding_id": "hutter:614b2f7ed1c55e95",
+      "text_sha256": "177e651027afb098857b2caa6c7307d48acb39b286e96a0c43805e80e4054d7b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "מכלכל closes the third line and והגבורה follows הכבוד in the sixth. Fine dots remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:247ef7d0d442c378",
+      "text_sha256": "a07c4c15f47c3dd32275b0455e4c7b10fa0d482aed1f6f1d9a3da5ef5b6ff83a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "The upper bar continues to השרפון. Parentheses enclose אשר אל־מסה היתה לכם. The first noun has faint dots.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "finding_id": "hutter:cc82ea604f920259",
+      "text_sha256": "a07c4c15f47c3dd32275b0455e4c7b10fa0d482aed1f6f1d9a3da5ef5b6ff83a",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "The upper bar continues to השרפון. Parentheses enclose אשר אל־מסה היתה לכם. The first noun has faint dots.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:db76d7c9ecc60575",
+      "text_sha256": "578bfd6ed61c35a03d382c3614357521be14de72592c107cc7bd81ecc20144f8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "עם precedes ענות המשיח and the last line contains לעלוז. Fine marks around כהתחברכם are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "finding_id": "hutter:fb2e8f3cae652d7b",
+      "text_sha256": "578bfd6ed61c35a03d382c3614357521be14de72592c107cc7bd81ecc20144f8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000030.png",
+        "sha256": "7c285d4f5db8440f8402b4993dd42fc68102590bb0636191cecc42ba50d1fec9"
+      },
+      "rationale": "עם precedes ענות המשיח and the last line contains לעלוז. Fine marks around כהתחברכם are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:27c44091fb9b30c0",
+      "text_sha256": "6c7e97ef4b229bb43cedd901f986ae9f0c67073186eac77b5233cb94eed28746",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The first line joins על־שם and the third has כי־באלה. The upper dots on the opening verb are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "finding_id": "hutter:8663e9d319866296",
+      "text_sha256": "6c7e97ef4b229bb43cedd901f986ae9f0c67073186eac77b5233cb94eed28746",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The first line joins על־שם and the third has כי־באלה. The upper dots on the opening verb are indistinct.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:d940aa73a7079948",
+      "text_sha256": "988b4d4ad39acb0f7b191bbac3d1462bf34b1ae6bc630157e7ea24801a1db2e8",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The third line opens כמבקש כהנת אחר following a suspended או. The final word has faint points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "finding_id": "hutter:bf4a34504c059c65",
+      "text_sha256": "988b4d4ad39acb0f7b191bbac3d1462bf34b1ae6bc630157e7ea24801a1db2e8",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The third line opens כמבקש כהנת אחר following a suspended או. The final word has faint points.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:1245b608ce882546",
+      "text_sha256": "5ec8950e76af5423e71e8394057cde0ae56a9f91b91ff38f2ab651fc2fa6adcb",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "כנוצרי precedes לא־יבוש and the final line reads בחלק הזה. Some internal dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "finding_id": "hutter:cde1533c71ff5809",
+      "text_sha256": "5ec8950e76af5423e71e8394057cde0ae56a9f91b91ff38f2ab651fc2fa6adcb",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "כנוצרי precedes לא־יבוש and the final line reads בחלק הזה. Some internal dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:da9ce374a6238eca",
+      "text_sha256": "c8491b99c4a81cdb6e59580ec739a0a8058f017a2ada833e5f8a51539787966a",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The opening chain ends להחל before משפט and the third line starts ממנו. Fine marks remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "finding_id": "hutter:6def904b58beabbd",
+      "text_sha256": "c8491b99c4a81cdb6e59580ec739a0a8058f017a2ada833e5f8a51539787966a",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The opening chain ends להחל before משפט and the third line starts ממנו. Fine marks remain uncertain.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:e283444c99733ee3",
+      "text_sha256": "8bdaf13a01b7209777772665d6a0dc307783de82f4df3e5f2d49c7beb9a392e0",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "A bar after אף links across the line break to כי־רשע. The small points below ישלם are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "finding_id": "hutter:74acde2efb869c4a",
+      "text_sha256": "8bdaf13a01b7209777772665d6a0dc307783de82f4df3e5f2d49c7beb9a392e0",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "A bar after אף links across the line break to כי־רשע. The small points below ישלם are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:447cb3983ca481d6",
+      "text_sha256": "c9293e1fd1929eb3b4f7b0bbdf746794b698902c58c3da592f512b9526273c17",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The middle line supplies אל־בורא נאמן יפקידו before את־נפשם. The points after אל are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "finding_id": "hutter:7175363dfc6f5435",
+      "text_sha256": "c9293e1fd1929eb3b4f7b0bbdf746794b698902c58c3da592f512b9526273c17",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000032.png",
+        "sha256": "5267bfa4fc0c34d1c6b350a1f69caca0720710f5ca256871efb1a5b0c4369bc7"
+      },
+      "rationale": "The middle line supplies אל־בורא נאמן יפקידו before את־נפשם. The points after אל are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:8e469200c69fa2b3",
+      "text_sha256": "23f1c36699f621bc0c55fb19950c1b26798b76e2c3e9e8ed744a6e2359626de2",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "לזקנים opens the verse. ועד precedes תמרורי המשיח. The repeated kaf strokes after זקן need review. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 1,
+      "finding_id": "hutter:49933aafe497f257",
+      "text_sha256": "23f1c36699f621bc0c55fb19950c1b26798b76e2c3e9e8ed744a6e2359626de2",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "לזקנים opens the verse. ועד precedes תמרורי המשיח. The repeated kaf strokes after זקן need review. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:380730512661df00",
+      "text_sha256": "aafae5bbcd3fe0b74443fbcf152956e6ed4b1470a0b48e37d224ba5c5dca36a1",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "The third line has ברגז כי־אם ברוח נדיבה and the next has לבצוע בצע. Some points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 2,
+      "finding_id": "hutter:1830c59deb4552de",
+      "text_sha256": "aafae5bbcd3fe0b74443fbcf152956e6ed4b1470a0b48e37d224ba5c5dca36a1",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "The third line has ברגז כי־אם ברוח נדיבה and the next has לבצוע בצע. Some points are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:3e22dcb7cb37d38a",
+      "text_sha256": "e5a9f18de97e4ce6ab2d580fd1f805492cd7e6b9a68754efcacad2983dd81979",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "The first line ends על־הגורלות and the second ends לצורות in the plural. The marks under the verb are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 3,
+      "finding_id": "hutter:596945ec88eec0ac",
+      "text_sha256": "e5a9f18de97e4ce6ab2d580fd1f805492cd7e6b9a68754efcacad2983dd81979",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "The first line ends על־הגורלות and the second ends לצורות in the plural. The marks under the verb are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:33d06d5d9c21e4dc",
+      "text_sha256": "46df7a32a19ef839bd8d32a61ea69655a066ca2a67237e21d6abcb641f54c7ea",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "ראש הרועים appears at the end of line one and לא is followed by תיבש on its own line. Inner dots remain pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 4,
+      "finding_id": "hutter:f981dff82cd7ef89",
+      "text_sha256": "46df7a32a19ef839bd8d32a61ea69655a066ca2a67237e21d6abcb641f54c7ea",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "ראש הרועים appears at the end of line one and לא is followed by תיבש on its own line. Inner dots remain pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:17027bbb6861dc1f",
+      "text_sha256": "fd732eea7a03c77946fc3cd42738b4814938b85cdd13f6079bf1f0f9cfc3e347",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "הכנעו appears twice and the next line has ותלבישו את ענוה. יתן and חן are separate. Fine points remain weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 5,
+      "finding_id": "hutter:2912c14f94fbe073",
+      "text_sha256": "fd732eea7a03c77946fc3cd42738b4814938b85cdd13f6079bf1f0f9cfc3e347",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000034.png",
+        "sha256": "705483a5b381b1a319c261d29d81d14f349d07989429d7c76734781777e3590b"
+      },
+      "rationale": "הכנעו appears twice and the next line has ותלבישו את ענוה. יתן and חן are separate. Fine points remain weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:17dfa8909e036025",
+      "text_sha256": "d605e79745f11faf81d76ffff05a517e853d1741f62bbbb99fc348317e130c9b",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "יד joins אלהים at the break and למען joins יגביה. The final he has faint pointing.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 6,
+      "finding_id": "hutter:f46554f3c55dfb26",
+      "text_sha256": "d605e79745f11faf81d76ffff05a517e853d1741f62bbbb99fc348317e130c9b",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "יד joins אלהים at the break and למען joins יגביה. The final he has faint pointing.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:a9115a6c09fc2551",
+      "text_sha256": "af6e71e0e538f07ce4e5532b6cd159eb31de316d31144cb5a2431548cce30b66",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "The first line reads את־יהבכם and a bar after על continues to יהוה. Points around יהבכם are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 7,
+      "finding_id": "hutter:08735ade37466055",
+      "text_sha256": "af6e71e0e538f07ce4e5532b6cd159eb31de316d31144cb5a2431548cce30b66",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "The first line reads את־יהבכם and a bar after על continues to יהוה. Points around יהבכם are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:a460bd953a877348",
+      "text_sha256": "bdd6e27c3c2e785c2c2263f4f94c006998b4b64725114263d5036253fa1ef77c",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "The second line has מתהלך כאריה שואג and the third joins את־מי־יבלע. The fine marks are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 8,
+      "finding_id": "hutter:b8f8e25a478de3bf",
+      "text_sha256": "bdd6e27c3c2e785c2c2263f4f94c006998b4b64725114263d5036253fa1ef77c",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "The second line has מתהלך כאריה שואג and the third joins את־מי־יבלע. The fine marks are faint.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 9,
+      "finding_id": "hutter:250eac406922e15d",
+      "text_sha256": "b21593cc9378ba4499fe5597e981d379c56a7935a4838ebf4c5704b9589d15f3",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "The middle lines read וידעתם כי־חרוני יהוה and כאלה עברו על־חברי. The final phrase ending in לכלות is too crowded to restore. The pointing remains unverified.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:6f9b52a76425f878",
+      "text_sha256": "c3c9f9da638dbb59f611d7947a2f12231dcccf3b51054e8d5508afb23ae1a153",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "מעט appears at the end of one line and again at the start of the next. The lower line ends ליסוד. Internal points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:160fafce0fb84e89",
+      "text_sha256": "c3c9f9da638dbb59f611d7947a2f12231dcccf3b51054e8d5508afb23ae1a153",
+      "error_class": "possible_duplicated_word",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "The print repeats מעט מעט across Hebrew lines 3 and 4. This check covers the repetition only.",
+      "disposition": "verified_current",
+      "mdz": {
+        "page": "01190.jpg",
+        "sha256": "e213cbc1b516eaec0fda8376c21ca5113fbaef84e3e68d9228e77d965f97f3a3"
+      }
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "finding_id": "hutter:6d606e6eafdefa6b",
+      "text_sha256": "c3c9f9da638dbb59f611d7947a2f12231dcccf3b51054e8d5508afb23ae1a153",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000036.png",
+        "sha256": "ff5b3f5aea8c6d2456e2920f4171194b625472cbd22ed7cf73100ce64dcd6563"
+      },
+      "rationale": "מעט appears at the end of one line and again at the start of the next. The lower line ends ליסוד. Internal points are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:2cfd392df23753b8",
+      "text_sha256": "25f8975d4ccb5ca796b4aa71385bc1b23e62d29918c4a55ce84ee1a0ad20de76",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000038.png",
+        "sha256": "2ba8434413d46e763fe7baf2177f1a9c68d8096793829f76dac86a27ea60b746"
+      },
+      "rationale": "A bar joins ביד to סלונוס. מתחנן מעיד ומתודה follows אליכם and the last line has קמתם בה. The name points are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 12,
+      "finding_id": "hutter:e5a822c941b4b918",
+      "text_sha256": "25f8975d4ccb5ca796b4aa71385bc1b23e62d29918c4a55ce84ee1a0ad20de76",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000038.png",
+        "sha256": "2ba8434413d46e763fe7baf2177f1a9c68d8096793829f76dac86a27ea60b746"
+      },
+      "rationale": "A bar joins ביד to סלונוס. מתחנן מעיד ומתודה follows אליכם and the last line has קמתם בה. The name points are weak.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:6d469d13a4b9bbe4",
+      "text_sha256": "6b77ca81606a6789c0701c14c2b5365c17bd53c3006a0db768c5b3e65a13eee7",
+      "error_class": "pointing_unverified",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000038.png",
+        "sha256": "2ba8434413d46e763fe7baf2177f1a9c68d8096793829f76dac86a27ea60b746"
+      },
+      "rationale": "The opening ends in he and עדת precedes הבחירים. ומרקוס ends the next line. Some dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 13,
+      "finding_id": "hutter:45455d9bc344d3d3",
+      "text_sha256": "6b77ca81606a6789c0701c14c2b5365c17bd53c3006a0db768c5b3e65a13eee7",
+      "error_class": "ocr_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000038.png",
+        "sha256": "2ba8434413d46e763fe7baf2177f1a9c68d8096793829f76dac86a27ea60b746"
+      },
+      "rationale": "The opening ends in he and עדת precedes הבחירים. ומרקוס ends the next line. Some dots are pale.",
+      "disposition": "blocked"
+    },
+    {
+      "chapter": 5,
+      "verse": 14,
+      "finding_id": "hutter:d93128a279673204",
+      "text_sha256": "092cc9b8822bf60809b4ebb1f1f6fde6969785bc727b9bc3447d7bb80f30f1fa",
+      "error_class": "pointing_punctuation_or_segmentation_disagreement",
+      "reviewer": "Codex (Codex-reviewed)",
+      "image": {
+        "path": "hebrew/peter1/000038.png",
+        "sha256": "2ba8434413d46e763fe7baf2177f1a9c68d8096793829f76dac86a27ea60b746"
+      },
+      "rationale": "The bar after את continues to רעהו and the last line ends המשיח אמן before the colophon. Tiny dots are indistinct.",
+      "disposition": "blocked"
     }
   ]
 }

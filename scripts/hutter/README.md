@@ -199,6 +199,49 @@ The 2 John crops on Hugging Face predate the #411 crop overrides. Until they
 are regenerated and the index revision moves, `--fetch john2` replaces the local
 crops cut from the current manifest with the old ones.
 
+### Sharper scans for #157
+
+The [Bayerische Staatsbibliothek manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10621608/manifest)
+identifies Elias Hutter’s 1599 polyglot, volume 1. It covers Matthew through
+Acts. The Hebrew column sits above the Spanish text for each verse.
+
+`data/hutter/mdz_bsb10621608.json` pairs HF page hashes with MDZ JPEG names
+and hashes. The page number in the JPEG name is the IIIF scan number. For
+example, HF Matthew pages 2, 4 and 40 match scans 22, 24 and 66. The offsets
+change within books. The first pass matched local image features with SIFT
+and retained page transforms with at least 20 RANSAC inliers. Six HF pages
+with blocked findings lacked a reliable match. They are Matthew 64, John
+84, 242, 244 and 252, and Acts 18.
+
+The [volume 2 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11203031/manifest)
+dates the second volume to **[1600]**. The [Ulm City Library catalogue](https://stadtbibliothek.ulm.de/-/media/bibliothek/downloads/buch-des-monats/2013/novum-testamentum.pdf)
+describes the two-volume edition as 1599/1600. The Munich copy opens with
+Acts. The [Romans title leaf](https://api.digitale-sammlungen.de/iiif/image/v2/bsb11203031_00341/full/full/0/default.jpg)
+names Elias Hutter on scan 341.
+
+`data/hutter/mdz_bsb11203031.json` uses the same format and inlier threshold
+for the epistles and Revelation. Its 524 HF pages map to 523 scans. HF
+Revelation pages 150 and 152 both match scan 1438. Use the manifest in the
+index that contains the HF path to identify the volume. The audit rejects
+a path listed in both indexes.
+
+An index entry records page alignment only. An `mdz` field on a disposition
+records a visual check of that finding. A verified repetition or consonant
+reading leaves the separate pointing decision intact. When a repair removes
+an OCR disagreement, the ledger keeps its original finding ID in the
+evidence. A remaining disagreement about marks gets its own ID.
+
+To check a local copy, run these commands in the directory containing the
+1,470 volume 1 JPEGs or the 1,444 volume 2 JPEGs. The list digest must match `sha256_list` in the index.
+
+```bash
+LC_ALL=C sha256sum [0-9][0-9][0-9][0-9][0-9].jpg | sha256sum
+```
+
+Fetch individual scans using the five-digit number in the IIIF URL, for
+example [scan 00022](https://api.digitale-sammlungen.de/iiif/image/v2/bsb10621608_00022/full/full/0/default.jpg).
+Keep the images outside Git.
+
 ## API morphology review (audit-only)
 
 The deterministic queue can be sent to an OpenAI-compatible endpoint for a
@@ -249,8 +292,16 @@ existing disposition workflow. Never infer a historical variant from OCR.
 
 The separate mapping snapshot counts methods, including provisional assignments.
 Unresolved rows use one-based word positions and consonantal search forms.
-Pending IDs identify issues in the same verse, without implying token-level
-causation. An empty ID list does not establish a reviewed reading or definition.
+Each unresolved occurrence lists `pending_findings` awaiting review and
+`blocked_findings` that a reviewer could not clear. Both lists refer to the
+whole verse. Empty lists alone do not establish a reviewed reading or definition.
+
+Page reviews require an image-confirmed correction with no blocked finding
+on that verse. For a custom whole form, use `custom_definitions.json#D…` in
+`page_lexical_reviews.json` and record the publication decision in
+`data/delitzsch/review/decisions/lexicon.jsonl`. Keep occurrence-specific
+forms out of global matching with `mapping_scope` set to `instances_only`.
+Galatians 4:19 uses D0946 for the plural prepositional form בָּכֶם׃.
 
 The [archive item](https://archive.org/details/hutter-polyglot) identifies
 the 1599 Nuremberg printed New Testament. Page 3 of its original

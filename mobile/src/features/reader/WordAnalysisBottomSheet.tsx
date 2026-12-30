@@ -1,5 +1,7 @@
+import { wordEntryPreview, visibleDetail } from "@davar/shared/wordEntryPreview";
+import { orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
 import { verseRefFromDisplayId } from "@davar/shared/contextualRelationships";
-import { formatDefinitionMeaningForDisplay, formatDerivationForDisplay } from "@davar/shared/definitionMeanings";
+import { formatDefinitionMeaningForDisplay } from "@davar/shared/definitionMeanings";
 import { getInstanceCounts } from "@davar/shared/instanceCounts";
 import { instanceSurface } from "@davar/shared/instanceSurface";
 import {
@@ -10,11 +12,8 @@ import {
   greekStrongFamily,
   parseSourceStrong,
 } from "@davar/shared/greekBesorah";
-import {
-  isCurrentLexiconResult,
-  mapLexiconDefinitions,
-  structureMappedDefinitions,
-} from "@davar/shared/lexiconAssets";
+import { isCurrentLexiconResult } from "@davar/shared/lexiconAssets";
+import { greekWordEntryResponse, type GreekLexiconEntry } from "@davar/shared/wordEntryResponse";
 import React, {
   useCallback,
   useEffect,
@@ -60,8 +59,8 @@ import { staticDataRequest } from "@/src/services/api";
 import {
   loadLexiconEntryFromStatic,
   loadLexiconEntryAsset,
-  type GreekLexiconEntry,
-  toGreekLexiconResponse,
+  offlineWordAsset,
+  loadOfflineLexiconEntry,
   loadLexiconInstances,
 } from "@/src/services/lexicon";
 import type { LexiconResponse } from "@/src/types/api";
@@ -86,7 +85,9 @@ type PrefixResponse = {
 };
 
 type WordAnalysisBottomSheetProps = {
+  readingMode?: "interlinear" | "normal";
   currentVerseId?: string;
+  contextualGloss?: string;
   isBesorah?: boolean;
   hasNavigationDock?: boolean;
   word?:
@@ -193,10 +194,7 @@ const loadGreekLexiconEntry = async (
     ]);
     const entry = lexicon[strong] ?? lexicon[family];
     if (!entry) return null;
-    return toGreekLexiconResponse(entry, strong, language, {
-      derivation: customEntry?.derivation,
-      definitions: mapLexiconDefinitions(customEntry?.definitions, language),
-    });
+    return greekWordEntryResponse(entry, strong, language, customEntry);
   } catch {
     const offline = (await fetchSourceLexiconEntry(
       greekSourceIdentity(revision),
@@ -204,11 +202,12 @@ const loadGreekLexiconEntry = async (
     )) as GreekLexiconEntry | null;
     const custom = await fetchLexiconEntry(greekStrongFamily(strong));
     if (!offline && !custom) return null;
-    return toGreekLexiconResponse(offline ?? { strong }, strong, language, {
-      derivation: custom?.derivation,
-      definitions: ((custom?.definitions ?? []) as LexiconResponse["definitions"])
-        .filter((item) => item.language === language),
-    });
+    return greekWordEntryResponse(
+      offline ?? { strong },
+      strong,
+      language,
+      custom ? offlineWordAsset(custom) : undefined,
+    );
   }
 };
 
@@ -254,6 +253,13 @@ const createStyles = (
       alignItems: "center",
       marginBottom: spacing[6],
     },
+    metadata: {
+      flexDirection: "row",
+      justifyContent: "center",
+      alignItems: "center",
+      flexWrap: "wrap",
+      columnGap: spacing[2],
+    },
     headerWordPressable: {
       paddingHorizontal: spacing[2],
       paddingVertical: spacing[1],
@@ -264,7 +270,6 @@ const createStyles = (
       fontSize: baseHebrewSize,
       color: colors.textHebrew,
       textAlign: "center",
-      writingDirection: "rtl",
       lineHeight: baseHebrewLineHeight,
     },
     hebrewQumran: {
@@ -305,6 +310,7 @@ const createStyles = (
       gap: 2,
     },
     toggleButton: {
+      flexShrink: 1,
       paddingVertical: spacing[1],
       paddingHorizontal: spacing[3],
       borderRadius: 999,
@@ -324,34 +330,6 @@ const createStyles = (
     toggleTextActive: {
       color: colors.surface,
     },
-    secondaryToggleContainer: {
-      alignItems: "center",
-      marginTop: -spacing[2],
-      marginBottom: spacing[6],
-    },
-    secondaryToggleButton: {
-      paddingVertical: spacing[1],
-      paddingHorizontal: spacing[3],
-      borderRadius: 999,
-      borderWidth: 1,
-      borderColor: colors.border,
-      backgroundColor: colors.background,
-    },
-    secondaryToggleButtonActive: {
-      backgroundColor: colors.primary,
-      borderColor: colors.primary,
-    },
-    secondaryToggleText: {
-      fontFamily: typography.families.latinUI,
-      fontSize: typography.sizes.caption - 1,
-      color: colors.textSecondary,
-      fontWeight: "600",
-      textTransform: "uppercase",
-      letterSpacing: 0.8,
-    },
-    secondaryToggleTextActive: {
-      color: colors.surface,
-    },
     sectionLabel: {
       fontFamily: typography.families.latinUIBold,
       fontSize: typography.sizes.caption,
@@ -364,25 +342,13 @@ const createStyles = (
     sectionDivider: {
       height: 1,
       backgroundColor: colors.border,
-      marginVertical: spacing[6],
-    },
-    meaningsText: {
-      fontFamily: typography.families.latinMeaning,
-      fontSize: typography.sizes.h3,
-      color: colors.textPrimary,
-      textAlign: "center",
-      lineHeight: 28,
-    },
-    meaningsList: {
-      alignItems: "center",
-      marginBottom: spacing[4],
+      marginVertical: spacing[3],
     },
     meaningsChipRow: {
       flexDirection: "row",
       flexWrap: "wrap",
       justifyContent: "center",
       gap: spacing[2],
-      marginBottom: spacing[3],
     },
     glossChip: {
       backgroundColor: colors.primaryLight,
@@ -394,7 +360,6 @@ const createStyles = (
     glossChipText: {
       fontFamily: typography.families.latinUIMedium,
       fontSize: typography.sizes.bodySmall,
-      // primaryDarker on primaryLight stays readable in light and dark
       color: colors.primaryDarker,
       textAlign: "center",
       lineHeight: 20,
@@ -413,16 +378,34 @@ const createStyles = (
       textAlign: "center",
       lineHeight: 20,
     },
-    meaningsBullet: {
+    meaningsList: {
+      gap: spacing[3],
+      marginBottom: spacing[4],
+    },
+    senseRow: {
+      flexDirection: "row",
+      gap: spacing[3],
+      borderStartWidth: 2,
+      borderStartColor: "transparent",
+      paddingHorizontal: spacing[2],
+    },
+    senseMarker: {
+      borderStartColor: colors.accentCopper,
+    },
+    senseIndex: {
+      fontFamily: typography.families.latinUIMedium,
+      color: colors.textSecondary,
+      fontSize: typography.sizes.bodySmall,
+      lineHeight: 24,
+    },
+    definition: {
       fontFamily: typography.families.latinMeaning,
-      fontSize: typography.sizes.h3,
+      fontSize: typography.sizes.body,
       color: colors.textPrimary,
-      textAlign: "center",
-      lineHeight: 28,
-      marginBottom: spacing[2],
+      flexShrink: 1,
+      lineHeight: 24,
     },
     rootSection: {
-      marginTop: spacing[8],
       alignItems: "center",
     },
     rootHebrew: {
@@ -518,11 +501,13 @@ const createStyles = (
       fontStyle: "italic",
     },
     prefixesSection: {
-      marginTop: spacing[6],
       alignItems: "center",
     },
     prefixItem: {
+      width: "100%",
+      flexDirection: "row",
       alignItems: "center",
+      gap: spacing[4],
       marginBottom: spacing[4],
     },
     prefixHebrew: {
@@ -541,12 +526,24 @@ const createStyles = (
       letterSpacing: 2,
       marginTop: spacing[1],
     },
+    prefixForm: {
+      minWidth: spacing[12],
+      alignItems: "center",
+    },
+    prefixMeanings: {
+      flex: 1,
+      flexDirection: "row",
+      flexWrap: "wrap",
+      rowGap: spacing[1],
+    },
     prefixMeaning: {
+      flexGrow: 1,
+      flexBasis: "50%",
       fontFamily: typography.families.latinUI,
-      fontSize: typography.sizes.body,
+      fontSize: typography.sizes.bodySmall,
       color: colors.textPrimary,
+      lineHeight: 20,
       textAlign: "center",
-      marginTop: spacing[2],
     },
     prefixText: {
       fontFamily: typography.families.latinUI,
@@ -558,52 +555,37 @@ const createStyles = (
   });
 };
 
-const normalizeOfflineInstances = (occurrences: unknown): string[] => {
-  if (Array.isArray(occurrences)) {
-    return occurrences
-      .map((value) => {
-        if (typeof value === "string") {
-          return value;
-        }
-        if (value && typeof value === "object") {
-          const verse = (value as { verse?: unknown }).verse;
-          return typeof verse === "string" ? verse : null;
-        }
-        return null;
-      })
-      .filter((value): value is string => value !== null);
-  }
-
-  if (occurrences && typeof occurrences === "object") {
-    const references = (occurrences as { references?: unknown }).references;
-    if (Array.isArray(references)) {
-      return references.filter(
-        (value): value is string => typeof value === "string",
-      );
-    }
-  }
-
-  return [];
-};
-
-const getOfflineOccurrencesCount = (
-  occurrences: unknown,
-  instances: string[],
-): number => {
-  if (occurrences && typeof occurrences === "object") {
-    const total = (occurrences as { total?: unknown }).total;
-    if (typeof total === "number" && Number.isFinite(total) && total >= 0) {
-      return total;
-    }
-  }
-
-  return instances.length;
-};
+function DetailBlock({ text, styles, more }: {
+  text: string;
+  styles: ReturnType<typeof createStyles>;
+  more: string;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const { t } = useTranslation();
+  const preview = visibleDetail(text, false);
+  return (
+    <View>
+      <Text style={styles.definition}>{expanded ? text : preview}</Text>
+      {preview !== text && (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityState={{ expanded }}
+          style={styles.showMoreButton}
+          onPress={() => setExpanded(open => !open)}
+        >
+          <Text style={styles.showMoreText}>{expanded ? t("wordCard.lessDetail") : more}</Text>
+        </Pressable>
+      )}
+    </View>
+  );
+}
 
 const WordAnalysisBottomSheetComponent = (
   {
     word,
+    readingMode = "normal",
     currentVerseId,
+    contextualGloss,
     isBesorah = false,
     hasNavigationDock = true,
     onClosed,
@@ -658,7 +640,9 @@ const WordAnalysisBottomSheetComponent = (
   const [dssLexiconEntry, setDssLexiconEntry] =
     useState<LexiconResponse | null>(null);
   const [isDssLoading, setIsDssLoading] = useState(false);
+  const [showInstances, setShowInstances] = useState(false);
   const [showAllInstances, setShowAllInstances] = useState(false);
+  const [showAllSenses, setShowAllSenses] = useState(false);
   const [showStudyMeanings, setShowStudyMeanings] = useState(false);
   const [prefixEntries, setPrefixEntries] = useState<
     Record<string, PrefixResponse | null>
@@ -681,7 +665,8 @@ const WordAnalysisBottomSheetComponent = (
   const dssStrongNumber = useMemo(() => {
     return resolveStrongNumber(word?.dssStrong, undefined);
   }, [word?.dssStrong]);
-  const wordTransliteration = useMemo(() => {
+  const showingVariant = useAppStore((state: AppState) => state.showQumran) && word?.hasQumranVariant;
+  const transliteration = useMemo(() => {
     const select = (en?: string, es?: string, he?: string) => {
       if (language === "he") return he;
       if (language === "es") return es;
@@ -689,12 +674,12 @@ const WordAnalysisBottomSheetComponent = (
       return en;
     };
     const masoreticTranslit =
-      select(word?.translit_en, word?.translit_es, word?.translit_he) ??
+      (showingVariant ? undefined : select(word?.translit_en, word?.translit_es, word?.translit_he)) ??
       select(
         lexiconEntry?.translit_en,
         lexiconEntry?.translit_es,
         lexiconEntry?.translit_he,
-      );
+      ) ?? lexiconEntry?.wordEntry?.transliteration;
 
     if (activeTab === "qumran") {
       const qumranTranslitFromWord = select(
@@ -709,11 +694,13 @@ const WordAnalysisBottomSheetComponent = (
       return select(
         dssLexiconEntry?.translit_en,
         dssLexiconEntry?.translit_es,
-      );
+        dssLexiconEntry?.translit_he,
+      ) ?? dssLexiconEntry?.wordEntry?.transliteration;
     }
     return masoreticTranslit;
   }, [
     activeTab,
+    showingVariant,
     language,
     word?.translit_en,
     word?.translit_es,
@@ -723,8 +710,11 @@ const WordAnalysisBottomSheetComponent = (
     lexiconEntry?.translit_en,
     lexiconEntry?.translit_es,
     lexiconEntry?.translit_he,
+    lexiconEntry?.wordEntry?.transliteration,
     dssLexiconEntry?.translit_en,
     dssLexiconEntry?.translit_es,
+    dssLexiconEntry?.translit_he,
+    dssLexiconEntry?.wordEntry?.transliteration,
     strongNumber,
     dssStrongNumber,
   ]);
@@ -783,6 +773,7 @@ const WordAnalysisBottomSheetComponent = (
     const requestedStrong = strongNumber;
     const loadLexicon = async () => {
       if (!requestedStrong) {
+        setIsLoading(false);
         setLexiconEntry(null);
         return;
       }
@@ -800,41 +791,7 @@ const WordAnalysisBottomSheetComponent = (
         }
         if (!entry) {
           try {
-            const offlineEntry = await fetchLexiconEntry(requestedStrong);
-            if (offlineEntry) {
-              const instances = normalizeOfflineInstances(offlineEntry.occurrences);
-              const offlineDefs = Array.isArray(offlineEntry.definitions)
-                ? (offlineEntry.definitions as LexiconResponse["definitions"]).filter(
-                    (definition) => definition.language === language,
-                  )
-                : [];
-              const structured = structureMappedDefinitions(offlineDefs);
-              entry = {
-                strong_number: String(offlineEntry.strong ?? requestedStrong),
-                hebrew: offlineEntry.hebrew
-                  ? String(offlineEntry.hebrew)
-                  : undefined,
-                derivation: offlineEntry.derivation,
-                definitions: structured.gloss,
-                gloss: structured.gloss,
-                senses:
-                  structured.senses.length > 0 ? structured.senses : undefined,
-                fuller_definitions:
-                  structured.fuller.length > 0 ? structured.fuller : undefined,
-                study_definitions:
-                  structured.study.length > 0 ? structured.study : undefined,
-                root: offlineEntry.root ? String(offlineEntry.root) : undefined,
-                root_strong: offlineEntry.root_strong
-                  ? String(offlineEntry.root_strong)
-                  : undefined,
-                root_definitions: [],
-                occurrences_count: getOfflineOccurrencesCount(
-                  offlineEntry.occurrences,
-                  instances,
-                ),
-                instances,
-              };
-            }
+            entry = await loadOfflineLexiconEntry(requestedStrong, language);
           } catch {
             entry = null;
           }
@@ -884,6 +841,7 @@ const WordAnalysisBottomSheetComponent = (
     let cancelled = false;
     const loadDssLexicon = async () => {
       if (!dssStrongNumber) {
+        setIsDssLoading(false);
         setDssLexiconEntry(null);
         return;
       }
@@ -898,41 +856,7 @@ const WordAnalysisBottomSheetComponent = (
         }
         if (!entry) {
           try {
-            const offlineEntry = await fetchLexiconEntry(dssStrongNumber);
-            if (offlineEntry) {
-              const instances = normalizeOfflineInstances(offlineEntry.occurrences);
-              const offlineDefs = Array.isArray(offlineEntry.definitions)
-                ? (offlineEntry.definitions as LexiconResponse["definitions"]).filter(
-                    (definition) => definition.language === language,
-                  )
-                : [];
-              const structured = structureMappedDefinitions(offlineDefs);
-              entry = {
-                strong_number: String(offlineEntry.strong ?? dssStrongNumber),
-                hebrew: offlineEntry.hebrew
-                  ? String(offlineEntry.hebrew)
-                  : undefined,
-                derivation: offlineEntry.derivation,
-                definitions: structured.gloss,
-                gloss: structured.gloss,
-                senses:
-                  structured.senses.length > 0 ? structured.senses : undefined,
-                fuller_definitions:
-                  structured.fuller.length > 0 ? structured.fuller : undefined,
-                study_definitions:
-                  structured.study.length > 0 ? structured.study : undefined,
-                root: offlineEntry.root ? String(offlineEntry.root) : undefined,
-                root_strong: offlineEntry.root_strong
-                  ? String(offlineEntry.root_strong)
-                  : undefined,
-                root_definitions: [],
-                occurrences_count: getOfflineOccurrencesCount(
-                  offlineEntry.occurrences,
-                  instances,
-                ),
-                instances,
-              };
-            }
+            entry = await loadOfflineLexiconEntry(dssStrongNumber, language);
           } catch {
             entry = null;
           }
@@ -955,9 +879,11 @@ const WordAnalysisBottomSheetComponent = (
   useEffect(() => {
     // Reset to default tab when a new word is selected
     setActiveTab(hasDssVariant ? "qumran" : "masoretic");
+    setShowInstances(false);
     setShowAllInstances(false);
+    setShowAllSenses(false);
     setShowStudyMeanings(false);
-  }, [word?.strong, word?.dssStrong, hasDssVariant]);
+  }, [word?.strong, word?.position, currentVerseId, word?.dssStrong, hasDssVariant, readingMode]);
 
   useEffect(() => {
     if (!hasDssVariant && activeTab === "qumran") {
@@ -1048,7 +974,7 @@ const WordAnalysisBottomSheetComponent = (
 
   const normalizeMeaningDisplay = useCallback(
     (value: string) =>
-      stripCantillation(stripNikud(value)).replace(/\//g, "").trim(),
+      stripCantillation(stripNikud(value)).trim(),
     [],
   );
 
@@ -1061,9 +987,9 @@ const WordAnalysisBottomSheetComponent = (
     } else if (!word) {
       return ["—"];
     } else if (word.morph?.includes("Np")) {
-      return [t("wordCard.properName")];
+      return readingMode === "interlinear" ? [] : [t("wordCard.properName")];
     } else if (!word.meanings?.length && !word.gloss) {
-      return [t("wordCard.definitionNotAvailable")];
+      return [];
     } else {
       const meanings = word.meanings?.length ? word.meanings : [word.gloss];
       // If user language is not Hebrew, prefer Latin-script meanings to avoid mixing languages
@@ -1088,6 +1014,7 @@ const WordAnalysisBottomSheetComponent = (
     lexiconEntry,
     word,
     language,
+    readingMode,
     t,
     formatMeaningText,
     normalizeMeaningDisplay,
@@ -1106,48 +1033,18 @@ const WordAnalysisBottomSheetComponent = (
       .filter(Boolean);
   }, [lexiconEntry, formatMeaningText, normalizeMeaningDisplay]);
 
-  const fullerMeaningsList = useMemo(() => {
-    if (!lexiconEntry?.fuller_definitions?.length) {
-      return [];
-    }
-    return lexiconEntry.fuller_definitions
-      .map((item) =>
-        item.text
-          ? formatMeaningText(normalizeMeaningDisplay(item.text))
-          : "",
-      )
-      .filter(Boolean);
-  }, [lexiconEntry, formatMeaningText, normalizeMeaningDisplay]);
-
-  const studyMeaningsList = useMemo(() => {
-    if (!lexiconEntry?.study_definitions?.length) {
-      return [];
-    }
-    return lexiconEntry.study_definitions
-      .map((item) =>
-        item.text
-          ? formatMeaningText(normalizeMeaningDisplay(item.text))
-          : "",
-      )
-      .filter(Boolean);
-  }, [lexiconEntry, formatMeaningText, normalizeMeaningDisplay]);
-
   const dssMeaningsList = useMemo(() => {
     const normalizeForDisplay = (value: string) =>
-      stripCantillation(stripNikud(value)).replace(/\//g, "").trim();
+      stripCantillation(stripNikud(value)).trim();
 
-    if (!dssLexiconEntry?.definitions?.length) {
-      return ["—"];
-    }
-
-    const rawMeanings = dssLexiconEntry.definitions
+    const rawMeanings = (dssLexiconEntry?.definitions ?? [])
       .map((item) => (item.text ? normalizeForDisplay(item.text) : ""))
       .filter(Boolean);
 
     const formatted = rawMeanings.map((item) =>
       formatDefinitionMeaningForDisplay(item),
     );
-    return formatted.length ? formatted : ["—"];
+    return orderedSenses(formatted);
   }, [dssLexiconEntry]);
 
   const formatRootMeaningText = (text: string) => {
@@ -1198,7 +1095,55 @@ const WordAnalysisBottomSheetComponent = (
   const instanceCounts = getInstanceCounts(strongNumber);
   const isQumranTab = hasDssVariant && activeTab === "qumran";
   const activeStrongNumber = isQumranTab ? dssStrongNumber : strongNumber;
-  const occurrencesCount = instanceCounts?.total ?? lexiconEntry?.occurrences_count ?? 0;
+  const occurrencesCount = lexiconEntry?.occurrences_count ?? 0;
+  const instances = lexiconEntry?.instances.length
+    ? lexiconEntry.instances
+    : word?.instances ?? [];
+
+  const dictionary = [...meaningsList, ...senseMeaningsList];
+  const interlinear = readingMode === "interlinear" && !isQumranTab;
+  const {
+    senses, matched, hasMoreSenses, morphology, longDefinitions,
+    gloss: previewGloss, word: entry, properName, remaining, labels,
+  } = wordEntryPreview(
+    isLoading ? undefined : lexiconEntry?.wordEntry,
+    { language, morph: word?.morph, surface: word?.text, contextual: contextualGloss, transliteration },
+    dictionary,
+    showAllSenses,
+    readingMode,
+  );
+  const lemma = entry?.lemma?.replace(/\//g, "");
+  const derivation = entry?.derivation?.text;
+  const details = entry?.detail ?? longDefinitions.map(text => ({
+    kind: "fuller", paragraphs: [text], title: undefined,
+  }));
+  const hasDetails = details.length > 0 || derivation?.trim();
+  const normal = readingMode === "normal";
+  const tabs: TabType[] = [];
+  if (hasDssVariant) tabs.push("qumran");
+  if (hasDssVariant || normal) tabs.push("masoretic");
+  if (normal) tabs.push("instances");
+  const tabLabels = {
+    qumran: t("wordCard.qumran"),
+    masoretic: hasDssVariant ? t("wordCard.masoretic") : labels.meanings,
+    instances: t("wordCard.instances"),
+  };
+
+  const renderSenses = (items: readonly string[], match?: number) =>
+    items.map((meaning, index) => (
+      <View
+        key={meaning}
+        testID="word-card-sense"
+        style={[
+          styles.senseRow,
+          { direction: isRTL ? "rtl" : "ltr" },
+          index === match && styles.senseMarker,
+        ]}
+      >
+        <Text style={styles.senseIndex}>{index + 1}.</Text>
+        <Text style={styles.definition}>{meaning}</Text>
+      </View>
+    ));
 
   return (
     <BottomSheet
@@ -1234,7 +1179,16 @@ const WordAnalysisBottomSheetComponent = (
                 onPress={handleCopyWord}
                 style={styles.headerWordPressable}
               >
-                <Text style={[styles.hebrew, isQumranTab && styles.hebrewQumran]}>
+                <Text
+                  style={[
+                    styles.hebrew,
+                    isQumranTab && styles.hebrewQumran,
+                    {
+                      writingDirection:
+                        word.source_language === "greek" ? "ltr" : "rtl",
+                    },
+                  ]}
+                >
                   {prefixSegments.prefixes.length > 0 && !isQumranTab ? (
                     <Text style={{ color: colors.textHebrew }}>
                       {`${prefixSegments.prefixes.join("")}${prefixSegments.root}`}
@@ -1244,193 +1198,130 @@ const WordAnalysisBottomSheetComponent = (
                   )}
                 </Text>
               </Pressable>
-              {wordTransliteration ? (
-                <Text style={styles.transliteration}>
-                  {wordTransliteration}
-                </Text>
-              ) : null}
-              {occurrencesCount > 0 && activeTab === "masoretic" && (
-                <Text style={styles.occurrencesText}>
-                  {t("wordCard.appearsCount", {
-                    count: occurrencesCount,
-                  })}
-                </Text>
-              )}
-              {activeStrongNumber ? (
-                <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
-              ) : null}
-            </View>
-
-            {/* Toggle: Qumran / Masoretic */}
-            <View style={styles.toggleContainer}>
-              {hasDssVariant ? (
-                <Pressable
-                  style={[
-                    styles.toggleButton,
-                    activeTab === "qumran" && styles.toggleButtonActive,
-                  ]}
-                  onPress={() => setActiveTab("qumran")}
-                >
-                  <Text
-                    style={[
-                      styles.toggleText,
-                      activeTab === "qumran" && styles.toggleTextActive,
-                    ]}
-                  >
-                    {t("wordCard.qumran")}
-                  </Text>
-                </Pressable>
-              ) : null}
-              <Pressable
-                style={[
-                  styles.toggleButton,
-                  activeTab === "masoretic" && styles.toggleButtonActive,
-                ]}
-                onPress={() => setActiveTab("masoretic")}
-              >
-                <Text
-                  style={[
-                    styles.toggleText,
-                    activeTab === "masoretic" && styles.toggleTextActive,
-                  ]}
-                >
-                  {hasDssVariant
-                    ? t("wordCard.masoretic")
-                    : t("wordCard.meanings")}
-                </Text>
-              </Pressable>
-              {!hasDssVariant ? (
-                <Pressable
-                  style={[
-                    styles.toggleButton,
-                    activeTab === "instances" && styles.toggleButtonActive,
-                  ]}
-                  onPress={() => setActiveTab("instances")}
-                >
-                  <Text
-                    style={[
-                      styles.toggleText,
-                      activeTab === "instances" && styles.toggleTextActive,
-                    ]}
-                  >
-                    {t("wordCard.instances")}
-                  </Text>
-                </Pressable>
-              ) : null}
-            </View>
-            {hasDssVariant ? (
-              <View style={styles.secondaryToggleContainer}>
-                <Pressable
-                  style={[
-                    styles.secondaryToggleButton,
-                    activeTab === "instances" &&
-                      styles.secondaryToggleButtonActive,
-                  ]}
-                  onPress={() => setActiveTab("instances")}
-                >
-                  <Text
-                    style={[
-                      styles.secondaryToggleText,
-                      activeTab === "instances" &&
-                        styles.secondaryToggleTextActive,
-                    ]}
-                  >
-                    {t("wordCard.instances")}
-                  </Text>
-                </Pressable>
+              <View style={interlinear && styles.metadata}>
+                {interlinear && lemma && lemma.normalize() !== displayHebrew.normalize() && (
+                  <Text style={styles.definition}>{lemma}</Text>
+                )}
+                {normal && activeStrongNumber ? (
+                  <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
+                ) : null}
+                {transliteration ? (
+                  <Text style={styles.transliteration}>{transliteration}</Text>
+                ) : null}
+                {!normal && activeStrongNumber ? (
+                  <Text style={styles.occurrencesText}>{activeStrongNumber}</Text>
+                ) : null}
+                {interlinear && entry?.sourceLanguage === "aramaic" && (
+                  <Text style={styles.occurrencesText}>{labels.aramaic}</Text>
+                )}
               </View>
-            ) : null}
+              {!isQumranTab && morphology && (
+                <Text style={styles.occurrencesText}>{morphology}</Text>
+              )}
+              {interlinear && contextualGloss ? (
+                <View style={[styles.metadata, { direction: isRTL ? "rtl" : "ltr" }]}>
+                  <Text style={styles.senseIndex}>{labels.verse}</Text>
+                  <Text testID="word-card-gloss" style={styles.senseIndex}>{previewGloss}</Text>
+                </View>
+              ) : null}
+            </View>
 
-            {/* Tab Content */}
+            {tabs.length > 0 && (
+              <View style={styles.toggleContainer}>
+                {tabs.map(tab => (
+                  <Pressable
+                    key={tab}
+                    accessibilityRole="tab"
+                    accessibilityState={{ selected: activeTab === tab }}
+                    style={[styles.toggleButton, activeTab === tab && styles.toggleButtonActive]}
+                    onPress={() => setActiveTab(tab)}
+                  >
+                    <Text style={[styles.toggleText, activeTab === tab && styles.toggleTextActive]}>
+                      {tabLabels[tab]}
+                    </Text>
+                  </Pressable>
+                ))}
+              </View>
+            )}
+
             {activeTab === "masoretic" ? (
               <>
-                {/* Senses section — gloss + BDB chips under one title */}
-                <Text style={styles.sectionLabel}>
-                  {t("wordCard.senses")}
-                </Text>
+                {!isLoading && (
+                  <Text style={styles.sectionLabel}>{interlinear ? labels.meanings : t("wordCard.senses")}</Text>
+                )}
                 {isLoading ? (
                   <Text style={styles.emptyText}>
                     {t("wordCard.loadingDefinitions")}
                   </Text>
                 ) : null}
-                <View style={styles.meaningsList}>
-                  {meaningsList.length > 0 && meaningsList[0] !== "—" ? (
+                <View style={[styles.meaningsList, interlinear && { gap: spacing[1] }]}>
+                  {!isLoading && !senses.length && (interlinear || !previewGloss) && (
+                    <Text style={styles.emptyText}>
+                      {normal && properName ? labels.proper : labels.empty}
+                      {interlinear && properName ? ` · ${labels.proper}` : null}
+                    </Text>
+                  )}
+                  {!isLoading && normal && previewGloss && (
                     <View style={styles.meaningsChipRow}>
-                      {meaningsList.map((meaning, index) => (
-                        <View
-                          key={`gloss-${meaning}-${index}`}
-                          style={styles.glossChip}
-                        >
-                          <Text style={styles.glossChipText}>{meaning}</Text>
+                      <View style={styles.glossChip}>
+                        <Text testID="word-card-gloss" style={styles.glossChipText}>{previewGloss}</Text>
+                      </View>
+                    </View>
+                  )}
+                  {!isLoading && normal && senses.length > 0 && (
+                    <View style={styles.meaningsChipRow}>
+                      {senses.map(sense => (
+                        <View key={sense} style={styles.senseChip}>
+                          <Text testID="word-card-sense" style={styles.senseChipText}>{sense}</Text>
                         </View>
                       ))}
                     </View>
-                  ) : meaningsList[0] === "—" ? (
-                    <Text style={styles.meaningsBullet}>—</Text>
+                  )}
+                  {!isLoading && interlinear && renderSenses(senses, matched)}
+                  {entry?.fallbackFrom && (
+                    <Text style={styles.occurrencesText}>{labels.fallback}</Text>
+                  )}
+                  {!isLoading && hasMoreSenses && (
+                    <Pressable
+                      style={styles.showMoreButton}
+                      accessibilityRole="button"
+                      accessibilityState={{ expanded: showAllSenses }}
+                      onPress={() => setShowAllSenses(open => !open)}
+                    >
+                      <Text style={styles.showMoreText}>
+                        {showAllSenses ? t("wordCard.hideStudy") : labels.moreSenses(remaining)}
+                      </Text>
+                    </Pressable>
+                  )}
+                  {!isLoading && hasDetails ? (
+                    <Pressable
+                      style={styles.showMoreButton}
+                      accessibilityRole="button"
+                      accessibilityState={{ expanded: showStudyMeanings }}
+                      onPress={() => setShowStudyMeanings(open => !open)}
+                    >
+                      <Text style={styles.showMoreText}>{interlinear ? labels.more : t("wordCard.moreStudy")}</Text>
+                    </Pressable>
                   ) : null}
-                  {senseMeaningsList.length > 0 ? (
-                    <View style={styles.meaningsChipRow}>
-                      {senseMeaningsList.map((meaning, index) => (
-                        <View
-                          key={`sense-${meaning}-${index}`}
-                          style={styles.senseChip}
-                        >
-                          <Text style={styles.senseChipText}>{meaning}</Text>
-                        </View>
-                      ))}
-                    </View>
-                  ) : null}
-                  {fullerMeaningsList.length > 0 ||
-                  studyMeaningsList.length > 0 ? (
+                  {showStudyMeanings && derivation?.trim() ? (
                     <>
-                      <Pressable
-                        style={styles.showMoreButton}
-                        onPress={() =>
-                          setShowStudyMeanings((open) => !open)
-                        }
-                      >
-                        <Text style={styles.showMoreText}>
-                          {showStudyMeanings
-                            ? t("wordCard.hideStudy")
-                            : t("wordCard.moreStudy")}
-                        </Text>
-                      </Pressable>
-                      {showStudyMeanings ? (
-                        <>
-                          {fullerMeaningsList.length > 0 ? (
-                            <>
-                              <Text style={styles.sectionLabel}>
-                                {t("wordCard.fullerMeaning")}
-                              </Text>
-                              {fullerMeaningsList.map((meaning, index) => (
-                                <Text
-                                  key={`fuller-${meaning}-${index}`}
-                                  style={styles.meaningsBullet}
-                                >
-                                  {meaning}
-                                </Text>
-                              ))}
-                            </>
-                          ) : null}
-                          {studyMeaningsList.length > 0 ? (
-                            <>
-                              <Text style={styles.sectionLabel}>
-                                {t("wordCard.studyNotes")}
-                              </Text>
-                              {studyMeaningsList.map((meaning, index) => (
-                                <Text
-                                  key={`study-${meaning}-${index}`}
-                                  style={styles.meaningsBullet}
-                                >
-                                  {meaning}
-                                </Text>
-                              ))}
-                            </>
-                          ) : null}
-                        </>
-                      ) : null}
+                      <View style={styles.sectionDivider} />
+                      <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
+                      <Text style={styles.rootMeaning}>{derivation}</Text>
                     </>
                   ) : null}
+                  {showStudyMeanings && details.map((block, index) => (
+                    <View key={index}>
+                      {interlinear ? (
+                        block.title && <Text style={styles.sectionLabel}>{block.title}</Text>
+                      ) : index === 0 || details[index - 1].kind !== block.kind ? (
+                        <Text style={styles.sectionLabel}>
+                          {t(block.kind === "fuller" ? "wordCard.fullerMeaning" : "wordCard.studyNotes")}
+                        </Text>
+                      ) : null}
+                      <DetailBlock text={block.paragraphs.join("\n\n")} styles={styles} more={labels.moreDetail} />
+                    </View>
+                  ))}
                 </View>
 
                 <ContextualRelatedSection
@@ -1448,11 +1339,7 @@ const WordAnalysisBottomSheetComponent = (
                       </Text>
                       {word.prefixes.map((prefix, index) => {
                         const entry = prefixEntries[prefix];
-                        const meanings =
-                          entry?.meanings?.[language] ??
-                          entry?.meanings?.en ??
-                          entry?.meanings?.es ??
-                          [];
+                        const meanings = prefixMeanings(prefix, language, entry?.meanings);
                         const transliteration =
                           language === "es"
                             ? entry?.transliteration_es
@@ -1468,27 +1355,22 @@ const WordAnalysisBottomSheetComponent = (
                             key={`${prefix}-${index}`}
                             style={styles.prefixItem}
                           >
-                            <Text style={styles.prefixHebrew}>
-                              {prefixText}
-                            </Text>
-                            {transliteration ? (
-                              <Text style={styles.prefixTransliteration}>
-                                {transliteration}
+                            <View style={styles.prefixForm}>
+                              <Text style={styles.prefixHebrew}>
+                                {prefixText}
                               </Text>
-                            ) : null}
+                              {transliteration ? (
+                                <Text style={styles.prefixTransliteration}>
+                                  {transliteration}
+                                </Text>
+                              ) : null}
+                            </View>
                             {meanings.length ? (
-                              <View style={styles.meaningsChipRow}>
-                                {meanings.map((meaning, meaningIndex) => (
-                                  <View
-                                    key={`${prefix}-meaning-${meaningIndex}`}
-                                    style={styles.senseChip}
-                                  >
-                                    <Text style={styles.senseChipText}>
-                                      {formatMeaningText(
-                                        normalizeMeaningDisplay(meaning),
-                                      )}
-                                    </Text>
-                                  </View>
+                              <View style={styles.prefixMeanings}>
+                                {orderedSenses(meanings).map((meaning) => (
+                                  <Text key={meaning} style={styles.prefixMeaning}>
+                                    {formatMeaningText(normalizeMeaningDisplay(meaning))}
+                                  </Text>
                                 ))}
                               </View>
                             ) : null}
@@ -1499,15 +1381,7 @@ const WordAnalysisBottomSheetComponent = (
                   </>
                 ) : null}
 
-                {lexiconEntry?.derivation?.trim() ? (
-                  <>
-                    <View style={styles.sectionDivider} />
-                    <Text testID="word-card-derivation" style={styles.sectionLabel}>{t("wordCard.derivation")}</Text>
-                    <Text style={styles.rootMeaning}>{formatDerivationForDisplay(lexiconEntry.derivation, t)}</Text>
-                  </>
-                ) : null}
-
-                {word?.source_language !== "greek" && (
+                {!interlinear && word?.source_language !== "greek" && (
                   <>
                 <View style={styles.sectionDivider} />
                 {/* Root section */}
@@ -1557,7 +1431,7 @@ const WordAnalysisBottomSheetComponent = (
                   </>
                 )}
               </>
-            ) : activeTab === "qumran" ? (
+            ) : isQumranTab ? (
               <>
                 <Text style={styles.sectionLabel}>
                   {t("wordCard.commentary")}
@@ -1574,25 +1448,13 @@ const WordAnalysisBottomSheetComponent = (
                   <Text style={styles.emptyText}>
                     {t("wordCard.loadingDefinitions")}
                   </Text>
-                ) : null}
-                <View style={styles.meaningsList}>
-                  {dssMeaningsList.length > 0 && dssMeaningsList[0] !== "—" ? (
-                    <View style={styles.meaningsChipRow}>
-                      {dssMeaningsList.map((meaning, index) => (
-                        <View
-                          key={`dss-gloss-${meaning}-${index}`}
-                          style={styles.glossChip}
-                        >
-                          <Text style={styles.glossChipText}>{meaning}</Text>
-                        </View>
-                      ))}
-                    </View>
-                  ) : (
-                    <Text style={styles.meaningsBullet}>
-                      {dssMeaningsList[0] ?? "—"}
-                    </Text>
-                  )}
-                </View>
+                ) : dssMeaningsList.length ? (
+                  <View style={styles.meaningsList}>
+                    {renderSenses(dssMeaningsList)}
+                  </View>
+                ) : (
+                  <Text style={styles.emptyText}>{labels.empty}</Text>
+                )}
 
                 <View style={styles.sectionDivider} />
                 <View style={styles.rootSection}>
@@ -1638,9 +1500,33 @@ const WordAnalysisBottomSheetComponent = (
                   )}
                 </View>
               </>
-            ) : (
+            ) : null}
+
+            {interlinear && (
               <>
-                {/* Instances section */}
+                <View style={styles.sectionDivider} />
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityState={{ expanded: showInstances }}
+                  style={styles.showMoreButton}
+                  onPress={() => setShowInstances((open) => !open)}
+                >
+                  <Text style={styles.showMoreText}>{t("wordCard.instances")}</Text>
+                  {occurrencesCount > 0 && !instanceCounts ? (
+                    <Text style={styles.occurrencesText}>
+                      {t("wordCard.appearsCount", { count: occurrencesCount })}
+                    </Text>
+                  ) : null}
+                </Pressable>
+              </>
+            )}
+            {(normal ? activeTab === "instances" : interlinear && showInstances) && (
+              <>
+                {normal && occurrencesCount > 0 && !instanceCounts ? (
+                  <Text style={styles.occurrencesText}>
+                    {t("wordCard.appearsCount", { count: occurrencesCount })}
+                  </Text>
+                ) : null}
                 <Text style={styles.sectionLabel}>
                   {t("wordCard.appearsIn")}
                 </Text>
@@ -1649,19 +1535,14 @@ const WordAnalysisBottomSheetComponent = (
                     {t("wordCard.instanceCounts", instanceCounts)}
                   </Text>
                 ) : null}
-                {lexiconEntry?.instances?.length || word?.instances?.length ? (
+                {instances.length ? (
                   <View
                     style={[
                       styles.instancesContainer,
                       { direction: isRTL ? "rtl" : "ltr" },
                     ]}
                   >
-                    {(
-                      (lexiconEntry?.instances ?? word?.instances ?? []) as (
-                        | string
-                        | { verse: string; text: string }
-                      )[]
-                    )
+                    {instances
                       .slice(0, showAllInstances ? undefined : 10)
                       .map((instance, index) => {
                         const verseRef =
@@ -1694,20 +1575,14 @@ const WordAnalysisBottomSheetComponent = (
                           </Pressable>
                         );
                       })}
-                    {!showAllInstances &&
-                    (lexiconEntry?.instances?.length ??
-                      word?.instances?.length ??
-                      0) > 10 ? (
+                    {!showAllInstances && instances.length > 10 ? (
                       <Pressable
                         style={styles.instancePill}
                         onPress={() => setShowAllInstances(true)}
                       >
                         <Text style={styles.instanceRef}>
                           {t("wordCard.showMore", {
-                            count:
-                              (lexiconEntry?.instances?.length ??
-                                word?.instances?.length ??
-                                0) - 10,
+                            count: instances.length - 10,
                           })}
                         </Text>
                       </Pressable>

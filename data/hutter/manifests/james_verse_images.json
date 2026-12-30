@@ -608,9 +608,9 @@
       "output_image": "data/hutter/verse_images/james/001_022_000008.png",
       "crop_box": {
         "left": 127,
-        "top": 30,
+        "top": 132,
         "right": 771,
-        "bottom": 364
+        "bottom": 378
       },
       "status": "cropped",
       "notes": [
@@ -626,7 +626,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:48-1980",
-        "cut_lines:346,683,1060,1352,1649"
+        "cut_lines:346,683,1060,1352,1649",
+        "manual_cut_override:360,615,842,1200,1540"
       ]
     },
     {
@@ -638,9 +639,9 @@
       "output_image": "data/hutter/verse_images/james/001_023_000008.png",
       "crop_box": {
         "left": 127,
-        "top": 328,
+        "top": 342,
         "right": 771,
-        "bottom": 701
+        "bottom": 633
       },
       "status": "cropped",
       "notes": [
@@ -656,7 +657,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:48-1980",
-        "cut_lines:346,683,1060,1352,1649"
+        "cut_lines:346,683,1060,1352,1649",
+        "manual_cut_override:360,615,842,1200,1540"
       ]
     },
     {
@@ -668,9 +670,9 @@
       "output_image": "data/hutter/verse_images/james/001_024_000008.png",
       "crop_box": {
         "left": 127,
-        "top": 665,
+        "top": 597,
         "right": 771,
-        "bottom": 1078
+        "bottom": 860
       },
       "status": "cropped",
       "notes": [
@@ -686,7 +688,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:48-1980",
-        "cut_lines:346,683,1060,1352,1649"
+        "cut_lines:346,683,1060,1352,1649",
+        "manual_cut_override:360,615,842,1200,1540"
       ]
     },
     {
@@ -698,9 +701,9 @@
       "output_image": "data/hutter/verse_images/james/001_025_000008.png",
       "crop_box": {
         "left": 127,
-        "top": 1042,
+        "top": 824,
         "right": 771,
-        "bottom": 1370
+        "bottom": 1218
       },
       "status": "cropped",
       "notes": [
@@ -716,7 +719,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:48-1980",
-        "cut_lines:346,683,1060,1352,1649"
+        "cut_lines:346,683,1060,1352,1649",
+        "manual_cut_override:360,615,842,1200,1540"
       ]
     },
     {
@@ -728,9 +732,9 @@
       "output_image": "data/hutter/verse_images/james/001_026_000008.png",
       "crop_box": {
         "left": 127,
-        "top": 1334,
+        "top": 1182,
         "right": 771,
-        "bottom": 1667
+        "bottom": 1558
       },
       "status": "cropped",
       "notes": [
@@ -746,7 +750,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:48-1980",
-        "cut_lines:346,683,1060,1352,1649"
+        "cut_lines:346,683,1060,1352,1649",
+        "manual_cut_override:360,615,842,1200,1540"
       ]
     },
     {
@@ -758,9 +763,9 @@
       "output_image": "data/hutter/verse_images/james/001_027_000008.png",
       "crop_box": {
         "left": 127,
-        "top": 1631,
+        "top": 1522,
         "right": 771,
-        "bottom": 1998
+        "bottom": 1938
       },
       "status": "cropped",
       "notes": [
@@ -776,7 +781,8 @@
         "dark_threshold:160",
         "whitespace_threshold:25",
         "content_y:48-1980",
-        "cut_lines:346,683,1060,1352,1649"
+        "cut_lines:346,683,1060,1352,1649",
+        "manual_cut_override:360,615,842,1200,1540"
       ]
     },
     {
@@ -788,9 +794,9 @@
       "output_image": "data/hutter/verse_images/james/002_001_000010.png",
       "crop_box": {
         "left": 75,
-        "top": 480,
+        "top": 147,
         "right": 624,
-        "bottom": 767
+        "bottom": 448
       },
       "status": "cropped",
       "notes": [
@@ -805,7 +811,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:498-2004",
-        "cut_lines:749,1011,1243,1519,1691"
+        "cut_lines:749,1011,1243,1519,1691",
+        "manual_cut_override:430,755,1130,1310,1680"
       ]
     },
     {
@@ -817,9 +824,9 @@
       "output_image": "data/hutter/verse_images/james/002_002_000010.png",
       "crop_box": {
         "left": 75,
-        "top": 731,
+        "top": 412,
         "right": 624,
-        "bottom": 1029
+        "bottom": 773
       },
       "status": "cropped",
       "notes": [
@@ -834,7 +841,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:498-2004",
-        "cut_lines:749,1011,1243,1519,1691"
+        "cut_lines:749,1011,1243,1519,1691",
+        "manual_cut_override:430,755,1130,1310,1680"
       ]
     },
     {
@@ -846,9 +854,9 @@
       "output_image": "data/hutter/verse_images/james/002_003_000010.png",
       "crop_box": {
         "left": 75,
-        "top": 993,
+        "top": 737,
         "right": 624,
-        "bottom": 1261
+        "bottom": 1148
       },
       "status": "cropped",
       "notes": [
@@ -863,7 +871,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:498-2004",
-        "cut_lines:749,1011,1243,1519,1691"
+        "cut_lines:749,1011,1243,1519,1691",
+        "manual_cut_override:430,755,1130,1310,1680"
       ]
     },
     {
@@ -875,9 +884,9 @@
       "output_image": "data/hutter/verse_images/james/002_004_000010.png",
       "crop_box": {
         "left": 75,
-        "top": 1225,
+        "top": 1112,
         "right": 624,
-        "bottom": 1537
+        "bottom": 1328
       },
       "status": "cropped",
       "notes": [
@@ -892,7 +901,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:498-2004",
-        "cut_lines:749,1011,1243,1519,1691"
+        "cut_lines:749,1011,1243,1519,1691",
+        "manual_cut_override:430,755,1130,1310,1680"
       ]
     },
     {
@@ -904,9 +914,9 @@
       "output_image": "data/hutter/verse_images/james/002_005_000010.png",
       "crop_box": {
         "left": 75,
-        "top": 1501,
+        "top": 1292,
         "right": 624,
-        "bottom": 1709
+        "bottom": 1698
       },
       "status": "cropped",
       "notes": [
@@ -921,7 +931,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:498-2004",
-        "cut_lines:749,1011,1243,1519,1691"
+        "cut_lines:749,1011,1243,1519,1691",
+        "manual_cut_override:430,755,1130,1310,1680"
       ]
     },
     {
@@ -933,9 +944,9 @@
       "output_image": "data/hutter/verse_images/james/002_006_000010.png",
       "crop_box": {
         "left": 75,
-        "top": 1673,
+        "top": 1662,
         "right": 624,
-        "bottom": 2022
+        "bottom": 1958
       },
       "status": "cropped",
       "notes": [
@@ -950,7 +961,8 @@
         "dark_threshold:160",
         "whitespace_threshold:21",
         "content_y:498-2004",
-        "cut_lines:749,1011,1243,1519,1691"
+        "cut_lines:749,1011,1243,1519,1691",
+        "manual_cut_override:430,755,1130,1310,1680"
       ]
     },
     {
@@ -962,9 +974,9 @@
       "output_image": "data/hutter/verse_images/james/002_007_000012.png",
       "crop_box": {
         "left": 72,
-        "top": 38,
+        "top": 132,
         "right": 628,
-        "bottom": 367
+        "bottom": 358
       },
       "status": "cropped",
       "notes": [
@@ -979,7 +991,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:56-2165",
-        "cut_lines:349,622,997,1325,1570,1818"
+        "cut_lines:349,622,997,1325,1570,1818",
+        "manual_cut_override:340,620,880,1140,1440,1640"
       ]
     },
     {
@@ -991,9 +1004,9 @@
       "output_image": "data/hutter/verse_images/james/002_008_000012.png",
       "crop_box": {
         "left": 72,
-        "top": 331,
+        "top": 322,
         "right": 628,
-        "bottom": 640
+        "bottom": 638
       },
       "status": "cropped",
       "notes": [
@@ -1008,7 +1021,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:56-2165",
-        "cut_lines:349,622,997,1325,1570,1818"
+        "cut_lines:349,622,997,1325,1570,1818",
+        "manual_cut_override:340,620,880,1140,1440,1640"
       ]
     },
     {
@@ -1020,9 +1034,9 @@
       "output_image": "data/hutter/verse_images/james/002_009_000012.png",
       "crop_box": {
         "left": 72,
-        "top": 604,
+        "top": 602,
         "right": 628,
-        "bottom": 1015
+        "bottom": 898
       },
       "status": "cropped",
       "notes": [
@@ -1037,7 +1051,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:56-2165",
-        "cut_lines:349,622,997,1325,1570,1818"
+        "cut_lines:349,622,997,1325,1570,1818",
+        "manual_cut_override:340,620,880,1140,1440,1640"
       ]
     },
     {
@@ -1049,9 +1064,9 @@
       "output_image": "data/hutter/verse_images/james/002_010_000012.png",
       "crop_box": {
         "left": 72,
-        "top": 979,
+        "top": 862,
         "right": 628,
-        "bottom": 1343
+        "bottom": 1158
       },
       "status": "cropped",
       "notes": [
@@ -1066,7 +1081,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:56-2165",
-        "cut_lines:349,622,997,1325,1570,1818"
+        "cut_lines:349,622,997,1325,1570,1818",
+        "manual_cut_override:340,620,880,1140,1440,1640"
       ]
     },
     {
@@ -1078,9 +1094,9 @@
       "output_image": "data/hutter/verse_images/james/002_011_000012.png",
       "crop_box": {
         "left": 72,
-        "top": 1307,
+        "top": 1122,
         "right": 628,
-        "bottom": 1588
+        "bottom": 1458
       },
       "status": "cropped",
       "notes": [
@@ -1095,7 +1111,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:56-2165",
-        "cut_lines:349,622,997,1325,1570,1818"
+        "cut_lines:349,622,997,1325,1570,1818",
+        "manual_cut_override:340,620,880,1140,1440,1640"
       ]
     },
     {
@@ -1107,9 +1124,9 @@
       "output_image": "data/hutter/verse_images/james/002_012_000012.png",
       "crop_box": {
         "left": 72,
-        "top": 1552,
+        "top": 1422,
         "right": 628,
-        "bottom": 1836
+        "bottom": 1658
       },
       "status": "cropped",
       "notes": [
@@ -1124,7 +1141,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:56-2165",
-        "cut_lines:349,622,997,1325,1570,1818"
+        "cut_lines:349,622,997,1325,1570,1818",
+        "manual_cut_override:340,620,880,1140,1440,1640"
       ]
     },
     {
@@ -1136,9 +1154,9 @@
       "output_image": "data/hutter/verse_images/james/002_013_000012.png",
       "crop_box": {
         "left": 72,
-        "top": 1800,
+        "top": 1622,
         "right": 628,
-        "bottom": 2183
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -1153,7 +1171,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:56-2165",
-        "cut_lines:349,622,997,1325,1570,1818"
+        "cut_lines:349,622,997,1325,1570,1818",
+        "manual_cut_override:340,620,880,1140,1440,1640"
       ]
     },
     {
@@ -1165,9 +1184,9 @@
       "output_image": "data/hutter/verse_images/james/002_014_000014.png",
       "crop_box": {
         "left": 110,
-        "top": 34,
+        "top": 132,
         "right": 654,
-        "bottom": 371
+        "bottom": 436
       },
       "status": "cropped",
       "notes": [
@@ -1181,7 +1200,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:52-1980",
-        "cut_lines:353,627,918,1139,1362,1705"
+        "cut_lines:353,627,918,1139,1362,1705",
+        "manual_cut_override:418,640,940,1140,1450,1700"
       ]
     },
     {
@@ -1193,9 +1213,9 @@
       "output_image": "data/hutter/verse_images/james/002_015_000014.png",
       "crop_box": {
         "left": 110,
-        "top": 335,
+        "top": 400,
         "right": 654,
-        "bottom": 645
+        "bottom": 658
       },
       "status": "cropped",
       "notes": [
@@ -1209,7 +1229,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:52-1980",
-        "cut_lines:353,627,918,1139,1362,1705"
+        "cut_lines:353,627,918,1139,1362,1705",
+        "manual_cut_override:418,640,940,1140,1450,1700"
       ]
     },
     {
@@ -1221,9 +1242,9 @@
       "output_image": "data/hutter/verse_images/james/002_016_000014.png",
       "crop_box": {
         "left": 110,
-        "top": 609,
+        "top": 622,
         "right": 654,
-        "bottom": 936
+        "bottom": 958
       },
       "status": "cropped",
       "notes": [
@@ -1237,7 +1258,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:52-1980",
-        "cut_lines:353,627,918,1139,1362,1705"
+        "cut_lines:353,627,918,1139,1362,1705",
+        "manual_cut_override:418,640,940,1140,1450,1700"
       ]
     },
     {
@@ -1249,9 +1271,9 @@
       "output_image": "data/hutter/verse_images/james/002_017_000014.png",
       "crop_box": {
         "left": 110,
-        "top": 900,
+        "top": 922,
         "right": 654,
-        "bottom": 1157
+        "bottom": 1158
       },
       "status": "cropped",
       "notes": [
@@ -1265,7 +1287,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:52-1980",
-        "cut_lines:353,627,918,1139,1362,1705"
+        "cut_lines:353,627,918,1139,1362,1705",
+        "manual_cut_override:418,640,940,1140,1450,1700"
       ]
     },
     {
@@ -1277,9 +1300,9 @@
       "output_image": "data/hutter/verse_images/james/002_018_000014.png",
       "crop_box": {
         "left": 110,
-        "top": 1121,
+        "top": 1122,
         "right": 654,
-        "bottom": 1380
+        "bottom": 1468
       },
       "status": "cropped",
       "notes": [
@@ -1293,7 +1316,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:52-1980",
-        "cut_lines:353,627,918,1139,1362,1705"
+        "cut_lines:353,627,918,1139,1362,1705",
+        "manual_cut_override:418,640,940,1140,1450,1700"
       ]
     },
     {
@@ -1305,9 +1329,9 @@
       "output_image": "data/hutter/verse_images/james/002_019_000014.png",
       "crop_box": {
         "left": 110,
-        "top": 1344,
+        "top": 1432,
         "right": 654,
-        "bottom": 1723
+        "bottom": 1718
       },
       "status": "cropped",
       "notes": [
@@ -1321,7 +1345,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:52-1980",
-        "cut_lines:353,627,918,1139,1362,1705"
+        "cut_lines:353,627,918,1139,1362,1705",
+        "manual_cut_override:418,640,940,1140,1450,1700"
       ]
     },
     {
@@ -1333,9 +1358,9 @@
       "output_image": "data/hutter/verse_images/james/002_020_000014.png",
       "crop_box": {
         "left": 110,
-        "top": 1687,
+        "top": 1682,
         "right": 654,
-        "bottom": 1998
+        "bottom": 1948
       },
       "status": "cropped",
       "notes": [
@@ -1349,7 +1374,8 @@
         "dark_threshold:160",
         "whitespace_threshold:17",
         "content_y:52-1980",
-        "cut_lines:353,627,918,1139,1362,1705"
+        "cut_lines:353,627,918,1139,1362,1705",
+        "manual_cut_override:418,640,940,1140,1450,1700"
       ]
     },
     {
@@ -1909,71 +1935,9 @@
       "output_image": "data/hutter/verse_images/james/003_014_000022.png",
       "crop_box": {
         "left": 80,
-        "top": 56,
+        "top": 152,
         "right": 638,
-        "bottom": 358
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
-        "page_contains_last_verse:3:18",
-        "image_size:740x2200",
-        "image_luma_mean:174.9",
-        "image_dark_ratio:0.2114",
-        "image_warmth:65.7",
-        "image_quality:dark_or_stained",
-        "image_quality:yellowed_scan",
-        "hebrew_column:86-632",
-        "analysis_x:124-518",
-        "dark_threshold:160",
-        "whitespace_threshold:38",
-        "content_y:74-2002",
-        "cut_lines:340,625,918,1171,1444,1745"
-      ]
-    },
-    {
-      "book": "james",
-      "chapter": 3,
-      "verse": 15,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
-      "output_image": "data/hutter/verse_images/james/003_015_000022.png",
-      "crop_box": {
-        "left": 80,
-        "top": 322,
-        "right": 638,
-        "bottom": 643
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
-        "page_contains_last_verse:3:18",
-        "image_size:740x2200",
-        "image_luma_mean:174.9",
-        "image_dark_ratio:0.2114",
-        "image_warmth:65.7",
-        "image_quality:dark_or_stained",
-        "image_quality:yellowed_scan",
-        "hebrew_column:86-632",
-        "analysis_x:124-518",
-        "dark_threshold:160",
-        "whitespace_threshold:38",
-        "content_y:74-2002",
-        "cut_lines:340,625,918,1171,1444,1745"
-      ]
-    },
-    {
-      "book": "james",
-      "chapter": 3,
-      "verse": 16,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
-      "output_image": "data/hutter/verse_images/james/003_016_000022.png",
-      "crop_box": {
-        "left": 80,
-        "top": 607,
-        "right": 638,
-        "bottom": 936
+        "bottom": 436
       },
       "status": "cropped",
       "notes": [
@@ -1991,6 +1955,71 @@
         "whitespace_threshold:38",
         "content_y:74-2002",
         "cut_lines:340,625,918,1171,1444,1745",
+        "manual_cut_override:418,615,760,1180,1340,1640"
+      ]
+    },
+    {
+      "book": "james",
+      "chapter": 3,
+      "verse": 15,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
+      "output_image": "data/hutter/verse_images/james/003_015_000022.png",
+      "crop_box": {
+        "left": 80,
+        "top": 400,
+        "right": 638,
+        "bottom": 633
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
+        "page_contains_last_verse:3:18",
+        "image_size:740x2200",
+        "image_luma_mean:174.9",
+        "image_dark_ratio:0.2114",
+        "image_warmth:65.7",
+        "image_quality:dark_or_stained",
+        "image_quality:yellowed_scan",
+        "hebrew_column:86-632",
+        "analysis_x:124-518",
+        "dark_threshold:160",
+        "whitespace_threshold:38",
+        "content_y:74-2002",
+        "cut_lines:340,625,918,1171,1444,1745",
+        "manual_cut_override:418,615,760,1180,1340,1640"
+      ]
+    },
+    {
+      "book": "james",
+      "chapter": 3,
+      "verse": 16,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
+      "output_image": "data/hutter/verse_images/james/003_016_000022.png",
+      "crop_box": {
+        "left": 80,
+        "top": 597,
+        "right": 638,
+        "bottom": 778
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
+        "page_contains_last_verse:3:18",
+        "image_size:740x2200",
+        "image_luma_mean:174.9",
+        "image_dark_ratio:0.2114",
+        "image_warmth:65.7",
+        "image_quality:dark_or_stained",
+        "image_quality:yellowed_scan",
+        "hebrew_column:86-632",
+        "analysis_x:124-518",
+        "dark_threshold:160",
+        "whitespace_threshold:38",
+        "content_y:74-2002",
+        "cut_lines:340,625,918,1171,1444,1745",
+        "manual_cut_override:418,615,760,1180,1340,1640",
         "Word boundaries in verse 16 need verification"
       ]
     },
@@ -2003,9 +2032,9 @@
       "output_image": "data/hutter/verse_images/james/003_017_000022.png",
       "crop_box": {
         "left": 80,
-        "top": 900,
+        "top": 742,
         "right": 638,
-        "bottom": 1189
+        "bottom": 1198
       },
       "status": "cropped",
       "notes": [
@@ -2023,6 +2052,7 @@
         "whitespace_threshold:38",
         "content_y:74-2002",
         "cut_lines:340,625,918,1171,1444,1745",
+        "manual_cut_override:418,615,760,1180,1340,1640",
         "Complex verse with multiple compounds"
       ]
     },
@@ -2035,71 +2065,9 @@
       "output_image": "data/hutter/verse_images/james/003_018_000022.png",
       "crop_box": {
         "left": 80,
-        "top": 1153,
+        "top": 1162,
         "right": 638,
-        "bottom": 1462
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
-        "page_contains_last_verse:3:18",
-        "image_size:740x2200",
-        "image_luma_mean:174.9",
-        "image_dark_ratio:0.2114",
-        "image_warmth:65.7",
-        "image_quality:dark_or_stained",
-        "image_quality:yellowed_scan",
-        "hebrew_column:86-632",
-        "analysis_x:124-518",
-        "dark_threshold:160",
-        "whitespace_threshold:38",
-        "content_y:74-2002",
-        "cut_lines:340,625,918,1171,1444,1745"
-      ]
-    },
-    {
-      "book": "james",
-      "chapter": 4,
-      "verse": 1,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
-      "output_image": "data/hutter/verse_images/james/004_001_000022.png",
-      "crop_box": {
-        "left": 80,
-        "top": 1426,
-        "right": 638,
-        "bottom": 1763
-      },
-      "status": "cropped",
-      "notes": [
-        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
-        "page_contains_last_verse:3:18",
-        "image_size:740x2200",
-        "image_luma_mean:174.9",
-        "image_dark_ratio:0.2114",
-        "image_warmth:65.7",
-        "image_quality:dark_or_stained",
-        "image_quality:yellowed_scan",
-        "hebrew_column:86-632",
-        "analysis_x:124-518",
-        "dark_threshold:160",
-        "whitespace_threshold:38",
-        "content_y:74-2002",
-        "cut_lines:340,625,918,1171,1444,1745"
-      ]
-    },
-    {
-      "book": "james",
-      "chapter": 4,
-      "verse": 2,
-      "source_file": "000022.png",
-      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
-      "output_image": "data/hutter/verse_images/james/004_002_000022.png",
-      "crop_box": {
-        "left": 80,
-        "top": 1727,
-        "right": 638,
-        "bottom": 2020
+        "bottom": 1358
       },
       "status": "cropped",
       "notes": [
@@ -2117,6 +2085,71 @@
         "whitespace_threshold:38",
         "content_y:74-2002",
         "cut_lines:340,625,918,1171,1444,1745",
+        "manual_cut_override:418,615,760,1180,1340,1640"
+      ]
+    },
+    {
+      "book": "james",
+      "chapter": 4,
+      "verse": 1,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
+      "output_image": "data/hutter/verse_images/james/004_001_000022.png",
+      "crop_box": {
+        "left": 80,
+        "top": 1322,
+        "right": 638,
+        "bottom": 1658
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
+        "page_contains_last_verse:3:18",
+        "image_size:740x2200",
+        "image_luma_mean:174.9",
+        "image_dark_ratio:0.2114",
+        "image_warmth:65.7",
+        "image_quality:dark_or_stained",
+        "image_quality:yellowed_scan",
+        "hebrew_column:86-632",
+        "analysis_x:124-518",
+        "dark_threshold:160",
+        "whitespace_threshold:38",
+        "content_y:74-2002",
+        "cut_lines:340,625,918,1171,1444,1745",
+        "manual_cut_override:418,615,760,1180,1340,1640"
+      ]
+    },
+    {
+      "book": "james",
+      "chapter": 4,
+      "verse": 2,
+      "source_file": "000022.png",
+      "source_image": "data/hutter/staging/data/images/hebrew_images/james/000022.png",
+      "output_image": "data/hutter/verse_images/james/004_002_000022.png",
+      "crop_box": {
+        "left": 80,
+        "top": 1622,
+        "right": 638,
+        "bottom": 1958
+      },
+      "status": "cropped",
+      "notes": [
+        "page_chapter_transition:3:14,3:15,3:16,3:17,3:18,4:1,4:2",
+        "page_contains_last_verse:3:18",
+        "image_size:740x2200",
+        "image_luma_mean:174.9",
+        "image_dark_ratio:0.2114",
+        "image_warmth:65.7",
+        "image_quality:dark_or_stained",
+        "image_quality:yellowed_scan",
+        "hebrew_column:86-632",
+        "analysis_x:124-518",
+        "dark_threshold:160",
+        "whitespace_threshold:38",
+        "content_y:74-2002",
+        "cut_lines:340,625,918,1171,1444,1745",
+        "manual_cut_override:418,615,760,1180,1340,1640",
         "Verse 2 has complex word boundaries"
       ]
     },
@@ -3075,9 +3108,9 @@
       "output_image": "data/hutter/verse_images/james/005_019_000034.png",
       "crop_box": {
         "left": 179,
-        "top": 41,
+        "top": 137,
         "right": 735,
-        "bottom": 488
+        "bottom": 383
       },
       "status": "cropped",
       "notes": [
@@ -3093,7 +3126,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:59-860",
-        "cut_lines:470"
+        "cut_lines:470",
+        "manual_cut_override:365"
       ]
     },
     {
@@ -3105,9 +3139,9 @@
       "output_image": "data/hutter/verse_images/james/005_020_000034.png",
       "crop_box": {
         "left": 179,
-        "top": 452,
+        "top": 347,
         "right": 735,
-        "bottom": 878
+        "bottom": 743
       },
       "status": "cropped",
       "notes": [
@@ -3123,7 +3157,8 @@
         "dark_threshold:160",
         "whitespace_threshold:12",
         "content_y:59-860",
-        "cut_lines:470"
+        "cut_lines:470",
+        "manual_cut_override:365"
       ]
     }
   ]

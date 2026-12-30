@@ -329,19 +329,22 @@ def test_image_reviewed_titus_names_use_custom_mappings() -> None:
 def test_short_custom_clitics_map_exactly_without_leaking_into_longer_words() -> None:
     assert mapped_words("acts", 1, 6)["לוֹ"] == "D0266"
     assert mapped_words("romans", 2, 12)["בְּלִי"] == "H1097"
-    assert mapped_words("romans", 12, 1)["לוֹבָה"] == "Hl/Hc/D0271"
+    words = mapped_words("romans", 12, 1)
+    assert "לוֹבָה" not in words
+    assert words["לאלהים"] == "Hl/H430"
+    assert words["לָכֶם"] is None
 
 
 def test_image_reviewed_pronominal_forms_use_exact_custom_mappings() -> None:
     assert mapped_words("acts", 6, 2)["לָנוּ"] == "D0273"
     assert mapped_words("luke", 4, 34)["לָּנוּ"] == "D0273"
     assert mapped_words("acts", 16, 12)["לְנוּ"] == "D0273"
-    assert mapped_words("acts", 4, 29)["לְךָ"] == "D0274"
+    assert mapped_words("acts", 8, 21)["לְךָ"] == "D0274"
     assert mapped_words("acts", 3, 6)["לָךְ"] == "D0275"
     assert mapped_words("acts", 5, 8)["לָהּ"] == "D0276"
-    assert mapped_words("acts", 4, 17)["בָּהֶם"] == "D0277"
+    assert mapped_words("acts", 5, 13)["בָּהֶם"] == "D0277"
     assert mapped_words("acts", 1, 2)["בָּם"] == "D0278"
-    assert mapped_words("acts", 22, 19)["בָּךְ"] == "D0279"
+    assert mapped_words("acts", 22, 19)["בָּךְ׃"] == "D0279"
 
 
 def test_continued_image_review_maps_verified_inflections_and_nt_terms() -> None:
@@ -350,14 +353,14 @@ def test_continued_image_review_maps_verified_inflections_and_nt_terms() -> None
         ("corinthians1", 8, 1, "מִפִּיחָה", "H5301"),
         ("galatians", 5, 6, "פּוֹעֲלָה", "H6466"),
         ("hebrews", 10, 35, "מִבְטַחֲכֶם", "H4009"),
-        ("john", 6, 23, "מִטִּבֶרְיָס", "D0281"),
-        ("john", 11, 8, "לְרָגְמֵם", "Hl/H7275"),
-        ("john", 19, 39, "נִיקְדֵם", "D0280"),
-        ("luke", 8, 37, "וַיִּשְׁאֲלוּהוּ", "Hc/H7592"),
-        ("mark", 4, 21, "הַנִּיר", "Hd/H5369"),
-        ("matthew", 9, 25, "טַלְיָא", "D0282"),
-        ("matthew", 28, 17, "סָפֵקוּ", "D0232"),
-        ("revelation", 17, 6, "שֵׁכֹּר", "H7937"),
+        ("john", 6, 23, "מטיבריוס", "D0281"),
+        ("john", 11, 8, "לרגום", "Hl/H7275"),
+        ("john", 19, 39, "נִקְדֵם", "D0280"),
+        ("luke", 8, 37, "וישאלו", "Hc/H7592"),
+        ("mark", 4, 21, "הַנֵּר", "H5216"),
+        ("matthew", 9, 25, "טליתא", "D0282"),
+        ("matthew", 28, 17, "סָפֵקוּ׃", "D0232"),
+        ("revelation", 17, 6, "שְׁכֹרָה", "H7939"),
         ("thessalonians1", 5, 12, "לְדַעְתְּכֶם", "Hl/H3045"),
         ("titus", 3, 12, "לְחוֹרֵף", "Hl/H2778"),
     ]
@@ -374,16 +377,16 @@ def test_colossians_2_5_keeps_the_printed_form_without_the_old_ocr_mapping() -> 
 
 def test_substantial_image_review_maps_verified_suffix_forms() -> None:
     cases = [
-        ("acts", 14, 5, "נַגִּידֵיהֶם", "H5057"),
-        ("acts", 25, 7, "לְהַרְאוֹתָֽן", "Hl/H7200"),
-        ("acts", 26, 31, "בְּיֵינוֹתָם", "H996"),
+        ("acts", 14, 5, "נְשִׂיאֵיהֶם", "H5387"),
+        ("acts", 25, 7, "להוכיחו׃", "Hl/H3198"),
+        ("acts", 26, 31, "בֵינֵיהֶם", "H996"),
         ("corinthians1", 6, 15, "גְוִיּוֹתֵיכֶם", "H1472"),
         ("corinthians2", 8, 2, "מִסְכְּנוּתָם", "H4542"),
         ("hebrews", 7, 6, "מֵתּוֹלְדוֹתָם", "Hm/H8435"),
-        ("john", 17, 19, "וּלְמַעֲנֵיהֶם", "Hc/Hl/H4616"),
+        ("john", 17, 19, "וַעֲלֵיהֶם", "Hc/H5921"),
         ("luke", 12, 35, "וְנֵרוֹתֵיכֶם", "Hc/H5369"),
-        ("luke", 13, 10, "הָעֲדוֹתֵיהֶם", "Hd/H5712"),
-        ("matthew", 16, 13, "קֵיסַרִיָּה", "D0283"),
+        ("luke", 13, 10, "העדותם", "Hd/H5715"),
+        ("matthew", 16, 13, "פִילִפּוֹס", "D0904"),
         ("peter2", 1, 10, "בַּמְאַדְכֶם", "Hb/H3966"),
         ("revelation", 4, 10, "עִטְרוֹתָם", "H5850"),
         ("romans", 1, 24, "גְּוִיּוֹתָם", "H1472"),
@@ -397,16 +400,16 @@ def test_substantial_image_review_maps_verified_suffix_forms() -> None:
 def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
     cases = [
         ("acts", 4, 37, "מְחִירוֹ", "H4242"),
-        ("acts", 20, 15, "בָּאֳנִיָּם", "Hb/H591"),
-        ("ephesians", 4, 26, "כַּעַסְכֶם", "H3708"),
+        ("acts", 20, 15, "בַיָּם", "Hb/H3220"),
+        ("ephesians", 4, 26, "כַּעַסְכֶם׃", "H3708"),
         ("galatians", 6, 5, "סִבְלוֹ׃", "H5447"),
-        ("john", 5, 6, "מִמַּחֲלָתֶךָ", "Hm/H4244"),
+        ("john", 5, 6, "מִמַּחֲלָתֶךָ׃", "Hm/H4244"),
         ("luke", 2, 28, "זְרוֹעָיו", "H2220"),
-        ("luke", 19, 8, "רְכוּשִׁי", "H7399"),
+        ("luke", 19, 8, "קניני", "H7075"),
         ("matthew", 3, 12, "מִזְרֵהוּ", "H4214"),
         ("matthew", 28, 19, "וְטָבְלוּ", "Hc/H2881"),
-        ("philippians", 1, 3, "זִכְרְכֶם", "H2143"),
-        ("revelation", 18, 11, "מִקְחוֹתָם", "H4727"),
+        ("philippians", 1, 3, "זִכְרְכֶם׃", "H2143"),
+        ("revelation", 18, 11, "וסוחרי", "Hc/H5503"),
     ]
 
     for book, chapter, verse, text, strong in cases:
@@ -415,18 +418,18 @@ def test_substantial_image_review_maps_additional_lexical_inflections() -> None:
 
 def test_scan_review_repairs_hutter_transcriptions_and_maps_restored_forms() -> None:
     cases = [
-        ("hebrews", 7, 14, "אֲדוֹנֵינוּ", "H113"),
+        ("hebrews", 7, 14, "אֲדֹנֵינוּ", "H136"),
         ("hebrews", 8, 7, "הָרִאשׁוֹנָה", "Hd/H7223"),
         ("mark", 2, 14, "וַיַּעֲבֹר", "Hc/H5674"),
         ("mark", 2, 14, "וַיַּרְא", "Hc/H7200"),
-        ("mark", 2, 18, "הַפְּרוּשִׁים", "Hd/H6566"),
-        ("matthew", 26, 22, "וַיִּתְעַצְּבוּ", "Hc/H6087"),
+        ("mark", 2, 18, "מפרשים", "Hm/D0867"),
+        ("matthew", 26, 22, "ויעצבו", "Hc/H6087"),
         ("philippians", 2, 4, "יוֹעִיל", "H3276"),
         ("revelation", 8, 13, "בְּתוֹךְ", "Hb/H8432"),
         ("revelation", 16, 13, "נָבִיא", "H5030"),
         ("revelation", 17, 4, "וְאַרְגָּמָן", "Hc/H713"),
         ("romans", 1, 18, "רִשְׁעָה", "H7564"),
-        ("romans", 9, 5, "וְהַמָּשִׁיחַ", "Hc/Hd/H4899"),
+        ("romans", 9, 5, "הַמָּשִׁיחַ", "Hd/H4899"),
         ("thessalonians1", 1, 5, "בְּשׂוֹרָתֵנוּ", "H1309"),
     ]
 
@@ -438,18 +441,18 @@ def test_continued_scan_review_maps_restored_words_and_clauses() -> None:
     cases = [
         ("acts", 28, 4, "רֵעֵהוּ", "H7453"),
         ("acts", 28, 4, "רוֹצֵחַ", "H7523"),
-        ("corinthians2", 10, 5, "הַמִּתְרוֹמֵם", "Hd/H3035"),
+        ("corinthians2", 10, 5, "הַמִּתְרוֹמֵם", "Hd/H7311"),
         ("corinthians2", 11, 31, "הַמְבֹרָךְ", "Hd/H1288"),
         ("john1", 1, 6, "נֹאמַר", "H559"),
         ("luke", 21, 24, "הַגּוֹיִם", "Hd/H1471"),
         ("mark", 1, 11, "מִשָּׁמַיִם", "Hm/H8064"),
         ("mark", 9, 17, "הַקָּהָל", "Hd/H6951"),
         ("mark", 16, 16, "וְנִטְבַּל", "H2881"),
-        ("mark", 16, 16, "יִשָּׁפֵט", "H8199"),
+        ("mark", 16, 16, "יִשָּׁפֵט׃", "H8199"),
         ("matthew", 19, 10, "הָאָדָם", "Hd/H120"),
         ("matthew", 26, 63, "בֶּן־", "H1121"),
-        ("peter1", 1, 3, "הֶחֱזִיר", "Hd/H2386"),
-        ("peter1", 1, 3, "אוֹתָנוּ", "H853"),
+        ("peter1", 1, 3, "הֶחֱלִיף", None),
+        ("peter1", 1, 3, "אֹתָנוּ", "H853"),
         ("romans", 11, 36, "הַכָּבוֹד", "Hd/H3519"),
     ]
 
@@ -461,13 +464,13 @@ def test_expanded_clause_review_maps_image_confirmed_inflections_and_names() -> 
     cases = [
         ("ephesians", 4, 16, "נֶעֶרְכָה", "H6186"),
         ("ephesians", 4, 18, "הַחֲשׁוּכִים", "Hd/H2821"),
-        ("ephesians", 4, 18, "בְּעָרְלַת", "Hb/H6190"),
+        ("ephesians", 4, 18, "בְּכֵהוּת", "Hb/H3544"),
         ("galatians", 6, 14, "הוּקַעְתִּי", "H3363"),
         ("jude", 1, 6, "הָאֹפֶל", "Hd/H652"),
         ("jude", 1, 6, "נְצָרָם", "H5341"),
-        ("peter1", 1, 1, "כַּפָּדוֹקְיָא", "D0284"),
-        ("philippians", 4, 1, "וַעֲטָרָתִי", "Hc/H5850"),
-        ("revelation", 14, 8, "הַתַּעֲנוּגוֹת", "Hd/H8588"),
+        ("peter1", 1, 1, "כַּפְתּוֹר", "H3731"),
+        ("philippians", 4, 1, "וַעֲטַרְתִּי", "Hc/H5850"),
+        ("revelation", 14, 8, "תזנותיה", "H8457"),
         ("romans", 16, 18, "וּבִבְרָכוֹתָם", "Hc/Hb/H1293"),
         ("timothy1", 5, 17, "הַיֹּגְעִים", "Hd/H3021"),
         ("timothy2", 2, 12, "נִתְעוֹדֵד", "H5749"),
@@ -482,22 +485,118 @@ def test_expanded_clause_review_maps_image_confirmed_inflections_and_names() -> 
 def test_scan_review_maps_verified_hutter_inflections() -> None:
     cases = [
         ("acts", 3, 10, "וַיִּדְעוּהוּ", "Hc/H3045"),
-        ("acts", 20, 35, "הַחֲלוּשִׁים", "Hd/H2523"),
-        ("acts", 28, 31, "נִכְלָא", "H3607"),
-        ("corinthians1", 9, 18, "שְׁלוּטוֹן", "H7983"),
+        ("acts", 20, 35, "לִזְכֵּׂר", "Hl/H2142"),
+        ("acts", 28, 31, "יִכָּלֵא׃", "H3607"),
+        ("corinthians1", 9, 18, "שלטוני", "H7983"),
         ("galatians", 3, 1, "לְבִלְתִּיכֶם", "Hl/H1115"),
-        ("john", 7, 34, "תִמְצָאוּנִי", "H4672"),
-        ("john", 19, 19, "כְּתוֹבֶת", "H3793"),
+        ("john", 7, 34, "תִמְצָאוּ", "H4672"),
+        ("john", 19, 19, "כתב", "H3789"),
         ("mark", 4, 7, "וַיְּחַנְּקוּהוּ", "Hc/H2614"),
-        ("mark", 6, 8, "צִלְקוֹן", "D0233"),
-        ("peter1", 3, 9, "תַּנְחִילוּ", "H5157"),
+        ("mark", 6, 8, "צִקְלוֹן", "D0233"),
+        ("peter1", 3, 9, "תִּנְחֲלוּ", "H5157"),
         ("philemon", 1, 20, "רַחֲמַי", "H7356"),
         ("revelation", 3, 19, "קְנָא", "H7065"),
-        ("romans", 7, 20, "עוֹשֶׂהוּ", "H6213"),
+        ("romans", 7, 20, "עושה", "H6213"),
     ]
 
     for book, chapter, verse, text, strong in cases:
         assert mapped_words(book, chapter, verse)[text] == strong
+
+
+def test_batch_six_rejects_superseded_ocr_and_mapping() -> None:
+    assert "אֲדוֹנֵינוּ" not in mapped_words("hebrews", 7, 14)
+    assert "Hd/H3035" not in mapped_words("corinthians2", 10, 5).values()
+    assert "נִגְלִים" not in mapped_words("corinthians2", 5, 11)
+
+
+def test_batch_seven_rejects_superseded_ocr_and_leaves_unresolved_forms_open() -> None:
+    assert "שְׁלוּטוֹן" not in mapped_words("corinthians1", 9, 18)
+    assert "הַתַּעֲנוּגוֹת" not in mapped_words("revelation", 14, 8)
+    assert "שֵׁכֹּר" not in mapped_words("revelation", 17, 6)
+    words = mapped_words("revelation", 18, 11)
+    assert "מִקְחוֹתָם" not in words
+    assert words["מלקחותם׃"] is None
+
+
+def test_batch_eight_rejects_superseded_ocr_and_mapping() -> None:
+    assert "עוֹשֶׂהוּ" not in mapped_words("romans", 7, 20)
+    assert "וְהַמָּשִׁיחַ" not in mapped_words("romans", 9, 5)
+    assert "Hl/Hc/D0271" not in mapped_words("romans", 12, 1).values()
+
+
+def test_batch_nine_rejects_superseded_ocr_and_mappings() -> None:
+    assert "נִבְהָלִים" not in mapped_words("mark", 2, 12)
+    assert "הַפְּרוּשִׁים" not in mapped_words("mark", 2, 18)
+    assert "Hd/H5369" not in mapped_words("mark", 4, 21).values()
+    assert "צִלְקוֹן" not in mapped_words("mark", 6, 8)
+    assert "דִּינוּ" not in mapped_words("mark", 14, 64)
+    assert mapped_words("mark", 14, 64)["גדופות"] is None
+
+
+def test_batch_ten_preserves_names_and_rejects_superseded_ocr_in_john() -> None:
+    assert "מִטִּבֶרְיָס" not in mapped_words("john", 6, 23)
+    assert "תִמְצָאוּנִי" not in mapped_words("john", 7, 34)
+    assert "לְרָגְמֵם" not in mapped_words("john", 11, 8)
+    assert "וּלְמַעֲנֵיהֶם" not in mapped_words("john", 17, 19)
+    assert "כְּתוֹבֶת" not in mapped_words("john", 19, 19)
+    assert "H6923" not in mapped_words("john", 19, 39).values()
+
+
+def test_batch_eleven_rejects_superseded_ocr_in_acts() -> None:
+    assert "בָּהֶם" not in mapped_words("acts", 4, 17)
+    assert "לְךָ" not in mapped_words("acts", 4, 29)
+    assert "נַגִּידֵיהֶם" not in mapped_words("acts", 14, 5)
+    assert "בָּאֳנִיָּם" not in mapped_words("acts", 20, 15)
+    assert "הַחֲלוּשִׁים" not in mapped_words("acts", 20, 35)
+    assert mapped_words("acts", 20, 35)["החלויים"] is None
+    assert "לְהַרְאוֹתָֽן" not in mapped_words("acts", 25, 7)
+    assert "בְּיֵינוֹתָם" not in mapped_words("acts", 26, 31)
+    assert "נִכְלָא" not in mapped_words("acts", 28, 31)
+
+
+def test_batch_twelve_rejects_superseded_ocr_in_matthew() -> None:
+    assert "טַלְיָא" not in mapped_words("matthew", 9, 25)
+    caesarea = mapped_words("matthew", 16, 13)
+    assert "קֵיסַרִיָּה" not in caesarea
+    assert caesarea["קיסריאה"] is None
+    assert "הוּגְשׁוּ" not in mapped_words("matthew", 19, 13)
+    assert "שֶׁל" not in mapped_words("matthew", 21, 33)
+    assert "וַיִּתְעַצְּבוּ" not in mapped_words("matthew", 26, 22)
+
+
+def test_batch_thirteen_rejects_superseded_ocr_in_luke() -> None:
+    request = mapped_words("luke", 8, 37)
+    assert "וַיִּשְׁאֲלוּהוּ" not in request
+    assert request["אותו"] == "H853"
+    assert "הָעֲדוֹתֵיהֶם" not in mapped_words("luke", 13, 10)
+    assert "נִטְהֲרוּ" not in mapped_words("luke", 17, 14)
+    assert "רְכוּשִׁי" not in mapped_words("luke", 19, 8)
+    assert "יִתְמַלֵּא" not in mapped_words("luke", 22, 37)
+
+
+def test_first_timothy_preserves_one_printed_occurrence_at_the_line_break() -> None:
+    mapping = json.loads(Path("data/hutter/strong_mappings/timothy1.json").read_text())
+    chapter = next(item for item in mapping["chapters"] if item["chapter"] == 3)
+    verse = next(item for item in chapter["verses"] if item["verse"] == 1)
+    assert [word["text"] for word in verse["words"]].count("יִשֶּׁה") == 1
+
+
+def test_ephesians_rejects_superseded_ocr_form_and_its_mapping() -> None:
+    words = mapped_words("ephesians", 4, 18)
+    assert "בְּעָרְלַת" not in words
+    assert "Hb/H6190" not in words.values()
+
+
+def test_first_peter_rejects_superseded_ocr_forms_and_their_mappings() -> None:
+    places = mapped_words("peter1", 1, 1)
+    assert "כַּפָּדוֹקְיָא" not in places
+    assert "D0284" not in places.values()
+    blessing = mapped_words("peter1", 1, 3)
+    assert "הֶחֱזִיר" not in blessing
+    assert "Hd/H2386" not in blessing.values()
+    assert "אוֹתָנוּ" not in blessing
+    assert "H854" not in blessing.values()
+    assert "תַּנְחִילוּ" not in mapped_words("peter1", 3, 9)
 
 
 def test_image_review_corrects_second_peter_hearts_transcription() -> None:
@@ -509,7 +608,7 @@ def test_image_review_corrects_second_peter_hearts_transcription() -> None:
 
 def test_regeneration_safety_review_repairs_clitics_and_false_inner_matches() -> None:
     assert mapped_words("john", 4, 46)["וּבְנוֹ"] == "Hc/H1121"
-    assert mapped_words("matthew", 28, 13)["בְּשָׁכְבֵּנוּ"] == "Hb/H7901"
+    assert mapped_words("matthew", 28, 13)["בְּשָׁכְבֵּנוּ׃"] == "Hb/H7901"
     assert mapped_words("thessalonians1", 5, 11)["וּבְנוּ"] == "Hc/H1129"
     assert mapped_words("corinthians2", 10, 2)["הָלַכְנוּ"] == "H1980"
 
@@ -517,7 +616,7 @@ def test_regeneration_safety_review_repairs_clitics_and_false_inner_matches() ->
 def test_regeneration_safety_review_uses_image_corrected_matthew_forms() -> None:
     assert mapped_words("matthew", 17, 20)["כְּמוֹ"] == "H3644"
     assert mapped_words("matthew", 17, 20)["גַרְעִין"] == "D0272"
-    assert mapped_words("matthew", 19, 13)["הוּגְשׁוּ"] == "H5066"
+    assert mapped_words("matthew", 19, 13)["הגשו"] == "H5066"
     assert mapped_words("thessalonians1", 2, 6)["כְּמוֹ"] == "H3644"
     assert mapped_words("titus", 1, 10)["וּבְחוֹ"] is None
 
@@ -538,8 +637,8 @@ def mapped_words(
 
 
 def test_contextual_overrides_disambiguate_identical_hutter_spellings() -> None:
-    assert mapped_words("john", 14, 8)["דִּינוּ"] == "H1767"
-    assert mapped_words("mark", 14, 64)["דִּינוּ"] == "H1777"
+    assert mapped_words("john", 14, 8)["דִּינוּ׃"] == "H1767"
+    assert mapped_words("mark", 14, 64)["דנו"] == "H1777"
     assert mapped_words("mark", 15, 26)["דִּינוֹ"] == "H1779"
 
 
@@ -553,16 +652,16 @@ def test_repeated_forms_reviewed_against_images_are_mapped() -> None:
     assert mapped_words("luke", 24, 37)["וַיִּבָּהֲלוּ"] == "Hc/H926"
     assert mapped_words("mark", 11, 8)["וַיַּצִּיעוּ"] == "Hc/H3331"
     assert mapped_words("jude", 1, 21)["וְנִצְרוּ"] == "Hc/H5341"
-    assert mapped_words("luke", 17, 14)["נִטְהֲרוּ"] == "H2891"
+    assert mapped_words("luke", 17, 14)["ויטהרו׃"] == "Hc/H2891"
     assert mapped_words("mark", 11, 29)["תַּעֲנוּ"] == "H6030"
-    assert mapped_words("matthew", 21, 33)["שֶׁל"] == "D0219"
+    assert mapped_words("matthew", 21, 33)["מָשָׁל"] == "H4912"
     assert mapped_words("galatians", 4, 19)["יֻצַּר"] == "H3335"
     assert mapped_words("luke", 24, 11)["יָצֵר"] == "H3336"
     assert mapped_words("revelation", 22, 7)["יִצֹּר"] == "H5341"
     assert mapped_words("peter2", 3, 16)["נָדִים"] == "H5074"
     assert mapped_words("mark", 14, 44)["אֶשַּׁק"] == "H5401"
     assert mapped_words("john", 5, 14)["נִרְפֵּאתָ"] == "H7495"
-    assert mapped_words("mark", 2, 12)["נִבְהָלִים"] == "H926"
+    assert mapped_words("mark", 2, 12)["ויחרדו"] == "Hc/H2729"
     assert mapped_words("romans", 13, 2)["הַשִׁלְטוֹן"] == "Hd/H7983"
     assert mapped_words("matthew", 7, 28)["תַּלְמוּדוֹ׃"] == "D0220"
     assert mapped_words("ephesians", 5, 15)["תִּתְהַלְּכוּ"] == "H1980"
@@ -574,7 +673,7 @@ def test_false_repeated_forms_are_removed_by_image_corrections() -> None:
     assert "שֶׁל־" not in mapped_words("hebrews", 8, 6)
     assert "יִכְלֶה" not in mapped_words("timothy1", 1, 17)
     assert "נֹדִים" not in mapped_words("john1", 5, 6)
-    assert "יִשֶּׁה" not in mapped_words("timothy1", 3, 1)
+    assert "יִשְׁאַף" not in mapped_words("timothy1", 3, 1)
     assert "לִגְּלוֹת" not in mapped_words("corinthians1", 7, 5)
     assert "נִבְהָלִים" not in mapped_words("john", 5, 21)
     assert "הַבְּחִירִים" not in mapped_words("john", 12, 18)
