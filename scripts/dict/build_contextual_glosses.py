@@ -1509,7 +1509,7 @@ def hebrew_glosses(index, book, verse):
     return aligned
 
 
-def build_book(book, index, entries, counts):
+def build_book(book, index, entries, counts, approvals):
     result = {}
     for verse in verses(book):
         ch, vs = verse["chapter"], verse["verse"]
@@ -1571,7 +1571,9 @@ def build_book(book, index, entries, counts):
         revise_particles(verse["words"], row)
         revise_verbs(verse["words"], row)
         for i, gloss in enumerate(row):
-            if gloss and len(gloss) == 3:
+            if (f"{ch}:{vs}", i) in approvals:
+                counts["model_d60"] += 1
+            elif gloss and len(gloss) == 3:
                 reviewed = reviewed_pairs.get(i) == tuple(gloss[1:])
                 counts["reviewed_pair" if reviewed else "rules"] += 1
         if any(row):
@@ -1592,10 +1594,9 @@ def main():
     output.mkdir(exist_ok=True)
     for book in load_books():
         counts = totals["NT" if book.get("tagnt") else "OT"]
-        result = build_book(book, index, entries, counts)
         changes = approvals.pop(book["id"], {})
+        result = build_book(book, index, entries, counts, changes)
         apply_review(book, result, changes)
-        counts["model_d60"] += len(changes)
         path = output / f"{book['id']}.json"
         path.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n")
     if approvals:
@@ -1603,7 +1604,7 @@ def main():
     totals["all"] = totals["OT"] + totals["NT"]
     for testament, counts in totals.items():
         counts["en"] = counts["step"] + counts["reviewed_en"]
-        counts["fr_es"] = counts["rules"] + counts["reviewed_pair"]
+        counts["fr_es"] = counts["rules"] + counts["reviewed_pair"] + counts["model_d60"]
         for source, count in sorted(counts.items()):
             print(f"{testament} {source} {count} ({count/counts['total']:.4%})")
 
