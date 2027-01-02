@@ -10,6 +10,7 @@ import { normalWordFixtures } from "@davar/shared/normalWordFixtures";
 import { interlinearFixtures } from "@davar/shared/interlinearFixtures";
 import { greekLexiconShardPath, greekStrongFamily } from "@davar/shared/greekBesorah";
 import { lexiconEntryAssetPath } from "@davar/shared/staticDataPaths";
+import { lxxPath } from "@davar/shared/lxx";
 
 const state = {
   language: "fr",
@@ -152,6 +153,33 @@ for (const [language, source_language, strong, meaning, transliterations, expect
     if (expected) expect(texts).toContain(expected);
   });
 }
+
+test("Greek cards show Septuagint equivalents only for mapped words in the Gospels", async () => {
+  state.language = "es";
+  shards.set(lxxPath, {
+    G3056: [
+      { id: "H1697", lemma: "דָּבָר", transliteration: "davar", en: "speech", es: "discurso", count: 668 },
+    ],
+  });
+  const card = (currentVerseId: string, strong: string) =>
+    createElement(WordAnalysisBottomSheet, {
+      currentVerseId,
+      word: { position: 0, text: strong === "G3056" ? "λόγος" : "ἦν", strong, source_language: "greek" },
+    });
+  let tree!: ReactTestRenderer;
+  const texts = () => tree.root.findAllByType("span").map(node => node.children.join(""));
+  const heading = "Equivalentes hebreos (Septuaginta)";
+  await act(async () => { tree = create(card("john-1-1", "G3056")); });
+  expect(texts()).toEqual(expect.arrayContaining([heading, "דָּבָר", "davar", "H1697", "discurso", "668"]));
+  expect(tree.root.findByProps({ children: "דָּבָר" }).props.style.writingDirection).toBe("rtl");
+  await act(async () => tree.update(card("romans-1-1", "G3056")));
+  expect(texts()).not.toContain(heading);
+  await act(async () => tree.update(card("john-1-1", "G1510")));
+  expect(texts()).not.toContain(heading);
+  await act(async () => tree.unmount());
+  shards.clear();
+  await Promise.all(requests.splice(0));
+});
 
 test("normal mode keeps dictionary chips in order and the contextual gloss out of the header", async () => {
   state.language = "en";

@@ -11,7 +11,9 @@ import { installTestDom } from "../../testDom";
 import { WordCard } from "./WordCard";
 
 installTestDom("http://localhost:5300/genesis/1/1");
-const { cleanup, fireEvent, render } = await import("@testing-library/react");
+const { act, cleanup, fireEvent, render } = await import(
+	"@testing-library/react"
+);
 afterEach(cleanup);
 
 async function withStaticData(
@@ -489,4 +491,70 @@ test("an untranslated Qumran variant does not borrow Masoretic metadata", () => 
 	expect(view.getByText("reshiyt")).toBeTruthy();
 	fireEvent.click(view.getByText("Instances"));
 	expect(view.getByText("Gen 1:1")).toBeTruthy();
+});
+
+test("Greek Gospel cards show ranked Septuagint equivalents only for mapped words", async () => {
+	await withStaticData(
+		async (path) =>
+			Response.json(
+				path.endsWith("/lxx.json")
+					? {
+							G3056: [
+								{
+									id: "H1697",
+									lemma: "דָּבָר",
+									transliteration: "davar",
+									en: "speech",
+									es: "palabra",
+									count: 668,
+								},
+								{
+									id: "H561",
+									lemma: "אֵמֶר",
+									transliteration: "emer",
+									en: "saying",
+									es: "dicho",
+									count: 10,
+								},
+							],
+						}
+					: {},
+			),
+		async () => {
+			const card = (
+				book_id: string,
+				strong: string,
+				source: "greek" | "hebrew" = "greek",
+			) => (
+				<WordCard
+					word="λόγος"
+					strongNumber={strong}
+					sourceLanguage={source}
+					verse={{ book_id, chapter: 1, verse: 1 }}
+					meanings={["word"]}
+					instances={[]}
+					onInstanceClick={mock()}
+				/>
+			);
+			const view = render(card("john", "G3056G"));
+			const heading = "Hebrew equivalents (Septuagint)";
+			const section = (await view.findByText(heading)).closest("section");
+			const first = section?.querySelector("li");
+			expect(first?.textContent).toContain("H1697");
+			expect(first?.textContent).toContain("davar");
+			expect(first?.textContent).toContain("speech");
+			expect(first?.querySelector('[lang="he"]')?.getAttribute("dir")).toBe(
+				"rtl",
+			);
+			expect(first?.textContent).toContain("×668");
+			for (const hidden of [
+				card("romans", "G3056G"),
+				card("john", "G99999"),
+				card("john", "G3056G", "hebrew"),
+			]) {
+				await act(async () => view.rerender(hidden));
+				expect(view.queryByText(heading)).toBeNull();
+			}
+		},
+	);
 });

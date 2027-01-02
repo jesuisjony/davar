@@ -4,6 +4,8 @@ import {
 	visibleDetail,
 } from "@davar/shared/wordEntryPreview";
 import { orderedSenses, prefixMeanings } from "@davar/shared/wordSenses";
+import { loadLxx, lxxHeading } from "@davar/shared/lxx";
+import { fetchJson } from "../../services/staticDataFetch";
 import { useBookGlosses } from "./useInterlinear";
 import { occurrenceGloss } from "@davar/shared/interlinear";
 import {
@@ -155,6 +157,67 @@ function DetailText({
 				</button>
 			)}
 		</div>
+	);
+}
+
+const fetchLxx = <T,>(path: string) => fetchJson<T>(`/data/${path}`);
+
+function LxxSection({
+	book,
+	strong,
+	language,
+}: {
+	book: string;
+	strong: string;
+	language: string;
+}) {
+	const [entries, setEntries] = useState<Awaited<ReturnType<typeof loadLxx>>>(
+		[],
+	);
+
+	useEffect(() => {
+		let current = true;
+		loadLxx(book, strong, language, fetchLxx).then((rows) => {
+			if (current) setEntries(rows);
+		});
+		return () => {
+			current = false;
+		};
+	}, [book, strong, language]);
+
+	if (!entries.length) return null;
+
+	return (
+		<section className="space-y-3">
+			<h3 className="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--text-secondary)]">
+				{lxxHeading(language)}
+			</h3>
+			<ul className="space-y-2">
+				{entries.map(({ id, lemma, transliteration, gloss, count }) => (
+					<li
+						key={id}
+						className="flex flex-wrap items-baseline justify-center gap-x-2 rounded-xl bg-[var(--surface-elevated)] px-3 py-1 text-sm"
+					>
+						<bdi
+							dir="rtl"
+							lang="he"
+							className="font-['Cardo'] text-2xl text-[var(--text-hebrew)]"
+						>
+							{lemma}
+						</bdi>
+						<bdi className="text-xs text-[var(--text-secondary)]">{id}</bdi>
+						<bdi>{transliteration}</bdi>
+						<bdi>{gloss}</bdi>
+						<bdi
+							dir="ltr"
+							className="tabular-nums text-[var(--text-secondary)]"
+						>
+							×{count}
+						</bdi>
+					</li>
+				))}
+			</ul>
+		</section>
 	);
 }
 
@@ -899,6 +962,14 @@ function WordCardContent({
 							</div>
 						)}
 					</section>
+					{sourceLanguage === "greek" && verse && strongNumber && (
+						<LxxSection
+							key={verse.book_id}
+							book={verse.book_id}
+							strong={strongNumber}
+							language={language}
+						/>
+					)}
 					{displayedData.prefixes?.length ? (
 						<div className="text-center space-y-4">
 							<h3
