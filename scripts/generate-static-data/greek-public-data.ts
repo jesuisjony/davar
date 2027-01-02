@@ -2,6 +2,7 @@ import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync } from "fs";
 import { tmpdir } from "os";
 import { join } from "path";
 import { GREEK_RECORDED_REVISION } from "../../shared/greekBesorah";
+import { lxxPath } from "../../shared/lxx";
 import { DATA_ROOT, WEB_PUBLIC_DATA_ROOT } from "./config";
 
 export const COMMITTED_GREEK_PREVIEW_ROOT = join(
@@ -113,6 +114,9 @@ export const restoreGreekPublicData = (
     const greekDir = join(stash.dir, "greek");
     if (existsSync(greekDir)) {
       cpSync(greekDir, join(WEB_PUBLIC_DATA_ROOT, "greek"), { recursive: true });
+    }
+    if (stash.ephemeral && stash.revision === GREEK_RECORDED_REVISION) {
+      cpSync(join(COMMITTED_GREEK_PREVIEW_ROOT, lxxPath), join(WEB_PUBLIC_DATA_ROOT, lxxPath));
     }
     const bundleDir = join(stash.dir, "greek-sblgnt");
     if (existsSync(bundleDir)) {

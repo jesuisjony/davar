@@ -31,3 +31,7 @@ Both dictionaries and Davar's adaptations are licensed under [CC BY-SA 4.0](http
 ## Opening reader typefaces
 
 The reader serves unmodified WOFF2 subsets from Fontsource. Cardo and Suez One use version 5.3.1 and Inter Variable uses version 5.3.2. See the respective SIL Open Font Licenses in [Cardo](public/fonts/reader/cardo-LICENSE.txt), [Suez One](public/fonts/reader/suez-one-LICENSE.txt) and [Inter](public/fonts/reader/inter-LICENSE.txt).
+
+## Septuagint equivalents
+
+MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/ ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Davar resolves Hebrew identifiers, counts alignments by Greek lemma, and retains the most frequent matches. The UBS terms above apply to adapted dictionary glosses.

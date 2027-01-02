@@ -372,6 +372,9 @@ def publish_preview(
     shutil.rmtree(staging_dir, ignore_errors=True)
     staging_dir.mkdir(parents=True, exist_ok=True)
 
+    lxx = DEFAULT_PREVIEW_DIR / "greek/releases/sblgnt" / STEPBIBLE_COMMIT / "lxx.json"
+    shutil.copy2(lxx, staging_dir)
+
     book_index: dict[str, dict] = {}
     mobile_books_dir = (
         public_data_dir / "bundles" / "greek-sblgnt" / STEPBIBLE_COMMIT

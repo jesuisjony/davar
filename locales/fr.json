@@ -559,6 +559,7 @@
     },
     "attributionTitle": "Crédits",
     "attribution": {
+      "macula": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Davar regroupe et classe les correspondances de la Septante par lemme.",
       "stepbible": "Les annotations des mots grecs et les données lexicales anglaises proviennent de Tyndale House, Cambridge, et de STEPBible.org, sous licence CC BY 4.0. Source https://STEPBible.github.io/STEPBible-Data. Les modifications éventuelles sont consignées avec la révision des données.",
       "sblgnt": "Le texte grec affiché est le SBL Greek New Testament, édité par Michael W. Holmes. Copyright © 2010 Society of Biblical Literature et Logos Bible Software. Sous licence CC BY 4.0. https://sblgnt.com/license/",
       "ubs": "Entrées lexicales espagnoles adaptées de l’UBS Dictionary of the Greek New Testament © United Bible Societies, sous licence CC BY-SA 4.0. https://github.com/ubsicap/ubs-open-license. Toute adaptation de ce contenu doit conserver la licence CC BY-SA 4.0."

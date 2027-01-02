@@ -559,6 +559,7 @@
     },
     "attributionTitle": "ייחוס",
     "attribution": {
+      "macula": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). דבר מקבץ ומדרג את ההקבלות בתרגום השבעים לפי ערך מילוני.",
       "stepbible": "תגיות המילים ביוונית והנתונים הלקסיקליים באנגלית הם מ-Tyndale House, Cambridge ומ-STEPBible.org, ברישיון CC BY 4.0. מקור: https://STEPBible.github.io/STEPBible-Data. שינויים, אם ישנם, מתועדים עם גרסת הנתונים.",
       "sblgnt": "הקריאה היוונית המוצגת היא ה-SBL Greek New Testament, בעריכת Michael W. Holmes. Copyright © 2010 Society of Biblical Literature ו-Logos Bible Software. ברישיון CC BY 4.0. https://sblgnt.com/license/",
       "ubs": "ערכים לקסיקליים בספרדית עובדו ממילון UBS של הברית החדשה היוונית © United Bible Societies, ברישיון CC BY-SA 4.0. https://github.com/ubsicap/ubs-open-license. עיבודים של חומר זה חייבים להישאר תחת CC BY-SA 4.0."
