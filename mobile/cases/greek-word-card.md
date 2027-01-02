@@ -2,7 +2,7 @@
 id: greek-word-card
 title: Greek Gospel word cards show Hebrew equivalents from the Septuagint
 description: >
-  A reader opens the Greek card for logos in John and finds its leading Hebrew equivalent.
+  A reader opens Greek words in John and Matthew to find their leading Hebrew equivalents.
 ticket: "784"
 ---
 steps:
@@ -22,5 +22,15 @@ steps:
   - app.see: { text: "H1697" }
   - app.see: { text: "668" }
 
+  - app.deeplink: "davar://settings"
+  - app.wait: "route:settings"
+  - app.deeplink: "davar://verse-detail?id=matthew-1-21"
+  - app.wait: "route:verse-detail"
+  - app.wait: "σώσει"
+  - app.press: "σώσει"
+  - app.wait: { target: "Hebrew equivalents (Septuagint)", scroll: true }
+  - app.see: { text: "H3467" }
+  - app.see: { text: "120" }
+
 expected: |
-  The word card lists H1697 with its Septuagint occurrence count.
+  The cards list H1697 in John and H3467 in Matthew with their Septuagint occurrence counts.
