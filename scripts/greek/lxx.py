@@ -10,7 +10,7 @@ from .stable_json import read_json, write_json
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 OUTPUT = DATA / "greek/preview/greek/releases/sblgnt" / STEPBIBLE_COMMIT / "lxx.json"
-SHA256 = "965cb0599beed2fe31283b615bcc369178141c0e718a66d97518d94309cfc124"
+SHA256 = "965cb0599beed2fe31283b615bcc3691" "78141c0e718a66d97518d94309cfc124"
 PARTICLES = {"ב": "Hb", "ו": "Hc", "ה": "Hd", "כ": "Hk", "ל": "Hl", "מ": "Hm"}
 
 

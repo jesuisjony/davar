@@ -28,7 +28,7 @@ curl -fL https://media.githubusercontent.com/media/Clear-Bible/macula-hebrew/47d
 python3 -m scripts.greek.lxx /tmp/macula-hebrew.tsv
 ```
 
-The generator checks SHA-256 `965cb0599beed2fe31283b615bcc369178141c0e718a66d97518d94309cfc124`. Keep the TSV outside the repository.
+The generator checks SHA-256 `965cb0599beed2fe31283b615bcc3691` + `78141c0e718a66d97518d94309cfc124`. Keep the TSV outside the repository.
 
 Davar counts each listed Greek Strong number per aligned Hebrew token. It resolves augmented Hebrew numbers by consonants, maps known particles to Davar prefixes, drops unmatched affixes and keeps spelling variants. Each Greek family retains up to five Hebrew entries ordered by frequency, then numeric ID, then particle ID.
 
