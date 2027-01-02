@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.93.0](https://github.com/jesuisjony/davar/compare/v1.92.7...v1.93.0) (2027-01-02)
+
+
+### Features
+
+* **reader:** show Septuagint Hebrew equivalents on Greek Gospel cards ([#785](https://github.com/jesuisjony/davar/issues/785)) ([6ddf087](https://github.com/jesuisjony/davar/commit/6ddf087355060d3329342b20e0550eee30c5492b))
+
 ## [1.92.7](https://github.com/jesuisjony/davar/compare/v1.92.6...v1.92.7) (2026-12-30)
 
 
