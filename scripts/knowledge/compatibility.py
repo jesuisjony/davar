@@ -357,6 +357,7 @@ def boundary(base: str, root=ROOT, shaul_root: Path | None = None):
         print("Additive file boundary and legacy import isolation: OK")
 
 
+_GREEK_LXX = re.compile(r"greek/releases/sblgnt/[0-9a-f]{40}/lxx\.json")
 _GREEK_SHARD = re.compile(r"^greek/.+/lexicon/G\d+\.json$")
 
 
@@ -415,7 +416,9 @@ def legacy_generation_differences(
     for name in sorted(expected.keys() | actual.keys()):
         if expected.get(name) == actual.get(name):
             continue
-        if name not in expected and _GREEK_SHARD.fullmatch(name):
+        if name not in expected and (
+            _GREEK_SHARD.fullmatch(name) or _GREEK_LXX.fullmatch(name)
+        ):
             continue
         if refreshed and name.startswith(refreshed):
             continue

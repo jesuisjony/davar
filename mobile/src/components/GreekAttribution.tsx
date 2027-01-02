@@ -58,6 +58,7 @@ export function GreekAttribution({
     t("home.attribution.stepbible"),
     t("home.attribution.sblgnt"),
     t("home.attribution.ubs"),
+    t("home.attribution.macula"),
   ];
 
   return (

@@ -94,6 +94,7 @@ export function HomeScreen({
 		t("home.attribution.stepbible"),
 		t("home.attribution.sblgnt"),
 		t("home.attribution.ubs"),
+		t("home.attribution.macula"),
 	];
 	const aboutItems = [
 		{ label: t("home.aboutItems.terms"), Icon: FileText, href: "/terms" },

@@ -53,6 +53,29 @@ def test_only_legacy_manifest_clock_values_are_ignored(tmp_path):
     assert initial != tree(tmp_path, legacy_clock=True)
 
 
+def test_inventory_allows_only_the_sibling_lxx_path():
+    corpus = ROOT / "data/knowledge/corpus"
+    before = read_json(corpus / "v2/inventory.json")
+    after = read_json(corpus / "v3/inventory.json")
+    before["snapshot"] = "v3"
+    family = next(f for f in before["families"] if f["id"] == "greek-preview-bundles")
+    paths = family["paths"]
+    lexicon = next(p for p in paths if p.endswith("/lexicon/**"))
+    paths.insert(paths.index(lexicon) + 1, lexicon.removesuffix("lexicon/**") + "lxx.json")
+    assert after == before
+
+
+def test_only_new_sblgnt_lxx_mappings_keep_legacy_parity():
+    release = "greek/releases/sblgnt/" + "a" * 40
+    path = f"{release}/lxx.json"
+    added = {path: "new"}
+    assert legacy_generation_differences({}, added) == []
+    assert legacy_generation_differences({path: "old"}, added) == [path]
+    assert legacy_generation_differences(added, {}) == [path]
+    for other in ("greek/lxx.json", f"{release}/other.json", f"{release}/books/lxx.json"):
+        assert legacy_generation_differences({}, {other: "new"}) == [other]
+
+
 def test_added_greek_lexicon_shards_keep_legacy_parity(tmp_path):
     base = tmp_path / "base"
     head = tmp_path / "head"

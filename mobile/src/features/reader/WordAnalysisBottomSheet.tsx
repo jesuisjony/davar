@@ -12,6 +12,7 @@ import {
   greekStrongFamily,
   parseSourceStrong,
 } from "@davar/shared/greekBesorah";
+import { loadLxx, lxxHeading } from "@davar/shared/lxx";
 import { isCurrentLexiconResult } from "@davar/shared/lexiconAssets";
 import { greekWordEntryResponse, type GreekLexiconEntry } from "@davar/shared/wordEntryResponse";
 import React, {
@@ -526,6 +527,10 @@ const createStyles = (
       letterSpacing: 2,
       marginTop: spacing[1],
     },
+    equivalentForm: {
+      flex: 1,
+      alignItems: "center",
+    },
     prefixForm: {
       minWidth: spacing[12],
       alignItems: "center",
@@ -576,6 +581,43 @@ function DetailBlock({ text, styles, more }: {
           <Text style={styles.showMoreText}>{expanded ? t("wordCard.lessDetail") : more}</Text>
         </Pressable>
       )}
+    </View>
+  );
+}
+
+function HebrewEquivalents({ book, strong, language, styles }: {
+  book: string;
+  strong: string;
+  language: string;
+  styles: ReturnType<typeof createStyles>;
+}) {
+  const [entries, setEntries] = useState<Awaited<ReturnType<typeof loadLxx>>>([]);
+  useEffect(() => {
+    let cancelled = false;
+    loadLxx(book, strong, language, staticDataRequest).then(rows => {
+      if (!cancelled) setEntries(rows);
+    });
+    return () => { cancelled = true; };
+  }, [book, strong, language]);
+
+  if (!entries.length) return null;
+  return (
+    <View>
+      <View style={styles.sectionDivider} />
+      <Text style={styles.sectionLabel}>{lxxHeading(language)}</Text>
+      {entries.map(({ id, lemma, transliteration, gloss, count }) => (
+        <View key={id} style={styles.prefixItem}>
+          <View style={styles.equivalentForm}>
+            <Text style={styles.prefixHebrew}>{lemma}</Text>
+            <Text style={styles.prefixTransliteration}>{transliteration}</Text>
+          </View>
+          <View style={styles.equivalentForm}>
+            <Text style={styles.prefixText}>{id}</Text>
+            <Text style={styles.rootMeaning}>{gloss}</Text>
+          </View>
+          <Text style={styles.prefixText}>{count}</Text>
+        </View>
+      ))}
     </View>
   );
 }
@@ -658,6 +700,7 @@ const WordAnalysisBottomSheetComponent = (
     word?.dssCommentaryEs ||
     word?.dssCommentaryHe,
   );
+  const verse = verseRefFromDisplayId(currentVerseId);
   const strongNumber = useMemo(() => {
     return resolveStrongNumber(word?.strong, word?.morph);
   }, [word?.strong, word?.morph]);
@@ -1324,9 +1367,19 @@ const WordAnalysisBottomSheetComponent = (
                   ))}
                 </View>
 
+                {word.source_language === "greek" && verse && strongNumber && (
+                  <HebrewEquivalents
+                    key={`${verse.book_id}:${strongNumber}:${language}`}
+                    book={verse.book_id}
+                    strong={strongNumber}
+                    language={language}
+                    styles={styles}
+                  />
+                )}
+
                 <ContextualRelatedSection
                   strong={word?.strong}
-                  verse={verseRefFromDisplayId(currentVerseId)}
+                  verse={verse}
                   language={language}
                 />
 
