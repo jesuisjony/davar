@@ -67,7 +67,7 @@
     {
       "id": "greek-preview-bundles",
       "disposition": "deferred",
-      "reason": "Runtime bundle copies, lexicon shards, MACULA equivalents, occurrence indexes and release metadata published with the Greek release; the release chapters and lexicon are normalized directly.",
+      "reason": "Runtime bundle copies, lexicon shards, occurrence indexes and release metadata derived from the same Greek release; the release chapters and lexicon are normalized directly.",
       "evidence": ["data/greek/README.md"],
       "paths": ["data/greek/preview/greek-sblgnt/**", "data/greek/preview/greek-sblgnt.json", "data/greek/preview/greek/manifest.json", "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/lexicon/**", "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/lxx.json", "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/occurrences/**", "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/manifest.json", "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/source.json", "data/greek/preview/greek/releases/sblgnt/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/MODIFICATIONS.md", "data/greek/README.md"]
     },
