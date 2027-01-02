@@ -286,23 +286,6 @@ def folded_knowledge_commands(root: Path) -> bool:
     return all(command in text for command in KNOWLEDGE_COMMANDS)
 
 
-def adds_lxx_inventory_path(path: str, before: bytes, after: bytes) -> bool:
-    if path not in ("data/knowledge/corpus/v1/inventory.json", "data/knowledge/corpus/v2/inventory.json"):
-        return False
-    inventory = json.loads(before)
-    for family in inventory["families"]:
-        if family["id"] != "greek-preview-bundles" or family["disposition"] != "deferred":
-            continue
-        paths = family["paths"]
-        for index, name in enumerate(paths):
-            if re.fullmatch(r"data/greek/preview/greek/releases/sblgnt/[0-9a-f]{40}/lexicon/\*\*", name):
-                mapping = name.removesuffix("lexicon/**") + "lxx.json"
-                if mapping not in paths:
-                    paths.insert(index + 1, mapping)
-                    return inventory == json.loads(after)
-    return False
-
-
 def boundary(base: str, root=ROOT, shaul_root: Path | None = None):
     changes = subprocess.check_output(
         ["git", "diff", "--name-status", base, "--"], cwd=root, text=True
@@ -329,8 +312,6 @@ def boundary(base: str, root=ROOT, shaul_root: Path | None = None):
             before = subprocess.check_output(["git", "show", f"{base}:{path}"], cwd=root)
             after = (root / path).read_bytes()
             if path == WORKFLOW and workflow_change_additive(before, after):
-                continue
-            if adds_lxx_inventory_path(path, before, after):
                 continue
             if publication_compatible(path, before, after):
                 continue

@@ -7,11 +7,7 @@ import shutil
 import pytest
 
 from scripts.knowledge.build import artifacts, build, output_guard
-from scripts.knowledge.compatibility import (
-    adds_lxx_inventory_path,
-    legacy_generation_differences,
-    tree,
-)
+from scripts.knowledge.compatibility import legacy_generation_differences, tree
 from scripts.knowledge.core import (
     KNOWLEDGE,
     ROOT,
@@ -57,23 +53,16 @@ def test_only_legacy_manifest_clock_values_are_ignored(tmp_path):
     assert initial != tree(tmp_path, legacy_clock=True)
 
 
-@pytest.mark.parametrize("version", ["v1", "v2"])
-def test_inventory_allows_only_the_sibling_lxx_path(version):
-    path = f"data/knowledge/corpus/{version}/inventory.json"
-    release = "data/greek/preview/greek/releases/sblgnt/" + "a" * 40
-    family = {
-        "id": "greek-preview-bundles",
-        "disposition": "deferred",
-        "paths": [f"{release}/lexicon/**"],
-    }
-    inventory = {"families": [family]}
-    before = encoded(inventory)
-    family["paths"].append(f"{release}/lxx.json")
-    after = encoded(inventory)
-    assert adds_lxx_inventory_path(path, before, after)
-    assert not adds_lxx_inventory_path(path, after, before)
-    family["paths"].append("data/**")
-    assert not adds_lxx_inventory_path(path, before, encoded(inventory))
+def test_inventory_allows_only_the_sibling_lxx_path():
+    corpus = ROOT / "data/knowledge/corpus"
+    before = read_json(corpus / "v2/inventory.json")
+    after = read_json(corpus / "v3/inventory.json")
+    before["snapshot"] = "v3"
+    family = next(f for f in before["families"] if f["id"] == "greek-preview-bundles")
+    paths = family["paths"]
+    lexicon = next(p for p in paths if p.endswith("/lexicon/**"))
+    paths.insert(paths.index(lexicon) + 1, lexicon.removesuffix("lexicon/**") + "lxx.json")
+    assert after == before
 
 
 def test_only_new_sblgnt_lxx_mappings_keep_legacy_parity():
